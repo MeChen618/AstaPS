@@ -14,6 +14,7 @@ import emu.grasscutter.data.excels.RewardPreviewData;
 import emu.grasscutter.database.DatabaseHelper;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ActionReason;
+import emu.grasscutter.game.props.WatcherTriggerType;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.game.entity.EntityMonster;
@@ -828,6 +829,7 @@ public class DailyTaskManager {
 			this.broadcastProgress(task);
 
 			if (task.isFinished()) {
+				this.recordBattlePassCompletion();
 				Grasscutter.getLogger()
 						.info(
 								"[DailyTask] Commission {} completed from group {}.",
@@ -1089,6 +1091,7 @@ public class DailyTaskManager {
 		if (!task.finish()) {
 			return false;
 		}
+		this.recordBattlePassCompletion();
 
 		this.broadcastProgress(task);
 
@@ -1114,6 +1117,18 @@ public class DailyTaskManager {
 
 		return true;
 	}
+
+    private void recordBattlePassCompletion() {
+        var battlePass = player == null ? null : player.getBattlePassManager();
+        if (battlePass == null) return;
+        try {
+            battlePass.triggerMission(WatcherTriggerType.TRIGGER_DAILY_TASK);
+        } catch (RuntimeException e) {
+            Grasscutter.getLogger().warn(
+                    "Commission finished but battle-pass progress could not be recorded for UID {}",
+                    player.getUid(), e);
+        }
+    }
 
 	private boolean tryAutoClaimScoreReward() {
 		if (this.player == null) {

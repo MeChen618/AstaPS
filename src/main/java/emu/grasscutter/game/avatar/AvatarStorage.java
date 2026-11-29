@@ -220,20 +220,18 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
 
     public boolean changeTraceEffect(long avatarGuid, int traceEffectId) {
         Avatar avatar = this.getAvatarByGuid(avatarGuid);
-        if (avatar == null || !this.getPlayer().getTraceEffectList().contains(traceEffectId) && traceEffectId != 0) {
+        if (avatar == null || (traceEffectId != 0 && !getPlayer().getTraceEffectList().contains(traceEffectId))) {
             return false;
         }
+        if (avatar.getTraceEffect() == traceEffectId) return true;
+
         avatar.setTraceEffect(traceEffectId);
         avatar.save();
+        var scene = getPlayer().getScene();
         EntityAvatar entity = avatar.getAsEntity();
-        if (entity == null) {
-            entity =
-                    EntityCreationEvent.call(
-                            EntityAvatar.class, new Class<?>[] {Avatar.class}, new Object[] {avatar});
-            getPlayer().getWorld().broadcastPacket(new PacketAvatarTraceEffectChangeNotify(entity));
-        } else {
-            getPlayer().getWorld().broadcastPacket(new PacketAvatarTraceEffectChangeNotify(entity));
-        } 
+        if (scene != null && entity != null && scene.getEntities().get(entity.getId()) == entity) {
+            scene.broadcastPacket(new PacketAvatarTraceEffectChangeNotify(entity));
+        }
         return true;
     }
 

@@ -78,7 +78,7 @@ public class BattlePassManager extends BasePlayerDataManager {
         }
 
         this.point += amount;
-        this.cyclePoints += amount;
+        if (isWeekly) this.cyclePoints += amount;
 
         if (this.point >= GameConstants.BATTLE_PASS_POINT_PER_LEVEL
                 && this.getLevel() < GameConstants.BATTLE_PASS_MAX_LEVEL) {
@@ -149,14 +149,16 @@ public class BattlePassManager extends BasePlayerDataManager {
 
             BattlePassMission mission = this.loadMissionById(id);
 
-            if (mission.getData() == null) {
+            var data = mission.getData();
+            if (data == null) {
                 this.getMissions().remove(mission.getId());
                 continue;
             }
+            if (!data.isValidRefreshType()) continue;
 
             // Take reward
             if (mission.getStatus() == BattlePassMissionStatus.MISSION_STATUS_FINISHED) {
-                this.addPointsDirectly(mission.getData().getAddPoint(), mission.getData().isCycleRefresh());
+                this.addPointsDirectly(data.getAddPoint(), data.isCycleRefresh());
                 mission.setStatus(BattlePassMissionStatus.MISSION_STATUS_POINT_TAKEN);
 
                 updatedMissions.add(mission);

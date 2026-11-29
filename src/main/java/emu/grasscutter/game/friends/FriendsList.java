@@ -169,15 +169,23 @@ public class FriendsList extends BasePlayerManager {
     }
 
     public synchronized void sendFriendRequest(int targetUid) {
-        Player target = getPlayer().getSession().getServer().getPlayerByUid(targetUid, true);
-
-        if (target == null || target == this.getPlayer()) {
+        if (targetUid == player.getUid()) {
+            player.sendPacket(new PacketAskAddFriendRsp(targetUid, Retcode.RET_CANNOT_ADD_SELF_FRIEND));
+            return;
+        }
+        if (getFriends().containsKey(targetUid)) {
+            player.sendPacket(new PacketAskAddFriendRsp(targetUid, Retcode.RET_PLAYER_ALREADY_IS_FRIEND));
+            return;
+        }
+        if (getPendingFriends().containsKey(targetUid)) {
+            player.sendPacket(new PacketAskAddFriendRsp(targetUid));
             return;
         }
 
-        // Check if friend already exists
-        if (this.getPendingFriends().containsKey(targetUid)
-                || this.getFriends().containsKey(targetUid)) {
+        Player target = getPlayer().getSession().getServer().getPlayerByUid(targetUid, true);
+
+        if (target == null) {
+            player.sendPacket(new PacketAskAddFriendRsp(targetUid, Retcode.RET_PLAYER_NOT_EXIST));
             return;
         }
 
@@ -212,11 +220,16 @@ public class FriendsList extends BasePlayerManager {
         }
 
         // Get friendships from the db
-        List<Friendship> friendships = DatabaseHelper.getFriends(player);
-        friendships.forEach(this::loadFriendFromDatabase);
+        loadFriendships(DatabaseHelper.getFriends(player));
+    }
 
-        // Set loaded flag
+    void loadFriendships(List<Friendship> friendships) {
+        friendships.forEach(this::loadFriendFromDatabase);
         this.loaded = true;
+        this.pendingFriends.values().stream()
+                .filter(friendship -> friendship.getAskerId() != player.getUid())
+                .findFirst()
+                .ifPresent(friendship -> player.sendPacket(new PacketAskAddFriendNotify(friendship)));
     }
 
     private void loadFriendFromDatabase(Friendship friendship) {
@@ -250,10 +263,6 @@ public class FriendsList extends BasePlayerManager {
             getFriends().put(friendship.getFriendId(), friendship);
         } else {
             getPendingFriends().put(friendship.getFriendId(), friendship);
-            // TODO - Hacky fix to force client to see a notification for a friendship
-            if (getPendingFriends().size() == 1) {
-                getPlayer().getSession().send(new PacketAskAddFriendNotify(friendship));
-            }
         }
     }
 

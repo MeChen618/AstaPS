@@ -11,12 +11,15 @@ import emu.grasscutter.game.avatar.AvatarStorage;
 import emu.grasscutter.game.world.World;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.packet.PacketOpcodes;
+import emu.grasscutter.net.proto.AvatarChangeTraceEffectReq._AvatarChangeTraceEffectReq;
+import emu.grasscutter.net.proto.AvatarChangeTraceEffectRsp._AvatarChangeTraceEffectRsp;
 import emu.grasscutter.net.proto.AvatarChangeWeaponSkinReq._AvatarChangeWeaponSkinReq;
 import emu.grasscutter.net.proto.AvatarChangeWeaponSkinRsp._AvatarChangeWeaponSkinRsp;
 import emu.grasscutter.net.proto.ChangeMpTeamAvatarReqOuterClass.ChangeMpTeamAvatarReq;
 import emu.grasscutter.net.proto.ChangeMpTeamAvatarRspOuterClass.ChangeMpTeamAvatarRsp;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.server.game.GameSession;
+import emu.grasscutter.server.packet.recv.HandlerAvatarChangeTraceEffectReq;
 import emu.grasscutter.server.packet.recv.HandlerAvatarChangeWeaponSkinReq;
 import emu.grasscutter.server.packet.recv.HandlerChangeMpTeamAvatarReq;
 import java.util.ArrayList;
@@ -78,6 +81,34 @@ class AvatarCustomizationAndPartyTest {
         assertEquals(guids, rsp.getAvatarGuidListList());
         assertEquals(skinId, amber.getWeaponSkinId());
         assertEquals(skinId, lisa.getWeaponSkinId());
+    }
+
+    @Test
+    void benchAvatarTraceEffectSavesWithoutAWorldEntityAndInvalidChangeGetsAReply()
+            throws Exception {
+        var player = new RecordingPlayer();
+        var amber = player.addAvatar(AMBER, 101);
+        int effect = 215001;
+        player.getTraceEffectList().add(effect);
+        var handler = new HandlerAvatarChangeTraceEffectReq();
+        var request = _AvatarChangeTraceEffectReq.newBuilder()
+                .setAvatarGuid(amber.getGuid()).setTraceEffectId(effect).build();
+
+        handler.handle(session(player), new byte[0], request.toByteArray());
+        assertEquals(1, player.packets.size());
+        var reply = _AvatarChangeTraceEffectRsp.parseFrom(player.packets.getLast().getData());
+        assertEquals(0, reply.getRetcode());
+        assertEquals(effect, reply.getTraceEffectId());
+        assertEquals(effect, amber.getTraceEffect());
+        assertEquals(1, amber.saves);
+
+        handler.handle(session(player), new byte[0], request.toByteArray());
+        assertEquals(1, amber.saves);
+        handler.handle(session(player), new byte[0], request.toBuilder()
+                .setAvatarGuid(991350L).build().toByteArray());
+        assertEquals(3, player.packets.size());
+        assertNotEquals(0, _AvatarChangeTraceEffectRsp.parseFrom(
+                player.packets.getLast().getData()).getRetcode());
     }
 
     @Test

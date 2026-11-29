@@ -93,7 +93,7 @@ public class Scene {
 
     private final SceneLoadCallbackGate afterLoadedCallbacks = new SceneLoadCallbackGate();
     private final ScenePlayerEntryGate playerEntryCallbacks = new ScenePlayerEntryGate();
-    private final List<Runnable> afterHostInitCallbacks = new ArrayList<>();
+    private final SceneLoadCallbackGate afterHostInitCallbacks = new SceneLoadCallbackGate();
 
     @Getter private GameEntity sceneEntity;
     @Getter private final ServerTaskScheduler scheduler;
@@ -1025,20 +1025,13 @@ public class Scene {
     }
 
     public void playerSceneInitialized(Player player) {
-
-        if (!player.equals(this.getHost())) return;
-
-        this.afterHostInitCallbacks.forEach(Runnable::run);
-        this.afterHostInitCallbacks.clear();
+        if (player != null && player == this.getHost()) {
+            this.afterHostInitCallbacks.complete();
+        }
     }
 
     public void runWhenHostInitialized(Runnable runnable) {
-        if (this.isFinishedLoading()) {
-            runnable.run();
-            return;
-        }
-
-        this.afterHostInitCallbacks.add(runnable);
+        this.afterHostInitCallbacks.whenComplete(runnable);
     }
 
     public int getEntityLevel(int baseLevel, int worldLevelOverride) {

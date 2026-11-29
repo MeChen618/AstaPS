@@ -39,7 +39,8 @@ public class ResinManager extends BasePlayerManager {
 
         // Deduct the resin from the player.
         int newResin = currentResin - amount;
-        this.player.setProperty(PlayerProperty.PROP_PLAYER_RESIN, newResin);
+        if (!this.player.setProperty(PlayerProperty.PROP_PLAYER_RESIN, newResin)) return false;
+        newResin = this.player.getProperty(PlayerProperty.PROP_PLAYER_RESIN);
 
         // Check if this has taken the player under the recharge cap,
         // starting the recharging process.
@@ -55,8 +56,9 @@ public class ResinManager extends BasePlayerManager {
         // An optional battle-pass failure must not make an already-paid claim retryable.
         try {
             var battlePass = this.player.getBattlePassManager();
-            if (battlePass != null) {
-                battlePass.triggerMission(WatcherTriggerType.TRIGGER_COST_MATERIAL, 106, amount);
+            int spent = currentResin - newResin;
+            if (battlePass != null && spent > 0) {
+                battlePass.triggerMission(WatcherTriggerType.TRIGGER_COST_MATERIAL, 106, spent);
             }
         } catch (RuntimeException e) {
             emu.grasscutter.Grasscutter.getLogger().warn(

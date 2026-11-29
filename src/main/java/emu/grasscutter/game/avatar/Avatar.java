@@ -489,9 +489,13 @@ public class Avatar {
     public boolean equipItem(GameItem item, boolean shouldRecalc) {
         // Sanity check equip type
         EquipType itemEquipType = item.getItemData().getEquipType();
-        if (itemEquipType == EquipType.EQUIP_NONE) {
+        if (itemEquipType == null || itemEquipType == EquipType.EQUIP_NONE) {
             return false;
         }
+        if (itemEquipType == EquipType.EQUIP_WEAPON && !acceptsWeaponType(item.getItemData())) {
+            return false;
+        }
+        if (getEquipBySlot(itemEquipType) == item) return true;
 
         // Check if other avatars have this item equipped
         Avatar otherAvatar = getPlayer().getAvatars().getAvatarById(item.getEquipCharacter());
@@ -505,7 +509,10 @@ public class Avatar {
             // Swap with other avatar
             if (getEquips().containsKey(itemEquipType.getValue())) {
                 GameItem toSwap = this.getEquipBySlot(itemEquipType);
-                otherAvatar.equipItem(toSwap, false);
+                if (!otherAvatar.equipItem(toSwap, false)) {
+                    // Legacy equipment can hold a weapon the previous owner cannot equip.
+                    unequipItem(itemEquipType);
+                }
             }
             // Recalc
             otherAvatar.recalcStats();
@@ -542,6 +549,14 @@ public class Avatar {
         }
 
         return true;
+    }
+
+    private boolean acceptsWeaponType(ItemData item) {
+        WeaponType avatarWeaponType = avatarData == null ? null : avatarData.getWeaponType();
+        WeaponType itemWeaponType = item.getWeaponType();
+        return avatarWeaponType == null || avatarWeaponType == WeaponType.WEAPON_NONE
+                || itemWeaponType == null || itemWeaponType == WeaponType.WEAPON_NONE
+                || avatarWeaponType == itemWeaponType;
     }
 
     public boolean unequipItem(EquipType slot) {

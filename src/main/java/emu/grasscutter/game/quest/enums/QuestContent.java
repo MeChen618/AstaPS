@@ -19,7 +19,7 @@ public enum QuestContent implements QuestTrigger {
     QUEST_CONTENT_ENTER_MY_WORLD(10),
     QUEST_CONTENT_FINISH_DUNGEON(11),
     QUEST_CONTENT_DESTROY_GADGET(12),
-    QUEST_CONTENT_OBTAIN_MATERIAL_WITH_SUBTYPE(13), // missing, finish
+    QUEST_CONTENT_OBTAIN_MATERIAL_WITH_SUBTYPE(13),
     QUEST_CONTENT_NICK_NAME(14), // missing, currently unused
     QUEST_CONTENT_WORKTOP_SELECT(15), // currently unused
     QUEST_CONTENT_SEAL_BATTLE_RESULT(16), // missing, currently unused
@@ -96,6 +96,7 @@ public enum QuestContent implements QuestTrigger {
     // The resource names identify these events. Negative values are handler keys only.
     QUEST_CONTENT_ENTER_FEATURE_TAG_VEHICLE(-2),
     QUEST_CONTENT_LEAVE_FEATURE_TAG_VEHICLE(-3),
+    QUEST_CONTENT_FINISH_ANY_FOOD_COOK(-4),
     QUEST_CONTENT_UNKNOWN(9999);
 
     private final int value;

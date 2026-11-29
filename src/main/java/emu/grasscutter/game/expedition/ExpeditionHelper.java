@@ -1,5 +1,6 @@
 package emu.grasscutter.game.expedition;
 
+import emu.grasscutter.data.GameData;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.utils.Utils;
@@ -27,24 +28,18 @@ public final class ExpeditionHelper {
     }
 
     public static List<GameItem> rollRewards(Player player, ExpeditionInfo expInfo) {
-        List<GameItem> items = new ArrayList<>();
-        if (player == null || expInfo == null) {
-            return items;
+        if (player == null || expInfo == null) return List.of();
+        var server = player.getServer();
+        var overrides = server.getExpeditionSystem().getExpeditionRewardDataList()
+                .getOrDefault(expInfo.getExpId(), List.of());
+        var configured = overrides.stream()
+                .filter(row -> row.getHourTime() == expInfo.getHourTime()).toList();
+        if (!configured.isEmpty()) {
+            return configured.stream().flatMap(row -> row.getRewards().stream()).toList();
         }
-        List<ExpeditionRewardDataList> lists =
-                player
-                        .getServer()
-                        .getExpeditionSystem()
-                        .getExpeditionRewardDataList()
-                        .get(expInfo.getExpId());
-        if (lists == null) {
-            return items;
-        }
-        lists.stream()
-                .filter(r -> r.getHourTime() == expInfo.getHourTime())
-                .map(ExpeditionRewardDataList::getRewards)
-                .forEach(items::addAll);
-        return items;
+        var spot = GameData.getExpeditionDataMap().get(expInfo.getExpId());
+        int root = spot == null ? 0 : spot.rewardDropId(expInfo.getHourTime());
+        return root <= 0 ? List.of() : server.getDropSystem().rollNativeExpeditionReward(root);
     }
 
     /** All expedition spot IDs from ExpeditionDataExcel (cities 1–8). */

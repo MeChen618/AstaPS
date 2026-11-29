@@ -1340,10 +1340,10 @@ public class Player implements PlayerHook, FieldFetch {
         if (this.isOnline()) {
             if (this.getShowAvatarList() != null) {
                 for (int avatarId : this.getShowAvatarList()) {
-                    socialShowAvatarInfoList.add(
-                        socialShowAvatarInfoList.size(),
-                        this.toSocialShowAvatarInfo(
-                            avatarId, getAvatars().getAvatarById(avatarId), showConstellation));
+                    var avatar = getAvatars().getAvatarById(avatarId);
+                    if (avatar != null) {
+                        socialShowAvatarInfoList.add(toSocialShowAvatarInfo(avatarId, avatar, showConstellation));
+                    }
                 }
             }
         } else {
@@ -1354,10 +1354,10 @@ public class Player implements PlayerHook, FieldFetch {
             avatars.loadFromDatabase();
             if (showAvatarList != null) {
                 for (int avatarId : showAvatarList) {
-                    socialShowAvatarInfoList.add(
-                        socialShowAvatarInfoList.size(),
-                        this.toSocialShowAvatarInfo(
-                            avatarId, avatars.getAvatarById(avatarId), showConstellation));
+                    var avatar = avatars.getAvatarById(avatarId);
+                    if (avatar != null) {
+                        socialShowAvatarInfoList.add(toSocialShowAvatarInfo(avatarId, avatar, showConstellation));
+                    }
                 }
             }
         }
@@ -1416,6 +1416,7 @@ public class Player implements PlayerHook, FieldFetch {
         if (showAvatarList != null) {
             for (int avatarId : showAvatarList) {
                 Avatar avatar = avatars.getAvatarById(avatarId);
+                if (avatar == null) continue;
                 if (shouldRecalc) {
                     avatar.recalcStats();
                 }

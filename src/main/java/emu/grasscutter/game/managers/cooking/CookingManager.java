@@ -5,10 +5,12 @@ import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.common.ItemParamData;
 import emu.grasscutter.data.excels.CookBonusData;
 import emu.grasscutter.data.excels.ItemData;
+import emu.grasscutter.game.entity.EntityGadget;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.inventory.InventoryAddPolicy;
 import emu.grasscutter.game.player.*;
 import emu.grasscutter.game.props.ActionReason;
+import emu.grasscutter.game.props.WatcherTriggerType;
 import emu.grasscutter.game.quest.enums.QuestContent;
 import emu.grasscutter.net.proto.CookRecipeDataOuterClass;
 import emu.grasscutter.net.proto.PlayerCookArgsReqOuterClass.PlayerCookArgsReq;
@@ -23,9 +25,16 @@ import java.util.*;
 public class CookingManager extends BasePlayerManager {
     private static final int MANUAL_PERFECT_COOK_QUALITY = 3;
     private static Set<Integer> defaultUnlockedRecipies = new HashSet<>();
+    private volatile CookingStation station;
+
+    private record CookingStation(int entityId, int enterSceneToken) {}
 
     public CookingManager(Player player) {
         super(player);
+    }
+
+    public void recordStationInteraction(int entityId) {
+        station = new CookingStation(entityId, player.getEnterSceneToken());
     }
 
     public static void initialize() {
@@ -176,6 +185,7 @@ public class CookingManager extends BasePlayerManager {
             player.sendPacket(new PacketPlayerCookRsp(Retcode.RET_FAIL));
             return;
         }
+        queueStationCookProgress(cookResults);
 
         // quality 0 is treated as perfect for proficiency; also accept explicit perfect (3)
         if (quality == 0 || quality == MANUAL_PERFECT_COOK_QUALITY) {
@@ -186,12 +196,34 @@ public class CookingManager extends BasePlayerManager {
 
         // Client expects a non-zero qte quality in the result UI
         int rspQuality = quality == 0 ? MANUAL_PERFECT_COOK_QUALITY : quality;
+        var battlePass = player.getBattlePassManager();
+        if (battlePass != null) {
+            try {
+                battlePass.triggerMission(WatcherTriggerType.TRIGGER_DO_COOK, 1, count);
+            } catch (RuntimeException e) {
+                Grasscutter.getLogger().warn("Couldn't record cooking mission for UID {}", player.getUid(), e);
+            }
+        }
         this.player.sendPacket(
                 new PacketPlayerCookRsp(cookResults, rspQuality, count, recipeId, proficiency));
     }
 
     public void handleCookArgsReq(PlayerCookArgsReq req) {
         this.player.sendPacket(new PacketPlayerCookArgsRsp());
+    }
+
+    private void queueStationCookProgress(List<GameItem> outputs) {
+        var interactedStation = station;
+        var scene = player.getScene();
+        if (interactedStation == null || scene == null
+                || interactedStation.enterSceneToken() != player.getEnterSceneToken()
+                || !(scene.getEntityById(interactedStation.entityId()) instanceof EntityGadget gadget)) {
+            return;
+        }
+        for (var item : outputs) {
+            player.getQuestManager().queueEvent(QuestContent.QUEST_CONTENT_FINISH_ANY_FOOD_COOK,
+                    gadget.getGroupId(), gadget.getConfigId(), item.getItemId());
+        }
     }
 
     private void addDefaultUnlocked() {
