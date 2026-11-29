@@ -1237,6 +1237,12 @@ public class ScriptLib {
             return 1;
         }
 
+        // This Qingyun Peak gadget is part of suite 1. Refreshing that suite from its creation
+        // event spawns the same gadget and queues another identical event.
+        if (isQingyunCreationRefresh(manager.getScene().getId(), groupId, suite, callParams.getIfExists())) {
+            return 0;
+        }
+
         SceneGroupInstance groupInstance = manager.getGroupInstanceById(groupId);
         if (groupInstance == null) {
             logger.warn("[LUA] trying to refresh unloaded group {}", groupId);
@@ -1252,6 +1258,12 @@ public class ScriptLib {
 
         manager.refreshGroup(groupInstance, suite, excludePrev);
         return 0;
+    }
+
+    static boolean isQingyunCreationRefresh(int sceneId, int groupId, int suite, ScriptArgs event) {
+        return sceneId == 3 && groupId == 133103157 && suite == 1
+                && event != null && event.type == EventType.EVENT_GADGET_CREATE
+                && event.getGroupId() == groupId && event.param1 == 157001;
     }
 
     public int RefreshHuntingClueGroup() {

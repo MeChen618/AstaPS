@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.*;
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.game.CoopRequest;
+import emu.grasscutter.game.player.Player.SceneLoadState;
 import emu.grasscutter.game.systems.TestPlayers.TestPlayer;
 import emu.grasscutter.data.excels.scene.SceneData;
 import emu.grasscutter.game.world.Scene;
@@ -115,6 +116,46 @@ public final class MultiplayerSystemTest {
         assertFalse(outsider.getWorld().isMultiplayer());
         assertEquals(1, outsider.sent.size());
         assertEquals(2, party.getPlayerCount());
+    }
+
+    @Test
+    void hostCannotAdmitARequestFromAPreviousConnection() {
+        host.getCoopRequests().put(outsider.getUid(), new CoopRequest(outsider));
+        var reconnected = new TestPlayer(server, outsider.getUid());
+        var reconnectedWorld = world(false, reconnected);
+        outsider.setWorld(null);
+
+        assertDoesNotThrow(() -> system.applyEnterMpReply(host, outsider.getUid(), true));
+        assertTrue(host.getCoopRequests().isEmpty());
+        assertEquals(2, party.getPlayerCount());
+        assertSame(reconnectedWorld, reconnected.getWorld());
+        assertTrue(reconnected.sent.isEmpty());
+        assertTrue(outsider.sent.isEmpty());
+    }
+
+    @Test
+    void loadedGuestCanLeaveWhileAnotherMemberIsLoading() {
+        host.setSceneLoadState(SceneLoadState.LOADING);
+        int sceneId = guest.getSceneId();
+        var sceneData = JsonUtils.decode(
+                "{\"id\":%d,\"type\":\"SCENE_WORLD\"}".formatted(sceneId), SceneData.class);
+        var previous = GameData.getSceneDataMap().put(sceneId, sceneData);
+        var scene = new Scene(party, sceneData);
+        party.registerScene(scene);
+        scene.getPlayers().addAll(List.of(host, guest));
+        host.setScene(scene);
+        guest.setScene(scene);
+
+        try {
+            assertTrue(system.leaveCoop(guest));
+            assertSame(party, host.getWorld());
+            assertTrue(party.getPlayers().contains(host));
+            assertFalse(party.getPlayers().contains(guest));
+            assertFalse(guest.getWorld().isMultiplayer());
+        } finally {
+            if (previous == null) GameData.getSceneDataMap().remove(sceneId);
+            else GameData.getSceneDataMap().put(sceneId, previous);
+        }
     }
 
     @Test
