@@ -4,6 +4,7 @@ import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.common.ItemParamData;
 import emu.grasscutter.data.excels.*;
 import emu.grasscutter.game.inventory.GameItem;
+import emu.grasscutter.game.inventory.InventoryAddPolicy;
 import emu.grasscutter.game.player.*;
 import emu.grasscutter.game.props.*;
 import emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData;
@@ -188,12 +189,17 @@ public final class ForgingManager extends BasePlayerManager {
         if (!event.call()) return;
 
         addItem = event.getItemForged();
-        this.player.getInventory().addItem(addItem);
-
-        // Battle pass trigger handler
-        this.player
-                .getBattlePassManager()
-                .triggerMission(WatcherTriggerType.TRIGGER_DO_FORGE, 0, finished);
+        Retcode retcode = this.addForgeOutput(addItem);
+        if (retcode != Retcode.RET_SUCC) {
+            this.player.sendPacket(
+                    new PacketForgeQueueManipulateRsp(
+                            retcode,
+                            ForgeQueueManipulateType.ForgeQueueManipulateType_RECEIVE_OUTPUT,
+                            List.of(),
+                            List.of(),
+                            List.of()));
+            return;
+        }
 
         // Replace active forge with a new one for the unfinished items, if there are any.
         if (unfinished > 0) {
@@ -206,14 +212,17 @@ public final class ForgingManager extends BasePlayerManager {
             remainingForge.setStartTime(forge.getStartTime() + finished * forge.getForgeTime());
 
             this.player.getActiveForges().set(queueId - 1, remainingForge);
-            this.sendForgeQueueDataNotify();
         }
         // Otherwise, completely remove it.
         else {
             this.player.getActiveForges().remove(queueId - 1);
-            // this.sendForgeQueueDataNotify(queueId);
-            this.sendForgeQueueDataNotify(true);
         }
+
+        this.player.save();
+        this.sendForgeQueueDataNotify(unfinished <= 0);
+        this.player
+                .getBattlePassManager()
+                .triggerMission(WatcherTriggerType.TRIGGER_DO_FORGE, 0, finished);
 
         // Send response.
         this.player.sendPacket(
@@ -231,7 +240,8 @@ public final class ForgingManager extends BasePlayerManager {
         List<ActiveForgeData> forgeSnapshot = new ArrayList<>(activeForges);
         List<GameItem> outputItems = new ArrayList<>();
         Map<Integer, ActiveForgeData> remainingForges = new HashMap<>();
-        Set<Integer> claimedQueueIndexes = new HashSet<>();
+        Map<Integer, Integer> claimedCounts = new LinkedHashMap<>();
+        Retcode refusal = Retcode.RET_SUCC;
 
         for (int i = 0; i < forgeSnapshot.size(); i++) {
             ActiveForgeData forge = forgeSnapshot.get(i);
@@ -251,12 +261,13 @@ public final class ForgingManager extends BasePlayerManager {
             }
 
             addItem = event.getItemForged();
-            this.player.getInventory().addItem(addItem);
-            this.player
-                    .getBattlePassManager()
-                    .triggerMission(WatcherTriggerType.TRIGGER_DO_FORGE, 0, finished);
+            Retcode retcode = this.addForgeOutput(addItem);
+            if (retcode != Retcode.RET_SUCC) {
+                refusal = retcode;
+                continue;
+            }
             outputItems.add(addItem);
-            claimedQueueIndexes.add(i);
+            claimedCounts.put(i, finished);
 
             int unfinished = forge.getUnfinishedCount(currentTime);
             if (unfinished > 0) {
@@ -271,7 +282,7 @@ public final class ForgingManager extends BasePlayerManager {
         }
 
         for (int i = forgeSnapshot.size() - 1; i >= 0; i--) {
-            if (!claimedQueueIndexes.contains(i)) {
+            if (!claimedCounts.containsKey(i)) {
                 continue;
             }
             ActiveForgeData remainingForge = remainingForges.get(i);
@@ -282,12 +293,32 @@ public final class ForgingManager extends BasePlayerManager {
             }
         }
 
-        if (!claimedQueueIndexes.isEmpty()) {
+        if (!claimedCounts.isEmpty()) {
+            this.player.save();
             this.sendForgeQueueDataNotify(true);
         }
+        for (int finished : claimedCounts.values()) {
+            this.player
+                    .getBattlePassManager()
+                    .triggerMission(WatcherTriggerType.TRIGGER_DO_FORGE, 0, finished);
+        }
+        Retcode retcode = outputItems.isEmpty() ? refusal : Retcode.RET_SUCC;
         this.player.sendPacket(
                 new PacketTakeAllForgeOutputRsp(
-                        Retcode.RET_SUCC.getNumber(), outputItems, List.of(), List.of()));
+                        retcode.getNumber(), outputItems, List.of(), List.of()));
+    }
+
+    private Retcode addForgeOutput(GameItem item) {
+        if (item == null) return Retcode.RET_FAIL;
+        var result = this.player.getInventory().addItems(
+                List.of(item), null, InventoryAddPolicy.BEST_EFFORT);
+        if (result.allAccepted()) return Retcode.RET_SUCC;
+        if (result.entries().isEmpty()) return Retcode.RET_FAIL;
+        return switch (result.entries().getFirst().status()) {
+            case CAPACITY_FULL -> Retcode.RET_PACK_EXCEED_MAX_WEIGHT;
+            case STACK_LIMIT -> Retcode.RET_FORGE_OUTPUT_STACK_LIMIT;
+            default -> Retcode.RET_FAIL;
+        };
     }
 
     private synchronized void cancelForge(int queueId) {
