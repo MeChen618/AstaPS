@@ -69,14 +69,61 @@ final class CookingManagerTest {
     }
 
     private PlayerCookRsp cook(int count, int assistant) throws Exception {
+        return cook(count, assistant, 3);
+    }
+
+    private PlayerCookRsp cook(int count, int assistant, int quality) throws Exception {
         player.cooking.handlePlayerCookReq(
                 PlayerCookReq.newBuilder()
                         .setRecipeId(RECIPE)
                         .setCookCount(count)
-                        .setQteQuality(3)
+                        .setQteQuality(quality)
                         .setAssistAvatar(assistant)
                         .build());
         return PlayerCookRsp.parseFrom(player.packets.getLast().getData());
+    }
+
+    @Test
+    void invalidQualityCannotBecomeAPerfectCook() throws Exception {
+        assertNotEquals(0, cook(1, 0, 4).getRetcode());
+        assertNotEquals(0, cook(1, 0, -1).getRetcode());
+        assertEquals(20, player.inventory.stock);
+        assertEquals(0, player.getUnlockedRecipies().get(RECIPE));
+        assertEquals(0, player.inventory.payments);
+    }
+
+    @Test
+    void specialtyReplacementUsesTheAuthoredRateForTheCookedQuality() throws Exception {
+        final int specialty = 991334;
+        var items = GameData.getItemDataMap();
+        var previousSpecialty = items.put(specialty, GSON.fromJson(
+                """
+                {"id":991334,"itemType":"ITEM_MATERIAL","rankLevel":1,"stackLimit":99}
+                """, ItemData.class));
+        try {
+            player.ownsAssistant = true;
+            GameData.getCookRecipeDataMap().put(RECIPE, GSON.fromJson(
+                    """
+                    {"id":991330,"maxProficiency":10,"inputVec":[{"id":100001,"count":2}],
+                     "qualityOutputVec":[{"id":991331,"count":1},{"id":991331,"count":1},{"id":991331,"count":1}]}
+                    """, CookRecipeData.class));
+            GameData.getCookBonusDataMap().put(ASSISTANT, GSON.fromJson(
+                    """
+                    {"avatarId":991332,"recipeId":991330,"paramVec":[991334,0],"complexParamVec":[0,0,100]}
+                    """, CookBonusData.class));
+
+            var normal = cook(4, ASSISTANT, 1);
+            assertEquals(1, normal.getItemListCount());
+            assertEquals(FOOD, normal.getItemList(0).getItemId());
+            assertEquals(4, normal.getItemList(0).getCount());
+            var delicious = cook(4, ASSISTANT, 3);
+            assertEquals(1, delicious.getItemListCount());
+            assertEquals(specialty, delicious.getItemList(0).getItemId());
+            assertEquals(4, delicious.getItemList(0).getCount());
+        } finally {
+            if (previousSpecialty == null) items.remove(specialty);
+            else items.put(specialty, previousSpecialty);
+        }
     }
 
     @Test

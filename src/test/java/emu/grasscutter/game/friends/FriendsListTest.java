@@ -8,6 +8,7 @@ import emu.grasscutter.game.systems.TestPlayers;
 import emu.grasscutter.game.systems.TestPlayers.TestPlayer;
 import emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType;
 import emu.grasscutter.net.proto.DealAddFriendRspOuterClass.DealAddFriendRsp;
+import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import org.junit.jupiter.api.*;
 import org.junit.jupiter.api.extension.ExtendWith;
 
@@ -51,6 +52,26 @@ final class FriendsListTest {
         assertTrue(asker.getFriendsList().getPendingFriends().isEmpty());
         assertEquals(1, mine.deletes);
         assertEquals(1, theirs.deletes);
+    }
+
+    @Test
+    void staleAndRepeatedFriendDecisionsReceiveAReply() throws Exception {
+        asker.getFriendsList().handleFriendRequest(recipient.getUid(), ACCEPT);
+        var outgoing = DealAddFriendRsp.parseFrom(asker.sent.getLast().getData());
+        assertEquals(Retcode.RET_PLAYER_NOT_ASK_FRIEND_VALUE, outgoing.getRetcode());
+        assertSame(theirs, asker.getFriendsList().getPendingFriends().get(recipient.getUid()));
+
+        recipient.getFriendsList().handleFriendRequest(asker.getUid(), ACCEPT);
+        recipient.getFriendsList().handleFriendRequest(asker.getUid(), ACCEPT);
+        var repeated = DealAddFriendRsp.parseFrom(recipient.sent.getLast().getData());
+        assertEquals(Retcode.RET_SUCC_VALUE, repeated.getRetcode());
+        assertEquals(ACCEPT, repeated.getDealAddFriendResult());
+        assertSame(mine, recipient.getFriendsList().getFriends().get(asker.getUid()));
+
+        recipient.getFriendsList().handleFriendRequest(999, DECLINE);
+        var missing = DealAddFriendRsp.parseFrom(recipient.sent.getLast().getData());
+        assertEquals(Retcode.RET_PLAYER_NOT_ASK_FRIEND_VALUE, missing.getRetcode());
+        assertEquals(999, missing.getTargetUid());
     }
 
     @Test

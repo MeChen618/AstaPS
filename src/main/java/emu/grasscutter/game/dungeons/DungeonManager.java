@@ -177,7 +177,7 @@ public final class DungeonManager {
             return null;
         }
         var pointData = GameData.getScenePointEntryById(scene.getId(), newestWayPoint).getPointData();
-        return pointData.getTranPos() != null ? pointData.getTranPos() : pointData.getPos();
+        return pointData.getTeleportDestination();
     }
 
     public Position getRespawnRotation() {

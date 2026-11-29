@@ -3,6 +3,7 @@ package emu.grasscutter.game.friends;
 import emu.grasscutter.database.DatabaseHelper;
 import emu.grasscutter.game.player.*;
 import emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType;
+import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.server.packet.send.*;
 import it.unimi.dsi.fastutil.ints.*;
 import java.util.List;
@@ -60,20 +61,32 @@ public class FriendsList extends BasePlayerManager {
     }
 
     public synchronized void handleFriendRequest(int targetUid, DealAddFriendResultType result) {
+        if (result == DealAddFriendResultType.UNRECOGNIZED) {
+            player.sendPacket(new PacketDealAddFriendRsp(targetUid, result, Retcode.RET_FAIL));
+            return;
+        }
         // Check if player has sent friend request
         Friendship myFriendship = this.getPendingFriendById(targetUid);
         if (myFriendship == null) {
+            if (isFriendsWith(targetUid)) {
+                player.sendPacket(new PacketDealAddFriendRsp(
+                        targetUid, DealAddFriendResultType.DealAddFriendResultType_DEAL_ADD_FRIEND_ACCEPT));
+            } else {
+                player.sendPacket(new PacketDealAddFriendRsp(targetUid, result, Retcode.RET_PLAYER_NOT_ASK_FRIEND));
+            }
             return;
         }
 
         // Make sure asker cant do anything
         if (myFriendship.getAskerId() == this.getPlayer().getUid()) {
+            player.sendPacket(new PacketDealAddFriendRsp(targetUid, result, Retcode.RET_PLAYER_NOT_ASK_FRIEND));
             return;
         }
 
         Player target = getPlayer().getSession().getServer().getPlayerByUid(targetUid, true);
         if (target == null) {
-            return; // Should never happen
+            player.sendPacket(new PacketDealAddFriendRsp(targetUid, result, Retcode.RET_PLAYER_NOT_ASK_FRIEND));
+            return;
         }
 
         // Get target's friendship
@@ -88,6 +101,7 @@ public class FriendsList extends BasePlayerManager {
             // They dont have us on their friends list anymore, rip
             this.getPendingFriends().remove(myFriendship.getFriendId());
             myFriendship.delete();
+            player.sendPacket(new PacketDealAddFriendRsp(targetUid, result, Retcode.RET_PLAYER_NOT_ASK_FRIEND));
             return;
         }
 

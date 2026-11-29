@@ -1130,12 +1130,15 @@ public class Avatar {
     }
 
     public boolean upgradeSkill(int skillId) {
+        if (this.skillDepot == null
+                || this.skillDepot.getSkillsAndEnergySkill().noneMatch(id -> id == skillId)
+                || !this.skillLevelMap.containsKey(skillId)) return false;
         AvatarSkillData skillData = GameData.getAvatarSkillDataMap().get(skillId);
         if (skillData == null) return false;
 
         // Get data for next skill level
-        int newLevel = this.skillLevelMap.getOrDefault(skillId, 0) + 1;
-        if (newLevel > 10) return false;
+        int newLevel = this.skillLevelMap.get(skillId) + 1;
+        if (newLevel > 10 || !canSetSkillLevel(skillId, newLevel)) return false;
 
         // Proud skill data
         int proudSkillId = (skillData.getProudSkillGroupId() * 100) + newLevel;
@@ -1149,14 +1152,17 @@ public class Avatar {
         if (!this.getPlayer().getInventory().payItems(proudSkill.getTotalCostItems())) return false;
 
         // Upgrade skill
-        this.setSkillLevel(skillId, newLevel);
-        return true;
+        return this.setSkillLevel(skillId, newLevel);
+    }
+
+    private static boolean canSetSkillLevel(int skillId, int level) {
+        if (level < 0 || level > 15) return false;
+        var validLevels = GameData.getAvatarSkillLevels(skillId);
+        return validLevels == null || validLevels.contains(level);
     }
 
     public boolean setSkillLevel(int skillId, int level) {
-        if (level < 0 || level > 15) return false;
-        var validLevels = GameData.getAvatarSkillLevels(skillId);
-        if (validLevels != null && !validLevels.contains(level)) return false;
+        if (!canSetSkillLevel(skillId, level)) return false;
         int oldLevel =
                 this.skillLevelMap.getOrDefault(
                         skillId, 0); // just taking the return value of put would have null concerns
@@ -1178,7 +1184,8 @@ public class Avatar {
 
     public boolean unlockConstellation(boolean skipPayment) {
         int currentTalentLevel = this.getCoreProudSkillLevel();
-        if (currentTalentLevel < 0) return false;
+        if (this.skillDepot == null || currentTalentLevel < 0
+                || currentTalentLevel >= this.skillDepot.getTalents().size()) return false;
         int talentId = this.skillDepot.getTalents().get(currentTalentLevel);
         return this.unlockConstellation(talentId, skipPayment);
     }
@@ -1192,6 +1199,12 @@ public class Avatar {
     }
 
     private boolean unlockConstellation(int talentId, boolean skipPayment, boolean finalizeChange) {
+        int currentTalentLevel = this.getCoreProudSkillLevel();
+        if (this.skillDepot == null || currentTalentLevel < 0
+                || currentTalentLevel >= this.skillDepot.getTalents().size()
+                || this.skillDepot.getTalents().get(currentTalentLevel) != talentId
+                || this.talentIdList.contains(talentId)) return false;
+
         // Get talent
         AvatarTalentData talentData = GameData.getAvatarTalentDataMap().get(talentId);
         if (talentData == null) return false;

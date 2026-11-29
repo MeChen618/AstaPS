@@ -95,6 +95,7 @@ public class DailyTaskManager {
      * It represents the reward obtained after all four commissions are done.
      */
     private boolean scoreRewardTaken;
+    private int claimedScoreRewardId;
 	
 	/*
 	 * Calendar day for which dailyTasks was generated.
@@ -321,6 +322,7 @@ public class DailyTaskManager {
 		}
 
 		this.scoreRewardTaken = false;
+        this.claimedScoreRewardId = 0;
 
 		if (this.dailyTasks.size() < DAILY_TASK_COUNT) {
 			Grasscutter.getLogger()
@@ -762,6 +764,7 @@ public class DailyTaskManager {
     }
 
     public int getScoreRewardId() {
+        if (scoreRewardTaken && claimedScoreRewardId > 0) return claimedScoreRewardId;
         DailyTaskLevelData levelData = this.getCurrentLevelData();
 
         if (levelData == null) {
@@ -886,8 +889,7 @@ public class DailyTaskManager {
 			return;
 		}
 
-		int taskId =
-				task.getTaskId();
+        int scheduledGeneration = this.generationSerial;
 
 		/*
 		 * Give the Lua ANY_MONSTER_DIE trigger plenty of opportunity
@@ -899,9 +901,7 @@ public class DailyTaskManager {
 				.getScheduler()
 				.scheduleDelayedTask(
 						() ->
-								this.recoverStalledTwoSuiteTask(
-										scene,
-										taskId),
+								this.recoverStalledTwoSuiteTask(scene, task, scheduledGeneration),
 						// The scheduler counts server ticks, not seconds.
 						(int) Math.max(
 								1,
@@ -932,25 +932,26 @@ public class DailyTaskManager {
 														monster.getGroupId()));
 	}
 
+    boolean isCurrentWaveRecoveryTask(DailyTask task, int scheduledGeneration) {
+        return generationSerial == scheduledGeneration && task != null && !task.isFinished()
+                && getDailyTask(task.getTaskId()) == task;
+    }
+
 	private synchronized void recoverStalledTwoSuiteTask(
 			Scene scene,
-			int taskId) {
+			DailyTask task,
+            int scheduledGeneration) {
 		if (this.player == null
 				|| scene == null
 				|| this.player.getScene() != scene) {
 			return;
 		}
 
+        if (!isCurrentWaveRecoveryTask(task, scheduledGeneration)) return;
+        int taskId = task.getTaskId();
+
         // A delayed wave repair must not recreate a proximity-suspended encounter.
         if (!DailyTaskGroupLifecycle.isActive(this, scene, taskId)) return;
-
-		DailyTask task =
-				this.getDailyTask(taskId);
-
-		if (task == null
-				|| task.isFinished()) {
-			return;
-		}
 
 		DailyTaskData data =
 				GameData.getDailyTaskDataMap()
@@ -1142,6 +1143,7 @@ public class DailyTaskManager {
 			return false;
 		}
 
+        this.claimedScoreRewardId = rewardId;
 		this.scoreRewardTaken = true;
 
 		Grasscutter.getLogger()
@@ -1234,6 +1236,7 @@ public class DailyTaskManager {
 
         return true;
     }
+
 
     private void broadcastProgress(DailyTask task) {
         if (this.player == null || !this.player.isOnline()) {

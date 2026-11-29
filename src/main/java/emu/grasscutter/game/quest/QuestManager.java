@@ -9,6 +9,7 @@ import emu.grasscutter.data.binout.*;
 import emu.grasscutter.data.excels.quest.QuestData;
 import emu.grasscutter.database.DatabaseHelper;
 import emu.grasscutter.game.player.*;
+import emu.grasscutter.game.props.PlayerProperty;
 import emu.grasscutter.game.quest.enums.*;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord;
@@ -32,6 +33,7 @@ public final class QuestManager extends BasePlayerManager {
     private long lastHourCheck = 0;
     private long lastDayCheck = 0;
     private transient long nextRangeCheckTime;
+    private int lastReadySceneId;
 
     // One thread, not four: quest events mutate shared quest state and racing them corrupted it.
     public static final ExecutorService eventExecutor =
@@ -391,6 +393,19 @@ public final class QuestManager extends BasePlayerManager {
         for (var quest : this.getMainQuests().values()) quest.tryGrantCompletionReward();
     }
 
+    /** Scene.getPrevScene() is a dungeon return destination, not this player's origin. */
+    public void onSceneReady(int sceneId) {
+        if (sceneId <= 0) return;
+        int previous = lastReadySceneId;
+        lastReadySceneId = sceneId;
+        if (previous == 0) {
+            int windriseTalk = WindriseTalkRecovery.completedTalk(getMainQuestById(311));
+            if (windriseTalk > 0) this.queueEvent(QuestContent.QUEST_CONTENT_COMPLETE_TALK, windriseTalk);
+        } else if (previous != sceneId) {
+            this.queueEvent(QuestContent.QUEST_CONTENT_LEAVE_SCENE, previous);
+        }
+    }
+
     private void checkTimeVars() {
         val currentDays = player.getWorld().getTotalGameTimeDays();
         val currentHours = player.getWorld().getTotalGameTimeHours();
@@ -442,7 +457,18 @@ public final class QuestManager extends BasePlayerManager {
                                         QuestCond.QUEST_COND_STATE_EQUAL, null, Integer.parseInt(x.substring(22)));
                         });
         this.triggerEvent(QuestCond.QUEST_COND_NONE, null, 0);
-        this.triggerEvent(QuestCond.QUEST_COND_PLAYER_LEVEL_EQUAL_GREATER, null, 1);
+        this.triggerEvent(QuestCond.QUEST_COND_PLAYER_LEVEL_EQUAL_GREATER, null, player.getLevel());
+    }
+
+    static List<QuestData> questsAtOrBelowAdventureRank(int rank) {
+        var candidates = new LinkedHashSet<QuestData>();
+        var level = PlayerProperty.PROP_PLAYER_LEVEL;
+        for (int threshold = level.getMin(); threshold <= Math.min(rank, level.getMax()); threshold++) {
+            var quests = GameData.getQuestDataByConditions(
+                    QuestCond.QUEST_COND_PLAYER_LEVEL_EQUAL_GREATER, threshold, null);
+            if (quests != null) candidates.addAll(quests);
+        }
+        return List.copyOf(candidates);
     }
 
     /**
@@ -658,8 +684,10 @@ public final class QuestManager extends BasePlayerManager {
         Grasscutter.getLogger().trace("Trigger Event {}, {}, {}", condType, paramStr, params);
         MondstadtStoryQuestSupport.onConditionEvent(this, condType, params);
         LiyueActFourEntrySupport.onConditionEvent(this, condType, params);
-        var potentialQuests = GameData.getQuestDataByConditions(condType, params[0], paramStr);
-        if (potentialQuests == null) {
+        var potentialQuests = condType == QuestCond.QUEST_COND_PLAYER_LEVEL_EQUAL_GREATER
+                ? questsAtOrBelowAdventureRank(player.getLevel())
+                : GameData.getQuestDataByConditions(condType, params[0], paramStr);
+        if (potentialQuests == null || potentialQuests.isEmpty()) {
             return;
         }
 
@@ -777,6 +805,10 @@ public final class QuestManager extends BasePlayerManager {
                         () -> {
                             for (var condition : quest.getQuestData().getFinishCond()) {
                                 switch (condition.getType()) {
+                                    case QUEST_CONTENT_ADD_QUEST_PROGRESS -> {
+                                        int progressId = replayableProgressId(getPlayer(), condition);
+                                        if (progressId > 0) queueEvent(condition.getType(), progressId);
+                                    }
                                     case QUEST_CONTENT_OBTAIN_ITEM, QUEST_CONTENT_ITEM_LESS_THAN -> {
                                         int[] params = condition.getParam();
                                         if (params != null && params.length > 0) {
@@ -805,6 +837,14 @@ public final class QuestManager extends BasePlayerManager {
                                 }
                             }
                         });
+    }
+
+    static int replayableProgressId(Player owner, QuestData.QuestContentCondition condition) {
+        int[] params = condition.getParam();
+        if (params == null || params.length == 0 || params[0] <= 0) return 0;
+        int id = params[0];
+        int count = owner.getPlayerProgress().getCurrentProgress(String.valueOf(id));
+        return count >= Math.max(1, condition.getCount()) ? id : 0;
     }
 
     /**

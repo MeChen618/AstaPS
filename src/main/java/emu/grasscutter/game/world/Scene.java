@@ -793,8 +793,10 @@ public class Scene {
         }
 
         target.onDeath(attackerId);
-        this.triggerDungeonEvent(
-                DungeonPassConditionType.DUNGEON_COND_KILL_MONSTER_COUNT, ++killedMonsterCount);
+        if (target instanceof EntityMonster) {
+            this.triggerDungeonEvent(
+                    DungeonPassConditionType.DUNGEON_COND_KILL_MONSTER_COUNT, ++killedMonsterCount);
+        }
     }
 
     /**

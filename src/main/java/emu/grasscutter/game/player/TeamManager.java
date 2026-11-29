@@ -597,11 +597,14 @@ public final class TeamManager extends BasePlayerDataManager {
         }
     }
 
-    public void setupMpTeam(List<Long> list) {
+    public synchronized void setupMpTeam(List<Long> list) {
 
-        if (list.size() == 0
-            || list.size() > this.getMaxTeamSize()
-            || !this.getPlayer().isInMultiplayer()) {
+        if (!this.getPlayer().isInMultiplayer()) {
+            this.getPlayer().sendPacket(new PacketChangeMpTeamAvatarRsp(Retcode.RET_MP_NOT_IN_MP_MODE));
+            return;
+        }
+        if (list.isEmpty() || list.size() > this.getMaxTeamSize()) {
+            this.getPlayer().sendPacket(new PacketChangeMpTeamAvatarRsp(Retcode.RET_TEAM_COST_EXCEED_LIMIT));
             return;
         }
 
@@ -611,14 +614,18 @@ public final class TeamManager extends BasePlayerDataManager {
         for (Long aLong : list) {
             Avatar avatar = this.getPlayer().getAvatars().getAvatarByGuid(aLong);
             if (avatar == null || newTeam.contains(avatar)) {
-
+                this.getPlayer().sendPacket(new PacketChangeMpTeamAvatarRsp(Retcode.RET_AVATAR_ID_ERROR));
                 return;
             }
             newTeam.add(avatar);
         }
 
+        var previousRoster = List.copyOf(teamInfo.getAvatars());
         teamInfo.getAvatars().clear();
-        this.addAvatarsToTeam(teamInfo, newTeam);
+        if (!this.addAvatarsToTeam(teamInfo, newTeam)) {
+            teamInfo.getAvatars().addAll(previousRoster);
+            this.getPlayer().sendPacket(new PacketChangeMpTeamAvatarRsp(Retcode.RET_TEAM_COST_EXCEED_LIMIT));
+        }
     }
 
     public void setupTrialAvatars(boolean save) {
@@ -919,14 +926,15 @@ public final class TeamManager extends BasePlayerDataManager {
                 });
     }
 
-    public void onAvatarDie(long dieGuid) {
+    public void onAvatarDie(long dieGuid, int skillId) {
         EntityAvatar deadAvatar = this.getCurrentAvatarEntity();
-        if (deadAvatar == null || deadAvatar.getId() != dieGuid) return;
+        if (deadAvatar == null || dieGuid == 0
+                || (deadAvatar.getAvatar().getGuid() != dieGuid && deadAvatar.getId() != dieGuid)) return;
 
         // Already rescued by Barbara C6 in killEntity - do not switch characters.
         float curHp = deadAvatar.getFightProperty(FightProperty.FIGHT_PROP_CUR_HP);
         if (deadAvatar.isAlive() && curHp > 0f) {
-            this.getPlayer().sendPacket(new PacketAvatarDieAnimationEndRsp(deadAvatar.getId(), 0));
+            this.getPlayer().sendPacket(new PacketAvatarDieAnimationEndRsp(dieGuid, skillId));
             return;
         }
 
@@ -937,7 +945,7 @@ public final class TeamManager extends BasePlayerDataManager {
                 if (scene != null && scene.getEntityById(deadAvatar.getId()) == null) {
                     scene.addEntity(deadAvatar);
                 }
-                this.getPlayer().sendPacket(new PacketAvatarDieAnimationEndRsp(deadAvatar.getId(), 0));
+                this.getPlayer().sendPacket(new PacketAvatarDieAnimationEndRsp(dieGuid, skillId));
                 return;
             }
         } catch (Throwable t) {
@@ -986,7 +994,7 @@ public final class TeamManager extends BasePlayerDataManager {
             }
         }
 
-        this.getPlayer().sendPacket(new PacketAvatarDieAnimationEndRsp(deadAvatar.getId(), 0));
+        this.getPlayer().sendPacket(new PacketAvatarDieAnimationEndRsp(dieGuid, skillId));
     }
 
     /**

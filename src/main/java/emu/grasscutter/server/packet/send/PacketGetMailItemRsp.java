@@ -9,7 +9,6 @@ import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.EquipParamOuterClass;
 import emu.grasscutter.net.proto.GetMailItemRspOuterClass.GetMailItemRsp;
 import java.util.*;
-import java.util.stream.Collectors;
 
 public class PacketGetMailItemRsp extends BasePacket {
 
@@ -55,7 +54,10 @@ public class PacketGetMailItemRsp extends BasePacket {
             }
         }
 
-        proto.addAllMailIdList(claimedMessages.stream().map(player::getMailId).map(player.getMailHandler() ::toClientMailId).collect(Collectors.toList()));
+        proto.addAllMailIdList(claimedMessages.stream()
+                .map(player.getMailHandler()::getClientMailId)
+                .filter(id -> id > 0)
+                .toList());
         proto.addAllItemList(claimedItems);
 
         this.setData(proto.build());

@@ -111,6 +111,13 @@ public class ResinManager extends BasePlayerManager {
             return;
         }
 
+        // A saved timer can outlive a cap change or a direct adjustment to the balance.
+        if (currentResin >= GAME_OPTIONS.resinOptions.cap) {
+            this.player.setNextResinRefresh(0);
+            this.player.sendPacket(new PacketResinChangeNotify(this.player));
+            return;
+        }
+
         // Determine if we actually need to recharge yet.
         if (currentTime < this.player.getNextResinRefresh()) {
             return;
@@ -160,6 +167,8 @@ public class ResinManager extends BasePlayerManager {
 
         if (currentResin < GAME_OPTIONS.resinOptions.cap && this.player.getNextResinRefresh() == 0) {
             this.player.setNextResinRefresh(currentTime + GAME_OPTIONS.resinOptions.rechargeTime);
+        } else if (currentResin >= GAME_OPTIONS.resinOptions.cap) {
+            this.player.setNextResinRefresh(0);
         }
 
         // Keep map/HUD resin visible (stacks with abyss floor banner).
@@ -177,7 +186,11 @@ public class ResinManager extends BasePlayerManager {
                 new PacketPlayerPropNotify(this.player, PlayerProperty.PROP_PLAYER_RESIN));
     }
 
-    public int buy() {
+    public synchronized int buy() {
+        if (!GAME_OPTIONS.resinOptions.resinUsage) {
+            return RetcodeOuterClass.Retcode.RET_RESIN_OPENSTATE_OFF_VALUE;
+        }
+
         if (this.player.getResinBuyCount() >= MAX_RESIN_BUYING_COUNT) {
             return RetcodeOuterClass.Retcode.RET_RESIN_BOUGHT_COUNT_EXCEEDED_VALUE;
         }

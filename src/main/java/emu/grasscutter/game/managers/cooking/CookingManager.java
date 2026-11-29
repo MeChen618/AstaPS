@@ -3,6 +3,7 @@ package emu.grasscutter.game.managers.cooking;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.common.ItemParamData;
+import emu.grasscutter.data.excels.CookBonusData;
 import emu.grasscutter.data.excels.ItemData;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.inventory.InventoryAddPolicy;
@@ -55,7 +56,11 @@ public class CookingManager extends BasePlayerManager {
         return true;
     }
 
-    private double getSpecialtyChance(ItemData cookedItem) {
+    private double getSpecialtyChance(CookBonusData bonus, int qualityIndex, ItemData cookedItem) {
+        var rates = bonus.getComplexParamVec();
+        if (rates != null && qualityIndex < rates.length) {
+            return Math.clamp(rates[qualityIndex], 0, 100) / 100.0;
+        }
         return switch (cookedItem.getRankLevel()) {
             case 1 -> 0.25;
             case 2 -> 0.2;
@@ -73,7 +78,8 @@ public class CookingManager extends BasePlayerManager {
         }
         int quality = req.getQteQuality();
         if (quality < 0 || quality > 3) {
-            quality = 0;
+            this.player.sendPacket(new PacketPlayerCookRsp(Retcode.RET_FAIL));
+            return;
         }
         int avatar = req.getAssistAvatar();
         Grasscutter.getLogger()
@@ -121,7 +127,6 @@ public class CookingManager extends BasePlayerManager {
         }
 
         int specialtyCount = 0;
-        double specialtyChance = this.getSpecialtyChance(resultItemData);
         var bonusData = GameData.getCookBonusDataMap().get(avatar);
         ItemData specialtyItemData = null;
         if (bonusData != null
@@ -135,8 +140,9 @@ public class CookingManager extends BasePlayerManager {
                 this.player.sendPacket(new PacketPlayerCookRsp(Retcode.RET_FAIL));
                 return;
             }
+            double specialtyChance = this.getSpecialtyChance(bonusData, qualityIndex, resultItemData);
             for (int i = 0; i < count; i++) {
-                if (ThreadLocalRandom.current().nextDouble() <= specialtyChance) {
+                if (ThreadLocalRandom.current().nextDouble() < specialtyChance) {
                     specialtyCount++;
                 }
             }

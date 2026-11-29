@@ -114,6 +114,7 @@ public class Player implements PlayerHook, FieldFetch {
     @Getter @Setter private int currentRealmId;
     @Getter @Setter private transient boolean isInEditMode;
     @Getter @Setter private int widgetId;
+    private Map<Integer, Integer> lunchBoxSlots = new HashMap<>();
     @Getter @Setter private int sceneId;
     @Getter @Setter private int regionId;
     @Getter private int mainCharacterId;
@@ -254,7 +255,7 @@ public class Player implements PlayerHook, FieldFetch {
 
     @Getter private transient GameHome home;
 
-    @Setter private boolean moonCard;
+    @Setter private volatile boolean moonCard;
     @Getter @Setter private Date moonCardStartTime;
     @Getter @Setter private int moonCardDuration;
     @Getter @Setter private Set<Date> moonCardGetTimes;
@@ -1022,6 +1023,14 @@ public class Player implements PlayerHook, FieldFetch {
         return this.getWorld() != null && this.getWorld().isMultiplayer();
     }
 
+    public synchronized Map<Integer, Integer> getLunchBoxSlots() {
+        return lunchBoxSlots == null ? Map.of() : Map.copyOf(lunchBoxSlots);
+    }
+
+    public synchronized void setLunchBoxSlots(Map<Integer, Integer> slots) {
+        this.lunchBoxSlots = new HashMap<>(slots);
+    }
+
     public boolean inMoonCard() {
         return moonCard;
     }
@@ -1031,51 +1040,62 @@ public class Player implements PlayerHook, FieldFetch {
     }
 
     public int getMoonCardRemainDays() {
-        Calendar remainCalendar = Calendar.getInstance();
-        remainCalendar.setTime(moonCardStartTime);
-        remainCalendar.add(Calendar.DATE, moonCardDuration);
-        Date theLastDay = remainCalendar.getTime();
-        Date now = DateHelper.onlyYearMonthDay(new Date());
-        return (int) ((theLastDay.getTime() - now.getTime()) / (24 * 60 * 60 * 1000));
+        return moonCardDaysRemaining(new Date());
+    }
+
+    private int moonCardDaysRemaining(Date now) {
+        if (!moonCard || moonCardStartTime == null || moonCardDuration <= 0) return 0;
+        var zone = ZoneId.systemDefault();
+        var start = moonCardStartTime.toInstant().atZone(zone).toLocalDate();
+        var today = now.toInstant().atZone(zone).toLocalDate();
+        return (int) Math.max(0, java.time.temporal.ChronoUnit.DAYS.between(today, start.plusDays(moonCardDuration)));
     }
 
     public boolean rechargeMoonCard() {
-        if (this.moonCardDuration > 150) return false;
-        inventory.addItem(new GameItem(203, 300));
-        if (!moonCard) {
-            moonCard = true;
+        var bag = this.getInventory();
+        synchronized (bag) {
             Date now = new Date();
-            moonCardStartTime = DateHelper.onlyYearMonthDay(now);
-            moonCardDuration = 30;
-        } else {
-            moonCardDuration += 30;
+            int remaining = moonCardDaysRemaining(now);
+            if (remaining > 150 || !bag.addItem(203, 300, ActionReason.BlessingRedeemReward)) {
+                return false;
+            }
+            if (remaining == 0) {
+                moonCard = true;
+                moonCardStartTime = DateHelper.onlyYearMonthDay(now);
+                moonCardDuration = 30;
+            } else {
+                addMoonCardDays(30);
+            }
+            this.save();
+            this.getTodayMoonCard(now);
+            return true;
         }
-        moonCardGetTimes.add(moonCardStartTime);
-        return true;
     }
 
     public void getTodayMoonCard() {
-        if (!moonCard) {
-            return;
+        getTodayMoonCard(new Date());
+    }
+
+    void getTodayMoonCard(Date now) {
+        var bag = this.getInventory();
+        synchronized (bag) {
+            if (!moonCard) return;
+            int remaining = moonCardDaysRemaining(now);
+            if (remaining == 0) {
+                moonCard = false;
+                this.save();
+                return;
+            }
+            Date today = DateHelper.onlyYearMonthDay(now);
+            if (moonCardGetTimes == null) moonCardGetTimes = new HashSet<>();
+            if (moonCardGetTimes.contains(today)
+                    || !bag.addItem(201, 90, ActionReason.BlessingRedeemReward)) {
+                return;
+            }
+            moonCardGetTimes.add(today);
+            this.save();
+            this.sendPacket(new PacketCardProductRewardNotify(remaining));
         }
-        Date now = DateHelper.onlyYearMonthDay(new Date());
-        if (moonCardGetTimes.contains(now)) {
-            return;
-        }
-        Date stopTime = new Date();
-        Calendar stopCalendar = Calendar.getInstance();
-        stopCalendar.setTime(stopTime);
-        stopCalendar.add(Calendar.DATE, moonCardDuration);
-        stopTime = stopCalendar.getTime();
-        if (now.after(stopTime)) {
-            moonCard = false;
-            return;
-        }
-        moonCardGetTimes.add(now);
-        addMoonCardDays(1);
-        GameItem item = new GameItem(201, 90);
-        getInventory().addItem(item, ActionReason.BlessingRedeemReward);
-        session.send(new PacketCardProductRewardNotify(getMoonCardRemainDays()));
     }
 
     public void addExpeditionInfo(long avatarGuid, int expId, int hourTime, int startTime) {
