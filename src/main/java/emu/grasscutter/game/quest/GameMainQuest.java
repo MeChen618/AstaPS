@@ -63,8 +63,7 @@ public class GameMainQuest {
         this.talks = new HashMap<>();
         // official server always has a list of 5 questVars, with default value 0
         this.questVars = new int[] {0, 0, 0, 0, 0};
-        this.timeVar =
-                new long[] {-1, -1, -1, -1, -1, -1, -1, -1, -1, -1}; // theoretically max is 10 here
+        this.timeVar = emptyTimeVars();
         this.state = ParentQuestState.PARENT_QUEST_STATE_NONE;
         this.completionRewardGranted = false;
         this.questGroupSuites = new ArrayList<>();
@@ -99,6 +98,7 @@ public class GameMainQuest {
     public void setOwner(Player player) {
         if (player.getUid() != this.getOwnerUid()) return;
         this.owner = player;
+        this.questManager = player.getQuestManager();
     }
 
     public int getQuestVar(int i) {
@@ -194,6 +194,7 @@ public class GameMainQuest {
             this.save();
         }
 
+        this.clearTrialAvatars();
         this.getOwner()
                 .getQuestManager()
                 .queueEvent(
@@ -573,25 +574,19 @@ public class GameMainQuest {
                             .filter(
                                     p ->
                                             p.getQuestData().getFailCond().stream()
-                                                    .anyMatch(q -> q.getType() == condType))
+                                                    .anyMatch(q -> matchesContentEvent(q.getType(), condType)))
                             .toList();
 
             for (GameQuest subQuestWithCond : subQuestsWithCond) {
                 val failCond = subQuestWithCond.getQuestData().getFailCond();
 
-                for (int i = 0; i < failCond.size(); i++) {
-                    val condition = failCond.get(i);
-                    if (condition.getType() == condType) {
-                        boolean result =
-                                this.getOwner()
-                                        .getServer()
-                                        .getQuestSystem()
-                                        .triggerContent(subQuestWithCond, condition, paramStr, params);
-                        if (QuestProgress.recordMatch(
-                                subQuestWithCond.getFailProgressList(), i, result)) {
-                            getOwner().getSession().send(new PacketQuestProgressUpdateNotify(subQuestWithCond));
-                        }
-                    }
+                if (updateContentProgress(
+                        getOwner().getServer().getQuestSystem(),
+                        subQuestWithCond,
+                        failCond,
+                        subQuestWithCond.getFailProgressList(),
+                        condType, paramStr, params)) {
+                    getOwner().getSession().send(new PacketQuestProgressUpdateNotify(subQuestWithCond));
                 }
 
                 boolean shouldFail =
@@ -613,7 +608,41 @@ public class GameMainQuest {
                 || quest.getQuestData() == null) return false;
         var conditions = quest.getQuestData().getFinishCond();
         return conditions != null && conditions.stream()
-                .anyMatch(condition -> condition != null && condition.getType() == event);
+                .anyMatch(condition -> condition != null && matchesContentEvent(condition.getType(), event));
+    }
+
+    private static boolean matchesContentEvent(QuestContent condition, QuestContent event) {
+        return condition == event
+                || (condition == QuestContent.QUEST_CONTENT_LEAVE_SCENE_RANGE_AND_ROOM
+                        && event == QuestContent.QUEST_CONTENT_LEAVE_SCENE_RANGE);
+    }
+
+    static boolean updateContentProgress(
+            QuestSystem system,
+            GameQuest quest,
+            List<QuestData.QuestContentCondition> conditions,
+            int[] progress,
+            QuestContent event,
+            String paramStr,
+            int... params) {
+        boolean changed = false;
+        for (int i = 0; i < conditions.size(); i++) {
+            var condition = conditions.get(i);
+            if (condition == null) continue;
+            var type = condition.getType();
+            boolean liveState = type == QuestContent.QUEST_CONTENT_QUEST_STATE_EQUAL
+                    || type == QuestContent.QUEST_CONTENT_QUEST_STATE_NOT_EQUAL;
+            if (!liveState && !matchesContentEvent(type, event)) continue;
+            boolean satisfied = system.triggerContent(quest, condition, paramStr, params);
+            if (liveState) {
+                int previous = progress[i];
+                QuestProgress.recordCurrent(progress, i, satisfied);
+                changed |= progress[i] != previous;
+            } else {
+                changed |= QuestProgress.recordMatch(progress, i, satisfied);
+            }
+        }
+        return changed;
     }
 
     public void tryFinishSubQuests(QuestContent condType, String paramStr, int... params) {
@@ -626,19 +655,13 @@ public class GameMainQuest {
             for (GameQuest subQuestWithCond : subQuestsWithCond) {
                 val finishCond = subQuestWithCond.getQuestData().getFinishCond();
 
-                for (int i = 0; i < finishCond.size(); i++) {
-                    val condition = finishCond.get(i);
-                    if (condition.getType() == condType) {
-                        boolean result =
-                                this.getOwner()
-                                        .getServer()
-                                        .getQuestSystem()
-                                        .triggerContent(subQuestWithCond, condition, paramStr, params);
-                        if (QuestProgress.recordMatch(
-                                subQuestWithCond.getFinishProgressList(), i, result)) {
-                            getOwner().getSession().send(new PacketQuestProgressUpdateNotify(subQuestWithCond));
-                        }
-                    }
+                if (updateContentProgress(
+                        getOwner().getServer().getQuestSystem(),
+                        subQuestWithCond,
+                        finishCond,
+                        subQuestWithCond.getFinishProgressList(),
+                        condType, paramStr, params)) {
+                    getOwner().getSession().send(new PacketQuestProgressUpdateNotify(subQuestWithCond));
                 }
 
                 boolean shouldFinish =
@@ -673,7 +696,13 @@ public class GameMainQuest {
     }
 
     public void delete() {
+        this.clearTrialAvatars();
         DatabaseHelper.deleteQuest(this);
+    }
+
+    private void clearTrialAvatars() {
+        var team = this.getOwner().getTeamManager();
+        if (team != null) team.removeQuestTrialAvatars(this.parentQuestId);
     }
 
     public ParentQuest toProto(boolean withChildQuests) {
@@ -707,37 +736,60 @@ public class GameMainQuest {
 
     // TimeVar handling TODO check if in-game or irl time
     public boolean initTimeVar(int index) {
-        if (index >= this.timeVar.length) {
-            Grasscutter.getLogger()
-                    .error(
-                            "Trying to init out of bounds time var {} for quest {}", index, this.parentQuestId);
-            return false;
+        var world = owner.getWorld();
+        if (world == null) return false;
+        var timers = owner.getActiveQuestTimers();
+        synchronized (timers) {
+            if (timeVar == null) timeVar = emptyTimeVars();
+            if (index < 0 || index >= timeVar.length) return false;
+            timeVar[index] = world.getTotalGameTimeMinutes();
+            timers.add(this.parentQuestId);
         }
-        this.timeVar[index] = owner.getWorld().getTotalGameTimeMinutes();
-        owner.getActiveQuestTimers().add(this.parentQuestId);
+        // Quest actions run after the subquest save and must persist their own changes.
+        this.save();
         return true;
     }
 
+    private static long[] emptyTimeVars() {
+        long[] vars = new long[10];
+        Arrays.fill(vars, -1);
+        return vars;
+    }
+
     public boolean clearTimeVar(int index) {
-        if (index >= this.timeVar.length) {
+        if (index < 0 || timeVar == null || index >= timeVar.length) {
             Grasscutter.getLogger()
                     .error(
                             "Trying to clear out of bounds time var {} for quest {}", index, this.parentQuestId);
             return false;
         }
-        this.timeVar[index] = -1;
-        if (!checkActiveTimers()) {
-            owner.getActiveQuestTimers().remove(this.parentQuestId);
+        var timers = owner.getActiveQuestTimers();
+        synchronized (timers) {
+            this.timeVar[index] = -1;
+            if (!checkActiveTimers()) timers.remove(this.parentQuestId);
         }
         return true;
     }
 
     public boolean checkActiveTimers() {
-        return Arrays.stream(timeVar).anyMatch(value -> value != -1);
+        return timeVar != null && Arrays.stream(timeVar).anyMatch(value -> value >= 0);
+    }
+
+    boolean crossedTimeVarHour(long previousMinute, long currentMinute) {
+        return timeVar != null
+                && Arrays.stream(timeVar)
+                        .anyMatch(start -> start >= 0
+                                && (previousMinute < 0
+                                        || elapsedTimeVarHours(start, currentMinute)
+                                                != elapsedTimeVarHours(start, previousMinute)));
+    }
+
+    private static long elapsedTimeVarHours(long start, long currentMinute) {
+        return currentMinute < start ? -1 : ConversionUtils.gameTimeToHours(currentMinute - start);
     }
 
     public long getDaysSinceTimeVar(int index) {
-        if (index >= this.timeVar.length) {
+        if (index < 0 || timeVar == null || index >= timeVar.length) {
             Grasscutter.getLogger()
                     .error(
                             "Trying to get days for out of bounds time var {} for quest {}",
@@ -747,15 +799,13 @@ public class GameMainQuest {
         }
         val varTime = timeVar[index];
 
-        if (varTime == -1) {
-            return 0;
-        }
+        if (varTime < 0 || owner.getWorld() == null) return -1;
 
         return owner.getWorld().getTotalGameTimeDays() - ConversionUtils.gameTimeToDays(varTime);
     }
 
     public long getHoursSinceTimeVar(int index) {
-        if (index >= this.timeVar.length) {
+        if (index < 0 || timeVar == null || index >= timeVar.length) {
             Grasscutter.getLogger()
                     .error(
                             "Trying to get hours for out of bounds time var {} for quest {}",
@@ -765,10 +815,8 @@ public class GameMainQuest {
         }
         val varTime = timeVar[index];
 
-        if (varTime == -1) {
-            return 0;
-        }
+        if (varTime < 0 || owner.getWorld() == null) return -1;
 
-        return ConversionUtils.gameTimeToHours(owner.getWorld().getTotalGameTimeMinutes() - varTime);
+        return elapsedTimeVarHours(varTime, owner.getWorld().getTotalGameTimeMinutes());
     }
 }

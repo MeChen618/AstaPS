@@ -48,7 +48,7 @@ public enum QuestContent implements QuestTrigger {
     QUEST_CONTENT_QUEST_VAR_EQUAL(119),
     QUEST_CONTENT_QUEST_VAR_GREATER(120),
     QUEST_CONTENT_QUEST_VAR_LESS(121),
-    QUEST_CONTENT_OBTAIN_VARIOUS_ITEM(122), // missing, finish
+    QUEST_CONTENT_OBTAIN_VARIOUS_ITEM(122),
     QUEST_CONTENT_FINISH_TOWER_LEVEL(123), // missing, currently unused
     QUEST_CONTENT_BARGAIN_SUCC(124),
     QUEST_CONTENT_BARGAIN_FAIL(125),
@@ -93,6 +93,8 @@ public enum QuestContent implements QuestTrigger {
     QUEST_CONTENT_PRESENT_AT_SPECIFIC_SCENE(177),
     QUEST_CONTENT_LEAVE_VEHICLE(182),
     QUEST_CONTENT_PARENT_QUEST_STATE_EQUAL(186),
+    // Loaded by name from quest resources. The negative key is internal to the handler registry.
+    QUEST_CONTENT_LEAVE_SCENE_RANGE_AND_ROOM(-1),
     QUEST_CONTENT_UNKNOWN(9999);
 
     private final int value;
@@ -112,7 +114,7 @@ public enum QuestContent implements QuestTrigger {
         Stream.of(values())
                 .forEach(
                         e -> {
-                            contentMap.put(e.getValue(), e);
+                            if (e.getValue() >= 0) contentMap.put(e.getValue(), e);
                             contentStringMap.put(e.name(), e);
                         });
     }

@@ -12,10 +12,12 @@ import java.util.*;
 public class PacketAvatarExpeditionGetRewardRsp extends BasePacket {
     public PacketAvatarExpeditionGetRewardRsp(
             Map<Long, ExpeditionInfo> expeditionInfo,
-            Collection<_AvatarExpeditionRewardInfo> rewardInfos) {
+            Collection<_AvatarExpeditionRewardInfo> rewardInfos,
+            int retcode) {
         super(PacketOpcodes.AvatarExpeditionGetRewardRsp);
 
-        AvatarExpeditionGetRewardRsp.Builder proto = AvatarExpeditionGetRewardRsp.newBuilder();
+        AvatarExpeditionGetRewardRsp.Builder proto =
+                AvatarExpeditionGetRewardRsp.newBuilder().setRetcode(retcode);
         expeditionInfo.forEach((key, e) -> proto.putExpeditionInfoMap(key, e.toProto()));
         if (rewardInfos != null) {
             proto.addAllExpeditionRewardList(rewardInfos);
