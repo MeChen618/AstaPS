@@ -44,7 +44,7 @@ public class HandlerPostEnterSceneReq extends PacketHandler {
             case SCENE_HOME_WORLD -> queueHomeEntryQuestEvent(player, scene);
             case SCENE_DUNGEON -> {
                 var dungeonManager = scene.getDungeonManager();
-                if (dungeonManager != null) dungeonManager.startDungeon();
+                if (dungeonManager != null) dungeonManager.onPlayerLoaded(player);
             }
         }
         queueOwnWorldSceneEntryQuestEvent(player, scene);

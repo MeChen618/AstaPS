@@ -8,6 +8,7 @@ import emu.grasscutter.game.dungeons.fallback.MissingDomainFallbackManager;
 import emu.grasscutter.game.dungeons.handlers.DungeonBaseHandler;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.SceneType;
+import emu.grasscutter.game.quest.enums.QuestContent;
 import emu.grasscutter.game.tower.TowerAbyssFix;
 import emu.grasscutter.game.world.*;
 import emu.grasscutter.net.packet.*;
@@ -126,9 +127,17 @@ public final class DungeonSystem extends BaseGameSystem {
             scene.setPrevScene(
                     origin.getSceneType() == SceneType.SCENE_WORLD ? origin.getId() : origin.getPrevScene());
         }
-        scene.setDungeonManager(new DungeonManager(scene, data));
-        MissingDomainFallbackManager.install(scene, data);
-        scene.addDungeonSettleObserver(basicDungeonSettleObserver);
+        synchronized (scene) {
+            var currentRun = scene.getDungeonManager();
+            boolean joinsExistingRun = currentRun != null
+                    && currentRun.getDungeonData().getId() == dungeonId
+                    && scene.getPlayerCount() > 1;
+            if (!joinsExistingRun) {
+                scene.setDungeonManager(new DungeonManager(scene, data));
+                MissingDomainFallbackManager.install(scene, data);
+                scene.addDungeonSettleObserver(basicDungeonSettleObserver);
+            }
+        }
         if (DomainDungeonHelper.isDomainScene(scene)) {
             DomainDungeonHelper.onPlayerEnterDomain(player);
         }
@@ -215,6 +224,7 @@ public final class DungeonSystem extends BaseGameSystem {
         // Get previous position
         DungeonManager dungeonManager = scene.getDungeonManager();
         DungeonData dungeonData = dungeonManager != null ? dungeonManager.getDungeonData() : null;
+        boolean guestLeavingSharedRun = scene.getHost() != player && scene.getPlayerCount() > 1;
         Position prevPos = new Position(GameConstants.START_POSITION);
         boolean towerDungeon =
                 (dungeonManager != null && dungeonManager.isTowerDungeon())
@@ -243,11 +253,23 @@ public final class DungeonSystem extends BaseGameSystem {
                     prevPos.set(entry.getPointData().getTranPos());
                 }
             }
-            if (!dungeonManager.isFinishedSuccessfully()) {
-                dungeonManager.quitDungeon();
+            if (!dungeonManager.isEnded() && !dungeonManager.isFinishedSuccessfully()) {
+                if (guestLeavingSharedRun) {
+                    player.getQuestManager()
+                            .queueEvent(QuestContent.QUEST_CONTENT_FAIL_DUNGEON, dungeonData.getId());
+                } else {
+                    dungeonManager.quitDungeon();
+                }
             }
 
-            dungeonManager.unsetTrialTeam(player);
+            if (guestLeavingSharedRun) {
+                // Only clear this player's activity trials while the shared run continues.
+                if (dungeonManager.trialTeam != null) {
+                    player.getTeamManager().removeTrialAvatar();
+                }
+            } else {
+                dungeonManager.unsetTrialTeam(player);
+            }
         }
         // clean temp team if it has
         if (!player.getTeamManager().cleanTemporaryTeam()) {
@@ -266,7 +288,7 @@ public final class DungeonSystem extends BaseGameSystem {
                     emu.grasscutter.server.packet.send.PacketTowerCurLevelRecordChangeNotify.empty());
         }
         player.getTowerManager().clearEntry();
-        if (dungeonManager != null) {
+        if (dungeonManager != null && !guestLeavingSharedRun) {
             dungeonManager.setTowerDungeon(false);
         }
 
