@@ -477,7 +477,7 @@ public final class SetPlayerProfileFrameReqOuterClass extends com.google.protobu
 
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_SetPlayerProfileFrameReq_descriptor;
-  private static final
+  private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_SetPlayerProfileFrameReq_fieldAccessorTable;
 

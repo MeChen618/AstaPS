@@ -3037,8 +3037,33 @@ public final class PacketOpcodes {
     public static final int IceCreatureGadgetRemoveRsp = 1003; // 7.1: 24183
     public static final int IceCreatureAllGadgetInfoNotify = 24204; // 7.1: 6301
     public static final int IceCreatureGadgetDisappearNotify = 0; // 7.2 CmdId unknown (7.1: 22946)
-    public static final int IceCreatureDataNotify = 0; // 7.2 CmdId unknown (7.1: 25312)
-    public static final int IceCreatureSetTypeGadgetReq = 0; // 7.2 CmdId unknown (7.1: 29885)
+    public static final int IceCreatureDataNotify = 27355; // 7.2 PIOFANAELFP
+    public static final int IceCreatureSetTypeGadgetReq = 6439; // 7.2 GBCHKPECGFB
+
+    // 7.2 Beyond built-in portrait selection, observed independently of Teyvat's Use button.
+    public static final int SetBeyondProfilePictureReq = 23195; // OABOBENNMGC
+    public static final int SetBeyondProfilePictureRsp = 5467; // AGKLAHDDFAC
+    public static final int GetBeyondGachaInfoReq = 25984; // IHOLPJLIGPM
+    public static final int BeyondLeaveHallReq = 26403; // OFPBIOLBHPK, captured Return to Teyvat
+    public static final int BeyondLeaveHallRsp = 26408; // PAIHBMMJFJH
+    public static final int BeyondHallTemplatesNotify = 23964; // GJKNOMIPCDN
+    public static final int BeyondHallSceneInfoNotify = 28329; // KMJMKPNLACP
+    public static final int BeyondHallTemplateReq = 9660; // BEMPKOCHKCD
+    public static final int BeyondHallTemplateRsp = 21414; // NAEJNNLANGM
+    public static final int BeyondSelectAvatarReq = 29229; // HJAACFCDPDE, captured change-character action
+    public static final int BeyondSelectAvatarRsp = 26780; // NJCGFHDEGGO
+    public static final int BeyondAvatarCostumeDataNotify = 24800; // CMINCBDPGGO
+    public static final int BeyondHandbookDataNotify = 5579; // JBGKGJKJJLM
+    public static final int BeyondInventoryDataNotify = 6288; // PLAMDHLIDCC
+    public static final int BeyondHallUnlockNotify = 26451; // CABLCBALLKD
+    public static final int BeyondHallDataNotify = 20764; // LFPJDBOHNNF
+    public static final int BeyondAvatarAppearanceNotify = 20541; // IHAGCJHDMJI
+    public static final int BeyondSaveCostumeReq = 25756; // ILHJMDNKNFI
+    public static final int BeyondSaveCostumeRsp = 9319; // PFDNKLHBNIF
+
+    // 7.2 map public-hall entry (4639 captured from the random-public-hall button).
+    public static final int BeyondEnterDefaultHallReq = 4639; // IBIDJDGIPGK, empty request
+    public static final int BeyondEnterRandomPublicHallRsp = 20436; // DJEBHMLCFID
 
     // Snezhnaya player train (Grey Eyes), names inferred from an official 7.1 capture.
     public static final int SnezhnayaTrainCallReq = 0; // 7.2 CmdId unknown (7.1: 3893)

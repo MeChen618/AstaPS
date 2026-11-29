@@ -53,7 +53,7 @@ public final class WorldAreaIndex {
         return this.areas.isEmpty();
     }
 
-    /** Some resource sets have Excel rows for a new area but still carry older outlines. */
+    /** Whether this area has a position outline in the installed resource pack. */
     public boolean hasArea(int areaId) {
         return this.areas.stream().anyMatch(area -> area.id == areaId);
     }

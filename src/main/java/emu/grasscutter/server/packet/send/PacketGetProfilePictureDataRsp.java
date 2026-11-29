@@ -30,6 +30,6 @@ public final class PacketGetProfilePictureDataRsp extends BasePacket {
                         .addAllUnlockedProfileFrameList(frames));
     }
 
-    /** The separate Beyond portrait payload has not been migrated to 7.2. */
-    public static final int BEYOND_PROFILE_PICTURE_DATA_NOTIFY = 0;
+    public static final int BEYOND_PROFILE_PICTURE_DATA_NOTIFY =
+            PacketOpcodes._BeyondProfilePictureDataNotify;
 }

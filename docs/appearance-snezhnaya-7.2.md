@@ -58,8 +58,8 @@ rejection of unknown IDs. Resource tests check the full portrait/frame tables wh
 
 Live client rendering and immediate dialog refresh require client verification.
 
-The isolated branch passed 1,698 nonintegration tests with the complete resource set and
-the test JVM timezone set to UTC through a local Gradle init script. The initial run in
-Asia/Shanghai before 04:00 hit eight pre-existing daily-task assertions: those fixtures
-compare the host calendar date to production's 04:00 game-day boundary. The daily-task
-production code and fixtures are unchanged from main in this patch.
+Run the nonintegration checks with JDK 21:
+
+```text
+./gradlew test -PexcludeTags=integration
+```

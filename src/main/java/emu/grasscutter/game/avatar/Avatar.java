@@ -98,6 +98,8 @@ public class Avatar {
 
     @Getter @Setter private int flyCloak;
     @Getter @Setter private int costume;
+    /** Saved Beyond outfit protobuf; kept separate from Teyvat's costume ID. */
+    @Getter @Setter private byte[] beyondCostumeSet;
     @Getter @Setter private int weaponSkinId;
     @Getter private int bornTime;
 
@@ -1384,6 +1386,9 @@ public class Avatar {
                         .setCostumeId(this.getCostume())
                         .setTraceEffectId(this.getTraceEffect())
                         .setWeaponSkinId(this.getWeaponSkinId());
+
+        var beyondOutfit = emu.grasscutter.game.beyond.BeyondAvatarSystem.outfit(this);
+        if (beyondOutfit != null) avatarInfo.setAvatarCostumeSet(beyondOutfit);
 
         this.getSkillExtraChargeMap()
                 .forEach(
