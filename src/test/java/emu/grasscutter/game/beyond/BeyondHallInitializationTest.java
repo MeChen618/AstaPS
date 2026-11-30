@@ -16,6 +16,7 @@ import emu.grasscutter.server.packet.send.PacketBeyondHallUnlockNotify;
 import emu.grasscutter.utils.FileUtils;
 import emu.grasscutter.utils.JsonUtils;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 
@@ -25,6 +26,7 @@ import java.util.List;
 @ExtendWith(ServerResourceFixture.class)
 final class BeyondHallInitializationTest {
     @Test
+    @Tag("integration") // Audits the external 7.2 resource pack, not the empty startup fixture.
     void baseTemplateChooserGetsItsOwnNativeUnlockListRatherThanOnlyArchiveMetadata()
             throws Exception {
         var halls = new HashMap<>(GameData.getBeyondHallDataMap());

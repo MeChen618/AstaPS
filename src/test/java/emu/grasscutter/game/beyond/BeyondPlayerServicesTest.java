@@ -133,6 +133,7 @@ final class BeyondPlayerServicesTest {
     }
 
     @Test
+    @Tag("integration") // Audits the external 7.2 resource pack, not the empty startup fixture.
     void validPreviewDrawFailsForMissingDrawConfigurationWithoutMutatingTheAccount()
             throws Exception {
         var request =
@@ -164,6 +165,7 @@ final class BeyondPlayerServicesTest {
     }
 
     @Test
+    @Tag("integration") // Audits the external 7.2 resource pack, not the empty startup fixture.
     void gachaQueriesListLocalPreviewsWhileStaleDrawsFailWithoutCostsOrRewards() throws Exception {
         new HandlerGetBeyondGachaInfoReq().handle(session, header, new byte[0]);
         var infoPacket = session.packets.getFirst();

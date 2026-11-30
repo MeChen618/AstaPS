@@ -15,6 +15,7 @@ import emu.grasscutter.net.proto.BeyondCostumePieceInfo._BeyondCostumePieceInfo;
 import emu.grasscutter.net.proto.PLAMDHLIDCCOuterClass.PLAMDHLIDCC;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 
@@ -24,6 +25,7 @@ import java.util.List;
 @ExtendWith(ServerResourceFixture.class)
 final class BeyondInventorySystemTest {
     @Test
+    @Tag("integration") // Audits the external 7.2 resource pack, not the empty startup fixture.
     void giveBeyondUnlocksResourcesAndSendsTheIndependentInventoryWithoutChangingTeyvatAppearance()
             throws Exception {
         var player = new RecordingPlayer();
@@ -77,6 +79,7 @@ final class BeyondInventorySystemTest {
     }
 
     @Test
+    @Tag("integration") // Audits the external 7.2 resource pack, not the empty startup fixture.
     void repeatGrantsKeepFirstAcquisitionTimesAndClampStacksWithoutOverflow() {
         var player = new RecordingPlayer();
         var first = BeyondInventorySystem.grantAll(player, Integer.MAX_VALUE);
@@ -99,6 +102,7 @@ final class BeyondInventorySystemTest {
     }
 
     @Test
+    @Tag("integration") // Audits the external 7.2 resource pack, not the empty startup fixture.
     void grantedCostumeCanBeSavedWhileAnUnownedOrOtherBodyCostumeIsRejected() {
         var player = new RecordingPlayer();
         var avatar =

@@ -8,6 +8,7 @@ import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.net.proto.BeyondGachaBriefInfoNotify._BeyondGachaBriefInfoNotify;
 import emu.grasscutter.server.packet.send.PacketBeyondGachaBriefInfoNotify;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 
@@ -16,6 +17,7 @@ import java.util.HashSet;
 @ExtendWith(ServerResourceFixture.class)
 final class BeyondGachaCatalogTest {
     @Test
+    @Tag("integration") // Audits the external 7.2 resource pack, not the empty startup fixture.
     void everyBannerUsesARealPreviewAndBothCategoriesHaveTheirResourceTicket() throws Exception {
         var info = BeyondGachaCatalog.info();
         assertEquals(0, info.getRetcode());
