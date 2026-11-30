@@ -90,6 +90,7 @@ public enum QuestExec implements QuestTrigger {
     // Loaded by name from quest resources. Negative keys are internal to the handler registry.
     QUEST_EXEC_MODIFY_DUNGEON_EXIT_POINT(-1),
     QUEST_EXEC_EXIT_VEHICLE(-3),
+    QUEST_EXEC_SET_MAP_LAYER_UNLOCK_STATE(-4),
     QUEST_EXEC_UNKNOWN(9999);
 
     private final int value;
