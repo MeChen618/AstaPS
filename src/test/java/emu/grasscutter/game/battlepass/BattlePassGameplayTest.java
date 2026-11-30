@@ -90,6 +90,9 @@ class BattlePassGameplayTest {
         var player = new RecordingPlayer();
         var commissions = new DailyTaskManager() {
             @Override
+            public boolean hasCurrentBoard() { return true; }
+
+            @Override
             public void save() {}
         };
         commissions.setPlayer(player);

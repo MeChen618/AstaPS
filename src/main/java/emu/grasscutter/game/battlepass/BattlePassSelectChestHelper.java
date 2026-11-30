@@ -68,7 +68,8 @@ public final class BattlePassSelectChestHelper {
             if (entry == null || entry.getItemId() <= 0) continue;
             var definition = GameData.getItemDataMap().get(entry.getItemId());
             if (definition == null) return List.of();
-            items.addAll(InventoryGrantBuilder.create(definition, entry.getItemCount(), 1));
+            items.addAll(InventoryGrantBuilder.create(
+                    definition, Math.multiplyExact(entry.getItemCount(), count), 1));
         }
         return items;
     }

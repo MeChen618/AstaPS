@@ -59,3 +59,18 @@ dependency's semantics or final client rendering.
 For client verification, inspect the gacha previews and base templates, grant items,
 save an outfit, then relog to check ownership and appearance persistence. Private hall
 creation, template import and actual drawing remain outside the implemented backend.
+
+## Running the resource audits
+
+The tests that assert exact 7.2 catalog contents (19 gacha previews, ten handbook
+entries, the full item grant and eleven hall themes) carry JUnit's `integration`
+tag. They require the complete matching game resources under the configured
+`folderStructure.resources` directory, including the Beyond tables, regular
+material/scene tables and mannequin BinOutput files. `ServerResourceFixture` only
+creates empty startup directories; it does not supply those tables.
+
+A fresh checkout can run the resource-independent checks with
+`./gradlew -PexcludeTags=integration -PskipHandbook=1 test`.
+With the matching pack installed, run the audits explicitly with
+`./gradlew -PskipHandbook=1 test --tests '*Beyond*'` (without the exclusion).
+These resource audits and a real client session are separate validation steps.

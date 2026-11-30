@@ -106,6 +106,19 @@ class BattlePassRewardClaimTest {
     }
 
     @Test
+    void selectedRewardScalesWithTheNumberOfChestsAndRejectsOverflow() throws Exception {
+        withRewardData(() -> {
+            var chest = GameData.getItemDataMap().get(CHEST);
+            var items = BattlePassSelectChestHelper.resolveItems(chest, 1, 3);
+            assertEquals(List.of(MATERIAL, SECOND_MATERIAL),
+                    items.stream().map(GameItem::getItemId).toList());
+            assertEquals(List.of(6, 9), items.stream().map(GameItem::getCount).toList());
+            assertThrows(ArithmeticException.class,
+                    () -> BattlePassSelectChestHelper.resolveItems(chest, 1, Integer.MAX_VALUE));
+        });
+    }
+
+    @Test
     void missionPointsStopAtMaximumLevelAndKeepRemainderBelowIt() {
         var pass = new RecordingPlayer().pass;
         int perLevel = GameConstants.BATTLE_PASS_POINT_PER_LEVEL;

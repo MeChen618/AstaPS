@@ -70,7 +70,7 @@ class TimedRewardClaimsTest {
     }
 
     @Test
-    void claimAllKeepsRejectedRewardsAndCanReleaseUnconfiguredSlots() throws Exception {
+    void claimAllKeepsRejectedAndUnconfiguredRewardsPending() throws Exception {
         var field = Unsafe.class.getDeclaredField("theUnsafe");
         field.setAccessible(true);
         player.server = (GameServer) ((Unsafe) field.get(null)).allocateInstance(GameServer.class);
@@ -101,7 +101,9 @@ class TimedRewardClaimsTest {
                         && reward.getItemListCount() == 1));
         assertEquals(6, player.inventory.delivered);
         assertNull(player.getExpeditionInfo(11));
-        assertNull(player.getExpeditionInfo(22));
+        // Missing payout data must not erase a completed assignment.
+        assertEquals(2, player.getExpeditionInfo(22).getState());
+        assertEquals(1, paid.getExpeditionRewardListCount());
         assertEquals(Retcode.RET_AVATAR_EXPEDITION_NO_AVATAR_CAN_TAKE_REWARD_VALUE,
                 claimExpeditions().getRetcode());
         assertEquals(6, player.inventory.delivered);

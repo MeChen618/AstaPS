@@ -24,6 +24,16 @@ import java.util.*;
 /** Quest completion/failure events must match their own scene or monster group. */
 final class QuestContentEventSourceTest {
     @Test
+    void internalHandlerKeysDoNotOverwriteAnotherResourceCondition() {
+        var keys = new java.util.HashSet<Integer>();
+        for (var content : QuestContent.values()) {
+            if (content.getValue() < 0) {
+                assertTrue(keys.add(content.getValue()), "Duplicate handler key: " + content);
+            }
+        }
+    }
+
+    @Test
     void enteringUnrelatedSceneCannotSatisfySceneThreeQuest() {
         assertTrue(ContentEnterMyWorld.matchesScene(3, 3, 3));
         assertFalse(ContentEnterMyWorld.matchesScene(3, 2001, 2001));

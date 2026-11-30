@@ -63,7 +63,7 @@ public final class DungeonManager {
     private final CompletableFuture<Void> domainPreparation = new CompletableFuture<>();
     private final AtomicBoolean ended = new AtomicBoolean();
     private volatile int newestWayPoint = 0;
-    private volatile int startSceneTime = 0;
+    private volatile int startSceneTime = -1;
     private boolean started;
     private final Map<Integer, Integer> loadedEntryTokens = new HashMap<>();
     @Setter @Getter private boolean towerDungeon = false;
@@ -344,6 +344,19 @@ public final class DungeonManager {
         this.trialTeam = null;
     }
 
+    /** Explicit server start; per-player readiness still goes through onPlayerLoaded. */
+    public void startDungeon() {
+        int sceneTime = scene.getSceneTimeSeconds();
+        synchronized (this) {
+            if (isEnded()) return;
+            if (!started) {
+                startSceneTime = sceneTime;
+                started = true;
+            }
+        }
+        for (var player : List.copyOf(scene.getPlayers())) onPlayerLoaded(player);
+    }
+
     public void onPlayerLoaded(Player player) {
         // The scene clock takes the scene monitor. Read it before taking the run monitor.
         int sceneTime = scene.getSceneTimeSeconds();
@@ -478,7 +491,7 @@ public final class DungeonManager {
         this.claimRunIdentity.restart();
         Arrays.fill(finishedConditions, 0);
         this.started = false;
-        this.startSceneTime = 0;
+        this.startSceneTime = -1;
         this.loadedEntryTokens.clear();
         this.activeDungeonWayPoints.clear();
         this.ended.set(false);
