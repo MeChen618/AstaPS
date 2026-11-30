@@ -19,6 +19,7 @@ import emu.grasscutter.game.battlepass.BattlePassManager;
 import emu.grasscutter.game.city.CityInfoData;
 import emu.grasscutter.game.dailytask.DailyTaskManager;
 import emu.grasscutter.game.entity.GameEntity;
+import emu.grasscutter.game.expedition.ExpeditionHelper;
 import emu.grasscutter.game.expedition.ExpeditionInfo;
 import emu.grasscutter.game.friends.*;
 import emu.grasscutter.game.gacha.PlayerGachaInfo;
@@ -1099,7 +1100,7 @@ public class Player implements PlayerHook, FieldFetch {
         session.send(new PacketCardProductRewardNotify(getMoonCardRemainDays()));
     }
 
-    public void addExpeditionInfo(long avatarGuid, int expId, int hourTime, int startTime) {
+    public synchronized void addExpeditionInfo(long avatarGuid, int expId, int hourTime, int startTime) {
         ExpeditionInfo exp = new ExpeditionInfo();
         exp.setExpId(expId);
         exp.setHourTime(hourTime);
@@ -1108,7 +1109,7 @@ public class Player implements PlayerHook, FieldFetch {
         expeditionInfo.put(avatarGuid, exp);
     }
 
-    public void removeExpeditionInfo(long avatarGuid) {
+    public synchronized void removeExpeditionInfo(long avatarGuid) {
         expeditionInfo.remove(avatarGuid);
     }
 
@@ -1545,19 +1546,11 @@ public class Player implements PlayerHook, FieldFetch {
 
         this.doDailyReset();
 
-        var timeNow = Utils.getCurrentSeconds();
-        var needNotify = false;
-        for (ExpeditionInfo e : expeditionInfo.values()) {
-            if (e.getState() == 1) {
-                if (timeNow - e.getStartTime() >= e.getHourTime() * 60 * 60) {
-                    e.setState(2);
-                    needNotify = true;
-                }
+        synchronized (this) {
+            if (ExpeditionHelper.refreshFinishedStates(this)) {
+                this.save();
+                this.sendPacket(new PacketAvatarExpeditionDataNotify(this.getExpeditionInfo()));
             }
-        }
-        if (needNotify) {
-            this.save();
-            this.sendPacket(new PacketAvatarExpeditionDataNotify(this.getExpeditionInfo()));
         }
 
         this.getForgingManager().sendPlayerForgingUpdate();

@@ -13,6 +13,7 @@ import emu.grasscutter.game.quest.enums.*;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord;
 import emu.grasscutter.server.packet.send.*;
+import emu.grasscutter.utils.ConversionUtils;
 import io.netty.util.concurrent.FastThreadLocalThread;
 import it.unimi.dsi.fastutil.ints.*;
 import java.util.*;
@@ -30,8 +31,7 @@ public final class QuestManager extends BasePlayerManager {
     @Getter private Int2ObjectMap<int[]> acceptProgressLists;
     @Getter private final List<Integer> loggedQuests;
 
-    private long lastHourCheck = 0;
-    private long lastDayCheck = 0;
+    private long lastTimeVarCheck = -1;
     private transient long nextRangeCheckTime;
 
     // One thread, not four: quest events mutate shared quest state and racing them corrupted it.
@@ -420,7 +420,7 @@ public final class QuestManager extends BasePlayerManager {
         var world = this.getPlayer().getWorld();
         if (world == null) return;
 
-        this.checkTimeVars();
+        this.checkTimeVars(world.getTotalGameTimeMinutes());
         // trigger game time tick for quests
         this.queueEvent(QuestContent.QUEST_CONTENT_GAME_TIME_TICK);
         long now = System.currentTimeMillis();
@@ -435,32 +435,34 @@ public final class QuestManager extends BasePlayerManager {
         for (var quest : this.getMainQuests().values()) quest.tryGrantCompletionReward();
     }
 
-    private void checkTimeVars() {
-        val currentDays = player.getWorld().getTotalGameTimeDays();
-        val currentHours = player.getWorld().getTotalGameTimeHours();
-        boolean checkDays = currentDays != lastDayCheck;
-        boolean checkHours = currentHours != lastHourCheck;
+    void checkTimeVars(long currentMinute) {
+        long previousMinute = lastTimeVarCheck;
+        if (currentMinute == previousMinute) return;
+        lastTimeVarCheck = currentMinute;
+        boolean checkDays = previousMinute < 0
+                || ConversionUtils.gameTimeToDays(currentMinute)
+                        != ConversionUtils.gameTimeToDays(previousMinute);
 
-        if (!checkDays && !checkHours) {
-            return;
+        var timers = player.getActiveQuestTimers();
+        List<Integer> hourChecks = new ArrayList<>();
+        List<Integer> dayChecks = List.of();
+        synchronized (timers) {
+            if (checkDays) dayChecks = List.copyOf(timers);
+            for (int mainQuestId : timers) {
+                var quest = getMainQuestById(mainQuestId);
+                if (quest != null && quest.crossedTimeVarHour(previousMinute, currentMinute)) {
+                    hourChecks.add(mainQuestId);
+                }
+            }
         }
-
-        this.lastDayCheck = currentDays;
-        this.lastHourCheck = currentHours;
-
-        player
-                .getActiveQuestTimers()
-                .forEach(
-                        mainQuestId -> {
-                            if (checkHours) {
-                                this.queueEvent(QuestCond.QUEST_COND_TIME_VAR_GT_EQ, mainQuestId);
-                                this.queueEvent(QuestContent.QUEST_CONTENT_TIME_VAR_GT_EQ, mainQuestId);
-                            }
-                            if (checkDays) {
-                                this.queueEvent(QuestCond.QUEST_COND_TIME_VAR_PASS_DAY, mainQuestId);
-                                this.queueEvent(QuestContent.QUEST_CONTENT_TIME_VAR_PASS_DAY, mainQuestId);
-                            }
-                        });
+        for (int mainQuestId : hourChecks) {
+            this.queueEvent(QuestCond.QUEST_COND_TIME_VAR_GT_EQ, mainQuestId);
+            this.queueEvent(QuestContent.QUEST_CONTENT_TIME_VAR_GT_EQ, mainQuestId);
+        }
+        for (int mainQuestId : dayChecks) {
+            this.queueEvent(QuestCond.QUEST_COND_TIME_VAR_PASS_DAY, mainQuestId);
+            this.queueEvent(QuestContent.QUEST_CONTENT_TIME_VAR_PASS_DAY, mainQuestId);
+        }
     }
 
     private List<GameMainQuest> addMultMainQuests(Set<Integer> mainQuestIds) {
@@ -902,6 +904,18 @@ public final class QuestManager extends BasePlayerManager {
             if (!cancelAdd) {
                 this.getMainQuests().put(mainQuest.getParentQuestId(), mainQuest);
             }
+        }
+        rebuildActiveQuestTimers();
+    }
+
+    void rebuildActiveQuestTimers() {
+        var timers = player.getActiveQuestTimers();
+        synchronized (timers) {
+            timers.clear();
+            this.getMainQuests().values().stream()
+                    .filter(GameMainQuest::checkActiveTimers)
+                    .map(GameMainQuest::getParentQuestId)
+                    .forEach(timers::add);
         }
     }
 

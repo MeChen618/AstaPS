@@ -299,15 +299,11 @@ public class Scene {
 
         player.getTeamManager().getActiveTeam().clear();
 
-        TeamInfo teamInfo = player.getTeamManager().getCurrentTeamInfo();
+        var team = player.getTeamManager();
+        TeamInfo teamInfo = team.getCurrentTeamInfo();
         for (int avatarId : teamInfo.getAvatars()) {
-            Avatar avatar = player.getAvatars().getAvatarById(avatarId);
-            if (avatar == null) {
-                if (player.getTeamManager().isUsingTrialTeam()) {
-                    avatar = player.getTeamManager().getTrialAvatars().get(avatarId);
-                }
-                if (avatar == null) continue;
-            }
+            Avatar avatar = team.getPartyAvatar(avatarId);
+            if (avatar == null) continue;
             var entity =
                     EntityCreationEvent.call(
                             EntityAvatar.class,

@@ -121,9 +121,21 @@ public final class ForgingManager extends BasePlayerManager {
         }
 
         ForgeData forgeData = GameData.getForgeDataMap().get(req.getForgeId());
+        if (this.player.getLevel() < forgeData.getPlayerLevel()
+                || (!forgeData.isDefaultShow()
+                        && !this.player.getUnlockedForgingBlueprints().contains(forgeData.getId()))) {
+            this.player.sendPacket(new PacketForgeStartRsp(Retcode.RET_FORGE_IS_LOCKED));
+            return;
+        }
+
+        int count = req.getForgeCount();
+        if (count <= 0 || count > forgeData.getQueueNum()) {
+            this.player.sendPacket(new PacketForgeStartRsp(Retcode.RET_FORGE_QUEUE_CAPACITY));
+            return;
+        }
 
         // Check if the player has sufficient forge points.
-        int requiredPoints = forgeData.getForgePoint() * req.getForgeCount();
+        long requiredPoints = (long) forgeData.getForgePoint() * count;
         if (requiredPoints > this.player.getForgePoints()) {
             this.player.sendPacket(new PacketForgeStartRsp(Retcode.RET_FORGE_POINT_NOT_ENOUGH));
             return;
@@ -134,7 +146,7 @@ public final class ForgingManager extends BasePlayerManager {
         material.add(new ItemParamData(202, forgeData.getScoinCost()));
 
         boolean success =
-                player.getInventory().payItems(material, req.getForgeCount(), ActionReason.ForgeCost);
+                player.getInventory().payItems(material, count, ActionReason.ForgeCost);
 
         if (!success) {
             // TODO:I'm not sure this one is correct.
@@ -145,13 +157,13 @@ public final class ForgingManager extends BasePlayerManager {
         }
 
         // Consume forge points.
-        this.player.setForgePoints(this.player.getForgePoints() - requiredPoints);
+        this.player.setForgePoints(this.player.getForgePoints() - (int) requiredPoints);
 
         // Create and add active forge.
         ActiveForgeData activeForge = new ActiveForgeData();
         activeForge.setForgeId(req.getForgeId());
         activeForge.setAvatarId(req.getAvatarId());
-        activeForge.setCount(req.getForgeCount());
+        activeForge.setCount(count);
         activeForge.setStartTime(Utils.getCurrentSeconds());
         activeForge.setForgeTime(forgeData.getForgeTime());
 

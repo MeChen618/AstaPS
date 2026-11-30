@@ -62,7 +62,7 @@ public final class DungeonManager {
     private final Set<Integer> activeDungeonWayPoints = new HashSet<>();
     private final CompletableFuture<Void> domainPreparation = new CompletableFuture<>();
     private final AtomicBoolean ended = new AtomicBoolean();
-    private int newestWayPoint = 0;
+    private volatile int newestWayPoint = 0;
     @Getter private volatile int startSceneTime = 0;
     private boolean started;
     private final Map<Integer, Integer> loadedEntryTokens = new HashMap<>();
@@ -155,24 +155,30 @@ public final class DungeonManager {
         }
     }
 
-    public boolean isWayPointActive(int pointId) {
+    public synchronized boolean isWayPointActive(int pointId) {
         return activeDungeonWayPoints.contains(pointId);
     }
 
     public boolean activateRespawnPoint(int pointId) {
+        return activateRespawnPoint(pointId, null);
+    }
+
+    public synchronized boolean activateRespawnPoint(int pointId, @Nullable String clientPointType) {
+        if (pointId <= 0 || pointId > 0xffff) return false;
         val respawnPoint = GameData.getScenePointEntryById(scene.getId(), pointId);
 
         if (respawnPoint == null) {
             Grasscutter.getLogger().warn("trying to activate unknown respawn point {}", pointId);
             return false;
         }
-
-        scene.broadcastPacket(
-                new PacketDungeonWayPointNotify(
-                        activeDungeonWayPoints.add(pointId), activeDungeonWayPoints));
+        if (clientPointType != null && !clientPointType.equals(respawnPoint.getPointData().getType())) {
+            return false;
+        }
+        boolean newlyActivated = activeDungeonWayPoints.add(pointId);
+        if (!newlyActivated && clientPointType != null) return true;
         newestWayPoint = pointId;
 
-        Grasscutter.getLogger().debug("[unimplemented respawn] activated respawn point {}", pointId);
+        scene.broadcastPacket(new PacketDungeonWayPointNotify(newlyActivated, activeDungeonWayPoints));
         return true;
     }
 

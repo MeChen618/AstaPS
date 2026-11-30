@@ -347,6 +347,7 @@ public class GachaSystem extends BaseGameSystem {
         }
 
         var items = new ArrayList<PlayerWishEvent.WishCompute>();
+        var projectedConstellations = new HashMap<Integer, Integer>();
         for (int i = 0; i < times; i++) {
             // Roll
             PullResult pull = doPull(banner, gachaInfo, pools);
@@ -376,7 +377,8 @@ public class GachaSystem extends BaseGameSystem {
             boolean isTransferItem = false;
 
             // Const check
-            int constellation = InventorySystem.checkPlayerAvatarConstellationLevel(player, itemId);
+            int avatarId = InventorySystem.getAvatarIdFromItem(itemId);
+            int constellation = projectedConstellation(player, itemId, avatarId, projectedConstellations);
             switch (constellation) {
                 case -2: // Is weapon
                     switch (itemData.getRankLevel()) {
@@ -401,14 +403,14 @@ public class GachaSystem extends BaseGameSystem {
                         // Cards from 4101 on are not 100 below their constellation item, so ask the
                         // owned avatar's skill depot, as ItemUseGainAvatar does when it hands it out.
                         int constItemId = itemId + 100;
-                        var ownedAvatar =
-                                player.getAvatars()
-                                        .getAvatarById(
-                                                InventorySystem.getAvatarIdFromItem(itemId));
-                        if (ownedAvatar != null
-                                && ownedAvatar.getSkillDepot() != null
-                                && ownedAvatar.getSkillDepot().getTalentCostItemId() > 0) {
-                            constItemId = ownedAvatar.getSkillDepot().getTalentCostItemId();
+                        var ownedAvatar = player.getAvatars().getAvatarById(avatarId);
+                        var avatarData = GameData.getAvatarDataMap().get(avatarId);
+                        var depot = ownedAvatar != null ? ownedAvatar.getSkillDepot() : null;
+                        if (depot == null && avatarData != null) {
+                            depot = GameData.getAvatarSkillDepotDataMap().get(avatarData.getSkillDepotId());
+                        }
+                        if (depot != null && depot.getTalentCostItemId() > 0) {
+                            constItemId = depot.getTalentCostItemId();
                         }
                         boolean haveConstItem =
                                 inventory.getInventoryTab(ItemType.ITEM_MATERIAL).getItemById(constItemId) == null;
@@ -481,6 +483,17 @@ public class GachaSystem extends BaseGameSystem {
 
         // Battle Pass trigger
         player.getBattlePassManager().triggerMission(WatcherTriggerType.TRIGGER_GACHA_NUM, 0, times);
+    }
+
+    static int projectedConstellation(
+            Player player, int itemId, int avatarId, Map<Integer, Integer> projected) {
+        if (avatarId == 0) return -2;
+        int level = projected.computeIfAbsent(
+                avatarId, id -> InventorySystem.checkPlayerAvatarConstellationLevel(player, itemId));
+        // All draws are resolved before granting cards. Each previous card already accounts for
+        // one newly owned avatar or one Stella Fortuna when classifying the following draw.
+        if (level < 6) projected.put(avatarId, level + 1);
+        return level;
     }
 
     private synchronized void startWatcher(GameServer server) {

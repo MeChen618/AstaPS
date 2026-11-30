@@ -90,19 +90,20 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
         }
     }
 
-    public boolean wearFlycloak(long avatarGuid, int flycloakId) {
-        Avatar avatar = this.getAvatarByGuid(avatarGuid);
+    public boolean wearFlycloak(List<Long> avatarGuids, int flycloakId) {
+        if (avatarGuids.isEmpty() || !getPlayer().getFlyCloakList().contains(flycloakId)) return false;
 
-        if (avatar == null || !getPlayer().getFlyCloakList().contains(flycloakId)) {
-            return false;
+        var targets = new java.util.LinkedHashSet<Avatar>();
+        for (long guid : avatarGuids) {
+            var avatar = this.getAvatarByGuid(guid);
+            if (avatar == null) return false;
+            targets.add(avatar);
         }
-
-        avatar.setFlyCloak(flycloakId);
-        avatar.save();
-
-        // Update
-        getPlayer().sendPacket(new PacketAvatarFlycloakChangeNotify(avatar));
-
+        for (var avatar : targets) {
+            avatar.setFlyCloak(flycloakId);
+            avatar.save();
+            getPlayer().sendPacket(new PacketAvatarFlycloakChangeNotify(avatar));
+        }
         return true;
     }
 
@@ -245,7 +246,7 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
 
         for (Avatar avatar : avatars) {
             // Should never happen
-            if (avatar.getObjectId() == null) {
+            if (avatar.getObjectId() == null || avatar.isTrialAvatar()) {
                 continue;
             }
 

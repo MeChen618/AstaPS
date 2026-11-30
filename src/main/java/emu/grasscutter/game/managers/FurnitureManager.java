@@ -2,12 +2,14 @@ package emu.grasscutter.game.managers;
 
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.game.home.FurnitureMakeSlotItem;
+import emu.grasscutter.game.home.GameHome;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.inventory.InventoryAddPolicy;
 import emu.grasscutter.game.inventory.InventoryAddResult;
 import emu.grasscutter.game.inventory.InventoryGrantBuilder;
 import emu.grasscutter.game.player.*;
 import emu.grasscutter.game.props.ActionReason;
+import emu.grasscutter.game.props.ItemUseAction.ItemUseUnlockFurnitureFormula;
 import emu.grasscutter.net.proto.ItemParamOuterClass;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.server.packet.send.*;
@@ -55,7 +57,7 @@ public class FurnitureManager extends BasePlayerManager {
         return true;
     }
 
-    public void startMake(int makeId, int avatarId) {
+    public synchronized void startMake(int makeId, int avatarId) {
         var makeData = GameData.getFurnitureMakeConfigDataMap().get(makeId);
         if (makeData == null) {
             player
@@ -65,9 +67,17 @@ public class FurnitureManager extends BasePlayerManager {
             return;
         }
 
-        // check slot count
-        if (player.getHome().getLevelData().getFurnitureMakeSlotCount()
-                <= player.getHome().getFurnitureMakeSlotItemList().size()) {
+        int furnitureId = makeData.getFurnitureItemID();
+        if (!player.getUnlockedFurniture().contains(furnitureId) && requiresBlueprint(furnitureId)) {
+            player.getSession().send(
+                    new PacketFurnitureMakeStartRsp(Retcode.RET_FURNITURE_MAKE_LOCKED_VALUE, null));
+            return;
+        }
+
+        var home = player.getHome();
+        var levelData = home.getLevelData();
+        var slots = getMakeSlots(home);
+        if (levelData == null || levelData.getFurnitureMakeSlotCount() <= slots.size()) {
             player
                     .getSession()
                     .send(new PacketFurnitureMakeStartRsp(Retcode.RET_FURNITURE_MAKE_SLOT_FULL_VALUE, null));
@@ -84,8 +94,14 @@ public class FurnitureManager extends BasePlayerManager {
             return;
         }
 
+        var usedIndices = new HashSet<Integer>();
+        slots.forEach(slot -> usedIndices.add(slot.getIndex()));
+        int index = 0;
+        while (usedIndices.contains(index)) index++;
+
         var furnitureSlot =
                 FurnitureMakeSlotItem.of()
+                        .index(index)
                         .avatarId(avatarId)
                         .makeId(makeId)
                         .beginTime(Utils.getCurrentSeconds())
@@ -93,25 +109,57 @@ public class FurnitureManager extends BasePlayerManager {
                         .build();
 
         // add furniture make task
-        player.getHome().getFurnitureMakeSlotItemList().add(furnitureSlot);
+        slots.add(furnitureSlot);
         player
                 .getSession()
                 .send(
                         new PacketFurnitureMakeStartRsp(
                                 Retcode.RET_SUCC_VALUE,
-                                player.getHome().getFurnitureMakeSlotItemList().stream()
+                                slots.stream()
                                         .map(FurnitureMakeSlotItem::toProto)
                                         .toList()));
 
-        player.getHome().save();
+        home.save();
     }
 
-    public void queryStatus() {
-        if (player.getHome().getFurnitureMakeSlotItemList() == null) {
-            player.getHome().setFurnitureMakeSlotItemList(new ArrayList<>());
+    private boolean requiresBlueprint(int furnitureId) {
+        return GameData.getItemDataMap().values().stream()
+                .map(item -> item.getItemUseActions())
+                .filter(Objects::nonNull)
+                .flatMap(Collection::stream)
+                .anyMatch(action -> action instanceof ItemUseUnlockFurnitureFormula unlock
+                        && unlock.getI() == furnitureId);
+    }
+
+    private List<FurnitureMakeSlotItem> getMakeSlots(GameHome home) {
+        var slots = home.getFurnitureMakeSlotItemList();
+        if (slots == null) {
+            slots = new ArrayList<>();
+            home.setFurnitureMakeSlotItemList(slots);
         }
 
-        player.sendPacket(new PacketFurnitureMakeRsp(player.getHome()));
+        // Old saves wrote every order with index 0. Preserve the first owner of each valid index.
+        var usedIndices = new HashSet<Integer>();
+        var unindexed = new ArrayList<FurnitureMakeSlotItem>();
+        for (var slot : slots) {
+            if (slot.getIndex() < 0 || !usedIndices.add(slot.getIndex())) {
+                unindexed.add(slot);
+            }
+        }
+        int index = 0;
+        for (var slot : unindexed) {
+            while (usedIndices.contains(index)) index++;
+            slot.setIndex(index);
+            usedIndices.add(index);
+        }
+        if (!unindexed.isEmpty()) home.save();
+        return slots;
+    }
+
+    public synchronized void queryStatus() {
+        var home = player.getHome();
+        getMakeSlots(home);
+        player.sendPacket(new PacketFurnitureMakeRsp(home));
     }
 
     public synchronized void take(int index, int makeId, boolean isFastFinish) {
@@ -122,10 +170,12 @@ public class FurnitureManager extends BasePlayerManager {
         }
 
         var home = player.getHome();
-        var slots = home.getFurnitureMakeSlotItemList();
-        var slotItem = slots == null ? Optional.<FurnitureMakeSlotItem>empty() : slots.stream()
-                .filter(x -> x.getIndex() == index && x.getMakeId() == makeId)
-                .findFirst();
+        var slots = getMakeSlots(home);
+        var slotItem =
+                slots.stream()
+                        .filter(x -> x.getIndex() == index && x.getMakeId() == makeId)
+                        .findFirst();
+
         if (slotItem.isEmpty()) {
             sendTakeFailure(makeId, Retcode.RET_FURNITURE_MAKE_NO_MAKE_DATA_VALUE);
             return;

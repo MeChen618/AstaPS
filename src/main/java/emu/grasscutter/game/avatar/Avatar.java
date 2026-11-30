@@ -1286,6 +1286,11 @@ public class Avatar {
         DatabaseHelper.saveAvatar(this);
     }
 
+    public boolean isTrialAvatar() {
+        // The type exists only in memory. The retired trial rows already on disk still carry an ID.
+        return this.avatarType == Type.TRIAL.getNumber() || this.trialAvatarId > 0;
+    }
+
     /**
      * Fetter levels whose reward was claimed. The name card counts once the player owns it, so a
      * card granted by command or claimed before this was tracked clears the red dot too.

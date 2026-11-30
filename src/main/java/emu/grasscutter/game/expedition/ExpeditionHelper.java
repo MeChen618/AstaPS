@@ -1,5 +1,6 @@
 package emu.grasscutter.game.expedition;
 
+import emu.grasscutter.data.GameData;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.utils.Utils;
@@ -26,10 +27,14 @@ public final class ExpeditionHelper {
         return changed;
     }
 
-    public static List<GameItem> rollRewards(Player player, ExpeditionInfo expInfo) {
+    /**
+     * Missing reward schedules retain the existing empty payout. A configured reward that
+     * cannot be built remains pending so the player can claim it after the data is corrected.
+     */
+    public static Optional<List<GameItem>> rollRewards(Player player, ExpeditionInfo expInfo) {
         List<GameItem> items = new ArrayList<>();
         if (player == null || expInfo == null) {
-            return items;
+            return Optional.empty();
         }
         List<ExpeditionRewardDataList> lists =
                 player
@@ -38,13 +43,23 @@ public final class ExpeditionHelper {
                         .getExpeditionRewardDataList()
                         .get(expInfo.getExpId());
         if (lists == null) {
-            return items;
+            return Optional.of(items);
         }
-        lists.stream()
-                .filter(r -> r.getHourTime() == expInfo.getHourTime())
-                .map(ExpeditionRewardDataList::getRewards)
-                .forEach(items::addAll);
-        return items;
+        for (var list : lists) {
+            if (list.getHourTime() != expInfo.getHourTime()) {
+                continue;
+            }
+            var rewards = list.getExpeditionRewardData();
+            if (rewards == null || rewards.stream().anyMatch(
+                    reward -> reward == null
+                            || reward.getMinCount() <= 0
+                            || reward.getMaxCount() < reward.getMinCount()
+                            || !GameData.getItemDataMap().containsKey(reward.getItemId()))) {
+                return Optional.empty();
+            }
+            items.addAll(list.getRewards());
+        }
+        return Optional.of(items);
     }
 
     /** All expedition spot IDs from ExpeditionDataExcel (cities 1–8). */

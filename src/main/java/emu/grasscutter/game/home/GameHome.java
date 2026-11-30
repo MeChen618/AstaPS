@@ -403,51 +403,35 @@ public class GameHome {
         }
     }
 
-    public void takeHomeFetter(Player player) {
-        List<Integer> invitedAvatars = new ArrayList<>();
+    public synchronized Retcode takeHomeFetter(Player player) {
+        if (storedFetterExp <= 0) return Retcode.RET_SUCC;
+        int sceneId = player.getCurrentRealmId() + 2000;
+        var avatars = Stream.of(sceneMap == null ? null : sceneMap.get(sceneId),
+                        mainHouseMap == null ? null : mainHouseMap.get(sceneId))
+                .filter(Objects::nonNull)
+                .map(HomeSceneItem::getBlockItems)
+                .filter(Objects::nonNull)
+                .flatMap(blocks -> blocks.values().stream())
+                .map(HomeBlockItem::getDeployNPCList)
+                .filter(Objects::nonNull)
+                .flatMap(Collection::stream)
+                .map(HomeNPCItem::getAvatarId)
+                .distinct()
+                .map(id -> player.getAvatars().getAvatarById(id))
+                .filter(Objects::nonNull)
+                .filter(avatar -> avatar.getFetterLevel() < 10
+                        && GameData.getAvatarFetterLevelExpRequired(avatar.getFetterLevel()) > 0)
+                .toList();
+        if (avatars.isEmpty()) return Retcode.RET_HOME_AVATAR_NOT_SHOW;
 
-        // Outdoors avatars
-        sceneMap
-                .get(player.getCurrentRealmId() + 2000)
-                .getBlockItems()
-                .forEach(
-                        (i, e) -> {
-                            e.getDeployNPCList()
-                                    .forEach(
-                                            id -> {
-                                                invitedAvatars.add(id.getAvatarId());
-                                            });
-                        });
-
-        // Check as realm 5 inside is not in defaults and will be null
-        if (Objects.nonNull(mainHouseMap.get(player.getCurrentRealmId() + 2000))) {
-            // Indoors avatars
-            mainHouseMap
-                    .get(player.getCurrentRealmId() + 2000)
-                    .getBlockItems()
-                    .forEach(
-                            (i, e) -> {
-                                e.getDeployNPCList()
-                                        .forEach(
-                                                id -> {
-                                                    invitedAvatars.add(id.getAvatarId());
-                                                });
-                            });
+        var inventorySystem = player.getServer().getInventorySystem();
+        for (var avatar : avatars) {
+            inventorySystem.upgradeAvatarFetterLevel(player, avatar, storedFetterExp);
         }
-
-        // Add exp to all avatars
-        invitedAvatars.forEach(
-                id -> {
-                    var avatar = player.getAvatars().getAvatarById(id);
-                    player
-                            .getServer()
-                            .getInventorySystem()
-                            .upgradeAvatarFetterLevel(player, avatar, storedFetterExp);
-                });
-
         storedFetterExp = 0;
         save();
         player.getSession().send(new PacketHomeResourceNotify(player));
+        return Retcode.RET_SUCC;
     }
 
     public void updateHourlyResources(Player player) {
@@ -474,7 +458,7 @@ public class GameHome {
         player.getSession().send(new PacketHomeResourceNotify(player));
     }
 
-    public void storeResources(Player player, int owedCoin, int owedFetter) {
+    public synchronized void storeResources(Player player, int owedCoin, int owedFetter) {
         // Get max values
         var maxCoin = getMaxCoin(level);
         var maxFetter = getMaxFetter(level);

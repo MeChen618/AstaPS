@@ -395,6 +395,9 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
         try {
             triggerItemCountEvents(result.getItemId());
             getPlayer()
+                    .getQuestManager()
+                    .queueEvent(QuestContent.QUEST_CONTENT_OBTAIN_VARIOUS_ITEM, result.getItemId());
+            getPlayer()
                     .getBattlePassManager()
                     .triggerMission(
                             WatcherTriggerType.TRIGGER_OBTAIN_MATERIAL_NUM,
