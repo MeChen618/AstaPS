@@ -92,9 +92,8 @@ public class MultiplayerSystem extends BaseGameSystem {
 
         requester.getPosition().set(hostPlayer.getPosition());
         requester.getRotation().set(hostPlayer.getRotation());
-        requester.setSceneId(hostPlayer.getSceneId());
-
-        hostPlayer.getWorld().addPlayer(requester);
+        // Detach from the applicant's current scene before storing the host scene id.
+        hostPlayer.getWorld().addPlayer(requester, hostPlayer.getSceneId());
         guestHostUids.put(requester.getUid(), hostPlayer.getUid());
 
         requester.sendPacket(new PacketPlayerEnterSceneNotify(requester, hostPlayer, EnterType.EnterType_ENTER_OTHER, EnterReason.TeamJoin, hostPlayer.getScene().getId(), hostPlayer.getPosition()));

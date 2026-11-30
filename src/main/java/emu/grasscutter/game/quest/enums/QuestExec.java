@@ -64,7 +64,7 @@ public enum QuestExec implements QuestTrigger {
     QUEST_EXEC_RANDOM_CLOSED_QUEST_VAR(-2),
     QUEST_EXEC_ACTIVATE_SCANNING_PIC(52), // missing, currently unused
     QUEST_EXEC_RELOAD_SCENE_TAG(53), // missing
-    QUEST_EXEC_REGISTER_DYNAMIC_GROUP_ONLY(54), // missing
+    QUEST_EXEC_REGISTER_DYNAMIC_GROUP_ONLY(54),
     QUEST_EXEC_CHANGE_SKILL_DEPOT(55), // missing
     QUEST_EXEC_ADD_SCENE_TAG(56), // missing
     QUEST_EXEC_DEL_SCENE_TAG(57), // missing

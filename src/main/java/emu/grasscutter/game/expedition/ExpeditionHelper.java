@@ -28,8 +28,8 @@ public final class ExpeditionHelper {
     }
 
     /**
-     * Missing reward schedules retain the existing empty payout. A configured reward that
-     * cannot be built remains pending so the player can claim it after the data is corrected.
+     * Configured overrides take precedence over the native duration-specific drop table.
+     * Missing or invalid rewards stay pending so corrected resources can be retried.
      */
     public static Optional<List<GameItem>> rollRewards(Player player, ExpeditionInfo expInfo) {
         List<GameItem> items = new ArrayList<>();
@@ -42,13 +42,12 @@ public final class ExpeditionHelper {
                         .getExpeditionSystem()
                         .getExpeditionRewardDataList()
                         .get(expInfo.getExpId());
-        if (lists == null) {
-            return Optional.of(items);
-        }
-        for (var list : lists) {
+        boolean configured = false;
+        for (var list : lists == null ? List.<ExpeditionRewardDataList>of() : lists) {
             if (list.getHourTime() != expInfo.getHourTime()) {
                 continue;
             }
+            configured = true;
             var rewards = list.getExpeditionRewardData();
             if (rewards == null || rewards.stream().anyMatch(
                     reward -> reward == null
@@ -59,7 +58,12 @@ public final class ExpeditionHelper {
             }
             items.addAll(list.getRewards());
         }
-        return Optional.of(items);
+        if (configured) return items.isEmpty() ? Optional.empty() : Optional.of(items);
+        var spot = GameData.getExpeditionDataMap().get(expInfo.getExpId());
+        int root = spot == null ? 0 : spot.rewardDropId(expInfo.getHourTime());
+        if (root <= 0) return Optional.empty();
+        items = player.getServer().getDropSystem().rollNativeExpeditionReward(root);
+        return items.isEmpty() ? Optional.empty() : Optional.of(items);
     }
 
     /** All expedition spot IDs from ExpeditionDataExcel (cities 1–8). */

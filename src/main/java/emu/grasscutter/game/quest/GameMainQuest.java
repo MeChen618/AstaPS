@@ -24,11 +24,14 @@ import org.bson.types.ObjectId;
 
 @Entity(value = "quests", useDiscriminator = false)
 public class GameMainQuest {
+    // Current quest resources use variable indexes through slot 19.
+    private static final int AUTHORED_QUEST_VAR_SLOTS = 20;
     @Id private ObjectId id;
     @Indexed @Getter private int ownerUid;
     @Transient @Getter private Player owner;
     @Transient @Getter private QuestManager questManager;
     @Getter private Map<Integer, GameQuest> childQuests;
+    private Map<Integer, GameQuest> unconfiguredChildQuests;
     @Getter private int parentQuestId;
     @Getter private int[] questVars;
     @Getter private long[] timeVar;
@@ -61,7 +64,7 @@ public class GameMainQuest {
         this.parentQuestId = parentQuestId;
         this.childQuests = new HashMap<>();
         this.talks = new HashMap<>();
-        // official server always has a list of 5 questVars, with default value 0
+        // Keep the original five-slot shape until a quest uses an extended slot.
         this.questVars = new int[] {0, 0, 0, 0, 0};
         this.timeVar = emptyTimeVars();
         this.state = ParentQuestState.PARENT_QUEST_STATE_NONE;
@@ -71,12 +74,12 @@ public class GameMainQuest {
     }
 
     private void addAllChildQuests() {
-        List<Integer> subQuestIds =
-                Arrays.stream(GameData.getMainQuestDataMap().get(this.parentQuestId).getSubQuests())
-                        .map(SubQuestData::getSubId)
-                        .toList();
-        for (var subQuestId : subQuestIds) {
-            QuestData questConfig = GameData.getQuestDataMap().get((int) subQuestId);
+        var mainConfig = GameData.getMainQuestDataMap().get(this.parentQuestId);
+        if (mainConfig == null || mainConfig.getSubQuests() == null) return;
+        for (var subQuest : mainConfig.getSubQuests()) {
+            int subQuestId = subQuest.getSubId();
+            if (childQuests.containsKey(subQuestId)) continue;
+            QuestData questConfig = GameData.getQuestDataMap().get(subQuestId);
             if (questConfig == null) {
                 Grasscutter.getLogger()
                         .error(
@@ -89,8 +92,37 @@ public class GameMainQuest {
         }
     }
 
+    void restoreChildQuests() {
+        if (childQuests == null) childQuests = new HashMap<>();
+        var definitions = GameData.getQuestDataMap();
+        if (unconfiguredChildQuests != null) {
+            unconfiguredChildQuests.entrySet().removeIf(entry -> {
+                if (definitions.get(entry.getKey().intValue()) == null) return false;
+                childQuests.putIfAbsent(entry.getKey(), entry.getValue());
+                return true;
+            });
+        }
+
+        // Preserve saved progress from missing definitions without exposing those entries to quest logic.
+        var saved = childQuests.entrySet().iterator();
+        while (saved.hasNext()) {
+            var entry = saved.next();
+            var quest = entry.getValue();
+            var definition = definitions.get(quest.getSubQuestId());
+            if (definition == null) {
+                if (unconfiguredChildQuests == null) unconfiguredChildQuests = new HashMap<>();
+                unconfiguredChildQuests.put(entry.getKey(), quest);
+                saved.remove();
+                continue;
+            }
+            quest.setMainQuest(this);
+            quest.setConfig(definition);
+        }
+        addAllChildQuests();
+    }
+
     public Collection<GameQuest> getActiveQuests() {
-        return childQuests.values().stream()
+        return getChildQuests().values().stream()
                 .filter(q -> q.getState().getValue() == QuestState.QUEST_STATE_UNFINISHED.getValue())
                 .toList();
     }
@@ -102,11 +134,27 @@ public class GameMainQuest {
     }
 
     public int getQuestVar(int i) {
-        return questVars[i];
+        if (!hasQuestVarSlot(i)) throw new IndexOutOfBoundsException(i);
+        var vars = getQuestVars();
+        return vars != null && i < vars.length ? vars[i] : 0;
+    }
+
+    public boolean hasQuestVarSlot(int i) {
+        var vars = getQuestVars();
+        return i >= 0 && (i < AUTHORED_QUEST_VAR_SLOTS || (vars != null && i < vars.length));
+    }
+
+    private void expandQuestVarSlots(int i) {
+        if (questVars == null) {
+            questVars = new int[Math.max(5, i + 1)];
+        } else if (i >= questVars.length) {
+            questVars = Arrays.copyOf(questVars, i + 1);
+        }
     }
 
     public void setQuestVar(int i, int value) {
-        int previousValue = this.questVars[i];
+        int previousValue = getQuestVar(i);
+        expandQuestVarSlots(i);
         this.questVars[i] = value;
         Grasscutter.getLogger()
                 .debug("questVar {} value changed from {} to {}", i, previousValue, value);
@@ -115,7 +163,8 @@ public class GameMainQuest {
     }
 
     public void incQuestVar(int i, int inc) {
-        int previousValue = this.questVars[i];
+        int previousValue = getQuestVar(i);
+        expandQuestVarSlots(i);
         this.questVars[i] += inc;
         Grasscutter.getLogger()
                 .debug(
@@ -125,7 +174,8 @@ public class GameMainQuest {
     }
 
     public void decQuestVar(int i, int dec) {
-        int previousValue = this.questVars[i];
+        int previousValue = getQuestVar(i);
+        expandQuestVarSlots(i);
         this.questVars[i] -= dec;
         Grasscutter.getLogger()
                 .debug(
@@ -135,7 +185,8 @@ public class GameMainQuest {
     }
 
     public void randomQuestVar(int i, int low, int high) {
-        int previousValue = this.questVars[i];
+        int previousValue = getQuestVar(i);
+        expandQuestVarSlots(i);
         this.questVars[i] = Utils.random.nextInt(low, high);
         Grasscutter.getLogger()
                 .debug("questVar {} value randomized from {} to {}", i, previousValue, this.questVars[i]);
@@ -144,7 +195,7 @@ public class GameMainQuest {
     }
 
     public void triggerQuestVarAction(int index, int value) {
-        var questManager = this.getQuestManager();
+        var questManager = this.getOwner().getQuestManager();
         questManager.queueEvent(QuestCond.QUEST_COND_QUEST_VAR_EQUAL, index, value);
         questManager.queueEvent(QuestCond.QUEST_COND_QUEST_VAR_GREATER, index, value);
         questManager.queueEvent(QuestCond.QUEST_COND_QUEST_VAR_LESS, index, value);
@@ -356,14 +407,18 @@ public class GameMainQuest {
             return posAndRot;
         }
 
+        int targetOrder = targetQuest.getQuestData().getOrder();
         List<GameQuest> rewindQuests =
                 getChildQuests().values().stream()
                         .filter(
                                 p ->
-                                        (p.getState() == QuestState.QUEST_STATE_UNFINISHED
-                                                        || p.getState() == QuestState.QUEST_STATE_FINISHED)
-                                                && p.getQuestData() != null
-                                                && p.getQuestData().isRewind())
+                                        p.getQuestData() != null
+                                                && p.getQuestData().isRewind()
+                                                && p.getQuestData().getOrder() < targetOrder
+                                                && (p.getState() == QuestState.QUEST_STATE_UNFINISHED
+                                                        || p.getState() == QuestState.QUEST_STATE_FINISHED))
+                        .sorted(Comparator.comparingInt((GameQuest q) -> q.getQuestData().getOrder())
+                                .reversed())
                         .toList();
 
         for (GameQuest quest : rewindQuests) {
@@ -483,13 +538,14 @@ public class GameMainQuest {
         if (avatarData == null) return false;
 
         String avatarPos = avatarData.getPos();
-        QuestData.Guide guide = GameData.getQuestDataMap().get(subId).getGuide();
-        if (guide == null) return false;
+        var questData = GameData.getQuestDataMap().get(subId);
+        QuestData.Guide guide = questData == null ? null : questData.getGuide();
+        if (guide == null || avatarPos == null || avatarPos.isBlank()) return false;
 
         int sceneId = guide.getGuideScene();
         ScriptSceneData fullGlobals =
                 GameData.getScriptSceneDataMap().get("flat.luas.scenes.full_globals.lua.json");
-        if (fullGlobals == null) return false;
+        if (fullGlobals == null || fullGlobals.getScriptObjectList() == null) return false;
 
         ScriptSceneData.ScriptObject dummyPointScript =
                 fullGlobals.getScriptObjectList().get(sceneId + "/scene" + sceneId + "_dummy_points.lua");
@@ -500,7 +556,7 @@ public class GameMainQuest {
 
         List<Float> avatarPosPos = dummyPointMap.get(avatarPos + ".pos");
         List<Float> avatarPosRot = dummyPointMap.get(avatarPos + ".rot");
-        if (avatarPosPos == null) return false;
+        if (!validVector(avatarPosPos) || !validVector(avatarPosRot)) return false;
 
         posAndRot.add(
                 0, new Position(avatarPosPos.get(0), avatarPosPos.get(1), avatarPosPos.get(2))); // position
@@ -508,6 +564,11 @@ public class GameMainQuest {
                 1, new Position(avatarPosRot.get(0), avatarPosRot.get(1), avatarPosRot.get(2))); // rotation
         Grasscutter.getLogger().debug("Successfully loaded rewind data for quest {}.", subId);
         return true;
+    }
+
+    private static boolean validVector(List<Float> vector) {
+        return vector != null && vector.size() == 3
+                && vector.stream().allMatch(value -> value != null && Float.isFinite(value));
     }
 
     /**
@@ -561,9 +622,17 @@ public class GameMainQuest {
     public void checkProgress() {
         for (var quest : getChildQuests().values()) {
             if (quest.getState() == QuestState.QUEST_STATE_UNFINISHED) {
-                questManager.checkQuestAlreadyFulfilled(quest);
+                getOwner().getQuestManager().checkQuestAlreadyFulfilled(quest);
             }
         }
+    }
+
+    public synchronized boolean rememberRegisteredGroup(QuestGroupSuite suite) {
+        if (questGroupSuites == null) questGroupSuites = new ArrayList<>();
+        // Preserve any suite chosen by a previous explicit refresh.
+        if (questGroupSuites.stream().anyMatch(entry -> entry.getScene() == suite.getScene()
+                && entry.getGroup() == suite.getGroup())) return false;
+        return questGroupSuites.add(suite);
     }
 
     public void tryFailSubQuests(QuestContent condType, String paramStr, int... params) {
@@ -579,22 +648,23 @@ public class GameMainQuest {
 
             for (GameQuest subQuestWithCond : subQuestsWithCond) {
                 val failCond = subQuestWithCond.getQuestData().getFailCond();
-
-                if (updateContentProgress(
+                boolean progressChanged = updateContentProgress(
                         getOwner().getServer().getQuestSystem(),
                         subQuestWithCond,
                         failCond,
                         subQuestWithCond.getFailProgressList(),
-                        condType, paramStr, params)) {
-                    getOwner().getSession().send(new PacketQuestProgressUpdateNotify(subQuestWithCond));
-                }
+                        condType, paramStr, params);
 
+                if (progressChanged) getOwner().sendPacket(new PacketQuestProgressUpdateNotify(subQuestWithCond));
                 boolean shouldFail =
                         LogicType.calculate(
                                 subQuestWithCond.getQuestData().getFailCondComb(),
                                 subQuestWithCond.getFailProgressList());
 
                 if (shouldFail) subQuestWithCond.fail();
+                if (progressChanged && subQuestWithCond.getState() == QuestState.QUEST_STATE_UNFINISHED) {
+                    subQuestWithCond.save();
+                }
             }
 
         } catch (Exception e) {
@@ -654,16 +724,14 @@ public class GameMainQuest {
 
             for (GameQuest subQuestWithCond : subQuestsWithCond) {
                 val finishCond = subQuestWithCond.getQuestData().getFinishCond();
-
-                if (updateContentProgress(
+                boolean progressChanged = updateContentProgress(
                         getOwner().getServer().getQuestSystem(),
                         subQuestWithCond,
                         finishCond,
                         subQuestWithCond.getFinishProgressList(),
-                        condType, paramStr, params)) {
-                    getOwner().getSession().send(new PacketQuestProgressUpdateNotify(subQuestWithCond));
-                }
+                        condType, paramStr, params);
 
+                if (progressChanged) getOwner().sendPacket(new PacketQuestProgressUpdateNotify(subQuestWithCond));
                 boolean shouldFinish =
                         LogicType.calculate(
                                 subQuestWithCond.getQuestData().getFinishCondComb(),
@@ -685,6 +753,9 @@ public class GameMainQuest {
                 }
 
                 if (shouldFinish) subQuestWithCond.finish();
+                if (progressChanged && subQuestWithCond.getState() == QuestState.QUEST_STATE_UNFINISHED) {
+                    subQuestWithCond.save();
+                }
             }
         } catch (Exception e) {
             Grasscutter.getLogger().debug("An error occurred while trying to finish quest.", e);

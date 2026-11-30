@@ -413,6 +413,11 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
                     .getQuestManager()
                     .queueEvent(
                             QuestContent.QUEST_CONTENT_OBTAIN_ITEM, result.getItemId(), result.getCount());
+            if (result.getItemType() == ItemType.ITEM_MATERIAL) {
+                getPlayer()
+                        .getQuestManager()
+                        .queueEvent(QuestContent.QUEST_CONTENT_OBTAIN_MATERIAL_WITH_SUBTYPE, result.getItemId());
+            }
             if (result.getItemType() == ItemType.ITEM_RELIQUARY && result.getItemData() != null) {
                 int rank = result.getItemData().getRankLevel();
                 getPlayer().getPlayerProgress().addHandbookReliquaryHistory(rank, 1);

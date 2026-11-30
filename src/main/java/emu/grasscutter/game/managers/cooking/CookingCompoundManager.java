@@ -2,7 +2,6 @@ package emu.grasscutter.game.managers.cooking;
 
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.GameData;
-import emu.grasscutter.data.common.ItemParamData;
 import emu.grasscutter.data.excels.CompoundData;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.inventory.InventoryGrantBuilder;
@@ -133,16 +132,14 @@ public class CookingCompoundManager extends BasePlayerManager {
         CompoundData compound = GameData.getCompoundDataMap().get(id);
         var activeCompounds = player.getActiveCookCompounds();
 
-        // check whether the compound is available
-        // TODO:add other compounds,see my pr for detail
-        if (compound == null || count <= 0 || !unlocked.contains(id)) {
+        if (compound == null || !unlocked.contains(id) || count <= 0
+                || compound.getInputVec() == null || compound.getInputVec().isEmpty()) {
             player.sendPacket(new PacketPlayerCompoundMaterialRsp(Retcode.RET_FAIL_VALUE));
             return;
         }
-        // check whether the queue is full
-        var queue = activeCompounds.get(id);
-        int queued = queue == null ? 0 : queue.getTotalCount();
-        if ((long) queued + count > compound.getQueueSize()) {
+        ActiveCookCompoundData queue = activeCompounds.get(id);
+        int queuedCount = queue == null ? 0 : queue.getTotalCount();
+        if ((long) queuedCount + count > compound.getQueueSize()) {
             player.sendPacket(new PacketPlayerCompoundMaterialRsp(Retcode.RET_COMPOUND_QUEUE_FULL_VALUE));
             return;
         }
@@ -152,20 +149,19 @@ public class CookingCompoundManager extends BasePlayerManager {
                     new PacketPlayerCompoundMaterialRsp(Retcode.RET_ITEM_COUNT_NOT_ENOUGH_VALUE));
             return;
         }
-        ActiveCookCompoundData c;
         int currentTime = Utils.getCurrentSeconds();
         if (queue != null) {
-            c = queue;
-            c.addCompound(count, currentTime);
+            queue.addCompound(count, currentTime);
         } else {
-            c = new ActiveCookCompoundData(id, compound.getCostTime(), count, currentTime);
-            activeCompounds.put(id, c);
+            queue = new ActiveCookCompoundData(id, compound.getCostTime(), count, currentTime);
+            activeCompounds.put(id, queue);
         }
+        save();
         var data = CompoundQueueData.newBuilder()
                 .setCompoundId(id)
-                .setWaitCount(c.getOutputCount(currentTime))
-                .setOutputCount(c.getWaitCount(currentTime))
-                .setOutputTime(c.getOutputTime(currentTime))
+                .setWaitCount(queue.getOutputCount(currentTime))
+                .setOutputCount(queue.getWaitCount(currentTime))
+                .setOutputTime(queue.getOutputTime(currentTime))
                 .build();
         player.sendPacket(new PacketPlayerCompoundMaterialRsp(data));
         markQueueNotified(currentTime);
@@ -175,6 +171,9 @@ public class CookingCompoundManager extends BasePlayerManager {
         ensureInitialized();
         var activeCompounds = player.getActiveCookCompounds();
         int now = Utils.getCurrentSeconds();
+        Map<Integer, Integer> rewards = new LinkedHashMap<>();
+        List<ActiveCookCompoundData> claimable = new ArrayList<>();
+
         Collection<Integer> targets;
         if (req.getCompoundId() != 0) {
             targets = List.of(req.getCompoundId());
@@ -200,67 +199,60 @@ public class CookingCompoundManager extends BasePlayerManager {
                         targets,
                         activeCompounds.keySet());
 
-        var ready = new ArrayList<ActiveCookCompoundData>();
-        Map<Integer, Integer> amounts = new LinkedHashMap<>();
-        var rewards = new ArrayList<GameItem>();
+        List<GameItem> grants = new ArrayList<>();
         try {
             for (int id : targets) {
-                var queue = activeCompounds.get(id);
+                ActiveCookCompoundData queue = activeCompounds.get(id);
                 if (queue == null) continue;
                 int quantity = queue.getOutputCount(now);
                 if (quantity <= 0) continue;
+
                 var compound = GameData.getCompoundDataMap().get(id);
-                if (compound != null && collectOutput(compound.getOutputVec(), quantity, amounts)) {
-                    ready.add(queue);
+                if (compound == null || compound.getOutputVec() == null
+                        || compound.getOutputVec().stream().noneMatch(item -> item.getId() > 0)) {
+                    sendOutputResult(List.of(), Retcode.RET_FAIL_VALUE);
+                    return;
                 }
+                for (var item : compound.getOutputVec()) {
+                    if (item.getId() <= 0) continue; // The original tables include empty padding rows.
+                    if (item.getCount() <= 0) {
+                        sendOutputResult(List.of(), Retcode.RET_FAIL_VALUE);
+                        return;
+                    }
+                    rewards.merge(item.getId(), Math.multiplyExact(item.getCount(), quantity), Math::addExact);
+                }
+                claimable.add(queue);
             }
-            amounts.forEach((id, count) -> rewards.addAll(
-                    InventoryGrantBuilder.create(GameData.getItemDataMap().get(id), count, 1)));
-        } catch (IllegalArgumentException | ArithmeticException invalidOutput) {
-            sendOutputResponse(List.of(), Retcode.RET_FAIL_VALUE);
-            return;
-        }
-        if (ready.isEmpty()) {
-            sendOutputResponse(List.of(), Retcode.RET_COMPOUND_NOT_FINISH_VALUE);
+            for (var entry : rewards.entrySet()) {
+                grants.addAll(InventoryGrantBuilder.create(
+                        GameData.getItemDataMap().get(entry.getKey()), entry.getValue(), 1));
+            }
+        } catch (ArithmeticException | IllegalArgumentException invalidGrant) {
+            sendOutputResult(List.of(), Retcode.RET_FAIL_VALUE);
             return;
         }
 
-        var receipt = player.getInventory().addItems(rewards, ActionReason.Compound);
-        if (!receipt.allAccepted()) {
-            sendOutputResponse(List.of(), Retcode.RET_ITEM_EXCEED_LIMIT_VALUE);
+        if (claimable.isEmpty()) {
+            sendOutputResult(List.of(), Retcode.RET_COMPOUND_NOT_FINISH_VALUE);
             return;
         }
-        for (var queue : ready) {
+        if (!player.getInventory().addItems(grants, ActionReason.Compound).allAccepted()) {
+            sendOutputResult(List.of(), Retcode.RET_ITEM_EXCEED_LIMIT_VALUE);
+            return;
+        }
+
+        for (var queue : claimable) {
             queue.takeCompound(now);
             if (queue.getTotalCount() == 0) activeCompounds.remove(queue.getCompoundId());
         }
-        player.save();
-        sendOutputResponse(
-                amounts.entrySet().stream()
-                        .map(output -> ItemParam.newBuilder().setItemId(output.getKey())
-                                .setCount(output.getValue()).build())
-                        .toList(),
-                Retcode.RET_SUCC_VALUE);
+        save();
+        sendOutputResult(rewards.entrySet().stream()
+                .map(item -> ItemParam.newBuilder().setItemId(item.getKey()).setCount(item.getValue()).build())
+                .toList(), Retcode.RET_SUCC_VALUE);
     }
 
-    private static boolean collectOutput(
-            List<ItemParamData> output, int quantity, Map<Integer, Integer> amounts) {
-        if (output == null) return false;
-        boolean hasOutput = false;
-        for (var item : output) {
-            if (item != null && item.getId() == 0 && item.getCount() == 0) continue;
-            if (item == null || item.getId() <= 0 || item.getCount() <= 0) {
-                throw new IllegalArgumentException("Invalid compound output");
-            }
-            amounts.merge(item.getId(), Math.multiplyExact(item.getCount(), quantity), Math::addExact);
-            hasOutput = true;
-        }
-        return hasOutput;
-    }
-
-    private void sendOutputResponse(List<ItemParam> items, int retcode) {
+    private void sendOutputResult(List<ItemParam> items, int retcode) {
         player.sendPacket(new PackageTakeCompoundOutputRsp(items, retcode));
-        // Client keeps a local queue copy; always push the latest after claim.
         notifyQueue(true);
     }
 
