@@ -536,7 +536,14 @@ public class World implements Iterable<Player> {
         }
 
         if (oldScene != null && newScene != null && newScene != oldScene) {
-            newScene.setPrevScenePoint(oldScene.getPrevScenePoint());
+            synchronized (newScene) {
+                var currentDungeon = newScene.getDungeonManager();
+                boolean joinsExistingDungeon = teleportProperties.getTeleportType() == TeleportType.DUNGEON
+                        && currentDungeon != null
+                        && currentDungeon.getDungeonData().getId() == teleportProperties.getDungeonId()
+                        && newScene.getPlayerCount() > 1;
+                if (!joinsExistingDungeon) newScene.setPrevScenePoint(oldScene.getPrevScenePoint());
+            }
         }
 
         // Teleport packet — remap client scene art for domains without client assets

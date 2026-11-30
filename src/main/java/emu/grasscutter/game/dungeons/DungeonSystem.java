@@ -123,15 +123,18 @@ public final class DungeonSystem extends BaseGameSystem {
             player.setPrevSceneForDungeon(origin.getId());
             player.setPrevPosForDungeon(originPos);
         }
-        if (savePrevious && origin != null) {
-            scene.setPrevScene(
-                    origin.getSceneType() == SceneType.SCENE_WORLD ? origin.getId() : origin.getPrevScene());
-        }
         synchronized (scene) {
             var currentRun = scene.getDungeonManager();
             boolean joinsExistingRun = currentRun != null
                     && currentRun.getDungeonData().getId() == dungeonId
                     && scene.getPlayerCount() > 1;
+            if (savePrevious && !joinsExistingRun) {
+                if (origin != null) {
+                    scene.setPrevScene(origin.getSceneType() == SceneType.SCENE_WORLD
+                            ? origin.getId() : origin.getPrevScene());
+                }
+                scene.setPrevScenePoint(pointId);
+            }
             if (!joinsExistingRun) {
                 scene.setDungeonManager(new DungeonManager(scene, data));
                 MissingDomainFallbackManager.install(scene, data);
@@ -142,7 +145,6 @@ public final class DungeonSystem extends BaseGameSystem {
             DomainDungeonHelper.onPlayerEnterDomain(player);
         }
 
-        if (savePrevious) scene.setPrevScenePoint(pointId);
         return true;
     }
 
