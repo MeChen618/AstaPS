@@ -277,7 +277,13 @@ public final class IceCreatureSystem {
      * gives the cost back, and the value survives relogs because the creatures do.
      */
     public static float materialLeft(Player player) {
-        return materialLeft(IceCreatureConfig.get().getMaterialLimit(), player.getIceCreatures());
+        return materialLeft(IceCreatureConfig.get(), player.getIceCreatures());
+    }
+
+    static float materialLeft(IceCreatureConfig config, List<IceCreatureRecord> records) {
+        return config.hasUnlimitedMaterial()
+                ? config.getMaterialLimit()
+                : materialLeft(config.getMaterialLimit(), records);
     }
 
     static float materialLeft(float limit, List<IceCreatureRecord> records) {

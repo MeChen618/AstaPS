@@ -160,6 +160,7 @@ public final class ResourceLoader {
                 pair ->
                         Grasscutter.getLogger()
                                 .error("Error loading resource file: " + pair.left(), pair.right()));
+        emu.grasscutter.game.icecreature.IceCreatureResources.loadMissingGadgets();
         long endTime = System.nanoTime();
         long ns = (endTime - startTime);
         Grasscutter.getLogger().debug("Loading resources took " + ns + "ns == " + ns / 1000000 + "ms");

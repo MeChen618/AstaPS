@@ -85,6 +85,17 @@ public class Player implements PlayerHook, FieldFetch {
     @Getter private String nickname;
     @Getter private String signature;
     @Getter private int headImage;
+    /** Beyond's built-in portrait selection is independent of the Teyvat selection. */
+    @Getter private int beyondProfilePictureId;
+    @Getter @Setter private long beyondAvatarGuid;
+    private emu.grasscutter.game.beyond.BeyondInventoryState beyondInventory;
+
+    public synchronized emu.grasscutter.game.beyond.BeyondInventoryState getBeyondInventory() {
+        if (beyondInventory == null) beyondInventory = new emu.grasscutter.game.beyond.BeyondInventoryState();
+        return beyondInventory;
+    }
+    @Transient @Getter @Setter private boolean beyondPartyActive;
+    @Transient @Getter @Setter private int beyondPartyPreviousIndex;
     @Getter private int profileFrameId = 100011;
     @Getter private Map<Integer, Set<Integer>> sceneTags;
     @Getter private int nameCardId = 210001;
@@ -95,6 +106,9 @@ public class Player implements PlayerHook, FieldFetch {
     // Written and read only as a pair, unlike prevScene, which entering a home also overwrites.
     @Getter @Setter private Position prevPosForDungeon;
     @Getter @Setter private int prevSceneForDungeon;
+    @Getter @Setter private int prevSceneForBeyond;
+    @Getter @Setter private Position prevPosForBeyond;
+    @Getter @Setter private Position prevRotForBeyond;
     @Getter private Position rotation;
     @Getter private PlayerBirthday birthday;
     @Getter private PlayerCodex codex;
@@ -579,6 +593,11 @@ public class Player implements PlayerHook, FieldFetch {
     public void setNickname(String nickName) {
         this.nickname = nickName;
         this.updateProfile();
+    }
+
+    public void setBeyondProfilePictureId(int picture) {
+        this.beyondProfilePictureId = picture;
+        this.save();
     }
 
     public void setHeadImage(int picture) {
@@ -1296,6 +1315,7 @@ public class Player implements PlayerHook, FieldFetch {
             .setMpSettingType(this.getMpSetting())
             .setNameCardId(this.getNameCardId() == 0 || this.getNameCardId() == 210001 ? 210003 : this.getNameCardId())
             .setSignature(this.getSignature())
+            .setBeyondProfilePicture(emu.grasscutter.game.beyond.BeyondPlayerProfiles.picture(this))
             .setProfilePicture(ProfilePictureHelper.toProto(this.getHeadImage()).toBuilder().setProfileFrameId(this.getProfileFrameId()).build());
 
         if (this.getWorld() != null) {
@@ -1854,10 +1874,15 @@ public class Player implements PlayerHook, FieldFetch {
         session.send(new PacketAvatarDataNotify(this));
         session.send(new PacketCraftingAvatarDataNotify());
         session.send(new PacketAvatarWeaponSkinDataNotify(this));
+        session.send(new PacketBeyondAvatarCostumeDataNotify(this));
+        session.send(new PacketBeyondInventoryDataNotify(this));
+        session.send(new PacketBeyondGachaBriefInfoNotify());
         // 登录时下发头像/头像框数据：否则重登后个人主页的头像框会显示成"?"，要重新应用一次才恢复。
         // (HandlerMiao21517 修复头像框时发的也是这一组：25989+6326+4162。)
         session.send(new PacketBeyondProfilePictureDataNotify(this));
-        session.send(new PacketBeyondPlayerDetailRsp(this));
+        session.send(new PacketBeyondHallTemplatesNotify());
+        session.send(new PacketBeyondHallUnlockNotify());
+        session.send(new PacketBeyondHandbookDataNotify());
         session.send(new PacketGetPlayerSocialDetailRsp(this.getSocialDetail(), 0));
 
         this.getProgressManager().onPlayerLogin();

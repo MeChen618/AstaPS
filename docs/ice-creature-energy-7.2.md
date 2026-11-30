@@ -1,11 +1,15 @@
 # 7.2 Ice Creature wheel and Kresnik energy
 
+The later [7.2 type and limit fix](ice-creature-7.2-types-limits.md) adds the missing
+lamp and pickaxe to resource packs based on 7.1 and provides configurable server caps.
+
 The wheel was empty because `IceCreatureDataNotify` and `IceCreatureSetTypeGadgetReq` were
 disabled (CmdId 0), and their schemas still described 7.1. The placement response and standing
 creature list also used parked or obsolete fields. The local patch enables the 7.2 wheel data
 and selection routes and corrects the build request, response, gadget info and restoration envelope.
 
-All ten resource types with an `order` are offered, including their configured alternate looks.
+All resource types with an `order` are offered, including their configured alternate looks
+and the two supplemented 7.2 types.
 Quest/activity-only rows stay outside the wheel. Valid selections and auto-replace preferences
 are kept on the player; an invalid gadget, mismatched type or unknown enum cannot replace them.
 
@@ -68,7 +72,8 @@ verify that the energy command sends the actual team global-value packet.
 The isolated nonintegration test run passed: 1699 passed, zero failures/errors and four skipped. The two
 existing daily-commission test fixtures now use the game's reset-day helper instead of the
 calendar date, so their expected stored day is valid between midnight and 04:00 too. No daily
-commission runtime code changed. The actual local resource audit covers ten wheel types with sixteen gadgets. The test JAR passes ZIP integrity.
+commission runtime code changed. Before the later 7.2 supplementation, the local resource audit covered
+ten wheel types with sixteen gadgets. The test JAR passes ZIP integrity.
 
 After restarting with `ServerStart.cmd`, relog, open the Ice Creature selection page, select a
 non-cube type and alternate look, place it, and verify the choice after another relog. Run

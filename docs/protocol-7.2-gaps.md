@@ -2,6 +2,12 @@
 
 Only messages the server code uses are listed.
 
+The following audit predates the [Ice Creature wheel repair](ice-creature-energy-7.2.md)
+and [Beyond services](beyond-services-7.2.md). The wheel's 27355/6439 routes and
+placement/restoration fields are now enabled/corrected. Portrait lists, appearance
+selection and the documented Beyond handlers now use the supplied 7.2 schemas;
+their older entries below describe the original audit rather than current bindings.
+
 ## Verified bindings in this update
 
 The initial recovery verified 40 CmdId bindings: enabled 34 missing bindings and corrected 6 stale active bindings. Corrected 80 field numbers. 30 corrections come from matched original native field accesses; the others use verified current named fields, including ascension and the swapped home resource value/capacity. Three conflicting legacy fields were moved to unused compatibility slots rather than overwriting the confirmed roles.
