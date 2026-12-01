@@ -20,8 +20,12 @@ final class QuestDefaultConfigurationTest {
         try {
             GAME_OPTIONS.questing = fresh.server.game.gameOptions.questing;
             SERVER.game.enableScriptInBigWorld = fresh.server.game.enableScriptInBigWorld;
-            var quest = new GameQuest(null, JsonUtils.decode(
-                    "{subId:35101,mainId:351,finishCond:[],failCond:[]}", QuestData.class));
+            var quest =
+                    new GameQuest(
+                            null,
+                            JsonUtils.decode(
+                                    "{subId:35101,mainId:351,finishCond:[],failCond:[]}",
+                                    QuestData.class));
 
             assertTrue(QuestManager.isQuestingActive());
             assertTrue(QuestManager.isQuestVisible(quest));
@@ -44,9 +48,12 @@ final class QuestDefaultConfigurationTest {
     @Test
     void explicitOptOutAndLegacyQuestOptionsSurviveConfigLoading() {
         for (String name : new String[] {"questing", "questOptions"}) {
-            var config = JsonUtils.decode(
-                    "{server:{game:{gameOptions:{" + name + ":{enabled:false}}}}}",
-                    ConfigContainer.class);
+            var config =
+                    JsonUtils.decode(
+                            "{server:{game:{gameOptions:{"
+                                    + name
+                                    + ":{enabled:false}}}}}",
+                            ConfigContainer.class);
             assertFalse(config.server.game.gameOptions.questing.enabled);
             assertFalse(config.server.game.gameOptions.questing.triggerAllOnLogin);
         }

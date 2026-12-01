@@ -49,7 +49,8 @@ public final class QuestManager extends BasePlayerManager {
                     new ThreadPoolExecutor.CallerRunsPolicy());
 
     public static long getQuestKey(int mainQuestId) {
-        QuestEncryptionKey questEncryptionKey = GameData.getMainQuestEncryptionMap().get(mainQuestId);
+        QuestEncryptionKey questEncryptionKey =
+                GameData.getMainQuestEncryptionMap().get(mainQuestId);
         return questEncryptionKey != null ? questEncryptionKey.getEncryptionKey() : 0L;
     }
 
@@ -66,10 +67,12 @@ public final class QuestManager extends BasePlayerManager {
                     List.of(
                             31101, // Quest which holds talks 30902 and 30904.
                             35001, // Quest which unlocks world border and starts act 2.
-                            30901, // Quest which is completed upon finishing all 3 initial dungeons.
+                            30901, // Quest which is completed upon finishing all 3 initial
+                            // dungeons.
                             30903, // Quest which is finished when re-entering scene 3. (home world)
                             30904, // Quest which unlocks the Adventurers' Guild
-                            46904, // Quest which is required to be started, but not completed for 31101's talks
+                            46904, // Quest which is required to be started, but not completed for
+                            // 31101's talks
                             // to begin.
                             // This quest is related to obtaining your first Anemoculus.
 
@@ -79,7 +82,8 @@ public final class QuestManager extends BasePlayerManager {
 
                             // These quests currently have bugged triggers.
                             30700, // Quest which is responsible for unlocking Crash Course.
-                            30800, // Quest which is responsible for unlocking Sparks Amongst the Pages.
+                            30800, // Quest which is responsible for unlocking Sparks Amongst the
+                            // Pages.
                             47001,
                             47002,
                             47003,
@@ -101,10 +105,14 @@ public final class QuestManager extends BasePlayerManager {
         return SERVER.game.enableScriptInBigWorld && GAME_OPTIONS.questing.enabled;
     }
 
-    /** Whether this quest is shown to the client: questing is on, or its line was added by command. */
+    /**
+     * Whether this quest is shown to the client: questing is on, or its line was added by command.
+     */
     public static boolean isQuestVisible(GameQuest quest) {
         return isQuestingActive()
-                || (quest != null && quest.getMainQuest() != null && quest.getMainQuest().isAddedByCommand());
+                || (quest != null
+                        && quest.getMainQuest() != null
+                        && quest.getMainQuest().isAddedByCommand());
     }
 
     /** Checks if questing can be enabled. */
@@ -140,12 +148,14 @@ public final class QuestManager extends BasePlayerManager {
      * Completes an exact hand-in during quest event processing. Validate the active authored
      * objective before accepting payment, including objectives without an activation exec.
      */
-    public synchronized boolean tryCompleteExactItemGiving(int givingId, BooleanSupplier submitItems) {
-        var pending = getActiveMainQuests().stream()
-                .flatMap(main -> main.getActiveQuests().stream())
-                .filter(QuestManager::isQuestVisible)
-                .filter(quest -> hasPendingExactGiving(quest, givingId))
-                .toList();
+    public synchronized boolean tryCompleteExactItemGiving(
+            int givingId, BooleanSupplier submitItems) {
+        var pending =
+                getActiveMainQuests().stream()
+                        .flatMap(main -> main.getActiveQuests().stream())
+                        .filter(QuestManager::isQuestVisible)
+                        .filter(quest -> hasPendingExactGiving(quest, givingId))
+                        .toList();
         if (pending.isEmpty() || !submitItems.getAsBoolean()) return false;
 
         // Record progress before another request can charge for this objective.
@@ -169,7 +179,8 @@ public final class QuestManager extends BasePlayerManager {
         if (progress == null || progress.length != conditions.size()) return false;
         for (int i = 0; i < conditions.size(); i++) {
             var condition = conditions.get(i);
-            if (condition == null || condition.getType() != QuestContent.QUEST_CONTENT_FINISH_ITEM_GIVING
+            if (condition == null
+                    || condition.getType() != QuestContent.QUEST_CONTENT_FINISH_ITEM_GIVING
                     || progress[i] != 0) continue;
             var params = condition.getParam();
             if (params != null && params.length >= 2 && params[0] == givingId && params[1] == 0) {
@@ -349,28 +360,29 @@ public final class QuestManager extends BasePlayerManager {
     public void startMainQuestIfUnlinked(int mainQuestId) {
         if (!canStartMainQuestIfUnlinked(mainQuestId)) return;
 
-        Grasscutter.getLogger().debug("Starting main quest {} for uid {}", mainQuestId, player.getUid());
+        Grasscutter.getLogger()
+                .debug("Starting main quest {} for uid {}", mainQuestId, player.getUid());
         this.startMainQuest(mainQuestId);
     }
 
     void resumeMainQuestHandoffs() {
         this.getMainQuests().values().stream()
-                .filter(q -> q.isFinished()
-                        || q.getState() == ParentQuestState.PARENT_QUEST_STATE_FINISHED)
+                .filter(q ->
+                        q.isFinished()
+                                || q.getState() == ParentQuestState.PARENT_QUEST_STATE_FINISHED)
                 .toList()
-                .forEach(
-                        q -> {
-                            try {
-                                q.tryStartFollowingQuests();
-                            } catch (RuntimeException e) {
-                                Grasscutter.getLogger()
-                                        .error(
-                                                "Could not resume main quest handoff: uid={} main={}",
-                                                player.getUid(),
-                                                q.getParentQuestId(),
-                                                e);
-                            }
-                        });
+                .forEach(q -> {
+                    try {
+                        q.tryStartFollowingQuests();
+                    } catch (RuntimeException e) {
+                        Grasscutter.getLogger()
+                                .error(
+                                        "Could not resume main quest handoff: uid={} main={}",
+                                        player.getUid(),
+                                        q.getParentQuestId(),
+                                        e);
+                    }
+                });
     }
 
     /**
@@ -379,7 +391,8 @@ public final class QuestManager extends BasePlayerManager {
      * null activity manager.
      */
     public void onActivitiesReady() {
-        if (isQuestingActive()) eventExecutor.submit(() -> LiyueActFourEntrySupport.resumeNextChapter(this));
+        if (isQuestingActive())
+            eventExecutor.submit(() -> LiyueActFourEntrySupport.resumeNextChapter(this));
     }
 
     public void onLogin() {
@@ -451,7 +464,8 @@ public final class QuestManager extends BasePlayerManager {
         lastReadySceneId = sceneId;
         if (previous == 0) {
             int windriseTalk = WindriseTalkRecovery.completedTalk(getMainQuestById(311));
-            if (windriseTalk > 0) this.queueEvent(QuestContent.QUEST_CONTENT_COMPLETE_TALK, windriseTalk);
+            if (windriseTalk > 0)
+                this.queueEvent(QuestContent.QUEST_CONTENT_COMPLETE_TALK, windriseTalk);
         } else if (previous != sceneId) {
             this.queueEvent(QuestContent.QUEST_CONTENT_LEAVE_SCENE, previous);
         }
@@ -461,9 +475,10 @@ public final class QuestManager extends BasePlayerManager {
         long previousMinute = lastTimeVarCheck;
         if (currentMinute == previousMinute) return;
         lastTimeVarCheck = currentMinute;
-        boolean checkDays = previousMinute < 0
-                || ConversionUtils.gameTimeToDays(currentMinute)
-                        != ConversionUtils.gameTimeToDays(previousMinute);
+        boolean checkDays =
+                previousMinute < 0
+                        || ConversionUtils.gameTimeToDays(currentMinute)
+                                != ConversionUtils.gameTimeToDays(previousMinute);
 
         var timers = player.getActiveQuestTimers();
         List<Integer> hourChecks = new ArrayList<>();
@@ -500,15 +515,18 @@ public final class QuestManager extends BasePlayerManager {
     public void enableQuests() {
         GameData.getBeginCondQuestMap()
                 .keySet()
-                .forEach(
-                        x -> {
-                            if (x.contains("QUEST_COND_STATE_NOT_EQUAL"))
-                                this.triggerEvent(
-                                        QuestCond.QUEST_COND_STATE_NOT_EQUAL, null, Integer.parseInt(x.substring(26)));
-                            if (x.contains("QUEST_COND_STATE_EQUAL"))
-                                this.triggerEvent(
-                                        QuestCond.QUEST_COND_STATE_EQUAL, null, Integer.parseInt(x.substring(22)));
-                        });
+                .forEach(x -> {
+                    if (x.contains("QUEST_COND_STATE_NOT_EQUAL"))
+                        this.triggerEvent(
+                                QuestCond.QUEST_COND_STATE_NOT_EQUAL,
+                                null,
+                                Integer.parseInt(x.substring(26)));
+                    if (x.contains("QUEST_COND_STATE_EQUAL"))
+                        this.triggerEvent(
+                                QuestCond.QUEST_COND_STATE_EQUAL,
+                                null,
+                                Integer.parseInt(x.substring(22)));
+                });
         this.triggerEvent(QuestCond.QUEST_COND_NONE, null, 0);
         this.triggerEvent(QuestCond.QUEST_COND_PLAYER_LEVEL_EQUAL_GREATER, null, player.getLevel());
     }
@@ -516,9 +534,12 @@ public final class QuestManager extends BasePlayerManager {
     static List<QuestData> questsAtOrBelowAdventureRank(int rank) {
         var candidates = new LinkedHashSet<QuestData>();
         var level = PlayerProperty.PROP_PLAYER_LEVEL;
-        for (int threshold = level.getMin(); threshold <= Math.min(rank, level.getMax()); threshold++) {
-            var quests = GameData.getQuestDataByConditions(
-                    QuestCond.QUEST_COND_PLAYER_LEVEL_EQUAL_GREATER, threshold, null);
+        for (int threshold = level.getMin();
+                threshold <= Math.min(rank, level.getMax());
+                threshold++) {
+            var quests =
+                    GameData.getQuestDataByConditions(
+                            QuestCond.QUEST_COND_PLAYER_LEVEL_EQUAL_GREATER, threshold, null);
             if (quests != null) candidates.addAll(quests);
         }
         return List.copyOf(candidates);
@@ -558,10 +579,15 @@ public final class QuestManager extends BasePlayerManager {
 
     public void incQuestGlobalVarValue(int variable, int inc) {
         var prevVal = getQuestGlobalVarValue(variable);
-        var newVal = getPlayer().getQuestGlobalVariables().compute(variable, (k, v) -> prevVal + inc);
+        var newVal =
+                getPlayer().getQuestGlobalVariables().compute(variable, (k, v) -> prevVal + inc);
 
         Grasscutter.getLogger()
-                .debug("Incremented questGlobalVar {} value from {} to {}", variable, prevVal, newVal);
+                .debug(
+                        "Incremented questGlobalVar {} value from {} to {}",
+                        variable,
+                        prevVal,
+                        newVal);
         this.triggerQuestGlobalVarAction(variable, newVal);
     }
 
@@ -572,7 +598,11 @@ public final class QuestManager extends BasePlayerManager {
         var newVal = getQuestGlobalVarValue(variable);
 
         Grasscutter.getLogger()
-                .debug("Decremented questGlobalVar {} value from {} to {}", variable, prevVal, newVal);
+                .debug(
+                        "Decremented questGlobalVar {} value from {} to {}",
+                        variable,
+                        prevVal,
+                        newVal);
         this.triggerQuestGlobalVarAction(variable, newVal);
     }
 
@@ -675,10 +705,12 @@ public final class QuestManager extends BasePlayerManager {
         // Create main quest if it doesnt exist
         if (mainQuest == null) {
             var parentData = GameData.getMainQuestDataMap().get(questConfig.getMainId());
-            if (parentData == null || parentData.getSubQuests() == null
+            if (parentData == null
+                    || parentData.getSubQuests() == null
                     || Arrays.stream(parentData.getSubQuests())
                             .noneMatch(child -> child.getSubId() == questConfig.getSubId())) {
-                Grasscutter.getLogger().warn("Missing parent quest data for subquest {}", questConfig.getSubId());
+                Grasscutter.getLogger()
+                        .warn("Missing parent quest data for subquest {}", questConfig.getSubId());
                 return null;
             }
             mainQuest = addMainQuest(questConfig, byCommand);
@@ -737,9 +769,10 @@ public final class QuestManager extends BasePlayerManager {
         Grasscutter.getLogger().trace("Trigger Event {}, {}, {}", condType, paramStr, params);
         MondstadtStoryQuestSupport.onConditionEvent(this, condType, params);
         LiyueActFourEntrySupport.onConditionEvent(this, condType, params);
-        var potentialQuests = condType == QuestCond.QUEST_COND_PLAYER_LEVEL_EQUAL_GREATER
-                ? questsAtOrBelowAdventureRank(player.getLevel())
-                : GameData.getQuestDataByConditions(condType, params[0], paramStr);
+        var potentialQuests =
+                condType == QuestCond.QUEST_COND_PLAYER_LEVEL_EQUAL_GREATER
+                        ? questsAtOrBelowAdventureRank(player.getLevel())
+                        : GameData.getQuestDataByConditions(condType, params[0], paramStr);
         if (potentialQuests == null || potentialQuests.isEmpty()) {
             return;
         }
@@ -747,65 +780,68 @@ public final class QuestManager extends BasePlayerManager {
         var questSystem = getPlayer().getServer().getQuestSystem();
         var owner = getPlayer();
 
-        potentialQuests.forEach(
-                questData -> {
-                    if (this.wasSubQuestStarted(questData)) {
-                        return;
+        potentialQuests.forEach(questData -> {
+            if (this.wasSubQuestStarted(questData)) {
+                return;
+            }
+            val acceptCond = questData.getAcceptCond();
+            acceptProgressLists.putIfAbsent(questData.getId(), new int[acceptCond.size()]);
+            for (int i = 0; i < acceptCond.size(); i++) {
+                val condition = acceptCond.get(i);
+                // Quest-state conditions are live gates. An earlier NOT_EQUAL
+                // may become false before the other prerequisite finishes.
+                boolean liveQuestState =
+                        condition.getType() == QuestCond.QUEST_COND_STATE_EQUAL
+                                || condition.getType() == QuestCond.QUEST_COND_STATE_NOT_EQUAL;
+                if (condition.getType() == condType || liveQuestState) {
+                    boolean result =
+                            questSystem.triggerCondition(
+                                    owner, questData, condition, paramStr, params);
+                    int[] progress = acceptProgressLists.get(questData.getId());
+                    if (liveQuestState) {
+                        QuestProgress.recordCurrent(progress, i, result);
+                    } else {
+                        QuestProgress.recordMatch(progress, i, result);
                     }
-                    val acceptCond = questData.getAcceptCond();
-                    acceptProgressLists.putIfAbsent(questData.getId(), new int[acceptCond.size()]);
-                    for (int i = 0; i < acceptCond.size(); i++) {
-                        val condition = acceptCond.get(i);
-                        // Quest-state conditions are live gates. An earlier NOT_EQUAL
-                        // may become false before the other prerequisite finishes.
-                        boolean liveQuestState =
-                                condition.getType() == QuestCond.QUEST_COND_STATE_EQUAL
-                                        || condition.getType() == QuestCond.QUEST_COND_STATE_NOT_EQUAL;
-                        if (condition.getType() == condType || liveQuestState) {
-                            boolean result =
-                                    questSystem.triggerCondition(owner, questData, condition, paramStr, params);
-                            int[] progress = acceptProgressLists.get(questData.getId());
-                            if (liveQuestState) {
-                                QuestProgress.recordCurrent(progress, i, result);
-                            } else {
-                                QuestProgress.recordMatch(progress, i, result);
-                            }
-                        }
-                    }
+                }
+            }
 
-                    boolean shouldAccept =
-                            LogicType.calculate(
-                                    questData.getAcceptCondComb(), acceptProgressLists.get(questData.getId()));
-                    if (this.loggedQuests.contains(questData.getId())) {
-                        Grasscutter.getLogger()
-                                .debug(
-                                        ">>> Quest {} will be {} as a result of event trigger {} ({}, {}).",
-                                        questData.getId(),
-                                        shouldAccept ? "accepted" : "not accepted",
-                                        condType.name(),
-                                        paramStr,
-                                        Arrays.stream(params)
-                                                .mapToObj(String::valueOf)
-                                                .collect(Collectors.joining(", ")));
-                        for (var i = 0; i < acceptCond.size(); i++) {
-                            var condition = acceptCond.get(i);
-                            Grasscutter.getLogger()
-                                    .debug(
-                                            "^ Condition {} has params {} with result {}.",
-                                            condition.getType().name(),
-                                            Arrays.stream(condition.getParam())
-                                                    .filter(value -> value > 0)
-                                                    .mapToObj(String::valueOf)
-                                                    .collect(Collectors.joining(", ")),
-                                            acceptProgressLists.get(questData.getId())[i] == 1 ? "success" : "failure");
-                        }
-                    }
+            boolean shouldAccept =
+                    LogicType.calculate(
+                            questData.getAcceptCondComb(),
+                            acceptProgressLists.get(questData.getId()));
+            if (this.loggedQuests.contains(questData.getId())) {
+                Grasscutter.getLogger()
+                        .debug(
+                                ">>> Quest {} will be {} as a result of event trigger {} ({}, {}).",
+                                questData.getId(),
+                                shouldAccept ? "accepted" : "not accepted",
+                                condType.name(),
+                                paramStr,
+                                Arrays.stream(params)
+                                        .mapToObj(String::valueOf)
+                                        .collect(Collectors.joining(", ")));
+                for (var i = 0; i < acceptCond.size(); i++) {
+                    var condition = acceptCond.get(i);
+                    Grasscutter.getLogger()
+                            .debug(
+                                    "^ Condition {} has params {} with result {}.",
+                                    condition.getType().name(),
+                                    Arrays.stream(condition.getParam())
+                                            .filter(value -> value > 0)
+                                            .mapToObj(String::valueOf)
+                                            .collect(Collectors.joining(", ")),
+                                    acceptProgressLists.get(questData.getId())[i] == 1
+                                            ? "success"
+                                            : "failure");
+                }
+            }
 
-                    if (shouldAccept) {
-                        GameQuest quest = owner.getQuestManager().addQuest(questData);
-                        Grasscutter.getLogger().debug("Added quest {}", questData.getSubId());
-                    }
-                });
+            if (shouldAccept) {
+                GameQuest quest = owner.getQuestManager().addQuest(questData);
+                Grasscutter.getLogger().debug("Added quest {}", questData.getSubId());
+            }
+        });
         LiyueDainsleifEntrySupport.onConditionEvent(this, condType, params);
     }
 
@@ -822,8 +858,10 @@ public final class QuestManager extends BasePlayerManager {
             LiyueRescuePlotRecovery.recordCompletionReport(this, condType, paramStr, params);
         }
 
-        if (isQuestingActive() && condType == QuestContent.QUEST_CONTENT_ITEM_LESS_THAN
-                && params.length > 0 && params[0] == 100496) {
+        if (isQuestingActive()
+                && condType == QuestContent.QUEST_CONTENT_ITEM_LESS_THAN
+                && params.length > 0
+                && params[0] == 100496) {
             LiyueBargainSupport.checkPurse(getPlayer());
         }
 
@@ -839,9 +877,11 @@ public final class QuestManager extends BasePlayerManager {
 
     /** Recheck conditions whose source is still available when a quest starts or resumes. */
     public void checkQuestAlreadyFulfilled(GameQuest quest) {
-        var conditions = java.util.stream.Stream.concat(
-                quest.getQuestData().getFinishCond().stream(),
-                quest.getQuestData().getFailCond().stream()).toList();
+        var conditions =
+                java.util.stream.Stream.concat(
+                                quest.getQuestData().getFinishCond().stream(),
+                                quest.getQuestData().getFailCond().stream())
+                        .toList();
         conditions.stream()
                 .map(QuestData.QuestContentCondition::getType)
                 .filter(Objects::nonNull)
@@ -855,8 +895,11 @@ public final class QuestManager extends BasePlayerManager {
 
     private static boolean recheckWithoutEventParams(QuestContent type) {
         return switch (type) {
-            case QUEST_CONTENT_QUEST_STATE_EQUAL, QUEST_CONTENT_QUEST_STATE_NOT_EQUAL,
-                    QUEST_CONTENT_GAME_TIME_TICK, QUEST_CONTENT_UNLOCK_ANY_TRANS_POINT -> true;
+            case QUEST_CONTENT_QUEST_STATE_EQUAL,
+                    QUEST_CONTENT_QUEST_STATE_NOT_EQUAL,
+                    QUEST_CONTENT_GAME_TIME_TICK,
+                    QUEST_CONTENT_UNLOCK_ANY_TRANS_POINT ->
+                    true;
             default -> emu.grasscutter.game.quest.content.ContentCurrentState.checkOnStart(type);
         };
     }
@@ -875,11 +918,13 @@ public final class QuestManager extends BasePlayerManager {
             }
             case QUEST_CONTENT_UNLOCK_TRANS_POINT, QUEST_CONTENT_UNLOCK_AREA -> {
                 if (params == null || params.length < 2) return;
-                var unlocked = type == QuestContent.QUEST_CONTENT_UNLOCK_TRANS_POINT
-                        ? player.getUnlockedScenePoints()
-                        : player.getUnlockedSceneAreas();
+                var unlocked =
+                        type == QuestContent.QUEST_CONTENT_UNLOCK_TRANS_POINT
+                                ? player.getUnlockedScenePoints()
+                                : player.getUnlockedSceneAreas();
                 var entries = unlocked.get(params[0]);
-                if (entries != null && entries.contains(params[1])) triggerEvent(type, "", params[0], params[1]);
+                if (entries != null && entries.contains(params[1]))
+                    triggerEvent(type, "", params[0], params[1]);
             }
             case QUEST_CONTENT_PLAYER_LEVEL_UP -> triggerEvent(type, "", player.getLevel());
         }
@@ -894,18 +939,19 @@ public final class QuestManager extends BasePlayerManager {
     }
 
     /**
-     * Recover weather that belongs to a still-active quest when an account rejoins.
-     * Return true when setWeather already sent the scene's initial weather packet.
+     * Recover weather that belongs to a still-active quest when an account rejoins. Return true
+     * when setWeather already sent the scene's initial weather packet.
      */
     public boolean restoreActiveQuestWeather(int sceneId) {
         if (sceneId <= 0 || player.getWeatherId() != 0) return false;
-        var active = getActiveMainQuests().stream()
-                .flatMap(main -> main.getActiveQuests().stream())
-                .map(GameQuest::getQuestData)
-                .filter(Objects::nonNull)
-                .toList();
-        int areaId = QuestWeatherRestore.selectArea(
-                active, sceneId, GameData.getWeatherDataMap()::get);
+        var active =
+                getActiveMainQuests().stream()
+                        .flatMap(main -> main.getActiveQuests().stream())
+                        .map(GameQuest::getQuestData)
+                        .filter(Objects::nonNull)
+                        .toList();
+        int areaId =
+                QuestWeatherRestore.selectArea(active, sceneId, GameData.getWeatherDataMap()::get);
         if (areaId <= 0) return false;
         player.setWeather(areaId);
         return true;
@@ -961,25 +1007,23 @@ public final class QuestManager extends BasePlayerManager {
                 .map(GameMainQuest::getChildQuests)
                 // Get the values of the sub-quests map.
                 .map(Map::values)
-                .map(
-                        quests ->
-                                quests.stream()
-                                        // Get the dungeon IDs of each quest.
-                                        .map(GameQuest::getDungeonIds)
-                                        .map(
-                                                ids ->
-                                                        ids.stream()
-                                                                // Find entry points which match this dungeon.
-                                                                .filter(id -> id.rightInt() == pointId)
-                                                                .toList())
-                                        .map(
-                                                ids ->
-                                                        ids.stream()
-                                                                // Of the remaining dungeons, find the ID of the quest dungeon.
-                                                                .map(IntIntImmutablePair::leftInt)
-                                                                .toList())
-                                        .flatMap(Collection::stream)
-                                        .toList())
+                .map(quests ->
+                        quests.stream()
+                                // Get the dungeon IDs of each quest.
+                                .map(GameQuest::getDungeonIds)
+                                .map(ids ->
+                                        ids.stream()
+                                                // Find entry points which match this dungeon.
+                                                .filter(id -> id.rightInt() == pointId)
+                                                .toList())
+                                .map(ids ->
+                                        ids.stream()
+                                                // Of the remaining dungeons, find the ID of the
+                                                // quest dungeon.
+                                                .map(IntIntImmutablePair::leftInt)
+                                                .toList())
+                                .flatMap(Collection::stream)
+                                .toList())
                 .flatMap(Collection::stream)
                 .toList();
     }

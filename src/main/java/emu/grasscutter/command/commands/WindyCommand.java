@@ -9,14 +9,12 @@ import emu.grasscutter.server.packet.send.PacketWindSeedClientNotify;
 import emu.grasscutter.server.packet.send.PacketWindy;
 import emu.grasscutter.server.packet.send.UidWatermarkScript;
 import emu.grasscutter.utils.LuaShell;
-
-import picocli.CommandLine;
-import picocli.CommandLine.Parameters;
-
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.List;
+import picocli.CommandLine;
+import picocli.CommandLine.Parameters;
 
 @Command(label = "windy")
 public final class WindyCommand implements CommandHandler {
@@ -146,12 +144,11 @@ public final class WindyCommand implements CommandHandler {
                         sender,
                         "Speed presets: "
                                 + GameSpeedScript.PRESETS.stream()
-                                        .map(
-                                                value ->
-                                                        java.math.BigDecimal.valueOf(value)
-                                                                        .stripTrailingZeros()
-                                                                        .toPlainString()
-                                                                + "x")
+                                        .map(value ->
+                                                java.math.BigDecimal.valueOf(value)
+                                                                .stripTrailingZeros()
+                                                                .toPlainString()
+                                                        + "x")
                                         .collect(java.util.stream.Collectors.joining(", "))
                                 + ". Custom: /speed 12.5x. Reset: /speed 1x.");
                 return;
@@ -163,7 +160,7 @@ public final class WindyCommand implements CommandHandler {
                 CommandOutput.sendMessage(
                         sender,
                         "Use a positive finite multiplier, e.g. /speed 0.05x or /speed 12.5. Reset:"
-                            + " /speed 1x.");
+                                + " /speed 1x.");
                 return;
             }
             targetPlayer.sendPacket(new PacketWindy(GameSpeedScript.forMultiplier(speed)));

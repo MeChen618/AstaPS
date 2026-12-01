@@ -3,6 +3,7 @@ package emu.grasscutter.command.commands;
 import static emu.grasscutter.config.Configuration.GAME_INFO;
 import static emu.grasscutter.config.Configuration.SERVER;
 
+import com.google.protobuf.Descriptors;
 import emu.grasscutter.Grasscutter.ServerDebugMode;
 import emu.grasscutter.command.Command;
 import emu.grasscutter.command.CommandHandler;
@@ -10,7 +11,6 @@ import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.packet.PacketOpcodesUtils;
 import emu.grasscutter.net.packet.ProtoFieldNumberOverrides;
-import com.google.protobuf.Descriptors;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
@@ -39,15 +39,21 @@ public final class ProtoCommand implements CommandHandler {
 
     private static void showStatus(Player sender) {
         CommandOutput.sendMessage(sender, "Proto logging mode: " + GAME_INFO.logPackets);
-        CommandOutput.sendMessage(sender, "Payload logging: " + (GAME_INFO.isShowPacketPayload ? "on" : "off"));
-        CommandOutput.sendMessage(sender, "Raw field logging: " + (GAME_INFO.isShowPacketRawFields ? "on" : "off"));
-        CommandOutput.sendMessage(sender, "Loop packet logging: " + (GAME_INFO.isShowLoopPackets ? "on" : "off"));
+        CommandOutput.sendMessage(
+                sender, "Payload logging: " + (GAME_INFO.isShowPacketPayload ? "on" : "off"));
+        CommandOutput.sendMessage(
+                sender, "Raw field logging: " + (GAME_INFO.isShowPacketRawFields ? "on" : "off"));
+        CommandOutput.sendMessage(
+                sender, "Loop packet logging: " + (GAME_INFO.isShowLoopPackets ? "on" : "off"));
         CommandOutput.sendMessage(sender, "Whitelist: " + new TreeSet<>(currentWhitelist()));
         CommandOutput.sendMessage(sender, "Blacklist: " + new TreeSet<>(currentBlacklist()));
         var fieldOverrides = ProtoFieldNumberOverrides.listFieldNumbers();
-        CommandOutput.sendMessage(sender, "Proto field overrides: "
-                + (fieldOverrides.isEmpty() ? "none" : String.join(", ", fieldOverrides)));
-        CommandOutput.sendMessage(sender, "Changes apply immediately and are not saved to config.json.");
+        CommandOutput.sendMessage(
+                sender,
+                "Proto field overrides: "
+                        + (fieldOverrides.isEmpty() ? "none" : String.join(", ", fieldOverrides)));
+        CommandOutput.sendMessage(
+                sender, "Changes apply immediately and are not saved to config.json.");
     }
 
     private static Set<Integer> currentWhitelist() {
@@ -76,13 +82,18 @@ public final class ProtoCommand implements CommandHandler {
             messageName = input;
         }
 
-        var output = new StringBuilder()
-                .append("Opcode: ").append(opcodeLabel)
-                .append("\nName: ").append(messageName);
+        var output =
+                new StringBuilder()
+                        .append("Opcode: ")
+                        .append(opcodeLabel)
+                        .append("\nName: ")
+                        .append(messageName);
         var descriptor = ProtoFieldNumberOverrides.findMessageDescriptor(messageName);
         if (descriptor == null) {
             return output.append("\nStructure: unavailable (no protobuf definition found for ")
-                    .append(messageName).append(").").toString();
+                    .append(messageName)
+                    .append(").")
+                    .toString();
         }
 
         output.append("\nmessage ").append(descriptor.getName()).append(" {");
@@ -91,9 +102,12 @@ public final class ProtoCommand implements CommandHandler {
             if (field.isRepeated() && !field.isMapField()) {
                 output.append("repeated ");
             }
-            output.append(fieldType(field)).append(' ')
-                    .append(field.getName()).append(" = ")
-                    .append(field.getNumber()).append(';');
+            output.append(fieldType(field))
+                    .append(' ')
+                    .append(field.getName())
+                    .append(" = ")
+                    .append(field.getNumber())
+                    .append(';');
         }
         return output.append("\n}").toString();
     }
@@ -123,7 +137,9 @@ public final class ProtoCommand implements CommandHandler {
         };
     }
 
-    @CommandLine.Command(name = "info", description = "Show the opcode name and protobuf structure.")
+    @CommandLine.Command(
+            name = "info",
+            description = "Show the opcode name and protobuf structure.")
     private static final class Info implements Runnable {
         private final Player sender;
 
@@ -142,8 +158,9 @@ public final class ProtoCommand implements CommandHandler {
 
     @CommandLine.Command(
             name = "field",
-            description = "Set, reset, or list runtime protobuf field-number overrides. Use "
-                    + "<source.proto:Message.Nested> for nested messages.")
+            description =
+                    "Set, reset, or list runtime protobuf field-number overrides. Use "
+                            + "<source.proto:Message.Nested> for nested messages.")
     private static final class Field implements Runnable {
         private final Player sender;
 
@@ -164,19 +181,26 @@ public final class ProtoCommand implements CommandHandler {
         public void run() {
             if (message == null || message.equalsIgnoreCase("list")) {
                 if (field != null || value != null) {
-                    report(sender, "Usage: proto field <message|source.proto:Message.Nested> <field> "
-                            + "<number|reset>, or proto field list.");
+                    report(
+                            sender,
+                            "Usage: proto field <message|source.proto:Message.Nested> <field> "
+                                    + "<number|reset>, or proto field list.");
                     return;
                 }
                 var active = ProtoFieldNumberOverrides.listFieldNumbers();
-                report(sender, active.isEmpty() ? "No runtime protobuf field overrides."
-                        : "Runtime protobuf field overrides: " + String.join(", ", active));
+                report(
+                        sender,
+                        active.isEmpty()
+                                ? "No runtime protobuf field overrides."
+                                : "Runtime protobuf field overrides: " + String.join(", ", active));
                 return;
             }
 
             if (field == null || value == null) {
-                report(sender, "Usage: proto field <message|source.proto:Message.Nested> <field> "
-                        + "<number|reset>, or proto field list.");
+                report(
+                        sender,
+                        "Usage: proto field <message|source.proto:Message.Nested> <field> "
+                                + "<number|reset>, or proto field list.");
                 return;
             }
 
@@ -192,9 +216,15 @@ public final class ProtoCommand implements CommandHandler {
 
             if (value.equalsIgnoreCase("reset")) {
                 boolean removed = ProtoFieldNumberOverrides.clearFieldNumber(descriptor, field);
-                report(sender, removed
-                        ? "Reset " + message + "." + field + " to its generated field number."
-                        : message + "." + field + " has no runtime override.");
+                report(
+                        sender,
+                        removed
+                                ? "Reset "
+                                        + message
+                                        + "."
+                                        + field
+                                        + " to its generated field number."
+                                : message + "." + field + " has no runtime override.");
                 return;
             }
 
@@ -208,15 +238,25 @@ public final class ProtoCommand implements CommandHandler {
 
             try {
                 ProtoFieldNumberOverrides.setFieldNumber(descriptor, field, newNumber);
-                report(sender, message + "." + field + " now uses field number " + newNumber
-                        + " at packet boundaries (runtime only).");
+                report(
+                        sender,
+                        message
+                                + "."
+                                + field
+                                + " now uses field number "
+                                + newNumber
+                                + " at packet boundaries (runtime only).");
             } catch (IllegalArgumentException exception) {
-                report(sender, "Could not set " + message + "." + field + ": " + exception.getMessage());
+                report(
+                        sender,
+                        "Could not set " + message + "." + field + ": " + exception.getMessage());
             }
         }
     }
 
-    @CommandLine.Command(name = "proto", description = "Show the current runtime packet logging settings.")
+    @CommandLine.Command(
+            name = "proto",
+            description = "Show the current runtime packet logging settings.")
     private static final class Root implements Runnable {
         private final Player sender;
 
@@ -230,7 +270,9 @@ public final class ProtoCommand implements CommandHandler {
         }
     }
 
-    @CommandLine.Command(name = "mode", description = "Set packet logging mode: none, all, missing, whitelist, or blacklist.")
+    @CommandLine.Command(
+            name = "mode",
+            description = "Set packet logging mode: none, all, missing, whitelist, or blacklist.")
     private static final class Mode implements Runnable {
         private final Player sender;
 
@@ -243,16 +285,19 @@ public final class ProtoCommand implements CommandHandler {
 
         @Override
         public void run() {
-            ServerDebugMode selected = switch (mode.toLowerCase(java.util.Locale.ROOT)) {
-                case "none" -> ServerDebugMode.NONE;
-                case "all" -> ServerDebugMode.ALL;
-                case "missing" -> ServerDebugMode.MISSING;
-                case "whitelist" -> ServerDebugMode.WHITELIST;
-                case "blacklist" -> ServerDebugMode.BLACKLIST;
-                default -> null;
-            };
+            ServerDebugMode selected =
+                    switch (mode.toLowerCase(java.util.Locale.ROOT)) {
+                        case "none" -> ServerDebugMode.NONE;
+                        case "all" -> ServerDebugMode.ALL;
+                        case "missing" -> ServerDebugMode.MISSING;
+                        case "whitelist" -> ServerDebugMode.WHITELIST;
+                        case "blacklist" -> ServerDebugMode.BLACKLIST;
+                        default -> null;
+                    };
             if (selected == null) {
-                report(sender, "Unknown packet logging mode. Use none, all, missing, whitelist, or blacklist.");
+                report(
+                        sender,
+                        "Unknown packet logging mode. Use none, all, missing, whitelist, or blacklist.");
                 return;
             }
             GAME_INFO.logPackets = selected;
@@ -260,7 +305,9 @@ public final class ProtoCommand implements CommandHandler {
         }
     }
 
-    @CommandLine.Command(name = "payload", description = "Enable or disable decoded packet content logging.")
+    @CommandLine.Command(
+            name = "payload",
+            description = "Enable or disable decoded packet content logging.")
     private static final class Payload implements Runnable {
         private final Player sender;
 
@@ -279,11 +326,15 @@ public final class ProtoCommand implements CommandHandler {
                 return;
             }
             GAME_INFO.isShowPacketPayload = enabled;
-            report(sender, "Decoded packet content logging " + (enabled ? "enabled." : "disabled."));
+            report(
+                    sender,
+                    "Decoded packet content logging " + (enabled ? "enabled." : "disabled."));
         }
     }
 
-    @CommandLine.Command(name = "raw", description = "Enable or disable raw protobuf field logging alongside decoded content.")
+    @CommandLine.Command(
+            name = "raw",
+            description = "Enable or disable raw protobuf field logging alongside decoded content.")
     private static final class Raw implements Runnable {
         private final Player sender;
 
@@ -302,8 +353,11 @@ public final class ProtoCommand implements CommandHandler {
                 return;
             }
             GAME_INFO.isShowPacketRawFields = enabled;
-            report(sender, "Raw protobuf field logging " + (enabled ? "enabled." : "disabled.")
-                    + " It is shown only when payload logging is enabled.");
+            report(
+                    sender,
+                    "Raw protobuf field logging "
+                            + (enabled ? "enabled." : "disabled.")
+                            + " It is shown only when payload logging is enabled.");
         }
     }
 
@@ -392,25 +446,36 @@ public final class ProtoCommand implements CommandHandler {
 
             String filterName = whitelist ? "Whitelist" : "Blacklist";
             if (normalizedAction.equals("clear")) {
-                report(sender, configured.isEmpty()
-                        ? filterName + " was already empty."
-                        : filterName + " cleared.");
+                report(
+                        sender,
+                        configured.isEmpty()
+                                ? filterName + " was already empty."
+                                : filterName + " cleared.");
             } else {
-                report(sender, configured.equals(updated)
-                        ? filterName + " already had no change for opcodes " + opcodes + "."
-                        : filterName + (normalizedAction.equals("add") ? " added " : " removed ") + opcodes + ".");
+                report(
+                        sender,
+                        configured.equals(updated)
+                                ? filterName + " already had no change for opcodes " + opcodes + "."
+                                : filterName
+                                        + (normalizedAction.equals("add") ? " added " : " removed ")
+                                        + opcodes
+                                        + ".");
             }
         }
     }
 
-    @CommandLine.Command(name = "whitelist", description = "Add, remove, or clear packet whitelist opcodes.")
+    @CommandLine.Command(
+            name = "whitelist",
+            description = "Add, remove, or clear packet whitelist opcodes.")
     private static final class Whitelist extends OpcodeFilter {
         private Whitelist(Player sender) {
             super(sender, true);
         }
     }
 
-    @CommandLine.Command(name = "blacklist", description = "Add, remove, or clear packet blacklist opcodes.")
+    @CommandLine.Command(
+            name = "blacklist",
+            description = "Add, remove, or clear packet blacklist opcodes.")
     private static final class Blacklist extends OpcodeFilter {
         private Blacklist(Player sender) {
             super(sender, false);

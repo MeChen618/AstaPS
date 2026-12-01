@@ -9,8 +9,8 @@ import emu.grasscutter.command.CommandHandler;
 import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.GameDepot;
-import emu.grasscutter.data.NameIndex;
 import emu.grasscutter.data.GenshinResourceIds;
+import emu.grasscutter.data.NameIndex;
 import emu.grasscutter.data.ResourceId;
 import emu.grasscutter.data.ResourceRegistry;
 import emu.grasscutter.data.excels.ItemData;
@@ -59,16 +59,26 @@ public final class GiveCommand implements CommandHandler {
         @Parameters(index = "0", paramLabel = "<id|name|all|weapons|mats|avatars|beyond>")
         private String target;
 
-        @Option(names = {"-n", "--amount"}, defaultValue = "1", paramLabel = "<count>")
+        @Option(
+                names = {"-n", "--amount"},
+                defaultValue = "1",
+                paramLabel = "<count>")
         private int amount;
 
-        @Option(names = {"-l", "--level"}, paramLabel = "<level>")
+        @Option(
+                names = {"-l", "--level"},
+                paramLabel = "<level>")
         private Integer level;
 
-        @Option(names = {"-r", "--refinement"}, defaultValue = "1", paramLabel = "<1-5>")
+        @Option(
+                names = {"-r", "--refinement"},
+                defaultValue = "1",
+                paramLabel = "<1-5>")
         private int refinement;
 
-        @Option(names = {"-c", "--constellation"}, paramLabel = "<0-6>")
+        @Option(
+                names = {"-c", "--constellation"},
+                paramLabel = "<0-6>")
         private Integer constellation;
 
         @Option(names = "--skill-level", paramLabel = "<level>")
@@ -109,12 +119,23 @@ public final class GiveCommand implements CommandHandler {
 
             switch (target.toLowerCase(Locale.ROOT)) {
                 case "beyond" -> {
-                    var result = emu.grasscutter.game.beyond.BeyondInventorySystem.grantAll(targetPlayer, amount);
-                    CommandOutput.sendMessage(sender,
-                            "千星奇域物品已发放给 " + targetPlayer.getUid() + "："
-                                    + result.definitions() + " 种物品，新增 " + result.uniqueUnlocks()
-                                    + " 项解锁，存入 " + result.stored() + " 个物品。"
-                                    + (result.rejected() > 0 ? "达到上限或未存入：" + result.rejected() + "。" : ""));
+                    var result =
+                            emu.grasscutter.game.beyond.BeyondInventorySystem.grantAll(
+                                    targetPlayer, amount);
+                    CommandOutput.sendMessage(
+                            sender,
+                            "千星奇域物品已发放给 "
+                                    + targetPlayer.getUid()
+                                    + "："
+                                    + result.definitions()
+                                    + " 种物品，新增 "
+                                    + result.uniqueUnlocks()
+                                    + " 项解锁，存入 "
+                                    + result.stored()
+                                    + " 个物品。"
+                                    + (result.rejected() > 0
+                                            ? "达到上限或未存入：" + result.rejected() + "。"
+                                            : ""));
                     return;
                 }
                 case "all" -> {
@@ -143,7 +164,8 @@ public final class GiveCommand implements CommandHandler {
 
             if (param.recipeId > 0) {
                 if (amount != 1) {
-                    CommandOutput.sendMessage(sender, "A cooking recipe is unlocked once; --amount must be 1.");
+                    CommandOutput.sendMessage(
+                            sender, "A cooking recipe is unlocked once; --amount must be 1.");
                     return;
                 }
                 if (!targetPlayer.getCookingManager().unlockRecipe(param.recipeId)) {
@@ -157,7 +179,8 @@ public final class GiveCommand implements CommandHandler {
 
             if (param.avatarData != null) {
                 if (target.startsWith("genshin.avatar.") && amount != 1) {
-                    CommandOutput.sendMessage(sender, "An avatar is granted once; --amount must be 1.");
+                    CommandOutput.sendMessage(
+                            sender, "An avatar is granted once; --amount must be 1.");
                     return;
                 }
                 Avatar owned = targetPlayer.getAvatars().getAvatarById(param.avatarData.getId());
@@ -183,7 +206,10 @@ public final class GiveCommand implements CommandHandler {
                     giveWholeSet(sender, targetPlayer, param);
                     return;
                 }
-                if (!targetPlayer.getInventory().addItems(makeArtifacts(param), ActionReason.SubfieldDrop).allAccepted()) {
+                if (!targetPlayer
+                        .getInventory()
+                        .addItems(makeArtifacts(param), ActionReason.SubfieldDrop)
+                        .allAccepted()) {
                     CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");
                     return;
                 }
@@ -198,7 +224,10 @@ public final class GiveCommand implements CommandHandler {
             }
 
             if (param.data.getItemType() == ItemType.ITEM_WEAPON) {
-                if (!targetPlayer.getInventory().addItems(makeUnstackableItems(param), ActionReason.SubfieldDrop).allAccepted()) {
+                if (!targetPlayer
+                        .getInventory()
+                        .addItems(makeUnstackableItems(param), ActionReason.SubfieldDrop)
+                        .allAccepted()) {
                     CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");
                     return;
                 }
@@ -213,8 +242,9 @@ public final class GiveCommand implements CommandHandler {
                 return;
             }
 
-            if (!targetPlayer.getInventory().addItem(
-                    new GameItem(param.data, param.amount), ActionReason.SubfieldDrop)) {
+            if (!targetPlayer
+                    .getInventory()
+                    .addItem(new GameItem(param.data, param.amount), ActionReason.SubfieldDrop)) {
                 CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");
                 return;
             }
@@ -227,8 +257,7 @@ public final class GiveCommand implements CommandHandler {
         }
     }
 
-    private static boolean resolveTarget(
-            Player sender, String input, GiveItemParameters param) {
+    private static boolean resolveTarget(Player sender, String input, GiveItemParameters param) {
         if (input.startsWith("genshin.")) {
             try {
                 ResourceId resource = ResourceId.parse(input);
@@ -237,11 +266,11 @@ public final class GiveCommand implements CommandHandler {
                 // command domains. A fully specified inventory item always uses the
                 // exact same dictionary as LootCSS and loot.yaml.
                 boolean artifactSet = "artifact".equals(resourceType) && resource.size() == 3;
-                boolean cookingDefinition = "recipe".equals(resourceType)
-                        && resource.size() == 3;
-                int nativeId = artifactSet || cookingDefinition || "avatar".equals(resourceType)
-                        ? GenshinResourceIds.current().resolve(input)
-                        : ResourceRegistry.current().resolve(input);
+                boolean cookingDefinition = "recipe".equals(resourceType) && resource.size() == 3;
+                int nativeId =
+                        artifactSet || cookingDefinition || "avatar".equals(resourceType)
+                                ? GenshinResourceIds.current().resolve(input)
+                                : ResourceRegistry.current().resolve(input);
                 if (artifactSet) {
                     param.setPieces = NameIndex.bestPiecesForSet(nativeId);
                     param.id = param.setPieces.get(0);
@@ -304,7 +333,10 @@ public final class GiveCommand implements CommandHandler {
                 param.appendPropIdList = new ArrayList<>();
                 for (String raw : substats) {
                     String[] rollParts = raw.split(",", 2);
-                    int rolls = rollParts.length == 2 ? Math.min(Integer.parseInt(rollParts[1]), 200) : 1;
+                    int rolls =
+                            rollParts.length == 2
+                                    ? Math.min(Integer.parseInt(rollParts[1]), 200)
+                                    : 1;
                     int appendId = getAppendPropId(rollParts[0], param.data);
                     for (int i = 0; i < rolls; i++) param.appendPropIdList.add(appendId);
                 }
@@ -363,7 +395,8 @@ public final class GiveCommand implements CommandHandler {
         int constellation = param.constellation < 0 ? 6 : param.constellation;
         for (AvatarData data : GameData.getAvatarDataMap().values()) {
             int id = data.getId();
-            if (id < 10000002 || id >= 10000901 || "AVATAR_TEST".equals(data.getUseType())) continue;
+            if (id < 10000002 || id >= 10000901 || "AVATAR_TEST".equals(data.getUseType()))
+                continue;
             Avatar owned = player.getAvatars().getAvatarById(id);
             if (owned != null) {
                 GiveItemParameters copy = param.copy();
@@ -391,7 +424,8 @@ public final class GiveCommand implements CommandHandler {
         int totalExp = 0;
         if (param.data.getItemType() == ItemType.ITEM_WEAPON) {
             int rankLevel = param.data.getRankLevel();
-            for (int i = 1; i < param.lvl; i++) totalExp += GameData.getWeaponExpRequired(rankLevel, i);
+            for (int i = 1; i < param.lvl; i++)
+                totalExp += GameData.getWeaponExpRequired(rankLevel, i);
         }
         List<GameItem> items = new ArrayList<>(param.amount);
         for (int i = 0; i < param.amount; i++) {
@@ -431,7 +465,8 @@ public final class GiveCommand implements CommandHandler {
 
     private static int getArtifactMainProp(ItemData itemData, FightProperty prop) {
         if (prop != FightProperty.FIGHT_PROP_NONE) {
-            for (ReliquaryMainPropData data : GameDepot.getRelicMainPropList(itemData.getMainPropDepotId())) {
+            for (ReliquaryMainPropData data :
+                    GameDepot.getRelicMainPropList(itemData.getMainPropDepotId())) {
                 if (data.getWeight() > 0 && data.getFightProp() == prop) return data.getId();
             }
         }
@@ -441,7 +476,8 @@ public final class GiveCommand implements CommandHandler {
     private static List<Integer> getArtifactAffixes(ItemData itemData, FightProperty prop) {
         if (prop == FightProperty.FIGHT_PROP_NONE) throw new IllegalArgumentException();
         List<Integer> affixes = new ArrayList<>();
-        for (ReliquaryAffixData data : GameDepot.getRelicAffixList(itemData.getAppendPropDepotId())) {
+        for (ReliquaryAffixData data :
+                GameDepot.getRelicAffixList(itemData.getAppendPropDepotId())) {
             if (data.getWeight() > 0 && data.getFightProp() == prop) affixes.add(data.getId());
         }
         return affixes;
@@ -464,8 +500,12 @@ public final class GiveCommand implements CommandHandler {
     private static long addItemsChunked(Player player, List<GameItem> items) {
         long rejected = 0;
         for (int i = 0; i < items.size(); i += 100) {
-            var result = player.getInventory().addItems(
-                    items.subList(i, Math.min(i + 100, items.size())), null, InventoryAddPolicy.BEST_EFFORT);
+            var result =
+                    player.getInventory()
+                            .addItems(
+                                    items.subList(i, Math.min(i + 100, items.size())),
+                                    null,
+                                    InventoryAddPolicy.BEST_EFFORT);
             for (var entry : result.entries()) {
                 rejected += entry.requested() - entry.added();
             }
@@ -529,7 +569,11 @@ public final class GiveCommand implements CommandHandler {
             return;
         }
         CommandOutput.sendTranslatedMessage(
-                sender, "commands.give.given", items.size(), "artifacts of the set", targetPlayer.getUid());
+                sender,
+                "commands.give.given",
+                items.size(),
+                "artifacts of the set",
+                targetPlayer.getUid());
     }
 
     private static void reportBulkGrant(Player sender, long rejected) {
