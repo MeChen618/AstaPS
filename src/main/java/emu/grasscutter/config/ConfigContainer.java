@@ -578,7 +578,7 @@ public class ConfigContainer {
 
         public static class Questing {
             /* Should questing behavior be used? */
-            public boolean enabled = false;
+            public boolean enabled = true;
 
             /**
              * Sweep every quest's begin condition at login and start the ones that already qualify.

@@ -12,6 +12,11 @@ import emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType;
 
 public class PacketEvtBeingHealedNotify extends BasePacket {
     public PacketEvtBeingHealedNotify(GameEntity source, GameEntity target, float healAmount, float realHealAmount) {
+        this(source, target, healAmount, realHealAmount, null);
+    }
+
+    public PacketEvtBeingHealedNotify(
+            GameEntity source, GameEntity target, float healAmount, float realHealAmount, String healTag) {
         super(PacketOpcodes.CombatInvocationsNotify, true);
 
         var healed =
@@ -19,6 +24,7 @@ public class PacketEvtBeingHealedNotify extends BasePacket {
                         .setHealAmount(healAmount)
                         .setTargetId(target.getId())
                         .setRealHealAmount(realHealAmount)
+                        .setHealTag(healTag != null ? healTag : "")
                         .setSourceId(source != null ? source.getId() : target.getId())
                         .build();
         CombatInvokeEntry entry = CombatInvokeEntry.newBuilder()

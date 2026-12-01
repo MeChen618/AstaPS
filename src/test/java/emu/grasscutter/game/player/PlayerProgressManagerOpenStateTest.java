@@ -68,7 +68,7 @@ final class PlayerProgressManagerOpenStateTest {
     void loginBulkUnlockIsOptInEvenWhenQuestingIsOff() {
         var defaultConfig = new ConfigContainer.GameOptions();
         assertFalse(defaultConfig.unlockAllOpenStatesOnLogin);
-        assertFalse(defaultConfig.questing.enabled);
+        assertTrue(defaultConfig.questing.enabled);
 
         var configured =
                 new Gson()
@@ -77,6 +77,7 @@ final class PlayerProgressManagerOpenStateTest {
                                     + "\"unlockAllOpenStatesOnLogin\":true}}}}",
                                 ConfigContainer.class);
         assertTrue(configured.server.game.gameOptions.unlockAllOpenStatesOnLogin);
+        assertFalse(configured.server.game.gameOptions.questing.enabled);
     }
 
     @Test

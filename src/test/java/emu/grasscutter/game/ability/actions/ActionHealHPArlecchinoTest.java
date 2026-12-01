@@ -16,6 +16,7 @@ import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.entity.EntityAvatar;
 import emu.grasscutter.game.entity.GameEntity;
 import emu.grasscutter.game.player.Player;
+import emu.grasscutter.game.player.TeamManager;
 import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.game.world.World;
@@ -673,6 +674,60 @@ public final class ActionHealHPArlecchinoTest {
             action.amountByTargetCurrentHPRatio = new DynamicFloat(.1f);
             assertTrue(execute(recipient, "Test_Heal", action));
             recipient.assertState(1_100f, 0f);
+        }
+    }
+
+    @Test
+    void offFieldPeriodicHealUsesTheAuthoredActiveAvatarTarget() throws Exception {
+        try (var caster = fixture(10000032, 5_000f, 0f);
+                var recipient = fixture(10000032, 1_000f, 0f)) {
+            var ability = ability(caster.entity, "Avatar_Vodyanitsa_ElementalArt");
+            set(ability, Ability.class, "playerOwner", caster.player);
+            var team = new TeamManager();
+            team.getActiveTeam().add(recipient.entity);
+            set(caster.player, Player.class, "teamManager", team);
+            // Shape of Avatar_Vodyanitsa_ElementalArt_Heal_Handler's non-C4 branch.
+            var action = JsonUtils.decode("""
+                    {"$type":"HealHP","target":"CurLocalAvatar",
+                     "amount":"Vodyanitsa_ElementalArt_HealHPDelta",
+                     "amountByCasterMaxHPRatio":"Vodyanitsa_ElementalArt_HealHPRatio"}
+                    """, AbilityModifierAction.class);
+            ability.getAbilitySpecials().put("Vodyanitsa_ElementalArt_HealHPDelta", 500f);
+            ability.getAbilitySpecials().put("Vodyanitsa_ElementalArt_HealHPRatio", .1f);
+
+            assertTrue(new ActionHealHP().execute(ability, action, ByteString.EMPTY, caster.entity));
+            recipient.assertState(2_500f, 0f);
+            caster.assertState(5_000f, 0f);
+            recipient.assertHealNotification(1_500f, 1_500f);
+
+            // A named target must also work when no invocation target was supplied.
+            assertTrue(new ActionHealHP().execute(ability, action, ByteString.EMPTY, null));
+            recipient.assertState(4_000f, 0f);
+        }
+    }
+
+    @Test
+    void healTagReachesTheClientAndNotificationsStayInTheRecipientsScene() throws Exception {
+        try (var recipient = fixture(10000032, 9_500f, 0f)) {
+            var otherScenes = new ArrayList<BasePacket>();
+            ((RecordingWorld) recipient.scene.world).packets = otherScenes;
+            assertTrue(execute(recipient, "Test_Heal", heal("Test_Authored_Heal", 1_000f)));
+            recipient.assertState(10_000f, 0f);
+            recipient.assertHealNotification(1_000f, 500f);
+            assertTrue(otherScenes.isEmpty(), "Other scenes do not contain the healed entity");
+
+            var packet = recipient.packets.stream()
+                    .filter(PacketEvtBeingHealedNotify.class::isInstance).findFirst().orElseThrow();
+            var combat = CombatInvocationsNotify.parseFrom(packet.getData());
+            var wire = com.google.protobuf.UnknownFieldSet.parseFrom(
+                    combat.getInvokeList(0).getCombatData());
+            assertEquals("Test_Authored_Heal",
+                    wire.getField(2).getLengthDelimitedList().getFirst().toStringUtf8());
+            assertFalse(wire.hasField(20000), "The heal tag must use the 7.2 field number");
+
+            recipient.packets.clear();
+            assertTrue(execute(recipient, "Test_Heal", heal("Test_Authored_Heal", 1_000f)));
+            assertTrue(recipient.packets.isEmpty(), "Full HP does not generate another heal event");
         }
     }
 
