@@ -5,9 +5,12 @@ Queries Maven Central for the latest STABLE version of every dependency
 declared in build.gradle / gradle/*.gradle, the Gradle Plugin Portal for
 every versioned 'plugins { id "..." version "..." }' declaration, and Maven
 Central for embedded formatter/tool versions such as
-googleJavaFormat('...'), then rewrites those versions in place. Never
-contacts GitHub, never opens PRs, never writes pre-release versions, and
-leaves anything whose metadata cannot be fetched exactly as-is.
+googleJavaFormat('...'), then aligns those versions to the latest STABLE
+release in place. A version that differs from the latest stable — including
+a hand-edited or non-existent version that is newer than the latest stable —
+is downgraded as well, so every declaration ends up at the latest stable.
+Never contacts GitHub, never opens PRs, never writes pre-release versions,
+and leaves anything whose metadata cannot be fetched exactly as-is.
 
 Usage:
     python3 tools/dependency-upgrade.py           # check + apply
@@ -27,14 +30,6 @@ FILES = [ROOT / 'build.gradle'] + sorted((ROOT / 'gradle').glob('*.gradle'))
 
 QUALIFIER = re.compile(
     r'(?i)(alpha|beta|rc(?![a-z])|snapshot|milestone|preview|incubating|cr\d|-?m\d+$|\d*ea\d*|b\d+$)')
-
-# Artifacts that must NOT be bumped independently because their modules have
-# to move as one set (or require manual migration).
-SKIP = {
-    'org.jline:jline-reader': 'jline modules upgrade as one set',
-    'org.jline:jline-console': 'jline modules upgrade as one set',
-    'org.jline:jline-terminal-jni': 'jline modules upgrade as one set',
-}
 
 COORD = re.compile(r"'([A-Za-z0-9._-]+):([A-Za-z0-9._-]+):([A-Za-z0-9._-]+)'")
 
@@ -161,7 +156,7 @@ def main():
             for coord in {TOOLS[name] for name, _ in tools}
         }
 
-        changes, skipped = [], []
+        changes = []
         for g, a, cur in coords:
             try:
                 best = futures[(g, a)].result()
@@ -171,14 +166,11 @@ def main():
             if best is None:
                 print(f'NO_STABLE   {g}:{a}  (keeping {cur})')
                 continue
-            if cmpv(best, cur) <= 0:
-                continue  # already latest
-            if g + ':' + a in SKIP:
-                skipped.append((g, a, cur, best))
-                print(f'SKIPPED     {g}:{a}  {cur} -> {best}  ({SKIP[g + ":" + a]})')
-                continue
+            if cmpv(best, cur) == 0:
+                continue  # already at the latest stable version
             changes.append((g, a, cur, best))
-            print(f'UPGRADE     {g}:{a}  {cur} -> {best}')
+            action = 'DOWNGRADE' if cmpv(best, cur) < 0 else 'UPGRADE'
+            print(f'{action:<12}{g}:{a}  {cur} -> {best}')
 
         plugin_changes = []
         for pid, cur in plugins:
@@ -190,10 +182,11 @@ def main():
             if best is None:
                 print(f'NO_STABLE   plugin {pid}  (keeping {cur})')
                 continue
-            if cmpv(best, cur) <= 0:
-                continue  # already latest
+            if cmpv(best, cur) == 0:
+                continue  # already at the latest stable version
             plugin_changes.append((pid, cur, best))
-            print(f'UPGRADE     plugin {pid}  {cur} -> {best}')
+            action = 'DOWNGRADE' if cmpv(best, cur) < 0 else 'UPGRADE'
+            print(f'{action:<12}plugin {pid}  {cur} -> {best}')
 
         tool_changes = []
         for name, cur in tools:
@@ -206,16 +199,17 @@ def main():
             if best is None:
                 print(f'NO_STABLE   {name}  (keeping {cur})')
                 continue
-            if cmpv(best, cur) <= 0:
-                continue  # already latest
+            if cmpv(best, cur) == 0:
+                continue  # already at the latest stable version
             tool_changes.append((name, cur, best))
-            print(f'UPGRADE     {name}  {cur} -> {best}')
+            action = 'DOWNGRADE' if cmpv(best, cur) < 0 else 'UPGRADE'
+            print(f'{action:<12}{name}  {cur} -> {best}')
 
     if not changes and not plugin_changes and not tool_changes:
         print('\nAll dependencies, plugins and tools are at the latest stable version.')
     elif check_only:
         total = len(changes) + len(plugin_changes) + len(tool_changes)
-        print(f'\n{total} upgrade(s) available — run without --check to apply.')
+        print(f'\n{total} change(s) available — run without --check to apply.')
     else:
         n_total = 0
         for f, t in texts.items():
@@ -244,8 +238,6 @@ def main():
                 print(f'WROTE       {f.relative_to(ROOT)}  ({n_file} replacement(s))')
         print(f'\nApplied {n_total} replacement(s) across build scripts.'
               ' Run the build to re-validate resolution.')
-    if skipped:
-        print(f'{len(skipped)} artifact(s) skipped — see SKIPPED lines above.')
     return 0
 
 
