@@ -29,8 +29,9 @@ public final class BarrierCommand implements CommandHandler {
                         switch (value.toLowerCase()) {
                             case "on", "1" -> State.ON;
                             case "off", "0" -> State.OFF;
-                            default -> throw new CommandLine.TypeConversionException(
-                                    "Expected on/off or 1/0");
+                            default ->
+                                    throw new CommandLine.TypeConversionException(
+                                            "Expected on/off or 1/0");
                         });
         return commandLine;
     }
@@ -55,8 +56,10 @@ public final class BarrierCommand implements CommandHandler {
 
         @Override
         public void run() {
-            if (targetPlayer == null || !targetPlayer.isOnline()
-                    || targetPlayer.getSession() == null || !targetPlayer.getSession().isActive()) {
+            if (targetPlayer == null
+                    || !targetPlayer.isOnline()
+                    || targetPlayer.getSession() == null
+                    || !targetPlayer.getSession().isActive()) {
                 CommandOutput.sendMessage(sender, "Barrier control requires an online player.");
                 return;
             }

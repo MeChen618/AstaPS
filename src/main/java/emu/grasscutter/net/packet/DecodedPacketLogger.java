@@ -25,8 +25,12 @@ public final class DecodedPacketLogger {
      * Log a packet independently of whether the server has a handler for its opcode. Payload
      * decoding is optional, and undecodable bytes remain available for debugging.
      */
-    public static void logDecodedPacket(GameSession session, String direction, int opcode,
-            byte[] payload, PacketHandler handler) {
+    public static void logDecodedPacket(
+            GameSession session,
+            String direction,
+            int opcode,
+            byte[] payload,
+            PacketHandler handler) {
         if (payload == null || !shouldDump(opcode, "RECV".equals(direction), handler)) {
             return;
         }
@@ -36,8 +40,11 @@ public final class DecodedPacketLogger {
         Grasscutter.getLogger().info("{}: {} ({}){}", direction, name, opcode, handlerLabel);
 
         if (GAME_INFO.isShowPacketPayload) {
-            Grasscutter.getLogger().info("{}",
-                    formatPayload(opcode, payload, handler, GAME_INFO.isShowPacketRawFields));
+            Grasscutter.getLogger()
+                    .info(
+                            "{}",
+                            formatPayload(
+                                    opcode, payload, handler, GAME_INFO.isShowPacketRawFields));
         }
     }
 
@@ -45,11 +52,11 @@ public final class DecodedPacketLogger {
         return formatPayload(opcode, payload, handler, false);
     }
 
-    static String formatPayload(int opcode, byte[] payload, PacketHandler handler,
-            boolean includeRawFields) {
+    static String formatPayload(
+            int opcode, byte[] payload, PacketHandler handler, boolean includeRawFields) {
         var parser = findParser(opcode, handler);
-        byte[] decodedPayload = ProtoFieldNumberOverrides.toGeneratedFieldNumbers(
-                opcode, handler, payload);
+        byte[] decodedPayload =
+                ProtoFieldNumberOverrides.toGeneratedFieldNumbers(opcode, handler, payload);
         String formatted = null;
         if (parser.isPresent()) {
             try {
@@ -72,7 +79,8 @@ public final class DecodedPacketLogger {
             formatted = raw.toString();
         }
 
-        return includeRawFields ? formatted + "\nrawWireFields=" + ProtoSniff.describe(payload)
+        return includeRawFields
+                ? formatted + "\nrawWireFields=" + ProtoSniff.describe(payload)
                 : formatted;
     }
 
@@ -91,17 +99,19 @@ public final class DecodedPacketLogger {
         }
 
         String className = PROTO_PACKAGE + messageName + "OuterClass$" + messageName;
-        return PARSER_CACHE.computeIfAbsent(className, ignored -> {
-            try {
-                Class<?> type = Class.forName(className);
-                if (!Message.class.isAssignableFrom(type)) {
-                    return Optional.empty();
-                }
-                return Optional.of(type.getMethod("parseFrom", byte[].class));
-            } catch (ReflectiveOperationException e) {
-                return Optional.empty();
-            }
-        });
+        return PARSER_CACHE.computeIfAbsent(
+                className,
+                ignored -> {
+                    try {
+                        Class<?> type = Class.forName(className);
+                        if (!Message.class.isAssignableFrom(type)) {
+                            return Optional.empty();
+                        }
+                        return Optional.of(type.getMethod("parseFrom", byte[].class));
+                    } catch (ReflectiveOperationException e) {
+                        return Optional.empty();
+                    }
+                });
     }
 
     static boolean shouldDump(int opcode) {
@@ -113,8 +123,9 @@ public final class DecodedPacketLogger {
             return false;
         }
         return switch (GAME_INFO.logPackets) {
-            case ALL -> !PacketOpcodesUtils.LOOP_PACKETS.contains(opcode)
-                    || GAME_INFO.isShowLoopPackets;
+            case ALL ->
+                    !PacketOpcodesUtils.LOOP_PACKETS.contains(opcode)
+                            || GAME_INFO.isShowLoopPackets;
             case MISSING -> received && handler == null;
             case WHITELIST -> SERVER.debugWhitelist.contains(opcode);
             case BLACKLIST -> !SERVER.debugBlacklist.contains(opcode);

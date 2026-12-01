@@ -14,12 +14,10 @@ import emu.grasscutter.server.packet.send.PacketOpenStateUpdateNotify;
 import emu.grasscutter.server.packet.send.PacketSceneAreaUnlockNotify;
 import emu.grasscutter.server.packet.send.PacketScenePointUnlockNotify;
 import emu.grasscutter.server.packet.send.SceneAreaVisibility;
-
-import picocli.CommandLine;
-import picocli.CommandLine.Option;
-
 import java.util.ArrayList;
 import java.util.List;
+import picocli.CommandLine;
+import picocli.CommandLine.Option;
 
 @Command(
         label = "unlock",
@@ -179,7 +177,8 @@ public final class UnlockAllCommand implements CommandHandler {
                 if (unlockedAreas.add(area)) areaFlags++;
             }
         }
-        if (player.getSotsManager() != null) player.getSotsManager().refreshNearbyStatueInteractions();
+        if (player.getSotsManager() != null)
+            player.getSotsManager().refreshNearbyStatueInteractions();
         return new MapUnlockResult(waypoints, statues, otherPoints, areaFlags);
     }
 

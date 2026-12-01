@@ -35,11 +35,14 @@ class ConsumableRecoveryTest {
     @Test
     void disabledResinModeLeavesFragileResinInTheBag() {
         var player = new TestPlayer();
-        var definition = GSON.fromJson("""
-                {"id":107009,"itemType":"ITEM_MATERIAL","materialType":"MATERIAL_CONSUME_BATCH_USE",
-                 "useTarget":"ITEM_USE_TARGET_NONE",
-                 "itemUse":[{"useOp":"ITEM_USE_ADD_ITEM","useParam":["106","60"]}]}
-                """, ItemData.class);
+        var definition =
+                GSON.fromJson(
+                        """
+                        {"id":107009,"itemType":"ITEM_MATERIAL","materialType":"MATERIAL_CONSUME_BATCH_USE",
+                        "useTarget":"ITEM_USE_TARGET_NONE",
+                        "itemUse":[{"useOp":"ITEM_USE_ADD_ITEM","useParam":["106","60"]}]}
+                        """,
+                        ItemData.class);
         definition.onLoad();
         var resin = new GameItem(definition, 2);
         player.inventory.items.put(1L, resin);
@@ -71,14 +74,17 @@ class ConsumableRecoveryTest {
         assertTrue(manager.addSatiation(player.avatar, 15f, 1));
         assertEquals(7500, player.avatar.getSatiation());
         assertEquals(0, player.avatar.getSatiationPenalty());
-        var props = AvatarPropNotify.parseFrom(player.last(PacketOpcodes.AvatarPropNotify).getData());
+        var props =
+                AvatarPropNotify.parseFrom(player.last(PacketOpcodes.AvatarPropNotify).getData());
         assertEquals(7500L, props.getPropMapOrThrow(PlayerProperty.PROP_SATIATION_VAL.getId()));
 
         assertTrue(manager.addSatiation(player.avatar, 30f, 1));
         assertEquals(10500, player.avatar.getSatiation());
         assertEquals(3000, player.avatar.getSatiationPenalty());
-        var notify = AvatarSatiationDataNotify.parseFrom(
-                player.last(PacketOpcodes.AvatarSatiationDataNotify).getData()).getSatiationDataList(0);
+        var notify =
+                AvatarSatiationDataNotify.parseFrom(
+                                player.last(PacketOpcodes.AvatarSatiationDataNotify).getData())
+                        .getSatiationDataList(0);
         assertEquals(130.5f, notify.getPenaltyFinishTime(), 0.01f);
         assertEquals(480.5f, notify.getFinishTime(), 0.01f);
         assertFalse(manager.addSatiation(player.avatar, 30f, 1));
@@ -95,15 +101,23 @@ class ConsumableRecoveryTest {
     @Test
     void salvageKeepsEquipmentWhenItsConfiguredReturnsCannotFit() throws Exception {
         var data = GameData.getItemDataMap();
-        var previous = data.put(REFUND_ORE, GSON.fromJson("""
-                {"id":991811,"itemType":"ITEM_MATERIAL","materialType":"MATERIAL_WEAPON_EXP_STONE"}
-                """, ItemData.class));
+        var previous =
+                data.put(
+                        REFUND_ORE,
+                        GSON.fromJson(
+                                """
+                                {"id":991811,"itemType":"ITEM_MATERIAL","materialType":"MATERIAL_WEAPON_EXP_STONE"}
+                                """,
+                                ItemData.class));
         try {
             var player = new TestPlayer();
-            var weapon = GSON.fromJson("""
-                    {"id":11301,"itemType":"ITEM_WEAPON","destroyReturnMaterial":[991811],
-                     "destroyReturnMaterialCount":[3]}
-                    """, ItemData.class);
+            var weapon =
+                    GSON.fromJson(
+                            """
+                            {"id":11301,"itemType":"ITEM_WEAPON","destroyReturnMaterial":[991811],
+                            "destroyReturnMaterialCount":[3]}
+                            """,
+                            ItemData.class);
             var selected = new GameItem(weapon);
             var protectedWeapon = new GameItem(weapon);
             protectedWeapon.setLocked(true);
@@ -114,14 +128,18 @@ class ConsumableRecoveryTest {
             player.inventory.refuseRefund = true;
 
             system.destroyMaterial(player, requests);
-            var denied = DestroyMaterialRsp.parseFrom(player.last(PacketOpcodes.DestroyMaterialRsp).getData());
+            var denied =
+                    DestroyMaterialRsp.parseFrom(
+                            player.last(PacketOpcodes.DestroyMaterialRsp).getData());
             assertEquals(Retcode.RET_ITEM_EXCEED_LIMIT_VALUE, denied.getRetcode());
             assertSame(selected, player.inventory.items.get(1L));
             assertEquals(0, player.inventory.refundedOres);
 
             player.inventory.refuseRefund = false;
             system.destroyMaterial(player, requests);
-            var accepted = DestroyMaterialRsp.parseFrom(player.last(PacketOpcodes.DestroyMaterialRsp).getData());
+            var accepted =
+                    DestroyMaterialRsp.parseFrom(
+                            player.last(PacketOpcodes.DestroyMaterialRsp).getData());
             assertEquals(Retcode.RET_SUCC_VALUE, accepted.getRetcode());
             assertEquals(List.of(REFUND_ORE), accepted.getItemIdListList());
             assertEquals(List.of(3), accepted.getItemCountListList());
@@ -141,24 +159,27 @@ class ConsumableRecoveryTest {
     private static class TestPlayer extends Player {
         final TestInventory inventory = new TestInventory(this);
         final List<BasePacket> packets = new ArrayList<>();
-        final Avatar avatar = new Avatar() {
-            @Override
-            public void save() {}
-        };
-        final AvatarStorage roster = new AvatarStorage(this) {
-            @Override
-            public Iterator<Avatar> iterator() {
-                return List.of(avatar).iterator();
-            }
-        };
+        final Avatar avatar =
+                new Avatar() {
+                    @Override
+                    public void save() {}
+                };
+        final AvatarStorage roster =
+                new AvatarStorage(this) {
+                    @Override
+                    public Iterator<Avatar> iterator() {
+                        return List.of(avatar).iterator();
+                    }
+                };
 
         TestPlayer() {
-            var session = new GameSession(null) {
-                @Override
-                public void send(BasePacket packet) {
-                    packets.add(packet);
-                }
-            };
+            var session =
+                    new GameSession(null) {
+                        @Override
+                        public void send(BasePacket packet) {
+                            packets.add(packet);
+                        }
+                    };
             session.setPlayer(this);
         }
 
@@ -179,7 +200,9 @@ class ConsumableRecoveryTest {
 
         BasePacket last(int opcode) {
             return packets.reversed().stream()
-                    .filter(packet -> packet.getOpcode() == opcode).findFirst().orElseThrow();
+                    .filter(packet -> packet.getOpcode() == opcode)
+                    .findFirst()
+                    .orElseThrow();
         }
     }
 
@@ -214,8 +237,11 @@ class ConsumableRecoveryTest {
 
         @Override
         public synchronized InventoryAddResult addItems(
-                Collection<GameItem> items, ActionReason reason, InventoryAddPolicy policy,
-                BooleanSupplier authorize, Runnable confirmed) {
+                Collection<GameItem> items,
+                ActionReason reason,
+                InventoryAddPolicy policy,
+                BooleanSupplier authorize,
+                Runnable confirmed) {
             assertEquals(InventoryAddPolicy.ALL_OR_NOTHING, policy);
             assertEquals(ActionReason.DestroyMaterial, reason);
             if (refuseRefund) {
@@ -224,9 +250,15 @@ class ConsumableRecoveryTest {
             assertTrue(authorize.getAsBoolean());
             confirmed.run();
             refundedOres += items.stream().mapToInt(GameItem::getCount).sum();
-            return new InventoryAddResult(items.stream().map(item -> new InventoryAddResult.Entry(
-                    item.getItemId(), item.getCount(), item.getCount(), InventoryAddResult.Status.ADDED))
-                    .toList());
+            return new InventoryAddResult(
+                    items.stream()
+                            .map(item ->
+                                    new InventoryAddResult.Entry(
+                                            item.getItemId(),
+                                            item.getCount(),
+                                            item.getCount(),
+                                            InventoryAddResult.Status.ADDED))
+                            .toList());
         }
     }
 }

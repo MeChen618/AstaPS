@@ -1,15 +1,14 @@
 package emu.grasscutter.command.commands;
 
+import static emu.grasscutter.config.Configuration.GAME_INFO;
+import static emu.grasscutter.config.Configuration.SERVER;
 import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-import static emu.grasscutter.config.Configuration.GAME_INFO;
-import static emu.grasscutter.config.Configuration.SERVER;
-
-import emu.grasscutter.command.Command;
 import emu.grasscutter.Grasscutter.ServerDebugMode;
+import emu.grasscutter.command.Command;
 import java.util.Set;
 import org.junit.jupiter.api.Test;
 import picocli.CommandLine;
@@ -19,18 +18,35 @@ final class ProtoCommandTest {
     void exposesRuntimePacketLoggingControls() {
         var command = new ProtoCommand().createCommandLine(null, null);
 
-        assertEquals(Set.of("mode", "payload", "raw", "loops", "whitelist", "blacklist", "info", "field"),
+        assertEquals(
+                Set.of(
+                        "mode",
+                        "payload",
+                        "raw",
+                        "loops",
+                        "whitelist",
+                        "blacklist",
+                        "info",
+                        "field"),
                 command.getSubcommands().keySet());
-        assertEquals("grasscutter.command.debug", ProtoCommand.class.getAnnotation(Command.class).permission());
+        assertEquals(
+                "grasscutter.command.debug",
+                ProtoCommand.class.getAnnotation(Command.class).permission());
         assertDoesNotThrow(() -> command.parseArgs());
         assertDoesNotThrow(() -> command.parseArgs("mode", "whitelist"));
         assertDoesNotThrow(() -> command.parseArgs("mode", "mising"));
         assertDoesNotThrow(() -> command.parseArgs("payload", "on"));
         assertDoesNotThrow(() -> command.parseArgs("raw", "on"));
-        assertDoesNotThrow(() -> command.parseArgs("field", "ForgeQueueData", "unfinish_count", "5"));
-        assertDoesNotThrow(() -> command.parseArgs("field", "ForgeQueueData", "unfinish_count", "reset"));
-        assertDoesNotThrow(() -> command.parseArgs(
-                "field", "ShopCardProduct.proto:ShopCardProduct.ResinCard", "base_item_list", "5"));
+        assertDoesNotThrow(
+                () -> command.parseArgs("field", "ForgeQueueData", "unfinish_count", "5"));
+        assertDoesNotThrow(
+                () -> command.parseArgs("field", "ForgeQueueData", "unfinish_count", "reset"));
+        assertDoesNotThrow(() ->
+                command.parseArgs(
+                        "field",
+                        "ShopCardProduct.proto:ShopCardProduct.ResinCard",
+                        "base_item_list",
+                        "5"));
         assertDoesNotThrow(() -> command.parseArgs("field", "list"));
         assertDoesNotThrow(() -> command.parseArgs("loops", "off"));
         assertDoesNotThrow(() -> command.parseArgs("whitelist", "add", "123"));
@@ -44,18 +60,22 @@ final class ProtoCommandTest {
 
     @Test
     void fieldCommandAppliesAndResetsRuntimeOverrides() {
-        var descriptor = emu.grasscutter.net.packet.ProtoFieldNumberOverrides
-                .findMessageDescriptor("ForgeQueueData");
+        var descriptor =
+                emu.grasscutter.net.packet.ProtoFieldNumberOverrides.findMessageDescriptor(
+                        "ForgeQueueData");
         emu.grasscutter.net.packet.ProtoFieldNumberOverrides.clearFieldNumber(
                 descriptor, "unfinish_count");
         try {
             var command = new ProtoCommand().createCommandLine(null, null);
             command.execute("field", "ForgeQueueData", "unfinish_count", "5");
-            assertTrue(emu.grasscutter.net.packet.ProtoFieldNumberOverrides.listFieldNumbers()
-                    .contains("ForgeQueueData.unfinish_count: 15 -> 5"));
+            assertTrue(
+                    emu.grasscutter.net.packet.ProtoFieldNumberOverrides.listFieldNumbers()
+                            .contains("ForgeQueueData.unfinish_count: 15 -> 5"));
 
             command.execute("field", "ForgeQueueData", "unfinish_count", "reset");
-            assertTrue(emu.grasscutter.net.packet.ProtoFieldNumberOverrides.listFieldNumbers().isEmpty());
+            assertTrue(
+                    emu.grasscutter.net.packet.ProtoFieldNumberOverrides.listFieldNumbers()
+                            .isEmpty());
         } finally {
             emu.grasscutter.net.packet.ProtoFieldNumberOverrides.clearFieldNumber(
                     descriptor, "unfinish_count");
@@ -66,7 +86,9 @@ final class ProtoCommandTest {
     void filtersRejectNonNumericOpcodes() {
         var command = new ProtoCommand().createCommandLine(null, null);
 
-        assertThrows(CommandLine.ParameterException.class, () -> command.parseArgs("blacklist", "remove", "abc"));
+        assertThrows(
+                CommandLine.ParameterException.class,
+                () -> command.parseArgs("blacklist", "remove", "abc"));
     }
 
     @Test
@@ -131,18 +153,22 @@ final class ProtoCommandTest {
         String byOpcode = ProtoCommand.formatProtoInfo("2060");
         assertTrue(byOpcode.contains("Opcode: 2060"));
         assertTrue(byOpcode.contains("Name: EvtBulletDeactiveNotify"));
-        assertTrue(byOpcode.contains("message EvtBulletDeactiveNotify {\n"
-                + "  Vector disappear_pos = 1;\n"
-                + "  uint32 entity_id = 5;\n"
-                + "  ForwardType forward_type = 9;\n}"));
+        assertTrue(
+                byOpcode.contains(
+                        "message EvtBulletDeactiveNotify {\n"
+                                + "  Vector disappear_pos = 1;\n"
+                                + "  uint32 entity_id = 5;\n"
+                                + "  ForwardType forward_type = 9;\n}"));
 
         String byMessageName = ProtoCommand.formatProtoInfo("ForgeQueueData");
         assertTrue(byMessageName.contains("Opcode: UNKNOWN"));
         assertTrue(byMessageName.contains("Name: ForgeQueueData"));
-        assertTrue(byMessageName.contains("message ForgeQueueData {\n"
-                + "  uint32 next_finish_timestamp = 14;\n"
-                + "  uint32 finish_count = 3;\n"
-                + "  uint32 unfinish_count = 15;"));
+        assertTrue(
+                byMessageName.contains(
+                        "message ForgeQueueData {\n"
+                                + "  uint32 next_finish_timestamp = 14;\n"
+                                + "  uint32 finish_count = 3;\n"
+                                + "  uint32 unfinish_count = 15;"));
     }
 
     @Test
