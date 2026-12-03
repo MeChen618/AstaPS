@@ -10,6 +10,8 @@ import lombok.*;
 @Data
 @Entity
 @Builder
+@NoArgsConstructor(access = AccessLevel.PRIVATE)
+@AllArgsConstructor(access = AccessLevel.PACKAGE)
 public final class ItemGiveRecord {
     /**
      * Provides a builder for an item give record. Uses information from game resources.
