@@ -1,5 +1,7 @@
 package emu.grasscutter.game.player;
 
+import lombok.NoArgsConstructor;
+
 import static emu.grasscutter.config.Configuration.GAME_OPTIONS;
 import static emu.grasscutter.scripts.constants.EventType.EVENT_UNLOCK_TRANS_POINT;
 
@@ -16,6 +18,7 @@ import java.util.Set;
 import java.util.stream.Collectors;
 
 // @Entity
+@NoArgsConstructor
 public final class PlayerProgressManager extends BasePlayerDataManager {
     /******************************************************************************************************************
      ******************************************************************************************************************

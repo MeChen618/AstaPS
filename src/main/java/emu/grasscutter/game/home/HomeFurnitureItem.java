@@ -13,6 +13,8 @@ import lombok.experimental.FieldDefaults;
 import org.jetbrains.annotations.Nullable;
 
 @Entity
+@NoArgsConstructor
+@AllArgsConstructor
 @Data
 @FieldDefaults(level = AccessLevel.PRIVATE)
 @Builder(builderMethodName = "of")
