@@ -82,7 +82,10 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
         // Create weapon
         GameItem weapon = new GameItem(avatar.getAvatarData().getInitialWeapon());
 
-        if (weapon.getItemData() != null) {
+        // Skip weapons the avatar can't hold (10000134/10000135 are crossbow avatars whose
+        // initialWeapon is a sword). Otherwise the unequipped weapon is left in the inventory
+        // and postLoad creates another one on every login.
+        if (weapon.getItemData() != null && avatar.acceptsWeaponType(weapon.getItemData())) {
             this.getPlayer().getInventory().addItem(weapon);
 
             avatar.equipItem(weapon, true);
