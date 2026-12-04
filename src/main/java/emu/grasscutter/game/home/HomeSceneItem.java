@@ -1,5 +1,9 @@
 package emu.grasscutter.game.home;
 
+import lombok.AllArgsConstructor;
+
+import lombok.NoArgsConstructor;
+
 import dev.morphia.annotations.Entity;
 import dev.morphia.annotations.Id;
 import emu.grasscutter.Grasscutter;
@@ -21,6 +25,8 @@ import lombok.Data;
 import lombok.experimental.FieldDefaults;
 
 @Entity
+@NoArgsConstructor
+@AllArgsConstructor
 @Data
 @Builder(builderMethodName = "of")
 @FieldDefaults(level = AccessLevel.PRIVATE)

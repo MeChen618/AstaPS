@@ -10,6 +10,8 @@ import lombok.*;
 
 @Data
 @Entity
+@NoArgsConstructor
+@AllArgsConstructor
 @Builder
 public final class BargainRecord {
     /**

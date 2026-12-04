@@ -5,6 +5,7 @@ import emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo;
 import lombok.*;
 
 @Entity
+@NoArgsConstructor
 public class CityInfoData {
     @Getter @Setter private int cityId;
 
