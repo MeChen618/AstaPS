@@ -97,6 +97,7 @@ public final class ResourceLoader {
         loadScriptSceneData();
 
         loadScenePoints();
+        ScenePointResources.loadMissing();
 
         loadHomeworldDefaultSaveData();
         loadNpcBornData();

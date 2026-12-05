@@ -4,7 +4,10 @@ import emu.grasscutter.command.Command;
 import emu.grasscutter.command.CommandHandler;
 import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.game.player.Player;
+import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.server.packet.send.PacketOpenStateChangeNotify;
+import emu.grasscutter.server.packet.send.PacketSceneDataNotify;
+import java.util.List;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -41,6 +44,12 @@ public final class BarrierCommand implements CommandHandler {
         return new PacketOpenStateChangeNotify(47, enabled ? 0 : 1);
     }
 
+    static List<BasePacket> barrierPackets(Player player, boolean enabled) {
+        if (enabled) return List.of(barrierStatePacket(true));
+        // Non-Teyvat maps also need the current scene's allowed-region snapshot refreshed.
+        return List.of(barrierStatePacket(false), new PacketSceneDataNotify(player));
+    }
+
     @CommandLine.Command(name = "barrier")
     private static final class Args implements Runnable {
         private final Player sender;
@@ -64,8 +73,10 @@ public final class BarrierCommand implements CommandHandler {
                 return;
             }
             boolean enabled = state == State.ON;
-            targetPlayer.sendPacket(barrierStatePacket(enabled));
-            CommandOutput.sendMessage(sender, enabled ? "Restored barrier" : "Removed barrier");
+            barrierPackets(targetPlayer, enabled).forEach(targetPlayer::sendPacket);
+            CommandOutput.sendMessage(
+                    sender,
+                    enabled ? "Restored barrier" : "Removed barrier");
         }
     }
 }
