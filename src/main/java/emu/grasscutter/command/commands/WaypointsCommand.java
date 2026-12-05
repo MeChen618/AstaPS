@@ -109,7 +109,7 @@ public final class WaypointsCommand implements CommandHandler {
             targetPlayer.sendPacket(
                     new PacketSceneAreaUnlockNotify(
                             sceneId, targetPlayer.getUnlockedSceneAreas(sceneId)));
-            targetPlayer.sendPacket(new PacketScenePointUnlockNotify(sceneId, alreadyUnlocked));
+            targetPlayer.sendPacket(new PacketScenePointUnlockNotify(targetPlayer, sceneId, alreadyUnlocked));
 
             CommandOutput.sendMessage(
                     sender,
