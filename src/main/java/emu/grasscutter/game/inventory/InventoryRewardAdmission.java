@@ -162,7 +162,7 @@ final class InventoryRewardAdmission {
                     // Material and furniture items share a slot for each distinct item ID.
                 }
             }
-            long limit = data.getStackLimit();
+            long limit = data.getInventoryStackLimit();
             if (limit <= 0) {
                 return InventoryAddResult.Status.STACK_LIMIT;
             }

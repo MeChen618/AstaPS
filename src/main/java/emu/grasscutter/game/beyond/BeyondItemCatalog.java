@@ -15,7 +15,11 @@ public final class BeyondItemCatalog {
 
     public record Use(String operation, List<Integer> parameters) {}
 
-    public record Item(int id, String type, int stackLimit, boolean useOnGain, List<Use> uses) {}
+    public record Item(int id, String type, int stackLimit, boolean useOnGain, List<Use> uses) {
+        public int inventoryStackLimit() {
+            return emu.grasscutter.config.Configuration.INVENTORY_LIMITS.stackLimit(stackLimit);
+        }
+    }
 
     public record Costume(int id, Set<String> bodies, boolean clothing) {}
 

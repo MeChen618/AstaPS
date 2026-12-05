@@ -82,13 +82,13 @@ final class BeyondInventorySystemTest {
         var state = player.getBeyondInventory();
         int timestamp = state.getCostumes().get(260001);
         assertTrue(first.uniqueUnlocks() > 1000);
-        assertEquals(9999, state.getMaterials().get(250001));
+        assertEquals(Integer.MAX_VALUE, state.getMaterials().get(250001));
         assertEquals(Integer.MAX_VALUE, state.getMaterials().get(233));
         var second = BeyondInventorySystem.grantAll(player, Integer.MAX_VALUE);
         assertEquals(0, second.uniqueUnlocks());
         assertEquals(timestamp, state.getCostumes().get(260001));
         assertTrue(second.rejected() > Integer.MAX_VALUE);
-        assertEquals(9999, state.getMaterials().get(250001));
+        assertEquals(Integer.MAX_VALUE, state.getMaterials().get(250001));
         assertEquals(Integer.MAX_VALUE, state.getMaterials().get(233));
         var gson = new Gson();
         var reloaded = gson.fromJson(gson.toJson(state), BeyondInventoryState.class);
