@@ -26,6 +26,7 @@ public class ItemData extends GameResource {
     private int id;
 
     private int stackLimit = 1;
+    private transient int inventoryStackLimit;
     private int maxUseCount;
     private int rankLevel;
     private String effectName;
@@ -113,8 +114,15 @@ public class ItemData extends GameResource {
         return this.itemType == ItemType.ITEM_RELIQUARY || this.itemType == ItemType.ITEM_WEAPON;
     }
 
+    /** Admission limit, separate from the resource flag used to identify reusable widgets. */
+    public int getInventoryStackLimit() {
+        return inventoryStackLimit > 0 ? inventoryStackLimit : stackLimit;
+    }
+
     @Override
     public void onLoad() {
+        this.inventoryStackLimit =
+                emu.grasscutter.config.Configuration.INVENTORY_LIMITS.stackLimit(this.stackLimit);
         if (this.itemType == ItemType.ITEM_RELIQUARY) {
             if (this.addPropLevels != null && this.addPropLevels.length > 0) {
                 this.addPropLevelSet = new IntOpenHashSet(this.addPropLevels);
