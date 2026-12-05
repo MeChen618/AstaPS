@@ -7,6 +7,7 @@ import emu.grasscutter.command.CommandHandler;
 import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.common.PointData;
+import emu.grasscutter.game.home.HomeMapUnlocks;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.PlayerProgressManager;
 import emu.grasscutter.server.packet.send.PacketAvatarDataNotify;
@@ -76,6 +77,7 @@ public final class UnlockAllCommand implements CommandHandler {
             targetPlayer.sendPacket(new PacketOpenStateUpdateNotify(targetPlayer));
 
             unlockMap(targetPlayer, false);
+            HomeMapUnlocks.unlock(targetPlayer);
 
             int currentScene = targetPlayer.getSceneId();
             targetPlayer.sendPacket(
@@ -198,6 +200,7 @@ public final class UnlockAllCommand implements CommandHandler {
         @Override
         public void run() {
             MapUnlockResult result = unlockMap(targetPlayer, force);
+            HomeMapUnlocks.unlock(targetPlayer);
             for (int sceneId : GameData.getScenePointsPerScene().keySet()) {
                 targetPlayer.sendPacket(
                         new PacketScenePointUnlockNotify(

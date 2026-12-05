@@ -1,14 +1,12 @@
 package emu.grasscutter.server.packet.send;
 
 import emu.grasscutter.Grasscutter;
-import emu.grasscutter.game.home.HomeBlockItem;
 import emu.grasscutter.game.home.HomeMarkPointProtoFactory;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.HomeMarkPointNotifyOuterClass.HomeMarkPointNotify;
 import emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData;
-import java.util.Collection;
 import java.util.Set;
 
 public class PacketHomeMarkPointNotify extends BasePacket {
@@ -55,9 +53,7 @@ public class PacketHomeMarkPointNotify extends BasePacket {
                     }
 
                     var marks =
-                            homeSceneItem.getBlockItems().values().stream()
-                                    .map(HomeBlockItem::getMarkPointProtoFactories)
-                                    .flatMap(Collection::stream)
+                            homeSceneItem.getMarkPointProtoFactories().stream()
                                     .filter(HomeMarkPointProtoFactory::isProtoConvertible)
                                     .map(HomeMarkPointProtoFactory::toMarkPointProto)
                                     .toList();

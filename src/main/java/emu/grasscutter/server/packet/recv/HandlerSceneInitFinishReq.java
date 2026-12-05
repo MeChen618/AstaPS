@@ -1,5 +1,6 @@
 package emu.grasscutter.server.packet.recv;
 
+import emu.grasscutter.game.home.HomeWorld;
 import emu.grasscutter.game.player.Player.SceneLoadState;
 import emu.grasscutter.game.player.WidgetPetHelper;
 import emu.grasscutter.net.packet.*;
@@ -34,6 +35,13 @@ public class HandlerSceneInitFinishReq extends PacketHandler {
         session.send(new PacketSceneForceUnlockNotify(1, true));
         session.send(new PacketHostPlayerNotify(world));
         session.send(new PacketSceneDataNotify(player));
+        if (world instanceof HomeWorld homeWorld) {
+            // Native 7.2 does not request the initial layout until edit mode if this is absent.
+            session.send(new PacketHomeBasicInfoNotify(player, homeWorld.getHost().isInEditMode()));
+            session.send(
+                    new PacketHomeGetArrangementInfoRsp(
+                            player, java.util.List.of(player.getSceneId())));
+        }
         emu.grasscutter.game.entity.gadget.OfferingHelper.sendSceneOwnerChainLevels(player, true);
 
         session.send(new PacketSceneTimeNotify(player));

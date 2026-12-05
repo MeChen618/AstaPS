@@ -92,6 +92,11 @@ public class HomeWorld extends World {
 
     @Override
     public synchronized void addPlayer(Player player) {
+        this.addPlayer(player, player.getSceneId());
+    }
+
+    @Override
+    public synchronized void addPlayer(Player player, int newSceneId) {
         if (this.getPlayers().contains(player)) {
             return;
         }
@@ -101,11 +106,11 @@ public class HomeWorld extends World {
         }
 
         player.setWorld(this);
+        player.setPeerId(0);
         this.getPlayers().add(player);
 
         if (this.getHost().equals(player)) {
             player.setPeerId(1);
-            this.getGuests().forEach(player1 -> player1.setPeerId(player1.getPeerId() + 1));
         } else {
             player.setPeerId(this.getNextPeerId());
         }
@@ -134,7 +139,8 @@ public class HomeWorld extends World {
             }
         }
 
-        var scene = this.getSceneById(player.getSceneId());
+        player.setSceneId(newSceneId);
+        var scene = this.getSceneById(newSceneId);
         scene.addPlayer(player);
 
         if (this.getPlayers().size() > 1) {
@@ -196,8 +202,16 @@ public class HomeWorld extends World {
     }
 
     @Override
-    public int getNextPeerId() {
-        return this.getPlayers().size() + 1;
+    public synchronized int getNextPeerId() {
+        int candidate = 2; // Slot 1 belongs to the home owner, including while they are away.
+        var occupied = this.getPlayers().stream().map(Player::getPeerId).toList();
+        while (occupied.contains(candidate)) candidate++;
+        return candidate;
+    }
+
+    @Override
+    public int getHostPeerId() {
+        return 1;
     }
 
     @Override
