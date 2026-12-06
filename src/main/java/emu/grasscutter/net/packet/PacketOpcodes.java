@@ -35,7 +35,7 @@ public final class PacketOpcodes {
     public static final int HomeGetBasicInfoReq =
             0; // 7.1 CmdId unknown (kitkat names this empty message, not trusted)
     public static final int HomeGetOnlineStatusReq = 0; // 7.2 CmdId unknown (7.1: 6555)
-    public static final int HomeSceneInitFinishReq = 0; // 7.2 CmdId unknown (7.1: 27778)
+    public static final int HomeSceneInitFinishReq = 28172; // 7.2 native request
     public static final int MusicGameCreateBeatmapReq = 0;
     public static final int MusicGameGetBeatmapReq = 0;
     public static final int MusicGameSearchBeatmapReq = 0;
