@@ -105,11 +105,58 @@ public class SotSManager extends BasePlayerManager {
 
     public void handleEnterTransPointRegionNotify() {
         logger.trace("Player entered statue region");
+        if (nearbyStatuePointId > 0) {
+            replenishNatlanPhlogistonAtPoint(player, player.getSceneId(), nearbyStatuePointId);
+        }
         autoRevive();
         if (autoRecoverTimer == null) {
             autoRecoverTimer = new Timer();
             autoRecoverTimer.schedule(new AutoRecoverTimerTick(), 2500, 15000);
         }
+    }
+
+    public void handleEnterTransPointRegionNotify(int sceneId, int pointId) {
+        if (sceneId <= 0 || pointId <= 0) {
+            handleEnterTransPointRegionNotify();
+            return;
+        }
+        replenishNatlanPhlogistonAtPoint(player, sceneId, pointId);
+        var entry = GameData.getScenePointEntryById(sceneId, pointId);
+        var point = entry == null ? null : entry.getPointData();
+        if (point == null || StatueTalkQuests.isStatuePoint(point)) {
+            handleEnterTransPointRegionNotify();
+        }
+    }
+
+    /**
+     * Replenishes the Natlan team phlogiston pool when the player approaches or teleports to an
+     * unlocked Teleport Waypoint or Statue of The Seven inside Natlan (#112).
+     */
+    public static boolean replenishNatlanPhlogistonAtPoint(
+            Player player, int sceneId, int pointId) {
+        if (player == null || sceneId <= 0 || pointId <= 0) return false;
+        if (player.isScenePointForceLocked(sceneId, pointId)
+                || !player.getUnlockedScenePoints(sceneId).contains(pointId)) {
+            return false;
+        }
+        var entry = GameData.getScenePointEntryById(sceneId, pointId);
+        var point = entry == null ? null : entry.getPointData();
+        if (point == null || !isPhlogistonTransPoint(point)) return false;
+        var pos = point.getTeleportDestination();
+        if (pos == null) pos = point.getPos();
+        if (!PhlogistonRegion.contains(sceneId, pos)) return false;
+        float before = player.getPhlogistonValue();
+        player.setPhlogistonValue(100.0f);
+        return player.getPhlogistonValue() > before;
+    }
+
+    static boolean isPhlogistonTransPoint(emu.grasscutter.data.common.PointData point) {
+        if (point == null) return false;
+        if (StatueTalkQuests.isStatuePoint(point)) return true;
+        String type = point.getType();
+        return "SceneTransPoint".equals(type)
+                || "TransPointNormal".equals(type)
+                || "TransPoint".equals(type);
     }
 
     /**
