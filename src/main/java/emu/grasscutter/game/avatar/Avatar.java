@@ -561,7 +561,7 @@ public class Avatar {
         return true;
     }
 
-    private boolean acceptsWeaponType(ItemData item) {
+    boolean acceptsWeaponType(ItemData item) {
         WeaponType avatarWeaponType = avatarData == null ? null : avatarData.getWeaponType();
         WeaponType itemWeaponType = item.getWeaponType();
         return avatarWeaponType == null

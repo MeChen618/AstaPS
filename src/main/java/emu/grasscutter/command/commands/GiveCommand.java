@@ -29,6 +29,7 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ActionReason;
 import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.game.props.ItemUseAction.ItemUseGainAvatar;
+import emu.grasscutter.game.tps.TpsAvatarSystem;
 import emu.grasscutter.game.tps.TpsWeaponSystem;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.game.world.Scene;
@@ -405,6 +406,8 @@ public final class GiveCommand implements CommandHandler {
             int id = data.getId();
             if (id < 10000002 || id >= 10000901 || "AVATAR_TEST".equals(data.getUseType()))
                 continue;
+            // TPS travelers are trial-only avatars for the TPS dungeons, never owned.
+            if (TpsAvatarSystem.isTpsAvatar(id)) continue;
             Avatar owned = player.getAvatars().getAvatarById(id);
             if (owned != null) {
                 GiveItemParameters copy = param.copy();

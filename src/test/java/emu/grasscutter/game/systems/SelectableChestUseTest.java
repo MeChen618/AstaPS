@@ -1,5 +1,6 @@
 package emu.grasscutter.game.systems;
 
+import static emu.grasscutter.config.Configuration.INVENTORY_LIMITS;
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.gson.Gson;
@@ -31,11 +32,14 @@ final class SelectableChestUseTest {
     private static final int ITEM_TWO = 104122;
     private final Map<Integer, ItemData> previousItems = new HashMap<>();
     private RewardData previousReward;
+    private int previousStackableItems;
     private Player player;
     private InventorySystem system;
 
     @BeforeEach
     void setUp() {
+        previousStackableItems = INVENTORY_LIMITS.stackableItems;
+        INVENTORY_LIMITS.stackableItems = 0;
         player =
                 new Player() {
                     @Override
@@ -55,6 +59,7 @@ final class SelectableChestUseTest {
 
     @AfterEach
     void restore() {
+        INVENTORY_LIMITS.stackableItems = previousStackableItems;
         previousItems.forEach((id, previous) -> {
             if (previous == null) GameData.getItemDataMap().remove(id.intValue());
             else GameData.getItemDataMap().put(id.intValue(), previous);
