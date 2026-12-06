@@ -64,18 +64,22 @@ public class CookingCompoundManager extends BasePlayerManager {
                 new ArrayList<>(player.getActiveCookCompounds().size());
         int currentTime = Utils.getCurrentSeconds();
         for (var item : player.getActiveCookCompounds().values()) {
-            var data =
-                    CompoundQueueData.newBuilder()
-                            .setCompoundId(item.getCompoundId())
-                            // Keep finished and remaining counts separate; output time is the next
-                            // completion.
-                            .setWaitCount(item.getOutputCount(currentTime))
-                            .setOutputCount(item.getWaitCount(currentTime))
-                            .setOutputTime(item.getOutputTime(currentTime))
-                            .build();
-            compoundQueueData.add(data);
+            compoundQueueData.add(toQueueData(item, currentTime));
         }
         return compoundQueueData;
+    }
+
+    /**
+     * The client shows a queue as finished / (finished + waiting) and lets the player collect the
+     * finished part. output_time has no known 7.2 field number, so the client ignores it.
+     */
+    private static CompoundQueueData toQueueData(ActiveCookCompoundData item, int currentTime) {
+        return CompoundQueueData.newBuilder()
+                .setCompoundId(item.getCompoundId())
+                .setOutputCount(item.getOutputCount(currentTime))
+                .setWaitCount(item.getWaitCount(currentTime))
+                .setOutputTime(item.getOutputTime(currentTime))
+                .build();
     }
 
     private int outputFingerprint(int currentTime) {
@@ -158,14 +162,7 @@ public class CookingCompoundManager extends BasePlayerManager {
             activeCompounds.put(id, queue);
         }
         save();
-        var data =
-                CompoundQueueData.newBuilder()
-                        .setCompoundId(id)
-                        .setWaitCount(queue.getOutputCount(currentTime))
-                        .setOutputCount(queue.getWaitCount(currentTime))
-                        .setOutputTime(queue.getOutputTime(currentTime))
-                        .build();
-        player.sendPacket(new PacketPlayerCompoundMaterialRsp(data));
+        player.sendPacket(new PacketPlayerCompoundMaterialRsp(toQueueData(queue, currentTime)));
         markQueueNotified(currentTime);
     }
 

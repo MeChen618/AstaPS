@@ -111,6 +111,18 @@ final class CookingCompoundManagerTest {
         assertEquals(99, player.inventory.paid);
     }
 
+    @Test
+    void queueDataReportsFinishedAsOutputAndUnfinishedAsWaiting() throws Exception {
+        int now = Utils.getCurrentSeconds();
+        player.getActiveCookCompounds()
+                .put(COMPOUND, new ActiveCookCompoundData(COMPOUND, 1000, 2, now - 1500));
+
+        var queue = start(2).getCompoundQueData();
+        assertEquals(COMPOUND, queue.getCompoundId());
+        assertEquals(1, queue.getOutputCount());
+        assertEquals(3, queue.getWaitCount());
+    }
+
     private TakeCompoundOutputRsp take() throws Exception {
         player.compounds.handleTakeCompoundOutputReq(
                 TakeCompoundOutputReq.newBuilder().setCompoundId(COMPOUND).build());
