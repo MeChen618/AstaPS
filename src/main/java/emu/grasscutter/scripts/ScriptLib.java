@@ -1414,10 +1414,11 @@ public class ScriptLib {
             return 1;
         }
 
+        var currentEvent = callParams.getIfExists();
+
         // This Qingyun Peak gadget is part of suite 1. Refreshing that suite from its creation
         // event spawns the same gadget and queues another identical event.
-        if (isQingyunCreationRefresh(
-                manager.getScene().getId(), groupId, suite, callParams.getIfExists())) {
+        if (isQingyunCreationRefresh(manager.getScene().getId(), groupId, suite, currentEvent)) {
             return 0;
         }
 
@@ -1425,6 +1426,15 @@ public class ScriptLib {
         if (groupInstance == null) {
             logger.warn("[LUA] trying to refresh unloaded group {}", groupId);
             return 1;
+        }
+
+        if (isSelfCreationRefresh(groupInstance, suite, currentEvent)) {
+            logger.debug(
+                    "[LUA] Suppressing recursive RefreshGroup(group={}, suite={}) triggered by gadget create {}",
+                    groupId,
+                    suite,
+                    currentEvent.param1);
+            return 0;
         }
 
         if (refreshLevelRevise != 0) {
@@ -1436,6 +1446,24 @@ public class ScriptLib {
 
         manager.refreshGroup(groupInstance, suite, excludePrev);
         return 0;
+    }
+
+    static boolean isSelfCreationRefresh(
+            SceneGroupInstance groupInstance, int suite, ScriptArgs event) {
+        if (groupInstance == null
+                || event == null
+                || event.type != EventType.EVENT_GADGET_CREATE
+                || event.getGroupId() != groupInstance.getGroupId()
+                || suite <= 0
+                || groupInstance.getActiveSuiteId() != suite) {
+            return false;
+        }
+        var luaGroup = groupInstance.getLuaGroup();
+        if (luaGroup == null) return false;
+        var suiteData = luaGroup.getSuiteByIndex(suite);
+        return suiteData != null
+                && suiteData.gadgets != null
+                && suiteData.gadgets.contains(event.param1);
     }
 
     static boolean isQingyunCreationRefresh(int sceneId, int groupId, int suite, ScriptArgs event) {
