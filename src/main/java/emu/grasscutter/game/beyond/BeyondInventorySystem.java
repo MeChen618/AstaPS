@@ -38,7 +38,7 @@ public final class BeyondInventorySystem {
                 if (item.useOnGain() && applyUnlock(state, item, now)) continue;
                 int previous = state.getMaterials().getOrDefault(item.id(), 0);
                 int addition =
-                        (int) Math.min(amount, Math.max(0L, (long) item.stackLimit() - previous));
+                        (int) Math.min(amount, Math.max(0L, (long) item.inventoryStackLimit() - previous));
                 if (addition > 0) state.getMaterials().put(item.id(), previous + addition);
                 stored += addition;
                 rejected += (long) amount - addition;
@@ -60,7 +60,7 @@ public final class BeyondInventorySystem {
                 rejected += amount;
                 continue;
             }
-            int count = Math.min(amount, Math.max(0, data.getStackLimit()));
+            int count = Math.min(amount, Math.max(0, data.getInventoryStackLimit()));
             if (count > 0
                     && player.getInventory()
                             .addItemWithoutSavingHistory(

@@ -49,7 +49,7 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
                 ItemType.ITEM_FURNITURE, new MaterialInventoryTab(INVENTORY_LIMITS.furniture));
         this.createInventoryTab(
                 ItemType.ITEM_TPS_WEAPON,
-                new EquipInventoryTab(TpsWeaponSystem.TPS_WEAPON_ITEM_LIMIT));
+                new EquipInventoryTab(INVENTORY_LIMITS.tpsWeapons));
     }
 
     public AvatarStorage getAvatarStorage() {
@@ -618,7 +618,7 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
                         if (tab == null) {
                             return InsertResult.refused(InventoryAddResult.Status.UNSUPPORTED_TYPE);
                         }
-                        if (data.getStackLimit() <= 0 || item.getCount() > data.getStackLimit()) {
+                        if (data.getInventoryStackLimit() <= 0 || item.getCount() > data.getInventoryStackLimit()) {
                             return InsertResult.refused(InventoryAddResult.Status.STACK_LIMIT);
                         }
                         GameItem existingItem = tab.getItemById(item.getItemId());
@@ -632,7 +632,7 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
                             return InsertResult.stored(item);
                         }
                         if ((long) existingItem.getCount() + item.getCount()
-                                > data.getStackLimit()) {
+                                > data.getInventoryStackLimit()) {
                             return InsertResult.refused(InventoryAddResult.Status.STACK_LIMIT);
                         }
                         existingItem.setCount(existingItem.getCount() + item.getCount());
