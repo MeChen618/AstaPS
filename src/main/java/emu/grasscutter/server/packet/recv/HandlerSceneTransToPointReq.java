@@ -49,6 +49,8 @@ public class HandlerSceneTransToPointReq extends PacketHandler {
                                     .transferPlayerToScene(
                                             player, req.getSceneId(), TeleportType.WAYPOINT, pos);
             if (moved) {
+                emu.grasscutter.game.managers.SotSManager.replenishNatlanPhlogistonAtPoint(
+                        player, req.getSceneId(), req.getPointId());
                 session.send(
                         new PacketSceneTransToPointRsp(player, req.getPointId(), req.getSceneId()));
                 return;
