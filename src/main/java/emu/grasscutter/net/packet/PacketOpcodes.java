@@ -1536,7 +1536,7 @@ public final class PacketOpcodes {
     // public static final int GCGDSDeckSaveReq = 25609;
     // public static final int _TakeAquariumTaskRewardRsp = 23990;
     // public static final int CEOEBCGEIKF = 22523;
-    public static final int SceneEntityDrownReq = 0; // 7.2 CmdId unknown (7.1: 2178)
+    public static final int SceneEntityDrownReq = 1724; // 7.1: 2178
     public static final int PrivateChatReq = 2018; // 7.1: 4032
     public static final int FurnitureCurModuleArrangeCountNotify = 27587; // 7.1: 4138
     public static final int InBattleMechanicusSettleNotify = 0; // 7.2 CmdId unknown (7.1: 2432)
@@ -1637,7 +1637,7 @@ public final class PacketOpcodes {
     public static final int _CustomGalleryTargetNotify = 20284; // 7.1: 5247
     public static final int HomeUpdateFishFarmingInfoRsp = 0; // 7.1 CmdId unknown (7.0: 20797)
     public static final int UpgradeRoguelikeShikigamiReq = 0; // 7.2 CmdId unknown (7.1: 38)
-    public static final int WorldPlayerReviveReq = 0; // 7.2 CmdId unknown (7.1: 5232)
+    public static final int WorldPlayerReviveReq = 21369; // 7.1: 5232
     // public static final int APHHKODJAFE = 7692;
     // public static final int KJNLPDAOBIL = 26142;
     public static final int AnchorPointOpReq = 27029; // 7.1: 23302
