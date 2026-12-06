@@ -1078,7 +1078,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         }
 
         // Send packet.
-        this.player.sendPacket(new PacketScenePointUnlockNotify(sceneId, pointId));
+        this.player.sendPacket(new PacketScenePointUnlockNotify(this.player, sceneId, pointId));
         try {
             int total = 0;
             if (this.player.getUnlockedScenePoints() != null) {

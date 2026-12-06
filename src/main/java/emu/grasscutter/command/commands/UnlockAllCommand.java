@@ -10,7 +10,9 @@ import emu.grasscutter.data.common.PointData;
 import emu.grasscutter.game.home.HomeMapUnlocks;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.PlayerProgressManager;
+import emu.grasscutter.game.world.MapAreaStates;
 import emu.grasscutter.server.packet.send.PacketAvatarDataNotify;
+import emu.grasscutter.server.packet.send.PacketMapAreaChangeNotify;
 import emu.grasscutter.server.packet.send.PacketOpenStateUpdateNotify;
 import emu.grasscutter.server.packet.send.PacketSceneAreaUnlockNotify;
 import emu.grasscutter.server.packet.send.PacketScenePointUnlockNotify;
@@ -82,10 +84,11 @@ public final class UnlockAllCommand implements CommandHandler {
             int currentScene = targetPlayer.getSceneId();
             targetPlayer.sendPacket(
                     new PacketScenePointUnlockNotify(
-                            currentScene, targetPlayer.getUnlockedScenePoints(currentScene)));
+                            targetPlayer, currentScene, targetPlayer.getUnlockedScenePoints(currentScene)));
             targetPlayer.sendPacket(
                     new PacketSceneAreaUnlockNotify(
                             currentScene, targetPlayer.getUnlockedSceneAreas(currentScene)));
+            targetPlayer.sendPacket(new PacketMapAreaChangeNotify(MapAreaStates.forPlayer(targetPlayer)));
 
             GameData.getAvatarFlycloakDataMap()
                     .keySet()
@@ -179,6 +182,7 @@ public final class UnlockAllCommand implements CommandHandler {
                 if (unlockedAreas.add(area)) areaFlags++;
             }
         }
+        MapAreaStates.clearWaypointFog(player);
         if (player.getSotsManager() != null)
             player.getSotsManager().refreshNearbyStatueInteractions();
         return new MapUnlockResult(waypoints, statues, otherPoints, areaFlags);
@@ -204,12 +208,13 @@ public final class UnlockAllCommand implements CommandHandler {
             for (int sceneId : GameData.getScenePointsPerScene().keySet()) {
                 targetPlayer.sendPacket(
                         new PacketScenePointUnlockNotify(
-                                sceneId, targetPlayer.getUnlockedScenePoints(sceneId)));
+                                targetPlayer, sceneId, targetPlayer.getUnlockedScenePoints(sceneId)));
                 targetPlayer.sendPacket(
                         new PacketSceneAreaUnlockNotify(
                                 sceneId, targetPlayer.getUnlockedSceneAreas(sceneId)));
             }
             targetPlayer.save();
+            targetPlayer.sendPacket(new PacketMapAreaChangeNotify(MapAreaStates.forPlayer(targetPlayer)));
             CommandOutput.sendMessage(
                     sender,
                     "Unlocked "

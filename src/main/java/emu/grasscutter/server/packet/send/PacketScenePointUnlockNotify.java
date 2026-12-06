@@ -1,16 +1,16 @@
 package emu.grasscutter.server.packet.send;
 
+import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.ScenePointUnlockNotifyOuterClass.ScenePointUnlockNotify;
 
 public class PacketScenePointUnlockNotify extends BasePacket {
     public PacketScenePointUnlockNotify(int sceneId, int pointId) {
-        super(PacketOpcodes.ScenePointUnlockNotify);
+        this(sceneId, java.util.List.of(pointId));
+    }
 
-        ScenePointUnlockNotify.Builder p =
-                ScenePointUnlockNotify.newBuilder().setSceneId(sceneId).addPointList(pointId);
-
-        this.setData(p);
+    public PacketScenePointUnlockNotify(Player player, int sceneId, int pointId) {
+        this(player, sceneId, java.util.List.of(pointId));
     }
 
     public static PacketScenePointUnlockNotify lock(int sceneId, int pointId) {
@@ -44,10 +44,21 @@ public class PacketScenePointUnlockNotify extends BasePacket {
     }
 
     public PacketScenePointUnlockNotify(int sceneId, Iterable<Integer> pointIds) {
+        this(null, sceneId, pointIds);
+    }
+
+    public PacketScenePointUnlockNotify(Player player, int sceneId, Iterable<Integer> pointIds) {
         super(PacketOpcodes.ScenePointUnlockNotify);
 
         ScenePointUnlockNotify.Builder p =
-                ScenePointUnlockNotify.newBuilder().setSceneId(sceneId).addAllPointList(pointIds);
+                ScenePointUnlockNotify.newBuilder().setSceneId(sceneId);
+        for (int pointId : pointIds) {
+            p.addPointList(pointId);
+            if (player != null
+                    && ScenePointVisibility.shouldRevealOnUnlock(player, sceneId, pointId)) {
+                p.addUnhidePointList(pointId);
+            }
+        }
 
         this.setData(p);
     }
