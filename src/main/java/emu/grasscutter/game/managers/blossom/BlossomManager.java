@@ -981,10 +981,9 @@ public class BlossomManager {
                 && req.getOpType() == InterOpTypeOuterClass.InterOpType.InterOpType_INTER_OP_FINISH;
     }
 
-    /** Global 7.1 original-resin amount selector: GadgetInteractReq field 14. */
     /**
-     * How many rewards a normal-resin claim takes (1 for 20 resin, 2 for 40). 7.1 sent it on field
-     * 14 (`EBEELPIEKEL`); its 7.2 field is not known yet, so an absent count is one claim.
+     * How many rewards a normal-resin claim takes (1 for 20 resin, 2 for 40). 7.2 sends it on field
+     * 1 (`ODEBNMEHOIM`, Java API `EBEELPIEKEL`; field 14 in 7.1); an absent count is one claim.
      */
     static int normalClaimCount(GadgetInteractReqOuterClass.GadgetInteractReq req) {
         int count = req.getEBEELPIEKEL();
@@ -1013,7 +1012,7 @@ public class BlossomManager {
             if (cost == null) {
                 Grasscutter.getLogger()
                         .warn(
-                                "Ley-line claim rejected uid={} resinCostType={} field14={}",
+                                "Ley-line claim rejected uid={} resinCostType={} claimCount={}",
                                 player.getUid(),
                                 costType,
                                 normalClaimCount);
