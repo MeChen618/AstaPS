@@ -32,8 +32,10 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collection;
 import java.util.Collections;
+import java.util.HashMap;
 import java.util.LinkedHashSet;
 import java.util.List;
+import java.util.Map;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ConcurrentMap;
@@ -81,6 +83,7 @@ public class DailyTaskManager {
 
     private List<DailyTask> dailyTasks = new ArrayList<>();
     private List<Integer> pendingTaskRewards = new ArrayList<>();
+    private Map<String, Integer> dailyTaskVars = new HashMap<>();
 
     /*
      * 1 = Mondstadt
@@ -125,10 +128,48 @@ public class DailyTaskManager {
         if (this.dailyTasks == null) {
             this.dailyTasks = new ArrayList<>();
         }
+        if (this.dailyTaskVars == null) {
+            this.dailyTaskVars = new HashMap<>();
+        }
 
         if (this.cityId < RANDOM_CITY_ID) {
             this.cityId = DEFAULT_CITY_ID;
         }
+    }
+
+    private static String dailyTaskVarKey(int taskId, int varIndex) {
+        return taskId + ":" + varIndex;
+    }
+
+    public int getDailyTaskVar(int taskId, int varIndex) {
+        if (this.dailyTaskVars == null) return 0;
+        return this.dailyTaskVars.getOrDefault(dailyTaskVarKey(taskId, varIndex), 0);
+    }
+
+    public void setDailyTaskVar(int taskId, int varIndex, int value) {
+        if (this.dailyTaskVars == null) {
+            this.dailyTaskVars = new HashMap<>();
+        }
+        this.dailyTaskVars.put(dailyTaskVarKey(taskId, varIndex), value);
+        if (this.player != null && this.ownerUid > 0) {
+            try {
+                this.save();
+            } catch (Throwable ignored) {
+                // Offline unit tests may not have an active datastore.
+            }
+        }
+    }
+
+    public int incDailyTaskVar(int taskId, int varIndex, int delta) {
+        int updated = getDailyTaskVar(taskId, varIndex) + delta;
+        setDailyTaskVar(taskId, varIndex, updated);
+        return updated;
+    }
+
+    public int decDailyTaskVar(int taskId, int varIndex, int delta) {
+        int updated = getDailyTaskVar(taskId, varIndex) - delta;
+        setDailyTaskVar(taskId, varIndex, updated);
+        return updated;
     }
 
     public void onPlayerLogin() {
