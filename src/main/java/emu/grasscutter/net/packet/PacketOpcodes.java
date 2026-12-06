@@ -1318,7 +1318,7 @@ public final class PacketOpcodes {
     public static final int _AvatarEscoffierSkillCookRsp = 2713; // 7.1: 1040
     public static final int SceneDataNotify = 3377; // 7.1: 29381
     public static final int WorldRoutineTypeRefreshNotify = 28291; // 7.1: 1471
-    public static final int WorldOwnerBlossomBriefInfoNotify = 0; // 7.1 CmdId unknown (7.0: 8462)
+    public static final int WorldOwnerBlossomBriefInfoNotify = 20409; // 7.1 CmdId unknown (7.0: 8462)
     public static final int PlayerGameTimeNotify = 2518; // 7.1: 21032
     public static final int _ExchangeItemReq = 0; // 7.1 CmdId unknown (7.0: 8480)
     public static final int PlayerEnterDungeonRsp = 20811; // 7.1: 24269
