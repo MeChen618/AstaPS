@@ -1456,16 +1456,57 @@ public class Scene {
     }
 
     public void loadTriggerFromGroup(SceneGroup group, String triggerName) {
-
-        this.getScriptManager()
-                .registerTrigger(
-                        group.triggers.values().stream()
-                                .filter(p -> p.getName().contains(triggerName))
-                                .toList());
+        var manager = this.getScriptManager();
+        if (group == null || triggerName == null || triggerName.isEmpty() || manager == null) {
+            return;
+        }
+        if (group.triggers == null) {
+            Grasscutter.getLogger()
+                    .warn(
+                            "Skipped loading quest trigger {} in scene {} group {}: group script not loaded (check resources/Scripts).",
+                            triggerName,
+                            this.getId(),
+                            group.id);
+            return;
+        }
+        manager.registerTrigger(
+                group.triggers.values().stream()
+                        .filter(p -> p != null && p.getName() != null && p.getName().contains(triggerName))
+                        .toList());
+        if (group.regions == null) {
+            return;
+        }
+        var regionId = parseTriggerRegionId(triggerName);
+        if (regionId.isEmpty()) {
+            return;
+        }
+        int targetRegionId = regionId.getAsInt();
         group.regions.values().stream()
-                .filter(q -> q.config_id == Integer.parseInt(triggerName.substring(13)))
+                .filter(q -> q != null && q.config_id == targetRegionId)
                 .map(region -> new EntityRegion(this, region))
-                .forEach(getScriptManager()::registerRegion);
+                .forEach(manager::registerRegion);
+    }
+
+    static OptionalInt parseTriggerRegionId(String triggerName) {
+        if (triggerName == null) {
+            return OptionalInt.empty();
+        }
+        String suffix;
+        if (triggerName.startsWith("ENTER_REGION_")) {
+            suffix = triggerName.substring("ENTER_REGION_".length());
+        } else if (triggerName.startsWith("LEAVE_REGION_")) {
+            suffix = triggerName.substring("LEAVE_REGION_".length());
+        } else {
+            return OptionalInt.empty();
+        }
+        if (suffix.isEmpty()) {
+            return OptionalInt.empty();
+        }
+        try {
+            return OptionalInt.of(Integer.parseInt(suffix));
+        } catch (NumberFormatException ignored) {
+            return OptionalInt.empty();
+        }
     }
 
     public void onLoadGroup(List<SceneGroup> groups) {

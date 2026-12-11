@@ -95,7 +95,8 @@ public final class SealBattleManager {
                 continue;
             }
             var group = scripts.getGroupById(monsterGroupId);
-            if (group == null || !group.monsters.containsKey(configId)) continue;
+            if (group == null || group.monsters == null || !group.monsters.containsKey(configId))
+                continue;
             if (battle.defeated.add(configId) && battle.defeated.size() >= battle.goal) {
                 finish(entry.getKey(), battle, true);
             }

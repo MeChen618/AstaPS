@@ -106,10 +106,46 @@ public final class FileUtils {
 
         // Setup Scripts path
         final String scripts = Grasscutter.config.folderStructure.scripts;
-        SCRIPTS_PATH =
-                (scripts.startsWith("resources:"))
-                        ? RESOURCES_PATH.resolve(scripts.substring("resources:".length()))
-                        : Path.of(scripts);
+        SCRIPTS_PATH = resolveScriptsPath(RESOURCES_PATH, scripts);
+    }
+
+    static Path resolveScriptsPath(Path resourcesPath, String scripts) {
+        if (scripts == null || !scripts.startsWith("resources:")) {
+            return Path.of(scripts == null ? "" : scripts);
+        }
+        String relative = scripts.substring("resources:".length());
+        Path exact = resourcesPath.resolve(relative);
+        if (Files.exists(exact)) {
+            return exact;
+        }
+        String stripped = relative.replaceAll("^/+|/+$", "");
+        if (stripped.isEmpty() || stripped.contains("/") || stripped.contains("\\")) {
+            return exact;
+        }
+        if (Files.isDirectory(resourcesPath)) {
+            try (Stream<Path> children = Files.list(resourcesPath)) {
+                var fallback =
+                        children.filter(Files::isDirectory)
+                                .filter(
+                                        dir -> {
+                                            Path name = dir.getFileName();
+                                            return name != null
+                                                    && name.toString().equalsIgnoreCase(stripped)
+                                                    && Files.isDirectory(dir.resolve("Scene"));
+                                        })
+                                .findFirst();
+                if (fallback.isPresent()) {
+                    Grasscutter.getLogger()
+                            .info(
+                                    "Scripts directory {} not found; using case-insensitive fallback {}",
+                                    exact,
+                                    fallback.get());
+                    return fallback.get();
+                }
+            } catch (IOException ignored) {
+            }
+        }
+        return exact;
     }
 
     /* Apply after initialization. */

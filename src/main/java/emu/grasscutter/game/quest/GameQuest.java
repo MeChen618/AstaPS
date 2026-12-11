@@ -63,29 +63,40 @@ public class GameQuest {
         if (!this.getMainQuest().prepareRewardIndexActions(this.questData.getBeginExec())) return;
         this.acceptTime = Utils.getCurrentSeconds();
         this.startTime = this.acceptTime;
-        this.startGameDay = getOwner().getWorld().getTotalGameTimeDays();
+        var world = getOwner() == null ? null : getOwner().getWorld();
+        if (world != null) {
+            this.startGameDay = world.getTotalGameTimeDays();
+        }
         this.state = QuestState.QUEST_STATE_UNFINISHED;
 
         val triggerCond =
                 questData.getFinishCond().stream()
                         .filter(p -> p.getType() == QuestContent.QUEST_CONTENT_TRIGGER_FIRE)
                         .toList();
-        if (triggerCond.size() > 0) {
+        if (!triggerCond.isEmpty()) {
             for (val cond : triggerCond) {
-                var newTrigger = GameData.getTriggerExcelConfigDataMap().get(cond.getParam()[0]);
-                if (newTrigger != null) {
+                var param = cond.getParam();
+                if (param == null || param.length == 0) {
+                    continue;
+                }
+                var newTrigger = GameData.getTriggerExcelConfigDataMap().get(param[0]);
+                if (newTrigger != null && newTrigger.getTriggerName() != null) {
                     if (this.triggerData == null) {
                         this.triggerData = new HashMap<>();
+                    }
+                    if (this.triggers == null) {
+                        this.triggers = new HashMap<>();
                     }
 
                     triggerData.put(newTrigger.getTriggerName(), newTrigger);
                     triggers.put(newTrigger.getTriggerName(), false);
-                    var group =
-                            SceneGroup.of(newTrigger.getGroupId()).load(newTrigger.getSceneId());
-                    this.getOwner()
-                            .getWorld()
-                            .getSceneById(newTrigger.getSceneId())
-                            .loadTriggerFromGroup(group, newTrigger.getTriggerName());
+                    var scene = world == null ? null : world.getSceneById(newTrigger.getSceneId());
+                    if (scene != null) {
+                        var group =
+                                SceneGroup.of(newTrigger.getGroupId())
+                                        .load(newTrigger.getSceneId());
+                        scene.loadTriggerFromGroup(group, newTrigger.getTriggerName());
+                    }
                 }
             }
         }
