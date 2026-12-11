@@ -70,7 +70,7 @@ public final class SceneGroup {
     }
 
     public SceneSuite getSuiteByIndex(int index) {
-        if (index < 1 || index > suites.size()) {
+        if (this.suites == null || index < 1 || index > suites.size()) {
             return null;
         }
         return this.suites.get(index - 1);
@@ -216,6 +216,9 @@ public final class SceneGroup {
     }
 
     public Optional<SceneBossChest> searchBossChestInGroup() {
+        if (this.gadgets == null) {
+            return Optional.empty();
+        }
         return this.gadgets.values().stream()
                 .filter(g -> g.boss_chest != null && g.boss_chest.monster_config_id > 0)
                 .map(g -> g.boss_chest)

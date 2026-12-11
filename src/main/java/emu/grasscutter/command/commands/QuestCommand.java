@@ -312,8 +312,8 @@ public final class QuestCommand implements CommandHandler {
             }
             var scriptManager = targetPlayer.getScene().getScriptManager();
             var group = scriptManager.getGroupById(questId.value());
-            if (group == null) {
-                CommandOutput.sendMessage(sender, "The group does not exist.");
+            if (group == null || group.triggers == null) {
+                CommandOutput.sendMessage(sender, "The group does not exist or has no triggers.");
                 return;
             }
 

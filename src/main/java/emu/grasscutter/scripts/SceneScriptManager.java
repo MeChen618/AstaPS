@@ -480,6 +480,9 @@ public class SceneScriptManager {
         }
 
         var group = groupInstance.getLuaGroup();
+        if (group == null || group.monsters == null) {
+            return false;
+        }
         var monstersToSpawn =
                 group.monsters.values().stream()
                         .filter(m -> {
@@ -1100,6 +1103,9 @@ public class SceneScriptManager {
                             "entity already exists failed in group {} with config {}",
                             group.id,
                             configId);
+            return;
+        }
+        if (group.monsters == null) {
             return;
         }
         entity = createMonster(group.id, group.block_id, group.monsters.get(configId));
