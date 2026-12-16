@@ -2,8 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "VisionType.proto";
 import "SceneEntityInfo.proto";
+import "VisionType.proto";
 
 message SceneEntityUpdateNotify {
   uint32 param = 2;

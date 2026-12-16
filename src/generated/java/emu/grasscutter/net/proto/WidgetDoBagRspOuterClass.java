@@ -553,15 +553,13 @@ public final class WidgetDoBagRspOuterClass extends com.google.protobuf.Generate
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\024WidgetDoBagRsp.proto\032\rRetcode.proto\"6\n" +
-      "\016WidgetDoBagRsp\022\023\n\013material_id\030\014 \001(\r\022\017\n\007" +
-      "retcode\030\001 \001(\005B\033\n\031emu.grasscutter.net.pro" +
-      "tob\006proto3"
+      "\n\024WidgetDoBagRsp.proto\"6\n\016WidgetDoBagRsp" +
+      "\022\023\n\013material_id\030\014 \001(\r\022\017\n\007retcode\030\001 \001(\005B\033" +
+      "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.RetcodeOuterClass.getDescriptor(),
         });
     internal_static_WidgetDoBagRsp_descriptor =
       getDescriptor().getMessageType(0);
@@ -570,7 +568,6 @@ public final class WidgetDoBagRspOuterClass extends com.google.protobuf.Generate
         internal_static_WidgetDoBagRsp_descriptor,
         new java.lang.String[] { "MaterialId", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.RetcodeOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

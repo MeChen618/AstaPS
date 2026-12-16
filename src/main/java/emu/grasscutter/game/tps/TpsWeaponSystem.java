@@ -20,7 +20,7 @@ import emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncState
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo;
 import emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyOuterClass.TpsAmmunitionChangeNotify;
-import emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyOuterClass.TpsAmmunitionChangeNotifyEntry;
+import emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry;
 import emu.grasscutter.net.proto.TpsAmmunitionChangeOuterClass.TpsAmmunitionChange;
 import emu.grasscutter.net.proto.TpsAmmunitionUpdateTypeOuterClass.TpsAmmunitionUpdateType;
 import emu.grasscutter.net.proto.TpsWeapon._TpsWeapon;
@@ -198,7 +198,7 @@ public final class TpsWeaponSystem {
                 info.addAmmunitionList(
                         TpsWeaponAmmunitionInfo.newBuilder()
                                 .setAmmunitionType(ammoTypeIsSlot ? slotId : 1)
-                                .setAmmunitionConfigId(ammunition.getId())
+                                .setItemId(ammunition.getId())
                                 .setCurrentAmmunition(current));
             }
         }
@@ -460,7 +460,7 @@ public final class TpsWeaponSystem {
         pools.forEach((id, count) ->
                 meta.addAmmunitionList(
                         TpsAmmunitionChange.newBuilder()
-                                .setAmmunitionConfigId(id)
+                                .setItemId(id)
                                 .setChangeCount(count)));
 
         int sent = 0;
@@ -513,12 +513,12 @@ public final class TpsWeaponSystem {
                         update.toString().replace('\n', ' '));
         for (var change : update.getAmmunitionListList()) {
             int reserve =
-                    changeReserve(player, change.getAmmunitionConfigId(), change.getChangeCount());
+                    changeReserve(player, change.getItemId(), change.getChangeCount());
             Grasscutter.getLogger()
                     .debug(
                             "TPS ammunition {} {} {} -> {}",
                             update.getUpdateType(),
-                            change.getAmmunitionConfigId(),
+                            change.getItemId(),
                             change.getChangeCount(),
                             reserve);
         }
@@ -529,9 +529,9 @@ public final class TpsWeaponSystem {
                     .debug(
                             "TPS ammunition slot type={} ammunition={} f12={} f14={} (entity {})",
                             accessory.getAmmunitionType(),
-                            accessory.getAmmunitionConfigId(),
-                            accessory.getKAPHEDKKFGK(),
-                            accessory.getMHFBBNKOBPK(),
+                            accessory.getItemId(),
+                            accessory.getCurrentAmmunition(),
+                            accessory.getAmmunitionLimit(),
                             invoke.getEntityId());
         }
     }
