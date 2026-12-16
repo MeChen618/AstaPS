@@ -176,6 +176,8 @@ application {
 }
 
 jar {
+    // The 7.3 protocol classes and runtime dependencies exceed the ZIP entry limit.
+    zip64 = true
     exclude '*.proto'
 
     // Optional benchmark for local packaging speed; the default release JAR
