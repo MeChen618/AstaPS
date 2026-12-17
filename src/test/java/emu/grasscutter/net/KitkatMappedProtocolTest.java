@@ -15,7 +15,7 @@ final class KitkatMappedProtocolTest {
     void opcodesAreMapped() {
         assertEquals(5203, PacketOpcodes.SceneEntityDrownReq);
         assertEquals(0, PacketOpcodes.SceneEntityDrownRsp);
-        assertEquals(63, PacketOpcodes.WorldPlayerReviveReq);
+        assertEquals(343, PacketOpcodes.WorldPlayerReviveReq);
         assertEquals(0, PacketOpcodes.WorldPlayerReviveRsp);
         assertEquals(28706, PacketOpcodes.DungeonWayPointActivateReq);
         assertEquals(1686, PacketOpcodes.HomeSceneJumpReq);
