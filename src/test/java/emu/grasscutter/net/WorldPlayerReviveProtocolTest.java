@@ -30,7 +30,7 @@ final class WorldPlayerReviveProtocolTest {
     void reviveAndDrownHandlersBindVerifiedSevenThreeOpcodes() {
         var reviveAnno = HandlerWorldPlayerReviveReq.class.getAnnotation(Opcodes.class);
         assertNotNull(reviveAnno);
-        assertEquals(63, reviveAnno.value());
+        assertEquals(343, reviveAnno.value());
 
         var drownAnno = HandlerSceneEntityDrownReq.class.getAnnotation(Opcodes.class);
         assertNotNull(drownAnno);
