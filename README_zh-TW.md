@@ -17,7 +17,7 @@
 |---|---|
 | Java | **JDK 21** 用於編譯，**Java 21** 用於執行。AstaPS 會使用虛擬執行緒等 Java 21 API。 |
 | MongoDB | Community Server，啟動伺服器前必須先跑起來。 |
-| 遊戲客戶端 | 原神 7.3.0。官方客戶端會校驗 region 的簽名，要連私服需要另外打客戶端補丁，例如 [hk4e-patch-universal](https://github.com/MeChen618/patch)。AstaPS 本身不附帶補丁。 |
+| 遊戲客戶端 | 原神 7.3.0（OS 7.3.0）。官方客戶端會校驗 region 的簽名，要連私服需要打客戶端補丁。本倉庫已提供 7.3.0 補丁：[patch/Astrolabe.dll](patch/Astrolabe.dll)（放到 `GenshinImpact_Data/Plugins/Astrolabe.dll`，同目錄保留原版 `Astrolabe_orig.dll`）。 |
 | 資源檔 | 將 [AstaPS-Resource](https://github.com/MeChen618/AstaPS-Resource/tree/228a5c3f22bf61702f419a5665508c7d24fae92d) 的內容放入伺服器的 `resources/` 目錄。此版本在 7.2 基礎上更新了 7.3 執行時期資料。 |
 
 ## 編譯
@@ -75,7 +75,7 @@ give 202 --amount 3 @10001
 
 本伺服器基於 **Grasscutter**。參考專案：**LunaGC**、**HunkyMeow**。
 
-「需求」中提到的客戶端補丁 [hk4e-patch-universal](https://github.com/MeChen618/patch) 是 [capyb2222/animegamepatch](https://github.com/capyb2222/animegamepatch) 的副本，由 **capyb2222** 維護，基於 [xeondev](https://git.xeondev.com/reversedrooms/hk4e-patch) 的原始 hk4e-patch 與 [oureveryday](https://github.com/oureveryday/) 的原始 hk4e-patch-universal。它是獨立專案，以自己的 GPL-3.0 授權發布。
+本倉庫附帶的客戶端補丁 [patch/Astrolabe.dll](patch/Astrolabe.dll) 建置自 [Asta-Beta-patch](https://github.com/MeChen618/Asta-Beta-patch)（GPL-3.0），基於 [hk4e-patch-universal](https://github.com/KitsukiDev/hk4e-patch-universal)、[xeondev](https://git.xeondev.com/reversedrooms/hk4e-patch) 的原始 hk4e-patch 與 [oureveryday](https://github.com/oureveryday/) 的原始 hk4e-patch-universal。
 
 本倉庫根部的匯入提交中，以姓名列出了它所承載的各位作者。
 

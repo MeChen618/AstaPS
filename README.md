@@ -17,7 +17,7 @@ If you can fix a bug, please help me.
 | ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Java        | **JDK 21** to build and **Java 21** to run. AstaPS uses Java 21 APIs such as virtual threads.                                                                                                                                     |
 | MongoDB     | Community Server. Must be running before the server starts.                                                                                                                                                                       |
-| Game client | Genshin Impact 7.3.0. The official client checks the region's signature, so it needs a client patch to connect to a private server, such as [hk4e-patch-universal](https://github.com/KitsukiDev/hk4e-patch-universal). AstaPS does not ship one. |
+| Game client | Genshin Impact 7.3.0 (OS 7.3.0). The official client checks the region's signature, so it needs a client patch to connect to a private server. This repository includes the 7.3.0 patch at [patch/Astrolabe.dll](patch/Astrolabe.dll) (place it at `GenshinImpact_Data/Plugins/Astrolabe.dll` alongside the original `Astrolabe_orig.dll`). |
 | Resources   | Extract [AstaPS-Resource](https://github.com/MeChen618/AstaPS-Resource/tree/228a5c3f22bf61702f419a5665508c7d24fae92d) into the server’s `resources/` directory. This snapshot includes the 7.3 runtime update on the 7.2 baseline. |
 
 ## Docker
@@ -151,7 +151,7 @@ Released under the **GNU General Public License v3.0**. See [`LICENSE`](LICENSE)
 
 This server is based on **Grasscutter**. Reference projects: **LunaGC**, **HunkyMeow**.
 
-The client patch linked under Requirements, [hk4e-patch-universal](https://github.com/KitsukiDev/hk4e-patch-universal), is a copy of [capyb2222/animegamepatch](https://github.com/capyb2222/animegamepatch), maintained by **capyb2222** and based on the original hk4e-patch by [xeondev](https://git.xeondev.com/reversedrooms/hk4e-patch) and the original hk4e-patch-universal by [oureveryday](https://github.com/oureveryday/).
+The client patch bundled at [patch/Astrolabe.dll](patch/Astrolabe.dll) is built from [Asta-Beta-patch](https://github.com/MeChen618/Asta-Beta-patch) (GPL-3.0), based on [hk4e-patch-universal](https://github.com/KitsukiDev/hk4e-patch-universal), the original hk4e-patch by [xeondev](https://git.xeondev.com/reversedrooms/hk4e-patch), and the original hk4e-patch-universal by [oureveryday](https://github.com/oureveryday/).
 
 The import commit at the root of this repository credits by name the authors whose work it carries.
 
