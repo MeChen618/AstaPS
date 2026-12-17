@@ -45,7 +45,7 @@ Windows 用 `.\gradlew.bat`。
 2. 把 7.3.0 資源包放進 `resources/`。
 3. 先跑一次 jar。它會寫出 `config.json`，缺少必要東西時會停下來。
 4. 再跑一次。Dispatch 預設監聽 `8088`，遊戲伺服器 `22101`。
-5. 把客戶端指向 dispatch：[GrasscutterTools](https://github.com/jie65535/GrasscutterCommandGenerator) 內建代理，也可以用 Fiddler、mitmproxy 或客戶端補丁。
+5. 把客戶端指向 dispatch：直接使用本倉庫提供的客戶端補丁 [patch/Astrolabe.dll](patch/Astrolabe.dll)（預設指向 `http://127.0.0.1:8088`），也可以用 [GrasscutterTools](https://github.com/jie65535/GrasscutterCommandGenerator) 內建代理、Fiddler 或 mitmproxy。
 
 新產生的設定預設開啟任務。舊安裝若任務清單為空，請檢查 `config.json` 中的
 `server.game.gameOptions.questing.enabled` 和 `server.game.enableScriptInBigWorld`，兩項都應為 `true`。

@@ -45,7 +45,7 @@ Windows 上用 `.\gradlew.bat`。
 2. 把 7.3.0 资源包放进 `resources/`。
 3. 先运行一次 jar。它会生成 `config.json`，若缺少关键内容则退出。
 4. 再启动一次。默认情况下，调度服务器监听 `8088`，游戏服务器监听 `22101`。
-5. 把客户端指向调度服务器：[GrasscutterTools](https://github.com/jie65535/GrasscutterCommandGenerator) 自带代理，也可以用 Fiddler、mitmproxy 或客户端补丁。
+5. 把客户端指向调度服务器：直接使用本仓库提供的客户端补丁 [patch/Astrolabe.dll](patch/Astrolabe.dll)（默认指向 `http://127.0.0.1:8088`），也可以用 [GrasscutterTools](https://github.com/jie65535/GrasscutterCommandGenerator) 自带代理、Fiddler 或 mitmproxy。
 
 新生成的配置默认开启任务。旧安装若任务列表为空，请检查 `config.json` 中的
 `server.game.gameOptions.questing.enabled` 和 `server.game.enableScriptInBigWorld`，两项都应为 `true`。

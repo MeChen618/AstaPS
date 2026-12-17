@@ -120,7 +120,7 @@ Command Prompt run `chcp 65001` before launching Java. Log files are written as 
 2. Put a 7.3.0 resource pack in `resources/`.
 3. Run the jar once. It writes a `config.json` and stops if anything essential is missing.
 4. Start it again. The dispatch server listens on `8088` and the game server on `22101` by default.
-5. Point the client at the dispatch server: [GrasscutterTools](https://github.com/jie65535/GrasscutterCommandGenerator) has a built-in proxy, or use Fiddler, mitmproxy or a client patch.
+5. Point the client at the dispatch server: use the bundled [patch/Astrolabe.dll](patch/Astrolabe.dll) client patch (defaulting to `http://127.0.0.1:8088`), or a proxy such as [GrasscutterTools](https://github.com/jie65535/GrasscutterCommandGenerator), Fiddler, or mitmproxy.
 
 New configurations enable quests by default. For an existing installation with an empty quest log,
 check `server.game.gameOptions.questing.enabled` and `server.game.enableScriptInBigWorld` in
