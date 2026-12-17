@@ -390,7 +390,7 @@ public final class TpsWeaponSystem {
         return value;
     }
 
-    /** Fills every reserve and tells the client (24371, and each worn weapon's ammunition list). */
+    /** Fills every reserve and sends the updated ammunition list for each worn weapon. */
     public static void refillAmmunition(Player player) {
         for (var data : GameData.getTpsAmmunitionDataMap().values()) {
             player.getTpsAmmunition().put(data.getId(), data.getTpsAmmoLimit());
@@ -418,11 +418,8 @@ public final class TpsWeaponSystem {
     }
 
     /**
-     * Gives the client its ammunition on entering a scene, the way a capture shows it: an empty
-     * TpsRegionalPlaySupplyInfoNotify (6579), then TpsAmmunitionChangeNotify (24371) with the
-     * reserve of each ammunition the worn weapons draw from ({1001: 1000, 1003: 12, 1005: 3}
-     * there), both before EnterSceneDoneRsp. Without 24371 the client's reserves stay at 0: the HUD
-     * shows 0 and a reload has nothing to load.
+     * Send the empty regional supply notification before the worn weapons' ammunition reserves.
+     * Both must arrive before EnterSceneDoneRsp so the client can display and reload the reserves.
      */
     public static void sendSceneAmmunition(Player player) {
         if (getWornAmmunition(player).isEmpty()) return;
@@ -430,9 +427,7 @@ public final class TpsWeaponSystem {
         sendAmmunitionNotify(player);
     }
 
-    /**
-     * TpsAmmunitionChangeNotify (24371) listing each worn ammunition with its reserve as the count.
-     */
+    /** Sends each worn weapon's ammunition type and current reserve. */
     public static int sendAmmunitionNotify(Player player) {
         var proto = TpsAmmunitionChangeNotify.newBuilder();
         getWornAmmunition(player)
@@ -442,9 +437,10 @@ public final class TpsWeaponSystem {
                                         .setAmmunitionConfigId(id)
                                         .setChangeCount(count)));
         var packet = new BasePacket(PacketOpcodes.TpsAmmunitionChangeNotify);
-        packet.setData(proto.build());
+        var notify = proto.build();
+        packet.setData(notify);
         player.sendPacket(packet);
-        Grasscutter.getLogger().info("TPS ammo: sent 24371 {}", proto.build());
+        Grasscutter.getLogger().info("TPS ammo: sent {} {}", packet.getOpcode(), notify);
         return proto.getAmmunitionListCount();
     }
 

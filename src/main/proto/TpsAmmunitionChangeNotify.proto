@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "TpsAmmunitionChangeNotifyEntry.proto";
 
+// CmdId: 7080
 message TpsAmmunitionChangeNotify {
-  repeated TpsAmmunitionChangeNotifyEntry ammunition_list = 6;
+  repeated TpsAmmunitionChangeNotifyEntry ammunition_list = 9;
 }

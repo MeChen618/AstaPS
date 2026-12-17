@@ -190,6 +190,7 @@ public final class PacketOpcodes {
     public static final int AvatarSkillUpgradeRsp = 28366;
     public static final int AvatarTeamAllDataNotify = 2930;
     public static final int AvatarTeamUpdateNotify = 3972;
+    public static final int AvatarTraceEffectChangeNotify = 26251;
     public static final int AvatarUnlockTalentNotify = 24001;
     public static final int AvatarUpgradeReq = 22924;
     public static final int AvatarUpgradeRsp = 5385;
@@ -434,6 +435,7 @@ public final class PacketOpcodes {
     public static final int CheckGroupReplacedRsp = 3811;
     public static final int CheckSegmentCRCNotify = 20057;
     public static final int CheckSegmentCRCReq = 7920;
+    public static final int CheckUgcUpdateReq = 8516;
     public static final int CheckUgcUpdateRsp = 25565;
     public static final int ChooseCurAvatarTeamReq = 22396;
     public static final int ChooseCurAvatarTeamRsp = 21023;
@@ -508,6 +510,7 @@ public final class PacketOpcodes {
     public static final int DeleteBeyondGiftHistoryReq = 5358;
     public static final int DeleteBeyondGiftHistoryRsp = 22093;
     public static final int DeleteFriendNotify = 424;
+    public static final int DeleteFriendReq = 6520;
     public static final int DeleteFriendRsp = 24897;
     public static final int DeleteReliquaryWearCustomDataReq = 1496;
     public static final int DeleteReliquaryWearCustomDataRsp = 20492;
@@ -560,6 +563,7 @@ public final class PacketOpcodes {
     public static final int DungeonInterruptChallengeRsp = 8147;
     public static final int DungeonPlayerDieNotify = 7907;
     public static final int DungeonPlayerDieReq = 29293;
+    public static final int DungeonPlayerDieRsp = 26540;
     public static final int DungeonPreloadMonsterNotify = 23911;
     public static final int _DungeonQuickOpenReq = 23052;
     public static final int _DungeonQuickOpenRsp = 22532;
@@ -643,6 +647,7 @@ public final class PacketOpcodes {
     public static final int ExchangeItemRsp = 21996;
     public static final int ExclusiveRuleNotify = 7208;
     public static final int ExecuteGadgetLuaReq = 5839;
+    public static final int ExecuteGadgetLuaRsp = 3054;
     public static final int _ExecuteGroupInterActionReq = 27837;
     public static final int _ExecuteGroupInterActionRsp = 8569;
     public static final int ExecuteGroupTriggerReq = 837;
@@ -872,6 +877,7 @@ public final class PacketOpcodes {
     public static final int _GetDungeonEntryFirstPassRewardStatusReq = 28903;
     public static final int _GetDungeonEntryFirstPassRewardStatusRsp = 27489;
     public static final int GetFocusModeConflictParentQuestRsp = 4785;
+    public static final int GetFriendShowAvatarInfoReq = 21472;
     public static final int GetFriendShowAvatarInfoRsp = 24655;
     public static final int GetFriendShowNameCardInfoRsp = 20179;
     public static final int GetFurnitureCurModuleArrangeCountReq = 25828;
@@ -1690,6 +1696,7 @@ public final class PacketOpcodes {
     public static final int SceneEntityMoveNotify = 25664;
     public static final int SceneEntityMoveReq = 283;
     public static final int SceneEntityMoveRsp = 29672;
+    public static final int SceneEntityUpdateNotify = 22935;
     public static final int SceneForceLockNotify = 20194;
     public static final int SceneForceUnlockNotify = 22555;
     public static final int SceneGalleryInfoNotify = 9735;
@@ -1964,6 +1971,7 @@ public final class PacketOpcodes {
     public static final int TowerTeamSelectRsp = 7025;
     public static final int TowerUpdateRedPointReq = 2594;
     public static final int TowerUpdateRedPointRsp = 2560;
+    public static final int TpsAmmunitionChangeNotify = 7080;
     public static final int _TpsDefenseBuildTrapReq = 26520;
     public static final int _TpsDefenseDungeonInfoUpdateNotify = 6315;
     public static final int _TpsDefenseEnterDungeonReq = 437;
@@ -2081,6 +2089,7 @@ public final class PacketOpcodes {
     public static final int WidgetCaptureAnimalRsp = 28576;
     public static final int WidgetCoolDownNotify = 22749;
     public static final int WidgetDoBagReq = 26758;
+    public static final int WidgetDoBagRsp = 20343;
     public static final int WidgetGadgetAllDataNotify = 3020;
     public static final int WidgetGadgetDataNotify = 7933;
     public static final int WidgetReportReq = 24589;
@@ -2118,21 +2127,15 @@ public final class PacketOpcodes {
     // Unresolved or retired routes. Non-positive values never go on the wire.
     public static final int AvatarChangeElementTypeRsp = 0;
     public static final int _AvatarEscoffierSkillCookReq = 0;
-    public static final int AvatarTraceEffectChangeNotify = -1001;
     public static final int BeyondLeaveHallRsp = 0;
     public static final int CheckUgcStateReq = 0;
     public static final int CheckUgcStateRsp = 0;
-    public static final int CheckUgcUpdateReq = 0;
     public static final int ClientAbilitiesInitFinishCombineRsp1 = 0;
     public static final int ClientAbilitiesInitFinishCombineRsp2 = 0;
     public static final int CombineReqUnionCmd = 0;
-    public static final int DeleteFriendReq = 0;
-    public static final int DungeonPlayerDieRsp = 0;
     public static final int EntityAiKillSelfNotify = 0;
-    public static final int ExecuteGadgetLuaRsp = 0;
     public static final int ExecuteGroupTriggerRsp = 0;
     public static final int GetAllH5ActivityInfoReq = 0;
-    public static final int GetFriendShowAvatarInfoReq = 0;
     public static final int GetFriendShowNameCardInfoReq = 0;
     public static final int GetHeadFrameDataReq = 0;
     public static final int GetPlayerBlacklistRsp = 0;
@@ -2155,19 +2158,16 @@ public final class PacketOpcodes {
     public static final int PlayerForceExitRsp = 0;
     public static final int ReformFireworksRsp = 0;
     public static final int SceneEntityDrownRsp = 0;
-    public static final int SceneEntityUpdateNotify = 0;
     public static final int SetChatEmojiCollectionRsp = 0;
     public static final int SetFriendEnterHomeOptionRsp = 0;
     public static final int SetPlayerPropRsp = 0;
     public static final int ShowClientGuideNotify = 0;
     public static final int TeamHexenzirkelChangeNotify = -1015;
-    public static final int TpsAmmunitionChangeNotify = 0;
     public static final int UnfreezeGroupLimitNotify = 0;
     public static final int Unk = 0;
     public static final int UnlockMapLayerGroupReq = -1016;
     public static final int UnlockMapLayerGroupRsp = -1017;
     public static final int WatcherChangeNotify = 0;
-    public static final int WidgetDoBagRsp = 0;
     public static final int WorldPlayerReviveRsp = 0;
 
     public static final HashSet<Integer> BANNED_PACKETS =

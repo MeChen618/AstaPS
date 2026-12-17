@@ -31,30 +31,34 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+     * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry> 
         getAmmunitionListList();
     /**
-     * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+     * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
      */
     emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry getAmmunitionList(int index);
     /**
-     * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+     * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
      */
     int getAmmunitionListCount();
     /**
-     * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+     * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntryOrBuilder> 
         getAmmunitionListOrBuilderList();
     /**
-     * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+     * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
      */
     emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntryOrBuilder getAmmunitionListOrBuilder(
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 7080
+   * </pre>
+   *
    * Protobuf type {@code TpsAmmunitionChangeNotify}
    */
   public static final class TpsAmmunitionChangeNotify extends
@@ -97,18 +101,18 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
               emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyOuterClass.TpsAmmunitionChangeNotify.class, emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyOuterClass.TpsAmmunitionChangeNotify.Builder.class);
     }
 
-    public static final int AMMUNITION_LIST_FIELD_NUMBER = 6;
+    public static final int AMMUNITION_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry> ammunitionList_;
     /**
-     * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+     * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry> getAmmunitionListList() {
       return ammunitionList_;
     }
     /**
-     * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+     * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntryOrBuilder> 
@@ -116,21 +120,21 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
       return ammunitionList_;
     }
     /**
-     * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+     * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
      */
     @java.lang.Override
     public int getAmmunitionListCount() {
       return ammunitionList_.size();
     }
     /**
-     * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+     * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry getAmmunitionList(int index) {
       return ammunitionList_.get(index);
     }
     /**
-     * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+     * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntryOrBuilder getAmmunitionListOrBuilder(
@@ -153,7 +157,7 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < ammunitionList_.size(); i++) {
-        output.writeMessage(6, ammunitionList_.get(i));
+        output.writeMessage(9, ammunitionList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -307,6 +311,10 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 7080
+     * </pre>
+     *
      * Protobuf type {@code TpsAmmunitionChangeNotify}
      */
     public static final class Builder extends
@@ -457,7 +465,7 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 50: {
+              case 74: {
                 emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry m =
                     input.readMessage(
                         emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry.parser(),
@@ -469,7 +477,7 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
                   ammunitionListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 50
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +508,7 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
           emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry, emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry.Builder, emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntryOrBuilder> ammunitionListBuilder_;
 
       /**
-       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry> getAmmunitionListList() {
         if (ammunitionListBuilder_ == null) {
@@ -510,7 +518,7 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
        */
       public int getAmmunitionListCount() {
         if (ammunitionListBuilder_ == null) {
@@ -520,7 +528,7 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
        */
       public emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry getAmmunitionList(int index) {
         if (ammunitionListBuilder_ == null) {
@@ -530,7 +538,7 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
        */
       public Builder setAmmunitionList(
           int index, emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry value) {
@@ -545,7 +553,7 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
        */
       public Builder setAmmunitionList(
           int index, emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry.Builder builderForValue) {
@@ -559,7 +567,7 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
        */
       public Builder addAmmunitionList(emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry value) {
         if (ammunitionListBuilder_ == null) {
@@ -573,7 +581,7 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
        */
       public Builder addAmmunitionList(
           int index, emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry value) {
@@ -588,7 +596,7 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
        */
       public Builder addAmmunitionList(
           emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry.Builder builderForValue) {
@@ -602,7 +610,7 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
        */
       public Builder addAmmunitionList(
           int index, emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry.Builder builderForValue) {
@@ -616,7 +624,7 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
        */
       public Builder addAllAmmunitionList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry> values) {
@@ -631,7 +639,7 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
        */
       public Builder clearAmmunitionList() {
         if (ammunitionListBuilder_ == null) {
@@ -644,7 +652,7 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
        */
       public Builder removeAmmunitionList(int index) {
         if (ammunitionListBuilder_ == null) {
@@ -657,14 +665,14 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
        */
       public emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry.Builder getAmmunitionListBuilder(
           int index) {
         return internalGetAmmunitionListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
        */
       public emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntryOrBuilder getAmmunitionListOrBuilder(
           int index) {
@@ -674,7 +682,7 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntryOrBuilder> 
            getAmmunitionListOrBuilderList() {
@@ -685,14 +693,14 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
        */
       public emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry.Builder addAmmunitionListBuilder() {
         return internalGetAmmunitionListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
        */
       public emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry.Builder addAmmunitionListBuilder(
           int index) {
@@ -700,7 +708,7 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
             index, emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 6;</code>
+       * <code>repeated .TpsAmmunitionChangeNotifyEntry ammunition_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry.Builder> 
            getAmmunitionListBuilderList() {
@@ -789,7 +797,7 @@ public final class TpsAmmunitionChangeNotifyOuterClass extends com.google.protob
       "\n\037TpsAmmunitionChangeNotify.proto\032$TpsAm" +
       "munitionChangeNotifyEntry.proto\"U\n\031TpsAm" +
       "munitionChangeNotify\0228\n\017ammunition_list\030" +
-      "\006 \003(\0132\037.TpsAmmunitionChangeNotifyEntryB\033" +
+      "\t \003(\0132\037.TpsAmmunitionChangeNotifyEntryB\033" +
       "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
