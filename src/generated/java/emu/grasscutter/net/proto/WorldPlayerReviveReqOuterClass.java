@@ -32,7 +32,7 @@ public final class WorldPlayerReviveReqOuterClass extends com.google.protobuf.Ge
   }
   /**
    * <pre>
-   * CmdId: 63
+   * CmdId: 343
    * </pre>
    *
    * Protobuf type {@code WorldPlayerReviveReq}
@@ -223,7 +223,7 @@ public final class WorldPlayerReviveReqOuterClass extends com.google.protobuf.Ge
     }
     /**
      * <pre>
-     * CmdId: 63
+     * CmdId: 343
      * </pre>
      *
      * Protobuf type {@code WorldPlayerReviveReq}

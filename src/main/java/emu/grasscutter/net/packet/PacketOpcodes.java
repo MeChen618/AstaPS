@@ -2116,7 +2116,7 @@ public final class PacketOpcodes {
     public static final int WorldPlayerDieNotify = 20693;
     public static final int WorldPlayerInfoNotify = 2548;
     public static final int WorldPlayerLocationNotify = 23210;
-    public static final int WorldPlayerReviveReq = 63;
+    public static final int WorldPlayerReviveReq = 343;
     public static final int WorldPlayerRTTNotify = 9350;
     public static final int WorldRoutineChangeNotify = 22290;
     public static final int WorldRoutineTypeCloseNotify = 2489;
