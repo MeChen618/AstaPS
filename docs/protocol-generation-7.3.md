@@ -47,17 +47,42 @@ The checked-in [name overrides](../tools/protocol/remap/names-7.3.json) also rec
 existing server types, nested types, enums, and Android command registrations across 7.2 and 7.3.
 All imported field numbers, field types, enum numbers and command IDs come from the 7.3.0 input.
 
+Nine additional commands and the ammunition entry type were identified using
+`Deobfuscated_7.2.54_.proto`. The 7.2.54 command numbers and field layouts were matched to
+the 7.2.50 reference, then the shared raw symbols and 7.3 registrations were checked against
+the 7.3.0 input. The names are recorded in the overrides, so replay still needs only `0.zip`.
+`WatcherChangeNotify` remains disabled because the two lists in the reference do not establish
+which list, if any, represents removals.
+
+A second pass matched 79 more command names between the 7.2.54 reference and
+[go_proto 7.3.50](https://github.com/MeChen618/go_proto/tree/994e487bd4a23601a675347cb3af0453b26603ea/7.3.50).
+The comparison ignored capitalization and underscores and checked field types, repetition,
+maps and references against the 7.3.0 schema. It also identified 41 referenced types.
+Registering these names does not implement the associated gameplay.
+
+Five existing server packets now use IDs inferred from 7.3.0 client registrations.
+The tests check the server's serialization and reply handling. The inferred meanings
+still need verification with a live client.
+
+| Packet | CmdId | Evidence for the mapping |
+| --- | ---: | --- |
+| `MarkNewNotify` | 1234 | The ID list shares its field symbol with the same four achievement commands across versions. |
+| `GetPlayerBlacklistRsp` | 21305 | The friend list response appears between friend deletion and the PS4 block list update. |
+| `SetChatEmojiCollectionRsp` | 26655 | A single return code follows the emoji collection query response in registration order. |
+| `UnfreezeGroupLimitNotify` | 4561 | Only one client receiver has the scene and point ID pair. |
+| `ShowClientGuideNotify` | 27585 | Of two single-string candidates with unique field symbols, the other belongs to the UGC dungeon group. |
+
 ## Selection and validation
 
-1. Start with all 6,269 named types. Follow field references transitively through repeated fields,
+1. Start with all 6,404 named types. Follow field references transitively through repeated fields,
    maps, oneofs and wrapped enums. This retains 828 otherwise unnamed dependencies. Keep unresolved
-   fields of selected messages under their original names. Drop all 3,141 unreachable declarations.
+   fields of selected messages under their original names. Drop all 3,006 unreachable declarations.
 2. Restore 503 nested types to their parents. Use one file per top-level type and group the six sets
-   of mutually recursive types to avoid import cycles. Keep the 33 named server definitions listed in
+   of mutually recursive types to avoid import cycles. Keep the 20 named server definitions listed in
    `local_files` for local use and compatibility, including `Retcode`. They have no active command IDs.
-3. Compile the 6,611 split files. Compare both descriptor sets, including the numbers, types, labels,
-   map entries and oneof membership of 24,343 fields and all numeric values of 435 enums.
-4. Register 2,106 unique positive command IDs. The 11 above 32,767 require unsigned 16-bit decoding.
+3. Compile the 6,733 split files. Compare both descriptor sets, including the numbers, types, labels,
+   map entries and oneof membership of 24,726 fields and all numeric values of 439 enums.
+4. Register 2,199 unique positive command IDs. The 16 above 32,767 require unsigned 16-bit decoding.
    The registry test compares every command with its schema and generated Java type, and checks
    handler registration for collisions. Non-positive markers are excluded from dispatch and sending.
 

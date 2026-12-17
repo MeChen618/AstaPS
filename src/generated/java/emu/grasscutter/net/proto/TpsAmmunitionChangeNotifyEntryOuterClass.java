@@ -37,7 +37,7 @@ public final class TpsAmmunitionChangeNotifyEntryOuterClass extends com.google.p
     int getChangeCount();
 
     /**
-     * <code>uint32 ammunition_config_id = 8;</code>
+     * <code>uint32 ammunition_config_id = 10;</code>
      * @return The ammunitionConfigId.
      */
     int getAmmunitionConfigId();
@@ -95,10 +95,10 @@ public final class TpsAmmunitionChangeNotifyEntryOuterClass extends com.google.p
       return changeCount_;
     }
 
-    public static final int AMMUNITION_CONFIG_ID_FIELD_NUMBER = 8;
+    public static final int AMMUNITION_CONFIG_ID_FIELD_NUMBER = 10;
     private int ammunitionConfigId_ = 0;
     /**
-     * <code>uint32 ammunition_config_id = 8;</code>
+     * <code>uint32 ammunition_config_id = 10;</code>
      * @return The ammunitionConfigId.
      */
     @java.lang.Override
@@ -124,7 +124,7 @@ public final class TpsAmmunitionChangeNotifyEntryOuterClass extends com.google.p
         output.writeInt32(4, changeCount_);
       }
       if (ammunitionConfigId_ != 0) {
-        output.writeUInt32(8, ammunitionConfigId_);
+        output.writeUInt32(10, ammunitionConfigId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -136,7 +136,7 @@ public final class TpsAmmunitionChangeNotifyEntryOuterClass extends com.google.p
       }
       if (ammunitionConfigId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, ammunitionConfigId_);
+          .computeUInt32Size(10, ammunitionConfigId_);
       }
       return size;
     }
@@ -402,11 +402,11 @@ public final class TpsAmmunitionChangeNotifyEntryOuterClass extends com.google.p
                 bitField0_ |= 0x00000001;
                 break;
               } // case 32
-              case 64: {
+              case 80: {
                 ammunitionConfigId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 64
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -458,7 +458,7 @@ public final class TpsAmmunitionChangeNotifyEntryOuterClass extends com.google.p
 
       private int ammunitionConfigId_ ;
       /**
-       * <code>uint32 ammunition_config_id = 8;</code>
+       * <code>uint32 ammunition_config_id = 10;</code>
        * @return The ammunitionConfigId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class TpsAmmunitionChangeNotifyEntryOuterClass extends com.google.p
         return ammunitionConfigId_;
       }
       /**
-       * <code>uint32 ammunition_config_id = 8;</code>
+       * <code>uint32 ammunition_config_id = 10;</code>
        * @param value The ammunitionConfigId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class TpsAmmunitionChangeNotifyEntryOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>uint32 ammunition_config_id = 8;</code>
+       * <code>uint32 ammunition_config_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearAmmunitionConfigId() {
@@ -555,7 +555,7 @@ public final class TpsAmmunitionChangeNotifyEntryOuterClass extends com.google.p
     java.lang.String[] descriptorData = {
       "\n$TpsAmmunitionChangeNotifyEntry.proto\"T" +
       "\n\036TpsAmmunitionChangeNotifyEntry\022\024\n\014chan" +
-      "ge_count\030\004 \001(\005\022\034\n\024ammunition_config_id\030\010" +
+      "ge_count\030\004 \001(\005\022\034\n\024ammunition_config_id\030\n" +
       " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
       "3"
     };

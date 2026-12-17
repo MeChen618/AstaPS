@@ -1,24 +1,17 @@
 {
   "disabled": {
     "AvatarChangeElementTypeRsp": 0,
-    "AvatarTraceEffectChangeNotify": -1001,
     "BeyondLeaveHallRsp": 0,
     "CheckUgcStateReq": 0,
     "CheckUgcStateRsp": 0,
-    "CheckUgcUpdateReq": 0,
     "ClientAbilitiesInitFinishCombineRsp1": 0,
     "ClientAbilitiesInitFinishCombineRsp2": 0,
     "CombineReqUnionCmd": 0,
-    "DeleteFriendReq": 0,
-    "DungeonPlayerDieRsp": 0,
     "EntityAiKillSelfNotify": 0,
-    "ExecuteGadgetLuaRsp": 0,
     "ExecuteGroupTriggerRsp": 0,
     "GetAllH5ActivityInfoReq": 0,
-    "GetFriendShowAvatarInfoReq": 0,
     "GetFriendShowNameCardInfoReq": 0,
     "GetHeadFrameDataReq": 0,
-    "GetPlayerBlacklistRsp": 0,
     "GetPlayerHomeCompInfoReq": 0,
     "HomeAvatarSummonEventRsp": 0,
     "HomeAvatarSummonFinishRsp": 0,
@@ -29,7 +22,6 @@
     "HomeTransferRsp": 0,
     "InteractDailyDungeonInfoNotify": 0,
     "LaunchFireworksRsp": 0,
-    "MarkNewNotify": 0,
     "MusicGameStartRsp": 0,
     "NONE": 0,
     "PlayerEnterChildMapLayerNotify": 0,
@@ -38,19 +30,13 @@
     "PlayerForceExitRsp": 0,
     "ReformFireworksRsp": 0,
     "SceneEntityDrownRsp": 0,
-    "SceneEntityUpdateNotify": 0,
-    "SetChatEmojiCollectionRsp": 0,
     "SetFriendEnterHomeOptionRsp": 0,
     "SetPlayerPropRsp": 0,
-    "ShowClientGuideNotify": 0,
     "TeamHexenzirkelChangeNotify": -1015,
-    "TpsAmmunitionChangeNotify": 0,
-    "UnfreezeGroupLimitNotify": 0,
     "Unk": 0,
     "UnlockMapLayerGroupReq": -1016,
     "UnlockMapLayerGroupRsp": -1017,
     "WatcherChangeNotify": 0,
-    "WidgetDoBagRsp": 0,
     "WorldPlayerReviveRsp": 0,
     "_AvatarEscoffierSkillCookReq": 0
   },
@@ -448,37 +434,24 @@
   },
   "local_files": [
     "AvatarChangeElementTypeRsp",
-    "AvatarTraceEffectChangeNotify",
     "BeyondLeaveHallRsp",
     "CheckUgcStateReq",
     "CheckUgcStateRsp",
-    "CheckUgcUpdateReq",
-    "DeleteFriendReq",
-    "DungeonPlayerDieRsp",
     "EntityAiKillSelfNotify",
-    "ExecuteGadgetLuaRsp",
     "ExecuteGroupTriggerRsp",
-    "GetFriendShowAvatarInfoReq",
     "GetFriendShowNameCardInfoReq",
     "GrantReason",
     "HomeAvatarSummonEventRsp",
     "HomeAvatarSummonFinishRsp",
     "HomeSceneJumpRsp",
-    "MarkNewNotify",
     "PropChangeDetailInfo",
     "Reason",
     "ReformFireworksRsp",
     "Retcode",
     "SceneEntityDrownRsp",
-    "SceneEntityUpdateNotify",
     "SetPlayerPropRsp",
-    "ShowClientGuideNotify",
     "SystemHintType",
-    "TpsAmmunitionChangeNotify",
-    "TpsAmmunitionChangeNotifyEntry",
-    "UnfreezeGroupLimitNotify",
     "WatcherChangeNotify",
-    "WidgetDoBagRsp",
     "WorldPlayerReviveRsp"
   ],
   "oneofs": {
@@ -589,6 +562,12 @@
       "LNEAIGFMGKE": "offset_pos",
       "OCNGAPLFOGO": "attach_point"
     },
+    "ABDKLDLADBE": {
+      "DNMDDHFHNGP": "_rank_record_type"
+    },
+    "ABEAFLBJCKP": {
+      "DPEMKECBMNG": "_employee_id_list"
+    },
     "ABIEFLCIGJC": {
       "AEHFMJKOBOB": "client_frogprint_reference",
       "GCGKPPDGCMD": "option_name",
@@ -602,6 +581,9 @@
       "NMACEPDPLLB": "force_dir",
       "OPBCIPIDPIF": "attenuation_time"
     },
+    "ADEIFPJNCEG": {
+      "DJHBHDJJOCH": "_effect_type"
+    },
     "ADODEJPKOAO": {
       "GKODGPDJDKC": "sub_collision_map_data_list"
     },
@@ -612,6 +594,9 @@
     },
     "AEJFHBIANNG": {
       "EKGMEDIOOII": "good_id"
+    },
+    "AEOBGAABPFH": {
+      "NCBOCKEOOAO": "_state_info_list"
     },
     "AFNOCNPDFGJ": {
       "EPLPNNLHNGK": "max_energy_value"
@@ -626,6 +611,10 @@
     },
     "AIDKGHALLBE": {
       "BBEPGIAAONJ": "axis"
+    },
+    "AIEOHLAPAKI": {
+      "EAIEJGMEDEL": "_rank_record_key",
+      "ENEEHHCIPEO": "is_show_record"
     },
     "AIJOGPKDPAM": {
       "FLEMGEHPNKC": "chess_guid"
@@ -672,6 +661,9 @@
       "FFNAEIOBDGL": "fov",
       "HHAMLHOIDPA": "exit_duration",
       "PAPMHLBENFG": "blend_duration"
+    },
+    "AOBIECDPJKK": {
+      "PGEEBPMKCNI": "_puzzle_fighter_brick_tag_list"
     },
     "AOFLANCEOBN": {
       "AEHFMJKOBOB": "client_frogprint_reference",
@@ -820,6 +812,9 @@
       "BCDOFKDLLKG": "value_type",
       "HFJFGHOAJIK": "tag_list"
     },
+    "CAOLDDCFGNA": {
+      "ENEEHHCIPEO": "is_show_record"
+    },
     "CAOPLHLEPCB": {
       "IBNIJBLOACA": "is_static",
       "NCFPGCJCDLB": "name",
@@ -897,6 +892,9 @@
     "CJPHCCDIDAL": {
       "APNIMNCAGML": "attach_point_list"
     },
+    "CKEIJLJBDPM": {
+      "JKKLGPNNFND": "_ugcv2_runtime_pack"
+    },
     "CLDPNDMCEGL": {
       "DGDJFFBLMEK": "custom_value_key"
     },
@@ -910,6 +908,9 @@
     "CMJDAJFIMKL": {
       "BNNFACGLONM": "max_dist",
       "LGDIFPCIAJO": "min_dist"
+    },
+    "CMLDCBCGKBE": {
+      "DPEMKECBMNG": "_employee_id_list"
     },
     "CMLDLDNMKNP": {
       "HMPGHDLKDPD": "ice_creature_gadget_info_list"
@@ -1017,6 +1018,9 @@
     "DGJAOEEDJEF": {
       "FLEMGEHPNKC": "chess_guid"
     },
+    "DGJJMDPGFKH": {
+      "DNMDDHFHNGP": "_rank_record_type"
+    },
     "DGKKLKAOFGP": {
       "ELLELFCFLEP": "task_id",
       "GFBPKGPBNGO": "round_index",
@@ -1061,6 +1065,12 @@
     "DKEMNHFPOFK": {
       "MDIGKJJAEAB": "custom_value_list"
     },
+    "DKOAPEKDPNN": {
+      "FJMGEJNEDJE": "_lan_v5_received_greeting_card_list"
+    },
+    "DKOKINDILIJ": {
+      "ELLELFCFLEP": "_dispatch_task_id"
+    },
     "DKPLINDBCHA": {
       "MGHIPCHMOHF": "prefab_id"
     },
@@ -1076,6 +1086,9 @@
     },
     "DNAOGAIKBKO": {
       "FEPGEHDOBGA": "blueprint_reference"
+    },
+    "DNLCOPCHHIG": {
+      "CIFHOGFGHAM": "satisfied_cond_list"
     },
     "DOCDDGLOHBI": {
       "IEAIILKGBPC": "_cur_round_num"
@@ -1152,6 +1165,10 @@
       "GBILBOGEJJD": "property_list",
       "PPJEOBPNBPN": "component_list"
     },
+    "EFOEIKFOEAN": {
+      "EAIEJGMEDEL": "_rank_record_key",
+      "LHKCLNEGCOK": "uid"
+    },
     "EGFFHFCANCK": {
       "APKAJJJPOOE": "desc"
     },
@@ -1197,6 +1214,9 @@
       "EBDFJBLFLGD": "custom_data",
       "JCPALLBPKJP": "brief_data"
     },
+    "ELKMDPNHGFN": {
+      "OPLLEOOIKKP": "_avatar_quest_id"
+    },
     "ELODODLNDME": {
       "FEPGEHDOBGA": "blueprint_reference",
       "HFEOPMBNFCC": "category",
@@ -1227,6 +1247,9 @@
       "AMIGFMHIDKP": "effect_id",
       "NENHBMCHEBE": "is_play_default_sound_effect"
     },
+    "EPNCLMEIGFG": {
+      "EJFAEGJNJLF": "_auto_chess_settle_piece_list"
+    },
     "FBBNONHHBIC": {
       "DPGFMLEEEIG": "keep_time",
       "FJGOMPHEOPK": "end_when_arrival",
@@ -1235,11 +1258,17 @@
     "FBDODOLCPOE": {
       "AMIGFMHIDKP": "effect_id"
     },
+    "FBGEBIOFHHP": {
+      "HIGNOMNKNNP": "gcg_game_brief_data"
+    },
     "FBIMMLOCMGP": {
       "JBNCMPJEBHE": "pair_list"
     },
     "FBJOMHKNLPE": {
       "NPEJAEHPNOP": "icon_name"
+    },
+    "FBLPPDLNODH": {
+      "GFOBKGBAOMK": "_puzzle_fighter_counter_list"
     },
     "FBOOBODMFNE": {
       "EBCBDGDABAJ": "signal_name"
@@ -1282,6 +1311,11 @@
     "FJDBNPMCJAI": {
       "KPHDGJODBEN": "default_mover_mgr_config_map_data_list"
     },
+    "FKHMIAHJHEM": {
+      "ACCGJELGJIC": "settle_reason_type",
+      "HOBKHGAHIOK": "_settle_affix_list",
+      "JDNIGPLAHED": "_base_score"
+    },
     "FNJEPLGNCCB": {
       "NCMDLLPBLEJ": "scale",
       "PIAHCDIFDGL": "duration_ms"
@@ -1299,6 +1333,9 @@
       "IALBJJPGPDB": "angle",
       "LJHDLIGIMOA": "length"
     },
+    "FPNLMDNCLJP": {
+      "APDFKELJGEM": "ammunition_list"
+    },
     "GAAJCHFNMPH": {
       "APFDMHFKOHO": "size",
       "DCHILBIECAP": "cylinder_radius",
@@ -1306,6 +1343,9 @@
     },
     "GAEDJGMFINM": {
       "AGOAJKPJONO": "edit_data"
+    },
+    "GAIHJMCJIDO": {
+      "FLEMGEHPNKC": "chess_guid"
     },
     "GAPPGCPIIEM": {
       "AGOAJKPJONO": "component_data_list"
@@ -1397,6 +1437,12 @@
     "GNEGHMJGIEP": {
       "FLEMGEHPNKC": "chess_guid"
     },
+    "GNKGFDHKKEK": {
+      "DAOHBHMFAFG": "_item_count"
+    },
+    "GOCEKDMOFAM": {
+      "LAGOFPOBLMO": "_char_master_key_info_list"
+    },
     "GOJEHBBBJLC": {
       "GFBPKGPBNGO": "round_id"
     },
@@ -1416,6 +1462,9 @@
     },
     "HCECFBDMPCE": {
       "KLOEIJKKBFG": "trigger_name"
+    },
+    "HCEKLOCPFKI": {
+      "KFGDNAHAPCA": "_settle_close_time"
     },
     "HCOECPFMFFF": {
       "KAJHGJHFNJN": "variable_mapping_list"
@@ -1446,6 +1495,9 @@
     },
     "HELJFAPBMAM": {
       "NFMHFDJAMEM": "icon_config_id"
+    },
+    "HGNBFEGMEDG": {
+      "ACKFMEFEIIG": "_item_count_list"
     },
     "HHHLGCKNHOJ": {
       "AMIGFMHIDKP": "effect_id",
@@ -1624,6 +1676,9 @@
     "ILACGFHEKPE": {
       "PINFACBEOOH": "is_switch_by_time"
     },
+    "ILJEHIDBEFK": {
+      "JCHIONCJNMB": "affix_id"
+    },
     "IMDPIPIHIJL": {
       "CIAHGJCGKHN": "is_starting",
       "FungusFighterV2Info": "fungus_fighter_v_2_info",
@@ -1701,6 +1756,9 @@
     "JDPMACKGOIP": {
       "PHAFLLFKGDN": "color"
     },
+    "JEELACJMBJM": {
+      "ELLELFCFLEP": "_dispatch_task_id"
+    },
     "JEGPAAMJLKI": {
       "PMHEHOMNGDK": "param_type"
     },
@@ -1711,8 +1769,14 @@
       "FBICDANDIHH": "client_property_list",
       "GBILBOGEJJD": "property_list"
     },
+    "JGADJFHCGAP": {
+      "EAIEJGMEDEL": "_rank_record_key"
+    },
     "JGBFLPLADGL": {
       "GNOCEKGJJCK": "collider"
+    },
+    "JGCIEAJJOJP": {
+      "PLKFBKKECDD": "_friend_rank_group_list"
     },
     "JGCNAOPALGD": {
       "PMHEHOMNGDK": "param_type"
@@ -1726,6 +1790,9 @@
       "LJPIABHLKCI": "loop",
       "MGHIPCHMOHF": "prefab_id",
       "OCNGAPLFOGO": "attach_point"
+    },
+    "JHAEHOIBECP": {
+      "AMEGFJLGLKK": "player_round_info"
     },
     "JHIANBIBBBK": {
       "EEKAAODLNNE": "text_map_key",
@@ -1837,6 +1904,10 @@
     "KFBIINCADHK": {
       "MAIGPNJOMIP": "source_list"
     },
+    "KFEDDFLADOE": {
+      "BMMCMBENJIK": "_theme_park_sim_cost_info_list",
+      "KNJALGAADFP": "_employee_id"
+    },
     "KFFELKIELHO": {
       "NPEJAEHPNOP": "icon_name"
     },
@@ -1858,6 +1929,9 @@
     "KHIIKFPKKBD": {
       "AGOAJKPJONO": "component_config_list"
     },
+    "KHMMFPMINJA": {
+      "NKCHKDJKEKG": "expression_info_list"
+    },
     "KIDCOPGHPPH": {
       "KLOEIJKKBFG": "trigger_name"
     },
@@ -1872,6 +1946,9 @@
     },
     "KILFDAGCHND": {
       "BCFKOJCNMDM": "buff_id"
+    },
+    "KIMDPHPKACP": {
+      "MHPJBHEFEMN": "friend_brief_list"
     },
     "KIMNCLOFIBL": {
       "LKAMOBJLAJC": "group_index",
@@ -1894,6 +1971,9 @@
     "KKDCKFJBJFM": {
       "OGBGOFEBNKC": "collision_name"
     },
+    "KKHGDOBAKEC": {
+      "BNIFEHFDCBE": "_gcg_batch_info"
+    },
     "KKNOBHNIMIJ": {
       "NNEAFEBGEHP": "angle_offset"
     },
@@ -1904,6 +1984,11 @@
       "HNCHAHOBKIL": "multiplier",
       "KDNKNCKEEBI": "delta",
       "LKOPHBFKJFF": "enmity_trace_type"
+    },
+    "KLKHGBMCHBM": {
+      "DGIMPHHJAON": "score_rating",
+      "FCFLNPJJMJM": "_is_full_combo",
+      "KNGMJNNFOOE": "_miss_count"
     },
     "KLNLOCKMBAH": {
       "IGHBDNFEPHP": "wish_info"
@@ -1930,6 +2015,9 @@
     "KNBDJPEAJHJ": {
       "HMLDAHELHAB": "move_type"
     },
+    "KNFDIOGPGLJ": {
+      "CONLHGMCNCD": "_dungeon_team_member_list"
+    },
     "KNKCHNEGGFG": {
       "MJPOGCHLMGA": "target_uid",
       "MPHKMICDHKD": "source_uid"
@@ -1945,6 +2033,9 @@
     },
     "KODCDBJGGBC": {
       "APFDMHFKOHO": "size"
+    },
+    "KOKJDDOLKHC": {
+      "POLIMOABDKN": "ammunition_config_id"
     },
     "KOKPEEHOLGO": {
       "NNBCKPEFHGF": "bless_text"
@@ -1964,6 +2055,9 @@
       "CHOKAKCMEHG": "default_value",
       "PMHEHOMNGDK": "param_type"
     },
+    "LCBCKMDGFIC": {
+      "CJNNDMGLIIJ": "_lan_v5_greeting_card_picture"
+    },
     "LCCFKNBCOHF": {
       "LHKCLNEGCOK": "uid"
     },
@@ -1971,6 +2065,9 @@
       "APFDMHFKOHO": "size",
       "NFMHFDJAMEM": "icon_id",
       "PALLDJNOAKH": "icon_type"
+    },
+    "LDDHJAPEENI": {
+      "JJJEBJLINKP": "guide_name"
     },
     "LDFICANPPOL": {
       "GBJKMBNFCAI": "level"
@@ -1989,6 +2086,10 @@
       "APFDMHFKOHO": "size",
       "FNKNBJHPKDL": "min_adaptive_size",
       "IPHOOMBGIBO": "adaptive_size"
+    },
+    "LDOPEKJJEKN": {
+      "EAIEJGMEDEL": "_rank_record_key",
+      "NKDABNLAMCC": "_friend_rank_record"
     },
     "LEJGGAHEADK": {
       "NNEAFEBGEHP": "angle_offset"
@@ -2035,6 +2136,9 @@
       "CMBNJMICLHP": "damage_extra",
       "IDPMHGPFMIG": "attack_tag_list",
       "POBONBNHEAI": "attack_type"
+    },
+    "LIIGBNJACOK": {
+      "FJLIGJANCBK": "_gcg_card_token_entry_list"
     },
     "LIJLDAAHFJE": {
       "MJPOGCHLMGA": "target_uid"
@@ -2086,6 +2190,9 @@
     "LNLDMGHENDL": {
       "IEAIILKGBPC": "_cur_round_num"
     },
+    "LNLKDLKNBJF": {
+      "BJADPPHGIFD": "_counter"
+    },
     "LOEPGGNIGBH": {
       "GKODGPDJDKC": "sub_collision_map_data_list"
     },
@@ -2103,6 +2210,10 @@
     },
     "MAEMHJKCHGK": {
       "GNOCEKGJJCK": "collider"
+    },
+    "MAJNANMKOFA": {
+      "EAIEJGMEDEL": "_rank_record_key",
+      "ENEEHHCIPEO": "is_show_record"
     },
     "MAMLHHOGHEJ": {
       "FHANOAEFEKB": "comp_type"
@@ -2192,6 +2303,11 @@
     "MKCPEHKPDIP": {
       "ADJABMDDEAF": "hall_guid"
     },
+    "MKKPEBPLNPI": {
+      "BFINIICEGNC": "_abyss_war_open_state_list",
+      "IPJBOIBJDNC": "_abyss_war_state_list",
+      "MINPDJOEMAN": "_abyss_war_account_state_list"
+    },
     "MLLOKDEBHAH": {
       "APFDMHFKOHO": "size"
     },
@@ -2239,6 +2355,9 @@
     "NBFJKMMMCJP": {
       "IBIHBCKMKPC": "curve_id"
     },
+    "NCKJPBACNOF": {
+      "AIBDIFFDHCJ": "_gather_group_area_list"
+    },
     "NCKKALEOEAF": {
       "HMIBFLLOMOK": "angular_speed"
     },
@@ -2283,11 +2402,21 @@
     "NFLMKOHHGPL": {
       "EBCBDGDABAJ": "signal_name"
     },
+    "NGECBOPJPBP": {
+      "BJPJALPBOBI": "tps_mercenaries_battle_data_with_is_friend",
+      "CNBKPFKHDNK": "_rank_record_brief_list"
+    },
+    "NGKIJHOEEBH": {
+      "PPICAJLPPJG": "_holy_soil_info"
+    },
     "NGPJCHNCNLB": {
       "KOIADAOLOCF": "name"
     },
     "NHAIEOPOOEM": {
       "MPHKMICDHKD": "music_basic_id"
+    },
+    "NHIBMFGCBFN": {
+      "EAIEJGMEDEL": "_rank_record_key"
     },
     "NHJLEBJHHKE": {
       "BJAKJDDMJLM": "dlc_id"
@@ -2304,6 +2433,9 @@
     "NJDHACEMOBM": {
       "LNHLAPGIEAM": "distance"
     },
+    "NJNPFPCADBN": {
+      "EOJIEOKPPJH": "uint32_pair_list"
+    },
     "NJOJKNHFCGE": {
       "NNBCKPEFHGF": "bless_text"
     },
@@ -2319,8 +2451,18 @@
     "NKDCJHCIFAE": {
       "AGOAJKPJONO": "edit_data"
     },
+    "NLIAIHPFCBH": {
+      "DAAEONPIDNL": "_puzzle_fighter_block",
+      "DCAANLIOFKL": "_puzzle_fighter_counter_list",
+      "DPEJGGDEBBG": "_puzzle_fighter_block_list",
+      "EEGIPENCNFM": "_puzzle_fighter_skill_list",
+      "ICIBJIGAMFD": "_puzzle_fighter_timed_effect_list"
+    },
     "NMIDODKELEE": {
       "NCMDLLPBLEJ": "scale"
+    },
+    "NOCNMOJFJAB": {
+      "IPPLNFDNGDK": "card_list"
     },
     "NONGBKMJJMD": {
       "AMIGFMHIDKP": "effect_id"
@@ -2376,6 +2518,9 @@
       "NCMDLLPBLEJ": "scale",
       "PIAHCDIFDGL": "duration_ms"
     },
+    "OEAFMJGBFBF": {
+      "ACKFMEFEIIG": "_item_count_list"
+    },
     "OEBFBABJCLG": {
       "NCJOAECIPLB": "settings"
     },
@@ -2397,14 +2542,23 @@
     "OHBOMHMDDAM": {
       "AMIGFMHIDKP": "effect_id"
     },
+    "OIAHFJAEJDM": {
+      "CFIEFBBOOMK": "hit_tree_info_list"
+    },
     "OIBGFCHENMD": {
       "OHBNKKNKPNF": "sight_point_list"
     },
     "OINJAFNKGFM": {
       "APFDMHFKOHO": "size"
     },
+    "OIPGGFMAPKI": {
+      "IEBBHAIIJID": "mark_new_type"
+    },
     "OJAHILBGOJP": {
       "NMACEPDPLLB": "force_dir"
+    },
+    "OJKHMPAOOKJ": {
+      "AFKDKGFCGIF": "_dungeon_player_order_list"
     },
     "OJLDECFIGLK": {
       "GFBPKGPBNGO": "round_id"
@@ -2506,6 +2660,9 @@
       "FFLBFKCEKNC": "valid_int_param_list",
       "GFKJJNHNFAC": "trigger_type"
     },
+    "PINOIOBNEIE": {
+      "PFIDHIMKPNK": "_snezhnaya_book_update_list"
+    },
     "PJBEHJOMDDK": {
       "ODDANDNPEJB": "icon_id"
     },
@@ -2514,6 +2671,9 @@
     },
     "PJEPDLKOBCI": {
       "KBJHOFCFIJF": "global_config"
+    },
+    "PJFFMABLBEN": {
+      "NELGLJDKION": "_is_favorite"
     },
     "PJHKCFIDCMO": {
       "AGOAJKPJONO": "edit_data"
@@ -2542,6 +2702,13 @@
       "HLCHIICPCGP": "effect_follow_path",
       "ONCOMPCGBEA": "view_point",
       "OPLOGKOHADF": "filter_reference"
+    },
+    "PLJNNPIENDH": {
+      "GEFGNJNPBDE": "_mod_id_list"
+    },
+    "PLMDHFCPPDD": {
+      "AMCGAMPIAPA": "_runtime_pack",
+      "DICPAODIPKD": "_shop_key"
     },
     "PNEAAMIBKDB": {
       "HCJLJONMPBF": "reach_event"
@@ -2600,13 +2767,20 @@
     "AAPIMNKFFML": "DeleteReliquaryWearCustomDataReq",
     "AAPKADEDJHP": "BeyondLocalUiComponentData.ScoreBoard.FactionScore",
     "ABBIHCHAGGD": "BeyondLocalComponentConfig.FollowMoveComp",
+    "ABDDGAADGCI": "_AbyssWarLevelInfo",
+    "ABDKLDLADBE": "_GlobalRankRecordUpdateRsp",
+    "ABEAFLBJCKP": "_ThemeParkSimFireEmployeeReq",
     "ABFLKJHOIKD": "PrivateChatRsp",
     "ACBFDFGOPBH": "BeyondServerComponentConfig.ShopComp",
     "ACHMJHBCEIF": "TowerAllDataRsp._TowerSkipFloorState",
     "ACLIFCKCGFK": "GetWorldMpInfoRsp",
     "ACNMPCNFBCJ": "BeyondLocalComponentConfig.AvatarDisturberComp",
     "ACPDDKPDDEI": "CoopChapter.State",
+    "ACPDMOHNNPB": "_LanV5GreetingCardGetStampValueRsp",
+    "ADEIFPJNCEG": "_PuzzleFighterTimedEffect",
     "ADODEJPKOAO": "BeyondServerComponentConfig.PushColliderComp",
+    "AEIMDNCANFJ": "_TribalExpAddNotify",
+    "AEOBGAABPFH": "_HolySoilInfo",
     "AFAMNOPEEOO": "BuyResinReq",
     "AFIABDBKGJG": "BeyondLocalComponentConfig.TimerComp",
     "AFOGJHBEADK": "InstructionNodeConfigFolderData.InfoNodeConfig",
@@ -2619,6 +2793,8 @@
     "AHAKBEMLAOD": "PlayerQuitFromHomeNotify.QuitReason",
     "AHGDEHOLACB": "_PlayerApplyHomeCreateBlueprintResultNotify.Reason",
     "AIEEGHDKBLH": "BeyondServerBulletMoveConfig.BeyondBulletMoveParabola",
+    "AIEOHLAPAKI": "_FriendRankPublicUpdateRsp",
+    "AIMJJIFOGFL": "_CharMasterStartChallengeReq",
     "AJAFDNLDHGP": "BeyondLocalUiBuffListItemData.ValueEditData",
     "AJGHENCEMDC": "BeyondServerParamValue.BeyondParamValueUidList",
     "AJIJOHNPALM": "BeyondLocalComponentConfig.PopUpComp",
@@ -2628,9 +2804,11 @@
     "ALEIOMAIOGJ": "_AdShootingDetailInfo.LevelInfoEntry",
     "ALJKFNCKCKL": "GetDailyDungeonEntryInfoReq",
     "ALKCIDAMGBC": "BeyondArchiveAsset.PcgInstance",
+    "ALMLFKABMPE": "_GamblingChessFightBattleStartNotify",
     "AMCGCBCGPJE": "_BulletHellDetailInfo.LevelInfoEntry",
     "AMCPGHINFIA": "LeyLineChallengeRetryRsp",
     "AMDNLNKHOAJ": "BeyondExportAsset.Prefab",
+    "AMGJPMJICLJ": "_LanV5ReceivedGreetingCard",
     "AMHAOHOHDDJ": "BeyondUiComponentConfig.ScoreBoard",
     "ANBEFHLKALD": "BeyondLeaveHallReq",
     "ANDJJIINKEA": "BeyondUiComponentConfig.JoypadNavigationSetting",
@@ -2641,6 +2819,7 @@
     "ANHIHFOPOBA": "BeyondLocalPropertyConfig.NativePushColliderProperty",
     "ANIAEOALADC": "_TreasureHuntV4DetailInfo.LevelInfoEntry",
     "ANNKOPNLFMO": "AvatarPromoteReq",
+    "AOBIECDPJKK": "_PuzzleFighterBlock",
     "AOFCOENABHA": "PlayerApplyEnterHomeResultNotify.Reason",
     "AOJGJOHNDDD": "AddSeenMonsterNotify",
     "APFPFOHNFPN": "BeyondExportAsset.LevelConfig",
@@ -2651,6 +2830,9 @@
     "BAKLDIAJELN": "BeyondLocalUiBuffListItemData.BuffEditData",
     "BCCDDDGNFMB": "_TakeAllForgeOutputReq",
     "BCDLDELHNOF": "AbilityMetaMpAction.TriggerAttackEvent",
+    "BCGEBLAPCOP": "_HolySoilStateInfo",
+    "BCNECOMBOBP": "_LanV5GreetingCardSetCommunityCardLikedRsp",
+    "BCNHIFFOOIM": "_PuzzleFighterBlockList",
     "BDIGDEIKHDA": "AvatarDelNotify",
     "BDMJOLODBHN": "BeyondLocalUiTextContentSegmentData.EquipAffixString",
     "BDPGDCFFPEB": "BeyondServerBulletMoveConfig.BeyondBulletMoveVector",
@@ -2667,8 +2849,11 @@
     "BGNNLKOCLGO": "ChatInfo._BeyondRoomRecruitment",
     "BHBOBFALMDO": "BeyondServerPropertyConfig.DefaultBornProperty",
     "BHEEMCNKOJP": "BeyondServerComponentConfig.CombatInfoFilterComp",
+    "BHMGHKKAFFI": "_AvatarExtraLevelNotify",
     "BIGJMPECENE": "BeyondLocalParamValue.BeyondParamValueCustomValueSnapshot",
+    "BILPABENHBI": "_GamblingChessFightBattleInfoNotify",
     "BJOCKKMOAPE": "BeyondLocalParamValue.BeyondParamValueEnumList",
+    "BJPADEHGBLK": "_MusicGamePresentationType",
     "BKBGIGOJHOI": "_FontaineGatherDetailInfo.StageInfoEntry",
     "BKHCJNBFDPM": "BeyondLocalComponentConfig.MinimapMarkComp",
     "BKIHJFCAOOH": "BeyondServerPropertyConfig.DeploymentProperty",
@@ -2681,6 +2866,7 @@
     "BLPFPGKIIOK": "BeyondHallAccessInfo",
     "BMFJFKAOGLN": "BeyondDefaultCostumeDataNotify.BeyondDefaultCustumeInfo",
     "BMIBALNEPMP": "BeyondLocalUiWindowFrameTabItemData.ValueEditData",
+    "BNCHBNGJOOL": "_DungeonPlayerOrder",
     "BNMHKLIHLCL": "ChatInfo._BeyondRoomInvitation",
     "BODCHMEKGJO": "PullRecentChatRsp",
     "BOHJEBGOFDK": "BeyondUiActiveControlSetting.TeamAndFaction",
@@ -2692,6 +2878,7 @@
     "BPNFJGDENNA": "BeyondUiComponentConfig.CreatorSubscribeButton",
     "CALLEKILEPH": "BeyondLocalPropertyConfig.VisionParamProperty",
     "CANLPPHILPJ": "HomeGetBlueprintSlotInfoReq",
+    "CAOLDDCFGNA": "SetActivitySocialPublicReq",
     "CBMCFHFMOKF": "BeyondServerComponentConfig.HitboxComp",
     "CBMEDMPJCDP": "BeyondLocalPropertyConfig.EntityTagProperty",
     "CBOIJICDCOF": "BeyondLocalUiComponentData.LayoutApplyDutySetting",
@@ -2719,13 +2906,17 @@
     "CHMJGCLDAKN": "BeyondServerParamValue.BeyondParamValueEntityReferenceList",
     "CIEGKDNKAAL": "BeyondSceneComponentSnapshot.LightGroupComp",
     "CJHIDONJNLD": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueEntity",
+    "CJOELMNBDMK": "_SeekerDetectorMarkReq",
     "CJPHCCDIDAL": "BeyondServerPropertyConfig.AttachPointProperty",
     "CKABNMMKILG": "BeyondExportAsset.Tilemap",
     "CKDACEJKKON": "ObstacleInfo.ShapeType",
     "CKECEOAOEBD": "BeyondServerPropertyConfig.ModelColorMaterialProperty",
+    "CKEIJLJBDPM": "_UGCV2RuntimePackRefreshNotify",
+    "CKFLJKAAEOE": "_GCGServerSettingUpdateRsp",
     "CKKKGHJHIHK": "BeyondServerComponentConfig.MinimapMarkComp",
     "CLIHFGJBIFC": "IceCreatureBuildRsp",
     "CMCJLMJGCAG": "_NatlanRaceDetailInfo.LevelInfoEntry",
+    "CMLDCBCGKBE": "_ThemeParkSimFireEmployeeRsp",
     "CNEEENGKIGJ": "DungeonWayPointNotify",
     "CNJGBFBLFHF": "BattlePassMission.MissionStatus",
     "COEOHJBJGLI": "BeyondUiComponentConfig.TransformSetting",
@@ -2737,15 +2928,19 @@
     "CPBODLCODOE": "PlatformStartRouteNotify",
     "CPMAGIIIBIC": "BeyondUiWidgetComponentConfig.ActiveControlComp",
     "CPPNDMGOOAP": "BeyondOwnedEmojiInfo",
+    "DADCKFFKFMK": "_CharMasterLevelInfo",
     "DAGBCGHFKCN": "BeyondLocalComponentConfig.BulletPatternComp",
     "DALOIEKLJLE": "ToTheMoonQueryPathReq.OptionType",
     "DAMFJNIEHJI": "BeyondSceneComponentSnapshot.PushColliderComp",
+    "DANGNADKHGC": "_LanV5GreetingCardSetCommunityCardLikedReq",
     "DANKMFJHPEC": "BeyondHallTemplateRsp",
     "DAPCEBLCJKC": "BeyondLocalComponentConfig.CombatComp",
     "DBFNJHMPDGA": "BeyondExportAsset.PcgInstance",
     "DBOFFHAGAKD": "BeyondUiComponentConfig.FactionSetting.PerFactionSetting",
     "DCBNHCPPGNF": "BeyondLocalUiComponentData.EffectSetting",
     "DCDHODACOAE": "SaveAvatarReliquaryFilterReq",
+    "DCFFNGCOBGO": "_MarionetteTeaTimeInfo",
+    "DDHABBEBKON": "_SeekerDetectorMarkRsp",
     "DEAPKBOPOAM": "BeyondLocalPropertyConfig.DeploymentProperty",
     "DEBHAKAFJFA": "_ArenaChallengeV5DetailInfo.LevelEntry",
     "DEBHLLHIDNO": "GamblingChessDetailInfo",
@@ -2753,17 +2948,22 @@
     "DEFEMINBELL": "BeyondLocalComponentConfig.CollisionComp",
     "DFFFJMPLANE": "SetBeyondProfilePictureRsp",
     "DGBGDFDIOJK": "CoopPoint.State",
+    "DGJJMDPGFKH": "_GlobalRankRecordUpdateReq",
     "DGOAGFBPEKB": "LockedPersonallineData.LockReason",
     "DHEPKGNFOAG": "BeyondLocalUiComponentData.ClassicModeSkillButtonSetting",
+    "DHGKGCIIHOP": "_WorldOwnerUidNotify",
     "DHNNAEEGCMF": "SetBeyondProfilePictureReq",
     "DIMHNGMNGGE": "TpsAmmunitionUpdateType",
     "DIPAJOJIDLA": "BeyondLocalComponentConfig.WaterfallComp",
     "DJKECOPPAAE": "DungeonSlipRevivePointActivateReq",
     "DKCDKLFNDML": "_CooperateChallengeSettleInfo.SettleEntry",
+    "DKCIHIFJALM": "_SnezhnayaBookUpdate",
     "DKEJKEJJJNE": "ReceivedTrialAvatarActivityRewardReq",
     "DKEMNHFPOFK": "BeyondLocalComponentConfig.CustomValueComp",
     "DKIKCDMLLLF": "BeyondLocalComponentConfig.LightGroupComp",
+    "DKOAPEKDPNN": "_LanV5GreetingCardGetReceivedCardBriefRsp",
     "DKOFGFEBKDA": "GetPlayerAskFriendListReq",
+    "DKOKINDILIJ": "_TeyvatDispatchFinishTaskReq",
     "DKPBPJHMEIP": "BeyondOwnedCostumeInfo",
     "DLFEGLOBOKE": "_Event.OptionEntry",
     "DLGLIPGFNGJ": "BeyondServerComponentConfig.MonsterAiComp",
@@ -2771,6 +2971,8 @@
     "DMBDBHOHNNH": "BeyondUiComponentConfig.WindowFramePageMain",
     "DMDABPFMPOG": "BeyondUiWindowFrameVariableValueConfig.ValueString",
     "DMFCABGHOCL": "BeyondSceneComponentSnapshot.CustomValueComp",
+    "DMNLMOGDPML": "_PartySettleInfo",
+    "DNLCOPCHHIG": "GCGPickDetailReq",
     "DOGMIEKAAJH": "TpsRegionalPlaySupplyInfoNotify",
     "DOHNLLIFCBK": "BeyondUiComponentConfig.EffectSetting",
     "DOIPJHNMPPH": "BeyondLocalParamValue.BeyondParamValueDictConst",
@@ -2778,32 +2980,40 @@
     "DOPDGBKOPHM": "WorldPlayerReviveReq",
     "DPEIIHHHKHO": "BeyondLocalComponentConfig.ClientTriggerComp",
     "DPLMEPOHJNB": "NameCardListNotify",
+    "DPNBCPBKGIO": "GetFriendShowAvatarInfoReq",
     "EADGPFDKHCO": "BeyondServerParamValue.BeyondParamValueArmyList",
     "EAOMCGEBGDI": "BeyondLocalParamValue.BeyondParamValueEntityReference",
     "EBFHHPDDDIL": "BeyondLocalUiComponentData.WindowFrameValue",
     "EBLIHPCLPDN": "DelBackupAvatarTeamRsp",
+    "EBOGPHEGILE": "_DungeonTeamMember",
     "EBOHAFNMEBF": "BeyondServerComponentConfig.WaterCubeComp",
     "EBPADKIHGEG": "BeyondSceneComponentSnapshot.MonsterDisturberComp",
     "ECDKOGHCDIL": "EnterMapLayerRsp",
     "ECEHKNCPBEC": "BeyondLocalUiHierarchyComponentData.SyncTopoComp",
+    "EDJBOMJMPMO": "_PuzzleFighterSkillList",
     "EDOLIAAHMKK": "BeyondLocalParamValue.BeyondParamValueStructConst",
     "EDPAFGMNMMH": "_BallGameInfo.PlayerInfoEntry",
     "EECGHOCHGLA": "BeyondServerComponentConfig.VehicleComp",
     "EEIJMCPCKJG": "BeyondServerComponentConfig.CustomSkillComp",
     "EEILLFALAJM": "BeyondUiComponentConfig.OptionSelectorUnknownItem",
     "EEPJBLKKMJI": "BrickBreakerSettleNotify.SettleReason",
+    "EFOEIKFOEAN": "_GetFriendRankRecordReq",
     "EFPIOHNJAPH": "BeyondLocalComponentConfig.RoleStatusComp",
     "EGHCJCIPMII": "_GCGPveDetailInfo.LevelDataEntry",
+    "EHDIJFHMPNM": "_InvestigationMonsterReq",
     "EHNPFNBJBNL": "LockedPersonallineData._QuestParam",
     "EIKILLHLAEB": "BeyondLocalBulletMoveConfig.BeyondBulletMoveSurround",
     "EJGDCDIACLN": "WebResourcePublishRsp.t62296",
     "EJIEPPMLEPF": "BeyondLocalLevelObjectiveConfigData.RewardDlcMapDataEntry",
     "EJPNCLMIIOH": "MaterialDeleteInfo.DelayWeekCountDownDelete",
     "EKDNNDKKCHD": "UnlockTransPointRsp",
+    "EKMCBNMKNPN": "DungeonPlayerDieRsp",
     "EKOKIFDFIIK": "PlayerChatRsp",
+    "EKPKGOEKEGH": "MusicGameBookSaveSettingsReq",
     "EKPLBNJFAJA": "BeyondLocalComponentConfig.MonsterDisturberComp",
     "ELADOLFKCMN": "BeyondServerBulletMoveConfig.BeyondBulletMoveFollow",
     "ELCMIFNDPJM": "BeyondUiWindowFrameVariableValueConfig.ValueFloat",
+    "ELKMDPNHGFN": "ThemeParkSimAvatarQuestAcceptReq",
     "ELPKHCMDDAO": "SceneKickPlayerReq",
     "EMOGBHBOGAA": "_LanV6LanternGiftSource.Npc",
     "ENADDMJOBPH": "BeyondLocalBulletMoveConfig.BeyondBulletMoveFollow",
@@ -2813,15 +3023,19 @@
     "EONDLJHMAPO": "_DungeonQuickOpenReq",
     "EOPEOMNHPDG": "GetReliquaryDustSelectReq",
     "EPHLFBJKNGM": "BeyondServerComponentConfig.CursorCollisionComp",
+    "EPNCLMEIGFG": "_AutoChessInLevelFightSettleNotify",
     "FABDGDKJAGD": "BeyondUiTextContentSegmentConfig.CustomValueString",
     "FBDODOLCPOE": "BeyondUiComponentConfig.ScreenEffectSetting",
     "FBFAHHKPFCM": "_ArenaChallengeV5DetailInfo.LevelInfoEntry",
+    "FBGEBIOFHHP": "_GCGGameSyncNotify",
     "FBIMMLOCMGP": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueDict",
     "FBLPJPEOIOL": "BeyondUiComponentConfig.LayoutApplyDutySetting",
+    "FBLPPDLNODH": "_PuzzleFighterCounterList",
     "FBMDIFLHMME": "PlayerMatchAgreedResultNotify.Reason",
     "FBNIDBAEFHA": "HomeSaveArrangementNoChangeReq",
     "FCFHCCDCEDO": "BeyondServerPropertyConfig.UgcMonsterAiProperty",
     "FCHIKOHCFIG": "BeyondServerComponentConfig.GadgetNpcComp",
+    "FDEMCNGPPGN": "_InstrumentalEnsembleEndResult",
     "FDHBAJLIEAN": "ChatInfo._BeyondCostumeShareCode",
     "FDJFDBEONCB": "BeyondServerComponentConfig.BornPointComp",
     "FDLCINNKIPK": "EvtBulletDeactiveNotify",
@@ -2842,8 +3056,11 @@
     "FJFGOHCFLFE": "AvatarPromotionLevelReq",
     "FJJAAGPOGBD": "BeyondCustomSkillBehaviorConfig.AvatarSteerByCamera",
     "FKHJIFBDBHF": "_DungeonQuickOpenRsp",
+    "FKHMIAHJHEM": "_CooperateChallengeV2SettleNotify",
     "FKPFMPMOOHF": "BeyondLocalComponentConfig.AttachPointComp",
     "FLHBIPFOBOA": "AbilityMixinAbilityPluginMoveAbsorberGadget.UnpairOp",
+    "FMDAHLNNDNG": "CheckUgcUpdateReq",
+    "FNDCHAMJJIE": "_GCGServerSeqNotify",
     "FNHBADAKDHF": "BeyondLocalUiComponentData.FactionSetting",
     "FNHHLEBPPLK": "_GoalChallengeDetailInfo.StageInfoEntry",
     "FNJJOCGGHKM": "BeyondLocalPropertyConfig.UgcMonsterAiProperty",
@@ -2852,7 +3069,9 @@
     "FOLJLIBJCIF": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueUidList",
     "FPAFJDEGPEA": "BeyondVehicleBasicParameterConfig.AttachPointMoveConfigList",
     "FPMPJJENODM": "PlayerApplyEnterHomeResultRsp",
+    "FPNLMDNCLJP": "TpsAmmunitionChangeNotify",
     "GAEDJGMFINM": "BeyondLocalUiComponentData.TransformSetting.EditTransform",
+    "GAIHJMCJIDO": "_AutoChessInLevelReminderShowRsp",
     "GBIHGNKHKKA": "ChatInfo._BeyondLevelShare",
     "GBKMAFFFAAD": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueUid",
     "GBLOCJMLCNC": "BeyondSceneComponentSnapshot.HitboxComp",
@@ -2860,6 +3079,7 @@
     "GCFNAAJMHAE": "BeyondLocalBulletMoveConfig.BeyondBulletMoveParabola",
     "GCINKEJOONN": "BeyondExportAsset.ConfigPrefab",
     "GCKNLCPDLCI": "BeyondLocalPropertyConfig.BindParamProperty",
+    "GDJOKJLJLDD": "_PuzzleFighterRestartReq",
     "GDLOKPJBIIM": "BeyondLocalUiComponentData.CustomToggleFeature",
     "GEOHIHOAOEJ": "_BoltbugAbyssDetailInfo.LevelInfoEntry",
     "GEPPBPIMPJF": "BeyondHallUnlockNotify",
@@ -2868,9 +3088,12 @@
     "GGGPEPNAGFL": "BeyondServerComponentConfig.RoleStatusComp",
     "GGIDIAKEKHO": "BeyondLocalComponentConfig.OptionComp",
     "GHCCGHKOOLL": "BeyondExportAsset.DummyPoint",
+    "GHGCOHNMCOA": "_AquariumSellEditorDecoUpdateRsp",
     "GIHOODIPOIA": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueArmy",
+    "GIIBOCONDFF": "WidgetDoBagRsp",
     "GIMOJMJCFLJ": "BeyondLocalUiComponentData.OptionSeletorItem",
     "GINBGIPDJDI": "_TeyvatDispatchLevelInfo.RecordEntry.TaskProgressEntry",
+    "GJEINJGKADD": "_AbyssWarOpenState",
     "GJHLPAOCOMK": "BeyondExportAsset.AsyncMsgTemplate",
     "GJIKLFLBMGC": "BeyondLocalParamValue.BeyondParamValueConfigReferenceList",
     "GKDJOHANMEI": "GetAllUnlockNameCardRsp",
@@ -2888,12 +3111,15 @@
     "GMINHNFEMAM": "_PhotoUnderseaDetailInfo.LevelInfoEntry",
     "GMPGHOOLMEB": "ToTheMoonQueryPathRsp.PathStatusType",
     "GMPKMPGHGAD": "BeyondServerComponentConfig.WaterfallComp",
+    "GNKGFDHKKEK": "_GatherGroupArea",
     "GNLNLNOMKNH": "CreateGadgetInfo.Chest",
     "GNOFEABPOJE": "BeyondLocalUiComponentData.BuffListValue",
     "GOBBGJGGNPH": "BeyondLocalUiComponentData.CreatorSubscribeButton",
+    "GOCEKDMOFAM": "_CharMasterInfoUpdateNotify",
     "GOFBGBNDJBF": "AddBackupAvatarTeamReq",
     "GOFIBEAMDGN": "BeyondUiComponentConfig.ScoreBoard.FactionScore",
     "GOOMBNPMPNI": "HomeEnterEditModeFinishReq",
+    "GOPFBLLFNBK": "ExecuteGadgetLuaRsp",
     "GPCADOENLAD": "_StaminaFightDetailInfo.LevelInfoEntry",
     "GPHAJHBHEOM": "BeyondExportAsset.Suite",
     "GPOMFDHIGEM": "BeyondServerPropertyConfig.BindParamProperty",
@@ -2901,7 +3127,9 @@
     "HAPPGOLDFOJ": "FunitureMakeMakeInfoChangeNotify",
     "HBKOEGFDMKE": "ClientLockGameTimeNotify",
     "HCAHAEPOJPH": "_WatergunDetailInfo.LevelInfoEntry",
+    "HCCCOAPDLDD": "_GCGPickFinishedNotify",
     "HCDDBGNOAPH": "TakeAchievementGoalRewardRsp",
+    "HCEKLOCPFKI": "_PartySettleNotify",
     "HCLPIJLBCEK": "BeyondUiComponentConfig.Mask",
     "HCOECPFMFFF": "BeyondUiBuffListItemConfig.ValueEditData",
     "HDDECFGBEGC": "_LanternRiteV5DetailInfo.Card.LevelInfoEntry",
@@ -2910,8 +3138,10 @@
     "HDGGDJBODKN": "BeyondLocalParamValue.BeyondParamValueCategoryType",
     "HFCHPDKGCHJ": "GetHomeLevelUpRewardReq",
     "HFKMFHOMCFN": "BeyondLocalComponentConfig.CountDownComp",
+    "HFNPPIFIDIC": "SceneEntityUpdateNotify",
     "HGFBBKNLNCE": "IceCreatureTypeGadget",
     "HGLBILHEELC": "ToTheMoonObstacleInfo.ShapeType",
+    "HGNBFEGMEDG": "_UGCV2RuntimePack",
     "HHBGDHBJIHK": "BeyondServerPropertyConfig.DefaultDefinedStateProperty",
     "HIBMJPIEEPD": "BuyBattlePassLevelReq",
     "HINBBHGBOPD": "AvatarEquipmentEntry.Reliquary",
@@ -2920,12 +3150,14 @@
     "HKMIGHFKADC": "DungeonWayPointActivateRsp",
     "HLFECGOIIAE": "BeyondLocalPropertyConfig.BlueprintReferenceProperty",
     "HLGAMFKDCPF": "BeyondLocalUiWindowFrameVariableValueData.ValueStringWithStructure",
+    "HLLMCAOBOIG": "_BannerReminderAppearedNotify",
     "HLMIINLANKN": "BeyondUiComponentConfig.ScoreBoard.PlayerScore",
     "HMEKOIIKKOL": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueConfigReference",
     "HMPILLIHHMI": "BeyondServerParamValue.BeyondParamValueConfigReferenceList",
     "HNAPFJEHJEC": "BeyondLocalUiComponentData.MsgQueueValue",
     "HNKEJOLNPNL": "IceCreatureGadgetDisappearNotify.Reason",
     "HNMKOHAEIBA": "ReliquaryEquipFilter",
+    "HOACCGECNKC": "_HideAndSeekV4PlayerChosenMapUpdateRsp",
     "HOHEEGAEGDN": "_UiStaticComp.BasicInfoComp",
     "HPAIADLFAEF": "InstructionParamTypeConfig.ConfigServerParamDictionary",
     "HPDDKFMOKGE": "SeeMonsterRsp",
@@ -2943,14 +3175,18 @@
     "IBMODJODEBK": "PlayerApplyEnterHomeNotify",
     "IBOCKNIEHLD": "_ToyBattleDetailInfo.CampInfo.LevelInfoEntry",
     "ICBKNMLMPGC": "BeyondUiComponentConfig.CustomToggleStyle",
+    "ICKHMLPNIDH": "AvatarTraceEffectChangeNotify",
+    "ICOKJJLHDFG": "_TemplateLoadingIdNotify",
     "IDBFAPFFLMG": "_CookGameDetailInfo.LevelInfoEntry",
     "IDKCBCKOACO": "BeyondLocalUiWindowFrameVariableValueData.ValueFloatWithStructure",
+    "IEKAJJIMEHL": "_ActiveOrFinishedType",
     "IEKDFLCJJKC": "BeyondHandbookDataNotify",
     "IEKHEIKFCOJ": "_UiStaticComp.ActiveControlComp",
     "IENDAJAMIGO": "PlayerRTTInfo",
     "IENFFONHLBK": "WearTpsEquipRsp",
     "IENJJACMPHO": "PersonalSceneJumpReq",
     "IFACPEPNPJO": "RoutePoint.Action",
+    "IFMFIFCADHM": "_SeekerDetectorMarkPoint",
     "IFOMJBICBNF": "BeyondServerComponentConfig.EquipStuffBagComp",
     "IGCCJLKDOCH": "BeyondLocalMinimapMarkDataEntry",
     "IGDDANHPJFM": "BeyondLocalUiComponentData.ItemSlotSetting",
@@ -2965,6 +3201,7 @@
     "IJKJBJCHNAN": "BeyondServerComponentConfig.LightGroupComp",
     "IKOCFAMHMMF": "GetAvatarReliquaryFilterRsp",
     "ILEAGGDAJNJ": "SnezhnayaTrainCallNotify",
+    "ILJEHIDBEFK": "_CooperateChallengeV2SettleAffix",
     "ILKAKLAFMGK": "BeyondLocalPropertyConfig.DefaultDefinedStateProperty",
     "ILKKOMBJKHG": "_NatlanTourDetailInfo.ExploreInfo.LevelInfoEntry",
     "ILLPHPFOOMG": "BeyondLocalComponentConfig.EnmityComp",
@@ -2985,15 +3222,21 @@
     "JBCNAFFECEB": "_UiStaticComp.IntrinsicComp",
     "JBFDFIGBPJN": "BeyondUiComponentConfig.WindowFrameValue",
     "JBHEOAPLPLD": "UnlockNameCardNotify",
+    "JCGCGHFOFFJ": "_PuzzleFighterSkillInfo",
     "JDBEHIMMPGB": "AbilityMixinMixedMagnet.PairOp",
     "JDONGOAOHJB": "BeyondServerPropertyConfig.ClientOptimizationParamProperty",
+    "JEELACJMBJM": "_TeyvatDispatchFinishTaskRsp",
     "JEMIHMFFMJP": "IceCreatureSetTypeGadgetReq",
     "JFEKNPECFED": "_TpsMercenariesRecordInfo.WeaponEntry",
     "JFELNADACCK": "BeyondSceneComponentSnapshot.RoleStatusComp",
+    "JGADJFHCGAP": "_FriendRankRecordBrief",
     "JGAICDAONNL": "PlayerApplyEnterHomeResultReq",
     "JGBFLPLADGL": "BeyondServerComponentConfig.InteeComp",
+    "JGCIEAJJOJP": "_FriendRankRsp",
     "JGEDDCDNGBD": "HomeSceneInitFinishReq",
     "JGFPNHDAGEN": "BeyondExportAsset.ClientScript",
+    "JHAEHOIBECP": "_MusicGameBookMpSettleInfo",
+    "JHHPLNBOHMF": "_InstrumentalEnsemblePlayEndNotify",
     "JHIANBIBBBK": "WebResourcePublishRsp.t82085",
     "JHNKPBALNKP": "BeyondSceneComponentSnapshot.CollisionComp",
     "JICEANDLBHF": "BeyondCustomSkillBehaviorConfig.ModifyCastSpeedRatio",
@@ -3006,8 +3249,10 @@
     "JKKCMBNJOFK": "BeyondLocalComponentConfig.GadgetNpcComp",
     "JKMKIBBGDCG": "BeyondExportAsset.EditObj",
     "JLDKDOPEOCM": "BeyondLocalUiComponentData.ScoreBoard.PlayerScore",
+    "JLGJFCEABEN": "_AbyssWarBriefReq",
     "JLMIKGOBJIJ": "TowerSurrenderRsp",
     "JLOPPGMLGCF": "PlayerGuestConfirmMatchReq",
+    "JMFHEKCKPIF": "_CharMasterPreviewTrialAvatarRsp",
     "JMJNHFKMLOG": "BeyondExportAsset.CustomMap",
     "JMLEELAGLJG": "PlayerApplyEnterMpResultReq",
     "JMMFJOLJONJ": "BeyondExportAsset.Tag",
@@ -3018,6 +3263,7 @@
     "JPEDACLCJBI": "GetUgcRecordBriefInfoRsp.LanV5CardInfo",
     "JPJEGPELCJI": "_BomberV3Info.PlayerInfoEntry",
     "JPLCLLDNNFM": "IceCreatureAutoReplace",
+    "JPOLGPNLJPC": "_MusicGamePresentation",
     "KACDPBMJKJE": "GetReliquaryRecommendationReq",
     "KBBOOLJINLH": "BeyondLocalUiComponentData.SpecialNumber",
     "KBMPNGIGGJJ": "BeyondServerPropertyConfig.EnmityProperty",
@@ -3029,11 +3275,13 @@
     "KDCOOAPIICF": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueArmyList",
     "KDFAMDHCOIM": "ReliquaryFilterSettings",
     "KDHJCEACFKE": "BeyondLocalUiComponentData.Timer",
+    "KDMGAIBMHDP": "_AbyssWarState",
     "KDMPKBIBNCB": "BeyondCustomSkillBehaviorConfig.AbilityDragForce",
     "KELFLFGEMKD": "BeyondServerComponentConfig.FollowMoveComp",
     "KEOPELGJJLE": "TakeAchievementRewardRsp",
     "KFAFMICDGGN": "SceneGalleryInfoNotify",
     "KFDIBFFNLMB": "_NatlanArenaDetailInfo.LevelInfoEntry",
+    "KFEDDFLADOE": "_ThemeParkSimEmployeeUpgradeCostRsp",
     "KFMCGCEJPCE": "GetReliquarySetSchemeReq",
     "KFPDAEABANP": "BeyondSceneComponentSnapshot.FollowMoveComp",
     "KFPNOMPLLFL": "BeyondSceneComponentSnapshot.OptionComp",
@@ -3041,24 +3289,33 @@
     "KHDDMMKKJJG": "BeyondUiComponentConfig.MsgQueueValue",
     "KHGPKPPJDOI": "BeyondServerComponentConfig.MonsterPatrolComp",
     "KHHJPIJKCLP": "BeyondLocalUiWindowFrameVariableValueData.ValueIntWithStructure",
+    "KHMMFPMINJA": "_MusicGameUgcUpdateClientSettingRsp",
     "KIABCPFMKHL": "BeyondLocalArchiveConfigPrefabInstanceCollection.ConfigPrefabInstanceEntry",
+    "KIAPMCFFKNE": "_UGCV2ItemCount",
     "KIDEACAMABM": "BeyondLocalComponentConfig.BulletMoveComp",
+    "KIMDPHPKACP": "GetPlayerBlacklistRsp",
     "KJAJJDJECAG": "SaveAvatarReliquaryFilterRsp",
+    "KJHAHLDEOKK": "DeleteFriendReq",
     "KKBMBBHDJDK": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueGuidList",
     "KKBPBDKIKGJ": "_AcrobaticsBattleDetailInfo.StageInfoEntry",
     "KKFPMHGIPND": "_LanternRiteV5DetailInfo.Card",
+    "KKHGDOBAKEC": "_GCGBatchInfoNotify",
     "KLDLMLOHLBE": "GetCompoundDataReq",
     "KLHHFPKBKII": "_TeyvatDispatchLevelInfo.RecordEntry",
     "KLKAGIBBFKH": "BeyondArchiveAsset.Tilemap",
+    "KLKHGBMCHBM": "_MusicGamePlayerRoundInfo",
     "KMCMNCCKMDN": "BeyondLocalUiComponentData.ImageSetting",
     "KMJKPGHBKHK": "BeyondLocalUiComponentData.OptionSelectorItemLib",
     "KMMBOENGEPP": "_BeyondDoGachaRsp",
     "KMMLAPGIKKM": "BeyondCustomSkillStateCustomData.AttachEffect",
+    "KNFDIOGPGLJ": "_DungeonEnterTeamInfoNotify",
     "KNGEFBLOAKG": "SceneAudioNotify._SceneAudioBusinessType",
     "KNGOOBNKFDK": "InstructionNodeConfigSummaryData.InfoNodeConfig",
     "KNJGAIJBHHM": "GetAllMailNotify",
     "KNMMPJMGKHA": "BeyondHallSlot",
     "KODCIDFJEDJ": "BeyondLocalUiComponentData.EleGroup",
+    "KOHLMGLHLPG": "_FriendRankReq",
+    "KOKJDDOLKHC": "TpsAmmunitionChangeNotifyEntry",
     "KPEABIBHMMD": "LeyLineChallengeTerminateRsp",
     "KPINNHFNPKN": "RoleCombatGetInviteFriendListRsp.RoleCombatInviteFriendInfo",
     "KPOFEFPNDFN": "EvtAvatarExitFocusNotify",
@@ -3068,8 +3325,11 @@
     "LAMFDKLMDMA": "BeyondServerComponentConfig.MonsterDisturberComp",
     "LBELJPGNONG": "ChatInfo._BeyondCollectionNewCaptain",
     "LBOPINHJMEJ": "BeyondUiHierarchyComponentConfig.SyncTopoComp",
+    "LCBCKMDGFIC": "_LanV5GreetingCardGetReceivedCardDetailRsp",
     "LCKKHEPGAGK": "BeyondUiActiveControlSetting.SkillArea",
+    "LDDHJAPEENI": "ShowClientGuideNotify",
     "LDDJOEAIKKB": "_HomeExplosionRecord.RecordEntry",
+    "LDOPEKJJEKN": "_GetFriendRankRecordRsp",
     "LEHMLFIKNMG": "SetBattlePassViewedRsp",
     "LEJGGAHEADK": "BeyondCustomSkillStateCustomData.AbilityDragForce",
     "LEODLBANBBI": "BeyondServerParamValue.BeyondParamValueEntityReference",
@@ -3084,14 +3344,18 @@
     "LHLCHIIPGIM": "PrivateChatReq._BeyondLevelShare",
     "LHNPPHLPGHC": "UnlockCoopChapterReq",
     "LHPGMPJFHAO": "TpsWeaponAmmunitionInfo",
+    "LIIGBNJACOK": "_GCGBatchInfo",
     "LJCNBGOPIGI": "BeyondLocalVehicleBasicParameterConfigData.AttachPointMoveConfigList",
+    "LJKHBNOBOLL": "_ThemeParkSimBuffChangeNotify",
     "LJMCINFNKDE": "BeyondLocalUiActiveControlSetting.PlayerHp",
     "LJNJNJOLHED": "QueryPathRsp.PathStatusType",
     "LJOJFCGKHOJ": "StoreItemChangeNotify._ChangeReason",
     "LKFODAAAFOC": "InvestigationTarget.State",
+    "LKGCJAJBLMG": "_CooperateChallengeV2ChangeDifficultyRsp",
     "LKMGKHCBLDD": "BeyondLocalComponentConfig.BornPointComp",
     "LKPICKFFAOJ": "BeyondServerParamValue.BeyondParamValueEnumList",
     "LLBLIKLLJMK": "HomeResourceTakeHomeCoinReq",
+    "LLKOPDJJIAC": "_AutoChessFightReward",
     "LLPJNKEJDMK": "BeyondMiniMapMarkConfigEntry",
     "LMDOGILPEJN": "BeyondSceneComponentSnapshot.CombatInfoFilterComp",
     "LMKDIMKHDJI": "ChatInfo._BeyondGachaGift",
@@ -3102,6 +3366,7 @@
     "LNIAJPGHHEF": "_CooperateChallengeInfo.LevelInfoEntry",
     "LNJIDLPDHBF": "BeyondLocalPropertyConfig.ArmyProperty",
     "LNLDMGHENDL": "MonsterChessBriefInfoRsp.CombatDetail",
+    "LNLKDLKNBJF": "_PuzzleFighterBrickTag",
     "LOEPGGNIGBH": "BeyondLocalComponentConfig.PushColliderComp",
     "LOJKNPMGEHL": "_AvatarEscoffierSkillCookDataNotify",
     "LOKENAMCDOF": "BeyondHallDescription",
@@ -3109,14 +3374,17 @@
     "LPBCFJEHCIF": "BeyondHallSlotInfo",
     "LPIHDDEOOFF": "GCGPlayCardCostInfo.TokenEntry",
     "MACCJAEHKGF": "BeyondLocalComponentConfig.TalkComp",
+    "MAJNANMKOFA": "_FriendRankPublicUpdateReq",
     "MAODGILFMOJ": "BeyondServerComponentConfig.DropGatherComp",
     "MAOGFBHKDDB": "IceCreatureGadgetInfo",
     "MBJKCPDEILM": "ExitTransPointRegionNotify",
     "MCCOFKCKPCN": "HomeChooseModuleReq",
+    "MCDNOBLFMMA": "_CooperateChallengeV2ChangeDifficultyReq",
     "MCIKEPHBAPC": "BeyondServerComponentConfig.EnmityComp",
     "MCOAAKJCCEK": "_LanV4PartyLionInfo.PlayerInfoEntry",
     "MEDPLNNENMA": "BeyondServerPropertyConfig.ArmyProperty",
     "MEHHHOEMDBF": "_AutoTimeStopDetailInfo.LevelInfoEntry",
+    "MEMFDOFBCPM": "SetUgcMusicOptionReq",
     "MFADMCIEFBA": "BeyondUiComponentConfig.BuffListStyle",
     "MGAOMNFDEBJ": "BeyondLocalUiComponentData.MinimapSetting",
     "MGBOFKBGMLG": "BeyondLocalComponentConfig.SoundEffectComp",
@@ -3126,11 +3394,13 @@
     "MIDFJFAPPPL": "BeyondLocalUiTextContentSegmentData.CustomValueString",
     "MILLDLGBDPH": "TakeAchievementGoalRewardReq",
     "MINKHHDHJGC": "SetCoopChapterViewedReq",
+    "MINMKLJPABK": "SetChatEmojiCollectionRsp",
     "MJCAEACJACM": "BeyondServerPropertyConfig.BlueprintReferenceProperty",
     "MJDJABCMIIC": "DungeonWayPointActivateReq",
     "MKCNGAFIPAI": "BeyondHallSceneInfoNotify",
     "MKIFCGDBIOK": "BeyondCustomSkillStateCustomData.PreTargeting",
     "MKIKMHGICNB": "BeyondLocalComponentConfig.MonsterAiComp",
+    "MKKPEBPLNPI": "_AbyssWarInfoChangeNotify",
     "MLHFPFFBMIL": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueGuid",
     "MLLGMKOCDKI": "_BeyondBattlePassCurScheduleUpdateNotify",
     "MLNJHNJEOHI": "_FungusFighterV3DetailInfo.LevelInfoEntry",
@@ -3139,6 +3409,7 @@
     "MMCDOHAFJAL": "BeyondUiComponentConfig.WindowFrameStyleList",
     "MMDHDLIAKCG": "HomeGetArrangementInfoReq",
     "MMDPKILHMEP": "_ShowLoadingScreenNotify",
+    "MMHONJPHDIA": "_QuestSceneryResumeRsp",
     "MMLILLMDHCL": "BeyondServerComponentConfig.CombatComp",
     "MNABANDACFI": "BeyondServerComponentConfig.CustomValueComp",
     "MNFFCNGCGLO": "BuyBattlePassLevelRsp",
@@ -3153,11 +3424,15 @@
     "MPGEHOJGPKJ": "ProfilePictureUnlockNotify",
     "MPPLHIJPBNM": "BeyondLocalUiWindowFrameVariableValueData.ValueFloat",
     "NABLOILADMA": "GetMailItemReq",
+    "NACOMPPBMKE": "_LanV5GreetingCardGetReceivedCardBriefReq",
     "NAGLCPAPODI": "BeyondLocalUiMsgQueueItemData.ValueEditData",
     "NANOCOEBCPG": "BeyondLocalUiComponentData.SkillSetting",
     "NBDCEGKOAAJ": "GetParentQuestVideoKeyReq",
     "NBOJIIBJDEE": "BeyondLocalPropertyConfig.MonsterDefinedStateProperty",
     "NBPOIFHOPGD": "BeyondOwnedPoseInfo",
+    "NCEOCNJJMAG": "_GCGCharacterCardNotify",
+    "NCIPFNMPMIP": "_SeekerDetectorReq",
+    "NCKJPBACNOF": "_TrackGatherGroupRefreshNotify",
     "NCKKALEOEAF": "BeyondServerBulletMoveConfig.BeyondBulletMoveSurround",
     "NCPPFOKPOLK": "GetFurnitureCurModuleArrangeCountReq",
     "NDIPNPKDNNM": "BeyondUiHierarchyComponentConfig.InstanceComp",
@@ -3170,25 +3445,36 @@
     "NFDOFCEOMCG": "PlayerLogoutReq.Reason",
     "NFGEOOEODDN": "BeyondServerPropertyConfig.VisionParamProperty",
     "NFHLAKHCEMP": "InvestigationMonster.LockState",
+    "NGECBOPJPBP": "_FriendRankGroup",
     "NGFMNOCLCFE": "BeyondLocalUiHierarchyComponentData.InstanceComp",
     "NGGAKJPOPII": "ReliquaryFilterStateNotify",
+    "NGKIJHOEEBH": "_HolySoilInfoChangeNotify",
     "NGNOBKNCCKE": "BeyondLocalUiActiveControlSetting.FunctionButtonArea",
     "NGPJCHNCNLB": "BeyondHallSettings",
+    "NHIBMFGCBFN": "_FriendRankRecord",
     "NHMMOACPKCL": "BeyondLocalUiWindowFrameVariableValueData.ValueInt",
+    "NIAOPBBCFBO": "_QuestCheckRollRsp",
     "NJEDDEAJLAJ": "BeyondLocalUiHierarchyComponentData.PrototypeComp",
     "NJFMEEDCNNI": "MoveTeamReq",
+    "NJNPFPCADBN": "_GCGCardTokenEntry",
     "NKACNOBGIMB": "MainCoop.Status",
     "NKCDGJHAJHM": "BeyondUiMsgQueueItemConfig.ValueEditData",
     "NKDCJHCIFAE": "BeyondUiComponentConfig.TransformSetting.EditTransform.EditData",
     "NKDHIFNJDOH": "_CollectUnderwaterDetailInfo.LevelInfoEntry",
     "NKGJFPFKCMC": "IceCreatureGadgetDetail",
     "NLCHAHBLEOL": "BeyondBattleShopEventNode.Shop",
+    "NLIAIHPFCBH": "_PuzzleFighterPlayerInfo",
     "NMPNEJKLDEA": "BeyondLocalPropertyConfig.EnmityProperty",
     "NNJBLMOHJJI": "ChatInfo._BeyondTeamApplication",
     "NNKPEDHDJMP": "BeyondUiComponentConfig.SkillSetting",
     "NNOGHAMBAPB": "CancelCoopTaskReq",
+    "NOCNMOJFJAB": "_LanV5GreetingCardPicture",
+    "NOHHFPJFLGH": "UnfreezeGroupLimitNotify",
     "NPDMGLGLNHM": "BeyondServerParamValue.BeyondParamValueConfigReference",
     "NPKDAPCFHEF": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueEntityList",
+    "OAGFNANIFDE": "_AquariumDetectFishRsp",
+    "OAHHFNFHFMM": "_PuzzleFighterCounter",
+    "OBCDDJFCMOJ": "_MarionetteTeaTimeInfoUpdateNotify",
     "OBJBCFBCHKE": "Investigation.State",
     "OBPPCJJMCHO": "BeyondLocalPropertyConfig.ModeVisibilityProperty",
     "OCCBANMFGIJ": "BeyondUiWindowFrameVariableValueConfig.ValueIntWithStructure",
@@ -3199,6 +3485,7 @@
     "OCNEEIOIKDK": "_AttachShootHelperBydEffectEntry",
     "ODFPDAIHBEC": "_TowerChallengeDetailInfo.LevelInfoEntry",
     "ODMNEMBMHKC": "BeyondLocalUiWindowFrameVariableValueData.ValueString",
+    "OEAFMJGBFBF": "_UGCV2ItemAddNotify",
     "OEBFBABJCLG": "BeyondHallPlacement",
     "OECOKDKNHHC": "EndCameraSceneLookNotify",
     "OEGDEPPGADH": "BeyondUiComponentConfig.MinimapSetting",
@@ -3209,16 +3496,21 @@
     "OFIKAKGKIMF": "IceCreatureLimitType",
     "OFMNKIAPEKO": "_AlchemySimDetailInfo.BasicInfo",
     "OGHGNADBDMD": "BreakoutAction.BreakoutActionType",
+    "OGJPMCLFDIF": "_PuzzleFighterPlayerInfoUpdateNotify",
     "OGLMGOMIPAO": "BeyondHallDataNotify",
     "OHACEEECEKL": "AbilityMixinSingleMagnet.UnpairOp",
     "OHFLKPGOPGN": "BeyondUiComponentConfig.ItemSlotSetting",
     "OHNHDIINEGI": "BeyondUiComponentConfig.PopupWindow",
     "OIAELIFCMJL": "BeyondUiWindowFrameTabItemConfig.BaseEditData",
+    "OIAHFJAEJDM": "WidgetQuickHitTreeReq",
     "OICNOGLKOAA": "ForgeGetQueueDataReq",
     "OIDJNLMHEHE": "BeyondTimelineAssetConfig.CustomData",
+    "OIJPIDAPNAA": "_InvestigationMonsterRsp",
     "OINLIDLPFAH": "WorldPlayerRTTNotify",
+    "OIPGGFMAPKI": "MarkNewNotify",
     "OJAEGDBCNJP": "BeyondUiActiveControlSetting.FunctionButtonArea",
     "OJBJJNJGHGA": "AbilityMixinMixedMagnet.UnpairOp",
+    "OJKHMPAOOKJ": "_DungeonPlayerOrderChangeNotify",
     "OKEDJPCBMJG": "SaveReliquaryWearCustomDataRsp",
     "OLGDHJKEIOB": "GetAvatarReliquaryFilterReq",
     "OLLBBMCKCPE": "BeyondUiWindowFrameTabItemConfig.ValueEditData",
@@ -3230,12 +3522,14 @@
     "ONAKJIJCFAF": "BeyondLocalComponentConfig.CustomSkillComp",
     "ONPNAIJLPCO": "BeyondSceneComponentSnapshot.TimerComp",
     "OOFLHJJGMCI": "MaterialDeleteInfo.DateTimeDelete",
+    "OOKKPABFPNN": "_PuzzleFighterRestartRsp",
     "OPEILGHIIIN": "TakeBattlePassMissionPointReq",
     "OPFKMLFGIAO": "BeyondLocalComponentConfig.WaterCubeComp",
     "OPIODIEMFOD": "BeyondLocalComponentConfig.EffectComp",
     "OPJPAPMJHDE": "HideAndSeekSettleNotify.SettleReason",
     "OPPHOFJNNGE": "OtherPlayerEnterHomeNotify.Reason",
     "PBDKHPNKMNA": "_DiversityBattleSocialBrief.TeamEntry",
+    "PBJCANABDKN": "_MonsterChessV2CardSelectReq",
     "PBPKJAHHCPM": "BeyondServerComponentConfig.ClientTriggerComp",
     "PCKOGJMCGAL": "BeyondLocalComponentConfig.HitboxComp",
     "PCOGACLAHFO": "_BeyondBattlePassAllDataNotify",
@@ -3262,6 +3556,8 @@
     "PIIGHFLCOBL": "BeyondServerPropertyConfig.NativePushColliderProperty",
     "PIJKOLKIAEM": "BeyondUiComponentConfig.CustomToggleFeature",
     "PILMDKCFIPL": "BeyondArchiveAsset.CountDown",
+    "PINOIOBNEIE": "_SnezhnayaBookDataUpdateNotify",
+    "PJFFMABLBEN": "_LanV5GreetingCardSetReceivedCardFavoriteReq",
     "PJHKCFIDCMO": "BeyondLocalUiComponentData.TransformSetting.EditTransform.EditData",
     "PJHNACCHIJJ": "BeyondUiBuffListItemConfig.BuffEditData",
     "PJJHOFOFMJN": "BeyondUiTextContentSegmentConfig.PropertyString",
@@ -3269,16 +3565,22 @@
     "PKDPGAELHOJ": "BeyondOwnedTransferEffectInfo",
     "PLEEKEIDOIG": "BeyondServerComponentConfig.ScanEntityComp",
     "PLGDKMADMIL": "BeyondLocalParamValue.BeyondParamValueArmyList",
+    "PLGLECPLJIM": "_SettleReasonType",
+    "PLJNNPIENDH": "_MusicGameBookMpEndNotify",
     "PLLJGCACNNL": "LeyLineChallengeSetRoundTeamRsp",
+    "PLMDHFCPPDD": "_UGCV2ShopItemRefreshNotify",
     "PMMLGPBKOPC": "BeyondLocalBulletMoveConfig.BeyondBulletMoveVector",
     "PMNFJCMIPCJ": "BeyondUiComponentConfig.FactionSetting",
     "PNAFMHBHFBC": "ChatInfo._HallRecruitingInvitation",
+    "PNDMDHDIBOK": "_CharMasterKeyInfo",
     "PNNBOKHCDNF": "BeyondLocalComponentConfig.HitDetectionComp",
     "PNONALFCMNL": "TakeFurnitureMakeReq",
     "POEKMLPABKE": "BeyondLocalUiComponentData.BuffListStyle",
     "POKDCEOKHCF": "BeyondServerComponentConfig.CollisionComp",
+    "PONLBNIMJMM": "_FeatureBlockSocialInfoUpdateReq",
     "PPBAMMAFDBB": "BeyondLocalComponentConfig.StuffBagComp",
     "PPEKCCFKJPD": "_LeyLineChallengeDetailInfo",
+    "PPFPEANHIMO": "_HideAndSeekV4PlayerChosenMapUpdateReq",
     "PPMBLKDPCPM": "BeyondLocalComponentConfig.InteeComp",
     "PPPGPIBEFOK": "WindSeedType1Notify"
   }
