@@ -17,7 +17,7 @@
 |---|---|
 | Java | **JDK 21** 用於編譯，**Java 21** 用於執行。AstaPS 會使用虛擬執行緒等 Java 21 API。 |
 | MongoDB | Community Server，啟動伺服器前必須先跑起來。 |
-| 遊戲客戶端 | 原神 7.3.0。官方客戶端會校驗 region 的簽名，要連私服需要另外打客戶端補丁，例如 [hk4e-patch-universal](https://github.com/MeChen618/patch)。AstaPS 本身不附帶補丁。 |
+| 遊戲客戶端 | 原神 7.3.0（OS 7.3.0）。官方客戶端會校驗 region 的簽名，要連私服需要打客戶端補丁。本倉庫已提供 7.3.0 補丁：[patch/Astrolabe.dll](patch/Astrolabe.dll)（放到 `GenshinImpact_Data/Plugins/Astrolabe.dll`，同目錄保留原版 `Astrolabe_orig.dll`）。 |
 | 資源檔 | 將 [AstaPS-Resource](https://github.com/MeChen618/AstaPS-Resource/tree/228a5c3f22bf61702f419a5665508c7d24fae92d) 的內容放入伺服器的 `resources/` 目錄。此版本在 7.2 基礎上更新了 7.3 執行時期資料。 |
 
 ## 編譯
@@ -45,7 +45,7 @@ Windows 用 `.\gradlew.bat`。
 2. 把 7.3.0 資源包放進 `resources/`。
 3. 先跑一次 jar。它會寫出 `config.json`，缺少必要東西時會停下來。
 4. 再跑一次。Dispatch 預設監聽 `8088`，遊戲伺服器 `22101`。
-5. 把客戶端指向 dispatch：[GrasscutterTools](https://github.com/jie65535/GrasscutterCommandGenerator) 內建代理，也可以用 Fiddler、mitmproxy 或客戶端補丁。
+5. 把客戶端指向 dispatch：直接使用本倉庫提供的客戶端補丁 [patch/Astrolabe.dll](patch/Astrolabe.dll)（預設指向 `http://127.0.0.1:8088`），也可以用 [GrasscutterTools](https://github.com/jie65535/GrasscutterCommandGenerator) 內建代理、Fiddler 或 mitmproxy。
 
 新產生的設定預設開啟任務。舊安裝若任務清單為空，請檢查 `config.json` 中的
 `server.game.gameOptions.questing.enabled` 和 `server.game.enableScriptInBigWorld`，兩項都應為 `true`。
@@ -75,7 +75,7 @@ give 202 --amount 3 @10001
 
 本伺服器基於 **Grasscutter**。參考專案：**LunaGC**、**HunkyMeow**。
 
-「需求」中提到的客戶端補丁 [hk4e-patch-universal](https://github.com/MeChen618/patch) 是 [capyb2222/animegamepatch](https://github.com/capyb2222/animegamepatch) 的副本，由 **capyb2222** 維護，基於 [xeondev](https://git.xeondev.com/reversedrooms/hk4e-patch) 的原始 hk4e-patch 與 [oureveryday](https://github.com/oureveryday/) 的原始 hk4e-patch-universal。它是獨立專案，以自己的 GPL-3.0 授權發布。
+本倉庫附帶的客戶端補丁 [patch/Astrolabe.dll](patch/Astrolabe.dll)（GPL-3.0）基於 [hk4e-patch-universal](https://github.com/KitsukiDev/hk4e-patch-universal)、[xeondev](https://git.xeondev.com/reversedrooms/hk4e-patch) 的原始 hk4e-patch 與 [oureveryday](https://github.com/oureveryday/) 的原始 hk4e-patch-universal。
 
 本倉庫根部的匯入提交中，以姓名列出了它所承載的各位作者。
 
