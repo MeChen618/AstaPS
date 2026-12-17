@@ -31,21 +31,21 @@ public final class AvatarDataNotifyOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 owned_costume_list = 1;</code>
-     * @return A list containing the ownedCostumeList.
+     * <code>repeated uint32 owned_trace_effect_list = 1;</code>
+     * @return A list containing the ownedTraceEffectList.
      */
-    java.util.List<java.lang.Integer> getOwnedCostumeListList();
+    java.util.List<java.lang.Integer> getOwnedTraceEffectListList();
     /**
-     * <code>repeated uint32 owned_costume_list = 1;</code>
-     * @return The count of ownedCostumeList.
+     * <code>repeated uint32 owned_trace_effect_list = 1;</code>
+     * @return The count of ownedTraceEffectList.
      */
-    int getOwnedCostumeListCount();
+    int getOwnedTraceEffectListCount();
     /**
-     * <code>repeated uint32 owned_costume_list = 1;</code>
+     * <code>repeated uint32 owned_trace_effect_list = 1;</code>
      * @param index The index of the element to return.
-     * @return The ownedCostumeList at the given index.
+     * @return The ownedTraceEffectList at the given index.
      */
-    int getOwnedCostumeList(int index);
+    int getOwnedTraceEffectList(int index);
 
     /**
      * <code>repeated .AvatarInfo avatar_list = 3;</code>
@@ -123,21 +123,21 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue);
     long getTempAvatarGuidList(int index);
 
     /**
-     * <code>repeated uint32 owned_trace_effect_list = 9;</code>
-     * @return A list containing the ownedTraceEffectList.
+     * <code>repeated uint32 owned_costume_list = 9;</code>
+     * @return A list containing the ownedCostumeList.
      */
-    java.util.List<java.lang.Integer> getOwnedTraceEffectListList();
+    java.util.List<java.lang.Integer> getOwnedCostumeListList();
     /**
-     * <code>repeated uint32 owned_trace_effect_list = 9;</code>
-     * @return The count of ownedTraceEffectList.
+     * <code>repeated uint32 owned_costume_list = 9;</code>
+     * @return The count of ownedCostumeList.
      */
-    int getOwnedTraceEffectListCount();
+    int getOwnedCostumeListCount();
     /**
-     * <code>repeated uint32 owned_trace_effect_list = 9;</code>
+     * <code>repeated uint32 owned_costume_list = 9;</code>
      * @param index The index of the element to return.
-     * @return The ownedTraceEffectList at the given index.
+     * @return The ownedCostumeList at the given index.
      */
-    int getOwnedTraceEffectList(int index);
+    int getOwnedCostumeList(int index);
 
     /**
      * <code>uint64 choose_avatar_guid = 10;</code>
@@ -235,10 +235,10 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue);
       super(builder);
     }
     private AvatarDataNotify() {
-      ownedCostumeList_ = emptyIntList();
+      ownedTraceEffectList_ = emptyIntList();
       avatarList_ = java.util.Collections.emptyList();
       tempAvatarGuidList_ = emptyLongList();
-      ownedTraceEffectList_ = emptyIntList();
+      ownedCostumeList_ = emptyIntList();
       avatarRenameList_ = java.util.Collections.emptyList();
       ownedFlycloakList_ = emptyIntList();
       backupAvatarTeamOrderList_ = emptyIntList();
@@ -274,35 +274,35 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue);
               emu.grasscutter.net.proto.AvatarDataNotifyOuterClass.AvatarDataNotify.class, emu.grasscutter.net.proto.AvatarDataNotifyOuterClass.AvatarDataNotify.Builder.class);
     }
 
-    public static final int OWNED_COSTUME_LIST_FIELD_NUMBER = 1;
+    public static final int OWNED_TRACE_EFFECT_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList ownedCostumeList_ =
+    private com.google.protobuf.Internal.IntList ownedTraceEffectList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 owned_costume_list = 1;</code>
-     * @return A list containing the ownedCostumeList.
+     * <code>repeated uint32 owned_trace_effect_list = 1;</code>
+     * @return A list containing the ownedTraceEffectList.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getOwnedCostumeListList() {
-      return ownedCostumeList_;
+        getOwnedTraceEffectListList() {
+      return ownedTraceEffectList_;
     }
     /**
-     * <code>repeated uint32 owned_costume_list = 1;</code>
-     * @return The count of ownedCostumeList.
+     * <code>repeated uint32 owned_trace_effect_list = 1;</code>
+     * @return The count of ownedTraceEffectList.
      */
-    public int getOwnedCostumeListCount() {
-      return ownedCostumeList_.size();
+    public int getOwnedTraceEffectListCount() {
+      return ownedTraceEffectList_.size();
     }
     /**
-     * <code>repeated uint32 owned_costume_list = 1;</code>
+     * <code>repeated uint32 owned_trace_effect_list = 1;</code>
      * @param index The index of the element to return.
-     * @return The ownedCostumeList at the given index.
+     * @return The ownedTraceEffectList at the given index.
      */
-    public int getOwnedCostumeList(int index) {
-      return ownedCostumeList_.getInt(index);
+    public int getOwnedTraceEffectList(int index) {
+      return ownedTraceEffectList_.getInt(index);
     }
-    private int ownedCostumeListMemoizedSerializedSize = -1;
+    private int ownedTraceEffectListMemoizedSerializedSize = -1;
 
     public static final int AVATAR_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
@@ -454,35 +454,35 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
     }
     private int tempAvatarGuidListMemoizedSerializedSize = -1;
 
-    public static final int OWNED_TRACE_EFFECT_LIST_FIELD_NUMBER = 9;
+    public static final int OWNED_COSTUME_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList ownedTraceEffectList_ =
+    private com.google.protobuf.Internal.IntList ownedCostumeList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 owned_trace_effect_list = 9;</code>
-     * @return A list containing the ownedTraceEffectList.
+     * <code>repeated uint32 owned_costume_list = 9;</code>
+     * @return A list containing the ownedCostumeList.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getOwnedTraceEffectListList() {
-      return ownedTraceEffectList_;
+        getOwnedCostumeListList() {
+      return ownedCostumeList_;
     }
     /**
-     * <code>repeated uint32 owned_trace_effect_list = 9;</code>
-     * @return The count of ownedTraceEffectList.
+     * <code>repeated uint32 owned_costume_list = 9;</code>
+     * @return The count of ownedCostumeList.
      */
-    public int getOwnedTraceEffectListCount() {
-      return ownedTraceEffectList_.size();
+    public int getOwnedCostumeListCount() {
+      return ownedCostumeList_.size();
     }
     /**
-     * <code>repeated uint32 owned_trace_effect_list = 9;</code>
+     * <code>repeated uint32 owned_costume_list = 9;</code>
      * @param index The index of the element to return.
-     * @return The ownedTraceEffectList at the given index.
+     * @return The ownedCostumeList at the given index.
      */
-    public int getOwnedTraceEffectList(int index) {
-      return ownedTraceEffectList_.getInt(index);
+    public int getOwnedCostumeList(int index) {
+      return ownedCostumeList_.getInt(index);
     }
-    private int ownedTraceEffectListMemoizedSerializedSize = -1;
+    private int ownedCostumeListMemoizedSerializedSize = -1;
 
     public static final int CHOOSE_AVATAR_GUID_FIELD_NUMBER = 10;
     private long chooseAvatarGuid_ = 0L;
@@ -622,12 +622,12 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getOwnedCostumeListList().size() > 0) {
+      if (getOwnedTraceEffectListList().size() > 0) {
         output.writeUInt32NoTag(10);
-        output.writeUInt32NoTag(ownedCostumeListMemoizedSerializedSize);
+        output.writeUInt32NoTag(ownedTraceEffectListMemoizedSerializedSize);
       }
-      for (int i = 0; i < ownedCostumeList_.size(); i++) {
-        output.writeUInt32NoTag(ownedCostumeList_.getInt(i));
+      for (int i = 0; i < ownedTraceEffectList_.size(); i++) {
+        output.writeUInt32NoTag(ownedTraceEffectList_.getInt(i));
       }
       for (int i = 0; i < avatarList_.size(); i++) {
         output.writeMessage(3, avatarList_.get(i));
@@ -645,12 +645,12 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       for (int i = 0; i < tempAvatarGuidList_.size(); i++) {
         output.writeUInt64NoTag(tempAvatarGuidList_.getLong(i));
       }
-      if (getOwnedTraceEffectListList().size() > 0) {
+      if (getOwnedCostumeListList().size() > 0) {
         output.writeUInt32NoTag(74);
-        output.writeUInt32NoTag(ownedTraceEffectListMemoizedSerializedSize);
+        output.writeUInt32NoTag(ownedCostumeListMemoizedSerializedSize);
       }
-      for (int i = 0; i < ownedTraceEffectList_.size(); i++) {
-        output.writeUInt32NoTag(ownedTraceEffectList_.getInt(i));
+      for (int i = 0; i < ownedCostumeList_.size(); i++) {
+        output.writeUInt32NoTag(ownedCostumeList_.getInt(i));
       }
       if (chooseAvatarGuid_ != 0L) {
         output.writeUInt64(10, chooseAvatarGuid_);
@@ -681,17 +681,17 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       int size = 0;
       {
         int dataSize = 0;
-        for (int i = 0; i < ownedCostumeList_.size(); i++) {
+        for (int i = 0; i < ownedTraceEffectList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(ownedCostumeList_.getInt(i));
+            .computeUInt32SizeNoTag(ownedTraceEffectList_.getInt(i));
         }
         size += dataSize;
-        if (!getOwnedCostumeListList().isEmpty()) {
+        if (!getOwnedTraceEffectListList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        ownedCostumeListMemoizedSerializedSize = dataSize;
+        ownedTraceEffectListMemoizedSerializedSize = dataSize;
       }
 
           {
@@ -728,17 +728,17 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < ownedTraceEffectList_.size(); i++) {
+        for (int i = 0; i < ownedCostumeList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(ownedTraceEffectList_.getInt(i));
+            .computeUInt32SizeNoTag(ownedCostumeList_.getInt(i));
         }
         size += dataSize;
-        if (!getOwnedTraceEffectListList().isEmpty()) {
+        if (!getOwnedCostumeListList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        ownedTraceEffectListMemoizedSerializedSize = dataSize;
+        ownedCostumeListMemoizedSerializedSize = dataSize;
       }
       if (chooseAvatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -809,16 +809,16 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       }
       emu.grasscutter.net.proto.AvatarDataNotifyOuterClass.AvatarDataNotify other = (emu.grasscutter.net.proto.AvatarDataNotifyOuterClass.AvatarDataNotify) obj;
 
-      if (!getOwnedCostumeListList()
-          .equals(other.getOwnedCostumeListList())) return false;
+      if (!getOwnedTraceEffectListList()
+          .equals(other.getOwnedTraceEffectListList())) return false;
       if (!getAvatarListList()
           .equals(other.getAvatarListList())) return false;
       if (!internalGetAvatarTeamMap().equals(
           other.internalGetAvatarTeamMap())) return false;
       if (!getTempAvatarGuidListList()
           .equals(other.getTempAvatarGuidListList())) return false;
-      if (!getOwnedTraceEffectListList()
-          .equals(other.getOwnedTraceEffectListList())) return false;
+      if (!getOwnedCostumeListList()
+          .equals(other.getOwnedCostumeListList())) return false;
       if (getChooseAvatarGuid()
           != other.getChooseAvatarGuid()) return false;
       if (!getAvatarRenameListList()
@@ -840,9 +840,9 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getOwnedCostumeListCount() > 0) {
-        hash = (37 * hash) + OWNED_COSTUME_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getOwnedCostumeListList().hashCode();
+      if (getOwnedTraceEffectListCount() > 0) {
+        hash = (37 * hash) + OWNED_TRACE_EFFECT_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getOwnedTraceEffectListList().hashCode();
       }
       if (getAvatarListCount() > 0) {
         hash = (37 * hash) + AVATAR_LIST_FIELD_NUMBER;
@@ -856,9 +856,9 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         hash = (37 * hash) + TEMP_AVATAR_GUID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getTempAvatarGuidListList().hashCode();
       }
-      if (getOwnedTraceEffectListCount() > 0) {
-        hash = (37 * hash) + OWNED_TRACE_EFFECT_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getOwnedTraceEffectListList().hashCode();
+      if (getOwnedCostumeListCount() > 0) {
+        hash = (37 * hash) + OWNED_COSTUME_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getOwnedCostumeListList().hashCode();
       }
       hash = (37 * hash) + CHOOSE_AVATAR_GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
@@ -1034,7 +1034,7 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        ownedCostumeList_ = emptyIntList();
+        ownedTraceEffectList_ = emptyIntList();
         if (avatarListBuilder_ == null) {
           avatarList_ = java.util.Collections.emptyList();
         } else {
@@ -1044,7 +1044,7 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         bitField0_ = (bitField0_ & ~0x00000002);
         internalGetMutableAvatarTeamMap().clear();
         tempAvatarGuidList_ = emptyLongList();
-        ownedTraceEffectList_ = emptyIntList();
+        ownedCostumeList_ = emptyIntList();
         chooseAvatarGuid_ = 0L;
         if (avatarRenameListBuilder_ == null) {
           avatarRenameList_ = java.util.Collections.emptyList();
@@ -1112,8 +1112,8 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       private void buildPartial0(emu.grasscutter.net.proto.AvatarDataNotifyOuterClass.AvatarDataNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          ownedCostumeList_.makeImmutable();
-          result.ownedCostumeList_ = ownedCostumeList_;
+          ownedTraceEffectList_.makeImmutable();
+          result.ownedTraceEffectList_ = ownedTraceEffectList_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.avatarTeamMap_ = internalGetAvatarTeamMap().build(AvatarTeamMapDefaultEntryHolder.defaultEntry);
@@ -1123,8 +1123,8 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
           result.tempAvatarGuidList_ = tempAvatarGuidList_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          ownedTraceEffectList_.makeImmutable();
-          result.ownedTraceEffectList_ = ownedTraceEffectList_;
+          ownedCostumeList_.makeImmutable();
+          result.ownedCostumeList_ = ownedCostumeList_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.chooseAvatarGuid_ = chooseAvatarGuid_;
@@ -1154,14 +1154,14 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AvatarDataNotifyOuterClass.AvatarDataNotify other) {
         if (other == emu.grasscutter.net.proto.AvatarDataNotifyOuterClass.AvatarDataNotify.getDefaultInstance()) return this;
-        if (!other.ownedCostumeList_.isEmpty()) {
-          if (ownedCostumeList_.isEmpty()) {
-            ownedCostumeList_ = other.ownedCostumeList_;
-            ownedCostumeList_.makeImmutable();
+        if (!other.ownedTraceEffectList_.isEmpty()) {
+          if (ownedTraceEffectList_.isEmpty()) {
+            ownedTraceEffectList_ = other.ownedTraceEffectList_;
+            ownedTraceEffectList_.makeImmutable();
             bitField0_ |= 0x00000001;
           } else {
-            ensureOwnedCostumeListIsMutable();
-            ownedCostumeList_.addAll(other.ownedCostumeList_);
+            ensureOwnedTraceEffectListIsMutable();
+            ownedTraceEffectList_.addAll(other.ownedTraceEffectList_);
           }
           onChanged();
         }
@@ -1205,14 +1205,14 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
           }
           onChanged();
         }
-        if (!other.ownedTraceEffectList_.isEmpty()) {
-          if (ownedTraceEffectList_.isEmpty()) {
-            ownedTraceEffectList_ = other.ownedTraceEffectList_;
-            ownedTraceEffectList_.makeImmutable();
+        if (!other.ownedCostumeList_.isEmpty()) {
+          if (ownedCostumeList_.isEmpty()) {
+            ownedCostumeList_ = other.ownedCostumeList_;
+            ownedCostumeList_.makeImmutable();
             bitField0_ |= 0x00000010;
           } else {
-            ensureOwnedTraceEffectListIsMutable();
-            ownedTraceEffectList_.addAll(other.ownedTraceEffectList_);
+            ensureOwnedCostumeListIsMutable();
+            ownedCostumeList_.addAll(other.ownedCostumeList_);
           }
           onChanged();
         }
@@ -1296,16 +1296,16 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
                 break;
               case 8: {
                 int v = input.readUInt32();
-                ensureOwnedCostumeListIsMutable();
-                ownedCostumeList_.addInt(v);
+                ensureOwnedTraceEffectListIsMutable();
+                ownedTraceEffectList_.addInt(v);
                 break;
               } // case 8
               case 10: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureOwnedCostumeListIsMutable();
+                ensureOwnedTraceEffectListIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  ownedCostumeList_.addInt(input.readUInt32());
+                  ownedTraceEffectList_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
@@ -1350,16 +1350,16 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
               } // case 50
               case 72: {
                 int v = input.readUInt32();
-                ensureOwnedTraceEffectListIsMutable();
-                ownedTraceEffectList_.addInt(v);
+                ensureOwnedCostumeListIsMutable();
+                ownedCostumeList_.addInt(v);
                 break;
               } // case 72
               case 74: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureOwnedTraceEffectListIsMutable();
+                ensureOwnedCostumeListIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  ownedTraceEffectList_.addInt(input.readUInt32());
+                  ownedCostumeList_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
@@ -1436,85 +1436,85 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList ownedCostumeList_ = emptyIntList();
-      private void ensureOwnedCostumeListIsMutable() {
-        if (!ownedCostumeList_.isModifiable()) {
-          ownedCostumeList_ = makeMutableCopy(ownedCostumeList_);
+      private com.google.protobuf.Internal.IntList ownedTraceEffectList_ = emptyIntList();
+      private void ensureOwnedTraceEffectListIsMutable() {
+        if (!ownedTraceEffectList_.isModifiable()) {
+          ownedTraceEffectList_ = makeMutableCopy(ownedTraceEffectList_);
         }
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 owned_costume_list = 1;</code>
-       * @return A list containing the ownedCostumeList.
+       * <code>repeated uint32 owned_trace_effect_list = 1;</code>
+       * @return A list containing the ownedTraceEffectList.
        */
       public java.util.List<java.lang.Integer>
-          getOwnedCostumeListList() {
-        ownedCostumeList_.makeImmutable();
-        return ownedCostumeList_;
+          getOwnedTraceEffectListList() {
+        ownedTraceEffectList_.makeImmutable();
+        return ownedTraceEffectList_;
       }
       /**
-       * <code>repeated uint32 owned_costume_list = 1;</code>
-       * @return The count of ownedCostumeList.
+       * <code>repeated uint32 owned_trace_effect_list = 1;</code>
+       * @return The count of ownedTraceEffectList.
        */
-      public int getOwnedCostumeListCount() {
-        return ownedCostumeList_.size();
+      public int getOwnedTraceEffectListCount() {
+        return ownedTraceEffectList_.size();
       }
       /**
-       * <code>repeated uint32 owned_costume_list = 1;</code>
+       * <code>repeated uint32 owned_trace_effect_list = 1;</code>
        * @param index The index of the element to return.
-       * @return The ownedCostumeList at the given index.
+       * @return The ownedTraceEffectList at the given index.
        */
-      public int getOwnedCostumeList(int index) {
-        return ownedCostumeList_.getInt(index);
+      public int getOwnedTraceEffectList(int index) {
+        return ownedTraceEffectList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 owned_costume_list = 1;</code>
+       * <code>repeated uint32 owned_trace_effect_list = 1;</code>
        * @param index The index to set the value at.
-       * @param value The ownedCostumeList to set.
+       * @param value The ownedTraceEffectList to set.
        * @return This builder for chaining.
        */
-      public Builder setOwnedCostumeList(
+      public Builder setOwnedTraceEffectList(
           int index, int value) {
 
-        ensureOwnedCostumeListIsMutable();
-        ownedCostumeList_.setInt(index, value);
+        ensureOwnedTraceEffectListIsMutable();
+        ownedTraceEffectList_.setInt(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 owned_costume_list = 1;</code>
-       * @param value The ownedCostumeList to add.
+       * <code>repeated uint32 owned_trace_effect_list = 1;</code>
+       * @param value The ownedTraceEffectList to add.
        * @return This builder for chaining.
        */
-      public Builder addOwnedCostumeList(int value) {
+      public Builder addOwnedTraceEffectList(int value) {
 
-        ensureOwnedCostumeListIsMutable();
-        ownedCostumeList_.addInt(value);
+        ensureOwnedTraceEffectListIsMutable();
+        ownedTraceEffectList_.addInt(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 owned_costume_list = 1;</code>
-       * @param values The ownedCostumeList to add.
+       * <code>repeated uint32 owned_trace_effect_list = 1;</code>
+       * @param values The ownedTraceEffectList to add.
        * @return This builder for chaining.
        */
-      public Builder addAllOwnedCostumeList(
+      public Builder addAllOwnedTraceEffectList(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureOwnedCostumeListIsMutable();
+        ensureOwnedTraceEffectListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, ownedCostumeList_);
+            values, ownedTraceEffectList_);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 owned_costume_list = 1;</code>
+       * <code>repeated uint32 owned_trace_effect_list = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOwnedCostumeList() {
-        ownedCostumeList_ = emptyIntList();
+      public Builder clearOwnedTraceEffectList() {
+        ownedTraceEffectList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -1992,85 +1992,85 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList ownedTraceEffectList_ = emptyIntList();
-      private void ensureOwnedTraceEffectListIsMutable() {
-        if (!ownedTraceEffectList_.isModifiable()) {
-          ownedTraceEffectList_ = makeMutableCopy(ownedTraceEffectList_);
+      private com.google.protobuf.Internal.IntList ownedCostumeList_ = emptyIntList();
+      private void ensureOwnedCostumeListIsMutable() {
+        if (!ownedCostumeList_.isModifiable()) {
+          ownedCostumeList_ = makeMutableCopy(ownedCostumeList_);
         }
         bitField0_ |= 0x00000010;
       }
       /**
-       * <code>repeated uint32 owned_trace_effect_list = 9;</code>
-       * @return A list containing the ownedTraceEffectList.
+       * <code>repeated uint32 owned_costume_list = 9;</code>
+       * @return A list containing the ownedCostumeList.
        */
       public java.util.List<java.lang.Integer>
-          getOwnedTraceEffectListList() {
-        ownedTraceEffectList_.makeImmutable();
-        return ownedTraceEffectList_;
+          getOwnedCostumeListList() {
+        ownedCostumeList_.makeImmutable();
+        return ownedCostumeList_;
       }
       /**
-       * <code>repeated uint32 owned_trace_effect_list = 9;</code>
-       * @return The count of ownedTraceEffectList.
+       * <code>repeated uint32 owned_costume_list = 9;</code>
+       * @return The count of ownedCostumeList.
        */
-      public int getOwnedTraceEffectListCount() {
-        return ownedTraceEffectList_.size();
+      public int getOwnedCostumeListCount() {
+        return ownedCostumeList_.size();
       }
       /**
-       * <code>repeated uint32 owned_trace_effect_list = 9;</code>
+       * <code>repeated uint32 owned_costume_list = 9;</code>
        * @param index The index of the element to return.
-       * @return The ownedTraceEffectList at the given index.
+       * @return The ownedCostumeList at the given index.
        */
-      public int getOwnedTraceEffectList(int index) {
-        return ownedTraceEffectList_.getInt(index);
+      public int getOwnedCostumeList(int index) {
+        return ownedCostumeList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 owned_trace_effect_list = 9;</code>
+       * <code>repeated uint32 owned_costume_list = 9;</code>
        * @param index The index to set the value at.
-       * @param value The ownedTraceEffectList to set.
+       * @param value The ownedCostumeList to set.
        * @return This builder for chaining.
        */
-      public Builder setOwnedTraceEffectList(
+      public Builder setOwnedCostumeList(
           int index, int value) {
 
-        ensureOwnedTraceEffectListIsMutable();
-        ownedTraceEffectList_.setInt(index, value);
+        ensureOwnedCostumeListIsMutable();
+        ownedCostumeList_.setInt(index, value);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 owned_trace_effect_list = 9;</code>
-       * @param value The ownedTraceEffectList to add.
+       * <code>repeated uint32 owned_costume_list = 9;</code>
+       * @param value The ownedCostumeList to add.
        * @return This builder for chaining.
        */
-      public Builder addOwnedTraceEffectList(int value) {
+      public Builder addOwnedCostumeList(int value) {
 
-        ensureOwnedTraceEffectListIsMutable();
-        ownedTraceEffectList_.addInt(value);
+        ensureOwnedCostumeListIsMutable();
+        ownedCostumeList_.addInt(value);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 owned_trace_effect_list = 9;</code>
-       * @param values The ownedTraceEffectList to add.
+       * <code>repeated uint32 owned_costume_list = 9;</code>
+       * @param values The ownedCostumeList to add.
        * @return This builder for chaining.
        */
-      public Builder addAllOwnedTraceEffectList(
+      public Builder addAllOwnedCostumeList(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureOwnedTraceEffectListIsMutable();
+        ensureOwnedCostumeListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, ownedTraceEffectList_);
+            values, ownedCostumeList_);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 owned_trace_effect_list = 9;</code>
+       * <code>repeated uint32 owned_costume_list = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOwnedTraceEffectList() {
-        ownedTraceEffectList_ = emptyIntList();
+      public Builder clearOwnedCostumeList() {
+        ownedCostumeList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
@@ -2614,12 +2614,12 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
     java.lang.String[] descriptorData = {
       "\n\026AvatarDataNotify.proto\032\020AvatarInfo.pro" +
       "to\032\026AvatarRenameInfo.proto\032\020AvatarTeam.p" +
-      "roto\"\275\003\n\020AvatarDataNotify\022\032\n\022owned_costu" +
-      "me_list\030\001 \003(\r\022 \n\013avatar_list\030\003 \003(\0132\013.Ava" +
-      "tarInfo\022=\n\017avatar_team_map\030\005 \003(\0132$.Avata" +
-      "rDataNotify.AvatarTeamMapEntry\022\035\n\025temp_a" +
-      "vatar_guid_list\030\006 \003(\004\022\037\n\027owned_trace_eff" +
-      "ect_list\030\t \003(\r\022\032\n\022choose_avatar_guid\030\n \001" +
+      "roto\"\275\003\n\020AvatarDataNotify\022\037\n\027owned_trace" +
+      "_effect_list\030\001 \003(\r\022 \n\013avatar_list\030\003 \003(\0132" +
+      "\013.AvatarInfo\022=\n\017avatar_team_map\030\005 \003(\0132$." +
+      "AvatarDataNotify.AvatarTeamMapEntry\022\035\n\025t" +
+      "emp_avatar_guid_list\030\006 \003(\004\022\032\n\022owned_cost" +
+      "ume_list\030\t \003(\r\022\032\n\022choose_avatar_guid\030\n \001" +
       "(\004\022-\n\022avatar_rename_list\030\014 \003(\0132\021.AvatarR" +
       "enameInfo\022\033\n\023owned_flycloak_list\030\r \003(\r\022%" +
       "\n\035backup_avatar_team_order_list\030\016 \003(\r\022\032\n" +
@@ -2640,7 +2640,7 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
     internal_static_AvatarDataNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AvatarDataNotify_descriptor,
-        new java.lang.String[] { "OwnedCostumeList", "AvatarList", "AvatarTeamMap", "TempAvatarGuidList", "OwnedTraceEffectList", "ChooseAvatarGuid", "AvatarRenameList", "OwnedFlycloakList", "BackupAvatarTeamOrderList", "CurAvatarTeamId", });
+        new java.lang.String[] { "OwnedTraceEffectList", "AvatarList", "AvatarTeamMap", "TempAvatarGuidList", "OwnedCostumeList", "ChooseAvatarGuid", "AvatarRenameList", "OwnedFlycloakList", "BackupAvatarTeamOrderList", "CurAvatarTeamId", });
     internal_static_AvatarDataNotify_AvatarTeamMapEntry_descriptor =
       internal_static_AvatarDataNotify_descriptor.getNestedType(0);
     internal_static_AvatarDataNotify_AvatarTeamMapEntry_fieldAccessorTable = new
