@@ -82,8 +82,7 @@ final class ProfileAppearanceTest {
 
     @Test
     void nativeSelectionRequestsSaveAndReturnTheFullAppearanceWithSequence() throws Exception {
-        assertEquals(
-                6541, HandlerSetPlayerHeadImageReq.class.getAnnotation(Opcodes.class).value());
+        assertEquals(6541, HandlerSetPlayerHeadImageReq.class.getAnnotation(Opcodes.class).value());
         assertEquals(
                 9867, HandlerSetPlayerProfileFrameReq.class.getAnnotation(Opcodes.class).value());
         // Picture 202 at field 9 and frame 100021 at field 7.
@@ -110,8 +109,8 @@ final class ProfileAppearanceTest {
         assertAppearance(session.packets.getLast(), 28568, 201, 100000, 1);
     }
 
-    private void assertAppearance(BasePacket packet, int opcode, int picture, int frame, int failure)
-            throws Exception {
+    private void assertAppearance(
+            BasePacket packet, int opcode, int picture, int frame, int failure) throws Exception {
         assertEquals(opcode, packet.getOpcode());
         assertEquals(1357, PacketHead.parseFrom(packet.getHeader()).getClientSequenceId());
         if (opcode == 26005) {

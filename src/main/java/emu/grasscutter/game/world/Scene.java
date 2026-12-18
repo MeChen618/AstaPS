@@ -1471,7 +1471,10 @@ public class Scene {
         }
         manager.registerTrigger(
                 group.triggers.values().stream()
-                        .filter(p -> p != null && p.getName() != null && p.getName().contains(triggerName))
+                        .filter(p ->
+                                p != null
+                                        && p.getName() != null
+                                        && p.getName().contains(triggerName))
                         .toList());
         if (group.regions == null) {
             return;

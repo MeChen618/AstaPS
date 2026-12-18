@@ -7,11 +7,12 @@ import emu.grasscutter.net.proto.GalleryStageTypeOuterClass.GalleryStageType;
 import emu.grasscutter.net.proto.GalleryStartNotifyOuterClass.GalleryStartNotify;
 import emu.grasscutter.net.proto.GalleryStopNotifyOuterClass.GalleryStopNotify;
 import emu.grasscutter.net.proto.GetAllSceneGalleryInfoRspOuterClass.GetAllSceneGalleryInfoRsp;
-import emu.grasscutter.net.proto.SceneGalleryInfoOuterClass.SceneGalleryInfo;
 import emu.grasscutter.net.proto.SceneGalleryInfoNotifyOuterClass.SceneGalleryInfoNotify;
+import emu.grasscutter.net.proto.SceneGalleryInfoOuterClass.SceneGalleryInfo;
 
 public final class StygianGalleryPackets {
-    public static final int STAGE_PRESTART = GalleryStageType.GalleryStageType_GALLERY_PRESTART_VALUE;
+    public static final int STAGE_PRESTART =
+            GalleryStageType.GalleryStageType_GALLERY_PRESTART_VALUE;
     public static final int STAGE_START = GalleryStageType.GalleryStageType_GALLERY_START_VALUE;
 
     private StygianGalleryPackets() {}
@@ -35,7 +36,8 @@ public final class StygianGalleryPackets {
 
     public static BasePacket init(int gallery) {
         return StygianProtocol.packet(
-                PacketOpcodes.GalleryInitNotify, GalleryInitNotify.newBuilder().setGalleryId(gallery));
+                PacketOpcodes.GalleryInitNotify,
+                GalleryInitNotify.newBuilder().setGalleryId(gallery));
     }
 
     public static BasePacket start(

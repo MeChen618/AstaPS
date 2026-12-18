@@ -25,18 +25,21 @@ public class PacketOpcodesUtils {
                     PacketOpcodes.PlayerSetPauseRsp,
                     PacketOpcodes.UnionCmdNotify);
     private static final Int2ObjectMap<String> opcodeMap = new Int2ObjectOpenHashMap<>();
-    private static final Map<String, Integer> nameMap = new TreeMap<>(String.CASE_INSENSITIVE_ORDER);
+    private static final Map<String, Integer> nameMap =
+            new TreeMap<>(String.CASE_INSENSITIVE_ORDER);
 
     static {
         try {
             for (var field : PacketOpcodes.class.getFields()) {
-                if (field.getType() != int.class || !Modifier.isStatic(field.getModifiers())) continue;
+                if (field.getType() != int.class || !Modifier.isStatic(field.getModifiers()))
+                    continue;
                 int opcode = field.getInt(null);
                 if (opcode <= 0) continue;
                 String name = field.getName();
                 String previous = opcodeMap.put(opcode, name);
                 if (previous != null) {
-                    throw new IllegalStateException("Duplicate CmdId " + opcode + " for " + previous + " and " + name);
+                    throw new IllegalStateException(
+                            "Duplicate CmdId " + opcode + " for " + previous + " and " + name);
                 }
                 nameMap.put(name, opcode);
             }

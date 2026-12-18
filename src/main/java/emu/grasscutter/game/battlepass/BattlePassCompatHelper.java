@@ -254,7 +254,12 @@ public final class BattlePassCompatHelper {
                 .info(
                         "BattlePassCompat {} uid={} uiDisabled={} displayTest={} r{} schedule={}",
                         new Object[] {
-                            string, player != null ? player.getUid() : 0, DISABLE_UI, DISPLAY_TEST, DISPLAY_TEST_ROUND, SCHEDULE_ID
+                            string,
+                            player != null ? player.getUid() : 0,
+                            DISABLE_UI,
+                            DISPLAY_TEST,
+                            DISPLAY_TEST_ROUND,
+                            SCHEDULE_ID
                         });
     }
 

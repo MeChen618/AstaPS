@@ -198,13 +198,14 @@ class EconomyRegressionTest {
         setServerSystem(server, "inventorySystem", new InventorySystem(server));
         var player = new RecordingPlayer();
         var session = player.session(server);
-        var chest = JsonUtils.decode(
-                """
-                {"id":115043,"itemType":"ITEM_MATERIAL","materialType":"MATERIAL_CHEST_BATCH_USE",
-                 "stackLimit":2000,"itemUse":[{"useOp":"ITEM_USE_CHEST_SELECT_ITEM",
-                 "useParam":["101116:1,101117:1,101118:1,101119:1,101120:1"]}]}
-                """,
-                ItemData.class);
+        var chest =
+                JsonUtils.decode(
+                        """
+                        {"id":115043,"itemType":"ITEM_MATERIAL","materialType":"MATERIAL_CHEST_BATCH_USE",
+                         "stackLimit":2000,"itemUse":[{"useOp":"ITEM_USE_CHEST_SELECT_ITEM",
+                         "useParam":["101116:1,101117:1,101118:1,101119:1,101120:1"]}]}
+                        """,
+                        ItemData.class);
         chest.onLoad();
         var held = new GameItem(chest, 3);
         player.inventory.heldItem = held;

@@ -17,7 +17,10 @@ import java.util.HexFormat;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Test;
 
-/** Verified 7.3 EnterTransPointRegionNotify layout and Natlan waypoint/statue phlogiston refill (#112). */
+/**
+ * Verified 7.3 EnterTransPointRegionNotify layout and Natlan waypoint/statue phlogiston refill
+ * (#112).
+ */
 final class PhlogistonTransPointReplenishTest {
     private static final int SCENE_TEYVAT = 3;
     private static final int NATLAN_WAYPOINT = 59121;
@@ -92,8 +95,7 @@ final class PhlogistonTransPointReplenishTest {
         player.setPhlogistonValue(10f);
         player.getUnlockedScenePoints(SCENE_TEYVAT).add(NATLAN_STATUE);
         assertTrue(
-                SotSManager.replenishNatlanPhlogistonAtPoint(
-                        player, SCENE_TEYVAT, NATLAN_STATUE));
+                SotSManager.replenishNatlanPhlogistonAtPoint(player, SCENE_TEYVAT, NATLAN_STATUE));
         assertEquals(100f, player.getPhlogistonValue());
 
         // Force-locked Natlan waypoint must not refill.

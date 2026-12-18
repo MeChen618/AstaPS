@@ -8,7 +8,8 @@ import emu.grasscutter.net.proto.GetBeyondPlayerInfoRsp._GetBeyondPlayerInfoRsp;
 import emu.grasscutter.server.game.GameSession;
 
 public final class PacketGetBeyondPlayerInfoRsp extends BasePacket {
-    public PacketGetBeyondPlayerInfoRsp(GameSession session, _GetBeyondPlayerInfoReq request, int sequence) {
+    public PacketGetBeyondPlayerInfoRsp(
+            GameSession session, _GetBeyondPlayerInfoReq request, int sequence) {
         super(PacketOpcodes._GetBeyondPlayerInfoRsp, sequence);
         var result = _GetBeyondPlayerInfoRsp.newBuilder().setReason(request.getReason());
         for (int uid : request.getPlayerUidListList().stream().distinct().toList()) {

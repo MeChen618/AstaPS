@@ -15,13 +15,12 @@ public class PacketMapAreaChangeNotify extends BasePacket {
         super(PacketOpcodes.MapAreaChangeNotify);
         var proto = MapAreaChangeNotify.newBuilder();
         if (states != null) {
-            states.forEach(
-                    (mapAreaId, open) ->
-                            proto.addMapAreaInfoList(
-                                    MapAreaInfo.newBuilder()
-                                            .setMapAreaId(mapAreaId)
-                                            .setIsOpen(Boolean.TRUE.equals(open))
-                                            .build()));
+            states.forEach((mapAreaId, open) ->
+                    proto.addMapAreaInfoList(
+                            MapAreaInfo.newBuilder()
+                                    .setMapAreaId(mapAreaId)
+                                    .setIsOpen(Boolean.TRUE.equals(open))
+                                    .build()));
         }
         this.setData(proto.build());
     }

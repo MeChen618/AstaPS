@@ -30,8 +30,7 @@ final class PacketAvatarDataNotifyTest {
         assertEquals(9, descriptor.findFieldByName("owned_costume_list").getNumber());
         assertEquals(1, descriptor.findFieldByName("owned_trace_effect_list").getNumber());
         assertEquals(13, descriptor.findFieldByName("owned_flycloak_list").getNumber());
-        assertEquals(
-                14, descriptor.findFieldByName("backup_avatar_team_order_list").getNumber());
+        assertEquals(14, descriptor.findFieldByName("backup_avatar_team_order_list").getNumber());
     }
 
     @Test
@@ -53,19 +52,16 @@ final class PacketAvatarDataNotifyTest {
         assertEquals(Set.of(215001, 215002), Set.copyOf(decoded.getOwnedTraceEffectListList()));
         assertEquals(List.of(140001), decoded.getOwnedFlycloakListList());
         assertEquals(List.of(5), decoded.getBackupAvatarTeamOrderListList());
-        assertEquals(
-                player.getTeamManager().getCurrentTeamId(), decoded.getCurAvatarTeamId());
+        assertEquals(player.getTeamManager().getCurrentTeamId(), decoded.getCurAvatarTeamId());
 
         var wireFields = readRepeatedUInt32Fields(data);
         assertEquals(
                 List.of(200901), wireFields.get(AvatarDataNotify.OWNED_COSTUME_LIST_FIELD_NUMBER));
         assertEquals(
                 Set.of(215001, 215002),
-                Set.copyOf(
-                        wireFields.get(AvatarDataNotify.OWNED_TRACE_EFFECT_LIST_FIELD_NUMBER)));
+                Set.copyOf(wireFields.get(AvatarDataNotify.OWNED_TRACE_EFFECT_LIST_FIELD_NUMBER)));
         assertEquals(
-                List.of(140001),
-                wireFields.get(AvatarDataNotify.OWNED_FLYCLOAK_LIST_FIELD_NUMBER));
+                List.of(140001), wireFields.get(AvatarDataNotify.OWNED_FLYCLOAK_LIST_FIELD_NUMBER));
         assertEquals(
                 List.of(5),
                 wireFields.get(AvatarDataNotify.BACKUP_AVATAR_TEAM_ORDER_LIST_FIELD_NUMBER));

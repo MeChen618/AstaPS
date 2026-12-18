@@ -206,11 +206,13 @@ public final class ReliquaryState {
         public List<FilterSlot> slots = new ArrayList<>();
 
         ReliquaryFilterSettings proto() {
-            var p = ReliquaryFilterSettings.newBuilder().setAvatarId(avatarId).addAllReliquarySetIdList(sets);
+            var p =
+                    ReliquaryFilterSettings.newBuilder()
+                            .setAvatarId(avatarId)
+                            .addAllReliquarySetIdList(sets);
             for (var slot : slots)
                 p.addEquipFilterList(
-                        ReliquaryEquipFilter
-                                .newBuilder()
+                        ReliquaryEquipFilter.newBuilder()
                                 .setEquipType(slot.equipType)
                                 .setMainAffixId(slot.INLHDNOJOMN)
                                 .addAllAffixList(slot.affixes));

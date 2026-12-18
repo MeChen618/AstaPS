@@ -112,7 +112,8 @@ class BattlePassGameplayTest {
         assertEquals(7300, beyond.getBattlePassId());
         assertEquals(7300, beyond.getCurSchedule().getBattlePassId());
         assertEquals(7300, beyond.getCurSchedule().getScheduleId());
-        assertEquals(42 * 24 * 3600,
+        assertEquals(
+                42 * 24 * 3600,
                 beyond.getCurSchedule().getEndTime() - beyond.getCurSchedule().getBeginTime() + 1);
     }
 

@@ -13,12 +13,12 @@ import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry;
 import emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString;
-import emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo;
 import emu.grasscutter.net.proto.SnezhnayaTrainCallNotifyOuterClass.SnezhnayaTrainCallNotify;
 import emu.grasscutter.net.proto.SnezhnayaTrainCallReqOuterClass.SnezhnayaTrainCallReq;
+import emu.grasscutter.net.proto.SnezhnayaTrainMapInfoNotifyOuterClass.SnezhnayaTrainMapInfoNotify;
 import emu.grasscutter.net.proto.SnezhnayaTrainSetDestReqOuterClass.SnezhnayaTrainSetDestReq;
 import emu.grasscutter.net.proto.SnezhnayaTrainStateOuterClass.SnezhnayaTrainState;
-import emu.grasscutter.net.proto.SnezhnayaTrainMapInfoNotifyOuterClass.SnezhnayaTrainMapInfoNotify;
+import emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo;
 import emu.grasscutter.server.packet.send.PacketIceCreature;
 import emu.grasscutter.utils.FileUtils;
 import emu.grasscutter.utils.Utils;
@@ -118,8 +118,7 @@ public final class SnezhnayaTrainSystem {
             // Parked: on the park curve but not started, so the client neither runs it along the
             // curve nor animates it as moving. A call (3893) hands it the client's curve state.
             gadget.setCurveMoveInfo(
-                    VineManRunPlatformInfo
-                            .newBuilder()
+                    VineManRunPlatformInfo.newBuilder()
                             .setStartTime(scene.getSceneTime())
                             .setCurveId(PARK_CURVE)
                             .setCurveGroupId(1)

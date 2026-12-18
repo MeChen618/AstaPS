@@ -17,8 +17,7 @@ public final class HandlerBeyondHallTemplateReq extends PacketHandler {
         session.send(new PacketBeyondHallTemplatesNotify());
         var packet = new BasePacket(PacketOpcodes.BeyondHallSwitchSceneTemplateRsp, sequence);
         packet.setData(
-                BeyondHallSwitchSceneTemplateRsp
-                        .newBuilder()
+                BeyondHallSwitchSceneTemplateRsp.newBuilder()
                         .setRetcode(Retcode.RET_HALL_SYSTEM_ARCHIVE_NOT_EXIST_VALUE));
         session.send(packet);
     }

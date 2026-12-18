@@ -4,16 +4,16 @@ import emu.grasscutter.game.beyond.BeyondAvatarSystem;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.packet.PacketOpcodes;
-import emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode;
-import emu.grasscutter.net.proto.BeyondHallAccessInfoOuterClass.BeyondHallAccessInfo;
-import emu.grasscutter.net.proto.CostumeInfo._CostumeInfo;
 import emu.grasscutter.net.proto.BeyondAvatarPlacementInfoOuterClass.BeyondAvatarPlacementInfo;
-import emu.grasscutter.net.proto.BeyondHallInfoOuterClass.BeyondHallInfo;
-import emu.grasscutter.net.proto.BeyondHallSceneLayoutOuterClass.BeyondHallSceneLayout;
+import emu.grasscutter.net.proto.BeyondHallAccessInfoOuterClass.BeyondHallAccessInfo;
+import emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode;
 import emu.grasscutter.net.proto.BeyondHallDataNotifyOuterClass.BeyondHallDataNotify;
-import emu.grasscutter.net.proto.BeyondHallSettingsOuterClass.BeyondHallSettings;
-import emu.grasscutter.net.proto.BeyondHallPlacementOuterClass.BeyondHallPlacement;
 import emu.grasscutter.net.proto.BeyondHallDescriptionOuterClass.BeyondHallDescription;
+import emu.grasscutter.net.proto.BeyondHallInfoOuterClass.BeyondHallInfo;
+import emu.grasscutter.net.proto.BeyondHallPlacementOuterClass.BeyondHallPlacement;
+import emu.grasscutter.net.proto.BeyondHallSceneLayoutOuterClass.BeyondHallSceneLayout;
+import emu.grasscutter.net.proto.BeyondHallSettingsOuterClass.BeyondHallSettings;
+import emu.grasscutter.net.proto.CostumeInfo._CostumeInfo;
 import emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo;
 
 /** The actual local public hall instance, independently of its furniture archive notification. */
@@ -29,12 +29,12 @@ public final class PacketBeyondHallDataNotify extends BasePacket {
         // archive.
         long guid = ((long) owner << 32) | Integer.toUnsignedLong(player.getSceneId());
         var state =
-                BeyondHallPlacement
-                        .newBuilder()
+                BeyondHallPlacement.newBuilder()
                         .setAccess(
-                                BeyondHallAccessInfo
-                                        .newBuilder()
-                                        .setAuthMode(_BeyondHallAuthMode._BeyondHallAuthMode_HALL_AUTH_MODE_FREEDOM))
+                                BeyondHallAccessInfo.newBuilder()
+                                        .setAuthMode(
+                                                _BeyondHallAuthMode
+                                                        ._BeyondHallAuthMode_HALL_AUTH_MODE_FREEDOM))
                         .setSettings(BeyondHallSettings.newBuilder().setName("千星奇域公共大厅"));
         var members =
                 player.getScene() == null
@@ -49,8 +49,7 @@ public final class PacketBeyondHallDataNotify extends BasePacket {
                             : member.getTeamManager().getCurrentAvatarEntity();
             if (avatar == null) continue;
             var data =
-                    BeyondAvatarPlacementInfo
-                            .newBuilder()
+                    BeyondAvatarPlacementInfo.newBuilder()
                             .setUid(member.getUid())
                             .setPos(member.getPosition().toProto())
                             .setRot(member.getRotation().toProto());
@@ -68,16 +67,16 @@ public final class PacketBeyondHallDataNotify extends BasePacket {
             state.addAvatarList(data);
         }
         setData(
-                BeyondHallDataNotify
-                        .newBuilder()
+                BeyondHallDataNotify.newBuilder()
                         .setHallData(
-                                BeyondHallInfo
-                                        .newBuilder()
+                                BeyondHallInfo.newBuilder()
                                         .setHallGuid(guid)
                                         .setOwnerUid(owner)
                                         .setDescription(
-                                                BeyondHallDescription.newBuilder().setName("千星奇域公共大厅"))
+                                                BeyondHallDescription.newBuilder()
+                                                        .setName("千星奇域公共大厅"))
                                         .setLayout(
-                                                BeyondHallSceneLayout.newBuilder().setPlacement(state))));
+                                                BeyondHallSceneLayout.newBuilder()
+                                                        .setPlacement(state))));
     }
 }

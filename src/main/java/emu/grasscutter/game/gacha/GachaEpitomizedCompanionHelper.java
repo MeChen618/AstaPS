@@ -48,9 +48,9 @@ public class GachaEpitomizedCompanionHelper {
      * Builds the item-derived 4-star pools.
      *
      * <p>The game server, and with it {@code GachaSystem}, is constructed before {@code
-     * ResourceLoader.loadAll()}, so the initial {@link #load()} cannot build these pools. Call
-     * this once the Excel item data is available; the getters below still build lazily for tools
-     * and tests that never run the full server startup.
+     * ResourceLoader.loadAll()}, so the initial {@link #load()} cannot build these pools. Call this
+     * once the Excel item data is available; the getters below still build lazily for tools and
+     * tests that never run the full server startup.
      */
     public static synchronized void loadGlobalPools() {
         GachaEpitomizedCompanionHelper.rebuildGlobalPools();

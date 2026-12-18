@@ -5,8 +5,8 @@ import emu.grasscutter.game.player.Player;
 /**
  * LeyLineChallenge entry flow.
  *
- * <p>Delegates to {@link StygianNativeEntry} so both the native activity-page {@code EnterReq}
- * and the worktop fallback use the same validation.
+ * <p>Delegates to {@link StygianNativeEntry} so both the native activity-page {@code EnterReq} and
+ * the worktop fallback use the same validation.
  */
 public final class LeyLineChallengeEnterFlow {
 

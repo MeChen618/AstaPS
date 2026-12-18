@@ -1,21 +1,17 @@
 package emu.grasscutter.game.inventory;
 
 import static emu.grasscutter.config.Configuration.INVENTORY_LIMITS;
-
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.gson.Gson;
-
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.config.ConfigContainer;
 import emu.grasscutter.data.excels.ItemData;
 import emu.grasscutter.net.proto.StoreWeightLimitNotifyOuterClass.StoreWeightLimitNotify;
 import emu.grasscutter.server.packet.send.PacketStoreWeightLimitNotify;
-
+import java.util.List;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
-
-import java.util.List;
 
 @ExtendWith(ServerResourceFixture.class)
 final class ExpandedInventoryLimitTest {
@@ -39,7 +35,8 @@ final class ExpandedInventoryLimitTest {
             assertFalse(
                     InventoryRewardAdmission.canAccept(
                             List.of(item(material, 1), item(material, 1)), type -> tab));
-            assertTrue(InventoryRewardAdmission.canAccept(List.of(item(unique, 9999)), type -> tab));
+            assertTrue(
+                    InventoryRewardAdmission.canAccept(List.of(item(unique, 9999)), type -> tab));
         } finally {
             INVENTORY_LIMITS.stackableItems = previous;
         }
@@ -71,8 +68,9 @@ final class ExpandedInventoryLimitTest {
             var definition = data(220093, 1);
             var tab = new MaterialInventoryTab(Integer.MAX_VALUE);
             tab.onAddItem(item(definition, 9999));
-            assertTrue(InventoryRewardAdmission.canAccept(
-                    List.of(item(definition, 9999), item(definition, 9999)), type -> tab));
+            assertTrue(
+                    InventoryRewardAdmission.canAccept(
+                            List.of(item(definition, 9999), item(definition, 9999)), type -> tab));
             assertEquals(1, definition.getStackLimit());
         } finally {
             INVENTORY_LIMITS.stackableItems = previous;
@@ -81,7 +79,8 @@ final class ExpandedInventoryLimitTest {
 
     @Test
     void clientReceivesTheConfiguredMaximumCapacity() throws Exception {
-        var response = StoreWeightLimitNotify.parseFrom(new PacketStoreWeightLimitNotify().getData());
+        var response =
+                StoreWeightLimitNotify.parseFrom(new PacketStoreWeightLimitNotify().getData());
         assertEquals(INVENTORY_LIMITS.all, response.getWeightLimit());
         assertEquals(INVENTORY_LIMITS.all, response.getWeaponCountLimit());
         assertEquals(INVENTORY_LIMITS.all, response.getMaterialCountLimit());

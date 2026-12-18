@@ -159,11 +159,16 @@ public final class AvatarExtraLevelHelper {
                     player,
                     (Object) "Not enough masterless stella (104300) for extra level breakthrough.");
             if (n == PacketOpcodes.AvatarPromoteReq) {
-                player.sendPacket(new PacketAvatarPromoteRsp(avatar.getGuid(), Retcode.RET_ITEM_COUNT_NOT_ENOUGH));
+                player.sendPacket(
+                        new PacketAvatarPromoteRsp(
+                                avatar.getGuid(), Retcode.RET_ITEM_COUNT_NOT_ENOUGH));
             } else if (n == PacketOpcodes.AvatarPromotionLevelReq) {
-                player.sendPacket(new PacketAvatarExtraLevelUpgradeRsp(
-                        avatar.getGuid(), avatar.getLevel(), avatar.getLevel(),
-                        Retcode.RET_ITEM_COUNT_NOT_ENOUGH.getNumber()));
+                player.sendPacket(
+                        new PacketAvatarExtraLevelUpgradeRsp(
+                                avatar.getGuid(),
+                                avatar.getLevel(),
+                                avatar.getLevel(),
+                                Retcode.RET_ITEM_COUNT_NOT_ENOUGH.getNumber()));
             }
             return true;
         }
@@ -181,7 +186,8 @@ public final class AvatarExtraLevelHelper {
         if (n == PacketOpcodes.AvatarPromoteReq) {
             player.sendPacket((BasePacket) new PacketAvatarPromoteRsp(avatar));
         } else if (n == PacketOpcodes.AvatarPromotionLevelReq) {
-            player.sendPacket(new PacketAvatarExtraLevelUpgradeRsp(avatar.getGuid(), n2, avatar.getLevel()));
+            player.sendPacket(
+                    new PacketAvatarExtraLevelUpgradeRsp(avatar.getGuid(), n2, avatar.getLevel()));
         }
         player.sendMessage(
                 player,
