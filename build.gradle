@@ -114,7 +114,7 @@ dependencies {
     implementation 'com.google.code.gson:gson:2.15.0'
     implementation 'org.tomlj:tomlj:2.2.0'
     implementation 'org.snakeyaml:snakeyaml-engine:3.2'
-    implementation 'com.google.protobuf:protobuf-java:4.37.0'
+    implementation 'com.google.protobuf:protobuf-java:4.37.1'
     implementation 'com.github.os72:protobuf-dynamic:1.0.1'
 
     implementation 'com.fasterxml.jackson.core:jackson-databind:2.23.1'
