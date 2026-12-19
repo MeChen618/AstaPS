@@ -19,6 +19,23 @@ import java.util.stream.Stream;
  */
 public final class ProtocolJavaGenerator {
     private static final int FILES_PER_PROTOC_INVOCATION = 256;
+    private static final String FALLTHROUGH_COMMENT =
+            "(?:[ \\t]*// fall ?through|\\R[ \\t]*// fall through)";
+    private static final Pattern ONEOF_FALLTHROUGH_SWITCH =
+            Pattern.compile(
+                    "(?m)^([ \\t]*)switch \\(([A-Za-z_$][A-Za-z0-9_$]*)\\) \\{\\R"
+                            + "[ \\t]*default:\\R"
+                            + "[ \\t]*([A-Za-z_$][A-Za-z0-9_$]*\\(\\);)"
+                            + FALLTHROUGH_COMMENT
+                            + "\\R"
+                            + "[ \\t]*case 0:\\R"
+                            + "[ \\t]*\\2 = (\\d+);\\R"
+                            + "[ \\t]*(bitField\\d+_ \\|= [^;]+;)"
+                            + FALLTHROUGH_COMMENT
+                            + "\\R"
+                            + "[ \\t]*case \\4:\\R"
+                            + "[ \\t]*break;\\R"
+                            + "[ \\t]*\\}");
 
     private ProtocolJavaGenerator() {}
 
@@ -99,7 +116,8 @@ public final class ProtocolJavaGenerator {
     private static void prepareSerializableGeneratedFields(Path javaOut) throws IOException {
         try (Stream<Path> files = Files.walk(javaOut)) {
             for (var javaFile : files.filter(path -> path.toString().endsWith(".java")).toList()) {
-                var source = Files.readString(javaFile, StandardCharsets.UTF_8);
+                var original = Files.readString(javaFile, StandardCharsets.UTF_8);
+                var source = rewriteOneofFallthroughSwitches(original);
                 var updated =
                         source.replaceAll(
                                         "(?m)^([ \\t]*)@SuppressWarnings\\(\"serial\"\\)\\R(?=[ \\t]*private com\\.google\\.protobuf\\.Internal\\.(?:ProtobufList|IntList|LongList|FloatList|DoubleList|BooleanList|StringList)\\b)",
@@ -153,9 +171,6 @@ public final class ProtocolJavaGenerator {
                                         "emptyStringList()",
                                         "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyStringList()")
                                 .replaceAll(
-                                        "(?m)^([ \\t]*)(.+;)[ \\t]*// fall ?through[ \\t]*\\R([ \\t]*)(case\\b)",
-                                        "$1$2\n$3// fall through\n$3$4")
-                                .replaceAll(
                                         "(?<![A-Za-z0-9_$.])emptyList\\(",
                                         "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(")
                                 .replaceAll(
@@ -164,10 +179,23 @@ public final class ProtocolJavaGenerator {
                                 .replaceAll(
                                         "(?<![A-Za-z0-9_$])([A-Za-z_$][A-Za-z0-9_$]*)\\.buildProtobufList\\(\\)",
                                         "emu.grasscutter.tools.protocol.SerializableProtobufList.from($1.buildProtobufList())");
-                if (!updated.equals(source)) {
+                if (!updated.equals(original)) {
                     Files.writeString(javaFile, updated, StandardCharsets.UTF_8);
                 }
             }
         }
+    }
+
+    private static String rewriteOneofFallthroughSwitches(String source) {
+        return ONEOF_FALLTHROUGH_SWITCH
+                .matcher(source)
+                .replaceAll(
+                        "$1if ($2 != $4) {\n"
+                                + "$1  if ($2 != 0) {\n"
+                                + "$1    $3\n"
+                                + "$1  }\n"
+                                + "$1  $2 = $4;\n"
+                                + "$1  $5\n"
+                                + "$1}");
     }
 }

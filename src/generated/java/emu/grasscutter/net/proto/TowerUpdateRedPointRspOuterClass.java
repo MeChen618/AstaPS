@@ -594,16 +594,12 @@ public final class TowerUpdateRedPointRspOuterClass extends com.google.protobuf.
        */
       public Builder setRedPoint(int value) {
 
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 375) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 375;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 375:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -626,16 +622,12 @@ public final class TowerUpdateRedPointRspOuterClass extends com.google.protobuf.
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         detail_ = input.readUInt32();
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 375) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 375;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 375:
-          break;
         }
       }
 

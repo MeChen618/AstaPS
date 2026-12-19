@@ -2223,16 +2223,12 @@ public final class InstructionNodeConfigFolderDataOuterClass extends com.google.
         } else {
           infoNodeConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -2264,16 +2260,12 @@ public final class InstructionNodeConfigFolderDataOuterClass extends com.google.
             infoNodeConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -2335,16 +2327,12 @@ public final class InstructionNodeConfigFolderDataOuterClass extends com.google.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 100:
-          break;
         }
         onChanged();
         return infoNodeConfigBuilder_;
@@ -2356,16 +2344,12 @@ public final class InstructionNodeConfigFolderDataOuterClass extends com.google.
         input.readMessage(
             internalGetInfoNodeConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 100:
-          break;
         }
       }
 

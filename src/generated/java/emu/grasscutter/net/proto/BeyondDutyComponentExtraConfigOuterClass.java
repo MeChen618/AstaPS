@@ -1014,16 +1014,12 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         } else {
           customValueDutyExtraBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1055,16 +1051,12 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
             customValueDutyExtraBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1126,16 +1118,12 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 101:
-          break;
         }
         onChanged();
         return customValueDutyExtraBuilder_;
@@ -1147,16 +1135,12 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         input.readMessage(
             internalGetCustomValueDutyExtraFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 101:
-          break;
         }
       }
 
@@ -1199,16 +1183,12 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         } else {
           roleStatusDutyExtraBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 114) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 114;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 114:
-          break;
         }
         return this;
       }
@@ -1240,16 +1220,12 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
             roleStatusDutyExtraBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 114) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 114;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 114:
-          break;
         }
         return this;
       }
@@ -1311,16 +1287,12 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 114) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 114;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 114:
-          break;
         }
         onChanged();
         return roleStatusDutyExtraBuilder_;
@@ -1332,16 +1304,12 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         input.readMessage(
             internalGetRoleStatusDutyExtraFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 114) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 114;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 114:
-          break;
         }
       }
 
@@ -1384,16 +1352,12 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         } else {
           attachPointDutyExtraBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 121) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 121;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 121:
-          break;
         }
         return this;
       }
@@ -1425,16 +1389,12 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
             attachPointDutyExtraBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 121) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 121;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 121:
-          break;
         }
         return this;
       }
@@ -1496,16 +1456,12 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 121) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 121;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 121:
-          break;
         }
         onChanged();
         return attachPointDutyExtraBuilder_;
@@ -1517,16 +1473,12 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         input.readMessage(
             internalGetAttachPointDutyExtraFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 121) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 121;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 121:
-          break;
         }
       }
 
@@ -1569,16 +1521,12 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         } else {
           nameplateDutyExtraBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 127) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 127;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 127:
-          break;
         }
         return this;
       }
@@ -1610,16 +1558,12 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
             nameplateDutyExtraBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 127) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 127;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 127:
-          break;
         }
         return this;
       }
@@ -1681,16 +1625,12 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 127) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 127;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 127:
-          break;
         }
         onChanged();
         return nameplateDutyExtraBuilder_;
@@ -1702,16 +1642,12 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         input.readMessage(
             internalGetNameplateDutyExtraFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 127) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 127;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 127:
-          break;
         }
       }
 
@@ -1754,16 +1690,12 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         } else {
           minimapMarkDutyExtraBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 132) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 132;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 132:
-          break;
         }
         return this;
       }
@@ -1795,16 +1727,12 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
             minimapMarkDutyExtraBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 132) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 132;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 132:
-          break;
         }
         return this;
       }
@@ -1866,16 +1794,12 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 132) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 132;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 132:
-          break;
         }
         onChanged();
         return minimapMarkDutyExtraBuilder_;
@@ -1887,16 +1811,12 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         input.readMessage(
             internalGetMinimapMarkDutyExtraFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 132) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 132;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 132:
-          break;
         }
       }
 

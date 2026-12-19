@@ -1628,16 +1628,12 @@ public final class BeyondLocalAttachArchetypeDataOuterClass extends com.google.p
         } else {
           prefabDataBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1669,16 +1665,12 @@ public final class BeyondLocalAttachArchetypeDataOuterClass extends com.google.p
             prefabDataBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1740,16 +1732,12 @@ public final class BeyondLocalAttachArchetypeDataOuterClass extends com.google.p
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return prefabDataBuilder_;
@@ -1761,16 +1749,12 @@ public final class BeyondLocalAttachArchetypeDataOuterClass extends com.google.p
         input.readMessage(
             internalGetPrefabDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -1813,16 +1797,12 @@ public final class BeyondLocalAttachArchetypeDataOuterClass extends com.google.p
         } else {
           instanceDataBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1854,16 +1834,12 @@ public final class BeyondLocalAttachArchetypeDataOuterClass extends com.google.p
             instanceDataBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1925,16 +1901,12 @@ public final class BeyondLocalAttachArchetypeDataOuterClass extends com.google.p
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return instanceDataBuilder_;
@@ -1946,16 +1918,12 @@ public final class BeyondLocalAttachArchetypeDataOuterClass extends com.google.p
         input.readMessage(
             internalGetInstanceDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 12:
-          break;
         }
       }
 

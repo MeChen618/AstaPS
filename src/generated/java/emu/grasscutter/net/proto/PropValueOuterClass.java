@@ -722,16 +722,12 @@ public final class PropValueOuterClass extends com.google.protobuf.GeneratedFile
        */
       public Builder setIval(long value) {
 
-        switch (valueCase_) {
-        default:
-          clearValueHasBits();
-        // fall through
-        case 0:
+        if (valueCase_ != 2) {
+          if (valueCase_ != 0) {
+            clearValueHasBits();
+          }
           valueCase_ = 2;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 2:
-          break;
         }
         value_ = value;
         onChanged();
@@ -754,16 +750,12 @@ public final class PropValueOuterClass extends com.google.protobuf.GeneratedFile
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         value_ = input.readInt64();
-        switch (valueCase_) {
-        default:
-          clearValueHasBits();
-        // fall through
-        case 0:
+        if (valueCase_ != 2) {
+          if (valueCase_ != 0) {
+            clearValueHasBits();
+          }
           valueCase_ = 2;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 2:
-          break;
         }
       }
 
@@ -791,16 +783,12 @@ public final class PropValueOuterClass extends com.google.protobuf.GeneratedFile
        */
       public Builder setFval(float value) {
 
-        switch (valueCase_) {
-        default:
-          clearValueHasBits();
-        // fall through
-        case 0:
+        if (valueCase_ != 3) {
+          if (valueCase_ != 0) {
+            clearValueHasBits();
+          }
           valueCase_ = 3;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 3:
-          break;
         }
         value_ = value;
         onChanged();
@@ -823,16 +811,12 @@ public final class PropValueOuterClass extends com.google.protobuf.GeneratedFile
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         value_ = input.readFloat();
-        switch (valueCase_) {
-        default:
-          clearValueHasBits();
-        // fall through
-        case 0:
+        if (valueCase_ != 3) {
+          if (valueCase_ != 0) {
+            clearValueHasBits();
+          }
           valueCase_ = 3;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 3:
-          break;
         }
       }
 

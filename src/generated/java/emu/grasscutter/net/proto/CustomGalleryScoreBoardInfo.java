@@ -1323,16 +1323,12 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
         } else {
           timerBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 40:
-          break;
         }
         return this;
       }
@@ -1364,16 +1360,12 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
             timerBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 40:
-          break;
         }
         return this;
       }
@@ -1435,16 +1427,12 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 40:
-          break;
         }
         onChanged();
         return timerBuilder_;
@@ -1456,16 +1444,12 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
         input.readMessage(
             internalGetTimerFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 40:
-          break;
         }
       }
 
@@ -1508,16 +1492,12 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
         } else {
           normalBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1296) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1296;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1296:
-          break;
         }
         return this;
       }
@@ -1549,16 +1529,12 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
             normalBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1296) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1296;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1296:
-          break;
         }
         return this;
       }
@@ -1620,16 +1596,12 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1296) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1296;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1296:
-          break;
         }
         onChanged();
         return normalBuilder_;
@@ -1641,16 +1613,12 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
         input.readMessage(
             internalGetNormalFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1296) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1296;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1296:
-          break;
         }
       }
 
@@ -1693,16 +1661,12 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
         } else {
           countdownBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1955) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1955;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 1955:
-          break;
         }
         return this;
       }
@@ -1734,16 +1698,12 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
             countdownBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1955) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1955;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 1955:
-          break;
         }
         return this;
       }
@@ -1805,16 +1765,12 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1955) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1955;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 1955:
-          break;
         }
         onChanged();
         return countdownBuilder_;
@@ -1826,16 +1782,12 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
         input.readMessage(
             internalGetCountdownFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1955) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1955;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 1955:
-          break;
         }
       }
 

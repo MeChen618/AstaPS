@@ -820,16 +820,12 @@ public final class FrogParamTypeInfo extends com.google.protobuf.GeneratedFile {
         } else {
           refStructIdBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -861,16 +857,12 @@ public final class FrogParamTypeInfo extends com.google.protobuf.GeneratedFile {
             refStructIdBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -932,16 +924,12 @@ public final class FrogParamTypeInfo extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 100:
-          break;
         }
         onChanged();
         return refStructIdBuilder_;
@@ -953,16 +941,12 @@ public final class FrogParamTypeInfo extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetRefStructIdFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 100:
-          break;
         }
       }
 
@@ -1005,16 +989,12 @@ public final class FrogParamTypeInfo extends com.google.protobuf.GeneratedFile {
         } else {
           refKvPairBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1046,16 +1026,12 @@ public final class FrogParamTypeInfo extends com.google.protobuf.GeneratedFile {
             refKvPairBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1117,16 +1093,12 @@ public final class FrogParamTypeInfo extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 101:
-          break;
         }
         onChanged();
         return refKvPairBuilder_;
@@ -1138,16 +1110,12 @@ public final class FrogParamTypeInfo extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetRefKvPairFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 101:
-          break;
         }
       }
 

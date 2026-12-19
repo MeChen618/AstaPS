@@ -730,16 +730,12 @@ public final class BeyondTimelineAssetConfigOuterClass extends com.google.protob
           } else {
             effectBuilder_.setMessage(value);
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 11) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 11;
             bitField0_ |= 0x00000002;
-          // fall through
-          case 11:
-            break;
           }
           return this;
         }
@@ -771,16 +767,12 @@ public final class BeyondTimelineAssetConfigOuterClass extends com.google.protob
               effectBuilder_.setMessage(value);
             }
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 11) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 11;
             bitField0_ |= 0x00000002;
-          // fall through
-          case 11:
-            break;
           }
           return this;
         }
@@ -842,16 +834,12 @@ public final class BeyondTimelineAssetConfigOuterClass extends com.google.protob
                     isClean());
             detail_ = null;
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 11) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 11;
             bitField0_ |= 0x00000002;
-          // fall through
-          case 11:
-            break;
           }
           onChanged();
           return effectBuilder_;
@@ -863,16 +851,12 @@ public final class BeyondTimelineAssetConfigOuterClass extends com.google.protob
           input.readMessage(
               internalGetEffectFieldBuilder().getBuilder(),
               extensionRegistry);
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 11) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 11;
             bitField0_ |= 0x00000002;
-          // fall through
-          case 11:
-            break;
           }
         }
 

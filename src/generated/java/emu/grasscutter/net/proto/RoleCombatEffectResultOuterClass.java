@@ -1129,16 +1129,12 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         } else {
           avatarResultBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 364) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 364;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 364:
-          break;
         }
         return this;
       }
@@ -1170,16 +1166,12 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
             avatarResultBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 364) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 364;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 364:
-          break;
         }
         return this;
       }
@@ -1241,16 +1233,12 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 364) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 364;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 364:
-          break;
         }
         onChanged();
         return avatarResultBuilder_;
@@ -1262,16 +1250,12 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         input.readMessage(
             internalGetAvatarResultFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 364) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 364;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 364:
-          break;
         }
       }
 
@@ -1314,16 +1298,12 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         } else {
           cardResultBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 483) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 483;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 483:
-          break;
         }
         return this;
       }
@@ -1355,16 +1335,12 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
             cardResultBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 483) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 483;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 483:
-          break;
         }
         return this;
       }
@@ -1426,16 +1402,12 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 483) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 483;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 483:
-          break;
         }
         onChanged();
         return cardResultBuilder_;
@@ -1447,16 +1419,12 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         input.readMessage(
             internalGetCardResultFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 483) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 483;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 483:
-          break;
         }
       }
 
@@ -1499,16 +1467,12 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         } else {
           coinResultBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 902) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 902;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 902:
-          break;
         }
         return this;
       }
@@ -1540,16 +1504,12 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
             coinResultBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 902) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 902;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 902:
-          break;
         }
         return this;
       }
@@ -1611,16 +1571,12 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 902) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 902;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 902:
-          break;
         }
         onChanged();
         return coinResultBuilder_;
@@ -1632,16 +1588,12 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         input.readMessage(
             internalGetCoinResultFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 902) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 902;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 902:
-          break;
         }
       }
 
@@ -1684,16 +1636,12 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         } else {
           markAvatarResultBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1842) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1842;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1842:
-          break;
         }
         return this;
       }
@@ -1725,16 +1673,12 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
             markAvatarResultBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1842) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1842;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1842:
-          break;
         }
         return this;
       }
@@ -1796,16 +1740,12 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1842) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1842;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1842:
-          break;
         }
         onChanged();
         return markAvatarResultBuilder_;
@@ -1817,16 +1757,12 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         input.readMessage(
             internalGetMarkAvatarResultFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1842) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1842;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1842:
-          break;
         }
       }
 
@@ -1869,16 +1805,12 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         } else {
           avatarAvailableCountResultBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1892) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1892;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 1892:
-          break;
         }
         return this;
       }
@@ -1910,16 +1842,12 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
             avatarAvailableCountResultBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1892) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1892;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 1892:
-          break;
         }
         return this;
       }
@@ -1981,16 +1909,12 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1892) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1892;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 1892:
-          break;
         }
         onChanged();
         return avatarAvailableCountResultBuilder_;
@@ -2002,16 +1926,12 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         input.readMessage(
             internalGetAvatarAvailableCountResultFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1892) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1892;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 1892:
-          break;
         }
       }
 

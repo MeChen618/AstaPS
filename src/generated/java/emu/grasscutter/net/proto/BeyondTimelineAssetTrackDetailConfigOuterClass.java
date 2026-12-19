@@ -715,16 +715,12 @@ public final class BeyondTimelineAssetTrackDetailConfigOuterClass extends com.go
         } else {
           normalTrackBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -756,16 +752,12 @@ public final class BeyondTimelineAssetTrackDetailConfigOuterClass extends com.go
             normalTrackBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -827,16 +819,12 @@ public final class BeyondTimelineAssetTrackDetailConfigOuterClass extends com.go
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return normalTrackBuilder_;
@@ -848,16 +836,12 @@ public final class BeyondTimelineAssetTrackDetailConfigOuterClass extends com.go
         input.readMessage(
             internalGetNormalTrackFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -900,16 +884,12 @@ public final class BeyondTimelineAssetTrackDetailConfigOuterClass extends com.go
         } else {
           effectTrackBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -941,16 +921,12 @@ public final class BeyondTimelineAssetTrackDetailConfigOuterClass extends com.go
             effectTrackBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1012,16 +988,12 @@ public final class BeyondTimelineAssetTrackDetailConfigOuterClass extends com.go
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return effectTrackBuilder_;
@@ -1033,16 +1005,12 @@ public final class BeyondTimelineAssetTrackDetailConfigOuterClass extends com.go
         input.readMessage(
             internalGetEffectTrackFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 12:
-          break;
         }
       }
 

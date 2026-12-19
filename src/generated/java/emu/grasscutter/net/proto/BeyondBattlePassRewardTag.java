@@ -642,16 +642,12 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
         } else {
           levelTagBuilder_.setMessage(value);
         }
-        switch (rewardTagCase_) {
-        default:
-          clearRewardTagHasBits();
-        // fall through
-        case 0:
+        if (rewardTagCase_ != 10) {
+          if (rewardTagCase_ != 0) {
+            clearRewardTagHasBits();
+          }
           rewardTagCase_ = 10;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -683,16 +679,12 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
             levelTagBuilder_.setMessage(value);
           }
         }
-        switch (rewardTagCase_) {
-        default:
-          clearRewardTagHasBits();
-        // fall through
-        case 0:
+        if (rewardTagCase_ != 10) {
+          if (rewardTagCase_ != 0) {
+            clearRewardTagHasBits();
+          }
           rewardTagCase_ = 10;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -754,16 +746,12 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
                   isClean());
           rewardTag_ = null;
         }
-        switch (rewardTagCase_) {
-        default:
-          clearRewardTagHasBits();
-        // fall through
-        case 0:
+        if (rewardTagCase_ != 10) {
+          if (rewardTagCase_ != 0) {
+            clearRewardTagHasBits();
+          }
           rewardTagCase_ = 10;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 10:
-          break;
         }
         onChanged();
         return levelTagBuilder_;
@@ -775,16 +763,12 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
         input.readMessage(
             internalGetLevelTagFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (rewardTagCase_) {
-        default:
-          clearRewardTagHasBits();
-        // fall through
-        case 0:
+        if (rewardTagCase_ != 10) {
+          if (rewardTagCase_ != 0) {
+            clearRewardTagHasBits();
+          }
           rewardTagCase_ = 10;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 10:
-          break;
         }
       }
 
@@ -827,16 +811,12 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
         } else {
           paidTagBuilder_.setMessage(value);
         }
-        switch (rewardTagCase_) {
-        default:
-          clearRewardTagHasBits();
-        // fall through
-        case 0:
+        if (rewardTagCase_ != 15) {
+          if (rewardTagCase_ != 0) {
+            clearRewardTagHasBits();
+          }
           rewardTagCase_ = 15;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -868,16 +848,12 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
             paidTagBuilder_.setMessage(value);
           }
         }
-        switch (rewardTagCase_) {
-        default:
-          clearRewardTagHasBits();
-        // fall through
-        case 0:
+        if (rewardTagCase_ != 15) {
+          if (rewardTagCase_ != 0) {
+            clearRewardTagHasBits();
+          }
           rewardTagCase_ = 15;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -939,16 +915,12 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
                   isClean());
           rewardTag_ = null;
         }
-        switch (rewardTagCase_) {
-        default:
-          clearRewardTagHasBits();
-        // fall through
-        case 0:
+        if (rewardTagCase_ != 15) {
+          if (rewardTagCase_ != 0) {
+            clearRewardTagHasBits();
+          }
           rewardTagCase_ = 15;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 15:
-          break;
         }
         onChanged();
         return paidTagBuilder_;
@@ -960,16 +932,12 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
         input.readMessage(
             internalGetPaidTagFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (rewardTagCase_) {
-        default:
-          clearRewardTagHasBits();
-        // fall through
-        case 0:
+        if (rewardTagCase_ != 15) {
+          if (rewardTagCase_ != 0) {
+            clearRewardTagHasBits();
+          }
           rewardTagCase_ = 15;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 15:
-          break;
         }
       }
 

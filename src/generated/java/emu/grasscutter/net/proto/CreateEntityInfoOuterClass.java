@@ -1578,16 +1578,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
        */
       public Builder setMonsterId(int value) {
 
-        switch (entityCase_) {
-        default:
-          clearEntityHasBits();
-        // fall through
-        case 0:
+        if (entityCase_ != 1) {
+          if (entityCase_ != 0) {
+            clearEntityHasBits();
+          }
           entityCase_ = 1;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1:
-          break;
         }
         entity_ = value;
         onChanged();
@@ -1610,16 +1606,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         entity_ = input.readUInt32();
-        switch (entityCase_) {
-        default:
-          clearEntityHasBits();
-        // fall through
-        case 0:
+        if (entityCase_ != 1) {
+          if (entityCase_ != 0) {
+            clearEntityHasBits();
+          }
           entityCase_ = 1;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1:
-          break;
         }
       }
 
@@ -1647,16 +1639,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
        */
       public Builder setNpcId(int value) {
 
-        switch (entityCase_) {
-        default:
-          clearEntityHasBits();
-        // fall through
-        case 0:
+        if (entityCase_ != 2) {
+          if (entityCase_ != 0) {
+            clearEntityHasBits();
+          }
           entityCase_ = 2;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 2:
-          break;
         }
         entity_ = value;
         onChanged();
@@ -1679,16 +1667,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         entity_ = input.readUInt32();
-        switch (entityCase_) {
-        default:
-          clearEntityHasBits();
-        // fall through
-        case 0:
+        if (entityCase_ != 2) {
+          if (entityCase_ != 0) {
+            clearEntityHasBits();
+          }
           entityCase_ = 2;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 2:
-          break;
         }
       }
 
@@ -1716,16 +1700,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
        */
       public Builder setGadgetId(int value) {
 
-        switch (entityCase_) {
-        default:
-          clearEntityHasBits();
-        // fall through
-        case 0:
+        if (entityCase_ != 3) {
+          if (entityCase_ != 0) {
+            clearEntityHasBits();
+          }
           entityCase_ = 3;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 3:
-          break;
         }
         entity_ = value;
         onChanged();
@@ -1748,16 +1728,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         entity_ = input.readUInt32();
-        switch (entityCase_) {
-        default:
-          clearEntityHasBits();
-        // fall through
-        case 0:
+        if (entityCase_ != 3) {
+          if (entityCase_ != 0) {
+            clearEntityHasBits();
+          }
           entityCase_ = 3;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 3:
-          break;
         }
       }
 
@@ -1785,16 +1761,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
        */
       public Builder setItemId(int value) {
 
-        switch (entityCase_) {
-        default:
-          clearEntityHasBits();
-        // fall through
-        case 0:
+        if (entityCase_ != 4) {
+          if (entityCase_ != 0) {
+            clearEntityHasBits();
+          }
           entityCase_ = 4;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 4:
-          break;
         }
         entity_ = value;
         onChanged();
@@ -1817,16 +1789,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         entity_ = input.readUInt32();
-        switch (entityCase_) {
-        default:
-          clearEntityHasBits();
-        // fall through
-        case 0:
+        if (entityCase_ != 4) {
+          if (entityCase_ != 0) {
+            clearEntityHasBits();
+          }
           entityCase_ = 4;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 4:
-          break;
         }
       }
 
@@ -1869,16 +1837,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
         } else {
           gadgetBuilder_.setMessage(value);
         }
-        switch (entityCreateInfoCase_) {
-        default:
-          clearEntityCreateInfoHasBits();
-        // fall through
-        case 0:
+        if (entityCreateInfoCase_ != 13) {
+          if (entityCreateInfoCase_ != 0) {
+            clearEntityCreateInfoHasBits();
+          }
           entityCreateInfoCase_ = 13;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -1910,16 +1874,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
             gadgetBuilder_.setMessage(value);
           }
         }
-        switch (entityCreateInfoCase_) {
-        default:
-          clearEntityCreateInfoHasBits();
-        // fall through
-        case 0:
+        if (entityCreateInfoCase_ != 13) {
+          if (entityCreateInfoCase_ != 0) {
+            clearEntityCreateInfoHasBits();
+          }
           entityCreateInfoCase_ = 13;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -1981,16 +1941,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           entityCreateInfo_ = null;
         }
-        switch (entityCreateInfoCase_) {
-        default:
-          clearEntityCreateInfoHasBits();
-        // fall through
-        case 0:
+        if (entityCreateInfoCase_ != 13) {
+          if (entityCreateInfoCase_ != 0) {
+            clearEntityCreateInfoHasBits();
+          }
           entityCreateInfoCase_ = 13;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return gadgetBuilder_;
@@ -2002,16 +1958,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetGadgetFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (entityCreateInfoCase_) {
-        default:
-          clearEntityCreateInfoHasBits();
-        // fall through
-        case 0:
+        if (entityCreateInfoCase_ != 13) {
+          if (entityCreateInfoCase_ != 0) {
+            clearEntityCreateInfoHasBits();
+          }
           entityCreateInfoCase_ = 13;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 13:
-          break;
         }
       }
 

@@ -990,16 +990,12 @@ public final class _LanV6CardCreateReqOuterClass extends com.google.protobuf.Gen
         } else {
           lanV6LanternBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18850) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18850;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 18850:
-          break;
         }
         return this;
       }
@@ -1031,16 +1027,12 @@ public final class _LanV6CardCreateReqOuterClass extends com.google.protobuf.Gen
             lanV6LanternBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18850) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18850;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 18850:
-          break;
         }
         return this;
       }
@@ -1102,16 +1094,12 @@ public final class _LanV6CardCreateReqOuterClass extends com.google.protobuf.Gen
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18850) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18850;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 18850:
-          break;
         }
         onChanged();
         return lanV6LanternBuilder_;
@@ -1123,16 +1111,12 @@ public final class _LanV6CardCreateReqOuterClass extends com.google.protobuf.Gen
         input.readMessage(
             internalGetLanV6LanternFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18850) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18850;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 18850:
-          break;
         }
       }
 

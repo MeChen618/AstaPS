@@ -527,16 +527,12 @@ public final class DLICPFOFLKNOuterClass extends com.google.protobuf.GeneratedFi
         if (other == emu.grasscutter.net.proto.DLICPFOFLKNOuterClass.DLICPFOFLKN.getDefaultInstance()) return this;
         switch (other.getDetailCase()) {
           case RAW_STR: {
-            switch (detailCase_) {
-            default:
-              clearDetailHasBits();
-            // fall through
-            case 0:
+            if (detailCase_ != 1) {
+              if (detailCase_ != 0) {
+                clearDetailHasBits();
+              }
               detailCase_ = 1;
               bitField0_ |= 0x00000001;
-            // fall through
-            case 1:
-              break;
             }
             detail_ = other.detail_;
             onChanged();
@@ -677,16 +673,12 @@ public final class DLICPFOFLKNOuterClass extends com.google.protobuf.GeneratedFi
       public Builder setRawStr(
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -714,16 +706,12 @@ public final class DLICPFOFLKNOuterClass extends com.google.protobuf.GeneratedFi
           com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -732,16 +720,12 @@ public final class DLICPFOFLKNOuterClass extends com.google.protobuf.GeneratedFi
       private void parseRawStr(
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         detail_ = input.readStringRequireUtf8();
       }
@@ -785,16 +769,12 @@ public final class DLICPFOFLKNOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           pinNameBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
         return this;
       }
@@ -826,16 +806,12 @@ public final class DLICPFOFLKNOuterClass extends com.google.protobuf.GeneratedFi
             pinNameBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
         return this;
       }
@@ -897,16 +873,12 @@ public final class DLICPFOFLKNOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
         onChanged();
         return pinNameBuilder_;
@@ -918,16 +890,12 @@ public final class DLICPFOFLKNOuterClass extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetPinNameFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
       }
 

@@ -1148,16 +1148,12 @@ public final class BeyondBaseMoverDefaultConfigOuterClass extends com.google.pro
         } else {
           vectorMoverDataBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1189,16 +1185,12 @@ public final class BeyondBaseMoverDefaultConfigOuterClass extends com.google.pro
             vectorMoverDataBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1260,16 +1252,12 @@ public final class BeyondBaseMoverDefaultConfigOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return vectorMoverDataBuilder_;
@@ -1281,16 +1269,12 @@ public final class BeyondBaseMoverDefaultConfigOuterClass extends com.google.pro
         input.readMessage(
             internalGetVectorMoverDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -1333,16 +1317,12 @@ public final class BeyondBaseMoverDefaultConfigOuterClass extends com.google.pro
         } else {
           rotateMoverDataBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1374,16 +1354,12 @@ public final class BeyondBaseMoverDefaultConfigOuterClass extends com.google.pro
             rotateMoverDataBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1445,16 +1421,12 @@ public final class BeyondBaseMoverDefaultConfigOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return rotateMoverDataBuilder_;
@@ -1466,16 +1438,12 @@ public final class BeyondBaseMoverDefaultConfigOuterClass extends com.google.pro
         input.readMessage(
             internalGetRotateMoverDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -1518,16 +1486,12 @@ public final class BeyondBaseMoverDefaultConfigOuterClass extends com.google.pro
         } else {
           routeMoverDataBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -1559,16 +1523,12 @@ public final class BeyondBaseMoverDefaultConfigOuterClass extends com.google.pro
             routeMoverDataBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -1630,16 +1590,12 @@ public final class BeyondBaseMoverDefaultConfigOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return routeMoverDataBuilder_;
@@ -1651,16 +1607,12 @@ public final class BeyondBaseMoverDefaultConfigOuterClass extends com.google.pro
         input.readMessage(
             internalGetRouteMoverDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -1703,16 +1655,12 @@ public final class BeyondBaseMoverDefaultConfigOuterClass extends com.google.pro
         } else {
           rotateToDirMoverDataBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -1744,16 +1692,12 @@ public final class BeyondBaseMoverDefaultConfigOuterClass extends com.google.pro
             rotateToDirMoverDataBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -1815,16 +1759,12 @@ public final class BeyondBaseMoverDefaultConfigOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return rotateToDirMoverDataBuilder_;
@@ -1836,16 +1776,12 @@ public final class BeyondBaseMoverDefaultConfigOuterClass extends com.google.pro
         input.readMessage(
             internalGetRotateToDirMoverDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
       }
 

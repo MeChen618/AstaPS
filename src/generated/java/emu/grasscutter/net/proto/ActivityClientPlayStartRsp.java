@@ -1034,16 +1034,12 @@ public final class ActivityClientPlayStartRsp extends com.google.protobuf.Genera
         } else {
           lanV5CardInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 185) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 185;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 185:
-          break;
         }
         return this;
       }
@@ -1075,16 +1071,12 @@ public final class ActivityClientPlayStartRsp extends com.google.protobuf.Genera
             lanV5CardInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 185) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 185;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 185:
-          break;
         }
         return this;
       }
@@ -1146,16 +1138,12 @@ public final class ActivityClientPlayStartRsp extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 185) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 185;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 185:
-          break;
         }
         onChanged();
         return lanV5CardInfoBuilder_;
@@ -1167,16 +1155,12 @@ public final class ActivityClientPlayStartRsp extends com.google.protobuf.Genera
         input.readMessage(
             internalGetLanV5CardInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 185) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 185;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 185:
-          break;
         }
       }
 

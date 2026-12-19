@@ -788,16 +788,12 @@ public final class BeyondLocalTimelineAssetElementDataOuterClass extends com.goo
         } else {
           trackBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -829,16 +825,12 @@ public final class BeyondLocalTimelineAssetElementDataOuterClass extends com.goo
             trackBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -900,16 +892,12 @@ public final class BeyondLocalTimelineAssetElementDataOuterClass extends com.goo
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return trackBuilder_;
@@ -921,16 +909,12 @@ public final class BeyondLocalTimelineAssetElementDataOuterClass extends com.goo
         input.readMessage(
             internalGetTrackFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -973,16 +957,12 @@ public final class BeyondLocalTimelineAssetElementDataOuterClass extends com.goo
         } else {
           clipBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1014,16 +994,12 @@ public final class BeyondLocalTimelineAssetElementDataOuterClass extends com.goo
             clipBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1085,16 +1061,12 @@ public final class BeyondLocalTimelineAssetElementDataOuterClass extends com.goo
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return clipBuilder_;
@@ -1106,16 +1078,12 @@ public final class BeyondLocalTimelineAssetElementDataOuterClass extends com.goo
         input.readMessage(
             internalGetClipFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
       }
 

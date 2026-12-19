@@ -998,16 +998,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
         } else {
           inviteOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         return this;
       }
@@ -1039,16 +1035,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
             inviteOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         return this;
       }
@@ -1110,16 +1102,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         onChanged();
         return inviteOpBuilder_;
@@ -1131,16 +1119,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
         input.readMessage(
             internalGetInviteOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
       }
 
@@ -1183,16 +1167,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
         } else {
           leaveOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
         return this;
       }
@@ -1224,16 +1204,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
             leaveOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
         return this;
       }
@@ -1295,16 +1271,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
         onChanged();
         return leaveOpBuilder_;
@@ -1316,16 +1288,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
         input.readMessage(
             internalGetLeaveOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
       }
 
@@ -1368,16 +1336,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
         } else {
           kickOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -1409,16 +1373,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
             kickOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -1480,16 +1440,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 3:
-          break;
         }
         onChanged();
         return kickOpBuilder_;
@@ -1501,16 +1457,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
         input.readMessage(
             internalGetKickOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 3:
-          break;
         }
       }
 
@@ -1553,16 +1505,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
         } else {
           replyOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 4:
-          break;
         }
         return this;
       }
@@ -1594,16 +1542,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
             replyOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 4:
-          break;
         }
         return this;
       }
@@ -1665,16 +1609,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 4:
-          break;
         }
         onChanged();
         return replyOpBuilder_;
@@ -1686,16 +1626,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
         input.readMessage(
             internalGetReplyOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 4:
-          break;
         }
       }
 
@@ -1738,16 +1674,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
         } else {
           setTeamOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -1779,16 +1711,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
             setTeamOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -1850,16 +1778,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 5:
-          break;
         }
         onChanged();
         return setTeamOpBuilder_;
@@ -1871,16 +1795,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
         input.readMessage(
             internalGetSetTeamOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 5:
-          break;
         }
       }
 
@@ -1923,16 +1843,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
         } else {
           setPlayerStateOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 6:
-          break;
         }
         return this;
       }
@@ -1964,16 +1880,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
             setPlayerStateOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 6:
-          break;
         }
         return this;
       }
@@ -2035,16 +1947,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 6:
-          break;
         }
         onChanged();
         return setPlayerStateOpBuilder_;
@@ -2056,16 +1964,12 @@ public final class DungeonTeamBuilderOperation extends com.google.protobuf.Gener
         input.readMessage(
             internalGetSetPlayerStateOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 6:
-          break;
         }
       }
 

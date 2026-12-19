@@ -642,16 +642,12 @@ public final class IceCreaturePlacementPayloadOuterClass extends com.google.prot
         } else {
           beaconBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         return this;
       }
@@ -683,16 +679,12 @@ public final class IceCreaturePlacementPayloadOuterClass extends com.google.prot
             beaconBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         return this;
       }
@@ -754,16 +746,12 @@ public final class IceCreaturePlacementPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         onChanged();
         return beaconBuilder_;
@@ -775,16 +763,12 @@ public final class IceCreaturePlacementPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeaconFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
       }
 
@@ -827,16 +811,12 @@ public final class IceCreaturePlacementPayloadOuterClass extends com.google.prot
         } else {
           decorateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
         return this;
       }
@@ -868,16 +848,12 @@ public final class IceCreaturePlacementPayloadOuterClass extends com.google.prot
             decorateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
         return this;
       }
@@ -939,16 +915,12 @@ public final class IceCreaturePlacementPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
         onChanged();
         return decorateBuilder_;
@@ -960,16 +932,12 @@ public final class IceCreaturePlacementPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetDecorateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
       }
 

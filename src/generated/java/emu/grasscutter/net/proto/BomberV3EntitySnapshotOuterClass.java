@@ -1680,16 +1680,12 @@ public final class BomberV3EntitySnapshotOuterClass extends com.google.protobuf.
         } else {
           twoDimensionSnapshotBuilder_.setMessage(value);
         }
-        switch (detail1Case_) {
-        default:
-          clearDetail1HasBits();
-        // fall through
-        case 0:
+        if (detail1Case_ != 108) {
+          if (detail1Case_ != 0) {
+            clearDetail1HasBits();
+          }
           detail1Case_ = 108;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 108:
-          break;
         }
         return this;
       }
@@ -1721,16 +1717,12 @@ public final class BomberV3EntitySnapshotOuterClass extends com.google.protobuf.
             twoDimensionSnapshotBuilder_.setMessage(value);
           }
         }
-        switch (detail1Case_) {
-        default:
-          clearDetail1HasBits();
-        // fall through
-        case 0:
+        if (detail1Case_ != 108) {
+          if (detail1Case_ != 0) {
+            clearDetail1HasBits();
+          }
           detail1Case_ = 108;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 108:
-          break;
         }
         return this;
       }
@@ -1792,16 +1784,12 @@ public final class BomberV3EntitySnapshotOuterClass extends com.google.protobuf.
                   isClean());
           detail1_ = null;
         }
-        switch (detail1Case_) {
-        default:
-          clearDetail1HasBits();
-        // fall through
-        case 0:
+        if (detail1Case_ != 108) {
+          if (detail1Case_ != 0) {
+            clearDetail1HasBits();
+          }
           detail1Case_ = 108;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 108:
-          break;
         }
         onChanged();
         return twoDimensionSnapshotBuilder_;
@@ -1813,16 +1801,12 @@ public final class BomberV3EntitySnapshotOuterClass extends com.google.protobuf.
         input.readMessage(
             internalGetTwoDimensionSnapshotFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detail1Case_) {
-        default:
-          clearDetail1HasBits();
-        // fall through
-        case 0:
+        if (detail1Case_ != 108) {
+          if (detail1Case_ != 0) {
+            clearDetail1HasBits();
+          }
           detail1Case_ = 108;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 108:
-          break;
         }
       }
 
@@ -1865,16 +1849,12 @@ public final class BomberV3EntitySnapshotOuterClass extends com.google.protobuf.
         } else {
           bomberV3SnapshotBuilder_.setMessage(value);
         }
-        switch (detail2Case_) {
-        default:
-          clearDetail2HasBits();
-        // fall through
-        case 0:
+        if (detail2Case_ != 239) {
+          if (detail2Case_ != 0) {
+            clearDetail2HasBits();
+          }
           detail2Case_ = 239;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 239:
-          break;
         }
         return this;
       }
@@ -1906,16 +1886,12 @@ public final class BomberV3EntitySnapshotOuterClass extends com.google.protobuf.
             bomberV3SnapshotBuilder_.setMessage(value);
           }
         }
-        switch (detail2Case_) {
-        default:
-          clearDetail2HasBits();
-        // fall through
-        case 0:
+        if (detail2Case_ != 239) {
+          if (detail2Case_ != 0) {
+            clearDetail2HasBits();
+          }
           detail2Case_ = 239;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 239:
-          break;
         }
         return this;
       }
@@ -1977,16 +1953,12 @@ public final class BomberV3EntitySnapshotOuterClass extends com.google.protobuf.
                   isClean());
           detail2_ = null;
         }
-        switch (detail2Case_) {
-        default:
-          clearDetail2HasBits();
-        // fall through
-        case 0:
+        if (detail2Case_ != 239) {
+          if (detail2Case_ != 0) {
+            clearDetail2HasBits();
+          }
           detail2Case_ = 239;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 239:
-          break;
         }
         onChanged();
         return bomberV3SnapshotBuilder_;
@@ -1998,16 +1970,12 @@ public final class BomberV3EntitySnapshotOuterClass extends com.google.protobuf.
         input.readMessage(
             internalGetBomberV3SnapshotFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detail2Case_) {
-        default:
-          clearDetail2HasBits();
-        // fall through
-        case 0:
+        if (detail2Case_ != 239) {
+          if (detail2Case_ != 0) {
+            clearDetail2HasBits();
+          }
           detail2Case_ = 239;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 239:
-          break;
         }
       }
 

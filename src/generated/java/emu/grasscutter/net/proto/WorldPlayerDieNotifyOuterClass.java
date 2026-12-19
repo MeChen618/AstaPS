@@ -1121,16 +1121,12 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
        */
       public Builder setGadgetId(int value) {
 
-        switch (entityCase_) {
-        default:
-          clearEntityHasBits();
-        // fall through
-        case 0:
+        if (entityCase_ != 10) {
+          if (entityCase_ != 0) {
+            clearEntityHasBits();
+          }
           entityCase_ = 10;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 10:
-          break;
         }
         entity_ = value;
         onChanged();
@@ -1153,16 +1149,12 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         entity_ = input.readUInt32();
-        switch (entityCase_) {
-        default:
-          clearEntityHasBits();
-        // fall through
-        case 0:
+        if (entityCase_ != 10) {
+          if (entityCase_ != 0) {
+            clearEntityHasBits();
+          }
           entityCase_ = 10;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 10:
-          break;
         }
       }
 
@@ -1190,16 +1182,12 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
        */
       public Builder setMonsterId(int value) {
 
-        switch (entityCase_) {
-        default:
-          clearEntityHasBits();
-        // fall through
-        case 0:
+        if (entityCase_ != 12) {
+          if (entityCase_ != 0) {
+            clearEntityHasBits();
+          }
           entityCase_ = 12;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 12:
-          break;
         }
         entity_ = value;
         onChanged();
@@ -1222,16 +1210,12 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         entity_ = input.readUInt32();
-        switch (entityCase_) {
-        default:
-          clearEntityHasBits();
-        // fall through
-        case 0:
+        if (entityCase_ != 12) {
+          if (entityCase_ != 0) {
+            clearEntityHasBits();
+          }
           entityCase_ = 12;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 12:
-          break;
         }
       }
 

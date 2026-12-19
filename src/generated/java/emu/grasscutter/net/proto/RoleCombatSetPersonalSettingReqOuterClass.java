@@ -760,16 +760,12 @@ public final class RoleCombatSetPersonalSettingReqOuterClass extends com.google.
        */
       public Builder setBgmId(int value) {
 
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 81) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 81;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 81:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -792,16 +788,12 @@ public final class RoleCombatSetPersonalSettingReqOuterClass extends com.google.
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         detail_ = input.readUInt32();
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 81) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 81;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 81:
-          break;
         }
       }
 
@@ -829,16 +821,12 @@ public final class RoleCombatSetPersonalSettingReqOuterClass extends com.google.
        */
       public Builder setIsShowBriefCardEventCase(boolean value) {
 
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 170) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 170;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 170:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -861,16 +849,12 @@ public final class RoleCombatSetPersonalSettingReqOuterClass extends com.google.
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         detail_ = input.readBool();
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 170) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 170;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 170:
-          break;
         }
       }
 
@@ -898,16 +882,12 @@ public final class RoleCombatSetPersonalSettingReqOuterClass extends com.google.
        */
       public Builder setIsShowAnimation(boolean value) {
 
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 911) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 911;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 911:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -930,16 +910,12 @@ public final class RoleCombatSetPersonalSettingReqOuterClass extends com.google.
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         detail_ = input.readBool();
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 911) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 911;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 911:
-          break;
         }
       }
 
@@ -967,16 +943,12 @@ public final class RoleCombatSetPersonalSettingReqOuterClass extends com.google.
        */
       public Builder setIsShowDetailBuild(boolean value) {
 
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 958) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 958;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 958:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -999,16 +971,12 @@ public final class RoleCombatSetPersonalSettingReqOuterClass extends com.google.
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         detail_ = input.readBool();
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 958) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 958;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 958:
-          break;
         }
       }
 
@@ -1036,16 +1004,12 @@ public final class RoleCombatSetPersonalSettingReqOuterClass extends com.google.
        */
       public Builder setRedPoint(int value) {
 
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1896) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1896;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 1896:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -1068,16 +1032,12 @@ public final class RoleCombatSetPersonalSettingReqOuterClass extends com.google.
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         detail_ = input.readUInt32();
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1896) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1896;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 1896:
-          break;
         }
       }
 

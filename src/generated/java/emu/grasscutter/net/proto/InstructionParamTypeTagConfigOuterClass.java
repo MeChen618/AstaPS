@@ -1355,16 +1355,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
         } else {
           configTagSearchBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1396,16 +1392,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
             configTagSearchBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1467,16 +1459,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 101:
-          break;
         }
         onChanged();
         return configTagSearchBuilder_;
@@ -1488,16 +1476,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
         input.readMessage(
             internalGetConfigTagSearchFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 101:
-          break;
         }
       }
 
@@ -1540,16 +1524,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
         } else {
           configRefBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 102:
-          break;
         }
         return this;
       }
@@ -1581,16 +1561,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
             configRefBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 102:
-          break;
         }
         return this;
       }
@@ -1652,16 +1628,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 102:
-          break;
         }
         onChanged();
         return configRefBuilder_;
@@ -1673,16 +1645,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
         input.readMessage(
             internalGetConfigRefFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 102:
-          break;
         }
       }
 
@@ -1725,16 +1693,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
         } else {
           configRepairOnImportBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 103:
-          break;
         }
         return this;
       }
@@ -1766,16 +1730,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
             configRepairOnImportBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 103:
-          break;
         }
         return this;
       }
@@ -1837,16 +1797,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 103:
-          break;
         }
         onChanged();
         return configRepairOnImportBuilder_;
@@ -1858,16 +1814,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
         input.readMessage(
             internalGetConfigRepairOnImportFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 103:
-          break;
         }
       }
 
@@ -1910,16 +1862,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
         } else {
           configFunctionBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 104;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 104:
-          break;
         }
         return this;
       }
@@ -1951,16 +1899,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
             configFunctionBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 104;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 104:
-          break;
         }
         return this;
       }
@@ -2022,16 +1966,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 104;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 104:
-          break;
         }
         onChanged();
         return configFunctionBuilder_;
@@ -2043,16 +1983,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
         input.readMessage(
             internalGetConfigFunctionFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 104;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 104:
-          break;
         }
       }
 
@@ -2095,16 +2031,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
         } else {
           configEnableEditListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 105) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 105;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 105:
-          break;
         }
         return this;
       }
@@ -2136,16 +2068,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
             configEnableEditListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 105) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 105;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 105:
-          break;
         }
         return this;
       }
@@ -2207,16 +2135,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 105) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 105;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 105:
-          break;
         }
         onChanged();
         return configEnableEditListBuilder_;
@@ -2228,16 +2152,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
         input.readMessage(
             internalGetConfigEnableEditListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 105) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 105;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 105:
-          break;
         }
       }
 
@@ -2280,16 +2200,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
         } else {
           configBeyondGuidReferenceOnExportBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 106) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 106;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 106:
-          break;
         }
         return this;
       }
@@ -2321,16 +2237,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
             configBeyondGuidReferenceOnExportBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 106) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 106;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 106:
-          break;
         }
         return this;
       }
@@ -2392,16 +2304,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 106) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 106;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 106:
-          break;
         }
         onChanged();
         return configBeyondGuidReferenceOnExportBuilder_;
@@ -2413,16 +2321,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
         input.readMessage(
             internalGetConfigBeyondGuidReferenceOnExportFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 106) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 106;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 106:
-          break;
         }
       }
 
@@ -2465,16 +2369,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
         } else {
           configGeneralSearchBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 107) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 107;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 107:
-          break;
         }
         return this;
       }
@@ -2506,16 +2406,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
             configGeneralSearchBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 107) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 107;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 107:
-          break;
         }
         return this;
       }
@@ -2577,16 +2473,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 107) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 107;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 107:
-          break;
         }
         onChanged();
         return configGeneralSearchBuilder_;
@@ -2598,16 +2490,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
         input.readMessage(
             internalGetConfigGeneralSearchFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 107) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 107;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 107:
-          break;
         }
       }
 
@@ -2650,16 +2538,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
         } else {
           configCustomizedControlTypeBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 108) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 108;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 108:
-          break;
         }
         return this;
       }
@@ -2691,16 +2575,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
             configCustomizedControlTypeBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 108) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 108;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 108:
-          break;
         }
         return this;
       }
@@ -2762,16 +2642,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 108) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 108;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 108:
-          break;
         }
         onChanged();
         return configCustomizedControlTypeBuilder_;
@@ -2783,16 +2659,12 @@ public final class InstructionParamTypeTagConfigOuterClass extends com.google.pr
         input.readMessage(
             internalGetConfigCustomizedControlTypeFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 108) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 108;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 108:
-          break;
         }
       }
 

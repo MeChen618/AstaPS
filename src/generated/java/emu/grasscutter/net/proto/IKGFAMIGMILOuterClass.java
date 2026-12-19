@@ -1452,16 +1452,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           upgradeToBonusFacilityRevenueBuffInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 241) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 241;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 241:
-          break;
         }
         return this;
       }
@@ -1493,16 +1489,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
             upgradeToBonusFacilityRevenueBuffInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 241) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 241;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 241:
-          break;
         }
         return this;
       }
@@ -1564,16 +1556,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 241) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 241;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 241:
-          break;
         }
         onChanged();
         return upgradeToBonusFacilityRevenueBuffInfoBuilder_;
@@ -1585,16 +1573,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetUpgradeToBonusFacilityRevenueBuffInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 241) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 241;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 241:
-          break;
         }
       }
 
@@ -1637,16 +1621,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           noQuestApCostAfterQuestFinishBuffInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 310) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 310;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 310:
-          break;
         }
         return this;
       }
@@ -1678,16 +1658,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
             noQuestApCostAfterQuestFinishBuffInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 310) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 310;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 310:
-          break;
         }
         return this;
       }
@@ -1749,16 +1725,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 310) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 310;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 310:
-          break;
         }
         onChanged();
         return noQuestApCostAfterQuestFinishBuffInfoBuilder_;
@@ -1770,16 +1742,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetNoQuestApCostAfterQuestFinishBuffInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 310) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 310;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 310:
-          break;
         }
       }
 
@@ -1822,16 +1790,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           hireLevelUpgradeBuffInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 723) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 723;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 723:
-          break;
         }
         return this;
       }
@@ -1863,16 +1827,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
             hireLevelUpgradeBuffInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 723) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 723;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 723:
-          break;
         }
         return this;
       }
@@ -1934,16 +1894,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 723) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 723;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 723:
-          break;
         }
         onChanged();
         return hireLevelUpgradeBuffInfoBuilder_;
@@ -1955,16 +1911,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetHireLevelUpgradeBuffInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 723) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 723;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 723:
-          break;
         }
       }
 
@@ -2007,16 +1959,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           actionPointsNoCostBuffInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 927) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 927;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 927:
-          break;
         }
         return this;
       }
@@ -2048,16 +1996,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
             actionPointsNoCostBuffInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 927) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 927;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 927:
-          break;
         }
         return this;
       }
@@ -2119,16 +2063,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 927) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 927;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 927:
-          break;
         }
         onChanged();
         return actionPointsNoCostBuffInfoBuilder_;
@@ -2140,16 +2080,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetActionPointsNoCostBuffInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 927) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 927;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 927:
-          break;
         }
       }
 
@@ -2192,16 +2128,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           addTotalRevenueAfterActionsExecBuffInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 952) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 952;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 952:
-          break;
         }
         return this;
       }
@@ -2233,16 +2165,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
             addTotalRevenueAfterActionsExecBuffInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 952) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 952;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 952:
-          break;
         }
         return this;
       }
@@ -2304,16 +2232,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 952) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 952;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 952:
-          break;
         }
         onChanged();
         return addTotalRevenueAfterActionsExecBuffInfoBuilder_;
@@ -2325,16 +2249,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetAddTotalRevenueAfterActionsExecBuffInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 952) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 952;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 952:
-          break;
         }
       }
 
@@ -2377,16 +2297,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           revenueBonusBuffInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1344) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1344;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 1344:
-          break;
         }
         return this;
       }
@@ -2418,16 +2334,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
             revenueBonusBuffInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1344) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1344;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 1344:
-          break;
         }
         return this;
       }
@@ -2489,16 +2401,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1344) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1344;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 1344:
-          break;
         }
         onChanged();
         return revenueBonusBuffInfoBuilder_;
@@ -2510,16 +2418,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetRevenueBonusBuffInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1344) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1344;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 1344:
-          break;
         }
       }
 
@@ -2562,16 +2466,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           expandToReduceUpgradeCostBuffInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1740) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1740;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1740:
-          break;
         }
         return this;
       }
@@ -2603,16 +2503,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
             expandToReduceUpgradeCostBuffInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1740) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1740;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1740:
-          break;
         }
         return this;
       }
@@ -2674,16 +2570,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1740) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1740;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1740:
-          break;
         }
         onChanged();
         return expandToReduceUpgradeCostBuffInfoBuilder_;
@@ -2695,16 +2587,12 @@ public final class IKGFAMIGMILOuterClass extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetExpandToReduceUpgradeCostBuffInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1740) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1740;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1740:
-          break;
         }
       }
 

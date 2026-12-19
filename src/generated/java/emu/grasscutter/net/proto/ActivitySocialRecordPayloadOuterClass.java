@@ -1099,16 +1099,12 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
         } else {
           effigyChallengeV5SocialInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1379) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1379;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1379:
-          break;
         }
         return this;
       }
@@ -1140,16 +1136,12 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
             effigyChallengeV5SocialInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1379) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1379;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1379:
-          break;
         }
         return this;
       }
@@ -1211,16 +1203,12 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1379) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1379;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1379:
-          break;
         }
         onChanged();
         return effigyChallengeV5SocialInfoBuilder_;
@@ -1232,16 +1220,12 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetEffigyChallengeV5SocialInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1379) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1379;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1379:
-          break;
         }
       }
 
@@ -1284,16 +1268,12 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
         } else {
           vennessaEventSocialInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1794) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1794;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1794:
-          break;
         }
         return this;
       }
@@ -1325,16 +1305,12 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
             vennessaEventSocialInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1794) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1794;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1794:
-          break;
         }
         return this;
       }
@@ -1396,16 +1372,12 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1794) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1794;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1794:
-          break;
         }
         onChanged();
         return vennessaEventSocialInfoBuilder_;
@@ -1417,16 +1389,12 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetVennessaEventSocialInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1794) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1794;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1794:
-          break;
         }
       }
 

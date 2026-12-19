@@ -951,16 +951,12 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
         } else {
           ejectStateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -992,16 +988,12 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
             ejectStateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -1063,16 +1055,12 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 3:
-          break;
         }
         onChanged();
         return ejectStateBuilder_;
@@ -1084,16 +1072,12 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
         input.readMessage(
             internalGetEjectStateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 3:
-          break;
         }
       }
 
@@ -1136,16 +1120,12 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
         } else {
           dragStateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 4:
-          break;
         }
         return this;
       }
@@ -1177,16 +1157,12 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
             dragStateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 4:
-          break;
         }
         return this;
       }
@@ -1248,16 +1224,12 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 4:
-          break;
         }
         onChanged();
         return dragStateBuilder_;
@@ -1269,16 +1241,12 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
         input.readMessage(
             internalGetDragStateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 4:
-          break;
         }
       }
 
@@ -1321,16 +1289,12 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
         } else {
           windZoneStateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -1362,16 +1326,12 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
             windZoneStateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -1433,16 +1393,12 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return windZoneStateBuilder_;
@@ -1454,16 +1410,12 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
         input.readMessage(
             internalGetWindZoneStateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 14:
-          break;
         }
       }
 

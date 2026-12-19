@@ -553,16 +553,12 @@ public final class DungeonTeamBuilderDetailInfoOuterClass extends com.google.pro
         } else {
           leyLineChallengeDetailBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3398) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3398;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 3398:
-          break;
         }
         return this;
       }
@@ -594,16 +590,12 @@ public final class DungeonTeamBuilderDetailInfoOuterClass extends com.google.pro
             leyLineChallengeDetailBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3398) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3398;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 3398:
-          break;
         }
         return this;
       }
@@ -665,16 +657,12 @@ public final class DungeonTeamBuilderDetailInfoOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3398) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3398;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 3398:
-          break;
         }
         onChanged();
         return leyLineChallengeDetailBuilder_;
@@ -686,16 +674,12 @@ public final class DungeonTeamBuilderDetailInfoOuterClass extends com.google.pro
         input.readMessage(
             internalGetLeyLineChallengeDetailFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3398) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3398;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 3398:
-          break;
         }
       }
 

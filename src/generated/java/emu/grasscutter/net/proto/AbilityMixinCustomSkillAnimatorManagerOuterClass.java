@@ -747,16 +747,12 @@ public final class AbilityMixinCustomSkillAnimatorManagerOuterClass extends com.
         } else {
           normalSyncInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 8:
-          break;
         }
         return this;
       }
@@ -788,16 +784,12 @@ public final class AbilityMixinCustomSkillAnimatorManagerOuterClass extends com.
             normalSyncInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 8:
-          break;
         }
         return this;
       }
@@ -859,16 +851,12 @@ public final class AbilityMixinCustomSkillAnimatorManagerOuterClass extends com.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 8:
-          break;
         }
         onChanged();
         return normalSyncInfoBuilder_;
@@ -880,16 +868,12 @@ public final class AbilityMixinCustomSkillAnimatorManagerOuterClass extends com.
         input.readMessage(
             internalGetNormalSyncInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 8:
-          break;
         }
       }
 
@@ -932,16 +916,12 @@ public final class AbilityMixinCustomSkillAnimatorManagerOuterClass extends com.
         } else {
           multiSyncInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -973,16 +953,12 @@ public final class AbilityMixinCustomSkillAnimatorManagerOuterClass extends com.
             multiSyncInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1044,16 +1020,12 @@ public final class AbilityMixinCustomSkillAnimatorManagerOuterClass extends com.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return multiSyncInfoBuilder_;
@@ -1065,16 +1037,12 @@ public final class AbilityMixinCustomSkillAnimatorManagerOuterClass extends com.
         input.readMessage(
             internalGetMultiSyncInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 12:
-          break;
         }
       }
 

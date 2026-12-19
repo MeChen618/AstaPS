@@ -1578,16 +1578,12 @@ public final class GetStoreUgcInfoRspOuterClass extends com.google.protobuf.Gene
         } else {
           musicInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 9:
-          break;
         }
         return this;
       }
@@ -1619,16 +1615,12 @@ public final class GetStoreUgcInfoRspOuterClass extends com.google.protobuf.Gene
             musicInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 9:
-          break;
         }
         return this;
       }
@@ -1690,16 +1682,12 @@ public final class GetStoreUgcInfoRspOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 9:
-          break;
         }
         onChanged();
         return musicInfoBuilder_;
@@ -1711,16 +1699,12 @@ public final class GetStoreUgcInfoRspOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetMusicInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 9:
-          break;
         }
       }
 
@@ -1763,16 +1747,12 @@ public final class GetStoreUgcInfoRspOuterClass extends com.google.protobuf.Gene
         } else {
           lanV5CardInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1804,16 +1784,12 @@ public final class GetStoreUgcInfoRspOuterClass extends com.google.protobuf.Gene
             lanV5CardInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1875,16 +1851,12 @@ public final class GetStoreUgcInfoRspOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return lanV5CardInfoBuilder_;
@@ -1896,16 +1868,12 @@ public final class GetStoreUgcInfoRspOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetLanV5CardInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
       }
 

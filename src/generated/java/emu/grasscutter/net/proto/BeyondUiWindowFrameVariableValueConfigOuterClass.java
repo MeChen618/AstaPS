@@ -4251,16 +4251,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
         } else {
           valueIntBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -4292,16 +4288,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
             valueIntBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -4363,16 +4355,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return valueIntBuilder_;
@@ -4384,16 +4372,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
         input.readMessage(
             internalGetValueIntFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -4436,16 +4420,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
         } else {
           valueFloatBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -4477,16 +4457,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
             valueFloatBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -4548,16 +4524,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return valueFloatBuilder_;
@@ -4569,16 +4541,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
         input.readMessage(
             internalGetValueFloatFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -4621,16 +4589,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
         } else {
           valueStringBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -4662,16 +4626,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
             valueStringBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -4733,16 +4693,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return valueStringBuilder_;
@@ -4754,16 +4710,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
         input.readMessage(
             internalGetValueStringFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -4806,16 +4758,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
         } else {
           valueWildBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -4847,16 +4795,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
             valueWildBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -4918,16 +4862,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return valueWildBuilder_;
@@ -4939,16 +4879,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
         input.readMessage(
             internalGetValueWildFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
       }
 
@@ -4991,16 +4927,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
         } else {
           valueIntWithStructureBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -5032,16 +4964,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
             valueIntWithStructureBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -5103,16 +5031,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         onChanged();
         return valueIntWithStructureBuilder_;
@@ -5124,16 +5048,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
         input.readMessage(
             internalGetValueIntWithStructureFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
       }
 
@@ -5176,16 +5096,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
         } else {
           valueFloatWithStructureBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -5217,16 +5133,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
             valueFloatWithStructureBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -5288,16 +5200,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
         onChanged();
         return valueFloatWithStructureBuilder_;
@@ -5309,16 +5217,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
         input.readMessage(
             internalGetValueFloatWithStructureFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
       }
 
@@ -5361,16 +5265,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
         } else {
           valueStringWithStructureBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -5402,16 +5302,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
             valueStringWithStructureBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -5473,16 +5369,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
         onChanged();
         return valueStringWithStructureBuilder_;
@@ -5494,16 +5386,12 @@ public final class BeyondUiWindowFrameVariableValueConfigOuterClass extends com.
         input.readMessage(
             internalGetValueStringWithStructureFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
       }
 

@@ -1370,16 +1370,12 @@ public final class BeyondLocalBaseColliderDataOuterClass extends com.google.prot
         } else {
           boxDataBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1411,16 +1407,12 @@ public final class BeyondLocalBaseColliderDataOuterClass extends com.google.prot
             boxDataBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1482,16 +1474,12 @@ public final class BeyondLocalBaseColliderDataOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return boxDataBuilder_;
@@ -1503,16 +1491,12 @@ public final class BeyondLocalBaseColliderDataOuterClass extends com.google.prot
         input.readMessage(
             internalGetBoxDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -1555,16 +1539,12 @@ public final class BeyondLocalBaseColliderDataOuterClass extends com.google.prot
         } else {
           sphereDataBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1596,16 +1576,12 @@ public final class BeyondLocalBaseColliderDataOuterClass extends com.google.prot
             sphereDataBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1667,16 +1643,12 @@ public final class BeyondLocalBaseColliderDataOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return sphereDataBuilder_;
@@ -1688,16 +1660,12 @@ public final class BeyondLocalBaseColliderDataOuterClass extends com.google.prot
         input.readMessage(
             internalGetSphereDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -1740,16 +1708,12 @@ public final class BeyondLocalBaseColliderDataOuterClass extends com.google.prot
         } else {
           capsuleDataBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -1781,16 +1745,12 @@ public final class BeyondLocalBaseColliderDataOuterClass extends com.google.prot
             capsuleDataBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -1852,16 +1812,12 @@ public final class BeyondLocalBaseColliderDataOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return capsuleDataBuilder_;
@@ -1873,16 +1829,12 @@ public final class BeyondLocalBaseColliderDataOuterClass extends com.google.prot
         input.readMessage(
             internalGetCapsuleDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -1925,16 +1877,12 @@ public final class BeyondLocalBaseColliderDataOuterClass extends com.google.prot
         } else {
           cylinderDataBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -1966,16 +1914,12 @@ public final class BeyondLocalBaseColliderDataOuterClass extends com.google.prot
             cylinderDataBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -2037,16 +1981,12 @@ public final class BeyondLocalBaseColliderDataOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return cylinderDataBuilder_;
@@ -2058,16 +1998,12 @@ public final class BeyondLocalBaseColliderDataOuterClass extends com.google.prot
         input.readMessage(
             internalGetCylinderDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 14:
-          break;
         }
       }
 

@@ -853,16 +853,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
         } else {
           bundleInfoBuilder_.setMessage(value);
         }
-        switch (challengeDetailCase_) {
-        default:
-          clearChallengeDetailHasBits();
-        // fall through
-        case 0:
+        if (challengeDetailCase_ != 10) {
+          if (challengeDetailCase_ != 0) {
+            clearChallengeDetailHasBits();
+          }
           challengeDetailCase_ = 10;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -894,16 +890,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
             bundleInfoBuilder_.setMessage(value);
           }
         }
-        switch (challengeDetailCase_) {
-        default:
-          clearChallengeDetailHasBits();
-        // fall through
-        case 0:
+        if (challengeDetailCase_ != 10) {
+          if (challengeDetailCase_ != 0) {
+            clearChallengeDetailHasBits();
+          }
           challengeDetailCase_ = 10;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -965,16 +957,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
                   isClean());
           challengeDetail_ = null;
         }
-        switch (challengeDetailCase_) {
-        default:
-          clearChallengeDetailHasBits();
-        // fall through
-        case 0:
+        if (challengeDetailCase_ != 10) {
+          if (challengeDetailCase_ != 0) {
+            clearChallengeDetailHasBits();
+          }
           challengeDetailCase_ = 10;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 10:
-          break;
         }
         onChanged();
         return bundleInfoBuilder_;
@@ -986,16 +974,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
         input.readMessage(
             internalGetBundleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (challengeDetailCase_) {
-        default:
-          clearChallengeDetailHasBits();
-        // fall through
-        case 0:
+        if (challengeDetailCase_ != 10) {
+          if (challengeDetailCase_ != 0) {
+            clearChallengeDetailHasBits();
+          }
           challengeDetailCase_ = 10;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 10:
-          break;
         }
       }
 
@@ -1038,16 +1022,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
         } else {
           scoreChallengeInfoBuilder_.setMessage(value);
         }
-        switch (challengeDetailCase_) {
-        default:
-          clearChallengeDetailHasBits();
-        // fall through
-        case 0:
+        if (challengeDetailCase_ != 11) {
+          if (challengeDetailCase_ != 0) {
+            clearChallengeDetailHasBits();
+          }
           challengeDetailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1079,16 +1059,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
             scoreChallengeInfoBuilder_.setMessage(value);
           }
         }
-        switch (challengeDetailCase_) {
-        default:
-          clearChallengeDetailHasBits();
-        // fall through
-        case 0:
+        if (challengeDetailCase_ != 11) {
+          if (challengeDetailCase_ != 0) {
+            clearChallengeDetailHasBits();
+          }
           challengeDetailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1150,16 +1126,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
                   isClean());
           challengeDetail_ = null;
         }
-        switch (challengeDetailCase_) {
-        default:
-          clearChallengeDetailHasBits();
-        // fall through
-        case 0:
+        if (challengeDetailCase_ != 11) {
+          if (challengeDetailCase_ != 0) {
+            clearChallengeDetailHasBits();
+          }
           challengeDetailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return scoreChallengeInfoBuilder_;
@@ -1171,16 +1143,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
         input.readMessage(
             internalGetScoreChallengeInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (challengeDetailCase_) {
-        default:
-          clearChallengeDetailHasBits();
-        // fall through
-        case 0:
+        if (challengeDetailCase_ != 11) {
+          if (challengeDetailCase_ != 0) {
+            clearChallengeDetailHasBits();
+          }
           challengeDetailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -1208,16 +1176,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
        */
       public Builder setBossChallengeId(int value) {
 
-        switch (challengeDetailCase_) {
-        default:
-          clearChallengeDetailHasBits();
-        // fall through
-        case 0:
+        if (challengeDetailCase_ != 12) {
+          if (challengeDetailCase_ != 0) {
+            clearChallengeDetailHasBits();
+          }
           challengeDetailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         challengeDetail_ = value;
         onChanged();
@@ -1240,16 +1204,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         challengeDetail_ = input.readUInt32();
-        switch (challengeDetailCase_) {
-        default:
-          clearChallengeDetailHasBits();
-        // fall through
-        case 0:
+        if (challengeDetailCase_ != 12) {
+          if (challengeDetailCase_ != 0) {
+            clearChallengeDetailHasBits();
+          }
           challengeDetailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
       }
 

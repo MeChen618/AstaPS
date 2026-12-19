@@ -18713,16 +18713,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           deploymentPropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -18754,16 +18750,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             deploymentPropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -18825,16 +18817,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return deploymentPropertyBuilder_;
@@ -18846,16 +18834,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetDeploymentPropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -18898,16 +18882,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           defaultDefinedStatePropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -18939,16 +18919,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             defaultDefinedStatePropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -19010,16 +18986,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return defaultDefinedStatePropertyBuilder_;
@@ -19031,16 +19003,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetDefaultDefinedStatePropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -19083,16 +19051,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           blueprintReferencePropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -19124,16 +19088,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             blueprintReferencePropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -19195,16 +19155,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return blueprintReferencePropertyBuilder_;
@@ -19216,16 +19172,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetBlueprintReferencePropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -19268,16 +19220,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           defaultBornPropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -19309,16 +19257,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             defaultBornPropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -19380,16 +19324,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return defaultBornPropertyBuilder_;
@@ -19401,16 +19341,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetDefaultBornPropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 14:
-          break;
         }
       }
 
@@ -19453,16 +19389,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           collisionPropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -19494,16 +19426,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             collisionPropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -19565,16 +19493,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 15:
-          break;
         }
         onChanged();
         return collisionPropertyBuilder_;
@@ -19586,16 +19510,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetCollisionPropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 15:
-          break;
         }
       }
 
@@ -19638,16 +19558,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           armyPropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -19679,16 +19595,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             armyPropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -19750,16 +19662,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 16:
-          break;
         }
         onChanged();
         return armyPropertyBuilder_;
@@ -19771,16 +19679,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetArmyPropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 16:
-          break;
         }
       }
 
@@ -19823,16 +19727,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           combatPropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -19864,16 +19764,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             combatPropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -19935,16 +19831,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 17:
-          break;
         }
         onChanged();
         return combatPropertyBuilder_;
@@ -19956,16 +19848,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetCombatPropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 17:
-          break;
         }
       }
 
@@ -20008,16 +19896,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           modeVisibilityPropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -20049,16 +19933,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             modeVisibilityPropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -20120,16 +20000,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 18:
-          break;
         }
         onChanged();
         return modeVisibilityPropertyBuilder_;
@@ -20141,16 +20017,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetModeVisibilityPropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 18:
-          break;
         }
       }
 
@@ -20193,16 +20065,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           ugcMonsterAiPropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 19:
-          break;
         }
         return this;
       }
@@ -20234,16 +20102,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             ugcMonsterAiPropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 19:
-          break;
         }
         return this;
       }
@@ -20305,16 +20169,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 19:
-          break;
         }
         onChanged();
         return ugcMonsterAiPropertyBuilder_;
@@ -20326,16 +20186,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetUgcMonsterAiPropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 19:
-          break;
         }
       }
 
@@ -20378,16 +20234,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           attachPointPropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -20419,16 +20271,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             attachPointPropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -20490,16 +20338,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 21:
-          break;
         }
         onChanged();
         return attachPointPropertyBuilder_;
@@ -20511,16 +20355,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetAttachPointPropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 21:
-          break;
         }
       }
 
@@ -20563,16 +20403,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           visionParamPropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -20604,16 +20440,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             visionParamPropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -20675,16 +20507,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 22:
-          break;
         }
         onChanged();
         return visionParamPropertyBuilder_;
@@ -20696,16 +20524,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetVisionParamPropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 22:
-          break;
         }
       }
 
@@ -20748,16 +20572,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           enmityPropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 23:
-          break;
         }
         return this;
       }
@@ -20789,16 +20609,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             enmityPropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 23:
-          break;
         }
         return this;
       }
@@ -20860,16 +20676,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 23:
-          break;
         }
         onChanged();
         return enmityPropertyBuilder_;
@@ -20881,16 +20693,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetEnmityPropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 23:
-          break;
         }
       }
 
@@ -20933,16 +20741,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           multiModelAccessoryPropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 24:
-          break;
         }
         return this;
       }
@@ -20974,16 +20778,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             multiModelAccessoryPropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 24:
-          break;
         }
         return this;
       }
@@ -21045,16 +20845,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 24:
-          break;
         }
         onChanged();
         return multiModelAccessoryPropertyBuilder_;
@@ -21066,16 +20862,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetMultiModelAccessoryPropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 24:
-          break;
         }
       }
 
@@ -21118,16 +20910,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           defaultTierConfigPropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 25:
-          break;
         }
         return this;
       }
@@ -21159,16 +20947,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             defaultTierConfigPropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 25:
-          break;
         }
         return this;
       }
@@ -21230,16 +21014,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 25:
-          break;
         }
         onChanged();
         return defaultTierConfigPropertyBuilder_;
@@ -21251,16 +21031,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetDefaultTierConfigPropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 25:
-          break;
         }
       }
 
@@ -21303,16 +21079,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           bindParamPropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 26:
-          break;
         }
         return this;
       }
@@ -21344,16 +21116,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             bindParamPropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 26:
-          break;
         }
         return this;
       }
@@ -21415,16 +21183,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 26:
-          break;
         }
         onChanged();
         return bindParamPropertyBuilder_;
@@ -21436,16 +21200,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetBindParamPropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 26:
-          break;
         }
       }
 
@@ -21488,16 +21248,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           entityTagPropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 27:
-          break;
         }
         return this;
       }
@@ -21529,16 +21285,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             entityTagPropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 27:
-          break;
         }
         return this;
       }
@@ -21600,16 +21352,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 27:
-          break;
         }
         onChanged();
         return entityTagPropertyBuilder_;
@@ -21621,16 +21369,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetEntityTagPropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 27:
-          break;
         }
       }
 
@@ -21673,16 +21417,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           soundEffectPropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 29:
-          break;
         }
         return this;
       }
@@ -21714,16 +21454,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             soundEffectPropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 29:
-          break;
         }
         return this;
       }
@@ -21785,16 +21521,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 29:
-          break;
         }
         onChanged();
         return soundEffectPropertyBuilder_;
@@ -21806,16 +21538,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetSoundEffectPropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 29:
-          break;
         }
       }
 
@@ -21858,16 +21586,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           clientOptimizationParamPropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 30:
-          break;
         }
         return this;
       }
@@ -21899,16 +21623,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             clientOptimizationParamPropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 30:
-          break;
         }
         return this;
       }
@@ -21970,16 +21690,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 30:
-          break;
         }
         onChanged();
         return clientOptimizationParamPropertyBuilder_;
@@ -21991,16 +21707,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetClientOptimizationParamPropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 30:
-          break;
         }
       }
 
@@ -22043,16 +21755,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           monsterDefinedStatePropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 31:
-          break;
         }
         return this;
       }
@@ -22084,16 +21792,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             monsterDefinedStatePropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 31:
-          break;
         }
         return this;
       }
@@ -22155,16 +21859,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 31:
-          break;
         }
         onChanged();
         return monsterDefinedStatePropertyBuilder_;
@@ -22176,16 +21876,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetMonsterDefinedStatePropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 31:
-          break;
         }
       }
 
@@ -22228,16 +21924,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           modelColorMaterialPropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 32:
-          break;
         }
         return this;
       }
@@ -22269,16 +21961,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             modelColorMaterialPropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 32:
-          break;
         }
         return this;
       }
@@ -22340,16 +22028,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 32:
-          break;
         }
         onChanged();
         return modelColorMaterialPropertyBuilder_;
@@ -22361,16 +22045,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetModelColorMaterialPropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 32:
-          break;
         }
       }
 
@@ -22413,16 +22093,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         } else {
           nativePushColliderPropertyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 33:
-          break;
         }
         return this;
       }
@@ -22454,16 +22130,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
             nativePushColliderPropertyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 33:
-          break;
         }
         return this;
       }
@@ -22525,16 +22197,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 33:
-          break;
         }
         onChanged();
         return nativePushColliderPropertyBuilder_;
@@ -22546,16 +22214,12 @@ public final class BeyondLocalPropertyConfigOuterClass extends com.google.protob
         input.readMessage(
             internalGetNativePushColliderPropertyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 33:
-          break;
         }
       }
 

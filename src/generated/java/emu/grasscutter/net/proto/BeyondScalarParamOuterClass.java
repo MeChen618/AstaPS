@@ -694,32 +694,24 @@ public final class BeyondScalarParamOuterClass extends com.google.protobuf.Gener
             break;
           }
           case STRING_PARAM: {
-            switch (detailCase_) {
-            default:
-              clearDetailHasBits();
-            // fall through
-            case 0:
+            if (detailCase_ != 4) {
+              if (detailCase_ != 0) {
+                clearDetailHasBits();
+              }
               detailCase_ = 4;
               bitField0_ |= 0x00000008;
-            // fall through
-            case 4:
-              break;
             }
             detail_ = other.detail_;
             onChanged();
             break;
           }
           case ENUM_PARAM: {
-            switch (detailCase_) {
-            default:
-              clearDetailHasBits();
-            // fall through
-            case 0:
+            if (detailCase_ != 5) {
+              if (detailCase_ != 0) {
+                clearDetailHasBits();
+              }
               detailCase_ = 5;
               bitField0_ |= 0x00000010;
-            // fall through
-            case 5:
-              break;
             }
             detail_ = other.detail_;
             onChanged();
@@ -835,16 +827,12 @@ public final class BeyondScalarParamOuterClass extends com.google.protobuf.Gener
        */
       public Builder setUintParam(int value) {
 
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -867,16 +855,12 @@ public final class BeyondScalarParamOuterClass extends com.google.protobuf.Gener
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         detail_ = input.readUInt32();
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
       }
 
@@ -904,16 +888,12 @@ public final class BeyondScalarParamOuterClass extends com.google.protobuf.Gener
        */
       public Builder setIntParam(int value) {
 
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -936,16 +916,12 @@ public final class BeyondScalarParamOuterClass extends com.google.protobuf.Gener
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         detail_ = input.readInt32();
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
       }
 
@@ -973,16 +949,12 @@ public final class BeyondScalarParamOuterClass extends com.google.protobuf.Gener
        */
       public Builder setFloatParam(float value) {
 
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 3:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -1005,16 +977,12 @@ public final class BeyondScalarParamOuterClass extends com.google.protobuf.Gener
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         detail_ = input.readFloat();
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 3:
-          break;
         }
       }
 
@@ -1075,16 +1043,12 @@ public final class BeyondScalarParamOuterClass extends com.google.protobuf.Gener
       public Builder setStringParam(
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 4:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -1112,16 +1076,12 @@ public final class BeyondScalarParamOuterClass extends com.google.protobuf.Gener
           com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 4:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -1130,16 +1090,12 @@ public final class BeyondScalarParamOuterClass extends com.google.protobuf.Gener
       private void parseStringParam(
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 4:
-          break;
         }
         detail_ = input.readStringRequireUtf8();
       }
@@ -1201,16 +1157,12 @@ public final class BeyondScalarParamOuterClass extends com.google.protobuf.Gener
       public Builder setEnumParam(
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 5:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -1238,16 +1190,12 @@ public final class BeyondScalarParamOuterClass extends com.google.protobuf.Gener
           com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 5:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -1256,16 +1204,12 @@ public final class BeyondScalarParamOuterClass extends com.google.protobuf.Gener
       private void parseEnumParam(
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 5:
-          break;
         }
         detail_ = input.readStringRequireUtf8();
       }

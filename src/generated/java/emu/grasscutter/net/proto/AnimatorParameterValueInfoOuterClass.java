@@ -707,16 +707,12 @@ public final class AnimatorParameterValueInfoOuterClass extends com.google.proto
        */
       public Builder setIntVal(int value) {
 
-        switch (paraValCase_) {
-        default:
-          clearParaValHasBits();
-        // fall through
-        case 0:
+        if (paraValCase_ != 2) {
+          if (paraValCase_ != 0) {
+            clearParaValHasBits();
+          }
           paraValCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
         paraVal_ = value;
         onChanged();
@@ -739,16 +735,12 @@ public final class AnimatorParameterValueInfoOuterClass extends com.google.proto
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         paraVal_ = input.readInt32();
-        switch (paraValCase_) {
-        default:
-          clearParaValHasBits();
-        // fall through
-        case 0:
+        if (paraValCase_ != 2) {
+          if (paraValCase_ != 0) {
+            clearParaValHasBits();
+          }
           paraValCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
       }
 
@@ -776,16 +768,12 @@ public final class AnimatorParameterValueInfoOuterClass extends com.google.proto
        */
       public Builder setFloatVal(float value) {
 
-        switch (paraValCase_) {
-        default:
-          clearParaValHasBits();
-        // fall through
-        case 0:
+        if (paraValCase_ != 3) {
+          if (paraValCase_ != 0) {
+            clearParaValHasBits();
+          }
           paraValCase_ = 3;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 3:
-          break;
         }
         paraVal_ = value;
         onChanged();
@@ -808,16 +796,12 @@ public final class AnimatorParameterValueInfoOuterClass extends com.google.proto
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         paraVal_ = input.readFloat();
-        switch (paraValCase_) {
-        default:
-          clearParaValHasBits();
-        // fall through
-        case 0:
+        if (paraValCase_ != 3) {
+          if (paraValCase_ != 0) {
+            clearParaValHasBits();
+          }
           paraValCase_ = 3;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 3:
-          break;
         }
       }
 
@@ -845,16 +829,12 @@ public final class AnimatorParameterValueInfoOuterClass extends com.google.proto
        */
       public Builder setBoolVal(boolean value) {
 
-        switch (paraValCase_) {
-        default:
-          clearParaValHasBits();
-        // fall through
-        case 0:
+        if (paraValCase_ != 4) {
+          if (paraValCase_ != 0) {
+            clearParaValHasBits();
+          }
           paraValCase_ = 4;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 4:
-          break;
         }
         paraVal_ = value;
         onChanged();
@@ -877,16 +857,12 @@ public final class AnimatorParameterValueInfoOuterClass extends com.google.proto
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         paraVal_ = input.readBool();
-        switch (paraValCase_) {
-        default:
-          clearParaValHasBits();
-        // fall through
-        case 0:
+        if (paraValCase_ != 4) {
+          if (paraValCase_ != 0) {
+            clearParaValHasBits();
+          }
           paraValCase_ = 4;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 4:
-          break;
         }
       }
 

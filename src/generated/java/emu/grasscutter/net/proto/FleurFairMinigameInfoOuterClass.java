@@ -951,16 +951,12 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
         } else {
           balloonInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -992,16 +988,12 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
             balloonInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1063,16 +1055,12 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return balloonInfoBuilder_;
@@ -1084,16 +1072,12 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBalloonInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -1136,16 +1120,12 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
         } else {
           fallInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1177,16 +1157,12 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
             fallInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1248,16 +1224,12 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return fallInfoBuilder_;
@@ -1269,16 +1241,12 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetFallInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -1321,16 +1289,12 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
         } else {
           musicInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -1362,16 +1326,12 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
             musicInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -1433,16 +1393,12 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return musicInfoBuilder_;
@@ -1454,16 +1410,12 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetMusicInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
       }
 

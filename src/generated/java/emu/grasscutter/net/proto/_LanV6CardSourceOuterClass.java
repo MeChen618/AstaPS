@@ -642,16 +642,12 @@ public final class _LanV6CardSourceOuterClass extends com.google.protobuf.Genera
         } else {
           playerBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 9:
-          break;
         }
         return this;
       }
@@ -683,16 +679,12 @@ public final class _LanV6CardSourceOuterClass extends com.google.protobuf.Genera
             playerBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 9:
-          break;
         }
         return this;
       }
@@ -754,16 +746,12 @@ public final class _LanV6CardSourceOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 9:
-          break;
         }
         onChanged();
         return playerBuilder_;
@@ -775,16 +763,12 @@ public final class _LanV6CardSourceOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetPlayerFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 9:
-          break;
         }
       }
 
@@ -827,16 +811,12 @@ public final class _LanV6CardSourceOuterClass extends com.google.protobuf.Genera
         } else {
           npcBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -868,16 +848,12 @@ public final class _LanV6CardSourceOuterClass extends com.google.protobuf.Genera
             npcBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -939,16 +915,12 @@ public final class _LanV6CardSourceOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return npcBuilder_;
@@ -960,16 +932,12 @@ public final class _LanV6CardSourceOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetNpcFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 14:
-          break;
         }
       }
 

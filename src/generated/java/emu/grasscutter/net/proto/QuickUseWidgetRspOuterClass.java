@@ -1047,16 +1047,12 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         } else {
           clientCollectorDataBuilder_.setMessage(value);
         }
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 10) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 10;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -1088,16 +1084,12 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
             clientCollectorDataBuilder_.setMessage(value);
           }
         }
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 10) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 10;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -1159,16 +1151,12 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
                   isClean());
           param_ = null;
         }
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 10) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 10;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 10:
-          break;
         }
         onChanged();
         return clientCollectorDataBuilder_;
@@ -1180,16 +1168,12 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         input.readMessage(
             internalGetClientCollectorDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 10) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 10;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 10:
-          break;
         }
       }
 
@@ -1232,16 +1216,12 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         } else {
           detectorDataBuilder_.setMessage(value);
         }
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 15) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 15;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -1273,16 +1253,12 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
             detectorDataBuilder_.setMessage(value);
           }
         }
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 15) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 15;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -1344,16 +1320,12 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
                   isClean());
           param_ = null;
         }
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 15) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 15;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 15:
-          break;
         }
         onChanged();
         return detectorDataBuilder_;
@@ -1365,16 +1337,12 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         input.readMessage(
             internalGetDetectorDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 15) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 15;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 15:
-          break;
         }
       }
 
@@ -1417,16 +1385,12 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         } else {
           clientDetectorResultBuilder_.setMessage(value);
         }
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 6380) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 6380;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 6380:
-          break;
         }
         return this;
       }
@@ -1458,16 +1422,12 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
             clientDetectorResultBuilder_.setMessage(value);
           }
         }
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 6380) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 6380;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 6380:
-          break;
         }
         return this;
       }
@@ -1529,16 +1489,12 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
                   isClean());
           param_ = null;
         }
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 6380) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 6380;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 6380:
-          break;
         }
         onChanged();
         return clientDetectorResultBuilder_;
@@ -1550,16 +1506,12 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         input.readMessage(
             internalGetClientDetectorResultFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 6380) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 6380;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 6380:
-          break;
         }
       }
 
@@ -1602,16 +1554,12 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         } else {
           skyCrystalDetectorQuickUseResultBuilder_.setMessage(value);
         }
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 17587) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 17587;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 17587:
-          break;
         }
         return this;
       }
@@ -1643,16 +1591,12 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
             skyCrystalDetectorQuickUseResultBuilder_.setMessage(value);
           }
         }
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 17587) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 17587;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 17587:
-          break;
         }
         return this;
       }
@@ -1714,16 +1658,12 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
                   isClean());
           param_ = null;
         }
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 17587) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 17587;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 17587:
-          break;
         }
         onChanged();
         return skyCrystalDetectorQuickUseResultBuilder_;
@@ -1735,16 +1675,12 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         input.readMessage(
             internalGetSkyCrystalDetectorQuickUseResultFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 17587) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 17587;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 17587:
-          break;
         }
       }
 

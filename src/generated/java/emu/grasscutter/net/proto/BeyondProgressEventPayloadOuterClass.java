@@ -1296,16 +1296,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         } else {
           tierUpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -1337,16 +1333,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
             tierUpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -1408,16 +1400,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 3:
-          break;
         }
         onChanged();
         return tierUpBuilder_;
@@ -1429,16 +1417,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         input.readMessage(
             internalGetTierUpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 3:
-          break;
         }
       }
 
@@ -1481,16 +1465,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         } else {
           rankBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 4:
-          break;
         }
         return this;
       }
@@ -1522,16 +1502,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
             rankBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 4:
-          break;
         }
         return this;
       }
@@ -1593,16 +1569,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 4:
-          break;
         }
         onChanged();
         return rankBuilder_;
@@ -1614,16 +1586,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         input.readMessage(
             internalGetRankFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 4:
-          break;
         }
       }
 
@@ -1666,16 +1634,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         } else {
           normalAchievementBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -1707,16 +1671,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
             normalAchievementBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -1778,16 +1738,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 5:
-          break;
         }
         onChanged();
         return normalAchievementBuilder_;
@@ -1799,16 +1755,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         input.readMessage(
             internalGetNormalAchievementFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 5:
-          break;
         }
       }
 
@@ -1851,16 +1803,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         } else {
           platinumAchievementBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 6:
-          break;
         }
         return this;
       }
@@ -1892,16 +1840,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
             platinumAchievementBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 6:
-          break;
         }
         return this;
       }
@@ -1963,16 +1907,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 6:
-          break;
         }
         onChanged();
         return platinumAchievementBuilder_;
@@ -1984,16 +1924,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         input.readMessage(
             internalGetPlatinumAchievementFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 6:
-          break;
         }
       }
 
@@ -2021,16 +1957,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
        */
       public Builder setIsCollect(boolean value) {
 
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 7:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -2053,16 +1985,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         detail_ = input.readBool();
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 7:
-          break;
         }
       }
 
@@ -2105,16 +2033,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         } else {
           paidDlcUnlockBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 8:
-          break;
         }
         return this;
       }
@@ -2146,16 +2070,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
             paidDlcUnlockBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 8:
-          break;
         }
         return this;
       }
@@ -2217,16 +2137,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 8:
-          break;
         }
         onChanged();
         return paidDlcUnlockBuilder_;
@@ -2238,16 +2154,12 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         input.readMessage(
             internalGetPaidDlcUnlockFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 8:
-          break;
         }
       }
 

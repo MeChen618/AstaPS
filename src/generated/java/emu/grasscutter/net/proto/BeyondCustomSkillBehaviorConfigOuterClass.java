@@ -6158,16 +6158,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         } else {
           attachEffectBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -6199,16 +6195,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
             attachEffectBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -6270,16 +6262,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return attachEffectBuilder_;
@@ -6291,16 +6279,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         input.readMessage(
             internalGetAttachEffectFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -6343,16 +6327,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         } else {
           avatarLevitateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -6384,16 +6364,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
             avatarLevitateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -6455,16 +6431,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return avatarLevitateBuilder_;
@@ -6476,16 +6448,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         input.readMessage(
             internalGetAvatarLevitateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -6528,16 +6496,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         } else {
           avatarSteerByCameraBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -6569,16 +6533,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
             avatarSteerByCameraBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -6640,16 +6600,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return avatarSteerByCameraBuilder_;
@@ -6661,16 +6617,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         input.readMessage(
             internalGetAvatarSteerByCameraFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -6713,16 +6665,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         } else {
           enterFocusBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -6754,16 +6702,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
             enterFocusBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -6825,16 +6769,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return enterFocusBuilder_;
@@ -6846,16 +6786,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         input.readMessage(
             internalGetEnterFocusFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 14:
-          break;
         }
       }
 
@@ -6898,16 +6834,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         } else {
           aimUiBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -6939,16 +6871,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
             aimUiBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -7010,16 +6938,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 15:
-          break;
         }
         onChanged();
         return aimUiBuilder_;
@@ -7031,16 +6955,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         input.readMessage(
             internalGetAimUiFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 15:
-          break;
         }
       }
 
@@ -7083,16 +7003,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         } else {
           attachShootHelperBydEffectBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -7124,16 +7040,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
             attachShootHelperBydEffectBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -7195,16 +7107,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 16:
-          break;
         }
         onChanged();
         return attachShootHelperBydEffectBuilder_;
@@ -7216,16 +7124,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         input.readMessage(
             internalGetAttachShootHelperBydEffectFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 16:
-          break;
         }
       }
 
@@ -7268,16 +7172,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         } else {
           attachPreInputComboJumpEffectBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -7309,16 +7209,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
             attachPreInputComboJumpEffectBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -7380,16 +7276,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 17:
-          break;
         }
         onChanged();
         return attachPreInputComboJumpEffectBuilder_;
@@ -7401,16 +7293,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         input.readMessage(
             internalGetAttachPreInputComboJumpEffectFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 17:
-          break;
         }
       }
 
@@ -7453,16 +7341,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         } else {
           monsterSteerByAiTargetBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -7494,16 +7378,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
             monsterSteerByAiTargetBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -7565,16 +7445,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 18:
-          break;
         }
         onChanged();
         return monsterSteerByAiTargetBuilder_;
@@ -7586,16 +7462,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         input.readMessage(
             internalGetMonsterSteerByAiTargetFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 18:
-          break;
         }
       }
 
@@ -7638,16 +7510,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         } else {
           monsterSteerByCvPosBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 19:
-          break;
         }
         return this;
       }
@@ -7679,16 +7547,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
             monsterSteerByCvPosBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 19:
-          break;
         }
         return this;
       }
@@ -7750,16 +7614,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 19:
-          break;
         }
         onChanged();
         return monsterSteerByCvPosBuilder_;
@@ -7771,16 +7631,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         input.readMessage(
             internalGetMonsterSteerByCvPosFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 19:
-          break;
         }
       }
 
@@ -7823,16 +7679,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         } else {
           specialCanDoSkillBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 20:
-          break;
         }
         return this;
       }
@@ -7864,16 +7716,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
             specialCanDoSkillBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 20:
-          break;
         }
         return this;
       }
@@ -7935,16 +7783,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 20:
-          break;
         }
         onChanged();
         return specialCanDoSkillBuilder_;
@@ -7956,16 +7800,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         input.readMessage(
             internalGetSpecialCanDoSkillFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 20:
-          break;
         }
       }
 
@@ -8008,16 +7848,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         } else {
           modifyCastSpeedRatioBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -8049,16 +7885,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
             modifyCastSpeedRatioBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -8120,16 +7952,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 21:
-          break;
         }
         onChanged();
         return modifyCastSpeedRatioBuilder_;
@@ -8141,16 +7969,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         input.readMessage(
             internalGetModifyCastSpeedRatioFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 21:
-          break;
         }
       }
 
@@ -8193,16 +8017,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         } else {
           bydCheckGroundBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -8234,16 +8054,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
             bydCheckGroundBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -8305,16 +8121,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 22:
-          break;
         }
         onChanged();
         return bydCheckGroundBuilder_;
@@ -8326,16 +8138,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         input.readMessage(
             internalGetBydCheckGroundFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 22:
-          break;
         }
       }
 
@@ -8378,16 +8186,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         } else {
           abilityDragForceBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 23:
-          break;
         }
         return this;
       }
@@ -8419,16 +8223,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
             abilityDragForceBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 23:
-          break;
         }
         return this;
       }
@@ -8490,16 +8290,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 23:
-          break;
         }
         onChanged();
         return abilityDragForceBuilder_;
@@ -8511,16 +8307,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         input.readMessage(
             internalGetAbilityDragForceFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 23:
-          break;
         }
       }
 
@@ -8563,16 +8355,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         } else {
           preTargetingBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 24:
-          break;
         }
         return this;
       }
@@ -8604,16 +8392,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
             preTargetingBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 24:
-          break;
         }
         return this;
       }
@@ -8675,16 +8459,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 24:
-          break;
         }
         onChanged();
         return preTargetingBuilder_;
@@ -8696,16 +8476,12 @@ public final class BeyondCustomSkillBehaviorConfigOuterClass extends com.google.
         input.readMessage(
             internalGetPreTargetingFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 24:
-          break;
         }
       }
 

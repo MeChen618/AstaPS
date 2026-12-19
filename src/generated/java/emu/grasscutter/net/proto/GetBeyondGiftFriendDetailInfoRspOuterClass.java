@@ -1194,16 +1194,12 @@ public final class GetBeyondGiftFriendDetailInfoRspOuterClass extends com.google
         } else {
           beyondShopGiftInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 401) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 401;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 401:
-          break;
         }
         return this;
       }
@@ -1235,16 +1231,12 @@ public final class GetBeyondGiftFriendDetailInfoRspOuterClass extends com.google
             beyondShopGiftInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 401) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 401;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 401:
-          break;
         }
         return this;
       }
@@ -1306,16 +1298,12 @@ public final class GetBeyondGiftFriendDetailInfoRspOuterClass extends com.google
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 401) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 401;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 401:
-          break;
         }
         onChanged();
         return beyondShopGiftInfoBuilder_;
@@ -1327,16 +1315,12 @@ public final class GetBeyondGiftFriendDetailInfoRspOuterClass extends com.google
         input.readMessage(
             internalGetBeyondShopGiftInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 401) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 401;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 401:
-          break;
         }
       }
 
@@ -1379,16 +1363,12 @@ public final class GetBeyondGiftFriendDetailInfoRspOuterClass extends com.google
         } else {
           beyondGachaGiftInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1359) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1359;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 1359:
-          break;
         }
         return this;
       }
@@ -1420,16 +1400,12 @@ public final class GetBeyondGiftFriendDetailInfoRspOuterClass extends com.google
             beyondGachaGiftInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1359) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1359;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 1359:
-          break;
         }
         return this;
       }
@@ -1491,16 +1467,12 @@ public final class GetBeyondGiftFriendDetailInfoRspOuterClass extends com.google
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1359) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1359;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 1359:
-          break;
         }
         onChanged();
         return beyondGachaGiftInfoBuilder_;
@@ -1512,16 +1484,12 @@ public final class GetBeyondGiftFriendDetailInfoRspOuterClass extends com.google
         input.readMessage(
             internalGetBeyondGachaGiftInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1359) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1359;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 1359:
-          break;
         }
       }
 

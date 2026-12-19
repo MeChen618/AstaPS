@@ -2242,16 +2242,12 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         } else {
           pveActivitySettleBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 580) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 580;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 580:
-          break;
         }
         return this;
       }
@@ -2283,16 +2279,12 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
             pveActivitySettleBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 580) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 580;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 580:
-          break;
         }
         return this;
       }
@@ -2354,16 +2346,12 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 580) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 580;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 580:
-          break;
         }
         onChanged();
         return pveActivitySettleBuilder_;
@@ -2375,16 +2363,12 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         input.readMessage(
             internalGetPveActivitySettleFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 580) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 580;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 580:
-          break;
         }
       }
 
@@ -2427,16 +2411,12 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         } else {
           pveInfiniteActivitySettleBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1013) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1013;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 1013:
-          break;
         }
         return this;
       }
@@ -2468,16 +2448,12 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
             pveInfiniteActivitySettleBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1013) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1013;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 1013:
-          break;
         }
         return this;
       }
@@ -2539,16 +2515,12 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1013) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1013;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 1013:
-          break;
         }
         onChanged();
         return pveInfiniteActivitySettleBuilder_;
@@ -2560,16 +2532,12 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         input.readMessage(
             internalGetPveInfiniteActivitySettleFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1013) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1013;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 1013:
-          break;
         }
       }
 
@@ -2612,16 +2580,12 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         } else {
           autoBattleCardActivitySettleBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1746) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1746;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1746:
-          break;
         }
         return this;
       }
@@ -2653,16 +2617,12 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
             autoBattleCardActivitySettleBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1746) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1746;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1746:
-          break;
         }
         return this;
       }
@@ -2724,16 +2684,12 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1746) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1746;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1746:
-          break;
         }
         onChanged();
         return autoBattleCardActivitySettleBuilder_;
@@ -2745,16 +2701,12 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         input.readMessage(
             internalGetAutoBattleCardActivitySettleFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1746) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1746;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1746:
-          break;
         }
       }
 
@@ -2797,16 +2749,12 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         } else {
           arenaSettleBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1807) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1807;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 1807:
-          break;
         }
         return this;
       }
@@ -2838,16 +2786,12 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
             arenaSettleBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1807) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1807;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 1807:
-          break;
         }
         return this;
       }
@@ -2909,16 +2853,12 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1807) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1807;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 1807:
-          break;
         }
         onChanged();
         return arenaSettleBuilder_;
@@ -2930,16 +2870,12 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         input.readMessage(
             internalGetArenaSettleFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1807) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1807;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 1807:
-          break;
         }
       }
 

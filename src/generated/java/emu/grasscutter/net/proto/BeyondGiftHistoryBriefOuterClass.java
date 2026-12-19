@@ -954,16 +954,12 @@ public final class BeyondGiftHistoryBriefOuterClass extends com.google.protobuf.
         } else {
           beyondGachaGiftFriendBriefHistoryBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 805) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 805;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 805:
-          break;
         }
         return this;
       }
@@ -995,16 +991,12 @@ public final class BeyondGiftHistoryBriefOuterClass extends com.google.protobuf.
             beyondGachaGiftFriendBriefHistoryBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 805) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 805;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 805:
-          break;
         }
         return this;
       }
@@ -1066,16 +1058,12 @@ public final class BeyondGiftHistoryBriefOuterClass extends com.google.protobuf.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 805) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 805;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 805:
-          break;
         }
         onChanged();
         return beyondGachaGiftFriendBriefHistoryBuilder_;
@@ -1087,16 +1075,12 @@ public final class BeyondGiftHistoryBriefOuterClass extends com.google.protobuf.
         input.readMessage(
             internalGetBeyondGachaGiftFriendBriefHistoryFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 805) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 805;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 805:
-          break;
         }
       }
 

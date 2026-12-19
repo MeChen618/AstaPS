@@ -553,16 +553,12 @@ public final class BomberV3SettleInfoPayloadOuterClass extends com.google.protob
         } else {
           bomberV3SettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -594,16 +590,12 @@ public final class BomberV3SettleInfoPayloadOuterClass extends com.google.protob
             bomberV3SettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -665,16 +657,12 @@ public final class BomberV3SettleInfoPayloadOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 3:
-          break;
         }
         onChanged();
         return bomberV3SettleInfoBuilder_;
@@ -686,16 +674,12 @@ public final class BomberV3SettleInfoPayloadOuterClass extends com.google.protob
         input.readMessage(
             internalGetBomberV3SettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 3:
-          break;
         }
       }
 

@@ -704,48 +704,36 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
         }
         switch (other.getDetailCase()) {
           case ONLINE_ID: {
-            switch (detailCase_) {
-            default:
-              clearDetailHasBits();
-            // fall through
-            case 0:
+            if (detailCase_ != 6) {
+              if (detailCase_ != 0) {
+                clearDetailHasBits();
+              }
               detailCase_ = 6;
               bitField0_ |= 0x00000002;
-            // fall through
-            case 6:
-              break;
             }
             detail_ = other.detail_;
             onChanged();
             break;
           }
           case XBOX_USER_ID: {
-            switch (detailCase_) {
-            default:
-              clearDetailHasBits();
-            // fall through
-            case 0:
+            if (detailCase_ != 9) {
+              if (detailCase_ != 0) {
+                clearDetailHasBits();
+              }
               detailCase_ = 9;
               bitField0_ |= 0x00000004;
-            // fall through
-            case 9:
-              break;
             }
             detail_ = other.detail_;
             onChanged();
             break;
           }
           case PSN_ID: {
-            switch (detailCase_) {
-            default:
-              clearDetailHasBits();
-            // fall through
-            case 0:
+            if (detailCase_ != 13) {
+              if (detailCase_ != 0) {
+                clearDetailHasBits();
+              }
               detailCase_ = 13;
               bitField0_ |= 0x00000008;
-            // fall through
-            case 13:
-              break;
             }
             detail_ = other.detail_;
             onChanged();
@@ -931,16 +919,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
       public Builder setOnlineId(
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 6:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -968,16 +952,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
           com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 6:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -986,16 +966,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
       private void parseOnlineId(
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 6:
-          break;
         }
         detail_ = input.readStringRequireUtf8();
       }
@@ -1057,16 +1033,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
       public Builder setXboxUserId(
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 9:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -1094,16 +1066,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
           com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 9:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -1112,16 +1080,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
       private void parseXboxUserId(
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 9:
-          break;
         }
         detail_ = input.readStringRequireUtf8();
       }
@@ -1183,16 +1147,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
       public Builder setPsnId(
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 13:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -1220,16 +1180,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
           com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 13:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -1238,16 +1194,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
       private void parsePsnId(
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 13:
-          break;
         }
         detail_ = input.readStringRequireUtf8();
       }
@@ -1276,16 +1228,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
        */
       public Builder setTargetUid(int value) {
 
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 14:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -1308,16 +1256,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         detail_ = input.readUInt32();
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 14:
-          break;
         }
       }
 

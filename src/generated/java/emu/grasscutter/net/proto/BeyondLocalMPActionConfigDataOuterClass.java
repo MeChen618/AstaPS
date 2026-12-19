@@ -1695,16 +1695,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
         } else {
           triggerAttackEventBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1736,16 +1732,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
             triggerAttackEventBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1807,16 +1799,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return triggerAttackEventBuilder_;
@@ -1828,16 +1816,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
         input.readMessage(
             internalGetTriggerAttackEventFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -1880,16 +1864,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
         } else {
           damageByAttackValBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1921,16 +1901,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
             damageByAttackValBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1992,16 +1968,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return damageByAttackValBuilder_;
@@ -2013,16 +1985,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
         input.readMessage(
             internalGetDamageByAttackValFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -2065,16 +2033,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
         } else {
           killSelfBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -2106,16 +2070,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
             killSelfBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -2177,16 +2137,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return killSelfBuilder_;
@@ -2198,16 +2154,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
         input.readMessage(
             internalGetKillSelfFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -2250,16 +2202,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
         } else {
           bulletTriggerBulletBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -2291,16 +2239,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
             bulletTriggerBulletBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -2362,16 +2306,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return bulletTriggerBulletBuilder_;
@@ -2383,16 +2323,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
         input.readMessage(
             internalGetBulletTriggerBulletFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 14:
-          break;
         }
       }
 
@@ -2435,16 +2371,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
         } else {
           addRoleStatusBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -2476,16 +2408,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
             addRoleStatusBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -2547,16 +2475,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 15:
-          break;
         }
         onChanged();
         return addRoleStatusBuilder_;
@@ -2568,16 +2492,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
         input.readMessage(
             internalGetAddRoleStatusFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 15:
-          break;
         }
       }
 
@@ -2620,16 +2540,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
         } else {
           removeRoleStatusBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -2661,16 +2577,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
             removeRoleStatusBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -2732,16 +2644,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 16:
-          break;
         }
         onChanged();
         return removeRoleStatusBuilder_;
@@ -2753,16 +2661,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
         input.readMessage(
             internalGetRemoveRoleStatusFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 16:
-          break;
         }
       }
 
@@ -2805,16 +2709,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
         } else {
           bulletFireEffectBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -2846,16 +2746,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
             bulletFireEffectBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -2917,16 +2813,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 17:
-          break;
         }
         onChanged();
         return bulletFireEffectBuilder_;
@@ -2938,16 +2830,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
         input.readMessage(
             internalGetBulletFireEffectFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 17:
-          break;
         }
       }
 
@@ -2990,16 +2878,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
         } else {
           healBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -3031,16 +2915,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
             healBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -3102,16 +2982,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 18:
-          break;
         }
         onChanged();
         return healBuilder_;
@@ -3123,16 +2999,12 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
         input.readMessage(
             internalGetHealFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 18:
-          break;
         }
       }
 

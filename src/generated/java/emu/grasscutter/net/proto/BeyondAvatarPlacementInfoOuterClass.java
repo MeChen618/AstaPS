@@ -1217,16 +1217,12 @@ public final class BeyondAvatarPlacementInfoOuterClass extends com.google.protob
         } else {
           primitiveAvatarInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 6:
-          break;
         }
         return this;
       }
@@ -1258,16 +1254,12 @@ public final class BeyondAvatarPlacementInfoOuterClass extends com.google.protob
             primitiveAvatarInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 6:
-          break;
         }
         return this;
       }
@@ -1329,16 +1321,12 @@ public final class BeyondAvatarPlacementInfoOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 6:
-          break;
         }
         onChanged();
         return primitiveAvatarInfoBuilder_;
@@ -1350,16 +1338,12 @@ public final class BeyondAvatarPlacementInfoOuterClass extends com.google.protob
         input.readMessage(
             internalGetPrimitiveAvatarInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 6:
-          break;
         }
       }
 
@@ -1402,16 +1386,12 @@ public final class BeyondAvatarPlacementInfoOuterClass extends com.google.protob
         } else {
           costumeInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1443,16 +1423,12 @@ public final class BeyondAvatarPlacementInfoOuterClass extends com.google.protob
             costumeInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1514,16 +1490,12 @@ public final class BeyondAvatarPlacementInfoOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return costumeInfoBuilder_;
@@ -1535,16 +1507,12 @@ public final class BeyondAvatarPlacementInfoOuterClass extends com.google.protob
         input.readMessage(
             internalGetCostumeInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 11:
-          break;
         }
       }
 

@@ -497,16 +497,12 @@ public final class AbilityStringOuterClass extends com.google.protobuf.Generated
         if (other == emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance()) return this;
         switch (other.getTypeCase()) {
           case STR: {
-            switch (typeCase_) {
-            default:
-              clearTypeHasBits();
-            // fall through
-            case 0:
+            if (typeCase_ != 1) {
+              if (typeCase_ != 0) {
+                clearTypeHasBits();
+              }
               typeCase_ = 1;
               bitField0_ |= 0x00000001;
-            // fall through
-            case 1:
-              break;
             }
             type_ = other.type_;
             onChanged();
@@ -647,16 +643,12 @@ public final class AbilityStringOuterClass extends com.google.protobuf.Generated
       public Builder setStr(
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
-        switch (typeCase_) {
-        default:
-          clearTypeHasBits();
-        // fall through
-        case 0:
+        if (typeCase_ != 1) {
+          if (typeCase_ != 0) {
+            clearTypeHasBits();
+          }
           typeCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         type_ = value;
         onChanged();
@@ -684,16 +676,12 @@ public final class AbilityStringOuterClass extends com.google.protobuf.Generated
           com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
-        switch (typeCase_) {
-        default:
-          clearTypeHasBits();
-        // fall through
-        case 0:
+        if (typeCase_ != 1) {
+          if (typeCase_ != 0) {
+            clearTypeHasBits();
+          }
           typeCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         type_ = value;
         onChanged();
@@ -702,16 +690,12 @@ public final class AbilityStringOuterClass extends com.google.protobuf.Generated
       private void parseStr(
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
-        switch (typeCase_) {
-        default:
-          clearTypeHasBits();
-        // fall through
-        case 0:
+        if (typeCase_ != 1) {
+          if (typeCase_ != 0) {
+            clearTypeHasBits();
+          }
           typeCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         type_ = input.readStringRequireUtf8();
       }
@@ -740,16 +724,12 @@ public final class AbilityStringOuterClass extends com.google.protobuf.Generated
        */
       public Builder setHash(int value) {
 
-        switch (typeCase_) {
-        default:
-          clearTypeHasBits();
-        // fall through
-        case 0:
+        if (typeCase_ != 2) {
+          if (typeCase_ != 0) {
+            clearTypeHasBits();
+          }
           typeCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
         type_ = value;
         onChanged();
@@ -772,16 +752,12 @@ public final class AbilityStringOuterClass extends com.google.protobuf.Generated
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         type_ = input.readUInt32();
-        switch (typeCase_) {
-        default:
-          clearTypeHasBits();
-        // fall through
-        case 0:
+        if (typeCase_ != 2) {
+          if (typeCase_ != 0) {
+            clearTypeHasBits();
+          }
           typeCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
       }
 

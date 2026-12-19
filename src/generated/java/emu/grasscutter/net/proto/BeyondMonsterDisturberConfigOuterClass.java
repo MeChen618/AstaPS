@@ -1702,16 +1702,12 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
         } else {
           beyondMonsterDisturberFieldBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1743,16 +1739,12 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
             beyondMonsterDisturberFieldBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1814,16 +1806,12 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return beyondMonsterDisturberFieldBuilder_;
@@ -1835,16 +1823,12 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
         input.readMessage(
             internalGetBeyondMonsterDisturberFieldFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -1887,16 +1871,12 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
         } else {
           beyondMonsterDisturberEjectBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1928,16 +1908,12 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
             beyondMonsterDisturberEjectBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1999,16 +1975,12 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return beyondMonsterDisturberEjectBuilder_;
@@ -2020,16 +1992,12 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
         input.readMessage(
             internalGetBeyondMonsterDisturberEjectFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -2072,16 +2040,12 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
         } else {
           beyondMonsterDisturberDragBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -2113,16 +2077,12 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
             beyondMonsterDisturberDragBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -2184,16 +2144,12 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return beyondMonsterDisturberDragBuilder_;
@@ -2205,16 +2161,12 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
         input.readMessage(
             internalGetBeyondMonsterDisturberDragFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 13:
-          break;
         }
       }
 

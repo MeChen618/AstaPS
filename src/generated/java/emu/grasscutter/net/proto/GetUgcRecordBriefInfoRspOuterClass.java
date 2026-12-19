@@ -2108,16 +2108,12 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
         } else {
           lanV5CardInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -2149,16 +2145,12 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
             lanV5CardInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -2220,16 +2212,12 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 3:
-          break;
         }
         onChanged();
         return lanV5CardInfoBuilder_;
@@ -2241,16 +2229,12 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
         input.readMessage(
             internalGetLanV5CardInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 3:
-          break;
         }
       }
 
@@ -2293,16 +2277,12 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
         } else {
           musicInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -2334,16 +2314,12 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
             musicInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -2405,16 +2381,12 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 10:
-          break;
         }
         onChanged();
         return musicInfoBuilder_;
@@ -2426,16 +2398,12 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
         input.readMessage(
             internalGetMusicInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 10:
-          break;
         }
       }
 

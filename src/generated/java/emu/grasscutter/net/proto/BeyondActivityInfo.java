@@ -3032,16 +3032,12 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         } else {
           anniversaryDetailInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 29:
-          break;
         }
         return this;
       }
@@ -3073,16 +3069,12 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
             anniversaryDetailInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 29:
-          break;
         }
         return this;
       }
@@ -3144,16 +3136,12 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 29:
-          break;
         }
         onChanged();
         return anniversaryDetailInfoBuilder_;
@@ -3165,16 +3153,12 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         input.readMessage(
             internalGetAnniversaryDetailInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 29:
-          break;
         }
       }
 
@@ -3217,16 +3201,12 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         } else {
           welfareDetailInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 244) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 244;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 244:
-          break;
         }
         return this;
       }
@@ -3258,16 +3238,12 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
             welfareDetailInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 244) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 244;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 244:
-          break;
         }
         return this;
       }
@@ -3329,16 +3305,12 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 244) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 244;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 244:
-          break;
         }
         onChanged();
         return welfareDetailInfoBuilder_;
@@ -3350,16 +3322,12 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         input.readMessage(
             internalGetWelfareDetailInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 244) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 244;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 244:
-          break;
         }
       }
 
@@ -3402,16 +3370,12 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         } else {
           albumDetailInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1023) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1023;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 1023:
-          break;
         }
         return this;
       }
@@ -3443,16 +3407,12 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
             albumDetailInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1023) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1023;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 1023:
-          break;
         }
         return this;
       }
@@ -3514,16 +3474,12 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1023) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1023;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 1023:
-          break;
         }
         onChanged();
         return albumDetailInfoBuilder_;
@@ -3535,16 +3491,12 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         input.readMessage(
             internalGetAlbumDetailInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1023) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1023;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 1023:
-          break;
         }
       }
 
@@ -3587,16 +3539,12 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         } else {
           fashionWelfareDetailInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1844) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1844;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 1844:
-          break;
         }
         return this;
       }
@@ -3628,16 +3576,12 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
             fashionWelfareDetailInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1844) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1844;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 1844:
-          break;
         }
         return this;
       }
@@ -3699,16 +3643,12 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1844) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1844;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 1844:
-          break;
         }
         onChanged();
         return fashionWelfareDetailInfoBuilder_;
@@ -3720,16 +3660,12 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         input.readMessage(
             internalGetFashionWelfareDetailInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1844) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1844;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 1844:
-          break;
         }
       }
 
@@ -3772,16 +3708,12 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         } else {
           levelScoreDetailInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2009) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2009;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 2009:
-          break;
         }
         return this;
       }
@@ -3813,16 +3745,12 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
             levelScoreDetailInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2009) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2009;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 2009:
-          break;
         }
         return this;
       }
@@ -3884,16 +3812,12 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2009) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2009;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 2009:
-          break;
         }
         onChanged();
         return levelScoreDetailInfoBuilder_;
@@ -3905,16 +3829,12 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         input.readMessage(
             internalGetLevelScoreDetailInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2009) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2009;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 2009:
-          break;
         }
       }
 

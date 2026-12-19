@@ -1721,16 +1721,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         } else {
           hallReportInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -1762,16 +1758,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
             hallReportInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -1833,16 +1825,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 3:
-          break;
         }
         onChanged();
         return hallReportInfoBuilder_;
@@ -1854,16 +1842,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetHallReportInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 3:
-          break;
         }
       }
 
@@ -1906,16 +1890,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         } else {
           costumeReportInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -1947,16 +1927,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
             costumeReportInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -2018,16 +1994,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 5:
-          break;
         }
         onChanged();
         return costumeReportInfoBuilder_;
@@ -2039,16 +2011,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetCostumeReportInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 5:
-          break;
         }
       }
 
@@ -2091,16 +2059,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         } else {
           giftTextReportInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 9:
-          break;
         }
         return this;
       }
@@ -2132,16 +2096,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
             giftTextReportInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 9:
-          break;
         }
         return this;
       }
@@ -2203,16 +2163,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 9:
-          break;
         }
         onChanged();
         return giftTextReportInfoBuilder_;
@@ -2224,16 +2180,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetGiftTextReportInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 9:
-          break;
         }
       }
 
@@ -2276,16 +2228,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         } else {
           chatReportInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -2317,16 +2265,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
             chatReportInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -2388,16 +2332,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return chatReportInfoBuilder_;
@@ -2409,16 +2349,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetChatReportInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -2461,16 +2397,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         } else {
           levelInternalReportInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -2502,16 +2434,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
             levelInternalReportInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -2573,16 +2501,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         onChanged();
         return levelInternalReportInfoBuilder_;
@@ -2594,16 +2518,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetLevelInternalReportInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
       }
 
@@ -2646,16 +2566,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         } else {
           teyvatCommonReportInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 303) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 303;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 303:
-          break;
         }
         return this;
       }
@@ -2687,16 +2603,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
             teyvatCommonReportInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 303) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 303;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 303:
-          break;
         }
         return this;
       }
@@ -2758,16 +2670,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 303) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 303;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 303:
-          break;
         }
         onChanged();
         return teyvatCommonReportInfoBuilder_;
@@ -2779,16 +2687,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetTeyvatCommonReportInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 303) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 303;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 303:
-          break;
         }
       }
 
@@ -2831,16 +2735,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         } else {
           voiceChatReportInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 601) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 601;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 601:
-          break;
         }
         return this;
       }
@@ -2872,16 +2772,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
             voiceChatReportInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 601) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 601;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 601:
-          break;
         }
         return this;
       }
@@ -2943,16 +2839,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 601) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 601;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 601:
-          break;
         }
         onChanged();
         return voiceChatReportInfoBuilder_;
@@ -2964,16 +2856,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetVoiceChatReportInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 601) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 601;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 601:
-          break;
         }
       }
 
@@ -3016,16 +2904,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         } else {
           levelMinimapReportInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1574) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1574;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 1574:
-          break;
         }
         return this;
       }
@@ -3057,16 +2941,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
             levelMinimapReportInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1574) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1574;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 1574:
-          break;
         }
         return this;
       }
@@ -3128,16 +3008,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1574) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1574;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 1574:
-          break;
         }
         onChanged();
         return levelMinimapReportInfoBuilder_;
@@ -3149,16 +3025,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetLevelMinimapReportInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1574) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1574;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 1574:
-          break;
         }
       }
 
@@ -3201,16 +3073,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         } else {
           customProfilePictureReportInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1872) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1872;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1872:
-          break;
         }
         return this;
       }
@@ -3242,16 +3110,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
             customProfilePictureReportInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1872) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1872;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1872:
-          break;
         }
         return this;
       }
@@ -3313,16 +3177,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1872) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1872;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1872:
-          break;
         }
         onChanged();
         return customProfilePictureReportInfoBuilder_;
@@ -3334,16 +3194,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetCustomProfilePictureReportInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1872) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1872;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1872:
-          break;
         }
       }
 
@@ -3386,16 +3242,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         } else {
           levelBriefReportInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1957) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1957;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 1957:
-          break;
         }
         return this;
       }
@@ -3427,16 +3279,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
             levelBriefReportInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1957) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1957;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 1957:
-          break;
         }
         return this;
       }
@@ -3498,16 +3346,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1957) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1957;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 1957:
-          break;
         }
         onChanged();
         return levelBriefReportInfoBuilder_;
@@ -3519,16 +3363,12 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetLevelBriefReportInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1957) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1957;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 1957:
-          break;
         }
       }
 

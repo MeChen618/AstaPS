@@ -731,16 +731,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
         } else {
           setTagOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 34:
-          break;
         }
         return this;
       }
@@ -772,16 +768,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
             setTagOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 34:
-          break;
         }
         return this;
       }
@@ -843,16 +835,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 34:
-          break;
         }
         onChanged();
         return setTagOpBuilder_;
@@ -864,16 +852,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
         input.readMessage(
             internalGetSetTagOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 34:
-          break;
         }
       }
 
@@ -916,16 +900,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
         } else {
           setLevelNameOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 340) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 340;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 340:
-          break;
         }
         return this;
       }
@@ -957,16 +937,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
             setLevelNameOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 340) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 340;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 340:
-          break;
         }
         return this;
       }
@@ -1028,16 +1004,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 340) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 340;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 340:
-          break;
         }
         onChanged();
         return setLevelNameOpBuilder_;
@@ -1049,16 +1021,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
         input.readMessage(
             internalGetSetLevelNameOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 340) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 340;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 340:
-          break;
         }
       }
 
@@ -1101,16 +1069,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
         } else {
           updateUidScoreOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1572) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1572;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1572:
-          break;
         }
         return this;
       }
@@ -1142,16 +1106,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
             updateUidScoreOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1572) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1572;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1572:
-          break;
         }
         return this;
       }
@@ -1213,16 +1173,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1572) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1572;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1572:
-          break;
         }
         onChanged();
         return updateUidScoreOpBuilder_;
@@ -1234,16 +1190,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
         input.readMessage(
             internalGetUpdateUidScoreOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1572) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1572;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1572:
-          break;
         }
       }
 

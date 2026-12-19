@@ -12054,16 +12054,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueEntityBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -12095,16 +12091,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueEntityBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -12166,16 +12158,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return beyondParamValueEntityBuilder_;
@@ -12187,16 +12175,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueEntityFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -12239,16 +12223,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueGuidBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -12280,16 +12260,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueGuidBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -12351,16 +12327,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return beyondParamValueGuidBuilder_;
@@ -12372,16 +12344,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueGuidFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -12424,16 +12392,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueIntBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -12465,16 +12429,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueIntBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -12536,16 +12496,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return beyondParamValueIntBuilder_;
@@ -12557,16 +12513,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueIntFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -12609,16 +12561,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueBoolBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -12650,16 +12598,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueBoolBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -12721,16 +12665,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return beyondParamValueBoolBuilder_;
@@ -12742,16 +12682,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueBoolFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
       }
 
@@ -12794,16 +12730,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueFloatBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -12835,16 +12767,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueFloatBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -12906,16 +12834,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         onChanged();
         return beyondParamValueFloatBuilder_;
@@ -12927,16 +12851,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueFloatFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
       }
 
@@ -12979,16 +12899,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueStringBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -13020,16 +12936,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueStringBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -13091,16 +13003,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
         onChanged();
         return beyondParamValueStringBuilder_;
@@ -13112,16 +13020,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueStringFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
       }
 
@@ -13164,16 +13068,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueGuidListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -13205,16 +13105,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueGuidListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -13276,16 +13172,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
         onChanged();
         return beyondParamValueGuidListBuilder_;
@@ -13297,16 +13189,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueGuidListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
       }
 
@@ -13349,16 +13237,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueIntListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -13390,16 +13274,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueIntListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -13461,16 +13341,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 18:
-          break;
         }
         onChanged();
         return beyondParamValueIntListBuilder_;
@@ -13482,16 +13358,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueIntListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 18:
-          break;
         }
       }
 
@@ -13534,16 +13406,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueBoolListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 19:
-          break;
         }
         return this;
       }
@@ -13575,16 +13443,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueBoolListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 19:
-          break;
         }
         return this;
       }
@@ -13646,16 +13510,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 19:
-          break;
         }
         onChanged();
         return beyondParamValueBoolListBuilder_;
@@ -13667,16 +13527,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueBoolListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 19:
-          break;
         }
       }
 
@@ -13719,16 +13575,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueFloatListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 20:
-          break;
         }
         return this;
       }
@@ -13760,16 +13612,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueFloatListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 20:
-          break;
         }
         return this;
       }
@@ -13831,16 +13679,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 20:
-          break;
         }
         onChanged();
         return beyondParamValueFloatListBuilder_;
@@ -13852,16 +13696,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueFloatListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 20:
-          break;
         }
       }
 
@@ -13904,16 +13744,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueStringListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -13945,16 +13781,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueStringListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -14016,16 +13848,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
         onChanged();
         return beyondParamValueStringListBuilder_;
@@ -14037,16 +13865,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueStringListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
       }
 
@@ -14089,16 +13913,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueVector3Builder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -14130,16 +13950,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueVector3Builder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -14201,16 +14017,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 22:
-          break;
         }
         onChanged();
         return beyondParamValueVector3Builder_;
@@ -14222,16 +14034,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueVector3FieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 22:
-          break;
         }
       }
 
@@ -14274,16 +14082,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueEntityListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 23:
-          break;
         }
         return this;
       }
@@ -14315,16 +14119,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueEntityListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 23:
-          break;
         }
         return this;
       }
@@ -14386,16 +14186,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 23:
-          break;
         }
         onChanged();
         return beyondParamValueEntityListBuilder_;
@@ -14407,16 +14203,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueEntityListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 23:
-          break;
         }
       }
 
@@ -14459,16 +14251,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueEnumBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 24:
-          break;
         }
         return this;
       }
@@ -14500,16 +14288,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueEnumBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 24:
-          break;
         }
         return this;
       }
@@ -14571,16 +14355,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 24:
-          break;
         }
         onChanged();
         return beyondParamValueEnumBuilder_;
@@ -14592,16 +14372,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueEnumFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 24:
-          break;
         }
       }
 
@@ -14644,16 +14420,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueVector3ListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 25:
-          break;
         }
         return this;
       }
@@ -14685,16 +14457,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueVector3ListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 25:
-          break;
         }
         return this;
       }
@@ -14756,16 +14524,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 25:
-          break;
         }
         onChanged();
         return beyondParamValueVector3ListBuilder_;
@@ -14777,16 +14541,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueVector3ListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 25:
-          break;
         }
       }
 
@@ -14829,16 +14589,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueVariableBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 26:
-          break;
         }
         return this;
       }
@@ -14870,16 +14626,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueVariableBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 26:
-          break;
         }
         return this;
       }
@@ -14941,16 +14693,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 26:
-          break;
         }
         onChanged();
         return beyondParamValueVariableBuilder_;
@@ -14962,16 +14710,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueVariableFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 26:
-          break;
         }
       }
 
@@ -15014,16 +14758,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueArmyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 27:
-          break;
         }
         return this;
       }
@@ -15055,16 +14795,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueArmyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 27:
-          break;
         }
         return this;
       }
@@ -15126,16 +14862,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 27:
-          break;
         }
         onChanged();
         return beyondParamValueArmyBuilder_;
@@ -15147,16 +14879,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueArmyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 27:
-          break;
         }
       }
 
@@ -15199,16 +14927,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueCompTypeBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 28:
-          break;
         }
         return this;
       }
@@ -15240,16 +14964,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueCompTypeBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 28:
-          break;
         }
         return this;
       }
@@ -15311,16 +15031,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 28:
-          break;
         }
         onChanged();
         return beyondParamValueCompTypeBuilder_;
@@ -15332,16 +15048,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueCompTypeFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 28:
-          break;
         }
       }
 
@@ -15384,16 +15096,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueCategoryTypeBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 29:
-          break;
         }
         return this;
       }
@@ -15425,16 +15133,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueCategoryTypeBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 29:
-          break;
         }
         return this;
       }
@@ -15496,16 +15200,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 29:
-          break;
         }
         onChanged();
         return beyondParamValueCategoryTypeBuilder_;
@@ -15517,16 +15217,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueCategoryTypeFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 29:
-          break;
         }
       }
 
@@ -15569,16 +15265,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueConfigReferenceBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 30:
-          break;
         }
         return this;
       }
@@ -15610,16 +15302,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueConfigReferenceBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 30:
-          break;
         }
         return this;
       }
@@ -15681,16 +15369,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 30:
-          break;
         }
         onChanged();
         return beyondParamValueConfigReferenceBuilder_;
@@ -15702,16 +15386,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueConfigReferenceFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 30:
-          break;
         }
       }
 
@@ -15754,16 +15434,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueEntityReferenceBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 31:
-          break;
         }
         return this;
       }
@@ -15795,16 +15471,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueEntityReferenceBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 31:
-          break;
         }
         return this;
       }
@@ -15866,16 +15538,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 31:
-          break;
         }
         onChanged();
         return beyondParamValueEntityReferenceBuilder_;
@@ -15887,16 +15555,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueEntityReferenceFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 31:
-          break;
         }
       }
 
@@ -15939,16 +15603,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueConfigReferenceListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 32:
-          break;
         }
         return this;
       }
@@ -15980,16 +15640,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueConfigReferenceListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 32:
-          break;
         }
         return this;
       }
@@ -16051,16 +15707,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 32:
-          break;
         }
         onChanged();
         return beyondParamValueConfigReferenceListBuilder_;
@@ -16072,16 +15724,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueConfigReferenceListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 32:
-          break;
         }
       }
 
@@ -16124,16 +15772,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueEntityReferenceListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 33:
-          break;
         }
         return this;
       }
@@ -16165,16 +15809,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueEntityReferenceListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 33:
-          break;
         }
         return this;
       }
@@ -16236,16 +15876,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 33:
-          break;
         }
         onChanged();
         return beyondParamValueEntityReferenceListBuilder_;
@@ -16257,16 +15893,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueEntityReferenceListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 33:
-          break;
         }
       }
 
@@ -16309,16 +15941,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueArmyListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 34:
-          break;
         }
         return this;
       }
@@ -16350,16 +15978,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueArmyListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 34:
-          break;
         }
         return this;
       }
@@ -16421,16 +16045,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 34:
-          break;
         }
         onChanged();
         return beyondParamValueArmyListBuilder_;
@@ -16442,16 +16062,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueArmyListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 34:
-          break;
         }
       }
 
@@ -16494,16 +16110,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueStructConstBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 35:
-          break;
         }
         return this;
       }
@@ -16535,16 +16147,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueStructConstBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 35:
-          break;
         }
         return this;
       }
@@ -16606,16 +16214,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 35:
-          break;
         }
         onChanged();
         return beyondParamValueStructConstBuilder_;
@@ -16627,16 +16231,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueStructConstFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 35:
-          break;
         }
       }
 
@@ -16679,16 +16279,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueStructListConstBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 36:
-          break;
         }
         return this;
       }
@@ -16720,16 +16316,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueStructListConstBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 36:
-          break;
         }
         return this;
       }
@@ -16791,16 +16383,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 36:
-          break;
         }
         onChanged();
         return beyondParamValueStructListConstBuilder_;
@@ -16812,16 +16400,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueStructListConstFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 36:
-          break;
         }
       }
 
@@ -16864,16 +16448,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueDictConstBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 37:
-          break;
         }
         return this;
       }
@@ -16905,16 +16485,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueDictConstBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 37:
-          break;
         }
         return this;
       }
@@ -16976,16 +16552,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 37:
-          break;
         }
         onChanged();
         return beyondParamValueDictConstBuilder_;
@@ -16997,16 +16569,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueDictConstFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 37:
-          break;
         }
       }
 
@@ -17049,16 +16617,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueCustomValueSnapshotBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 38) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 38;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 38:
-          break;
         }
         return this;
       }
@@ -17090,16 +16654,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueCustomValueSnapshotBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 38) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 38;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 38:
-          break;
         }
         return this;
       }
@@ -17161,16 +16721,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 38) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 38;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 38:
-          break;
         }
         onChanged();
         return beyondParamValueCustomValueSnapshotBuilder_;
@@ -17182,16 +16738,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueCustomValueSnapshotFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 38) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 38;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 38:
-          break;
         }
       }
 
@@ -17234,16 +16786,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueEnumListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 39) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 39;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 39:
-          break;
         }
         return this;
       }
@@ -17275,16 +16823,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueEnumListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 39) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 39;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 39:
-          break;
         }
         return this;
       }
@@ -17346,16 +16890,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 39) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 39;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 39:
-          break;
         }
         onChanged();
         return beyondParamValueEnumListBuilder_;
@@ -17367,16 +16907,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueEnumListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 39) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 39;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 39:
-          break;
         }
       }
 
@@ -17419,16 +16955,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueUidBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 40:
-          break;
         }
         return this;
       }
@@ -17460,16 +16992,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueUidBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 40:
-          break;
         }
         return this;
       }
@@ -17531,16 +17059,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 40:
-          break;
         }
         onChanged();
         return beyondParamValueUidBuilder_;
@@ -17552,16 +17076,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueUidFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 40:
-          break;
         }
       }
 
@@ -17604,16 +17124,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         } else {
           beyondParamValueUidListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 41) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 41;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 41:
-          break;
         }
         return this;
       }
@@ -17645,16 +17161,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             beyondParamValueUidListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 41) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 41;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 41:
-          break;
         }
         return this;
       }
@@ -17716,16 +17228,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 41) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 41;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 41:
-          break;
         }
         onChanged();
         return beyondParamValueUidListBuilder_;
@@ -17737,16 +17245,12 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetBeyondParamValueUidListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 41) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 41;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 41:
-          break;
         }
       }
 

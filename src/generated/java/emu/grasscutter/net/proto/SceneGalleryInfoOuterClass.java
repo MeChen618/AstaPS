@@ -7359,16 +7359,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           balloonInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 2:
-          break;
         }
         return this;
       }
@@ -7400,16 +7396,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             balloonInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 2:
-          break;
         }
         return this;
       }
@@ -7471,16 +7463,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 2:
-          break;
         }
         onChanged();
         return balloonInfoBuilder_;
@@ -7492,16 +7480,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetBalloonInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 2:
-          break;
         }
       }
 
@@ -7544,16 +7528,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           flowerInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -7585,16 +7565,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             flowerInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -7656,16 +7632,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 5:
-          break;
         }
         onChanged();
         return flowerInfoBuilder_;
@@ -7677,16 +7649,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetFlowerInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 5:
-          break;
         }
       }
 
@@ -7729,16 +7697,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           bulletInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 7:
-          break;
         }
         return this;
       }
@@ -7770,16 +7734,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             bulletInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 7:
-          break;
         }
         return this;
       }
@@ -7841,16 +7801,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 7:
-          break;
         }
         onChanged();
         return bulletInfoBuilder_;
@@ -7862,16 +7818,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetBulletInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 7:
-          break;
         }
       }
 
@@ -7914,16 +7866,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           hideAndSeekInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 9:
-          break;
         }
         return this;
       }
@@ -7955,16 +7903,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             hideAndSeekInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 9:
-          break;
         }
         return this;
       }
@@ -8026,16 +7970,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 9:
-          break;
         }
         onChanged();
         return hideAndSeekInfoBuilder_;
@@ -8047,16 +7987,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetHideAndSeekInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 9:
-          break;
         }
       }
 
@@ -8099,16 +8035,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           brokenFloorInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -8140,16 +8072,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             brokenFloorInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -8211,16 +8139,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 10:
-          break;
         }
         onChanged();
         return brokenFloorInfoBuilder_;
@@ -8232,16 +8156,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetBrokenFloorInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 10:
-          break;
         }
       }
 
@@ -8284,16 +8204,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           fallInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -8325,16 +8241,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             fallInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -8396,16 +8308,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return fallInfoBuilder_;
@@ -8417,16 +8325,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetFallInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -8469,16 +8373,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           effigyChallengeInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 98) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 98;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 98:
-          break;
         }
         return this;
       }
@@ -8510,16 +8410,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             effigyChallengeInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 98) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 98;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 98:
-          break;
         }
         return this;
       }
@@ -8581,16 +8477,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 98) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 98;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 98:
-          break;
         }
         onChanged();
         return effigyChallengeInfoBuilder_;
@@ -8602,16 +8494,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetEffigyChallengeInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 98) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 98;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 98:
-          break;
         }
       }
 
@@ -8654,16 +8542,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           filmfestBattleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -8695,16 +8579,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             filmfestBattleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -8766,16 +8646,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 101:
-          break;
         }
         onChanged();
         return filmfestBattleInfoBuilder_;
@@ -8787,16 +8663,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetFilmfestBattleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 101:
-          break;
         }
       }
 
@@ -8839,16 +8711,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           pacmanInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 142) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 142;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 142:
-          break;
         }
         return this;
       }
@@ -8880,16 +8748,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             pacmanInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 142) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 142;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 142:
-          break;
         }
         return this;
       }
@@ -8951,16 +8815,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 142) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 142;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 142:
-          break;
         }
         onChanged();
         return pacmanInfoBuilder_;
@@ -8972,16 +8832,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetPacmanInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 142) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 142;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 142:
-          break;
         }
       }
 
@@ -9024,16 +8880,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           akaFesRhythmInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 167) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 167;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 167:
-          break;
         }
         return this;
       }
@@ -9065,16 +8917,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             akaFesRhythmInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 167) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 167;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 167:
-          break;
         }
         return this;
       }
@@ -9136,16 +8984,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 167) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 167;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 167:
-          break;
         }
         onChanged();
         return akaFesRhythmInfoBuilder_;
@@ -9157,16 +9001,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetAkaFesRhythmInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 167) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 167;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 167:
-          break;
         }
       }
 
@@ -9209,16 +9049,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           instableSprayInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 210) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 210;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 210:
-          break;
         }
         return this;
       }
@@ -9250,16 +9086,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             instableSprayInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 210) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 210;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 210:
-          break;
         }
         return this;
       }
@@ -9321,16 +9153,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 210) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 210;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 210:
-          break;
         }
         onChanged();
         return instableSprayInfoBuilder_;
@@ -9342,16 +9170,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetInstableSprayInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 210) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 210;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 210:
-          break;
         }
       }
 
@@ -9394,16 +9218,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           hideAndSeekV4InfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 245) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 245;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 245:
-          break;
         }
         return this;
       }
@@ -9435,16 +9255,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             hideAndSeekV4InfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 245) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 245;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 245:
-          break;
         }
         return this;
       }
@@ -9506,16 +9322,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 245) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 245;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 245:
-          break;
         }
         onChanged();
         return hideAndSeekV4InfoBuilder_;
@@ -9527,16 +9339,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetHideAndSeekV4InfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 245) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 245;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 245:
-          break;
         }
       }
 
@@ -9579,16 +9387,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           salvageEscortInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 289) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 289;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 289:
-          break;
         }
         return this;
       }
@@ -9620,16 +9424,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             salvageEscortInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 289) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 289;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 289:
-          break;
         }
         return this;
       }
@@ -9691,16 +9491,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 289) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 289;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 289:
-          break;
         }
         onChanged();
         return salvageEscortInfoBuilder_;
@@ -9712,16 +9508,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetSalvageEscortInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 289) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 289;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 289:
-          break;
         }
       }
 
@@ -9764,16 +9556,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           boxMatchInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 300) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 300;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 300:
-          break;
         }
         return this;
       }
@@ -9805,16 +9593,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             boxMatchInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 300) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 300;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 300:
-          break;
         }
         return this;
       }
@@ -9876,16 +9660,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 300) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 300;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 300:
-          break;
         }
         onChanged();
         return boxMatchInfoBuilder_;
@@ -9897,16 +9677,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetBoxMatchInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 300) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 300;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 300:
-          break;
         }
       }
 
@@ -9949,16 +9725,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           homeBalloonInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 318) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 318;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 318:
-          break;
         }
         return this;
       }
@@ -9990,16 +9762,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             homeBalloonInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 318) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 318;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 318:
-          break;
         }
         return this;
       }
@@ -10061,16 +9829,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 318) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 318;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 318:
-          break;
         }
         onChanged();
         return homeBalloonInfoBuilder_;
@@ -10082,16 +9846,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetHomeBalloonInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 318) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 318;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 318:
-          break;
         }
       }
 
@@ -10134,16 +9894,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           towerDefenseInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 372) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 372;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 372:
-          break;
         }
         return this;
       }
@@ -10175,16 +9931,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             towerDefenseInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 372) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 372;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 372:
-          break;
         }
         return this;
       }
@@ -10246,16 +9998,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 372) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 372;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 372:
-          break;
         }
         onChanged();
         return towerDefenseInfoBuilder_;
@@ -10267,16 +10015,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetTowerDefenseInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 372) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 372;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 372:
-          break;
         }
       }
 
@@ -10319,16 +10063,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           aquariumInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 380) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 380;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 380:
-          break;
         }
         return this;
       }
@@ -10360,16 +10100,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             aquariumInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 380) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 380;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 380:
-          break;
         }
         return this;
       }
@@ -10431,16 +10167,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 380) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 380;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 380:
-          break;
         }
         onChanged();
         return aquariumInfoBuilder_;
@@ -10452,16 +10184,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetAquariumInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 380) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 380;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 380:
-          break;
         }
       }
 
@@ -10504,16 +10232,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           islandPartyRaftInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 443) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 443;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 443:
-          break;
         }
         return this;
       }
@@ -10545,16 +10269,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             islandPartyRaftInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 443) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 443;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 443:
-          break;
         }
         return this;
       }
@@ -10616,16 +10336,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 443) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 443;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 443:
-          break;
         }
         onChanged();
         return islandPartyRaftInfoBuilder_;
@@ -10637,16 +10353,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetIslandPartyRaftInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 443) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 443;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 443:
-          break;
         }
       }
 
@@ -10689,16 +10401,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           filmfestSniperInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 447) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 447;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 447:
-          break;
         }
         return this;
       }
@@ -10730,16 +10438,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             filmfestSniperInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 447) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 447;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 447:
-          break;
         }
         return this;
       }
@@ -10801,16 +10505,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 447) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 447;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 447:
-          break;
         }
         onChanged();
         return filmfestSniperInfoBuilder_;
@@ -10822,16 +10522,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetFilmfestSniperInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 447) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 447;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 447:
-          break;
         }
       }
 
@@ -10874,16 +10570,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           inspirationSpurtInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 478) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 478;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 478:
-          break;
         }
         return this;
       }
@@ -10915,16 +10607,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             inspirationSpurtInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 478) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 478;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 478:
-          break;
         }
         return this;
       }
@@ -10986,16 +10674,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 478) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 478;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 478:
-          break;
         }
         onChanged();
         return inspirationSpurtInfoBuilder_;
@@ -11007,16 +10691,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetInspirationSpurtInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 478) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 478;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 478:
-          break;
         }
       }
 
@@ -11059,16 +10739,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           duelHeartInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 535) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 535;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 535:
-          break;
         }
         return this;
       }
@@ -11100,16 +10776,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             duelHeartInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 535) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 535;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 535:
-          break;
         }
         return this;
       }
@@ -11171,16 +10843,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 535) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 535;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 535:
-          break;
         }
         onChanged();
         return duelHeartInfoBuilder_;
@@ -11192,16 +10860,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetDuelHeartInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 535) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 535;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 535:
-          break;
         }
       }
 
@@ -11244,16 +10908,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           windFieldInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 558) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 558;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 558:
-          break;
         }
         return this;
       }
@@ -11285,16 +10945,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             windFieldInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 558) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 558;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 558:
-          break;
         }
         return this;
       }
@@ -11356,16 +11012,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 558) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 558;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 558:
-          break;
         }
         onChanged();
         return windFieldInfoBuilder_;
@@ -11377,16 +11029,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetWindFieldInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 558) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 558;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 558:
-          break;
         }
       }
 
@@ -11429,16 +11077,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           journeyDiceInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 560) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 560;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 560:
-          break;
         }
         return this;
       }
@@ -11470,16 +11114,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             journeyDiceInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 560) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 560;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 560:
-          break;
         }
         return this;
       }
@@ -11541,16 +11181,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 560) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 560;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 560:
-          break;
         }
         onChanged();
         return journeyDiceInfoBuilder_;
@@ -11562,16 +11198,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetJourneyDiceInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 560) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 560;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 560:
-          break;
         }
       }
 
@@ -11614,16 +11246,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           flightGearInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 581) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 581;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 581:
-          break;
         }
         return this;
       }
@@ -11655,16 +11283,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             flightGearInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 581) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 581;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 581:
-          break;
         }
         return this;
       }
@@ -11726,16 +11350,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 581) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 581;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 581:
-          break;
         }
         onChanged();
         return flightGearInfoBuilder_;
@@ -11747,16 +11367,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetFlightGearInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 581) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 581;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 581:
-          break;
         }
       }
 
@@ -11799,16 +11415,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           handballInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 620) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 620;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 620:
-          break;
         }
         return this;
       }
@@ -11840,16 +11452,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             handballInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 620) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 620;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 620:
-          break;
         }
         return this;
       }
@@ -11911,16 +11519,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 620) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 620;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 620:
-          break;
         }
         onChanged();
         return handballInfoBuilder_;
@@ -11932,16 +11536,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetHandballInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 620) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 620;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 620:
-          break;
         }
       }
 
@@ -11984,16 +11584,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           homeSeekFurnitureInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 628) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 628;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 628:
-          break;
         }
         return this;
       }
@@ -12025,16 +11621,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             homeSeekFurnitureInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 628) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 628;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 628:
-          break;
         }
         return this;
       }
@@ -12096,16 +11688,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 628) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 628;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 628:
-          break;
         }
         onChanged();
         return homeSeekFurnitureInfoBuilder_;
@@ -12117,16 +11705,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetHomeSeekFurnitureInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 628) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 628;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 628:
-          break;
         }
       }
 
@@ -12169,16 +11753,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           boatMultiInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 677) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 677;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 677:
-          break;
         }
         return this;
       }
@@ -12210,16 +11790,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             boatMultiInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 677) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 677;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 677:
-          break;
         }
         return this;
       }
@@ -12281,16 +11857,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 677) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 677;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 677:
-          break;
         }
         onChanged();
         return boatMultiInfoBuilder_;
@@ -12302,16 +11874,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetBoatMultiInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 677) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 677;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 677:
-          break;
         }
       }
 
@@ -12354,16 +11922,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           timeStopPhotoInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 712) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 712;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 712:
-          break;
         }
         return this;
       }
@@ -12395,16 +11959,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             timeStopPhotoInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 712) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 712;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 712:
-          break;
         }
         return this;
       }
@@ -12466,16 +12026,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 712) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 712;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 712:
-          break;
         }
         onChanged();
         return timeStopPhotoInfoBuilder_;
@@ -12487,16 +12043,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetTimeStopPhotoInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 712) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 712;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 712:
-          break;
         }
       }
 
@@ -12539,16 +12091,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           islandPartyDownHillInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 718) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 718;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 718:
-          break;
         }
         return this;
       }
@@ -12580,16 +12128,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             islandPartyDownHillInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 718) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 718;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 718:
-          break;
         }
         return this;
       }
@@ -12651,16 +12195,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 718) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 718;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 718:
-          break;
         }
         onChanged();
         return islandPartyDownHillInfoBuilder_;
@@ -12672,16 +12212,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetIslandPartyDownHillInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 718) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 718;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 718:
-          break;
         }
       }
 
@@ -12724,16 +12260,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           quickTimeCombatInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 793) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 793;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 793:
-          break;
         }
         return this;
       }
@@ -12765,16 +12297,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             quickTimeCombatInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 793) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 793;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 793:
-          break;
         }
         return this;
       }
@@ -12836,16 +12364,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 793) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 793;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 793:
-          break;
         }
         onChanged();
         return quickTimeCombatInfoBuilder_;
@@ -12857,16 +12381,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetQuickTimeCombatInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 793) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 793;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 793:
-          break;
         }
       }
 
@@ -12909,16 +12429,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           treasureHuntV4InfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 818) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 818;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 818:
-          break;
         }
         return this;
       }
@@ -12950,16 +12466,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             treasureHuntV4InfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 818) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 818;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 818:
-          break;
         }
         return this;
       }
@@ -13021,16 +12533,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 818) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 818;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 818:
-          break;
         }
         onChanged();
         return treasureHuntV4InfoBuilder_;
@@ -13042,16 +12550,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetTreasureHuntV4InfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 818) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 818;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 818:
-          break;
         }
       }
 
@@ -13094,16 +12598,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           sorushTrialPhotoMatchInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 841) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 841;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 841:
-          break;
         }
         return this;
       }
@@ -13135,16 +12635,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             sorushTrialPhotoMatchInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 841) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 841;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 841:
-          break;
         }
         return this;
       }
@@ -13206,16 +12702,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 841) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 841;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 841:
-          break;
         }
         onChanged();
         return sorushTrialPhotoMatchInfoBuilder_;
@@ -13227,16 +12719,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetSorushTrialPhotoMatchInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 841) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 841;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 841:
-          break;
         }
       }
 
@@ -13279,16 +12767,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           luminanceStoneChallengeInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 846) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 846;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 846:
-          break;
         }
         return this;
       }
@@ -13320,16 +12804,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             luminanceStoneChallengeInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 846) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 846;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 846:
-          break;
         }
         return this;
       }
@@ -13391,16 +12871,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 846) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 846;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 846:
-          break;
         }
         onChanged();
         return luminanceStoneChallengeInfoBuilder_;
@@ -13412,16 +12888,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetLuminanceStoneChallengeInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 846) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 846;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 846:
-          break;
         }
       }
 
@@ -13464,16 +12936,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           targetShootingInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 890) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 890;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 890:
-          break;
         }
         return this;
       }
@@ -13505,16 +12973,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             targetShootingInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 890) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 890;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 890:
-          break;
         }
         return this;
       }
@@ -13576,16 +13040,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 890) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 890;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 890:
-          break;
         }
         onChanged();
         return targetShootingInfoBuilder_;
@@ -13597,16 +13057,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetTargetShootingInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 890) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 890;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 890:
-          break;
         }
       }
 
@@ -13649,16 +13105,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           bounceConjuringInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 946) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 946;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 946:
-          break;
         }
         return this;
       }
@@ -13690,16 +13142,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             bounceConjuringInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 946) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 946;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 946:
-          break;
         }
         return this;
       }
@@ -13761,16 +13209,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 946) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 946;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 946:
-          break;
         }
         onChanged();
         return bounceConjuringInfoBuilder_;
@@ -13782,16 +13226,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetBounceConjuringInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 946) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 946;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 946:
-          break;
         }
       }
 
@@ -13834,16 +13274,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           sorushTrialHitmanInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 983) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 983;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 983:
-          break;
         }
         return this;
       }
@@ -13875,16 +13311,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             sorushTrialHitmanInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 983) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 983;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 983:
-          break;
         }
         return this;
       }
@@ -13946,16 +13378,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 983) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 983;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 983:
-          break;
         }
         onChanged();
         return sorushTrialHitmanInfoBuilder_;
@@ -13967,16 +13395,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetSorushTrialHitmanInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 983) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 983;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 983:
-          break;
         }
       }
 
@@ -14019,16 +13443,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           treasureSeelieInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1104;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 1104:
-          break;
         }
         return this;
       }
@@ -14060,16 +13480,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             treasureSeelieInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1104;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 1104:
-          break;
         }
         return this;
       }
@@ -14131,16 +13547,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1104;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 1104:
-          break;
         }
         onChanged();
         return treasureSeelieInfoBuilder_;
@@ -14152,16 +13564,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetTreasureSeelieInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1104;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 1104:
-          break;
         }
       }
 
@@ -14204,16 +13612,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           fungusFighterCaptureInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1116) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1116;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 1116:
-          break;
         }
         return this;
       }
@@ -14245,16 +13649,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             fungusFighterCaptureInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1116) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1116;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 1116:
-          break;
         }
         return this;
       }
@@ -14316,16 +13716,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1116) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1116;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 1116:
-          break;
         }
         onChanged();
         return fungusFighterCaptureInfoBuilder_;
@@ -14337,16 +13733,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetFungusFighterCaptureInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1116) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1116;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 1116:
-          break;
         }
       }
 
@@ -14389,16 +13781,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           asyncPerformanceInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1139) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1139;
           bitField1_ |= 0x00020000;
-        // fall through
-        case 1139:
-          break;
         }
         return this;
       }
@@ -14430,16 +13818,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             asyncPerformanceInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1139) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1139;
           bitField1_ |= 0x00020000;
-        // fall through
-        case 1139:
-          break;
         }
         return this;
       }
@@ -14501,16 +13885,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1139) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1139;
           bitField1_ |= 0x00020000;
-        // fall through
-        case 1139:
-          break;
         }
         onChanged();
         return asyncPerformanceInfoBuilder_;
@@ -14522,16 +13902,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetAsyncPerformanceInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1139) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1139;
           bitField1_ |= 0x00020000;
-        // fall through
-        case 1139:
-          break;
         }
       }
 
@@ -14574,16 +13950,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           summerTimeV2BoatInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1151) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1151;
           bitField1_ |= 0x00040000;
-        // fall through
-        case 1151:
-          break;
         }
         return this;
       }
@@ -14615,16 +13987,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             summerTimeV2BoatInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1151) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1151;
           bitField1_ |= 0x00040000;
-        // fall through
-        case 1151:
-          break;
         }
         return this;
       }
@@ -14686,16 +14054,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1151) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1151;
           bitField1_ |= 0x00040000;
-        // fall through
-        case 1151:
-          break;
         }
         onChanged();
         return summerTimeV2BoatInfoBuilder_;
@@ -14707,16 +14071,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetSummerTimeV2BoatInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1151) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1151;
           bitField1_ |= 0x00040000;
-        // fall through
-        case 1151:
-          break;
         }
       }
 
@@ -14759,16 +14119,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           teamChainInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1162) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1162;
           bitField1_ |= 0x00080000;
-        // fall through
-        case 1162:
-          break;
         }
         return this;
       }
@@ -14800,16 +14156,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             teamChainInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1162) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1162;
           bitField1_ |= 0x00080000;
-        // fall through
-        case 1162:
-          break;
         }
         return this;
       }
@@ -14871,16 +14223,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1162) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1162;
           bitField1_ |= 0x00080000;
-        // fall through
-        case 1162:
-          break;
         }
         onChanged();
         return teamChainInfoBuilder_;
@@ -14892,16 +14240,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetTeamChainInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1162) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1162;
           bitField1_ |= 0x00080000;
-        // fall through
-        case 1162:
-          break;
         }
       }
 
@@ -14944,16 +14288,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           islandPartySailInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1200) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1200;
           bitField1_ |= 0x00100000;
-        // fall through
-        case 1200:
-          break;
         }
         return this;
       }
@@ -14985,16 +14325,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             islandPartySailInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1200) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1200;
           bitField1_ |= 0x00100000;
-        // fall through
-        case 1200:
-          break;
         }
         return this;
       }
@@ -15056,16 +14392,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1200) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1200;
           bitField1_ |= 0x00100000;
-        // fall through
-        case 1200:
-          break;
         }
         onChanged();
         return islandPartySailInfoBuilder_;
@@ -15077,16 +14409,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetIslandPartySailInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1200) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1200;
           bitField1_ |= 0x00100000;
-        // fall through
-        case 1200:
-          break;
         }
       }
 
@@ -15129,16 +14457,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           crystalLinkInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1389) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1389;
           bitField1_ |= 0x00200000;
-        // fall through
-        case 1389:
-          break;
         }
         return this;
       }
@@ -15170,16 +14494,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             crystalLinkInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1389) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1389;
           bitField1_ |= 0x00200000;
-        // fall through
-        case 1389:
-          break;
         }
         return this;
       }
@@ -15241,16 +14561,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1389) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1389;
           bitField1_ |= 0x00200000;
-        // fall through
-        case 1389:
-          break;
         }
         onChanged();
         return crystalLinkInfoBuilder_;
@@ -15262,16 +14578,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetCrystalLinkInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1389) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1389;
           bitField1_ |= 0x00200000;
-        // fall through
-        case 1389:
-          break;
         }
       }
 
@@ -15314,16 +14626,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           sandwormInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1421) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1421;
           bitField1_ |= 0x00400000;
-        // fall through
-        case 1421:
-          break;
         }
         return this;
       }
@@ -15355,16 +14663,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             sandwormInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1421) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1421;
           bitField1_ |= 0x00400000;
-        // fall through
-        case 1421:
-          break;
         }
         return this;
       }
@@ -15426,16 +14730,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1421) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1421;
           bitField1_ |= 0x00400000;
-        // fall through
-        case 1421:
-          break;
         }
         onChanged();
         return sandwormInfoBuilder_;
@@ -15447,16 +14747,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetSandwormInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1421) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1421;
           bitField1_ |= 0x00400000;
-        // fall through
-        case 1421:
-          break;
         }
       }
 
@@ -15499,16 +14795,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           muqadasPotionInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1456) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1456;
           bitField1_ |= 0x00800000;
-        // fall through
-        case 1456:
-          break;
         }
         return this;
       }
@@ -15540,16 +14832,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             muqadasPotionInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1456) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1456;
           bitField1_ |= 0x00800000;
-        // fall through
-        case 1456:
-          break;
         }
         return this;
       }
@@ -15611,16 +14899,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1456) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1456;
           bitField1_ |= 0x00800000;
-        // fall through
-        case 1456:
-          break;
         }
         onChanged();
         return muqadasPotionInfoBuilder_;
@@ -15632,16 +14916,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetMuqadasPotionInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1456) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1456;
           bitField1_ |= 0x00800000;
-        // fall through
-        case 1456:
-          break;
         }
       }
 
@@ -15684,16 +14964,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           charAmusementInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1494) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1494;
           bitField1_ |= 0x01000000;
-        // fall through
-        case 1494:
-          break;
         }
         return this;
       }
@@ -15725,16 +15001,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             charAmusementInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1494) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1494;
           bitField1_ |= 0x01000000;
-        // fall through
-        case 1494:
-          break;
         }
         return this;
       }
@@ -15796,16 +15068,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1494) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1494;
           bitField1_ |= 0x01000000;
-        // fall through
-        case 1494:
-          break;
         }
         onChanged();
         return charAmusementInfoBuilder_;
@@ -15817,16 +15085,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetCharAmusementInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1494) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1494;
           bitField1_ |= 0x01000000;
-        // fall through
-        case 1494:
-          break;
         }
       }
 
@@ -15869,16 +15133,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           vintageHuntingInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1590) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1590;
           bitField1_ |= 0x02000000;
-        // fall through
-        case 1590:
-          break;
         }
         return this;
       }
@@ -15910,16 +15170,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             vintageHuntingInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1590) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1590;
           bitField1_ |= 0x02000000;
-        // fall through
-        case 1590:
-          break;
         }
         return this;
       }
@@ -15981,16 +15237,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1590) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1590;
           bitField1_ |= 0x02000000;
-        // fall through
-        case 1590:
-          break;
         }
         onChanged();
         return vintageHuntingInfoBuilder_;
@@ -16002,16 +15254,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetVintageHuntingInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1590) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1590;
           bitField1_ |= 0x02000000;
-        // fall through
-        case 1590:
-          break;
         }
       }
 
@@ -16054,16 +15302,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           animalViewInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1609) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1609;
           bitField1_ |= 0x04000000;
-        // fall through
-        case 1609:
-          break;
         }
         return this;
       }
@@ -16095,16 +15339,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             animalViewInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1609) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1609;
           bitField1_ |= 0x04000000;
-        // fall through
-        case 1609:
-          break;
         }
         return this;
       }
@@ -16166,16 +15406,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1609) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1609;
           bitField1_ |= 0x04000000;
-        // fall through
-        case 1609:
-          break;
         }
         onChanged();
         return animalViewInfoBuilder_;
@@ -16187,16 +15423,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetAnimalViewInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1609) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1609;
           bitField1_ |= 0x04000000;
-        // fall through
-        case 1609:
-          break;
         }
       }
 
@@ -16239,16 +15471,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           autoTimeStopInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1615) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1615;
           bitField1_ |= 0x08000000;
-        // fall through
-        case 1615:
-          break;
         }
         return this;
       }
@@ -16280,16 +15508,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             autoTimeStopInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1615) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1615;
           bitField1_ |= 0x08000000;
-        // fall through
-        case 1615:
-          break;
         }
         return this;
       }
@@ -16351,16 +15575,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1615) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1615;
           bitField1_ |= 0x08000000;
-        // fall through
-        case 1615:
-          break;
         }
         onChanged();
         return autoTimeStopInfoBuilder_;
@@ -16372,16 +15592,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetAutoTimeStopInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1615) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1615;
           bitField1_ |= 0x08000000;
-        // fall through
-        case 1615:
-          break;
         }
       }
 
@@ -16424,16 +15640,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           fungusFighterV2InfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1626) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1626;
           bitField1_ |= 0x10000000;
-        // fall through
-        case 1626:
-          break;
         }
         return this;
       }
@@ -16465,16 +15677,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             fungusFighterV2InfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1626) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1626;
           bitField1_ |= 0x10000000;
-        // fall through
-        case 1626:
-          break;
         }
         return this;
       }
@@ -16536,16 +15744,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1626) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1626;
           bitField1_ |= 0x10000000;
-        // fall through
-        case 1626:
-          break;
         }
         onChanged();
         return fungusFighterV2InfoBuilder_;
@@ -16557,16 +15761,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetFungusFighterV2InfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1626) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1626;
           bitField1_ |= 0x10000000;
-        // fall through
-        case 1626:
-          break;
         }
       }
 
@@ -16609,16 +15809,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           buoyantCombatInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1649) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1649;
           bitField1_ |= 0x20000000;
-        // fall through
-        case 1649:
-          break;
         }
         return this;
       }
@@ -16650,16 +15846,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             buoyantCombatInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1649) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1649;
           bitField1_ |= 0x20000000;
-        // fall through
-        case 1649:
-          break;
         }
         return this;
       }
@@ -16721,16 +15913,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1649) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1649;
           bitField1_ |= 0x20000000;
-        // fall through
-        case 1649:
-          break;
         }
         onChanged();
         return buoyantCombatInfoBuilder_;
@@ -16742,16 +15930,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetBuoyantCombatInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1649) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1649;
           bitField1_ |= 0x20000000;
-        // fall through
-        case 1649:
-          break;
         }
       }
 
@@ -16794,16 +15978,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           photoInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1697) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1697;
           bitField1_ |= 0x40000000;
-        // fall through
-        case 1697:
-          break;
         }
         return this;
       }
@@ -16835,16 +16015,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             photoInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1697) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1697;
           bitField1_ |= 0x40000000;
-        // fall through
-        case 1697:
-          break;
         }
         return this;
       }
@@ -16906,16 +16082,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1697) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1697;
           bitField1_ |= 0x40000000;
-        // fall through
-        case 1697:
-          break;
         }
         onChanged();
         return photoInfoBuilder_;
@@ -16927,16 +16099,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetPhotoInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1697) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1697;
           bitField1_ |= 0x40000000;
-        // fall through
-        case 1697:
-          break;
         }
       }
 
@@ -16979,16 +16147,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           fungusFighterV3InfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1723) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1723;
           bitField1_ |= 0x80000000;
-        // fall through
-        case 1723:
-          break;
         }
         return this;
       }
@@ -17020,16 +16184,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             fungusFighterV3InfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1723) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1723;
           bitField1_ |= 0x80000000;
-        // fall through
-        case 1723:
-          break;
         }
         return this;
       }
@@ -17091,16 +16251,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1723) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1723;
           bitField1_ |= 0x80000000;
-        // fall through
-        case 1723:
-          break;
         }
         onChanged();
         return fungusFighterV3InfoBuilder_;
@@ -17112,16 +16268,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetFungusFighterV3InfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1723) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1723;
           bitField1_ |= 0x80000000;
-        // fall through
-        case 1723:
-          break;
         }
       }
 
@@ -17164,16 +16316,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           sumoInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1766) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1766;
           bitField2_ |= 0x00000001;
-        // fall through
-        case 1766:
-          break;
         }
         return this;
       }
@@ -17205,16 +16353,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             sumoInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1766) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1766;
           bitField2_ |= 0x00000001;
-        // fall through
-        case 1766:
-          break;
         }
         return this;
       }
@@ -17276,16 +16420,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1766) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1766;
           bitField2_ |= 0x00000001;
-        // fall through
-        case 1766:
-          break;
         }
         onChanged();
         return sumoInfoBuilder_;
@@ -17297,16 +16437,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetSumoInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1766) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1766;
           bitField2_ |= 0x00000001;
-        // fall through
-        case 1766:
-          break;
         }
       }
 
@@ -17349,16 +16485,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           akaFesArchaeologyInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1794) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1794;
           bitField2_ |= 0x00000002;
-        // fall through
-        case 1794:
-          break;
         }
         return this;
       }
@@ -17390,16 +16522,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             akaFesArchaeologyInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1794) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1794;
           bitField2_ |= 0x00000002;
-        // fall through
-        case 1794:
-          break;
         }
         return this;
       }
@@ -17461,16 +16589,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1794) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1794;
           bitField2_ |= 0x00000002;
-        // fall through
-        case 1794:
-          break;
         }
         onChanged();
         return akaFesArchaeologyInfoBuilder_;
@@ -17482,16 +16606,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetAkaFesArchaeologyInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1794) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1794;
           bitField2_ |= 0x00000002;
-        // fall through
-        case 1794:
-          break;
         }
       }
 
@@ -17534,16 +16654,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           coinCollectInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1857) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1857;
           bitField2_ |= 0x00000004;
-        // fall through
-        case 1857:
-          break;
         }
         return this;
       }
@@ -17575,16 +16691,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             coinCollectInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1857) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1857;
           bitField2_ |= 0x00000004;
-        // fall through
-        case 1857:
-          break;
         }
         return this;
       }
@@ -17646,16 +16758,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1857) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1857;
           bitField2_ |= 0x00000004;
-        // fall through
-        case 1857:
-          break;
         }
         onChanged();
         return coinCollectInfoBuilder_;
@@ -17667,16 +16775,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetCoinCollectInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1857) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1857;
           bitField2_ |= 0x00000004;
-        // fall through
-        case 1857:
-          break;
         }
       }
 
@@ -17719,16 +16823,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           fungusFighterTrainingInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1866) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1866;
           bitField2_ |= 0x00000008;
-        // fall through
-        case 1866:
-          break;
         }
         return this;
       }
@@ -17760,16 +16860,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             fungusFighterTrainingInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1866) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1866;
           bitField2_ |= 0x00000008;
-        // fall through
-        case 1866:
-          break;
         }
         return this;
       }
@@ -17831,16 +16927,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1866) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1866;
           bitField2_ |= 0x00000008;
-        // fall through
-        case 1866:
-          break;
         }
         onChanged();
         return fungusFighterTrainingInfoBuilder_;
@@ -17852,16 +16944,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetFungusFighterTrainingInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1866) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1866;
           bitField2_ |= 0x00000008;
-        // fall through
-        case 1866:
-          break;
         }
       }
 
@@ -17904,16 +16992,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           slimeCannonInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1879) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1879;
           bitField2_ |= 0x00000010;
-        // fall through
-        case 1879:
-          break;
         }
         return this;
       }
@@ -17945,16 +17029,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             slimeCannonInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1879) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1879;
           bitField2_ |= 0x00000010;
-        // fall through
-        case 1879:
-          break;
         }
         return this;
       }
@@ -18016,16 +17096,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1879) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1879;
           bitField2_ |= 0x00000010;
-        // fall through
-        case 1879:
-          break;
         }
         onChanged();
         return slimeCannonInfoBuilder_;
@@ -18037,16 +17113,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetSlimeCannonInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1879) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1879;
           bitField2_ |= 0x00000010;
-        // fall through
-        case 1879:
-          break;
         }
       }
 
@@ -18089,16 +17161,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           salvagePreventInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1957) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1957;
           bitField2_ |= 0x00000020;
-        // fall through
-        case 1957:
-          break;
         }
         return this;
       }
@@ -18130,16 +17198,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             salvagePreventInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1957) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1957;
           bitField2_ |= 0x00000020;
-        // fall through
-        case 1957:
-          break;
         }
         return this;
       }
@@ -18201,16 +17265,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1957) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1957;
           bitField2_ |= 0x00000020;
-        // fall through
-        case 1957:
-          break;
         }
         onChanged();
         return salvagePreventInfoBuilder_;
@@ -18222,16 +17282,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetSalvagePreventInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1957) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1957;
           bitField2_ |= 0x00000020;
-        // fall through
-        case 1957:
-          break;
         }
       }
 
@@ -18274,16 +17330,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           irodoriMasterInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1973) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1973;
           bitField2_ |= 0x00000040;
-        // fall through
-        case 1973:
-          break;
         }
         return this;
       }
@@ -18315,16 +17367,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             irodoriMasterInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1973) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1973;
           bitField2_ |= 0x00000040;
-        // fall through
-        case 1973:
-          break;
         }
         return this;
       }
@@ -18386,16 +17434,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1973) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1973;
           bitField2_ |= 0x00000040;
-        // fall through
-        case 1973:
-          break;
         }
         onChanged();
         return irodoriMasterInfoBuilder_;
@@ -18407,16 +17451,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetIrodoriMasterInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1973) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1973;
           bitField2_ |= 0x00000040;
-        // fall through
-        case 1973:
-          break;
         }
       }
 
@@ -18459,16 +17499,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         } else {
           remusArenaInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2005) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2005;
           bitField2_ |= 0x00000080;
-        // fall through
-        case 2005:
-          break;
         }
         return this;
       }
@@ -18500,16 +17536,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             remusArenaInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2005) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2005;
           bitField2_ |= 0x00000080;
-        // fall through
-        case 2005:
-          break;
         }
         return this;
       }
@@ -18571,16 +17603,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2005) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2005;
           bitField2_ |= 0x00000080;
-        // fall through
-        case 2005:
-          break;
         }
         onChanged();
         return remusArenaInfoBuilder_;
@@ -18592,16 +17620,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetRemusArenaInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2005) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2005;
           bitField2_ |= 0x00000080;
-        // fall through
-        case 2005:
-          break;
         }
       }
 

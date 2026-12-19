@@ -1045,16 +1045,12 @@ public final class GetSearchUgcRecordBriefInfoRspOuterClass extends com.google.p
         } else {
           musicBriefInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 8:
-          break;
         }
         return this;
       }
@@ -1086,16 +1082,12 @@ public final class GetSearchUgcRecordBriefInfoRspOuterClass extends com.google.p
             musicBriefInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 8:
-          break;
         }
         return this;
       }
@@ -1157,16 +1149,12 @@ public final class GetSearchUgcRecordBriefInfoRspOuterClass extends com.google.p
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 8:
-          break;
         }
         onChanged();
         return musicBriefInfoBuilder_;
@@ -1178,16 +1166,12 @@ public final class GetSearchUgcRecordBriefInfoRspOuterClass extends com.google.p
         input.readMessage(
             internalGetMusicBriefInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 8:
-          break;
         }
       }
 
@@ -1230,16 +1214,12 @@ public final class GetSearchUgcRecordBriefInfoRspOuterClass extends com.google.p
         } else {
           lanV5CardBriefInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -1271,16 +1251,12 @@ public final class GetSearchUgcRecordBriefInfoRspOuterClass extends com.google.p
             lanV5CardBriefInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -1342,16 +1318,12 @@ public final class GetSearchUgcRecordBriefInfoRspOuterClass extends com.google.p
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return lanV5CardBriefInfoBuilder_;
@@ -1363,16 +1335,12 @@ public final class GetSearchUgcRecordBriefInfoRspOuterClass extends com.google.p
         input.readMessage(
             internalGetLanV5CardBriefInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 13:
-          break;
         }
       }
 

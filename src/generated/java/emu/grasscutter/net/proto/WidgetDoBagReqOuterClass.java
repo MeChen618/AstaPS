@@ -723,16 +723,12 @@ public final class WidgetDoBagReqOuterClass extends com.google.protobuf.Generate
         } else {
           locationInfoBuilder_.setMessage(value);
         }
-        switch (opInfoCase_) {
-        default:
-          clearOpInfoHasBits();
-        // fall through
-        case 0:
+        if (opInfoCase_ != 863) {
+          if (opInfoCase_ != 0) {
+            clearOpInfoHasBits();
+          }
           opInfoCase_ = 863;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 863:
-          break;
         }
         return this;
       }
@@ -764,16 +760,12 @@ public final class WidgetDoBagReqOuterClass extends com.google.protobuf.Generate
             locationInfoBuilder_.setMessage(value);
           }
         }
-        switch (opInfoCase_) {
-        default:
-          clearOpInfoHasBits();
-        // fall through
-        case 0:
+        if (opInfoCase_ != 863) {
+          if (opInfoCase_ != 0) {
+            clearOpInfoHasBits();
+          }
           opInfoCase_ = 863;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 863:
-          break;
         }
         return this;
       }
@@ -835,16 +827,12 @@ public final class WidgetDoBagReqOuterClass extends com.google.protobuf.Generate
                   isClean());
           opInfo_ = null;
         }
-        switch (opInfoCase_) {
-        default:
-          clearOpInfoHasBits();
-        // fall through
-        case 0:
+        if (opInfoCase_ != 863) {
+          if (opInfoCase_ != 0) {
+            clearOpInfoHasBits();
+          }
           opInfoCase_ = 863;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 863:
-          break;
         }
         onChanged();
         return locationInfoBuilder_;
@@ -856,16 +844,12 @@ public final class WidgetDoBagReqOuterClass extends com.google.protobuf.Generate
         input.readMessage(
             internalGetLocationInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (opInfoCase_) {
-        default:
-          clearOpInfoHasBits();
-        // fall through
-        case 0:
+        if (opInfoCase_ != 863) {
+          if (opInfoCase_ != 0) {
+            clearOpInfoHasBits();
+          }
           opInfoCase_ = 863;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 863:
-          break;
         }
       }
 
@@ -908,16 +892,12 @@ public final class WidgetDoBagReqOuterClass extends com.google.protobuf.Generate
         } else {
           widgetCreatorInfoBuilder_.setMessage(value);
         }
-        switch (opInfoCase_) {
-        default:
-          clearOpInfoHasBits();
-        // fall through
-        case 0:
+        if (opInfoCase_ != 1801) {
+          if (opInfoCase_ != 0) {
+            clearOpInfoHasBits();
+          }
           opInfoCase_ = 1801;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1801:
-          break;
         }
         return this;
       }
@@ -949,16 +929,12 @@ public final class WidgetDoBagReqOuterClass extends com.google.protobuf.Generate
             widgetCreatorInfoBuilder_.setMessage(value);
           }
         }
-        switch (opInfoCase_) {
-        default:
-          clearOpInfoHasBits();
-        // fall through
-        case 0:
+        if (opInfoCase_ != 1801) {
+          if (opInfoCase_ != 0) {
+            clearOpInfoHasBits();
+          }
           opInfoCase_ = 1801;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1801:
-          break;
         }
         return this;
       }
@@ -1020,16 +996,12 @@ public final class WidgetDoBagReqOuterClass extends com.google.protobuf.Generate
                   isClean());
           opInfo_ = null;
         }
-        switch (opInfoCase_) {
-        default:
-          clearOpInfoHasBits();
-        // fall through
-        case 0:
+        if (opInfoCase_ != 1801) {
+          if (opInfoCase_ != 0) {
+            clearOpInfoHasBits();
+          }
           opInfoCase_ = 1801;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1801:
-          break;
         }
         onChanged();
         return widgetCreatorInfoBuilder_;
@@ -1041,16 +1013,12 @@ public final class WidgetDoBagReqOuterClass extends com.google.protobuf.Generate
         input.readMessage(
             internalGetWidgetCreatorInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (opInfoCase_) {
-        default:
-          clearOpInfoHasBits();
-        // fall through
-        case 0:
+        if (opInfoCase_ != 1801) {
+          if (opInfoCase_ != 0) {
+            clearOpInfoHasBits();
+          }
           opInfoCase_ = 1801;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1801:
-          break;
         }
       }
 

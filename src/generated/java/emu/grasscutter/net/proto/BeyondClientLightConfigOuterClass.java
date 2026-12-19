@@ -1324,16 +1324,12 @@ public final class BeyondClientLightConfigOuterClass extends com.google.protobuf
         } else {
           pointLightConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 51) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 51;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 51:
-          break;
         }
         return this;
       }
@@ -1365,16 +1361,12 @@ public final class BeyondClientLightConfigOuterClass extends com.google.protobuf
             pointLightConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 51) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 51;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 51:
-          break;
         }
         return this;
       }
@@ -1436,16 +1428,12 @@ public final class BeyondClientLightConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 51) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 51;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 51:
-          break;
         }
         onChanged();
         return pointLightConfigBuilder_;
@@ -1457,16 +1445,12 @@ public final class BeyondClientLightConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetPointLightConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 51) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 51;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 51:
-          break;
         }
       }
 
@@ -1509,16 +1493,12 @@ public final class BeyondClientLightConfigOuterClass extends com.google.protobuf
         } else {
           spotLightConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 52) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 52;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 52:
-          break;
         }
         return this;
       }
@@ -1550,16 +1530,12 @@ public final class BeyondClientLightConfigOuterClass extends com.google.protobuf
             spotLightConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 52) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 52;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 52:
-          break;
         }
         return this;
       }
@@ -1621,16 +1597,12 @@ public final class BeyondClientLightConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 52) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 52;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 52:
-          break;
         }
         onChanged();
         return spotLightConfigBuilder_;
@@ -1642,16 +1614,12 @@ public final class BeyondClientLightConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetSpotLightConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 52) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 52;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 52:
-          break;
         }
       }
 

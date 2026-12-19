@@ -1720,16 +1720,12 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         } else {
           channellerSlabLoopDungeonResultInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 251) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 251;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 251:
-          break;
         }
         return this;
       }
@@ -1761,16 +1757,12 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
             channellerSlabLoopDungeonResultInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 251) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 251;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 251:
-          break;
         }
         return this;
       }
@@ -1832,16 +1824,12 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 251) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 251;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 251:
-          break;
         }
         onChanged();
         return channellerSlabLoopDungeonResultInfoBuilder_;
@@ -1853,16 +1841,12 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         input.readMessage(
             internalGetChannellerSlabLoopDungeonResultInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 251) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 251;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 251:
-          break;
         }
       }
 
@@ -1905,16 +1889,12 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         } else {
           potionDungeonResultInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 280) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 280;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 280:
-          break;
         }
         return this;
       }
@@ -1946,16 +1926,12 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
             potionDungeonResultInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 280) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 280;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 280:
-          break;
         }
         return this;
       }
@@ -2017,16 +1993,12 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 280) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 280;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 280:
-          break;
         }
         onChanged();
         return potionDungeonResultInfoBuilder_;
@@ -2038,16 +2010,12 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         input.readMessage(
             internalGetPotionDungeonResultInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 280) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 280;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 280:
-          break;
         }
       }
 
@@ -2090,16 +2058,12 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         } else {
           effigyChallengeDungeonResultInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 840) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 840;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 840:
-          break;
         }
         return this;
       }
@@ -2131,16 +2095,12 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
             effigyChallengeDungeonResultInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 840) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 840;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 840:
-          break;
         }
         return this;
       }
@@ -2202,16 +2162,12 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 840) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 840;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 840:
-          break;
         }
         onChanged();
         return effigyChallengeDungeonResultInfoBuilder_;
@@ -2223,16 +2179,12 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         input.readMessage(
             internalGetEffigyChallengeDungeonResultInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 840) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 840;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 840:
-          break;
         }
       }
 
@@ -2275,16 +2227,12 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         } else {
           customDungeonResultInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1142) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1142;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1142:
-          break;
         }
         return this;
       }
@@ -2316,16 +2264,12 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
             customDungeonResultInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1142) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1142;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1142:
-          break;
         }
         return this;
       }
@@ -2387,16 +2331,12 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1142) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1142;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1142:
-          break;
         }
         onChanged();
         return customDungeonResultInfoBuilder_;
@@ -2408,16 +2348,12 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         input.readMessage(
             internalGetCustomDungeonResultInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1142) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1142;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1142:
-          break;
         }
       }
 

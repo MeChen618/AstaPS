@@ -2696,16 +2696,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         } else {
           valueUintBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -2737,16 +2733,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
             valueUintBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -2808,16 +2800,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 101:
-          break;
         }
         onChanged();
         return valueUintBuilder_;
@@ -2829,16 +2817,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetValueUintFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 101:
-          break;
         }
       }
 
@@ -2881,16 +2865,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         } else {
           valueIntBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 102:
-          break;
         }
         return this;
       }
@@ -2922,16 +2902,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
             valueIntBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 102:
-          break;
         }
         return this;
       }
@@ -2993,16 +2969,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 102:
-          break;
         }
         onChanged();
         return valueIntBuilder_;
@@ -3014,16 +2986,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetValueIntFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 102:
-          break;
         }
       }
 
@@ -3066,16 +3034,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         } else {
           valueBoolBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 103:
-          break;
         }
         return this;
       }
@@ -3107,16 +3071,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
             valueBoolBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 103:
-          break;
         }
         return this;
       }
@@ -3178,16 +3138,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 103:
-          break;
         }
         onChanged();
         return valueBoolBuilder_;
@@ -3199,16 +3155,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetValueBoolFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 103:
-          break;
         }
       }
 
@@ -3251,16 +3203,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         } else {
           valueFloatBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 104;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 104:
-          break;
         }
         return this;
       }
@@ -3292,16 +3240,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
             valueFloatBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 104;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 104:
-          break;
         }
         return this;
       }
@@ -3363,16 +3307,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 104;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 104:
-          break;
         }
         onChanged();
         return valueFloatBuilder_;
@@ -3384,16 +3324,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetValueFloatFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 104;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 104:
-          break;
         }
       }
 
@@ -3436,16 +3372,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         } else {
           valueStringBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 105) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 105;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 105:
-          break;
         }
         return this;
       }
@@ -3477,16 +3409,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
             valueStringBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 105) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 105;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 105:
-          break;
         }
         return this;
       }
@@ -3548,16 +3476,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 105) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 105;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 105:
-          break;
         }
         onChanged();
         return valueStringBuilder_;
@@ -3569,16 +3493,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetValueStringFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 105) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 105;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 105:
-          break;
         }
       }
 
@@ -3621,16 +3541,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         } else {
           valueEnumBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 106) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 106;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 106:
-          break;
         }
         return this;
       }
@@ -3662,16 +3578,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
             valueEnumBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 106) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 106;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 106:
-          break;
         }
         return this;
       }
@@ -3733,16 +3645,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 106) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 106;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 106:
-          break;
         }
         onChanged();
         return valueEnumBuilder_;
@@ -3754,16 +3662,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetValueEnumFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 106) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 106;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 106:
-          break;
         }
       }
 
@@ -3806,16 +3710,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         } else {
           valueVectorBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 107) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 107;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 107:
-          break;
         }
         return this;
       }
@@ -3847,16 +3747,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
             valueVectorBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 107) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 107;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 107:
-          break;
         }
         return this;
       }
@@ -3918,16 +3814,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 107) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 107;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 107:
-          break;
         }
         onChanged();
         return valueVectorBuilder_;
@@ -3939,16 +3831,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetValueVectorFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 107) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 107;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 107:
-          break;
         }
       }
 
@@ -3991,16 +3879,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         } else {
           valueStructBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 108) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 108;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 108:
-          break;
         }
         return this;
       }
@@ -4032,16 +3916,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
             valueStructBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 108) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 108;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 108:
-          break;
         }
         return this;
       }
@@ -4103,16 +3983,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 108) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 108;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 108:
-          break;
         }
         onChanged();
         return valueStructBuilder_;
@@ -4124,16 +4000,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetValueStructFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 108) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 108;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 108:
-          break;
         }
       }
 
@@ -4176,16 +4048,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         } else {
           valueListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 109) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 109;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 109:
-          break;
         }
         return this;
       }
@@ -4217,16 +4085,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
             valueListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 109) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 109;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 109:
-          break;
         }
         return this;
       }
@@ -4288,16 +4152,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 109) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 109;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 109:
-          break;
         }
         onChanged();
         return valueListBuilder_;
@@ -4309,16 +4169,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetValueListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 109) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 109;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 109:
-          break;
         }
       }
 
@@ -4361,16 +4217,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         } else {
           valueGenericsBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 110) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 110;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 110:
-          break;
         }
         return this;
       }
@@ -4402,16 +4254,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
             valueGenericsBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 110) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 110;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 110:
-          break;
         }
         return this;
       }
@@ -4473,16 +4321,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 110) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 110;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 110:
-          break;
         }
         onChanged();
         return valueGenericsBuilder_;
@@ -4494,16 +4338,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetValueGenericsFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 110) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 110;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 110:
-          break;
         }
       }
 
@@ -4546,16 +4386,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         } else {
           valueServerParamKvPairBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 111) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 111;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 111:
-          break;
         }
         return this;
       }
@@ -4587,16 +4423,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
             valueServerParamKvPairBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 111) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 111;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 111:
-          break;
         }
         return this;
       }
@@ -4658,16 +4490,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 111) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 111;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 111:
-          break;
         }
         onChanged();
         return valueServerParamKvPairBuilder_;
@@ -4679,16 +4507,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetValueServerParamKvPairFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 111) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 111;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 111:
-          break;
         }
       }
 
@@ -4731,16 +4555,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         } else {
           valueServerParamDictionaryBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 112) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 112;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 112:
-          break;
         }
         return this;
       }
@@ -4772,16 +4592,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
             valueServerParamDictionaryBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 112) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 112;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 112:
-          break;
         }
         return this;
       }
@@ -4843,16 +4659,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 112) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 112;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 112:
-          break;
         }
         onChanged();
         return valueServerParamDictionaryBuilder_;
@@ -4864,16 +4676,12 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetValueServerParamDictionaryFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 112) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 112;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 112:
-          break;
         }
       }
 

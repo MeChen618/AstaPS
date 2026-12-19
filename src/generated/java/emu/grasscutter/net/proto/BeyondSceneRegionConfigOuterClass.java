@@ -1218,16 +1218,12 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
        */
       public Builder setSphereRadius(float value) {
 
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 730) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 730;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 730:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -1250,16 +1246,12 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         detail_ = input.readFloat();
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 730) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 730;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 730:
-          break;
         }
       }
 
@@ -1302,16 +1294,12 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
         } else {
           cubicSizeBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 849) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 849;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 849:
-          break;
         }
         return this;
       }
@@ -1343,16 +1331,12 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
             cubicSizeBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 849) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 849;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 849:
-          break;
         }
         return this;
       }
@@ -1414,16 +1398,12 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 849) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 849;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 849:
-          break;
         }
         onChanged();
         return cubicSizeBuilder_;
@@ -1435,16 +1415,12 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetCubicSizeFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 849) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 849;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 849:
-          break;
         }
       }
 
@@ -1487,16 +1463,12 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
         } else {
           polygonSizeBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1051) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1051;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1051:
-          break;
         }
         return this;
       }
@@ -1528,16 +1500,12 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
             polygonSizeBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1051) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1051;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1051:
-          break;
         }
         return this;
       }
@@ -1599,16 +1567,12 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1051) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1051;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1051:
-          break;
         }
         onChanged();
         return polygonSizeBuilder_;
@@ -1620,16 +1584,12 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetPolygonSizeFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1051) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1051;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1051:
-          break;
         }
       }
 
@@ -1672,16 +1632,12 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
         } else {
           cylinderSizeBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1910) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1910;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 1910:
-          break;
         }
         return this;
       }
@@ -1713,16 +1669,12 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
             cylinderSizeBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1910) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1910;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 1910:
-          break;
         }
         return this;
       }
@@ -1784,16 +1736,12 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1910) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1910;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 1910:
-          break;
         }
         onChanged();
         return cylinderSizeBuilder_;
@@ -1805,16 +1753,12 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetCylinderSizeFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1910) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1910;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 1910:
-          break;
         }
       }
 

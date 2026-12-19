@@ -3039,16 +3039,12 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
         } else {
           sendSignalBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 9:
-          break;
         }
         return this;
       }
@@ -3080,16 +3076,12 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
             sendSignalBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 9:
-          break;
         }
         return this;
       }
@@ -3151,16 +3143,12 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 9:
-          break;
         }
         onChanged();
         return sendSignalBuilder_;
@@ -3172,16 +3160,12 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
         input.readMessage(
             internalGetSendSignalFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 9:
-          break;
         }
       }
 
@@ -3224,16 +3208,12 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
         } else {
           triggerAttackEventBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -3265,16 +3245,12 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
             triggerAttackEventBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -3336,16 +3312,12 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 10:
-          break;
         }
         onChanged();
         return triggerAttackEventBuilder_;
@@ -3357,16 +3329,12 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
         input.readMessage(
             internalGetTriggerAttackEventFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 10:
-          break;
         }
       }
 

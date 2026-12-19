@@ -1815,16 +1815,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         } else {
           beyondClientFrogprintConfigTemplateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1856,16 +1852,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
             beyondClientFrogprintConfigTemplateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1927,16 +1919,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return beyondClientFrogprintConfigTemplateBuilder_;
@@ -1948,16 +1936,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         input.readMessage(
             internalGetBeyondClientFrogprintConfigTemplateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -2000,16 +1984,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         } else {
           beyondClientNameplateConfigTemplateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -2041,16 +2021,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
             beyondClientNameplateConfigTemplateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -2112,16 +2088,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return beyondClientNameplateConfigTemplateBuilder_;
@@ -2133,16 +2105,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         input.readMessage(
             internalGetBeyondClientNameplateConfigTemplateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -2185,16 +2153,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         } else {
           beyondClientTalkConfigTemplateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -2226,16 +2190,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
             beyondClientTalkConfigTemplateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -2297,16 +2257,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return beyondClientTalkConfigTemplateBuilder_;
@@ -2318,16 +2274,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         input.readMessage(
             internalGetBeyondClientTalkConfigTemplateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 14:
-          break;
         }
       }
 
@@ -2370,16 +2322,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         } else {
           beyondClientRichtextConfigTemplateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -2411,16 +2359,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
             beyondClientRichtextConfigTemplateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -2482,16 +2426,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 15:
-          break;
         }
         onChanged();
         return beyondClientRichtextConfigTemplateBuilder_;
@@ -2503,16 +2443,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         input.readMessage(
             internalGetBeyondClientRichtextConfigTemplateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 15:
-          break;
         }
       }
 
@@ -2555,16 +2491,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         } else {
           beyondClientMinimapMarkConfigTemplateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -2596,16 +2528,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
             beyondClientMinimapMarkConfigTemplateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -2667,16 +2595,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 16:
-          break;
         }
         onChanged();
         return beyondClientMinimapMarkConfigTemplateBuilder_;
@@ -2688,16 +2612,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         input.readMessage(
             internalGetBeyondClientMinimapMarkConfigTemplateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 16:
-          break;
         }
       }
 
@@ -2740,16 +2660,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         } else {
           beyondClientEnvironmentConfigTemplateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -2781,16 +2697,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
             beyondClientEnvironmentConfigTemplateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -2852,16 +2764,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 17:
-          break;
         }
         onChanged();
         return beyondClientEnvironmentConfigTemplateBuilder_;
@@ -2873,16 +2781,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         input.readMessage(
             internalGetBeyondClientEnvironmentConfigTemplateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 17:
-          break;
         }
       }
 
@@ -2925,16 +2829,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         } else {
           beyondClientLightConfigTemplateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -2966,16 +2866,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
             beyondClientLightConfigTemplateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -3037,16 +2933,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 18:
-          break;
         }
         onChanged();
         return beyondClientLightConfigTemplateBuilder_;
@@ -3058,16 +2950,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         input.readMessage(
             internalGetBeyondClientLightConfigTemplateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 18:
-          break;
         }
       }
 
@@ -3110,16 +2998,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         } else {
           beyondClientMonsterCustomSkillConfigTemplateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 19:
-          break;
         }
         return this;
       }
@@ -3151,16 +3035,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
             beyondClientMonsterCustomSkillConfigTemplateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 19:
-          break;
         }
         return this;
       }
@@ -3222,16 +3102,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 19:
-          break;
         }
         onChanged();
         return beyondClientMonsterCustomSkillConfigTemplateBuilder_;
@@ -3243,16 +3119,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         input.readMessage(
             internalGetBeyondClientMonsterCustomSkillConfigTemplateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 19:
-          break;
         }
       }
 
@@ -3295,16 +3167,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         } else {
           beyondClientEntityAiConfigTemplateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 20:
-          break;
         }
         return this;
       }
@@ -3336,16 +3204,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
             beyondClientEntityAiConfigTemplateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 20:
-          break;
         }
         return this;
       }
@@ -3407,16 +3271,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 20:
-          break;
         }
         onChanged();
         return beyondClientEntityAiConfigTemplateBuilder_;
@@ -3428,16 +3288,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         input.readMessage(
             internalGetBeyondClientEntityAiConfigTemplateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 20:
-          break;
         }
       }
 
@@ -3480,16 +3336,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         } else {
           beyondClientEntityGlobalValueConfigTemplateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -3521,16 +3373,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
             beyondClientEntityGlobalValueConfigTemplateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -3592,16 +3440,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 21:
-          break;
         }
         onChanged();
         return beyondClientEntityGlobalValueConfigTemplateBuilder_;
@@ -3613,16 +3457,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         input.readMessage(
             internalGetBeyondClientEntityGlobalValueConfigTemplateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 21:
-          break;
         }
       }
 
@@ -3665,16 +3505,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         } else {
           beyondClientEffectTimelineConfigTemplateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 32:
-          break;
         }
         return this;
       }
@@ -3706,16 +3542,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
             beyondClientEffectTimelineConfigTemplateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 32:
-          break;
         }
         return this;
       }
@@ -3777,16 +3609,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 32:
-          break;
         }
         onChanged();
         return beyondClientEffectTimelineConfigTemplateBuilder_;
@@ -3798,16 +3626,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         input.readMessage(
             internalGetBeyondClientEffectTimelineConfigTemplateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 32:
-          break;
         }
       }
 
@@ -3850,16 +3674,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         } else {
           beyondClientCustomSkillConfigTemplateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 33:
-          break;
         }
         return this;
       }
@@ -3891,16 +3711,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
             beyondClientCustomSkillConfigTemplateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 33:
-          break;
         }
         return this;
       }
@@ -3962,16 +3778,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 33:
-          break;
         }
         onChanged();
         return beyondClientCustomSkillConfigTemplateBuilder_;
@@ -3983,16 +3795,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         input.readMessage(
             internalGetBeyondClientCustomSkillConfigTemplateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 33:
-          break;
         }
       }
 
@@ -4035,16 +3843,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         } else {
           beyondClientVehicleBasicParamConfigTemplateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 35:
-          break;
         }
         return this;
       }
@@ -4076,16 +3880,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
             beyondClientVehicleBasicParamConfigTemplateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 35:
-          break;
         }
         return this;
       }
@@ -4147,16 +3947,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 35:
-          break;
         }
         onChanged();
         return beyondClientVehicleBasicParamConfigTemplateBuilder_;
@@ -4168,16 +3964,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         input.readMessage(
             internalGetBeyondClientVehicleBasicParamConfigTemplateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 35:
-          break;
         }
       }
 
@@ -4220,16 +4012,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         } else {
           beyondClientCombatInfoFilterConfigTemplateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 36:
-          break;
         }
         return this;
       }
@@ -4261,16 +4049,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
             beyondClientCombatInfoFilterConfigTemplateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 36:
-          break;
         }
         return this;
       }
@@ -4332,16 +4116,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 36:
-          break;
         }
         onChanged();
         return beyondClientCombatInfoFilterConfigTemplateBuilder_;
@@ -4353,16 +4133,12 @@ public final class BeyondClientConfigTemplatePayloadOuterClass extends com.googl
         input.readMessage(
             internalGetBeyondClientCombatInfoFilterConfigTemplateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 36:
-          break;
         }
       }
 

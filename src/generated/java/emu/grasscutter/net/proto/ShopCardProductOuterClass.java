@@ -2349,16 +2349,12 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
         } else {
           resinCardBuilder_.setMessage(value);
         }
-        switch (extraCardDataCase_) {
-        default:
-          clearExtraCardDataHasBits();
-        // fall through
-        case 0:
+        if (extraCardDataCase_ != 101) {
+          if (extraCardDataCase_ != 0) {
+            clearExtraCardDataHasBits();
+          }
           extraCardDataCase_ = 101;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -2390,16 +2386,12 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
             resinCardBuilder_.setMessage(value);
           }
         }
-        switch (extraCardDataCase_) {
-        default:
-          clearExtraCardDataHasBits();
-        // fall through
-        case 0:
+        if (extraCardDataCase_ != 101) {
+          if (extraCardDataCase_ != 0) {
+            clearExtraCardDataHasBits();
+          }
           extraCardDataCase_ = 101;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -2461,16 +2453,12 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
                   isClean());
           extraCardData_ = null;
         }
-        switch (extraCardDataCase_) {
-        default:
-          clearExtraCardDataHasBits();
-        // fall through
-        case 0:
+        if (extraCardDataCase_ != 101) {
+          if (extraCardDataCase_ != 0) {
+            clearExtraCardDataHasBits();
+          }
           extraCardDataCase_ = 101;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 101:
-          break;
         }
         onChanged();
         return resinCardBuilder_;
@@ -2482,16 +2470,12 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
         input.readMessage(
             internalGetResinCardFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (extraCardDataCase_) {
-        default:
-          clearExtraCardDataHasBits();
-        // fall through
-        case 0:
+        if (extraCardDataCase_ != 101) {
+          if (extraCardDataCase_ != 0) {
+            clearExtraCardDataHasBits();
+          }
           extraCardDataCase_ = 101;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 101:
-          break;
         }
       }
 

@@ -642,16 +642,12 @@ public final class AbilityMixinAbsorbThrowOuterClass extends com.google.protobuf
         } else {
           absorbOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -683,16 +679,12 @@ public final class AbilityMixinAbsorbThrowOuterClass extends com.google.protobuf
             absorbOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -754,16 +746,12 @@ public final class AbilityMixinAbsorbThrowOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 3:
-          break;
         }
         onChanged();
         return absorbOpBuilder_;
@@ -775,16 +763,12 @@ public final class AbilityMixinAbsorbThrowOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetAbsorbOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 3:
-          break;
         }
       }
 
@@ -827,16 +811,12 @@ public final class AbilityMixinAbsorbThrowOuterClass extends com.google.protobuf
         } else {
           throwOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -868,16 +848,12 @@ public final class AbilityMixinAbsorbThrowOuterClass extends com.google.protobuf
             throwOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -939,16 +915,12 @@ public final class AbilityMixinAbsorbThrowOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 10:
-          break;
         }
         onChanged();
         return throwOpBuilder_;
@@ -960,16 +932,12 @@ public final class AbilityMixinAbsorbThrowOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetThrowOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 10:
-          break;
         }
       }
 

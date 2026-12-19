@@ -1648,16 +1648,12 @@ public final class BeyondUiTextConfigOuterClass extends com.google.protobuf.Gene
         } else {
           dragTextBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 62) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 62;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 62:
-          break;
         }
         return this;
       }
@@ -1689,16 +1685,12 @@ public final class BeyondUiTextConfigOuterClass extends com.google.protobuf.Gene
             dragTextBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 62) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 62;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 62:
-          break;
         }
         return this;
       }
@@ -1760,16 +1752,12 @@ public final class BeyondUiTextConfigOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 62) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 62;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 62:
-          break;
         }
         onChanged();
         return dragTextBuilder_;
@@ -1781,16 +1769,12 @@ public final class BeyondUiTextConfigOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetDragTextFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 62) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 62;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 62:
-          break;
         }
       }
 

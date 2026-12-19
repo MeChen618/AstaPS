@@ -1163,16 +1163,12 @@ public final class MassiveEntityElementOpBatchNotifyOuterClass extends com.googl
         } else {
           shapeBoxBuilder_.setMessage(value);
         }
-        switch (checkShapeCase_) {
-        default:
-          clearCheckShapeHasBits();
-        // fall through
-        case 0:
+        if (checkShapeCase_ != 5) {
+          if (checkShapeCase_ != 0) {
+            clearCheckShapeHasBits();
+          }
           checkShapeCase_ = 5;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -1204,16 +1200,12 @@ public final class MassiveEntityElementOpBatchNotifyOuterClass extends com.googl
             shapeBoxBuilder_.setMessage(value);
           }
         }
-        switch (checkShapeCase_) {
-        default:
-          clearCheckShapeHasBits();
-        // fall through
-        case 0:
+        if (checkShapeCase_ != 5) {
+          if (checkShapeCase_ != 0) {
+            clearCheckShapeHasBits();
+          }
           checkShapeCase_ = 5;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -1275,16 +1267,12 @@ public final class MassiveEntityElementOpBatchNotifyOuterClass extends com.googl
                   isClean());
           checkShape_ = null;
         }
-        switch (checkShapeCase_) {
-        default:
-          clearCheckShapeHasBits();
-        // fall through
-        case 0:
+        if (checkShapeCase_ != 5) {
+          if (checkShapeCase_ != 0) {
+            clearCheckShapeHasBits();
+          }
           checkShapeCase_ = 5;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 5:
-          break;
         }
         onChanged();
         return shapeBoxBuilder_;
@@ -1296,16 +1284,12 @@ public final class MassiveEntityElementOpBatchNotifyOuterClass extends com.googl
         input.readMessage(
             internalGetShapeBoxFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (checkShapeCase_) {
-        default:
-          clearCheckShapeHasBits();
-        // fall through
-        case 0:
+        if (checkShapeCase_ != 5) {
+          if (checkShapeCase_ != 0) {
+            clearCheckShapeHasBits();
+          }
           checkShapeCase_ = 5;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 5:
-          break;
         }
       }
 
@@ -1348,16 +1332,12 @@ public final class MassiveEntityElementOpBatchNotifyOuterClass extends com.googl
         } else {
           shapeSphereBuilder_.setMessage(value);
         }
-        switch (checkShapeCase_) {
-        default:
-          clearCheckShapeHasBits();
-        // fall through
-        case 0:
+        if (checkShapeCase_ != 8) {
+          if (checkShapeCase_ != 0) {
+            clearCheckShapeHasBits();
+          }
           checkShapeCase_ = 8;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 8:
-          break;
         }
         return this;
       }
@@ -1389,16 +1369,12 @@ public final class MassiveEntityElementOpBatchNotifyOuterClass extends com.googl
             shapeSphereBuilder_.setMessage(value);
           }
         }
-        switch (checkShapeCase_) {
-        default:
-          clearCheckShapeHasBits();
-        // fall through
-        case 0:
+        if (checkShapeCase_ != 8) {
+          if (checkShapeCase_ != 0) {
+            clearCheckShapeHasBits();
+          }
           checkShapeCase_ = 8;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 8:
-          break;
         }
         return this;
       }
@@ -1460,16 +1436,12 @@ public final class MassiveEntityElementOpBatchNotifyOuterClass extends com.googl
                   isClean());
           checkShape_ = null;
         }
-        switch (checkShapeCase_) {
-        default:
-          clearCheckShapeHasBits();
-        // fall through
-        case 0:
+        if (checkShapeCase_ != 8) {
+          if (checkShapeCase_ != 0) {
+            clearCheckShapeHasBits();
+          }
           checkShapeCase_ = 8;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 8:
-          break;
         }
         onChanged();
         return shapeSphereBuilder_;
@@ -1481,16 +1453,12 @@ public final class MassiveEntityElementOpBatchNotifyOuterClass extends com.googl
         input.readMessage(
             internalGetShapeSphereFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (checkShapeCase_) {
-        default:
-          clearCheckShapeHasBits();
-        // fall through
-        case 0:
+        if (checkShapeCase_ != 8) {
+          if (checkShapeCase_ != 0) {
+            clearCheckShapeHasBits();
+          }
           checkShapeCase_ = 8;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 8:
-          break;
         }
       }
 

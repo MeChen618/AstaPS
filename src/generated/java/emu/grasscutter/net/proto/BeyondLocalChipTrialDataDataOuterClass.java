@@ -1087,16 +1087,12 @@ public final class BeyondLocalChipTrialDataDataOuterClass extends com.google.pro
         } else {
           customDataBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -1128,16 +1124,12 @@ public final class BeyondLocalChipTrialDataDataOuterClass extends com.google.pro
             customDataBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -1199,16 +1191,12 @@ public final class BeyondLocalChipTrialDataDataOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 100:
-          break;
         }
         onChanged();
         return customDataBuilder_;
@@ -1220,16 +1208,12 @@ public final class BeyondLocalChipTrialDataDataOuterClass extends com.google.pro
         input.readMessage(
             internalGetCustomDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 100:
-          break;
         }
       }
 
@@ -1272,16 +1256,12 @@ public final class BeyondLocalChipTrialDataDataOuterClass extends com.google.pro
         } else {
           tierDataBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1313,16 +1293,12 @@ public final class BeyondLocalChipTrialDataDataOuterClass extends com.google.pro
             tierDataBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1384,16 +1360,12 @@ public final class BeyondLocalChipTrialDataDataOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 101:
-          break;
         }
         onChanged();
         return tierDataBuilder_;
@@ -1405,16 +1377,12 @@ public final class BeyondLocalChipTrialDataDataOuterClass extends com.google.pro
         input.readMessage(
             internalGetTierDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 101:
-          break;
         }
       }
 
@@ -1457,16 +1425,12 @@ public final class BeyondLocalChipTrialDataDataOuterClass extends com.google.pro
         } else {
           achievementDataBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 102:
-          break;
         }
         return this;
       }
@@ -1498,16 +1462,12 @@ public final class BeyondLocalChipTrialDataDataOuterClass extends com.google.pro
             achievementDataBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 102:
-          break;
         }
         return this;
       }
@@ -1569,16 +1529,12 @@ public final class BeyondLocalChipTrialDataDataOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 102:
-          break;
         }
         onChanged();
         return achievementDataBuilder_;
@@ -1590,16 +1546,12 @@ public final class BeyondLocalChipTrialDataDataOuterClass extends com.google.pro
         input.readMessage(
             internalGetAchievementDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 102:
-          break;
         }
       }
 
@@ -1642,16 +1594,12 @@ public final class BeyondLocalChipTrialDataDataOuterClass extends com.google.pro
         } else {
           dlcDataBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 103:
-          break;
         }
         return this;
       }
@@ -1683,16 +1631,12 @@ public final class BeyondLocalChipTrialDataDataOuterClass extends com.google.pro
             dlcDataBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 103:
-          break;
         }
         return this;
       }
@@ -1754,16 +1698,12 @@ public final class BeyondLocalChipTrialDataDataOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 103:
-          break;
         }
         onChanged();
         return dlcDataBuilder_;
@@ -1775,16 +1715,12 @@ public final class BeyondLocalChipTrialDataDataOuterClass extends com.google.pro
         input.readMessage(
             internalGetDlcDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 103:
-          break;
         }
       }
 
@@ -1827,16 +1763,12 @@ public final class BeyondLocalChipTrialDataDataOuterClass extends com.google.pro
         } else {
           levelObjectiveDataBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 104;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 104:
-          break;
         }
         return this;
       }
@@ -1868,16 +1800,12 @@ public final class BeyondLocalChipTrialDataDataOuterClass extends com.google.pro
             levelObjectiveDataBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 104;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 104:
-          break;
         }
         return this;
       }
@@ -1939,16 +1867,12 @@ public final class BeyondLocalChipTrialDataDataOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 104;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 104:
-          break;
         }
         onChanged();
         return levelObjectiveDataBuilder_;
@@ -1960,16 +1884,12 @@ public final class BeyondLocalChipTrialDataDataOuterClass extends com.google.pro
         input.readMessage(
             internalGetLevelObjectiveDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 104;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 104:
-          break;
         }
       }
 

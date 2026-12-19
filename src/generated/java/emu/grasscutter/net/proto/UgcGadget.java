@@ -1006,16 +1006,12 @@ public final class UgcGadget extends com.google.protobuf.GeneratedFile {
         } else {
           shopInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 6:
-          break;
         }
         return this;
       }
@@ -1047,16 +1043,12 @@ public final class UgcGadget extends com.google.protobuf.GeneratedFile {
             shopInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 6:
-          break;
         }
         return this;
       }
@@ -1118,16 +1110,12 @@ public final class UgcGadget extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 6:
-          break;
         }
         onChanged();
         return shopInfoBuilder_;
@@ -1139,16 +1127,12 @@ public final class UgcGadget extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetShopInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 6:
-          break;
         }
       }
 
@@ -1191,16 +1175,12 @@ public final class UgcGadget extends com.google.protobuf.GeneratedFile {
         } else {
           chestInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -1232,16 +1212,12 @@ public final class UgcGadget extends com.google.protobuf.GeneratedFile {
             chestInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -1303,16 +1279,12 @@ public final class UgcGadget extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return chestInfoBuilder_;
@@ -1324,16 +1296,12 @@ public final class UgcGadget extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetChestInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 14:
-          break;
         }
       }
 

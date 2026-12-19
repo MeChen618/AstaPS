@@ -3841,16 +3841,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           chessInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 117) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 117;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 117:
-          break;
         }
         return this;
       }
@@ -3882,16 +3878,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             chessInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 117) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 117;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 117:
-          break;
         }
         return this;
       }
@@ -3953,16 +3945,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 117) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 117;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 117:
-          break;
         }
         onChanged();
         return chessInfoBuilder_;
@@ -3974,16 +3962,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetChessInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 117) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 117;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 117:
-          break;
         }
       }
 
@@ -4026,16 +4010,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           snowBallInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 130) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 130;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 130:
-          break;
         }
         return this;
       }
@@ -4067,16 +4047,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             snowBallInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 130) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 130;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 130:
-          break;
         }
         return this;
       }
@@ -4138,16 +4114,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 130) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 130;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 130:
-          break;
         }
         onChanged();
         return snowBallInfoBuilder_;
@@ -4159,16 +4131,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetSnowBallInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 130) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 130;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 130:
-          break;
         }
       }
 
@@ -4211,16 +4179,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           lanV4PartyLionInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 213) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 213;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 213:
-          break;
         }
         return this;
       }
@@ -4252,16 +4216,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             lanV4PartyLionInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 213) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 213;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 213:
-          break;
         }
         return this;
       }
@@ -4323,16 +4283,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 213) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 213;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 213:
-          break;
         }
         onChanged();
         return lanV4PartyLionInfoBuilder_;
@@ -4344,16 +4300,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetLanV4PartyLionInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 213) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 213;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 213:
-          break;
         }
       }
 
@@ -4396,16 +4348,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           musicPartyInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 312) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 312;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 312:
-          break;
         }
         return this;
       }
@@ -4437,16 +4385,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             musicPartyInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 312) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 312;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 312:
-          break;
         }
         return this;
       }
@@ -4508,16 +4452,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 312) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 312;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 312:
-          break;
         }
         onChanged();
         return musicPartyInfoBuilder_;
@@ -4529,16 +4469,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetMusicPartyInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 312) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 312;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 312:
-          break;
         }
       }
 
@@ -4581,16 +4517,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           colorBallInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 426) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 426;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 426:
-          break;
         }
         return this;
       }
@@ -4622,16 +4554,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             colorBallInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 426) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 426;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 426:
-          break;
         }
         return this;
       }
@@ -4693,16 +4621,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 426) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 426;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 426:
-          break;
         }
         onChanged();
         return colorBallInfoBuilder_;
@@ -4714,16 +4638,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetColorBallInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 426) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 426;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 426:
-          break;
         }
       }
 
@@ -4766,16 +4686,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           vennessaEventUndercoverInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 448) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 448;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 448:
-          break;
         }
         return this;
       }
@@ -4807,16 +4723,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             vennessaEventUndercoverInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 448) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 448;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 448:
-          break;
         }
         return this;
       }
@@ -4878,16 +4790,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 448) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 448;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 448:
-          break;
         }
         onChanged();
         return vennessaEventUndercoverInfoBuilder_;
@@ -4899,16 +4807,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetVennessaEventUndercoverInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 448) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 448;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 448:
-          break;
         }
       }
 
@@ -4951,16 +4855,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           brickBreakerInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 476) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 476;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 476:
-          break;
         }
         return this;
       }
@@ -4992,16 +4892,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             brickBreakerInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 476) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 476;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 476:
-          break;
         }
         return this;
       }
@@ -5063,16 +4959,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 476) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 476;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 476:
-          break;
         }
         onChanged();
         return brickBreakerInfoBuilder_;
@@ -5084,16 +4976,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetBrickBreakerInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 476) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 476;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 476:
-          break;
         }
       }
 
@@ -5136,16 +5024,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           ballGameInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 493) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 493;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 493:
-          break;
         }
         return this;
       }
@@ -5177,16 +5061,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             ballGameInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 493) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 493;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 493:
-          break;
         }
         return this;
       }
@@ -5248,16 +5128,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 493) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 493;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 493:
-          break;
         }
         onChanged();
         return ballGameInfoBuilder_;
@@ -5269,16 +5145,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetBallGameInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 493) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 493;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 493:
-          break;
         }
       }
 
@@ -5321,16 +5193,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           saurus1V3InfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 501) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 501;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 501:
-          break;
         }
         return this;
       }
@@ -5362,16 +5230,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             saurus1V3InfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 501) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 501;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 501:
-          break;
         }
         return this;
       }
@@ -5433,16 +5297,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 501) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 501;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 501:
-          break;
         }
         onChanged();
         return saurus1V3InfoBuilder_;
@@ -5454,16 +5314,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetSaurus1V3InfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 501) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 501;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 501:
-          break;
         }
       }
 
@@ -5506,16 +5362,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           hideAndSeekInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 552) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 552;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 552:
-          break;
         }
         return this;
       }
@@ -5547,16 +5399,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             hideAndSeekInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 552) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 552;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 552:
-          break;
         }
         return this;
       }
@@ -5618,16 +5466,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 552) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 552;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 552:
-          break;
         }
         onChanged();
         return hideAndSeekInfoBuilder_;
@@ -5639,16 +5483,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetHideAndSeekInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 552) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 552;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 552:
-          break;
         }
       }
 
@@ -5691,16 +5531,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           birdBallInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 669) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 669;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 669:
-          break;
         }
         return this;
       }
@@ -5732,16 +5568,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             birdBallInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 669) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 669;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 669:
-          break;
         }
         return this;
       }
@@ -5803,16 +5635,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 669) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 669;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 669:
-          break;
         }
         onChanged();
         return birdBallInfoBuilder_;
@@ -5824,16 +5652,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetBirdBallInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 669) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 669;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 669:
-          break;
         }
       }
 
@@ -5876,16 +5700,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           snowRaceHideInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 752) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 752;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 752:
-          break;
         }
         return this;
       }
@@ -5917,16 +5737,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             snowRaceHideInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 752) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 752;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 752:
-          break;
         }
         return this;
       }
@@ -5988,16 +5804,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 752) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 752;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 752:
-          break;
         }
         onChanged();
         return snowRaceHideInfoBuilder_;
@@ -6009,16 +5821,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetSnowRaceHideInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 752) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 752;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 752:
-          break;
         }
       }
 
@@ -6061,16 +5869,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           cooperateChallengeInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 806) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 806;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 806:
-          break;
         }
         return this;
       }
@@ -6102,16 +5906,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             cooperateChallengeInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 806) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 806;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 806:
-          break;
         }
         return this;
       }
@@ -6173,16 +5973,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 806) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 806;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 806:
-          break;
         }
         onChanged();
         return cooperateChallengeInfoBuilder_;
@@ -6194,16 +5990,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetCooperateChallengeInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 806) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 806;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 806:
-          break;
         }
       }
 
@@ -6246,16 +6038,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           electroherculesBattleV3InfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 807) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 807;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 807:
-          break;
         }
         return this;
       }
@@ -6287,16 +6075,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             electroherculesBattleV3InfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 807) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 807;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 807:
-          break;
         }
         return this;
       }
@@ -6358,16 +6142,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 807) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 807;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 807:
-          break;
         }
         onChanged();
         return electroherculesBattleV3InfoBuilder_;
@@ -6379,16 +6159,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetElectroherculesBattleV3InfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 807) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 807;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 807:
-          break;
         }
       }
 
@@ -6431,16 +6207,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           mechanicusInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 902) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 902;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 902:
-          break;
         }
         return this;
       }
@@ -6472,16 +6244,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             mechanicusInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 902) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 902;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 902:
-          break;
         }
         return this;
       }
@@ -6543,16 +6311,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 902) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 902;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 902:
-          break;
         }
         onChanged();
         return mechanicusInfoBuilder_;
@@ -6564,16 +6328,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetMechanicusInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 902) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 902;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 902:
-          break;
         }
       }
 
@@ -6616,16 +6376,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           mvm2PvpInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 912) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 912;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 912:
-          break;
         }
         return this;
       }
@@ -6657,16 +6413,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             mvm2PvpInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 912) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 912;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 912:
-          break;
         }
         return this;
       }
@@ -6728,16 +6480,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 912) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 912;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 912:
-          break;
         }
         onChanged();
         return mvm2PvpInfoBuilder_;
@@ -6749,16 +6497,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetMvm2PvpInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 912) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 912;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 912:
-          break;
         }
       }
 
@@ -6801,16 +6545,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           watergunInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 948) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 948;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 948:
-          break;
         }
         return this;
       }
@@ -6842,16 +6582,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             watergunInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 948) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 948;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 948:
-          break;
         }
         return this;
       }
@@ -6913,16 +6649,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 948) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 948;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 948:
-          break;
         }
         onChanged();
         return watergunInfoBuilder_;
@@ -6934,16 +6666,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetWatergunInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 948) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 948;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 948:
-          break;
         }
       }
 
@@ -6986,16 +6714,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           hideAndSeekV4InfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 964) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 964;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 964:
-          break;
         }
         return this;
       }
@@ -7027,16 +6751,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             hideAndSeekV4InfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 964) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 964;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 964:
-          break;
         }
         return this;
       }
@@ -7098,16 +6818,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 964) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 964;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 964:
-          break;
         }
         onChanged();
         return hideAndSeekV4InfoBuilder_;
@@ -7119,16 +6835,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetHideAndSeekV4InfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 964) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 964;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 964:
-          break;
         }
       }
 
@@ -7171,16 +6883,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           coinCollectInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1010) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1010;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 1010:
-          break;
         }
         return this;
       }
@@ -7212,16 +6920,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             coinCollectInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1010) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1010;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 1010:
-          break;
         }
         return this;
       }
@@ -7283,16 +6987,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1010) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1010;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 1010:
-          break;
         }
         onChanged();
         return coinCollectInfoBuilder_;
@@ -7304,16 +7004,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetCoinCollectInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1010) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1010;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 1010:
-          break;
         }
       }
 
@@ -7356,16 +7052,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           monsterVsMonsterInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1099) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1099;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 1099:
-          break;
         }
         return this;
       }
@@ -7397,16 +7089,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             monsterVsMonsterInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1099) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1099;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 1099:
-          break;
         }
         return this;
       }
@@ -7468,16 +7156,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1099) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1099;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 1099:
-          break;
         }
         onChanged();
         return monsterVsMonsterInfoBuilder_;
@@ -7489,16 +7173,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetMonsterVsMonsterInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1099) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1099;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 1099:
-          break;
         }
       }
 
@@ -7541,16 +7221,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           fleurFairInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1152) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1152;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 1152:
-          break;
         }
         return this;
       }
@@ -7582,16 +7258,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             fleurFairInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1152) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1152;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 1152:
-          break;
         }
         return this;
       }
@@ -7653,16 +7325,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1152) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1152;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 1152:
-          break;
         }
         onChanged();
         return fleurFairInfoBuilder_;
@@ -7674,16 +7342,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetFleurFairInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1152) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1152;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 1152:
-          break;
         }
       }
 
@@ -7726,16 +7390,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           natlanDragonPartyStageInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1159) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1159;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 1159:
-          break;
         }
         return this;
       }
@@ -7767,16 +7427,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             natlanDragonPartyStageInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1159) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1159;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 1159:
-          break;
         }
         return this;
       }
@@ -7838,16 +7494,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1159) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1159;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 1159:
-          break;
         }
         onChanged();
         return natlanDragonPartyStageInfoBuilder_;
@@ -7859,16 +7511,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetNatlanDragonPartyStageInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1159) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1159;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 1159:
-          break;
         }
       }
 
@@ -7911,16 +7559,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           lanV3BoatInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1222) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1222;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 1222:
-          break;
         }
         return this;
       }
@@ -7952,16 +7596,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             lanV3BoatInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1222) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1222;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 1222:
-          break;
         }
         return this;
       }
@@ -8023,16 +7663,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1222) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1222;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 1222:
-          break;
         }
         onChanged();
         return lanV3BoatInfoBuilder_;
@@ -8044,16 +7680,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetLanV3BoatInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1222) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1222;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 1222:
-          break;
         }
       }
 
@@ -8096,16 +7728,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           charAmusementInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1275) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1275;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 1275:
-          break;
         }
         return this;
       }
@@ -8137,16 +7765,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             charAmusementInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1275) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1275;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 1275:
-          break;
         }
         return this;
       }
@@ -8208,16 +7832,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1275) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1275;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 1275:
-          break;
         }
         onChanged();
         return charAmusementInfoBuilder_;
@@ -8229,16 +7849,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetCharAmusementInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1275) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1275;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 1275:
-          break;
         }
       }
 
@@ -8281,16 +7897,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           fishingJoyInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1299) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1299;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 1299:
-          break;
         }
         return this;
       }
@@ -8322,16 +7934,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             fishingJoyInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1299) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1299;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 1299:
-          break;
         }
         return this;
       }
@@ -8393,16 +8001,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1299) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1299;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 1299:
-          break;
         }
         onChanged();
         return fishingJoyInfoBuilder_;
@@ -8414,16 +8018,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetFishingJoyInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1299) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1299;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 1299:
-          break;
         }
       }
 
@@ -8466,16 +8066,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           pitchPotInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1416) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1416;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 1416:
-          break;
         }
         return this;
       }
@@ -8507,16 +8103,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             pitchPotInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1416) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1416;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 1416:
-          break;
         }
         return this;
       }
@@ -8578,16 +8170,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1416) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1416;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 1416:
-          break;
         }
         onChanged();
         return pitchPotInfoBuilder_;
@@ -8599,16 +8187,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetPitchPotInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1416) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1416;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 1416:
-          break;
         }
       }
 
@@ -8651,16 +8235,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           partyInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1496) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1496;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 1496:
-          break;
         }
         return this;
       }
@@ -8692,16 +8272,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             partyInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1496) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1496;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 1496:
-          break;
         }
         return this;
       }
@@ -8763,16 +8339,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1496) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1496;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 1496:
-          break;
         }
         onChanged();
         return partyInfoBuilder_;
@@ -8784,16 +8356,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetPartyInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1496) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1496;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 1496:
-          break;
         }
       }
 
@@ -8836,16 +8404,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           irodoriChessInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1523) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1523;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 1523:
-          break;
         }
         return this;
       }
@@ -8877,16 +8441,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             irodoriChessInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1523) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1523;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 1523:
-          break;
         }
         return this;
       }
@@ -8948,16 +8508,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1523) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1523;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 1523:
-          break;
         }
         onChanged();
         return irodoriChessInfoBuilder_;
@@ -8969,16 +8525,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetIrodoriChessInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1523) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1523;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 1523:
-          break;
         }
       }
 
@@ -9021,16 +8573,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           targetShootingInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1779) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1779;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 1779:
-          break;
         }
         return this;
       }
@@ -9062,16 +8610,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             targetShootingInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1779) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1779;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 1779:
-          break;
         }
         return this;
       }
@@ -9133,16 +8677,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1779) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1779;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 1779:
-          break;
         }
         onChanged();
         return targetShootingInfoBuilder_;
@@ -9154,16 +8694,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetTargetShootingInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1779) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1779;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 1779:
-          break;
         }
       }
 
@@ -9206,16 +8742,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           fleurFairV2PacmanInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1940) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1940;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 1940:
-          break;
         }
         return this;
       }
@@ -9247,16 +8779,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             fleurFairV2PacmanInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1940) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1940;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 1940:
-          break;
         }
         return this;
       }
@@ -9318,16 +8846,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1940) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1940;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 1940:
-          break;
         }
         onChanged();
         return fleurFairV2PacmanInfoBuilder_;
@@ -9339,16 +8863,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetFleurFairV2PacmanInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1940) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1940;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 1940:
-          break;
         }
       }
 
@@ -9391,16 +8911,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           bomberV3InfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2023) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2023;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 2023:
-          break;
         }
         return this;
       }
@@ -9432,16 +8948,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             bomberV3InfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2023) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2023;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 2023:
-          break;
         }
         return this;
       }
@@ -9503,16 +9015,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2023) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2023;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 2023:
-          break;
         }
         onChanged();
         return bomberV3InfoBuilder_;
@@ -9524,16 +9032,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetBomberV3InfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2023) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2023;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 2023:
-          break;
         }
       }
 
@@ -9576,16 +9080,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         } else {
           ceremonyGhostInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2047) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2047;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 2047:
-          break;
         }
         return this;
       }
@@ -9617,16 +9117,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             ceremonyGhostInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2047) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2047;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 2047:
-          break;
         }
         return this;
       }
@@ -9688,16 +9184,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2047) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2047;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 2047:
-          break;
         }
         onChanged();
         return ceremonyGhostInfoBuilder_;
@@ -9709,16 +9201,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetCeremonyGhostInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2047) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2047;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 2047:
-          break;
         }
       }
 

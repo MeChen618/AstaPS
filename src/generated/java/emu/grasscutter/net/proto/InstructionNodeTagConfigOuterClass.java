@@ -1444,16 +1444,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
         } else {
           configPinVisibilityControllerBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -1485,16 +1481,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
             configPinVisibilityControllerBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -1556,16 +1548,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 100:
-          break;
         }
         onChanged();
         return configPinVisibilityControllerBuilder_;
@@ -1577,16 +1565,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
         input.readMessage(
             internalGetConfigPinVisibilityControllerFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 100:
-          break;
         }
       }
 
@@ -1629,16 +1613,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
         } else {
           configFireSignalBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1670,16 +1650,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
             configFireSignalBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1741,16 +1717,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 101:
-          break;
         }
         onChanged();
         return configFireSignalBuilder_;
@@ -1762,16 +1734,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
         input.readMessage(
             internalGetConfigFireSignalFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 101:
-          break;
         }
       }
 
@@ -1814,16 +1782,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
         } else {
           configSignalEventBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 102:
-          break;
         }
         return this;
       }
@@ -1855,16 +1819,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
             configSignalEventBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 102:
-          break;
         }
         return this;
       }
@@ -1926,16 +1886,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 102:
-          break;
         }
         onChanged();
         return configSignalEventBuilder_;
@@ -1947,16 +1903,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
         input.readMessage(
             internalGetConfigSignalEventFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 102:
-          break;
         }
       }
 
@@ -1999,16 +1951,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
         } else {
           configFunctionBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 103:
-          break;
         }
         return this;
       }
@@ -2040,16 +1988,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
             configFunctionBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 103:
-          break;
         }
         return this;
       }
@@ -2111,16 +2055,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 103:
-          break;
         }
         onChanged();
         return configFunctionBuilder_;
@@ -2132,16 +2072,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
         input.readMessage(
             internalGetConfigFunctionFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 103:
-          break;
         }
       }
 
@@ -2184,16 +2120,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
         } else {
           configMakeStructBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 104;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 104:
-          break;
         }
         return this;
       }
@@ -2225,16 +2157,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
             configMakeStructBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 104;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 104:
-          break;
         }
         return this;
       }
@@ -2296,16 +2224,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 104;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 104:
-          break;
         }
         onChanged();
         return configMakeStructBuilder_;
@@ -2317,16 +2241,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
         input.readMessage(
             internalGetConfigMakeStructFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 104;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 104:
-          break;
         }
       }
 
@@ -2369,16 +2289,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
         } else {
           configBreakStructBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 105) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 105;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 105:
-          break;
         }
         return this;
       }
@@ -2410,16 +2326,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
             configBreakStructBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 105) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 105;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 105:
-          break;
         }
         return this;
       }
@@ -2481,16 +2393,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 105) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 105;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 105:
-          break;
         }
         onChanged();
         return configBreakStructBuilder_;
@@ -2502,16 +2410,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
         input.readMessage(
             internalGetConfigBreakStructFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 105) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 105;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 105:
-          break;
         }
       }
 
@@ -2554,16 +2458,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
         } else {
           configSetStructMemberBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 106) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 106;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 106:
-          break;
         }
         return this;
       }
@@ -2595,16 +2495,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
             configSetStructMemberBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 106) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 106;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 106:
-          break;
         }
         return this;
       }
@@ -2666,16 +2562,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 106) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 106;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 106:
-          break;
         }
         onChanged();
         return configSetStructMemberBuilder_;
@@ -2687,16 +2579,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
         input.readMessage(
             internalGetConfigSetStructMemberFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 106) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 106;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 106:
-          break;
         }
       }
 
@@ -2739,16 +2627,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
         } else {
           configPinVisibilityControllerV2Builder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 107) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 107;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 107:
-          break;
         }
         return this;
       }
@@ -2780,16 +2664,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
             configPinVisibilityControllerV2Builder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 107) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 107;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 107:
-          break;
         }
         return this;
       }
@@ -2851,16 +2731,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 107) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 107;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 107:
-          break;
         }
         onChanged();
         return configPinVisibilityControllerV2Builder_;
@@ -2872,16 +2748,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
         input.readMessage(
             internalGetConfigPinVisibilityControllerV2FieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 107) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 107;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 107:
-          break;
         }
       }
 
@@ -2924,16 +2796,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
         } else {
           configToScriptFireSignalBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 108) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 108;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 108:
-          break;
         }
         return this;
       }
@@ -2965,16 +2833,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
             configToScriptFireSignalBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 108) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 108;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 108:
-          break;
         }
         return this;
       }
@@ -3036,16 +2900,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 108) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 108;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 108:
-          break;
         }
         onChanged();
         return configToScriptFireSignalBuilder_;
@@ -3057,16 +2917,12 @@ public final class InstructionNodeTagConfigOuterClass extends com.google.protobu
         input.readMessage(
             internalGetConfigToScriptFireSignalFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 108) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 108;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 108:
-          break;
         }
       }
 

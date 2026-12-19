@@ -813,16 +813,12 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
         } else {
           musicBriefInfoBuilder_.setMessage(value);
         }
-        switch (briefCase_) {
-        default:
-          clearBriefHasBits();
-        // fall through
-        case 0:
+        if (briefCase_ != 15) {
+          if (briefCase_ != 0) {
+            clearBriefHasBits();
+          }
           briefCase_ = 15;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -854,16 +850,12 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
             musicBriefInfoBuilder_.setMessage(value);
           }
         }
-        switch (briefCase_) {
-        default:
-          clearBriefHasBits();
-        // fall through
-        case 0:
+        if (briefCase_ != 15) {
+          if (briefCase_ != 0) {
+            clearBriefHasBits();
+          }
           briefCase_ = 15;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -925,16 +917,12 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
                   isClean());
           brief_ = null;
         }
-        switch (briefCase_) {
-        default:
-          clearBriefHasBits();
-        // fall through
-        case 0:
+        if (briefCase_ != 15) {
+          if (briefCase_ != 0) {
+            clearBriefHasBits();
+          }
           briefCase_ = 15;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 15:
-          break;
         }
         onChanged();
         return musicBriefInfoBuilder_;
@@ -946,16 +934,12 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetMusicBriefInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (briefCase_) {
-        default:
-          clearBriefHasBits();
-        // fall through
-        case 0:
+        if (briefCase_ != 15) {
+          if (briefCase_ != 0) {
+            clearBriefHasBits();
+          }
           briefCase_ = 15;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 15:
-          break;
         }
       }
 

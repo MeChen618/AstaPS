@@ -1202,16 +1202,12 @@ public final class TpsMercenariesBattleDataOuterClass extends com.google.protobu
         } else {
           tpsMercenariesRecordBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1001) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1001;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1001:
-          break;
         }
         return this;
       }
@@ -1243,16 +1239,12 @@ public final class TpsMercenariesBattleDataOuterClass extends com.google.protobu
             tpsMercenariesRecordBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1001) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1001;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1001:
-          break;
         }
         return this;
       }
@@ -1314,16 +1306,12 @@ public final class TpsMercenariesBattleDataOuterClass extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1001) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1001;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1001:
-          break;
         }
         onChanged();
         return tpsMercenariesRecordBuilder_;
@@ -1335,16 +1323,12 @@ public final class TpsMercenariesBattleDataOuterClass extends com.google.protobu
         input.readMessage(
             internalGetTpsMercenariesRecordFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1001) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1001;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1001:
-          break;
         }
       }
 

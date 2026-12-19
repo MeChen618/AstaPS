@@ -1452,16 +1452,12 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
         } else {
           forceUdpateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 4:
-          break;
         }
         return this;
       }
@@ -1493,16 +1489,12 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
             forceUdpateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 4:
-          break;
         }
         return this;
       }
@@ -1564,16 +1556,12 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 4:
-          break;
         }
         onChanged();
         return forceUdpateBuilder_;
@@ -1585,16 +1573,12 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
         input.readMessage(
             internalGetForceUdpateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 4:
-          break;
         }
       }
 
@@ -1637,16 +1621,12 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
         } else {
           stopServerBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -1678,16 +1658,12 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
             stopServerBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -1749,16 +1725,12 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 5:
-          break;
         }
         onChanged();
         return stopServerBuilder_;
@@ -1770,16 +1742,12 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
         input.readMessage(
             internalGetStopServerFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 5:
-          break;
         }
       }
 

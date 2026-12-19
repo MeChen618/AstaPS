@@ -747,16 +747,12 @@ public final class InstructionValueReferenceTypeInfoOuterClass extends com.googl
         } else {
           serverParamTypeInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -788,16 +784,12 @@ public final class InstructionValueReferenceTypeInfoOuterClass extends com.googl
             serverParamTypeInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -859,16 +851,12 @@ public final class InstructionValueReferenceTypeInfoOuterClass extends com.googl
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 100:
-          break;
         }
         onChanged();
         return serverParamTypeInfoBuilder_;
@@ -880,16 +868,12 @@ public final class InstructionValueReferenceTypeInfoOuterClass extends com.googl
         input.readMessage(
             internalGetServerParamTypeInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 100:
-          break;
         }
       }
 
@@ -932,16 +916,12 @@ public final class InstructionValueReferenceTypeInfoOuterClass extends com.googl
         } else {
           frogParamTypeInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -973,16 +953,12 @@ public final class InstructionValueReferenceTypeInfoOuterClass extends com.googl
             frogParamTypeInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1044,16 +1020,12 @@ public final class InstructionValueReferenceTypeInfoOuterClass extends com.googl
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 101:
-          break;
         }
         onChanged();
         return frogParamTypeInfoBuilder_;
@@ -1065,16 +1037,12 @@ public final class InstructionValueReferenceTypeInfoOuterClass extends com.googl
         input.readMessage(
             internalGetFrogParamTypeInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 101:
-          break;
         }
       }
 

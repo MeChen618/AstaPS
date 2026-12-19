@@ -2828,16 +2828,12 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
         } else {
           countDownDeleteBuilder_.setMessage(value);
         }
-        switch (deleteInfoCase_) {
-        default:
-          clearDeleteInfoHasBits();
-        // fall through
-        case 0:
+        if (deleteInfoCase_ != 2) {
+          if (deleteInfoCase_ != 0) {
+            clearDeleteInfoHasBits();
+          }
           deleteInfoCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
         return this;
       }
@@ -2869,16 +2865,12 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
             countDownDeleteBuilder_.setMessage(value);
           }
         }
-        switch (deleteInfoCase_) {
-        default:
-          clearDeleteInfoHasBits();
-        // fall through
-        case 0:
+        if (deleteInfoCase_ != 2) {
+          if (deleteInfoCase_ != 0) {
+            clearDeleteInfoHasBits();
+          }
           deleteInfoCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
         return this;
       }
@@ -2940,16 +2932,12 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           deleteInfo_ = null;
         }
-        switch (deleteInfoCase_) {
-        default:
-          clearDeleteInfoHasBits();
-        // fall through
-        case 0:
+        if (deleteInfoCase_ != 2) {
+          if (deleteInfoCase_ != 0) {
+            clearDeleteInfoHasBits();
+          }
           deleteInfoCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
         onChanged();
         return countDownDeleteBuilder_;
@@ -2961,16 +2949,12 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetCountDownDeleteFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (deleteInfoCase_) {
-        default:
-          clearDeleteInfoHasBits();
-        // fall through
-        case 0:
+        if (deleteInfoCase_ != 2) {
+          if (deleteInfoCase_ != 0) {
+            clearDeleteInfoHasBits();
+          }
           deleteInfoCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
       }
 
@@ -3013,16 +2997,12 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
         } else {
           dateDeleteBuilder_.setMessage(value);
         }
-        switch (deleteInfoCase_) {
-        default:
-          clearDeleteInfoHasBits();
-        // fall through
-        case 0:
+        if (deleteInfoCase_ != 3) {
+          if (deleteInfoCase_ != 0) {
+            clearDeleteInfoHasBits();
+          }
           deleteInfoCase_ = 3;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -3054,16 +3034,12 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
             dateDeleteBuilder_.setMessage(value);
           }
         }
-        switch (deleteInfoCase_) {
-        default:
-          clearDeleteInfoHasBits();
-        // fall through
-        case 0:
+        if (deleteInfoCase_ != 3) {
+          if (deleteInfoCase_ != 0) {
+            clearDeleteInfoHasBits();
+          }
           deleteInfoCase_ = 3;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -3125,16 +3101,12 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           deleteInfo_ = null;
         }
-        switch (deleteInfoCase_) {
-        default:
-          clearDeleteInfoHasBits();
-        // fall through
-        case 0:
+        if (deleteInfoCase_ != 3) {
+          if (deleteInfoCase_ != 0) {
+            clearDeleteInfoHasBits();
+          }
           deleteInfoCase_ = 3;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 3:
-          break;
         }
         onChanged();
         return dateDeleteBuilder_;
@@ -3146,16 +3118,12 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetDateDeleteFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (deleteInfoCase_) {
-        default:
-          clearDeleteInfoHasBits();
-        // fall through
-        case 0:
+        if (deleteInfoCase_ != 3) {
+          if (deleteInfoCase_ != 0) {
+            clearDeleteInfoHasBits();
+          }
           deleteInfoCase_ = 3;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 3:
-          break;
         }
       }
 
@@ -3198,16 +3166,12 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
         } else {
           delayWeekCountDownDeleteBuilder_.setMessage(value);
         }
-        switch (deleteInfoCase_) {
-        default:
-          clearDeleteInfoHasBits();
-        // fall through
-        case 0:
+        if (deleteInfoCase_ != 4) {
+          if (deleteInfoCase_ != 0) {
+            clearDeleteInfoHasBits();
+          }
           deleteInfoCase_ = 4;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 4:
-          break;
         }
         return this;
       }
@@ -3239,16 +3203,12 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
             delayWeekCountDownDeleteBuilder_.setMessage(value);
           }
         }
-        switch (deleteInfoCase_) {
-        default:
-          clearDeleteInfoHasBits();
-        // fall through
-        case 0:
+        if (deleteInfoCase_ != 4) {
+          if (deleteInfoCase_ != 0) {
+            clearDeleteInfoHasBits();
+          }
           deleteInfoCase_ = 4;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 4:
-          break;
         }
         return this;
       }
@@ -3310,16 +3270,12 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
                   isClean());
           deleteInfo_ = null;
         }
-        switch (deleteInfoCase_) {
-        default:
-          clearDeleteInfoHasBits();
-        // fall through
-        case 0:
+        if (deleteInfoCase_ != 4) {
+          if (deleteInfoCase_ != 0) {
+            clearDeleteInfoHasBits();
+          }
           deleteInfoCase_ = 4;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 4:
-          break;
         }
         onChanged();
         return delayWeekCountDownDeleteBuilder_;
@@ -3331,16 +3287,12 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetDelayWeekCountDownDeleteFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (deleteInfoCase_) {
-        default:
-          clearDeleteInfoHasBits();
-        // fall through
-        case 0:
+        if (deleteInfoCase_ != 4) {
+          if (deleteInfoCase_ != 0) {
+            clearDeleteInfoHasBits();
+          }
           deleteInfoCase_ = 4;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 4:
-          break;
         }
       }
 

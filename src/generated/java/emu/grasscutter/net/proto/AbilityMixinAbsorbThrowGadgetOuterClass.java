@@ -1155,16 +1155,12 @@ public final class AbilityMixinAbsorbThrowGadgetOuterClass extends com.google.pr
         } else {
           pairOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 4:
-          break;
         }
         return this;
       }
@@ -1196,16 +1192,12 @@ public final class AbilityMixinAbsorbThrowGadgetOuterClass extends com.google.pr
             pairOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 4:
-          break;
         }
         return this;
       }
@@ -1267,16 +1259,12 @@ public final class AbilityMixinAbsorbThrowGadgetOuterClass extends com.google.pr
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 4:
-          break;
         }
         onChanged();
         return pairOpBuilder_;
@@ -1288,16 +1276,12 @@ public final class AbilityMixinAbsorbThrowGadgetOuterClass extends com.google.pr
         input.readMessage(
             internalGetPairOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 4:
-          break;
         }
       }
 
@@ -1340,16 +1324,12 @@ public final class AbilityMixinAbsorbThrowGadgetOuterClass extends com.google.pr
         } else {
           unpairOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -1381,16 +1361,12 @@ public final class AbilityMixinAbsorbThrowGadgetOuterClass extends com.google.pr
             unpairOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -1452,16 +1428,12 @@ public final class AbilityMixinAbsorbThrowGadgetOuterClass extends com.google.pr
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 5:
-          break;
         }
         onChanged();
         return unpairOpBuilder_;
@@ -1473,16 +1445,12 @@ public final class AbilityMixinAbsorbThrowGadgetOuterClass extends com.google.pr
         input.readMessage(
             internalGetUnpairOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 5:
-          break;
         }
       }
 

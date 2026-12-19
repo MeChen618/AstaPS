@@ -1087,16 +1087,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         } else {
           syncFinishGameBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1:
-          break;
         }
         return this;
       }
@@ -1128,16 +1124,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
             syncFinishGameBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1:
-          break;
         }
         return this;
       }
@@ -1199,16 +1191,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1:
-          break;
         }
         onChanged();
         return syncFinishGameBuilder_;
@@ -1220,16 +1208,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         input.readMessage(
             internalGetSyncFinishGameFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1:
-          break;
         }
       }
 
@@ -1272,16 +1256,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         } else {
           syncSnapShotBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 6:
-          break;
         }
         return this;
       }
@@ -1313,16 +1293,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
             syncSnapShotBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 6:
-          break;
         }
         return this;
       }
@@ -1384,16 +1360,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 6:
-          break;
         }
         onChanged();
         return syncSnapShotBuilder_;
@@ -1405,16 +1377,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         input.readMessage(
             internalGetSyncSnapShotFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 6:
-          break;
         }
       }
 
@@ -1457,16 +1425,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         } else {
           syncActionBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 8:
-          break;
         }
         return this;
       }
@@ -1498,16 +1462,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
             syncActionBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 8:
-          break;
         }
         return this;
       }
@@ -1569,16 +1529,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 8:
-          break;
         }
         onChanged();
         return syncActionBuilder_;
@@ -1590,16 +1546,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         input.readMessage(
             internalGetSyncActionFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 8:
-          break;
         }
       }
 
@@ -1642,16 +1594,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         } else {
           syncPingBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1683,16 +1631,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
             syncPingBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1754,16 +1698,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return syncPingBuilder_;
@@ -1775,16 +1715,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         input.readMessage(
             internalGetSyncPingFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -1827,16 +1763,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         } else {
           syncCreateConnectBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -1868,16 +1800,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
             syncCreateConnectBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -1939,16 +1867,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return syncCreateConnectBuilder_;
@@ -1960,16 +1884,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         input.readMessage(
             internalGetSyncCreateConnectFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 13:
-          break;
         }
       }
 

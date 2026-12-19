@@ -1152,16 +1152,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
         } else {
           initInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 2:
-          break;
         }
         return this;
       }
@@ -1193,16 +1189,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
             initInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 2:
-          break;
         }
         return this;
       }
@@ -1264,16 +1256,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 2:
-          break;
         }
         onChanged();
         return initInfoBuilder_;
@@ -1285,16 +1273,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetInitInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 2:
-          break;
         }
       }
 
@@ -1322,16 +1306,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
        */
       public Builder setIsInNewBeyondTeam(boolean value) {
 
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 3:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -1354,16 +1334,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         detail_ = input.readBool();
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 3:
-          break;
         }
       }
 
@@ -1406,16 +1382,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
         } else {
           newMemberBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -1447,16 +1419,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
             newMemberBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -1518,16 +1486,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 5:
-          break;
         }
         onChanged();
         return newMemberBuilder_;
@@ -1539,16 +1503,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetNewMemberFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 5:
-          break;
         }
       }
 
@@ -1591,16 +1551,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
         } else {
           newCaptainBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 7:
-          break;
         }
         return this;
       }
@@ -1632,16 +1588,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
             newCaptainBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 7:
-          break;
         }
         return this;
       }
@@ -1703,16 +1655,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 7:
-          break;
         }
         onChanged();
         return newCaptainBuilder_;
@@ -1724,16 +1672,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetNewCaptainFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 7:
-          break;
         }
       }
 
@@ -1776,16 +1720,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
         } else {
           teamExtraInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 9:
-          break;
         }
         return this;
       }
@@ -1817,16 +1757,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
             teamExtraInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 9:
-          break;
         }
         return this;
       }
@@ -1888,16 +1824,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 9:
-          break;
         }
         onChanged();
         return teamExtraInfoBuilder_;
@@ -1909,16 +1841,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetTeamExtraInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 9:
-          break;
         }
       }
 
@@ -1961,16 +1889,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
         } else {
           newConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -2002,16 +1926,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
             newConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -2073,16 +1993,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 10:
-          break;
         }
         onChanged();
         return newConfigBuilder_;
@@ -2094,16 +2010,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetNewConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 10:
-          break;
         }
       }
 
@@ -2146,16 +2058,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
         } else {
           newMemberInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -2187,16 +2095,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
             newMemberInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -2258,16 +2162,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return newMemberInfoBuilder_;
@@ -2279,16 +2179,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetNewMemberInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -2331,16 +2227,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
         } else {
           memberLeaveInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -2372,16 +2264,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
             memberLeaveInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -2443,16 +2331,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         onChanged();
         return memberLeaveInfoBuilder_;
@@ -2464,16 +2348,12 @@ public final class BeyondTeamChangePayloadOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetMemberLeaveInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
       }
 

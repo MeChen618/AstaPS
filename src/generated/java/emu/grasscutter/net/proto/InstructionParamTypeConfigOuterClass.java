@@ -3057,16 +3057,12 @@ public final class InstructionParamTypeConfigOuterClass extends com.google.proto
         } else {
           configEnumBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -3098,16 +3094,12 @@ public final class InstructionParamTypeConfigOuterClass extends com.google.proto
             configEnumBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -3169,16 +3161,12 @@ public final class InstructionParamTypeConfigOuterClass extends com.google.proto
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 101:
-          break;
         }
         onChanged();
         return configEnumBuilder_;
@@ -3190,16 +3178,12 @@ public final class InstructionParamTypeConfigOuterClass extends com.google.proto
         input.readMessage(
             internalGetConfigEnumFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 101:
-          break;
         }
       }
 
@@ -3242,16 +3226,12 @@ public final class InstructionParamTypeConfigOuterClass extends com.google.proto
         } else {
           configListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 102:
-          break;
         }
         return this;
       }
@@ -3283,16 +3263,12 @@ public final class InstructionParamTypeConfigOuterClass extends com.google.proto
             configListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 102:
-          break;
         }
         return this;
       }
@@ -3354,16 +3330,12 @@ public final class InstructionParamTypeConfigOuterClass extends com.google.proto
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 102:
-          break;
         }
         onChanged();
         return configListBuilder_;
@@ -3375,16 +3347,12 @@ public final class InstructionParamTypeConfigOuterClass extends com.google.proto
         input.readMessage(
             internalGetConfigListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 102:
-          break;
         }
       }
 
@@ -3427,16 +3395,12 @@ public final class InstructionParamTypeConfigOuterClass extends com.google.proto
         } else {
           configGenericsBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 103:
-          break;
         }
         return this;
       }
@@ -3468,16 +3432,12 @@ public final class InstructionParamTypeConfigOuterClass extends com.google.proto
             configGenericsBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 103:
-          break;
         }
         return this;
       }
@@ -3539,16 +3499,12 @@ public final class InstructionParamTypeConfigOuterClass extends com.google.proto
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 103:
-          break;
         }
         onChanged();
         return configGenericsBuilder_;
@@ -3560,16 +3516,12 @@ public final class InstructionParamTypeConfigOuterClass extends com.google.proto
         input.readMessage(
             internalGetConfigGenericsFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 103:
-          break;
         }
       }
 
@@ -3612,16 +3564,12 @@ public final class InstructionParamTypeConfigOuterClass extends com.google.proto
         } else {
           configStructBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 104;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 104:
-          break;
         }
         return this;
       }
@@ -3653,16 +3601,12 @@ public final class InstructionParamTypeConfigOuterClass extends com.google.proto
             configStructBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 104;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 104:
-          break;
         }
         return this;
       }
@@ -3724,16 +3668,12 @@ public final class InstructionParamTypeConfigOuterClass extends com.google.proto
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 104;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 104:
-          break;
         }
         onChanged();
         return configStructBuilder_;
@@ -3745,16 +3685,12 @@ public final class InstructionParamTypeConfigOuterClass extends com.google.proto
         input.readMessage(
             internalGetConfigStructFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 104) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 104;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 104:
-          break;
         }
       }
 
@@ -3797,16 +3733,12 @@ public final class InstructionParamTypeConfigOuterClass extends com.google.proto
         } else {
           configServerParamDictionaryBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 105) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 105;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 105:
-          break;
         }
         return this;
       }
@@ -3838,16 +3770,12 @@ public final class InstructionParamTypeConfigOuterClass extends com.google.proto
             configServerParamDictionaryBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 105) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 105;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 105:
-          break;
         }
         return this;
       }
@@ -3909,16 +3837,12 @@ public final class InstructionParamTypeConfigOuterClass extends com.google.proto
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 105) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 105;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 105:
-          break;
         }
         onChanged();
         return configServerParamDictionaryBuilder_;
@@ -3930,16 +3854,12 @@ public final class InstructionParamTypeConfigOuterClass extends com.google.proto
         input.readMessage(
             internalGetConfigServerParamDictionaryFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 105) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 105;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 105:
-          break;
         }
       }
 

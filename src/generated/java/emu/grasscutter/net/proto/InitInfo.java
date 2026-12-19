@@ -1609,16 +1609,12 @@ public final class InitInfo extends com.google.protobuf.GeneratedFile {
         } else {
           teamExtraInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1650,16 +1646,12 @@ public final class InitInfo extends com.google.protobuf.GeneratedFile {
             teamExtraInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1721,16 +1713,12 @@ public final class InitInfo extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 101:
-          break;
         }
         onChanged();
         return teamExtraInfoBuilder_;
@@ -1742,16 +1730,12 @@ public final class InitInfo extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetTeamExtraInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 101:
-          break;
         }
       }
 
@@ -1794,16 +1778,12 @@ public final class InitInfo extends com.google.protobuf.GeneratedFile {
         } else {
           roomExtraInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 102:
-          break;
         }
         return this;
       }
@@ -1835,16 +1815,12 @@ public final class InitInfo extends com.google.protobuf.GeneratedFile {
             roomExtraInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 102:
-          break;
         }
         return this;
       }
@@ -1906,16 +1882,12 @@ public final class InitInfo extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 102:
-          break;
         }
         onChanged();
         return roomExtraInfoBuilder_;
@@ -1927,16 +1899,12 @@ public final class InitInfo extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetRoomExtraInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 102:
-          break;
         }
       }
 

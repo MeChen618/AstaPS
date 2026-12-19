@@ -2066,16 +2066,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         } else {
           snowRaceCombatEnterInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3093) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3093;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 3093:
-          break;
         }
         return this;
       }
@@ -2107,16 +2103,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             snowRaceCombatEnterInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3093) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3093;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 3093:
-          break;
         }
         return this;
       }
@@ -2178,16 +2170,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3093) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3093;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 3093:
-          break;
         }
         onChanged();
         return snowRaceCombatEnterInfoBuilder_;
@@ -2199,16 +2187,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         input.readMessage(
             internalGetSnowRaceCombatEnterInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3093) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3093;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 3093:
-          break;
         }
       }
 
@@ -2251,16 +2235,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         } else {
           tradeShowBattleEnterInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3243) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3243;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 3243:
-          break;
         }
         return this;
       }
@@ -2292,16 +2272,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             tradeShowBattleEnterInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3243) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3243;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 3243:
-          break;
         }
         return this;
       }
@@ -2363,16 +2339,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3243) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3243;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 3243:
-          break;
         }
         onChanged();
         return tradeShowBattleEnterInfoBuilder_;
@@ -2384,16 +2356,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         input.readMessage(
             internalGetTradeShowBattleEnterInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3243) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3243;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 3243:
-          break;
         }
       }
 
@@ -2436,16 +2404,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         } else {
           rogueBallEnterInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5428) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5428;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 5428:
-          break;
         }
         return this;
       }
@@ -2477,16 +2441,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             rogueBallEnterInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5428) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5428;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 5428:
-          break;
         }
         return this;
       }
@@ -2548,16 +2508,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5428) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5428;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 5428:
-          break;
         }
         onChanged();
         return rogueBallEnterInfoBuilder_;
@@ -2569,16 +2525,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         input.readMessage(
             internalGetRogueBallEnterInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5428) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5428;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 5428:
-          break;
         }
       }
 
@@ -2621,16 +2573,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         } else {
           bubbleDramaBattleEnterInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5751) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5751;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 5751:
-          break;
         }
         return this;
       }
@@ -2662,16 +2610,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             bubbleDramaBattleEnterInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5751) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5751;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 5751:
-          break;
         }
         return this;
       }
@@ -2733,16 +2677,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5751) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5751;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 5751:
-          break;
         }
         onChanged();
         return bubbleDramaBattleEnterInfoBuilder_;
@@ -2754,16 +2694,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         input.readMessage(
             internalGetBubbleDramaBattleEnterInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5751) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5751;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 5751:
-          break;
         }
       }
 
@@ -2806,16 +2742,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         } else {
           vineManRunEnterInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5839) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5839;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 5839:
-          break;
         }
         return this;
       }
@@ -2847,16 +2779,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             vineManRunEnterInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5839) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5839;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 5839:
-          break;
         }
         return this;
       }
@@ -2918,16 +2846,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5839) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5839;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 5839:
-          break;
         }
         onChanged();
         return vineManRunEnterInfoBuilder_;
@@ -2939,16 +2863,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         input.readMessage(
             internalGetVineManRunEnterInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5839) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5839;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 5839:
-          break;
         }
       }
 
@@ -2991,16 +2911,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         } else {
           vennessaEventBattleEnterInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6356) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6356;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 6356:
-          break;
         }
         return this;
       }
@@ -3032,16 +2948,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             vennessaEventBattleEnterInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6356) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6356;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 6356:
-          break;
         }
         return this;
       }
@@ -3103,16 +3015,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6356) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6356;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 6356:
-          break;
         }
         onChanged();
         return vennessaEventBattleEnterInfoBuilder_;
@@ -3124,16 +3032,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         input.readMessage(
             internalGetVennessaEventBattleEnterInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6356) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6356;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 6356:
-          break;
         }
       }
 
@@ -3176,16 +3080,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         } else {
           shortVideoEnterInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6550) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6550;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 6550:
-          break;
         }
         return this;
       }
@@ -3217,16 +3117,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             shortVideoEnterInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6550) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6550;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 6550:
-          break;
         }
         return this;
       }
@@ -3288,16 +3184,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6550) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6550;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 6550:
-          break;
         }
         onChanged();
         return shortVideoEnterInfoBuilder_;
@@ -3309,16 +3201,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         input.readMessage(
             internalGetShortVideoEnterInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6550) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6550;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 6550:
-          break;
         }
       }
 
@@ -3361,16 +3249,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         } else {
           monsterChessPveEnterInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6586) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6586;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 6586:
-          break;
         }
         return this;
       }
@@ -3402,16 +3286,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             monsterChessPveEnterInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6586) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6586;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 6586:
-          break;
         }
         return this;
       }
@@ -3473,16 +3353,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6586) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6586;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 6586:
-          break;
         }
         onChanged();
         return monsterChessPveEnterInfoBuilder_;
@@ -3494,16 +3370,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         input.readMessage(
             internalGetMonsterChessPveEnterInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6586) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6586;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 6586:
-          break;
         }
       }
 
@@ -3546,16 +3418,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         } else {
           aquariumFishingEnterInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7096) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7096;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 7096:
-          break;
         }
         return this;
       }
@@ -3587,16 +3455,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             aquariumFishingEnterInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7096) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7096;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 7096:
-          break;
         }
         return this;
       }
@@ -3658,16 +3522,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7096) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7096;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 7096:
-          break;
         }
         onChanged();
         return aquariumFishingEnterInfoBuilder_;
@@ -3679,16 +3539,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         input.readMessage(
             internalGetAquariumFishingEnterInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7096) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7096;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 7096:
-          break;
         }
       }
 
@@ -3731,16 +3587,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         } else {
           rankedMatchSnowBallEnterInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7142) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7142;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 7142:
-          break;
         }
         return this;
       }
@@ -3772,16 +3624,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             rankedMatchSnowBallEnterInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7142) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7142;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 7142:
-          break;
         }
         return this;
       }
@@ -3843,16 +3691,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7142) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7142;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 7142:
-          break;
         }
         onChanged();
         return rankedMatchSnowBallEnterInfoBuilder_;
@@ -3864,16 +3708,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         input.readMessage(
             internalGetRankedMatchSnowBallEnterInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7142) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7142;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 7142:
-          break;
         }
       }
 
@@ -3916,16 +3756,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         } else {
           aquariumDivingEnterInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8377) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8377;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 8377:
-          break;
         }
         return this;
       }
@@ -3957,16 +3793,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             aquariumDivingEnterInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8377) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8377;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 8377:
-          break;
         }
         return this;
       }
@@ -4028,16 +3860,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8377) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8377;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 8377:
-          break;
         }
         onChanged();
         return aquariumDivingEnterInfoBuilder_;
@@ -4049,16 +3877,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         input.readMessage(
             internalGetAquariumDivingEnterInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8377) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8377;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 8377:
-          break;
         }
       }
 
@@ -4101,16 +3925,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         } else {
           lanternRiteV6BattleEnterInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9183) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9183;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 9183:
-          break;
         }
         return this;
       }
@@ -4142,16 +3962,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             lanternRiteV6BattleEnterInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9183) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9183;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 9183:
-          break;
         }
         return this;
       }
@@ -4213,16 +4029,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9183) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9183;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 9183:
-          break;
         }
         onChanged();
         return lanternRiteV6BattleEnterInfoBuilder_;
@@ -4234,16 +4046,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         input.readMessage(
             internalGetLanternRiteV6BattleEnterInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9183) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9183;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 9183:
-          break;
         }
       }
 
@@ -4286,16 +4094,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         } else {
           sumeruAdventureGoalFightingEnterInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10440) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10440;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 10440:
-          break;
         }
         return this;
       }
@@ -4327,16 +4131,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             sumeruAdventureGoalFightingEnterInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10440) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10440;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 10440:
-          break;
         }
         return this;
       }
@@ -4398,16 +4198,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10440) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10440;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 10440:
-          break;
         }
         onChanged();
         return sumeruAdventureGoalFightingEnterInfoBuilder_;
@@ -4419,16 +4215,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         input.readMessage(
             internalGetSumeruAdventureGoalFightingEnterInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10440) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10440;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 10440:
-          break;
         }
       }
 
@@ -4471,16 +4263,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         } else {
           loliBattleEnterInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12612) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12612;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 12612:
-          break;
         }
         return this;
       }
@@ -4512,16 +4300,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             loliBattleEnterInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12612) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12612;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 12612:
-          break;
         }
         return this;
       }
@@ -4583,16 +4367,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12612) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12612;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 12612:
-          break;
         }
         onChanged();
         return loliBattleEnterInfoBuilder_;
@@ -4604,16 +4384,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         input.readMessage(
             internalGetLoliBattleEnterInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12612) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12612;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 12612:
-          break;
         }
       }
 
@@ -4656,16 +4432,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         } else {
           holidayResortBattleEnterInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13830) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13830;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 13830:
-          break;
         }
         return this;
       }
@@ -4697,16 +4469,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             holidayResortBattleEnterInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13830) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13830;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 13830:
-          break;
         }
         return this;
       }
@@ -4768,16 +4536,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13830) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13830;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 13830:
-          break;
         }
         onChanged();
         return holidayResortBattleEnterInfoBuilder_;
@@ -4789,16 +4553,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         input.readMessage(
             internalGetHolidayResortBattleEnterInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13830) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13830;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 13830:
-          break;
         }
       }
 
@@ -4841,16 +4601,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         } else {
           summonBattleEnterInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14285) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14285;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 14285:
-          break;
         }
         return this;
       }
@@ -4882,16 +4638,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             summonBattleEnterInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14285) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14285;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 14285:
-          break;
         }
         return this;
       }
@@ -4953,16 +4705,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14285) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14285;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 14285:
-          break;
         }
         onChanged();
         return summonBattleEnterInfoBuilder_;
@@ -4974,16 +4722,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         input.readMessage(
             internalGetSummonBattleEnterInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14285) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14285;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 14285:
-          break;
         }
       }
 
@@ -5026,16 +4770,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         } else {
           teyvatDispatchEnterInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15146) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15146;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 15146:
-          break;
         }
         return this;
       }
@@ -5067,16 +4807,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             teyvatDispatchEnterInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15146) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15146;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 15146:
-          break;
         }
         return this;
       }
@@ -5138,16 +4874,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15146) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15146;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 15146:
-          break;
         }
         onChanged();
         return teyvatDispatchEnterInfoBuilder_;
@@ -5159,16 +4891,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         input.readMessage(
             internalGetTeyvatDispatchEnterInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15146) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15146;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 15146:
-          break;
         }
       }
 
@@ -5211,16 +4939,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         } else {
           diversityBattleEnterInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16081) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16081;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 16081:
-          break;
         }
         return this;
       }
@@ -5252,16 +4976,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             diversityBattleEnterInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16081) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16081;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 16081:
-          break;
         }
         return this;
       }
@@ -5323,16 +5043,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16081) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16081;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 16081:
-          break;
         }
         onChanged();
         return diversityBattleEnterInfoBuilder_;
@@ -5344,16 +5060,12 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         input.readMessage(
             internalGetDiversityBattleEnterInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16081) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16081;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 16081:
-          break;
         }
       }
 

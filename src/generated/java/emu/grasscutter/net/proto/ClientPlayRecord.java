@@ -1767,16 +1767,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         } else {
           gamblingChessSocialBriefBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 155) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 155;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 155:
-          break;
         }
         return this;
       }
@@ -1808,16 +1804,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
             gamblingChessSocialBriefBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 155) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 155;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 155:
-          break;
         }
         return this;
       }
@@ -1879,16 +1871,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 155) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 155;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 155:
-          break;
         }
         onChanged();
         return gamblingChessSocialBriefBuilder_;
@@ -1900,16 +1888,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetGamblingChessSocialBriefFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 155) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 155;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 155:
-          break;
         }
       }
 
@@ -1952,16 +1936,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         } else {
           towerDefenseSocialBriefBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 255) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 255;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 255:
-          break;
         }
         return this;
       }
@@ -1993,16 +1973,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
             towerDefenseSocialBriefBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 255) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 255;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 255:
-          break;
         }
         return this;
       }
@@ -2064,16 +2040,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 255) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 255;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 255:
-          break;
         }
         onChanged();
         return towerDefenseSocialBriefBuilder_;
@@ -2085,16 +2057,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetTowerDefenseSocialBriefFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 255) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 255;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 255:
-          break;
         }
       }
 
@@ -2137,16 +2105,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         } else {
           fishingJoySocialBriefBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 382) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 382;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 382:
-          break;
         }
         return this;
       }
@@ -2178,16 +2142,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
             fishingJoySocialBriefBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 382) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 382;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 382:
-          break;
         }
         return this;
       }
@@ -2249,16 +2209,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 382) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 382;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 382:
-          break;
         }
         onChanged();
         return fishingJoySocialBriefBuilder_;
@@ -2270,16 +2226,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetFishingJoySocialBriefFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 382) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 382;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 382:
-          break;
         }
       }
 
@@ -2322,16 +2274,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         } else {
           effigyChallengeV5BriefBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 730) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 730;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 730:
-          break;
         }
         return this;
       }
@@ -2363,16 +2311,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
             effigyChallengeV5BriefBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 730) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 730;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 730:
-          break;
         }
         return this;
       }
@@ -2434,16 +2378,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 730) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 730;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 730:
-          break;
         }
         onChanged();
         return effigyChallengeV5BriefBuilder_;
@@ -2455,16 +2395,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetEffigyChallengeV5BriefFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 730) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 730;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 730:
-          break;
         }
       }
 
@@ -2507,16 +2443,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         } else {
           monsterChessPveSocialBriefBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 828) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 828;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 828:
-          break;
         }
         return this;
       }
@@ -2548,16 +2480,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
             monsterChessPveSocialBriefBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 828) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 828;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 828:
-          break;
         }
         return this;
       }
@@ -2619,16 +2547,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 828) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 828;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 828:
-          break;
         }
         onChanged();
         return monsterChessPveSocialBriefBuilder_;
@@ -2640,16 +2564,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetMonsterChessPveSocialBriefFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 828) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 828;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 828:
-          break;
         }
       }
 
@@ -2692,16 +2612,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         } else {
           towerChallengeSocialBriefBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1213) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1213;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 1213:
-          break;
         }
         return this;
       }
@@ -2733,16 +2649,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
             towerChallengeSocialBriefBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1213) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1213;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 1213:
-          break;
         }
         return this;
       }
@@ -2804,16 +2716,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1213) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1213;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 1213:
-          break;
         }
         onChanged();
         return towerChallengeSocialBriefBuilder_;
@@ -2825,16 +2733,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetTowerChallengeSocialBriefFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1213) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1213;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 1213:
-          break;
         }
       }
 
@@ -2877,16 +2781,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         } else {
           rankedMatchTrainSocialBriefBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1255) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1255;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 1255:
-          break;
         }
         return this;
       }
@@ -2918,16 +2818,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
             rankedMatchTrainSocialBriefBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1255) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1255;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 1255:
-          break;
         }
         return this;
       }
@@ -2989,16 +2885,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1255) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1255;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 1255:
-          break;
         }
         onChanged();
         return rankedMatchTrainSocialBriefBuilder_;
@@ -3010,16 +2902,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetRankedMatchTrainSocialBriefFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1255) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1255;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 1255:
-          break;
         }
       }
 
@@ -3062,16 +2950,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         } else {
           rogueBallSocialBriefBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1296) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1296;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 1296:
-          break;
         }
         return this;
       }
@@ -3103,16 +2987,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
             rogueBallSocialBriefBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1296) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1296;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 1296:
-          break;
         }
         return this;
       }
@@ -3174,16 +3054,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1296) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1296;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 1296:
-          break;
         }
         onChanged();
         return rogueBallSocialBriefBuilder_;
@@ -3195,16 +3071,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetRogueBallSocialBriefFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1296) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1296;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 1296:
-          break;
         }
       }
 
@@ -3247,16 +3119,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         } else {
           loliRunSocialBriefBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1338) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1338;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 1338:
-          break;
         }
         return this;
       }
@@ -3288,16 +3156,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
             loliRunSocialBriefBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1338) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1338;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 1338:
-          break;
         }
         return this;
       }
@@ -3359,16 +3223,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1338) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1338;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 1338:
-          break;
         }
         onChanged();
         return loliRunSocialBriefBuilder_;
@@ -3380,16 +3240,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetLoliRunSocialBriefFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1338) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1338;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 1338:
-          break;
         }
       }
 
@@ -3432,16 +3288,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         } else {
           diversityBattleSocialBriefBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1359) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1359;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1359:
-          break;
         }
         return this;
       }
@@ -3473,16 +3325,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
             diversityBattleSocialBriefBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1359) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1359;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1359:
-          break;
         }
         return this;
       }
@@ -3544,16 +3392,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1359) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1359;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1359:
-          break;
         }
         onChanged();
         return diversityBattleSocialBriefBuilder_;
@@ -3565,16 +3409,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetDiversityBattleSocialBriefFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1359) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1359;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1359:
-          break;
         }
       }
 
@@ -3617,16 +3457,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         } else {
           autochessRecordSocialBriefBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1407) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1407;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 1407:
-          break;
         }
         return this;
       }
@@ -3658,16 +3494,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
             autochessRecordSocialBriefBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1407) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1407;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 1407:
-          break;
         }
         return this;
       }
@@ -3729,16 +3561,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1407) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1407;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 1407:
-          break;
         }
         onChanged();
         return autochessRecordSocialBriefBuilder_;
@@ -3750,16 +3578,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetAutochessRecordSocialBriefFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1407) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1407;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 1407:
-          break;
         }
       }
 
@@ -3802,16 +3626,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         } else {
           adShootingSocialBriefBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1719) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1719;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 1719:
-          break;
         }
         return this;
       }
@@ -3843,16 +3663,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
             adShootingSocialBriefBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1719) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1719;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 1719:
-          break;
         }
         return this;
       }
@@ -3914,16 +3730,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1719) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1719;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 1719:
-          break;
         }
         onChanged();
         return adShootingSocialBriefBuilder_;
@@ -3935,16 +3747,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetAdShootingSocialBriefFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1719) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1719;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 1719:
-          break;
         }
       }
 
@@ -3987,16 +3795,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         } else {
           vennessaEventSocialBriefBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1822) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1822;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 1822:
-          break;
         }
         return this;
       }
@@ -4028,16 +3832,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
             vennessaEventSocialBriefBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1822) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1822;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 1822:
-          break;
         }
         return this;
       }
@@ -4099,16 +3899,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1822) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1822;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 1822:
-          break;
         }
         onChanged();
         return vennessaEventSocialBriefBuilder_;
@@ -4120,16 +3916,12 @@ public final class ClientPlayRecord extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetVennessaEventSocialBriefFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1822) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1822;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 1822:
-          break;
         }
       }
 

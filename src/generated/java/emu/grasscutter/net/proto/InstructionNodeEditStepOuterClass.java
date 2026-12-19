@@ -925,16 +925,12 @@ public final class InstructionNodeEditStepOuterClass extends com.google.protobuf
         } else {
           stepCreateNodeBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -966,16 +962,12 @@ public final class InstructionNodeEditStepOuterClass extends com.google.protobuf
             stepCreateNodeBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -1037,16 +1029,12 @@ public final class InstructionNodeEditStepOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 100:
-          break;
         }
         onChanged();
         return stepCreateNodeBuilder_;
@@ -1058,16 +1046,12 @@ public final class InstructionNodeEditStepOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetStepCreateNodeFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 100:
-          break;
         }
       }
 
@@ -1110,16 +1094,12 @@ public final class InstructionNodeEditStepOuterClass extends com.google.protobuf
         } else {
           stepModifyValueBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1151,16 +1131,12 @@ public final class InstructionNodeEditStepOuterClass extends com.google.protobuf
             stepModifyValueBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1222,16 +1198,12 @@ public final class InstructionNodeEditStepOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 101:
-          break;
         }
         onChanged();
         return stepModifyValueBuilder_;
@@ -1243,16 +1215,12 @@ public final class InstructionNodeEditStepOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetStepModifyValueFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 101:
-          break;
         }
       }
 
@@ -1295,16 +1263,12 @@ public final class InstructionNodeEditStepOuterClass extends com.google.protobuf
         } else {
           stepCreateConnectionBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 102:
-          break;
         }
         return this;
       }
@@ -1336,16 +1300,12 @@ public final class InstructionNodeEditStepOuterClass extends com.google.protobuf
             stepCreateConnectionBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 102:
-          break;
         }
         return this;
       }
@@ -1407,16 +1367,12 @@ public final class InstructionNodeEditStepOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 102:
-          break;
         }
         onChanged();
         return stepCreateConnectionBuilder_;
@@ -1428,16 +1384,12 @@ public final class InstructionNodeEditStepOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetStepCreateConnectionFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 102:
-          break;
         }
       }
 
@@ -1480,16 +1432,12 @@ public final class InstructionNodeEditStepOuterClass extends com.google.protobuf
         } else {
           stepCreateCompoundConnectionBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 103:
-          break;
         }
         return this;
       }
@@ -1521,16 +1469,12 @@ public final class InstructionNodeEditStepOuterClass extends com.google.protobuf
             stepCreateCompoundConnectionBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 103:
-          break;
         }
         return this;
       }
@@ -1592,16 +1536,12 @@ public final class InstructionNodeEditStepOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 103:
-          break;
         }
         onChanged();
         return stepCreateCompoundConnectionBuilder_;
@@ -1613,16 +1553,12 @@ public final class InstructionNodeEditStepOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetStepCreateCompoundConnectionFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 103:
-          break;
         }
       }
 

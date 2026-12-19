@@ -1846,16 +1846,12 @@ public final class _LanV6CardOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           lanV6LanternBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7040) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7040;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 7040:
-          break;
         }
         return this;
       }
@@ -1887,16 +1883,12 @@ public final class _LanV6CardOuterClass extends com.google.protobuf.GeneratedFil
             lanV6LanternBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7040) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7040;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 7040:
-          break;
         }
         return this;
       }
@@ -1958,16 +1950,12 @@ public final class _LanV6CardOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7040) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7040;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 7040:
-          break;
         }
         onChanged();
         return lanV6LanternBuilder_;
@@ -1979,16 +1967,12 @@ public final class _LanV6CardOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetLanV6LanternFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7040) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7040;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 7040:
-          break;
         }
       }
 

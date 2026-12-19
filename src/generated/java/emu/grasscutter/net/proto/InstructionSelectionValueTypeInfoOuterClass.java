@@ -1030,16 +1030,12 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
         } else {
           structInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -1071,16 +1067,12 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
             structInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -1142,16 +1134,12 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 100:
-          break;
         }
         onChanged();
         return structInfoBuilder_;
@@ -1163,16 +1151,12 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
         input.readMessage(
             internalGetStructInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 100:
-          break;
         }
       }
 
@@ -1215,16 +1199,12 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
         } else {
           structListInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1256,16 +1236,12 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
             structListInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1327,16 +1303,12 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 101:
-          break;
         }
         onChanged();
         return structListInfoBuilder_;
@@ -1348,16 +1320,12 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
         input.readMessage(
             internalGetStructListInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 101:
-          break;
         }
       }
 
@@ -1400,16 +1368,12 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
         } else {
           serverParamDictionaryInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 102:
-          break;
         }
         return this;
       }
@@ -1441,16 +1405,12 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
             serverParamDictionaryInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 102:
-          break;
         }
         return this;
       }
@@ -1512,16 +1472,12 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 102:
-          break;
         }
         onChanged();
         return serverParamDictionaryInfoBuilder_;
@@ -1533,16 +1489,12 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
         input.readMessage(
             internalGetServerParamDictionaryInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 102) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 102;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 102:
-          break;
         }
       }
 
@@ -1585,16 +1537,12 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
         } else {
           genericsServerParamDictionaryInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 103:
-          break;
         }
         return this;
       }
@@ -1626,16 +1574,12 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
             genericsServerParamDictionaryInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 103:
-          break;
         }
         return this;
       }
@@ -1697,16 +1641,12 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 103:
-          break;
         }
         onChanged();
         return genericsServerParamDictionaryInfoBuilder_;
@@ -1718,16 +1658,12 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
         input.readMessage(
             internalGetGenericsServerParamDictionaryInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 103) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 103;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 103:
-          break;
         }
       }
 

@@ -10496,16 +10496,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           towerLevelEndNotifyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -10537,16 +10533,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             towerLevelEndNotifyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -10608,16 +10600,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 22:
-          break;
         }
         onChanged();
         return towerLevelEndNotifyBuilder_;
@@ -10629,16 +10617,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetTowerLevelEndNotifyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 22:
-          break;
         }
       }
 
@@ -10681,16 +10665,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           feverBattleSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 33:
-          break;
         }
         return this;
       }
@@ -10722,16 +10702,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             feverBattleSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 33:
-          break;
         }
         return this;
       }
@@ -10793,16 +10769,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 33:
-          break;
         }
         onChanged();
         return feverBattleSettleInfoBuilder_;
@@ -10814,16 +10786,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetFeverBattleSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 33:
-          break;
         }
       }
 
@@ -10866,16 +10834,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           slimeCannonSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 133) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 133;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 133:
-          break;
         }
         return this;
       }
@@ -10907,16 +10871,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             slimeCannonSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 133) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 133;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 133:
-          break;
         }
         return this;
       }
@@ -10978,16 +10938,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 133) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 133;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 133:
-          break;
         }
         onChanged();
         return slimeCannonSettleInfoBuilder_;
@@ -10999,16 +10955,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetSlimeCannonSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 133) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 133;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 133:
-          break;
         }
       }
 
@@ -11051,16 +11003,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           effigyChallengeDungeonResultInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 155) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 155;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 155:
-          break;
         }
         return this;
       }
@@ -11092,16 +11040,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             effigyChallengeDungeonResultInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 155) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 155;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 155:
-          break;
         }
         return this;
       }
@@ -11163,16 +11107,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 155) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 155;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 155:
-          break;
         }
         onChanged();
         return effigyChallengeDungeonResultInfoBuilder_;
@@ -11184,16 +11124,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetEffigyChallengeDungeonResultInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 155) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 155;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 155:
-          break;
         }
       }
 
@@ -11236,16 +11172,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           rechargeDiskSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 167) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 167;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 167:
-          break;
         }
         return this;
       }
@@ -11277,16 +11209,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             rechargeDiskSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 167) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 167;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 167:
-          break;
         }
         return this;
       }
@@ -11348,16 +11276,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 167) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 167;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 167:
-          break;
         }
         onChanged();
         return rechargeDiskSettleInfoBuilder_;
@@ -11369,16 +11293,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetRechargeDiskSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 167) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 167;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 167:
-          break;
         }
       }
 
@@ -11421,16 +11341,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           mistTrialSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 225) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 225;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 225:
-          break;
         }
         return this;
       }
@@ -11462,16 +11378,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             mistTrialSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 225) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 225;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 225:
-          break;
         }
         return this;
       }
@@ -11533,16 +11445,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 225) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 225;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 225:
-          break;
         }
         onChanged();
         return mistTrialSettleInfoBuilder_;
@@ -11554,16 +11462,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetMistTrialSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 225) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 225;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 225:
-          break;
         }
       }
 
@@ -11606,16 +11510,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           lanternRiteV6BattleSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 227) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 227;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 227:
-          break;
         }
         return this;
       }
@@ -11647,16 +11547,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             lanternRiteV6BattleSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 227) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 227;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 227:
-          break;
         }
         return this;
       }
@@ -11718,16 +11614,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 227) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 227;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 227:
-          break;
         }
         onChanged();
         return lanternRiteV6BattleSettleInfoBuilder_;
@@ -11739,16 +11631,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetLanternRiteV6BattleSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 227) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 227;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 227:
-          break;
         }
       }
 
@@ -11791,16 +11679,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           roguelikeDungeonSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 234) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 234;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 234:
-          break;
         }
         return this;
       }
@@ -11832,16 +11716,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             roguelikeDungeonSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 234) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 234;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 234:
-          break;
         }
         return this;
       }
@@ -11903,16 +11783,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 234) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 234;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 234:
-          break;
         }
         onChanged();
         return roguelikeDungeonSettleInfoBuilder_;
@@ -11924,16 +11800,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetRoguelikeDungeonSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 234) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 234;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 234:
-          break;
         }
       }
 
@@ -11976,16 +11848,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           loliRunDungeonSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 286) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 286;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 286:
-          break;
         }
         return this;
       }
@@ -12017,16 +11885,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             loliRunDungeonSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 286) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 286;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 286:
-          break;
         }
         return this;
       }
@@ -12088,16 +11952,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 286) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 286;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 286:
-          break;
         }
         onChanged();
         return loliRunDungeonSettleInfoBuilder_;
@@ -12109,16 +11969,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetLoliRunDungeonSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 286) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 286;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 286:
-          break;
         }
       }
 
@@ -12161,16 +12017,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           rankedMatchTrainSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 292) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 292;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 292:
-          break;
         }
         return this;
       }
@@ -12202,16 +12054,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             rankedMatchTrainSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 292) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 292;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 292:
-          break;
         }
         return this;
       }
@@ -12273,16 +12121,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 292) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 292;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 292:
-          break;
         }
         onChanged();
         return rankedMatchTrainSettleInfoBuilder_;
@@ -12294,16 +12138,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetRankedMatchTrainSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 292) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 292;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 292:
-          break;
         }
       }
 
@@ -12346,16 +12186,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           saurus1V3SettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 308) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 308;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 308:
-          break;
         }
         return this;
       }
@@ -12387,16 +12223,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             saurus1V3SettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 308) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 308;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 308:
-          break;
         }
         return this;
       }
@@ -12458,16 +12290,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 308) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 308;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 308:
-          break;
         }
         onChanged();
         return saurus1V3SettleInfoBuilder_;
@@ -12479,16 +12307,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetSaurus1V3SettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 308) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 308;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 308:
-          break;
         }
       }
 
@@ -12531,16 +12355,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           findFaultSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 396) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 396;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 396:
-          break;
         }
         return this;
       }
@@ -12572,16 +12392,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             findFaultSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 396) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 396;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 396:
-          break;
         }
         return this;
       }
@@ -12643,16 +12459,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 396) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 396;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 396:
-          break;
         }
         onChanged();
         return findFaultSettleInfoBuilder_;
@@ -12664,16 +12476,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetFindFaultSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 396) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 396;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 396:
-          break;
         }
       }
 
@@ -12716,16 +12524,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           lanternRiteV6ParkourSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 421) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 421;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 421:
-          break;
         }
         return this;
       }
@@ -12757,16 +12561,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             lanternRiteV6ParkourSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 421) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 421;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 421:
-          break;
         }
         return this;
       }
@@ -12828,16 +12628,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 421) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 421;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 421:
-          break;
         }
         onChanged();
         return lanternRiteV6ParkourSettleInfoBuilder_;
@@ -12849,16 +12645,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetLanternRiteV6ParkourSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 421) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 421;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 421:
-          break;
         }
       }
 
@@ -12901,16 +12693,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           loliGolfDungeonSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 443) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 443;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 443:
-          break;
         }
         return this;
       }
@@ -12942,16 +12730,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             loliGolfDungeonSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 443) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 443;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 443:
-          break;
         }
         return this;
       }
@@ -13013,16 +12797,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 443) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 443;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 443:
-          break;
         }
         onChanged();
         return loliGolfDungeonSettleInfoBuilder_;
@@ -13034,16 +12814,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetLoliGolfDungeonSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 443) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 443;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 443:
-          break;
         }
       }
 
@@ -13086,16 +12862,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           shortVideoSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 486) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 486;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 486:
-          break;
         }
         return this;
       }
@@ -13127,16 +12899,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             shortVideoSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 486) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 486;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 486:
-          break;
         }
         return this;
       }
@@ -13198,16 +12966,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 486) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 486;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 486:
-          break;
         }
         onChanged();
         return shortVideoSettleInfoBuilder_;
@@ -13219,16 +12983,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetShortVideoSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 486) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 486;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 486:
-          break;
         }
       }
 
@@ -13271,16 +13031,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           charMasterSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 513) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 513;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 513:
-          break;
         }
         return this;
       }
@@ -13312,16 +13068,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             charMasterSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 513) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 513;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 513:
-          break;
         }
         return this;
       }
@@ -13383,16 +13135,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 513) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 513;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 513:
-          break;
         }
         onChanged();
         return charMasterSettleInfoBuilder_;
@@ -13404,16 +13152,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetCharMasterSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 513) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 513;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 513:
-          break;
         }
       }
 
@@ -13456,16 +13200,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           bladeDanceSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 522) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 522;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 522:
-          break;
         }
         return this;
       }
@@ -13497,16 +13237,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             bladeDanceSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 522) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 522;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 522:
-          break;
         }
         return this;
       }
@@ -13568,16 +13304,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 522) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 522;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 522:
-          break;
         }
         onChanged();
         return bladeDanceSettleInfoBuilder_;
@@ -13589,16 +13321,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetBladeDanceSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 522) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 522;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 522:
-          break;
         }
       }
 
@@ -13641,16 +13369,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           snowRaceCombatSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 574) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 574;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 574:
-          break;
         }
         return this;
       }
@@ -13682,16 +13406,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             snowRaceCombatSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 574) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 574;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 574:
-          break;
         }
         return this;
       }
@@ -13753,16 +13473,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 574) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 574;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 574:
-          break;
         }
         onChanged();
         return snowRaceCombatSettleInfoBuilder_;
@@ -13774,16 +13490,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetSnowRaceCombatSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 574) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 574;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 574:
-          break;
         }
       }
 
@@ -13826,16 +13538,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           galleryContextEntryBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 593) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 593;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 593:
-          break;
         }
         return this;
       }
@@ -13867,16 +13575,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             galleryContextEntryBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 593) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 593;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 593:
-          break;
         }
         return this;
       }
@@ -13938,16 +13642,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 593) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 593;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 593:
-          break;
         }
         onChanged();
         return galleryContextEntryBuilder_;
@@ -13959,16 +13659,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetGalleryContextEntryFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 593) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 593;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 593:
-          break;
         }
       }
 
@@ -14011,16 +13707,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           musicPartySettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 608) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 608;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 608:
-          break;
         }
         return this;
       }
@@ -14052,16 +13744,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             musicPartySettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 608) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 608;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 608:
-          break;
         }
         return this;
       }
@@ -14123,16 +13811,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 608) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 608;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 608:
-          break;
         }
         onChanged();
         return musicPartySettleInfoBuilder_;
@@ -14144,16 +13828,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetMusicPartySettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 608) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 608;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 608:
-          break;
         }
       }
 
@@ -14196,16 +13876,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           goalChallengeSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 615) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 615;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 615:
-          break;
         }
         return this;
       }
@@ -14237,16 +13913,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             goalChallengeSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 615) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 615;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 615:
-          break;
         }
         return this;
       }
@@ -14308,16 +13980,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 615) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 615;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 615:
-          break;
         }
         onChanged();
         return goalChallengeSettleInfoBuilder_;
@@ -14329,16 +13997,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetGoalChallengeSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 615) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 615;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 615:
-          break;
         }
       }
 
@@ -14381,16 +14045,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           adventurerStatueDungeonSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 618) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 618;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 618:
-          break;
         }
         return this;
       }
@@ -14422,16 +14082,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             adventurerStatueDungeonSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 618) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 618;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 618:
-          break;
         }
         return this;
       }
@@ -14493,16 +14149,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 618) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 618;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 618:
-          break;
         }
         onChanged();
         return adventurerStatueDungeonSettleInfoBuilder_;
@@ -14514,16 +14166,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetAdventurerStatueDungeonSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 618) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 618;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 618:
-          break;
         }
       }
 
@@ -14566,16 +14214,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           vennessaEventParkourSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 662) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 662;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 662:
-          break;
         }
         return this;
       }
@@ -14607,16 +14251,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             vennessaEventParkourSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 662) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 662;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 662:
-          break;
         }
         return this;
       }
@@ -14678,16 +14318,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 662) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 662;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 662:
-          break;
         }
         onChanged();
         return vennessaEventParkourSettleInfoBuilder_;
@@ -14699,16 +14335,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetVennessaEventParkourSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 662) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 662;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 662:
-          break;
         }
       }
 
@@ -14751,16 +14383,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           summonBattleSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 685) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 685;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 685:
-          break;
         }
         return this;
       }
@@ -14792,16 +14420,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             summonBattleSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 685) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 685;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 685:
-          break;
         }
         return this;
       }
@@ -14863,16 +14487,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 685) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 685;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 685:
-          break;
         }
         onChanged();
         return summonBattleSettleInfoBuilder_;
@@ -14884,16 +14504,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetSummonBattleSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 685) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 685;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 685:
-          break;
         }
       }
 
@@ -14936,16 +14552,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           rankedMatchPuzzleSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 690) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 690;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 690:
-          break;
         }
         return this;
       }
@@ -14977,16 +14589,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             rankedMatchPuzzleSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 690) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 690;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 690:
-          break;
         }
         return this;
       }
@@ -15048,16 +14656,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 690) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 690;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 690:
-          break;
         }
         onChanged();
         return rankedMatchPuzzleSettleInfoBuilder_;
@@ -15069,16 +14673,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetRankedMatchPuzzleSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 690) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 690;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 690:
-          break;
         }
       }
 
@@ -15121,16 +14721,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           windFieldDungeonSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 710) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 710;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 710:
-          break;
         }
         return this;
       }
@@ -15162,16 +14758,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             windFieldDungeonSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 710) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 710;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 710:
-          break;
         }
         return this;
       }
@@ -15233,16 +14825,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 710) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 710;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 710:
-          break;
         }
         onChanged();
         return windFieldDungeonSettleInfoBuilder_;
@@ -15254,16 +14842,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetWindFieldDungeonSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 710) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 710;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 710:
-          break;
         }
       }
 
@@ -15306,16 +14890,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           quickTimeCombatSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 719) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 719;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 719:
-          break;
         }
         return this;
       }
@@ -15347,16 +14927,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             quickTimeCombatSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 719) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 719;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 719:
-          break;
         }
         return this;
       }
@@ -15418,16 +14994,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 719) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 719;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 719:
-          break;
         }
         onChanged();
         return quickTimeCombatSettleInfoBuilder_;
@@ -15439,16 +15011,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetQuickTimeCombatSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 719) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 719;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 719:
-          break;
         }
       }
 
@@ -15491,16 +15059,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           teamChainSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 731) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 731;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 731:
-          break;
         }
         return this;
       }
@@ -15532,16 +15096,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             teamChainSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 731) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 731;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 731:
-          break;
         }
         return this;
       }
@@ -15603,16 +15163,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 731) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 731;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 731:
-          break;
         }
         onChanged();
         return teamChainSettleInfoBuilder_;
@@ -15624,16 +15180,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetTeamChainSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 731) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 731;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 731:
-          break;
         }
       }
 
@@ -15676,16 +15228,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           oneShotDungeonSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 751) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 751;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 751:
-          break;
         }
         return this;
       }
@@ -15717,16 +15265,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             oneShotDungeonSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 751) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 751;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 751:
-          break;
         }
         return this;
       }
@@ -15788,16 +15332,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 751) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 751;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 751:
-          break;
         }
         onChanged();
         return oneShotDungeonSettleInfoBuilder_;
@@ -15809,16 +15349,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetOneShotDungeonSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 751) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 751;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 751:
-          break;
         }
       }
 
@@ -15861,16 +15397,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           trialAvatarFirstPassDungeonNotifyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 770) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 770;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 770:
-          break;
         }
         return this;
       }
@@ -15902,16 +15434,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             trialAvatarFirstPassDungeonNotifyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 770) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 770;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 770:
-          break;
         }
         return this;
       }
@@ -15973,16 +15501,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 770) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 770;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 770:
-          break;
         }
         onChanged();
         return trialAvatarFirstPassDungeonNotifyBuilder_;
@@ -15994,16 +15518,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetTrialAvatarFirstPassDungeonNotifyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 770) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 770;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 770:
-          break;
         }
       }
 
@@ -16046,16 +15566,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           themeParkParkourSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 857) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 857;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 857:
-          break;
         }
         return this;
       }
@@ -16087,16 +15603,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             themeParkParkourSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 857) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 857;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 857:
-          break;
         }
         return this;
       }
@@ -16158,16 +15670,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 857) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 857;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 857:
-          break;
         }
         onChanged();
         return themeParkParkourSettleInfoBuilder_;
@@ -16179,16 +15687,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetThemeParkParkourSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 857) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 857;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 857:
-          break;
         }
       }
 
@@ -16231,16 +15735,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           fungusFighterV3SettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 858) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 858;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 858:
-          break;
         }
         return this;
       }
@@ -16272,16 +15772,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             fungusFighterV3SettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 858) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 858;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 858:
-          break;
         }
         return this;
       }
@@ -16343,16 +15839,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 858) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 858;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 858:
-          break;
         }
         onChanged();
         return fungusFighterV3SettleInfoBuilder_;
@@ -16364,16 +15856,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetFungusFighterV3SettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 858) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 858;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 858:
-          break;
         }
       }
 
@@ -16416,16 +15904,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           cooperateChallengeSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 868) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 868;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 868:
-          break;
         }
         return this;
       }
@@ -16457,16 +15941,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             cooperateChallengeSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 868) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 868;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 868:
-          break;
         }
         return this;
       }
@@ -16528,16 +16008,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 868) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 868;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 868:
-          break;
         }
         onChanged();
         return cooperateChallengeSettleInfoBuilder_;
@@ -16549,16 +16025,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetCooperateChallengeSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 868) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 868;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 868:
-          break;
         }
       }
 
@@ -16601,16 +16073,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           nodkraiTourHackSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 889) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 889;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 889:
-          break;
         }
         return this;
       }
@@ -16642,16 +16110,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             nodkraiTourHackSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 889) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 889;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 889:
-          break;
         }
         return this;
       }
@@ -16713,16 +16177,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 889) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 889;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 889:
-          break;
         }
         onChanged();
         return nodkraiTourHackSettleInfoBuilder_;
@@ -16734,16 +16194,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetNodkraiTourHackSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 889) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 889;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 889:
-          break;
         }
       }
 
@@ -16786,16 +16242,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           digV2SettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 891) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 891;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 891:
-          break;
         }
         return this;
       }
@@ -16827,16 +16279,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             digV2SettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 891) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 891;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 891:
-          break;
         }
         return this;
       }
@@ -16898,16 +16346,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 891) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 891;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 891:
-          break;
         }
         onChanged();
         return digV2SettleInfoBuilder_;
@@ -16919,16 +16363,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetDigV2SettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 891) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 891;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 891:
-          break;
         }
       }
 
@@ -16971,16 +16411,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           mvm2PveSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 920) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 920;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 920:
-          break;
         }
         return this;
       }
@@ -17012,16 +16448,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             mvm2PveSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 920) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 920;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 920:
-          break;
         }
         return this;
       }
@@ -17083,16 +16515,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 920) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 920;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 920:
-          break;
         }
         onChanged();
         return mvm2PveSettleInfoBuilder_;
@@ -17104,16 +16532,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetMvm2PveSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 920) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 920;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 920:
-          break;
         }
       }
 
@@ -17156,16 +16580,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           natlanArenaSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 931) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 931;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 931:
-          break;
         }
         return this;
       }
@@ -17197,16 +16617,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             natlanArenaSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 931) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 931;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 931:
-          break;
         }
         return this;
       }
@@ -17268,16 +16684,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 931) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 931;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 931:
-          break;
         }
         onChanged();
         return natlanArenaSettleInfoBuilder_;
@@ -17289,16 +16701,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetNatlanArenaSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 931) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 931;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 931:
-          break;
         }
       }
 
@@ -17341,16 +16749,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           gainBuffSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 933) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 933;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 933:
-          break;
         }
         return this;
       }
@@ -17382,16 +16786,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             gainBuffSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 933) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 933;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 933:
-          break;
         }
         return this;
       }
@@ -17453,16 +16853,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 933) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 933;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 933:
-          break;
         }
         onChanged();
         return gainBuffSettleInfoBuilder_;
@@ -17474,16 +16870,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetGainBuffSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 933) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 933;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 933:
-          break;
         }
       }
 
@@ -17526,16 +16918,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           inspirationSpurtDungeonSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 936) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 936;
           bitField1_ |= 0x00020000;
-        // fall through
-        case 936:
-          break;
         }
         return this;
       }
@@ -17567,16 +16955,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             inspirationSpurtDungeonSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 936) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 936;
           bitField1_ |= 0x00020000;
-        // fall through
-        case 936:
-          break;
         }
         return this;
       }
@@ -17638,16 +17022,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 936) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 936;
           bitField1_ |= 0x00020000;
-        // fall through
-        case 936:
-          break;
         }
         onChanged();
         return inspirationSpurtDungeonSettleInfoBuilder_;
@@ -17659,16 +17039,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetInspirationSpurtDungeonSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 936) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 936;
           bitField1_ |= 0x00020000;
-        // fall through
-        case 936:
-          break;
         }
       }
 
@@ -17711,16 +17087,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           fairyTalesCombatSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 958) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 958;
           bitField1_ |= 0x00040000;
-        // fall through
-        case 958:
-          break;
         }
         return this;
       }
@@ -17752,16 +17124,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             fairyTalesCombatSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 958) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 958;
           bitField1_ |= 0x00040000;
-        // fall through
-        case 958:
-          break;
         }
         return this;
       }
@@ -17823,16 +17191,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 958) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 958;
           bitField1_ |= 0x00040000;
-        // fall through
-        case 958:
-          break;
         }
         onChanged();
         return fairyTalesCombatSettleInfoBuilder_;
@@ -17844,16 +17208,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetFairyTalesCombatSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 958) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 958;
           bitField1_ |= 0x00040000;
-        // fall through
-        case 958:
-          break;
         }
       }
 
@@ -17896,16 +17256,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           natlanDrillBattleSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 960) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 960;
           bitField1_ |= 0x00080000;
-        // fall through
-        case 960:
-          break;
         }
         return this;
       }
@@ -17937,16 +17293,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             natlanDrillBattleSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 960) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 960;
           bitField1_ |= 0x00080000;
-        // fall through
-        case 960:
-          break;
         }
         return this;
       }
@@ -18008,16 +17360,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 960) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 960;
           bitField1_ |= 0x00080000;
-        // fall through
-        case 960:
-          break;
         }
         onChanged();
         return natlanDrillBattleSettleInfoBuilder_;
@@ -18029,16 +17377,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetNatlanDrillBattleSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 960) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 960;
           bitField1_ |= 0x00080000;
-        // fall through
-        case 960:
-          break;
         }
       }
 
@@ -18081,16 +17425,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           badgetBattleSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1004) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1004;
           bitField1_ |= 0x00100000;
-        // fall through
-        case 1004:
-          break;
         }
         return this;
       }
@@ -18122,16 +17462,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             badgetBattleSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1004) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1004;
           bitField1_ |= 0x00100000;
-        // fall through
-        case 1004:
-          break;
         }
         return this;
       }
@@ -18193,16 +17529,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1004) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1004;
           bitField1_ |= 0x00100000;
-        // fall through
-        case 1004:
-          break;
         }
         onChanged();
         return badgetBattleSettleInfoBuilder_;
@@ -18214,16 +17546,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetBadgetBattleSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1004) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1004;
           bitField1_ |= 0x00100000;
-        // fall through
-        case 1004:
-          break;
         }
       }
 
@@ -18266,16 +17594,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           natlanDragonPartySettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1009) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1009;
           bitField1_ |= 0x00200000;
-        // fall through
-        case 1009:
-          break;
         }
         return this;
       }
@@ -18307,16 +17631,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             natlanDragonPartySettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1009) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1009;
           bitField1_ |= 0x00200000;
-        // fall through
-        case 1009:
-          break;
         }
         return this;
       }
@@ -18378,16 +17698,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1009) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1009;
           bitField1_ |= 0x00200000;
-        // fall through
-        case 1009:
-          break;
         }
         onChanged();
         return natlanDragonPartySettleInfoBuilder_;
@@ -18399,16 +17715,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetNatlanDragonPartySettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1009) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1009;
           bitField1_ |= 0x00200000;
-        // fall through
-        case 1009:
-          break;
         }
       }
 
@@ -18451,16 +17763,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           filmfestBattleSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1016) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1016;
           bitField1_ |= 0x00400000;
-        // fall through
-        case 1016:
-          break;
         }
         return this;
       }
@@ -18492,16 +17800,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             filmfestBattleSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1016) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1016;
           bitField1_ |= 0x00400000;
-        // fall through
-        case 1016:
-          break;
         }
         return this;
       }
@@ -18563,16 +17867,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1016) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1016;
           bitField1_ |= 0x00400000;
-        // fall through
-        case 1016:
-          break;
         }
         onChanged();
         return filmfestBattleSettleInfoBuilder_;
@@ -18584,16 +17884,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetFilmfestBattleSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1016) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1016;
           bitField1_ |= 0x00400000;
-        // fall through
-        case 1016:
-          break;
         }
       }
 
@@ -18636,16 +17932,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           loliBattleDungeonSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1022) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1022;
           bitField1_ |= 0x00800000;
-        // fall through
-        case 1022:
-          break;
         }
         return this;
       }
@@ -18677,16 +17969,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             loliBattleDungeonSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1022) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1022;
           bitField1_ |= 0x00800000;
-        // fall through
-        case 1022:
-          break;
         }
         return this;
       }
@@ -18748,16 +18036,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1022) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1022;
           bitField1_ |= 0x00800000;
-        // fall through
-        case 1022:
-          break;
         }
         onChanged();
         return loliBattleDungeonSettleInfoBuilder_;
@@ -18769,16 +18053,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetLoliBattleDungeonSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1022) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1022;
           bitField1_ |= 0x00800000;
-        // fall through
-        case 1022:
-          break;
         }
       }
 
@@ -18821,16 +18101,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           snowRaceThrowSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1024) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1024;
           bitField1_ |= 0x01000000;
-        // fall through
-        case 1024:
-          break;
         }
         return this;
       }
@@ -18862,16 +18138,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             snowRaceThrowSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1024) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1024;
           bitField1_ |= 0x01000000;
-        // fall through
-        case 1024:
-          break;
         }
         return this;
       }
@@ -18933,16 +18205,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1024) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1024;
           bitField1_ |= 0x01000000;
-        // fall through
-        case 1024:
-          break;
         }
         onChanged();
         return snowRaceThrowSettleInfoBuilder_;
@@ -18954,16 +18222,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetSnowRaceThrowSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1024) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1024;
           bitField1_ |= 0x01000000;
-        // fall through
-        case 1024:
-          break;
         }
       }
 
@@ -19006,16 +18270,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           humanDragonPuzzleSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1098) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1098;
           bitField1_ |= 0x02000000;
-        // fall through
-        case 1098:
-          break;
         }
         return this;
       }
@@ -19047,16 +18307,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             humanDragonPuzzleSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1098) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1098;
           bitField1_ |= 0x02000000;
-        // fall through
-        case 1098:
-          break;
         }
         return this;
       }
@@ -19118,16 +18374,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1098) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1098;
           bitField1_ |= 0x02000000;
-        // fall through
-        case 1098:
-          break;
         }
         onChanged();
         return humanDragonPuzzleSettleInfoBuilder_;
@@ -19139,16 +18391,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetHumanDragonPuzzleSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1098) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1098;
           bitField1_ |= 0x02000000;
-        // fall through
-        case 1098:
-          break;
         }
       }
 
@@ -19191,16 +18439,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           vineManRunSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1119) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1119;
           bitField1_ |= 0x04000000;
-        // fall through
-        case 1119:
-          break;
         }
         return this;
       }
@@ -19232,16 +18476,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             vineManRunSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1119) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1119;
           bitField1_ |= 0x04000000;
-        // fall through
-        case 1119:
-          break;
         }
         return this;
       }
@@ -19303,16 +18543,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1119) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1119;
           bitField1_ |= 0x04000000;
-        // fall through
-        case 1119:
-          break;
         }
         onChanged();
         return vineManRunSettleInfoBuilder_;
@@ -19324,16 +18560,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetVineManRunSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1119) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1119;
           bitField1_ |= 0x04000000;
-        // fall through
-        case 1119:
-          break;
         }
       }
 
@@ -19376,16 +18608,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           acrobaticsBattleSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1123) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1123;
           bitField1_ |= 0x08000000;
-        // fall through
-        case 1123:
-          break;
         }
         return this;
       }
@@ -19417,16 +18645,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             acrobaticsBattleSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1123) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1123;
           bitField1_ |= 0x08000000;
-        // fall through
-        case 1123:
-          break;
         }
         return this;
       }
@@ -19488,16 +18712,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1123) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1123;
           bitField1_ |= 0x08000000;
-        // fall through
-        case 1123:
-          break;
         }
         onChanged();
         return acrobaticsBattleSettleInfoBuilder_;
@@ -19509,16 +18729,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetAcrobaticsBattleSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1123) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1123;
           bitField1_ |= 0x08000000;
-        // fall through
-        case 1123:
-          break;
         }
       }
 
@@ -19561,16 +18777,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           adShootingSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1130) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1130;
           bitField1_ |= 0x10000000;
-        // fall through
-        case 1130:
-          break;
         }
         return this;
       }
@@ -19602,16 +18814,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             adShootingSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1130) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1130;
           bitField1_ |= 0x10000000;
-        // fall through
-        case 1130:
-          break;
         }
         return this;
       }
@@ -19673,16 +18881,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1130) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1130;
           bitField1_ |= 0x10000000;
-        // fall through
-        case 1130:
-          break;
         }
         onChanged();
         return adShootingSettleInfoBuilder_;
@@ -19694,16 +18898,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetAdShootingSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1130) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1130;
           bitField1_ |= 0x10000000;
-        // fall through
-        case 1130:
-          break;
         }
       }
 
@@ -19746,16 +18946,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           effigyChallengeV5SettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1138) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1138;
           bitField1_ |= 0x20000000;
-        // fall through
-        case 1138:
-          break;
         }
         return this;
       }
@@ -19787,16 +18983,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             effigyChallengeV5SettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1138) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1138;
           bitField1_ |= 0x20000000;
-        // fall through
-        case 1138:
-          break;
         }
         return this;
       }
@@ -19858,16 +19050,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1138) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1138;
           bitField1_ |= 0x20000000;
-        // fall through
-        case 1138:
-          break;
         }
         onChanged();
         return effigyChallengeV5SettleInfoBuilder_;
@@ -19879,16 +19067,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetEffigyChallengeV5SettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1138) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1138;
           bitField1_ |= 0x20000000;
-        // fall through
-        case 1138:
-          break;
         }
       }
 
@@ -19931,16 +19115,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           tpsMercenariesSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1150) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1150;
           bitField1_ |= 0x40000000;
-        // fall through
-        case 1150:
-          break;
         }
         return this;
       }
@@ -19972,16 +19152,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             tpsMercenariesSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1150) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1150;
           bitField1_ |= 0x40000000;
-        // fall through
-        case 1150:
-          break;
         }
         return this;
       }
@@ -20043,16 +19219,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1150) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1150;
           bitField1_ |= 0x40000000;
-        // fall through
-        case 1150:
-          break;
         }
         onChanged();
         return tpsMercenariesSettleInfoBuilder_;
@@ -20064,16 +19236,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetTpsMercenariesSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1150) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1150;
           bitField1_ |= 0x40000000;
-        // fall through
-        case 1150:
-          break;
         }
       }
 
@@ -20116,16 +19284,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           towerDefenseSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1156) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1156;
           bitField1_ |= 0x80000000;
-        // fall through
-        case 1156:
-          break;
         }
         return this;
       }
@@ -20157,16 +19321,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             towerDefenseSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1156) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1156;
           bitField1_ |= 0x80000000;
-        // fall through
-        case 1156:
-          break;
         }
         return this;
       }
@@ -20228,16 +19388,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1156) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1156;
           bitField1_ |= 0x80000000;
-        // fall through
-        case 1156:
-          break;
         }
         onChanged();
         return towerDefenseSettleInfoBuilder_;
@@ -20249,16 +19405,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetTowerDefenseSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1156) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1156;
           bitField1_ |= 0x80000000;
-        // fall through
-        case 1156:
-          break;
         }
       }
 
@@ -20301,16 +19453,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           teyvatDispatchSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1202) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1202;
           bitField2_ |= 0x00000001;
-        // fall through
-        case 1202:
-          break;
         }
         return this;
       }
@@ -20342,16 +19490,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             teyvatDispatchSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1202) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1202;
           bitField2_ |= 0x00000001;
-        // fall through
-        case 1202:
-          break;
         }
         return this;
       }
@@ -20413,16 +19557,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1202) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1202;
           bitField2_ |= 0x00000001;
-        // fall through
-        case 1202:
-          break;
         }
         onChanged();
         return teyvatDispatchSettleInfoBuilder_;
@@ -20434,16 +19574,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetTeyvatDispatchSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1202) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1202;
           bitField2_ |= 0x00000001;
-        // fall through
-        case 1202:
-          break;
         }
       }
 
@@ -20486,16 +19622,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           effigyChallengeV2SettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1211) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1211;
           bitField2_ |= 0x00000002;
-        // fall through
-        case 1211:
-          break;
         }
         return this;
       }
@@ -20527,16 +19659,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             effigyChallengeV2SettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1211) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1211;
           bitField2_ |= 0x00000002;
-        // fall through
-        case 1211:
-          break;
         }
         return this;
       }
@@ -20598,16 +19726,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1211) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1211;
           bitField2_ |= 0x00000002;
-        // fall through
-        case 1211:
-          break;
         }
         onChanged();
         return effigyChallengeV2SettleInfoBuilder_;
@@ -20619,16 +19743,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetEffigyChallengeV2SettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1211) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1211;
           bitField2_ |= 0x00000002;
-        // fall through
-        case 1211:
-          break;
         }
       }
 
@@ -20671,16 +19791,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           towerChallengeSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1221) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1221;
           bitField2_ |= 0x00000004;
-        // fall through
-        case 1221:
-          break;
         }
         return this;
       }
@@ -20712,16 +19828,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             towerChallengeSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1221) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1221;
           bitField2_ |= 0x00000004;
-        // fall through
-        case 1221:
-          break;
         }
         return this;
       }
@@ -20783,16 +19895,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1221) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1221;
           bitField2_ |= 0x00000004;
-        // fall through
-        case 1221:
-          break;
         }
         onChanged();
         return towerChallengeSettleInfoBuilder_;
@@ -20804,16 +19912,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetTowerChallengeSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1221) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1221;
           bitField2_ |= 0x00000004;
-        // fall through
-        case 1221:
-          break;
         }
       }
 
@@ -20856,16 +19960,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           nodkraiTourParkourSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1245) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1245;
           bitField2_ |= 0x00000008;
-        // fall through
-        case 1245:
-          break;
         }
         return this;
       }
@@ -20897,16 +19997,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             nodkraiTourParkourSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1245) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1245;
           bitField2_ |= 0x00000008;
-        // fall through
-        case 1245:
-          break;
         }
         return this;
       }
@@ -20968,16 +20064,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1245) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1245;
           bitField2_ |= 0x00000008;
-        // fall through
-        case 1245:
-          break;
         }
         onChanged();
         return nodkraiTourParkourSettleInfoBuilder_;
@@ -20989,16 +20081,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetNodkraiTourParkourSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1245) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1245;
           bitField2_ |= 0x00000008;
-        // fall through
-        case 1245:
-          break;
         }
       }
 
@@ -21041,16 +20129,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           vennessaEventBattleSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1262) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1262;
           bitField2_ |= 0x00000010;
-        // fall through
-        case 1262:
-          break;
         }
         return this;
       }
@@ -21082,16 +20166,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             vennessaEventBattleSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1262) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1262;
           bitField2_ |= 0x00000010;
-        // fall through
-        case 1262:
-          break;
         }
         return this;
       }
@@ -21153,16 +20233,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1262) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1262;
           bitField2_ |= 0x00000010;
-        // fall through
-        case 1262:
-          break;
         }
         onChanged();
         return vennessaEventBattleSettleInfoBuilder_;
@@ -21174,16 +20250,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetVennessaEventBattleSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1262) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1262;
           bitField2_ |= 0x00000010;
-        // fall through
-        case 1262:
-          break;
         }
       }
 
@@ -21226,16 +20298,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           monsterSnapSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1289) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1289;
           bitField2_ |= 0x00000020;
-        // fall through
-        case 1289:
-          break;
         }
         return this;
       }
@@ -21267,16 +20335,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             monsterSnapSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1289) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1289;
           bitField2_ |= 0x00000020;
-        // fall through
-        case 1289:
-          break;
         }
         return this;
       }
@@ -21338,16 +20402,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1289) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1289;
           bitField2_ |= 0x00000020;
-        // fall through
-        case 1289:
-          break;
         }
         onChanged();
         return monsterSnapSettleInfoBuilder_;
@@ -21359,16 +20419,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetMonsterSnapSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1289) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1289;
           bitField2_ |= 0x00000020;
-        // fall through
-        case 1289:
-          break;
         }
       }
 
@@ -21411,16 +20467,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           pacmanSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1302) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1302;
           bitField2_ |= 0x00000040;
-        // fall through
-        case 1302:
-          break;
         }
         return this;
       }
@@ -21452,16 +20504,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             pacmanSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1302) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1302;
           bitField2_ |= 0x00000040;
-        // fall through
-        case 1302:
-          break;
         }
         return this;
       }
@@ -21523,16 +20571,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1302) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1302;
           bitField2_ |= 0x00000040;
-        // fall through
-        case 1302:
-          break;
         }
         onChanged();
         return pacmanSettleInfoBuilder_;
@@ -21544,16 +20588,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetPacmanSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1302) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1302;
           bitField2_ |= 0x00000040;
-        // fall through
-        case 1302:
-          break;
         }
       }
 
@@ -21596,16 +20636,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           autoTimeStopSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1328) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1328;
           bitField2_ |= 0x00000080;
-        // fall through
-        case 1328:
-          break;
         }
         return this;
       }
@@ -21637,16 +20673,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             autoTimeStopSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1328) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1328;
           bitField2_ |= 0x00000080;
-        // fall through
-        case 1328:
-          break;
         }
         return this;
       }
@@ -21708,16 +20740,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1328) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1328;
           bitField2_ |= 0x00000080;
-        // fall through
-        case 1328:
-          break;
         }
         onChanged();
         return autoTimeStopSettleInfoBuilder_;
@@ -21729,16 +20757,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetAutoTimeStopSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1328) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1328;
           bitField2_ |= 0x00000080;
-        // fall through
-        case 1328:
-          break;
         }
       }
 
@@ -21781,16 +20805,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           themeParkTriathlonSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1369) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1369;
           bitField2_ |= 0x00000100;
-        // fall through
-        case 1369:
-          break;
         }
         return this;
       }
@@ -21822,16 +20842,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             themeParkTriathlonSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1369) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1369;
           bitField2_ |= 0x00000100;
-        // fall through
-        case 1369:
-          break;
         }
         return this;
       }
@@ -21893,16 +20909,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1369) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1369;
           bitField2_ |= 0x00000100;
-        // fall through
-        case 1369:
-          break;
         }
         onChanged();
         return themeParkTriathlonSettleInfoBuilder_;
@@ -21914,16 +20926,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetThemeParkTriathlonSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1369) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1369;
           bitField2_ |= 0x00000100;
-        // fall through
-        case 1369:
-          break;
         }
       }
 
@@ -21966,16 +20974,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           filmfestSniperSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1396) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1396;
           bitField2_ |= 0x00000200;
-        // fall through
-        case 1396:
-          break;
         }
         return this;
       }
@@ -22007,16 +21011,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             filmfestSniperSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1396) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1396;
           bitField2_ |= 0x00000200;
-        // fall through
-        case 1396:
-          break;
         }
         return this;
       }
@@ -22078,16 +21078,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1396) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1396;
           bitField2_ |= 0x00000200;
-        // fall through
-        case 1396:
-          break;
         }
         onChanged();
         return filmfestSniperSettleInfoBuilder_;
@@ -22099,16 +21095,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetFilmfestSniperSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1396) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1396;
           bitField2_ |= 0x00000200;
-        // fall through
-        case 1396:
-          break;
         }
       }
 
@@ -22151,16 +21143,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           rankedMatchShootingSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1415) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1415;
           bitField2_ |= 0x00000400;
-        // fall through
-        case 1415:
-          break;
         }
         return this;
       }
@@ -22192,16 +21180,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             rankedMatchShootingSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1415) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1415;
           bitField2_ |= 0x00000400;
-        // fall through
-        case 1415:
-          break;
         }
         return this;
       }
@@ -22263,16 +21247,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1415) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1415;
           bitField2_ |= 0x00000400;
-        // fall through
-        case 1415:
-          break;
         }
         onChanged();
         return rankedMatchShootingSettleInfoBuilder_;
@@ -22284,16 +21264,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetRankedMatchShootingSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1415) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1415;
           bitField2_ |= 0x00000400;
-        // fall through
-        case 1415:
-          break;
         }
       }
 
@@ -22336,16 +21312,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           bomberDodocoSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1426) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1426;
           bitField2_ |= 0x00000800;
-        // fall through
-        case 1426:
-          break;
         }
         return this;
       }
@@ -22377,16 +21349,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             bomberDodocoSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1426) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1426;
           bitField2_ |= 0x00000800;
-        // fall through
-        case 1426:
-          break;
         }
         return this;
       }
@@ -22448,16 +21416,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1426) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1426;
           bitField2_ |= 0x00000800;
-        // fall through
-        case 1426:
-          break;
         }
         onChanged();
         return bomberDodocoSettleInfoBuilder_;
@@ -22469,16 +21433,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetBomberDodocoSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1426) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1426;
           bitField2_ |= 0x00000800;
-        // fall through
-        case 1426:
-          break;
         }
       }
 
@@ -22521,16 +21481,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           snowRaceParkourSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1442) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1442;
           bitField2_ |= 0x00001000;
-        // fall through
-        case 1442:
-          break;
         }
         return this;
       }
@@ -22562,16 +21518,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             snowRaceParkourSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1442) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1442;
           bitField2_ |= 0x00001000;
-        // fall through
-        case 1442:
-          break;
         }
         return this;
       }
@@ -22633,16 +21585,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1442) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1442;
           bitField2_ |= 0x00001000;
-        // fall through
-        case 1442:
-          break;
         }
         onChanged();
         return snowRaceParkourSettleInfoBuilder_;
@@ -22654,16 +21602,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetSnowRaceParkourSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1442) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1442;
           bitField2_ |= 0x00001000;
-        // fall through
-        case 1442:
-          break;
         }
       }
 
@@ -22706,16 +21650,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           lostSamachurlSneakSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1443) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1443;
           bitField2_ |= 0x00002000;
-        // fall through
-        case 1443:
-          break;
         }
         return this;
       }
@@ -22747,16 +21687,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             lostSamachurlSneakSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1443) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1443;
           bitField2_ |= 0x00002000;
-        // fall through
-        case 1443:
-          break;
         }
         return this;
       }
@@ -22818,16 +21754,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1443) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1443;
           bitField2_ |= 0x00002000;
-        // fall through
-        case 1443:
-          break;
         }
         onChanged();
         return lostSamachurlSneakSettleInfoBuilder_;
@@ -22839,16 +21771,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetLostSamachurlSneakSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1443) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1443;
           bitField2_ |= 0x00002000;
-        // fall through
-        case 1443:
-          break;
         }
       }
 
@@ -22891,16 +21819,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           channellerSlabLoopDungeonResultInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1460) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1460;
           bitField2_ |= 0x00004000;
-        // fall through
-        case 1460:
-          break;
         }
         return this;
       }
@@ -22932,16 +21856,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             channellerSlabLoopDungeonResultInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1460) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1460;
           bitField2_ |= 0x00004000;
-        // fall through
-        case 1460:
-          break;
         }
         return this;
       }
@@ -23003,16 +21923,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1460) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1460;
           bitField2_ |= 0x00004000;
-        // fall through
-        case 1460:
-          break;
         }
         onChanged();
         return channellerSlabLoopDungeonResultInfoBuilder_;
@@ -23024,16 +21940,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetChannellerSlabLoopDungeonResultInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1460) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1460;
           bitField2_ |= 0x00004000;
-        // fall through
-        case 1460:
-          break;
         }
       }
 
@@ -23076,16 +21988,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           mapMarkSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1487) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1487;
           bitField2_ |= 0x00008000;
-        // fall through
-        case 1487:
-          break;
         }
         return this;
       }
@@ -23117,16 +22025,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             mapMarkSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1487) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1487;
           bitField2_ |= 0x00008000;
-        // fall through
-        case 1487:
-          break;
         }
         return this;
       }
@@ -23188,16 +22092,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1487) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1487;
           bitField2_ |= 0x00008000;
-        // fall through
-        case 1487:
-          break;
         }
         onChanged();
         return mapMarkSettleInfoBuilder_;
@@ -23209,16 +22109,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetMapMarkSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1487) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1487;
           bitField2_ |= 0x00008000;
-        // fall through
-        case 1487:
-          break;
         }
       }
 
@@ -23261,16 +22157,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           mvm2SimulateSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1491) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1491;
           bitField2_ |= 0x00010000;
-        // fall through
-        case 1491:
-          break;
         }
         return this;
       }
@@ -23302,16 +22194,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             mvm2SimulateSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1491) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1491;
           bitField2_ |= 0x00010000;
-        // fall through
-        case 1491:
-          break;
         }
         return this;
       }
@@ -23373,16 +22261,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1491) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1491;
           bitField2_ |= 0x00010000;
-        // fall through
-        case 1491:
-          break;
         }
         onChanged();
         return mvm2SimulateSettleInfoBuilder_;
@@ -23394,16 +22278,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetMvm2SimulateSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1491) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1491;
           bitField2_ |= 0x00010000;
-        // fall through
-        case 1491:
-          break;
         }
       }
 
@@ -23446,16 +22326,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           rankedMatchSnowBallSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1493) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1493;
           bitField2_ |= 0x00020000;
-        // fall through
-        case 1493:
-          break;
         }
         return this;
       }
@@ -23487,16 +22363,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             rankedMatchSnowBallSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1493) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1493;
           bitField2_ |= 0x00020000;
-        // fall through
-        case 1493:
-          break;
         }
         return this;
       }
@@ -23558,16 +22430,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1493) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1493;
           bitField2_ |= 0x00020000;
-        // fall through
-        case 1493:
-          break;
         }
         onChanged();
         return rankedMatchSnowBallSettleInfoBuilder_;
@@ -23579,16 +22447,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetRankedMatchSnowBallSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1493) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1493;
           bitField2_ |= 0x00020000;
-        // fall through
-        case 1493:
-          break;
         }
       }
 
@@ -23631,16 +22495,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           diversityBattleSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1497) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1497;
           bitField2_ |= 0x00040000;
-        // fall through
-        case 1497:
-          break;
         }
         return this;
       }
@@ -23672,16 +22532,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             diversityBattleSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1497) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1497;
           bitField2_ |= 0x00040000;
-        // fall through
-        case 1497:
-          break;
         }
         return this;
       }
@@ -23743,16 +22599,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1497) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1497;
           bitField2_ |= 0x00040000;
-        // fall through
-        case 1497:
-          break;
         }
         onChanged();
         return diversityBattleSettleInfoBuilder_;
@@ -23764,16 +22616,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetDiversityBattleSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1497) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1497;
           bitField2_ |= 0x00040000;
-        // fall through
-        case 1497:
-          break;
         }
       }
 
@@ -23816,16 +22664,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           aquariumFishingDungeonSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1524) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1524;
           bitField2_ |= 0x00080000;
-        // fall through
-        case 1524:
-          break;
         }
         return this;
       }
@@ -23857,16 +22701,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             aquariumFishingDungeonSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1524) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1524;
           bitField2_ |= 0x00080000;
-        // fall through
-        case 1524:
-          break;
         }
         return this;
       }
@@ -23928,16 +22768,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1524) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1524;
           bitField2_ |= 0x00080000;
-        // fall through
-        case 1524:
-          break;
         }
         onChanged();
         return aquariumFishingDungeonSettleInfoBuilder_;
@@ -23949,16 +22785,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetAquariumFishingDungeonSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1524) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1524;
           bitField2_ |= 0x00080000;
-        // fall through
-        case 1524:
-          break;
         }
       }
 
@@ -24001,16 +22833,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           tpsDefenseSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1540) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1540;
           bitField2_ |= 0x00100000;
-        // fall through
-        case 1540:
-          break;
         }
         return this;
       }
@@ -24042,16 +22870,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             tpsDefenseSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1540) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1540;
           bitField2_ |= 0x00100000;
-        // fall through
-        case 1540:
-          break;
         }
         return this;
       }
@@ -24113,16 +22937,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1540) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1540;
           bitField2_ |= 0x00100000;
-        // fall through
-        case 1540:
-          break;
         }
         onChanged();
         return tpsDefenseSettleInfoBuilder_;
@@ -24134,16 +22954,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetTpsDefenseSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1540) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1540;
           bitField2_ |= 0x00100000;
-        // fall through
-        case 1540:
-          break;
         }
       }
 
@@ -24186,16 +23002,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           bulletHellSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1561) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1561;
           bitField2_ |= 0x00200000;
-        // fall through
-        case 1561:
-          break;
         }
         return this;
       }
@@ -24227,16 +23039,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             bulletHellSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1561) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1561;
           bitField2_ |= 0x00200000;
-        // fall through
-        case 1561:
-          break;
         }
         return this;
       }
@@ -24298,16 +23106,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1561) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1561;
           bitField2_ |= 0x00200000;
-        // fall through
-        case 1561:
-          break;
         }
         onChanged();
         return bulletHellSettleInfoBuilder_;
@@ -24319,16 +23123,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetBulletHellSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1561) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1561;
           bitField2_ |= 0x00200000;
-        // fall through
-        case 1561:
-          break;
         }
       }
 
@@ -24371,16 +23171,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           fungusFighterV2SettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1569) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1569;
           bitField2_ |= 0x00400000;
-        // fall through
-        case 1569:
-          break;
         }
         return this;
       }
@@ -24412,16 +23208,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             fungusFighterV2SettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1569) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1569;
           bitField2_ |= 0x00400000;
-        // fall through
-        case 1569:
-          break;
         }
         return this;
       }
@@ -24483,16 +23275,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1569) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1569;
           bitField2_ |= 0x00400000;
-        // fall through
-        case 1569:
-          break;
         }
         onChanged();
         return fungusFighterV2SettleInfoBuilder_;
@@ -24504,16 +23292,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetFungusFighterV2SettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1569) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1569;
           bitField2_ |= 0x00400000;
-        // fall through
-        case 1569:
-          break;
         }
       }
 
@@ -24556,16 +23340,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           crystalLinkSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1613) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1613;
           bitField2_ |= 0x00800000;
-        // fall through
-        case 1613:
-          break;
         }
         return this;
       }
@@ -24597,16 +23377,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             crystalLinkSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1613) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1613;
           bitField2_ |= 0x00800000;
-        // fall through
-        case 1613:
-          break;
         }
         return this;
       }
@@ -24668,16 +23444,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1613) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1613;
           bitField2_ |= 0x00800000;
-        // fall through
-        case 1613:
-          break;
         }
         onChanged();
         return crystalLinkSettleInfoBuilder_;
@@ -24689,16 +23461,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetCrystalLinkSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1613) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1613;
           bitField2_ |= 0x00800000;
-        // fall through
-        case 1613:
-          break;
         }
       }
 
@@ -24741,16 +23509,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           tradeShowBattleSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1624) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1624;
           bitField2_ |= 0x01000000;
-        // fall through
-        case 1624:
-          break;
         }
         return this;
       }
@@ -24782,16 +23546,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             tradeShowBattleSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1624) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1624;
           bitField2_ |= 0x01000000;
-        // fall through
-        case 1624:
-          break;
         }
         return this;
       }
@@ -24853,16 +23613,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1624) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1624;
           bitField2_ |= 0x01000000;
-        // fall through
-        case 1624:
-          break;
         }
         onChanged();
         return tradeShowBattleSettleInfoBuilder_;
@@ -24874,16 +23630,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetTradeShowBattleSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1624) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1624;
           bitField2_ |= 0x01000000;
-        // fall through
-        case 1624:
-          break;
         }
       }
 
@@ -24926,16 +23678,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           ceremonyBattleSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1631) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1631;
           bitField2_ |= 0x02000000;
-        // fall through
-        case 1631:
-          break;
         }
         return this;
       }
@@ -24967,16 +23715,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             ceremonyBattleSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1631) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1631;
           bitField2_ |= 0x02000000;
-        // fall through
-        case 1631:
-          break;
         }
         return this;
       }
@@ -25038,16 +23782,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1631) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1631;
           bitField2_ |= 0x02000000;
-        // fall through
-        case 1631:
-          break;
         }
         onChanged();
         return ceremonyBattleSettleInfoBuilder_;
@@ -25059,16 +23799,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetCeremonyBattleSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1631) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1631;
           bitField2_ |= 0x02000000;
-        // fall through
-        case 1631:
-          break;
         }
       }
 
@@ -25111,16 +23847,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           multiCharacterDungeonSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1683) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1683;
           bitField2_ |= 0x04000000;
-        // fall through
-        case 1683:
-          break;
         }
         return this;
       }
@@ -25152,16 +23884,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             multiCharacterDungeonSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1683) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1683;
           bitField2_ |= 0x04000000;
-        // fall through
-        case 1683:
-          break;
         }
         return this;
       }
@@ -25223,16 +23951,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1683) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1683;
           bitField2_ |= 0x04000000;
-        // fall through
-        case 1683:
-          break;
         }
         onChanged();
         return multiCharacterDungeonSettleInfoBuilder_;
@@ -25244,16 +23968,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetMultiCharacterDungeonSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1683) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1683;
           bitField2_ |= 0x04000000;
-        // fall through
-        case 1683:
-          break;
         }
       }
 
@@ -25296,16 +24016,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           rogueBallSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1703) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1703;
           bitField2_ |= 0x08000000;
-        // fall through
-        case 1703:
-          break;
         }
         return this;
       }
@@ -25337,16 +24053,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             rogueBallSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1703) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1703;
           bitField2_ |= 0x08000000;
-        // fall through
-        case 1703:
-          break;
         }
         return this;
       }
@@ -25408,16 +24120,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1703) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1703;
           bitField2_ |= 0x08000000;
-        // fall through
-        case 1703:
-          break;
         }
         onChanged();
         return rogueBallSettleInfoBuilder_;
@@ -25429,16 +24137,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetRogueBallSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1703) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1703;
           bitField2_ |= 0x08000000;
-        // fall through
-        case 1703:
-          break;
         }
       }
 
@@ -25481,16 +24185,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           aquariumDivingDungeonSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1805) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1805;
           bitField2_ |= 0x10000000;
-        // fall through
-        case 1805:
-          break;
         }
         return this;
       }
@@ -25522,16 +24222,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             aquariumDivingDungeonSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1805) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1805;
           bitField2_ |= 0x10000000;
-        // fall through
-        case 1805:
-          break;
         }
         return this;
       }
@@ -25593,16 +24289,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1805) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1805;
           bitField2_ |= 0x10000000;
-        // fall through
-        case 1805:
-          break;
         }
         onChanged();
         return aquariumDivingDungeonSettleInfoBuilder_;
@@ -25614,16 +24306,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetAquariumDivingDungeonSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1805) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1805;
           bitField2_ |= 0x10000000;
-        // fall through
-        case 1805:
-          break;
         }
       }
 
@@ -25666,16 +24354,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           summerTimeV2DungeonSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1825) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1825;
           bitField2_ |= 0x20000000;
-        // fall through
-        case 1825:
-          break;
         }
         return this;
       }
@@ -25707,16 +24391,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             summerTimeV2DungeonSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1825) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1825;
           bitField2_ |= 0x20000000;
-        // fall through
-        case 1825:
-          break;
         }
         return this;
       }
@@ -25778,16 +24458,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1825) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1825;
           bitField2_ |= 0x20000000;
-        // fall through
-        case 1825:
-          break;
         }
         onChanged();
         return summerTimeV2DungeonSettleInfoBuilder_;
@@ -25799,16 +24475,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetSummerTimeV2DungeonSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1825) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1825;
           bitField2_ |= 0x20000000;
-        // fall through
-        case 1825:
-          break;
         }
       }
 
@@ -25851,16 +24523,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           staminaFightSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1844) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1844;
           bitField2_ |= 0x40000000;
-        // fall through
-        case 1844:
-          break;
         }
         return this;
       }
@@ -25892,16 +24560,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             staminaFightSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1844) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1844;
           bitField2_ |= 0x40000000;
-        // fall through
-        case 1844:
-          break;
         }
         return this;
       }
@@ -25963,16 +24627,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1844) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1844;
           bitField2_ |= 0x40000000;
-        // fall through
-        case 1844:
-          break;
         }
         onChanged();
         return staminaFightSettleInfoBuilder_;
@@ -25984,16 +24644,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetStaminaFightSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1844) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1844;
           bitField2_ |= 0x40000000;
-        // fall through
-        case 1844:
-          break;
         }
       }
 
@@ -26036,16 +24692,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           bladeHeartDungeonSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1890) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1890;
           bitField2_ |= 0x80000000;
-        // fall through
-        case 1890:
-          break;
         }
         return this;
       }
@@ -26077,16 +24729,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             bladeHeartDungeonSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1890) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1890;
           bitField2_ |= 0x80000000;
-        // fall through
-        case 1890:
-          break;
         }
         return this;
       }
@@ -26148,16 +24796,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1890) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1890;
           bitField2_ |= 0x80000000;
-        // fall through
-        case 1890:
-          break;
         }
         onChanged();
         return bladeHeartDungeonSettleInfoBuilder_;
@@ -26169,16 +24813,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetBladeHeartDungeonSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1890) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1890;
           bitField2_ |= 0x80000000;
-        // fall through
-        case 1890:
-          break;
         }
       }
 
@@ -26221,16 +24861,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           instableSpraySettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1925) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1925;
           bitField3_ |= 0x00000001;
-        // fall through
-        case 1925:
-          break;
         }
         return this;
       }
@@ -26262,16 +24898,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             instableSpraySettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1925) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1925;
           bitField3_ |= 0x00000001;
-        // fall through
-        case 1925:
-          break;
         }
         return this;
       }
@@ -26333,16 +24965,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1925) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1925;
           bitField3_ |= 0x00000001;
-        // fall through
-        case 1925:
-          break;
         }
         onChanged();
         return instableSpraySettleInfoBuilder_;
@@ -26354,16 +24982,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetInstableSpraySettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1925) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1925;
           bitField3_ |= 0x00000001;
-        // fall through
-        case 1925:
-          break;
         }
       }
 
@@ -26406,16 +25030,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           tradeShowTdSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1931) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1931;
           bitField3_ |= 0x00000002;
-        // fall through
-        case 1931:
-          break;
         }
         return this;
       }
@@ -26447,16 +25067,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             tradeShowTdSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1931) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1931;
           bitField3_ |= 0x00000002;
-        // fall through
-        case 1931:
-          break;
         }
         return this;
       }
@@ -26518,16 +25134,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1931) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1931;
           bitField3_ |= 0x00000002;
-        // fall through
-        case 1931:
-          break;
         }
         onChanged();
         return tradeShowTdSettleInfoBuilder_;
@@ -26539,16 +25151,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetTradeShowTdSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1931) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1931;
           bitField3_ |= 0x00000002;
-        // fall through
-        case 1931:
-          break;
         }
       }
 
@@ -26591,16 +25199,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           teyvatFlightSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1946) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1946;
           bitField3_ |= 0x00000004;
-        // fall through
-        case 1946:
-          break;
         }
         return this;
       }
@@ -26632,16 +25236,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             teyvatFlightSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1946) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1946;
           bitField3_ |= 0x00000004;
-        // fall through
-        case 1946:
-          break;
         }
         return this;
       }
@@ -26703,16 +25303,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1946) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1946;
           bitField3_ |= 0x00000004;
-        // fall through
-        case 1946:
-          break;
         }
         onChanged();
         return teyvatFlightSettleInfoBuilder_;
@@ -26724,16 +25320,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetTeyvatFlightSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1946) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1946;
           bitField3_ |= 0x00000004;
-        // fall through
-        case 1946:
-          break;
         }
       }
 
@@ -26776,16 +25368,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           tradeShowStgSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1948) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1948;
           bitField3_ |= 0x00000008;
-        // fall through
-        case 1948:
-          break;
         }
         return this;
       }
@@ -26817,16 +25405,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             tradeShowStgSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1948) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1948;
           bitField3_ |= 0x00000008;
-        // fall through
-        case 1948:
-          break;
         }
         return this;
       }
@@ -26888,16 +25472,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1948) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1948;
           bitField3_ |= 0x00000008;
-        // fall through
-        case 1948:
-          break;
         }
         onChanged();
         return tradeShowStgSettleInfoBuilder_;
@@ -26909,16 +25489,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetTradeShowStgSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1948) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1948;
           bitField3_ |= 0x00000008;
-        // fall through
-        case 1948:
-          break;
         }
       }
 
@@ -26961,16 +25537,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           sumeruAdventureTrainingSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1965) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1965;
           bitField3_ |= 0x00000010;
-        // fall through
-        case 1965:
-          break;
         }
         return this;
       }
@@ -27002,16 +25574,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             sumeruAdventureTrainingSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1965) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1965;
           bitField3_ |= 0x00000010;
-        // fall through
-        case 1965:
-          break;
         }
         return this;
       }
@@ -27073,16 +25641,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1965) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1965;
           bitField3_ |= 0x00000010;
-        // fall through
-        case 1965:
-          break;
         }
         onChanged();
         return sumeruAdventureTrainingSettleInfoBuilder_;
@@ -27094,16 +25658,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetSumeruAdventureTrainingSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1965) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1965;
           bitField3_ |= 0x00000010;
-        // fall through
-        case 1965:
-          break;
         }
       }
 
@@ -27146,16 +25706,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         } else {
           roleCombatSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2005) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2005;
           bitField3_ |= 0x00000020;
-        // fall through
-        case 2005:
-          break;
         }
         return this;
       }
@@ -27187,16 +25743,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             roleCombatSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2005) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2005;
           bitField3_ |= 0x00000020;
-        // fall through
-        case 2005:
-          break;
         }
         return this;
       }
@@ -27258,16 +25810,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2005) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2005;
           bitField3_ |= 0x00000020;
-        // fall through
-        case 2005:
-          break;
         }
         onChanged();
         return roleCombatSettleInfoBuilder_;
@@ -27279,16 +25827,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         input.readMessage(
             internalGetRoleCombatSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2005) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2005;
           bitField3_ |= 0x00000020;
-        // fall through
-        case 2005:
-          break;
         }
       }
 

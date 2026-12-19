@@ -1484,16 +1484,12 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
         } else {
           questParamBuilder_.setMessage(value);
         }
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 5) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 5;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -1525,16 +1521,12 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
             questParamBuilder_.setMessage(value);
           }
         }
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 5) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 5;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -1596,16 +1588,12 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
                   isClean());
           param_ = null;
         }
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 5) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 5;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 5:
-          break;
         }
         onChanged();
         return questParamBuilder_;
@@ -1617,16 +1605,12 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
         input.readMessage(
             internalGetQuestParamFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 5) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 5;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 5:
-          break;
         }
       }
 
@@ -1654,16 +1638,12 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
        */
       public Builder setChapterId(int value) {
 
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 13) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 13;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 13:
-          break;
         }
         param_ = value;
         onChanged();
@@ -1686,16 +1666,12 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         param_ = input.readUInt32();
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 13) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 13;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -1723,16 +1699,12 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
        */
       public Builder setLevel(int value) {
 
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 15) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 15;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 15:
-          break;
         }
         param_ = value;
         onChanged();
@@ -1755,16 +1727,12 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         param_ = input.readUInt32();
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 15) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 15;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 15:
-          break;
         }
       }
 

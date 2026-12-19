@@ -915,16 +915,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
           } else {
             triggerAbilityBuilder_.setMessage(value);
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 100) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 100;
             bitField0_ |= 0x00000004;
-          // fall through
-          case 100:
-            break;
           }
           return this;
         }
@@ -956,16 +952,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
               triggerAbilityBuilder_.setMessage(value);
             }
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 100) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 100;
             bitField0_ |= 0x00000004;
-          // fall through
-          case 100:
-            break;
           }
           return this;
         }
@@ -1027,16 +1019,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
                     isClean());
             detail_ = null;
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 100) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 100;
             bitField0_ |= 0x00000004;
-          // fall through
-          case 100:
-            break;
           }
           onChanged();
           return triggerAbilityBuilder_;
@@ -1048,16 +1036,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
           input.readMessage(
               internalGetTriggerAbilityFieldBuilder().getBuilder(),
               extensionRegistry);
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 100) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 100;
             bitField0_ |= 0x00000004;
-          // fall through
-          case 100:
-            break;
           }
         }
 
@@ -2945,16 +2929,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder setVelocity(float value) {
 
-        switch (moveParamsCase_) {
-        default:
-          clearMoveParamsHasBits();
-        // fall through
-        case 0:
+        if (moveParamsCase_ != 11) {
+          if (moveParamsCase_ != 0) {
+            clearMoveParamsHasBits();
+          }
           moveParamsCase_ = 11;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 11:
-          break;
         }
         moveParams_ = value;
         onChanged();
@@ -2977,16 +2957,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         moveParams_ = input.readFloat();
-        switch (moveParamsCase_) {
-        default:
-          clearMoveParamsHasBits();
-        // fall through
-        case 0:
+        if (moveParamsCase_ != 11) {
+          if (moveParamsCase_ != 0) {
+            clearMoveParamsHasBits();
+          }
           moveParamsCase_ = 11;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -3014,16 +2990,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder setTime(float value) {
 
-        switch (moveParamsCase_) {
-        default:
-          clearMoveParamsHasBits();
-        // fall through
-        case 0:
+        if (moveParamsCase_ != 12) {
+          if (moveParamsCase_ != 0) {
+            clearMoveParamsHasBits();
+          }
           moveParamsCase_ = 12;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 12:
-          break;
         }
         moveParams_ = value;
         onChanged();
@@ -3046,16 +3018,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         moveParams_ = input.readFloat();
-        switch (moveParamsCase_) {
-        default:
-          clearMoveParamsHasBits();
-        // fall through
-        case 0:
+        if (moveParamsCase_ != 12) {
+          if (moveParamsCase_ != 0) {
+            clearMoveParamsHasBits();
+          }
           moveParamsCase_ = 12;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -3098,16 +3066,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           rotationBuilder_.setMessage(value);
         }
-        switch (rotateParamsCase_) {
-        default:
-          clearRotateParamsHasBits();
-        // fall through
-        case 0:
+        if (rotateParamsCase_ != 21) {
+          if (rotateParamsCase_ != 0) {
+            clearRotateParamsHasBits();
+          }
           rotateParamsCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -3139,16 +3103,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
             rotationBuilder_.setMessage(value);
           }
         }
-        switch (rotateParamsCase_) {
-        default:
-          clearRotateParamsHasBits();
-        // fall through
-        case 0:
+        if (rotateParamsCase_ != 21) {
+          if (rotateParamsCase_ != 0) {
+            clearRotateParamsHasBits();
+          }
           rotateParamsCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -3210,16 +3170,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           rotateParams_ = null;
         }
-        switch (rotateParamsCase_) {
-        default:
-          clearRotateParamsHasBits();
-        // fall through
-        case 0:
+        if (rotateParamsCase_ != 21) {
+          if (rotateParamsCase_ != 0) {
+            clearRotateParamsHasBits();
+          }
           rotateParamsCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
         onChanged();
         return rotationBuilder_;
@@ -3231,16 +3187,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetRotationFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (rotateParamsCase_) {
-        default:
-          clearRotateParamsHasBits();
-        // fall through
-        case 0:
+        if (rotateParamsCase_ != 21) {
+          if (rotateParamsCase_ != 0) {
+            clearRotateParamsHasBits();
+          }
           rotateParamsCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
       }
 
@@ -3283,16 +3235,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           rotationSpeedBuilder_.setMessage(value);
         }
-        switch (rotateParamsCase_) {
-        default:
-          clearRotateParamsHasBits();
-        // fall through
-        case 0:
+        if (rotateParamsCase_ != 22) {
+          if (rotateParamsCase_ != 0) {
+            clearRotateParamsHasBits();
+          }
           rotateParamsCase_ = 22;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -3324,16 +3272,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
             rotationSpeedBuilder_.setMessage(value);
           }
         }
-        switch (rotateParamsCase_) {
-        default:
-          clearRotateParamsHasBits();
-        // fall through
-        case 0:
+        if (rotateParamsCase_ != 22) {
+          if (rotateParamsCase_ != 0) {
+            clearRotateParamsHasBits();
+          }
           rotateParamsCase_ = 22;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -3395,16 +3339,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           rotateParams_ = null;
         }
-        switch (rotateParamsCase_) {
-        default:
-          clearRotateParamsHasBits();
-        // fall through
-        case 0:
+        if (rotateParamsCase_ != 22) {
+          if (rotateParamsCase_ != 0) {
+            clearRotateParamsHasBits();
+          }
           rotateParamsCase_ = 22;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 22:
-          break;
         }
         onChanged();
         return rotationSpeedBuilder_;
@@ -3416,16 +3356,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetRotationSpeedFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (rotateParamsCase_) {
-        default:
-          clearRotateParamsHasBits();
-        // fall through
-        case 0:
+        if (rotateParamsCase_ != 22) {
+          if (rotateParamsCase_ != 0) {
+            clearRotateParamsHasBits();
+          }
           rotateParamsCase_ = 22;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 22:
-          break;
         }
       }
 
@@ -3468,16 +3404,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           axisSpeedBuilder_.setMessage(value);
         }
-        switch (rotateParamsCase_) {
-        default:
-          clearRotateParamsHasBits();
-        // fall through
-        case 0:
+        if (rotateParamsCase_ != 23) {
+          if (rotateParamsCase_ != 0) {
+            clearRotateParamsHasBits();
+          }
           rotateParamsCase_ = 23;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 23:
-          break;
         }
         return this;
       }
@@ -3509,16 +3441,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
             axisSpeedBuilder_.setMessage(value);
           }
         }
-        switch (rotateParamsCase_) {
-        default:
-          clearRotateParamsHasBits();
-        // fall through
-        case 0:
+        if (rotateParamsCase_ != 23) {
+          if (rotateParamsCase_ != 0) {
+            clearRotateParamsHasBits();
+          }
           rotateParamsCase_ = 23;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 23:
-          break;
         }
         return this;
       }
@@ -3580,16 +3508,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           rotateParams_ = null;
         }
-        switch (rotateParamsCase_) {
-        default:
-          clearRotateParamsHasBits();
-        // fall through
-        case 0:
+        if (rotateParamsCase_ != 23) {
+          if (rotateParamsCase_ != 0) {
+            clearRotateParamsHasBits();
+          }
           rotateParamsCase_ = 23;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 23:
-          break;
         }
         onChanged();
         return axisSpeedBuilder_;
@@ -3601,16 +3525,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetAxisSpeedFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (rotateParamsCase_) {
-        default:
-          clearRotateParamsHasBits();
-        // fall through
-        case 0:
+        if (rotateParamsCase_ != 23) {
+          if (rotateParamsCase_ != 0) {
+            clearRotateParamsHasBits();
+          }
           rotateParamsCase_ = 23;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 23:
-          break;
         }
       }
 

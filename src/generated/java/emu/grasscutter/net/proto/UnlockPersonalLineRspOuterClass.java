@@ -726,16 +726,12 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
        */
       public Builder setLevel(int value) {
 
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 6) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 6;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 6:
-          break;
         }
         param_ = value;
         onChanged();
@@ -758,16 +754,12 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         param_ = input.readUInt32();
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 6) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 6;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 6:
-          break;
         }
       }
 
@@ -795,16 +787,12 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
        */
       public Builder setChapterId(int value) {
 
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 11) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         param_ = value;
         onChanged();
@@ -827,16 +815,12 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         param_ = input.readUInt32();
-        switch (paramCase_) {
-        default:
-          clearParamHasBits();
-        // fall through
-        case 0:
+        if (paramCase_ != 11) {
+          if (paramCase_ != 0) {
+            clearParamHasBits();
+          }
           paramCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
       }
 

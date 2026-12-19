@@ -1530,16 +1530,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         } else {
           shortVideoRecordBuilder_.setMessage(value);
         }
-        switch (recordCase_) {
-        default:
-          clearRecordHasBits();
-        // fall through
-        case 0:
+        if (recordCase_ != 1) {
+          if (recordCase_ != 0) {
+            clearRecordHasBits();
+          }
           recordCase_ = 1;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 1:
-          break;
         }
         return this;
       }
@@ -1571,16 +1567,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
             shortVideoRecordBuilder_.setMessage(value);
           }
         }
-        switch (recordCase_) {
-        default:
-          clearRecordHasBits();
-        // fall through
-        case 0:
+        if (recordCase_ != 1) {
+          if (recordCase_ != 0) {
+            clearRecordHasBits();
+          }
           recordCase_ = 1;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 1:
-          break;
         }
         return this;
       }
@@ -1642,16 +1634,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
                   isClean());
           record_ = null;
         }
-        switch (recordCase_) {
-        default:
-          clearRecordHasBits();
-        // fall through
-        case 0:
+        if (recordCase_ != 1) {
+          if (recordCase_ != 0) {
+            clearRecordHasBits();
+          }
           recordCase_ = 1;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 1:
-          break;
         }
         onChanged();
         return shortVideoRecordBuilder_;
@@ -1663,16 +1651,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         input.readMessage(
             internalGetShortVideoRecordFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (recordCase_) {
-        default:
-          clearRecordHasBits();
-        // fall through
-        case 0:
+        if (recordCase_ != 1) {
+          if (recordCase_ != 0) {
+            clearRecordHasBits();
+          }
           recordCase_ = 1;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 1:
-          break;
         }
       }
 
@@ -1715,16 +1699,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         } else {
           lanV5CardRecordBuilder_.setMessage(value);
         }
-        switch (recordCase_) {
-        default:
-          clearRecordHasBits();
-        // fall through
-        case 0:
+        if (recordCase_ != 5) {
+          if (recordCase_ != 0) {
+            clearRecordHasBits();
+          }
           recordCase_ = 5;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -1756,16 +1736,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
             lanV5CardRecordBuilder_.setMessage(value);
           }
         }
-        switch (recordCase_) {
-        default:
-          clearRecordHasBits();
-        // fall through
-        case 0:
+        if (recordCase_ != 5) {
+          if (recordCase_ != 0) {
+            clearRecordHasBits();
+          }
           recordCase_ = 5;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -1827,16 +1803,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
                   isClean());
           record_ = null;
         }
-        switch (recordCase_) {
-        default:
-          clearRecordHasBits();
-        // fall through
-        case 0:
+        if (recordCase_ != 5) {
+          if (recordCase_ != 0) {
+            clearRecordHasBits();
+          }
           recordCase_ = 5;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 5:
-          break;
         }
         onChanged();
         return lanV5CardRecordBuilder_;
@@ -1848,16 +1820,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         input.readMessage(
             internalGetLanV5CardRecordFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (recordCase_) {
-        default:
-          clearRecordHasBits();
-        // fall through
-        case 0:
+        if (recordCase_ != 5) {
+          if (recordCase_ != 0) {
+            clearRecordHasBits();
+          }
           recordCase_ = 5;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 5:
-          break;
         }
       }
 
@@ -1900,16 +1868,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         } else {
           musicRecordBuilder_.setMessage(value);
         }
-        switch (recordCase_) {
-        default:
-          clearRecordHasBits();
-        // fall through
-        case 0:
+        if (recordCase_ != 8) {
+          if (recordCase_ != 0) {
+            clearRecordHasBits();
+          }
           recordCase_ = 8;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 8:
-          break;
         }
         return this;
       }
@@ -1941,16 +1905,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
             musicRecordBuilder_.setMessage(value);
           }
         }
-        switch (recordCase_) {
-        default:
-          clearRecordHasBits();
-        // fall through
-        case 0:
+        if (recordCase_ != 8) {
+          if (recordCase_ != 0) {
+            clearRecordHasBits();
+          }
           recordCase_ = 8;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 8:
-          break;
         }
         return this;
       }
@@ -2012,16 +1972,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
                   isClean());
           record_ = null;
         }
-        switch (recordCase_) {
-        default:
-          clearRecordHasBits();
-        // fall through
-        case 0:
+        if (recordCase_ != 8) {
+          if (recordCase_ != 0) {
+            clearRecordHasBits();
+          }
           recordCase_ = 8;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 8:
-          break;
         }
         onChanged();
         return musicRecordBuilder_;
@@ -2033,16 +1989,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         input.readMessage(
             internalGetMusicRecordFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (recordCase_) {
-        default:
-          clearRecordHasBits();
-        // fall through
-        case 0:
+        if (recordCase_ != 8) {
+          if (recordCase_ != 0) {
+            clearRecordHasBits();
+          }
           recordCase_ = 8;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 8:
-          break;
         }
       }
 
@@ -2085,16 +2037,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         } else {
           musicBriefInfoBuilder_.setMessage(value);
         }
-        switch (briefCase_) {
-        default:
-          clearBriefHasBits();
-        // fall through
-        case 0:
+        if (briefCase_ != 674) {
+          if (briefCase_ != 0) {
+            clearBriefHasBits();
+          }
           briefCase_ = 674;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 674:
-          break;
         }
         return this;
       }
@@ -2126,16 +2074,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
             musicBriefInfoBuilder_.setMessage(value);
           }
         }
-        switch (briefCase_) {
-        default:
-          clearBriefHasBits();
-        // fall through
-        case 0:
+        if (briefCase_ != 674) {
+          if (briefCase_ != 0) {
+            clearBriefHasBits();
+          }
           briefCase_ = 674;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 674:
-          break;
         }
         return this;
       }
@@ -2197,16 +2141,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
                   isClean());
           brief_ = null;
         }
-        switch (briefCase_) {
-        default:
-          clearBriefHasBits();
-        // fall through
-        case 0:
+        if (briefCase_ != 674) {
+          if (briefCase_ != 0) {
+            clearBriefHasBits();
+          }
           briefCase_ = 674;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 674:
-          break;
         }
         onChanged();
         return musicBriefInfoBuilder_;
@@ -2218,16 +2158,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         input.readMessage(
             internalGetMusicBriefInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (briefCase_) {
-        default:
-          clearBriefHasBits();
-        // fall through
-        case 0:
+        if (briefCase_ != 674) {
+          if (briefCase_ != 0) {
+            clearBriefHasBits();
+          }
           briefCase_ = 674;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 674:
-          break;
         }
       }
 
@@ -2270,16 +2206,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         } else {
           lanV5CardBriefInfoBuilder_.setMessage(value);
         }
-        switch (briefCase_) {
-        default:
-          clearBriefHasBits();
-        // fall through
-        case 0:
+        if (briefCase_ != 1504) {
+          if (briefCase_ != 0) {
+            clearBriefHasBits();
+          }
           briefCase_ = 1504;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 1504:
-          break;
         }
         return this;
       }
@@ -2311,16 +2243,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
             lanV5CardBriefInfoBuilder_.setMessage(value);
           }
         }
-        switch (briefCase_) {
-        default:
-          clearBriefHasBits();
-        // fall through
-        case 0:
+        if (briefCase_ != 1504) {
+          if (briefCase_ != 0) {
+            clearBriefHasBits();
+          }
           briefCase_ = 1504;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 1504:
-          break;
         }
         return this;
       }
@@ -2382,16 +2310,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
                   isClean());
           brief_ = null;
         }
-        switch (briefCase_) {
-        default:
-          clearBriefHasBits();
-        // fall through
-        case 0:
+        if (briefCase_ != 1504) {
+          if (briefCase_ != 0) {
+            clearBriefHasBits();
+          }
           briefCase_ = 1504;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 1504:
-          break;
         }
         onChanged();
         return lanV5CardBriefInfoBuilder_;
@@ -2403,16 +2327,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         input.readMessage(
             internalGetLanV5CardBriefInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (briefCase_) {
-        default:
-          clearBriefHasBits();
-        // fall through
-        case 0:
+        if (briefCase_ != 1504) {
+          if (briefCase_ != 0) {
+            clearBriefHasBits();
+          }
           briefCase_ = 1504;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 1504:
-          break;
         }
       }
 
@@ -2455,16 +2375,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         } else {
           vennessaEventBattleBriefInfoBuilder_.setMessage(value);
         }
-        switch (briefCase_) {
-        default:
-          clearBriefHasBits();
-        // fall through
-        case 0:
+        if (briefCase_ != 1912) {
+          if (briefCase_ != 0) {
+            clearBriefHasBits();
+          }
           briefCase_ = 1912;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 1912:
-          break;
         }
         return this;
       }
@@ -2496,16 +2412,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
             vennessaEventBattleBriefInfoBuilder_.setMessage(value);
           }
         }
-        switch (briefCase_) {
-        default:
-          clearBriefHasBits();
-        // fall through
-        case 0:
+        if (briefCase_ != 1912) {
+          if (briefCase_ != 0) {
+            clearBriefHasBits();
+          }
           briefCase_ = 1912;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 1912:
-          break;
         }
         return this;
       }
@@ -2567,16 +2479,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
                   isClean());
           brief_ = null;
         }
-        switch (briefCase_) {
-        default:
-          clearBriefHasBits();
-        // fall through
-        case 0:
+        if (briefCase_ != 1912) {
+          if (briefCase_ != 0) {
+            clearBriefHasBits();
+          }
           briefCase_ = 1912;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 1912:
-          break;
         }
         onChanged();
         return vennessaEventBattleBriefInfoBuilder_;
@@ -2588,16 +2496,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         input.readMessage(
             internalGetVennessaEventBattleBriefInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (briefCase_) {
-        default:
-          clearBriefHasBits();
-        // fall through
-        case 0:
+        if (briefCase_ != 1912) {
+          if (briefCase_ != 0) {
+            clearBriefHasBits();
+          }
           briefCase_ = 1912;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 1912:
-          break;
         }
       }
 
@@ -2640,16 +2544,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         } else {
           shortVideoBriefInfoBuilder_.setMessage(value);
         }
-        switch (briefCase_) {
-        default:
-          clearBriefHasBits();
-        // fall through
-        case 0:
+        if (briefCase_ != 2033) {
+          if (briefCase_ != 0) {
+            clearBriefHasBits();
+          }
           briefCase_ = 2033;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 2033:
-          break;
         }
         return this;
       }
@@ -2681,16 +2581,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
             shortVideoBriefInfoBuilder_.setMessage(value);
           }
         }
-        switch (briefCase_) {
-        default:
-          clearBriefHasBits();
-        // fall through
-        case 0:
+        if (briefCase_ != 2033) {
+          if (briefCase_ != 0) {
+            clearBriefHasBits();
+          }
           briefCase_ = 2033;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 2033:
-          break;
         }
         return this;
       }
@@ -2752,16 +2648,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
                   isClean());
           brief_ = null;
         }
-        switch (briefCase_) {
-        default:
-          clearBriefHasBits();
-        // fall through
-        case 0:
+        if (briefCase_ != 2033) {
+          if (briefCase_ != 0) {
+            clearBriefHasBits();
+          }
           briefCase_ = 2033;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 2033:
-          break;
         }
         onChanged();
         return shortVideoBriefInfoBuilder_;
@@ -2773,16 +2665,12 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         input.readMessage(
             internalGetShortVideoBriefInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (briefCase_) {
-        default:
-          clearBriefHasBits();
-        // fall through
-        case 0:
+        if (briefCase_ != 2033) {
+          if (briefCase_ != 0) {
+            clearBriefHasBits();
+          }
           briefCase_ = 2033;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 2033:
-          break;
         }
       }
 

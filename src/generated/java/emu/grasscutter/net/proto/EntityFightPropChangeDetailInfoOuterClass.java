@@ -642,16 +642,12 @@ public final class EntityFightPropChangeDetailInfoOuterClass extends com.google.
         } else {
           detailBeyondInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -683,16 +679,12 @@ public final class EntityFightPropChangeDetailInfoOuterClass extends com.google.
             detailBeyondInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -754,16 +746,12 @@ public final class EntityFightPropChangeDetailInfoOuterClass extends com.google.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return detailBeyondInfoBuilder_;
@@ -775,16 +763,12 @@ public final class EntityFightPropChangeDetailInfoOuterClass extends com.google.
         input.readMessage(
             internalGetDetailBeyondInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -827,16 +811,12 @@ public final class EntityFightPropChangeDetailInfoOuterClass extends com.google.
         } else {
           detailAbilityInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -868,16 +848,12 @@ public final class EntityFightPropChangeDetailInfoOuterClass extends com.google.
             detailAbilityInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -939,16 +915,12 @@ public final class EntityFightPropChangeDetailInfoOuterClass extends com.google.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return detailAbilityInfoBuilder_;
@@ -960,16 +932,12 @@ public final class EntityFightPropChangeDetailInfoOuterClass extends com.google.
         input.readMessage(
             internalGetDetailAbilityInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 14:
-          break;
         }
       }
 

@@ -894,16 +894,12 @@ public final class FFAJNAOLDCMOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder setCircleRadius(long value) {
 
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 727) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 727;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 727:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -926,16 +922,12 @@ public final class FFAJNAOLDCMOuterClass extends com.google.protobuf.GeneratedFi
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         detail_ = input.readSFixed64();
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 727) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 727;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 727:
-          break;
         }
       }
 
@@ -978,16 +970,12 @@ public final class FFAJNAOLDCMOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           boxExtentBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1180) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1180;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1180:
-          break;
         }
         return this;
       }
@@ -1019,16 +1007,12 @@ public final class FFAJNAOLDCMOuterClass extends com.google.protobuf.GeneratedFi
             boxExtentBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1180) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1180;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1180:
-          break;
         }
         return this;
       }
@@ -1090,16 +1074,12 @@ public final class FFAJNAOLDCMOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1180) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1180;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1180:
-          break;
         }
         onChanged();
         return boxExtentBuilder_;
@@ -1111,16 +1091,12 @@ public final class FFAJNAOLDCMOuterClass extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetBoxExtentFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1180) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1180;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1180:
-          break;
         }
       }
 

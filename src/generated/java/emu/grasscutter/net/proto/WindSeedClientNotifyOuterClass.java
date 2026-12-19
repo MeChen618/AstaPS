@@ -739,16 +739,12 @@ public final class WindSeedClientNotifyOuterClass extends com.google.protobuf.Ge
         } else {
           addWindBulletNotifyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 4:
-          break;
         }
         return this;
       }
@@ -780,16 +776,12 @@ public final class WindSeedClientNotifyOuterClass extends com.google.protobuf.Ge
             addWindBulletNotifyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 4:
-          break;
         }
         return this;
       }
@@ -851,16 +843,12 @@ public final class WindSeedClientNotifyOuterClass extends com.google.protobuf.Ge
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 4:
-          break;
         }
         onChanged();
         return addWindBulletNotifyBuilder_;
@@ -872,16 +860,12 @@ public final class WindSeedClientNotifyOuterClass extends com.google.protobuf.Ge
         input.readMessage(
             internalGetAddWindBulletNotifyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 4:
-          break;
         }
       }
 
@@ -924,16 +908,12 @@ public final class WindSeedClientNotifyOuterClass extends com.google.protobuf.Ge
         } else {
           areaNotifyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -965,16 +945,12 @@ public final class WindSeedClientNotifyOuterClass extends com.google.protobuf.Ge
             areaNotifyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1036,16 +1012,12 @@ public final class WindSeedClientNotifyOuterClass extends com.google.protobuf.Ge
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return areaNotifyBuilder_;
@@ -1057,16 +1029,12 @@ public final class WindSeedClientNotifyOuterClass extends com.google.protobuf.Ge
         input.readMessage(
             internalGetAreaNotifyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -1109,16 +1077,12 @@ public final class WindSeedClientNotifyOuterClass extends com.google.protobuf.Ge
         } else {
           refreshNotifyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -1150,16 +1114,12 @@ public final class WindSeedClientNotifyOuterClass extends com.google.protobuf.Ge
             refreshNotifyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -1221,16 +1181,12 @@ public final class WindSeedClientNotifyOuterClass extends com.google.protobuf.Ge
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return refreshNotifyBuilder_;
@@ -1242,16 +1198,12 @@ public final class WindSeedClientNotifyOuterClass extends com.google.protobuf.Ge
         input.readMessage(
             internalGetRefreshNotifyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 13:
-          break;
         }
       }
 

@@ -885,16 +885,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
         } else {
           irodoriChessSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1077) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1077;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1077:
-          break;
         }
         return this;
       }
@@ -926,16 +922,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
             irodoriChessSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1077) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1077;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1077:
-          break;
         }
         return this;
       }
@@ -997,16 +989,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1077) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1077;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1077:
-          break;
         }
         onChanged();
         return irodoriChessSettleInfoBuilder_;
@@ -1018,16 +1006,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
         input.readMessage(
             internalGetIrodoriChessSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1077) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1077;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1077:
-          break;
         }
       }
 
@@ -1070,16 +1054,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
         } else {
           chessSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1124) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1124;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1124:
-          break;
         }
         return this;
       }
@@ -1111,16 +1091,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
             chessSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1124) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1124;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1124:
-          break;
         }
         return this;
       }
@@ -1182,16 +1158,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1124) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1124;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1124:
-          break;
         }
         onChanged();
         return chessSettleInfoBuilder_;
@@ -1203,16 +1175,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
         input.readMessage(
             internalGetChessSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1124) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1124;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1124:
-          break;
         }
       }
 
@@ -1255,16 +1223,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
         } else {
           mechanicusSettleInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1653) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1653;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 1653:
-          break;
         }
         return this;
       }
@@ -1296,16 +1260,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
             mechanicusSettleInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1653) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1653;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 1653:
-          break;
         }
         return this;
       }
@@ -1367,16 +1327,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1653) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1653;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 1653:
-          break;
         }
         onChanged();
         return mechanicusSettleInfoBuilder_;
@@ -1388,16 +1344,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
         input.readMessage(
             internalGetMechanicusSettleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1653) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1653;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 1653:
-          break;
         }
       }
 

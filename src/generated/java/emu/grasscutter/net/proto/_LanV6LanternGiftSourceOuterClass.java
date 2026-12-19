@@ -2704,16 +2704,12 @@ public final class _LanV6LanternGiftSourceOuterClass extends com.google.protobuf
         } else {
           npcBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1271) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1271;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1271:
-          break;
         }
         return this;
       }
@@ -2745,16 +2741,12 @@ public final class _LanV6LanternGiftSourceOuterClass extends com.google.protobuf
             npcBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1271) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1271;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1271:
-          break;
         }
         return this;
       }
@@ -2816,16 +2808,12 @@ public final class _LanV6LanternGiftSourceOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1271) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1271;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1271:
-          break;
         }
         onChanged();
         return npcBuilder_;
@@ -2837,16 +2825,12 @@ public final class _LanV6LanternGiftSourceOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetNpcFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1271) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1271;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1271:
-          break;
         }
       }
 
@@ -2889,16 +2873,12 @@ public final class _LanV6LanternGiftSourceOuterClass extends com.google.protobuf
         } else {
           playerBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1741) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1741;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1741:
-          break;
         }
         return this;
       }
@@ -2930,16 +2910,12 @@ public final class _LanV6LanternGiftSourceOuterClass extends com.google.protobuf
             playerBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1741) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1741;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1741:
-          break;
         }
         return this;
       }
@@ -3001,16 +2977,12 @@ public final class _LanV6LanternGiftSourceOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1741) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1741;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1741:
-          break;
         }
         onChanged();
         return playerBuilder_;
@@ -3022,16 +2994,12 @@ public final class _LanV6LanternGiftSourceOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetPlayerFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1741) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1741;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1741:
-          break;
         }
       }
 

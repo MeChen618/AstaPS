@@ -993,16 +993,12 @@ public final class AbilityMixinAbilityPluginMoveAbsorberGadgetOuterClass extends
         } else {
           unpairOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -1034,16 +1030,12 @@ public final class AbilityMixinAbilityPluginMoveAbsorberGadgetOuterClass extends
             unpairOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -1105,16 +1097,12 @@ public final class AbilityMixinAbilityPluginMoveAbsorberGadgetOuterClass extends
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return unpairOpBuilder_;
@@ -1126,16 +1114,12 @@ public final class AbilityMixinAbilityPluginMoveAbsorberGadgetOuterClass extends
         input.readMessage(
             internalGetUnpairOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 14:
-          break;
         }
       }
 

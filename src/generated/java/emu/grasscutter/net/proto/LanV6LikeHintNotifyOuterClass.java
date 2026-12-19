@@ -1837,16 +1837,12 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
           } else {
             npcBuilder_.setMessage(value);
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 1437) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 1437;
             bitField0_ |= 0x00000002;
-          // fall through
-          case 1437:
-            break;
           }
           return this;
         }
@@ -1878,16 +1874,12 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
               npcBuilder_.setMessage(value);
             }
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 1437) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 1437;
             bitField0_ |= 0x00000002;
-          // fall through
-          case 1437:
-            break;
           }
           return this;
         }
@@ -1949,16 +1941,12 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
                     isClean());
             detail_ = null;
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 1437) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 1437;
             bitField0_ |= 0x00000002;
-          // fall through
-          case 1437:
-            break;
           }
           onChanged();
           return npcBuilder_;
@@ -1970,16 +1958,12 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
           input.readMessage(
               internalGetNpcFieldBuilder().getBuilder(),
               extensionRegistry);
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 1437) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 1437;
             bitField0_ |= 0x00000002;
-          // fall through
-          case 1437:
-            break;
           }
         }
 
@@ -2022,16 +2006,12 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
           } else {
             playerBuilder_.setMessage(value);
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 2008) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 2008;
             bitField0_ |= 0x00000004;
-          // fall through
-          case 2008:
-            break;
           }
           return this;
         }
@@ -2063,16 +2043,12 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
               playerBuilder_.setMessage(value);
             }
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 2008) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 2008;
             bitField0_ |= 0x00000004;
-          // fall through
-          case 2008:
-            break;
           }
           return this;
         }
@@ -2134,16 +2110,12 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
                     isClean());
             detail_ = null;
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 2008) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 2008;
             bitField0_ |= 0x00000004;
-          // fall through
-          case 2008:
-            break;
           }
           onChanged();
           return playerBuilder_;
@@ -2155,16 +2127,12 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
           input.readMessage(
               internalGetPlayerFieldBuilder().getBuilder(),
               extensionRegistry);
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 2008) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 2008;
             bitField0_ |= 0x00000004;
-          // fall through
-          case 2008:
-            break;
           }
         }
 

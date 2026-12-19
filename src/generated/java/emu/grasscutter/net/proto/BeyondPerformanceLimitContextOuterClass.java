@@ -968,16 +968,12 @@ public final class BeyondPerformanceLimitContextOuterClass extends com.google.pr
         } else {
           targetBpInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1009,16 +1005,12 @@ public final class BeyondPerformanceLimitContextOuterClass extends com.google.pr
             targetBpInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1080,16 +1072,12 @@ public final class BeyondPerformanceLimitContextOuterClass extends com.google.pr
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return targetBpInfoBuilder_;
@@ -1101,16 +1089,12 @@ public final class BeyondPerformanceLimitContextOuterClass extends com.google.pr
         input.readMessage(
             internalGetTargetBpInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -1153,16 +1137,12 @@ public final class BeyondPerformanceLimitContextOuterClass extends com.google.pr
         } else {
           windowRuntimeInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1194,16 +1174,12 @@ public final class BeyondPerformanceLimitContextOuterClass extends com.google.pr
             windowRuntimeInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1265,16 +1241,12 @@ public final class BeyondPerformanceLimitContextOuterClass extends com.google.pr
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return windowRuntimeInfoBuilder_;
@@ -1286,16 +1258,12 @@ public final class BeyondPerformanceLimitContextOuterClass extends com.google.pr
         input.readMessage(
             internalGetWindowRuntimeInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 12:
-          break;
         }
       }
 

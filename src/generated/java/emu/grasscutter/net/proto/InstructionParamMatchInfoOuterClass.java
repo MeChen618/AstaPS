@@ -948,16 +948,12 @@ public final class InstructionParamMatchInfoOuterClass extends com.google.protob
         } else {
           matchInfoGenericsServerParamDictBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -989,16 +985,12 @@ public final class InstructionParamMatchInfoOuterClass extends com.google.protob
             matchInfoGenericsServerParamDictBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -1060,16 +1052,12 @@ public final class InstructionParamMatchInfoOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 100:
-          break;
         }
         onChanged();
         return matchInfoGenericsServerParamDictBuilder_;
@@ -1081,16 +1069,12 @@ public final class InstructionParamMatchInfoOuterClass extends com.google.protob
         input.readMessage(
             internalGetMatchInfoGenericsServerParamDictFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 100:
-          break;
         }
       }
 

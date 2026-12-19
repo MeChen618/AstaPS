@@ -2880,16 +2880,12 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
         } else {
           fishInfoBuilder_.setMessage(value);
         }
-        switch (contentCase_) {
-        default:
-          clearContentHasBits();
-        // fall through
-        case 0:
+        if (contentCase_ != 50) {
+          if (contentCase_ != 0) {
+            clearContentHasBits();
+          }
           contentCase_ = 50;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 50:
-          break;
         }
         return this;
       }
@@ -2921,16 +2917,12 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
             fishInfoBuilder_.setMessage(value);
           }
         }
-        switch (contentCase_) {
-        default:
-          clearContentHasBits();
-        // fall through
-        case 0:
+        if (contentCase_ != 50) {
+          if (contentCase_ != 0) {
+            clearContentHasBits();
+          }
           contentCase_ = 50;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 50:
-          break;
         }
         return this;
       }
@@ -2992,16 +2984,12 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           content_ = null;
         }
-        switch (contentCase_) {
-        default:
-          clearContentHasBits();
-        // fall through
-        case 0:
+        if (contentCase_ != 50) {
+          if (contentCase_ != 0) {
+            clearContentHasBits();
+          }
           contentCase_ = 50;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 50:
-          break;
         }
         onChanged();
         return fishInfoBuilder_;
@@ -3013,16 +3001,12 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetFishInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (contentCase_) {
-        default:
-          clearContentHasBits();
-        // fall through
-        case 0:
+        if (contentCase_ != 50) {
+          if (contentCase_ != 0) {
+            clearContentHasBits();
+          }
           contentCase_ = 50;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 50:
-          break;
         }
       }
 
@@ -3065,16 +3049,12 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
         } else {
           fishtankFishInfoBuilder_.setMessage(value);
         }
-        switch (contentCase_) {
-        default:
-          clearContentHasBits();
-        // fall through
-        case 0:
+        if (contentCase_ != 51) {
+          if (contentCase_ != 0) {
+            clearContentHasBits();
+          }
           contentCase_ = 51;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 51:
-          break;
         }
         return this;
       }
@@ -3106,16 +3086,12 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
             fishtankFishInfoBuilder_.setMessage(value);
           }
         }
-        switch (contentCase_) {
-        default:
-          clearContentHasBits();
-        // fall through
-        case 0:
+        if (contentCase_ != 51) {
+          if (contentCase_ != 0) {
+            clearContentHasBits();
+          }
           contentCase_ = 51;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 51:
-          break;
         }
         return this;
       }
@@ -3177,16 +3153,12 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
                   isClean());
           content_ = null;
         }
-        switch (contentCase_) {
-        default:
-          clearContentHasBits();
-        // fall through
-        case 0:
+        if (contentCase_ != 51) {
+          if (contentCase_ != 0) {
+            clearContentHasBits();
+          }
           contentCase_ = 51;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 51:
-          break;
         }
         onChanged();
         return fishtankFishInfoBuilder_;
@@ -3198,16 +3170,12 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
         input.readMessage(
             internalGetFishtankFishInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (contentCase_) {
-        default:
-          clearContentHasBits();
-        // fall through
-        case 0:
+        if (contentCase_ != 51) {
+          if (contentCase_ != 0) {
+            clearContentHasBits();
+          }
           contentCase_ = 51;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 51:
-          break;
         }
       }
 

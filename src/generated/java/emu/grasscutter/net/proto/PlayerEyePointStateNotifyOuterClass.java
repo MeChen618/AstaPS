@@ -1535,16 +1535,12 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
         } else {
           cubicSizeBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1327) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1327;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 1327:
-          break;
         }
         return this;
       }
@@ -1576,16 +1572,12 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
             cubicSizeBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1327) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1327;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 1327:
-          break;
         }
         return this;
       }
@@ -1647,16 +1639,12 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1327) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1327;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 1327:
-          break;
         }
         onChanged();
         return cubicSizeBuilder_;
@@ -1668,16 +1656,12 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
         input.readMessage(
             internalGetCubicSizeFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1327) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1327;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 1327:
-          break;
         }
       }
 
@@ -1720,16 +1704,12 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
         } else {
           cylinderSizeBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1563) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1563;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 1563:
-          break;
         }
         return this;
       }
@@ -1761,16 +1741,12 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
             cylinderSizeBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1563) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1563;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 1563:
-          break;
         }
         return this;
       }
@@ -1832,16 +1808,12 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1563) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1563;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 1563:
-          break;
         }
         onChanged();
         return cylinderSizeBuilder_;
@@ -1853,16 +1825,12 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
         input.readMessage(
             internalGetCylinderSizeFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1563) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1563;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 1563:
-          break;
         }
       }
 
@@ -1905,16 +1873,12 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
         } else {
           polygonSizeBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1621) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1621;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 1621:
-          break;
         }
         return this;
       }
@@ -1946,16 +1910,12 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
             polygonSizeBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1621) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1621;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 1621:
-          break;
         }
         return this;
       }
@@ -2017,16 +1977,12 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1621) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1621;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 1621:
-          break;
         }
         onChanged();
         return polygonSizeBuilder_;
@@ -2038,16 +1994,12 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
         input.readMessage(
             internalGetPolygonSizeFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1621) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1621;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 1621:
-          break;
         }
       }
 
@@ -2075,16 +2027,12 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
        */
       public Builder setSphereRadius(float value) {
 
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1793) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1793;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1793:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -2107,16 +2055,12 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         detail_ = input.readFloat();
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1793) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1793;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 1793:
-          break;
         }
       }
 

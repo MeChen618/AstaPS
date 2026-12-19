@@ -1692,16 +1692,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
         } else {
           vectorMoverInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1733,16 +1729,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
             vectorMoverInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1804,16 +1796,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return vectorMoverInfoBuilder_;
@@ -1825,16 +1813,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
         input.readMessage(
             internalGetVectorMoverInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -1877,16 +1861,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
         } else {
           rotateMoverInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1918,16 +1898,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
             rotateMoverInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1989,16 +1965,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return rotateMoverInfoBuilder_;
@@ -2010,16 +1982,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
         input.readMessage(
             internalGetRotateMoverInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -2062,16 +2030,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
         } else {
           routeMoverInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -2103,16 +2067,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
             routeMoverInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -2174,16 +2134,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return routeMoverInfoBuilder_;
@@ -2195,16 +2151,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
         input.readMessage(
             internalGetRouteMoverInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -2247,16 +2199,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
         } else {
           fixedMoverInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -2288,16 +2236,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
             fixedMoverInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -2359,16 +2303,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return fixedMoverInfoBuilder_;
@@ -2380,16 +2320,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
         input.readMessage(
             internalGetFixedMoverInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 14:
-          break;
         }
       }
 

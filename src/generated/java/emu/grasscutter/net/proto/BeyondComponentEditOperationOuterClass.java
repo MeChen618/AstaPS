@@ -1250,16 +1250,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
        */
       public Builder setAddCompType(int value) {
 
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -1282,16 +1278,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         detail_ = input.readUInt32();
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -1319,16 +1311,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
        */
       public Builder setRemoveCompType(int value) {
 
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -1351,16 +1339,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         detail_ = input.readUInt32();
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -1403,16 +1387,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         } else {
           modifyParamDataBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -1444,16 +1424,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
             modifyParamDataBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -1515,16 +1491,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return modifyParamDataBuilder_;
@@ -1536,16 +1508,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         input.readMessage(
             internalGetModifyParamDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -1588,16 +1556,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         } else {
           addParamDataBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -1629,16 +1593,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
             addParamDataBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -1700,16 +1660,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return addParamDataBuilder_;
@@ -1721,16 +1677,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         input.readMessage(
             internalGetAddParamDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 14:
-          break;
         }
       }
 
@@ -1773,16 +1725,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         } else {
           removeParamDataBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -1814,16 +1762,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
             removeParamDataBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -1885,16 +1829,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 15:
-          break;
         }
         onChanged();
         return removeParamDataBuilder_;
@@ -1906,16 +1846,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         input.readMessage(
             internalGetRemoveParamDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 15:
-          break;
         }
       }
 
@@ -1958,16 +1894,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         } else {
           resetParamDataBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -1999,16 +1931,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
             resetParamDataBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -2070,16 +1998,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 16:
-          break;
         }
         onChanged();
         return resetParamDataBuilder_;
@@ -2091,16 +2015,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         input.readMessage(
             internalGetResetParamDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 16:
-          break;
         }
       }
 

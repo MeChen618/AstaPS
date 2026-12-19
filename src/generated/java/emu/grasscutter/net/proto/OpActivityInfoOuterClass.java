@@ -1111,16 +1111,12 @@ public final class OpActivityInfoOuterClass extends com.google.protobuf.Generate
         } else {
           bonusInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 2:
-          break;
         }
         return this;
       }
@@ -1152,16 +1148,12 @@ public final class OpActivityInfoOuterClass extends com.google.protobuf.Generate
             bonusInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 2:
-          break;
         }
         return this;
       }
@@ -1223,16 +1215,12 @@ public final class OpActivityInfoOuterClass extends com.google.protobuf.Generate
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 2:
-          break;
         }
         onChanged();
         return bonusInfoBuilder_;
@@ -1244,16 +1232,12 @@ public final class OpActivityInfoOuterClass extends com.google.protobuf.Generate
         input.readMessage(
             internalGetBonusInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 2:
-          break;
         }
       }
 

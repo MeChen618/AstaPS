@@ -4843,16 +4843,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           moveCardBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         return this;
       }
@@ -4884,16 +4880,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             moveCardBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         return this;
       }
@@ -4955,16 +4947,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         onChanged();
         return moveCardBuilder_;
@@ -4976,16 +4964,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetMoveCardFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
       }
 
@@ -5028,16 +5012,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           addCardsBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
         return this;
       }
@@ -5069,16 +5049,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             addCardsBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
         return this;
       }
@@ -5140,16 +5116,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
         onChanged();
         return addCardsBuilder_;
@@ -5161,16 +5133,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetAddCardsFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
       }
 
@@ -5213,16 +5181,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           useSkillBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -5254,16 +5218,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             useSkillBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -5325,16 +5285,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 3:
-          break;
         }
         onChanged();
         return useSkillBuilder_;
@@ -5346,16 +5302,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetUseSkillFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 3:
-          break;
         }
       }
 
@@ -5398,16 +5350,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           charDieBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -5439,16 +5387,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             charDieBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -5510,16 +5454,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 5:
-          break;
         }
         onChanged();
         return charDieBuilder_;
@@ -5531,16 +5471,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetCharDieFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 5:
-          break;
         }
       }
 
@@ -5583,16 +5519,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           skillResultBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 6:
-          break;
         }
         return this;
       }
@@ -5624,16 +5556,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             skillResultBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 6:
-          break;
         }
         return this;
       }
@@ -5695,16 +5623,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 6:
-          break;
         }
         onChanged();
         return skillResultBuilder_;
@@ -5716,16 +5640,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetSkillResultFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 6) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 6;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 6:
-          break;
         }
       }
 
@@ -5768,16 +5688,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           passBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 7:
-          break;
         }
         return this;
       }
@@ -5809,16 +5725,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             passBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 7:
-          break;
         }
         return this;
       }
@@ -5880,16 +5792,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 7:
-          break;
         }
         onChanged();
         return passBuilder_;
@@ -5901,16 +5809,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetPassFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 7:
-          break;
         }
       }
 
@@ -5953,16 +5857,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           phaseChangeBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 8:
-          break;
         }
         return this;
       }
@@ -5994,16 +5894,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             phaseChangeBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 8:
-          break;
         }
         return this;
       }
@@ -6065,16 +5961,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 8:
-          break;
         }
         onChanged();
         return phaseChangeBuilder_;
@@ -6086,16 +5978,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetPhaseChangeFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 8:
-          break;
         }
       }
 
@@ -6138,16 +6026,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           costDiceBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 9:
-          break;
         }
         return this;
       }
@@ -6179,16 +6063,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             costDiceBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 9:
-          break;
         }
         return this;
       }
@@ -6250,16 +6130,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 9:
-          break;
         }
         onChanged();
         return costDiceBuilder_;
@@ -6271,16 +6147,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetCostDiceFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 9:
-          break;
         }
       }
 
@@ -6323,16 +6195,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           diceRollBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -6364,16 +6232,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             diceRollBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -6435,16 +6299,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 10:
-          break;
         }
         onChanged();
         return diceRollBuilder_;
@@ -6456,16 +6316,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetDiceRollFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 10:
-          break;
         }
       }
 
@@ -6508,16 +6364,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           selectOnStageBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -6549,16 +6401,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             selectOnStageBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -6620,16 +6468,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return selectOnStageBuilder_;
@@ -6641,16 +6485,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetSelectOnStageFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -6693,16 +6533,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           addDiceBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -6734,16 +6570,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             addDiceBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -6805,16 +6637,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return addDiceBuilder_;
@@ -6826,16 +6654,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetAddDiceFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -6878,16 +6702,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           diceRerollBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -6919,16 +6739,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             diceRerollBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -6990,16 +6806,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return diceRerollBuilder_;
@@ -7011,16 +6823,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetDiceRerollFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -7063,16 +6871,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           tokenChangeBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -7104,16 +6908,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             tokenChangeBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -7175,16 +6975,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return tokenChangeBuilder_;
@@ -7196,16 +6992,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetTokenChangeFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 14:
-          break;
         }
       }
 
@@ -7248,16 +7040,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           removeCardsBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -7289,16 +7077,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             removeCardsBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -7360,16 +7144,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 15:
-          break;
         }
         onChanged();
         return removeCardsBuilder_;
@@ -7381,16 +7161,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetRemoveCardsFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 15:
-          break;
         }
       }
 
@@ -7433,16 +7209,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           gameOverBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 109) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 109;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 109:
-          break;
         }
         return this;
       }
@@ -7474,16 +7246,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             gameOverBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 109) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 109;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 109:
-          break;
         }
         return this;
       }
@@ -7545,16 +7313,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 109) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 109;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 109:
-          break;
         }
         onChanged();
         return gameOverBuilder_;
@@ -7566,16 +7330,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetGameOverFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 109) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 109;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 109:
-          break;
         }
       }
 
@@ -7618,16 +7378,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           replaceCharBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 135) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 135;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 135:
-          break;
         }
         return this;
       }
@@ -7659,16 +7415,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             replaceCharBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 135) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 135;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 135:
-          break;
         }
         return this;
       }
@@ -7730,16 +7482,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 135) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 135;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 135:
-          break;
         }
         onChanged();
         return replaceCharBuilder_;
@@ -7751,16 +7499,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetReplaceCharFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 135) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 135;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 135:
-          break;
         }
       }
 
@@ -7803,16 +7547,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           addAttachmentCardBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 216) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 216;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 216:
-          break;
         }
         return this;
       }
@@ -7844,16 +7584,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             addAttachmentCardBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 216) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 216;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 216:
-          break;
         }
         return this;
       }
@@ -7915,16 +7651,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 216) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 216;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 216:
-          break;
         }
         onChanged();
         return addAttachmentCardBuilder_;
@@ -7936,16 +7668,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetAddAttachmentCardFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 216) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 216;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 216:
-          break;
         }
       }
 
@@ -7988,16 +7716,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           modifyAddBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 278) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 278;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 278:
-          break;
         }
         return this;
       }
@@ -8029,16 +7753,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             modifyAddBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 278) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 278;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 278:
-          break;
         }
         return this;
       }
@@ -8100,16 +7820,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 278) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 278;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 278:
-          break;
         }
         onChanged();
         return modifyAddBuilder_;
@@ -8121,16 +7837,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetModifyAddFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 278) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 278;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 278:
-          break;
         }
       }
 
@@ -8173,16 +7885,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           waitingListChangeBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 351) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 351;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 351:
-          break;
         }
         return this;
       }
@@ -8214,16 +7922,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             waitingListChangeBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 351) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 351;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 351:
-          break;
         }
         return this;
       }
@@ -8285,16 +7989,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 351) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 351;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 351:
-          break;
         }
         onChanged();
         return waitingListChangeBuilder_;
@@ -8306,16 +8006,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetWaitingListChangeFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 351) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 351;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 351:
-          break;
         }
       }
 
@@ -8358,16 +8054,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           pveIntentionChangeBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 382) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 382;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 382:
-          break;
         }
         return this;
       }
@@ -8399,16 +8091,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             pveIntentionChangeBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 382) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 382;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 382:
-          break;
         }
         return this;
       }
@@ -8470,16 +8158,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 382) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 382;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 382:
-          break;
         }
         onChanged();
         return pveIntentionChangeBuilder_;
@@ -8491,16 +8175,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetPveIntentionChangeFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 382) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 382;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 382:
-          break;
         }
       }
 
@@ -8543,16 +8223,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           duelDataChangeBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 387) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 387;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 387:
-          break;
         }
         return this;
       }
@@ -8584,16 +8260,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             duelDataChangeBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 387) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 387;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 387:
-          break;
         }
         return this;
       }
@@ -8655,16 +8327,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 387) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 387;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 387:
-          break;
         }
         onChanged();
         return duelDataChangeBuilder_;
@@ -8676,16 +8344,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetDuelDataChangeFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 387) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 387;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 387:
-          break;
         }
       }
 
@@ -8728,16 +8392,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           opTimerBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 401) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 401;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 401:
-          break;
         }
         return this;
       }
@@ -8769,16 +8429,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             opTimerBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 401) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 401;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 401:
-          break;
         }
         return this;
       }
@@ -8840,16 +8496,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 401) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 401;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 401:
-          break;
         }
         onChanged();
         return opTimerBuilder_;
@@ -8861,16 +8513,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetOpTimerFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 401) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 401;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 401:
-          break;
         }
       }
 
@@ -8913,16 +8561,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           updateControllerBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 470) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 470;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 470:
-          break;
         }
         return this;
       }
@@ -8954,16 +8598,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             updateControllerBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 470) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 470;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 470:
-          break;
         }
         return this;
       }
@@ -9025,16 +8665,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 470) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 470;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 470:
-          break;
         }
         onChanged();
         return updateControllerBuilder_;
@@ -9046,16 +8682,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetUpdateControllerFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 470) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 470;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 470:
-          break;
         }
       }
 
@@ -9098,16 +8730,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           bustCardsBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 487) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 487;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 487:
-          break;
         }
         return this;
       }
@@ -9139,16 +8767,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             bustCardsBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 487) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 487;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 487:
-          break;
         }
         return this;
       }
@@ -9210,16 +8834,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 487) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 487;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 487:
-          break;
         }
         onChanged();
         return bustCardsBuilder_;
@@ -9231,16 +8851,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetBustCardsFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 487) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 487;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 487:
-          break;
         }
       }
 
@@ -9283,16 +8899,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           noDamageSkillResultBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 521) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 521;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 521:
-          break;
         }
         return this;
       }
@@ -9324,16 +8936,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             noDamageSkillResultBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 521) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 521;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 521:
-          break;
         }
         return this;
       }
@@ -9395,16 +9003,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 521) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 521;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 521:
-          break;
         }
         onChanged();
         return noDamageSkillResultBuilder_;
@@ -9416,16 +9020,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetNoDamageSkillResultFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 521) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 521;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 521:
-          break;
         }
       }
 
@@ -9468,16 +9068,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           clientPerformBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 544) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 544;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 544:
-          break;
         }
         return this;
       }
@@ -9509,16 +9105,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             clientPerformBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 544) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 544;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 544:
-          break;
         }
         return this;
       }
@@ -9580,16 +9172,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 544) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 544;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 544:
-          break;
         }
         onChanged();
         return clientPerformBuilder_;
@@ -9601,16 +9189,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetClientPerformFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 544) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 544;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 544:
-          break;
         }
       }
 
@@ -9653,16 +9237,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           discoverRefreshBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 551) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 551;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 551:
-          break;
         }
         return this;
       }
@@ -9694,16 +9274,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             discoverRefreshBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 551) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 551;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 551:
-          break;
         }
         return this;
       }
@@ -9765,16 +9341,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 551) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 551;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 551:
-          break;
         }
         onChanged();
         return discoverRefreshBuilder_;
@@ -9786,16 +9358,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetDiscoverRefreshFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 551) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 551;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 551:
-          break;
         }
       }
 
@@ -9838,16 +9406,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           globalVariableChangeBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 587) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 587;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 587:
-          break;
         }
         return this;
       }
@@ -9879,16 +9443,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             globalVariableChangeBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 587) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 587;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 587:
-          break;
         }
         return this;
       }
@@ -9950,16 +9510,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 587) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 587;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 587:
-          break;
         }
         onChanged();
         return globalVariableChangeBuilder_;
@@ -9971,16 +9527,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetGlobalVariableChangeFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 587) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 587;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 587:
-          break;
         }
       }
 
@@ -10023,16 +9575,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           elementMasteryChangeBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 636) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 636;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 636:
-          break;
         }
         return this;
       }
@@ -10064,16 +9612,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             elementMasteryChangeBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 636) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 636;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 636:
-          break;
         }
         return this;
       }
@@ -10135,16 +9679,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 636) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 636;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 636:
-          break;
         }
         onChanged();
         return elementMasteryChangeBuilder_;
@@ -10156,16 +9696,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetElementMasteryChangeFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 636) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 636;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 636:
-          break;
         }
       }
 
@@ -10208,16 +9744,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           modifyRemoveBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 788) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 788;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 788:
-          break;
         }
         return this;
       }
@@ -10249,16 +9781,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             modifyRemoveBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 788) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 788;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 788:
-          break;
         }
         return this;
       }
@@ -10320,16 +9848,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 788) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 788;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 788:
-          break;
         }
         onChanged();
         return modifyRemoveBuilder_;
@@ -10341,16 +9865,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetModifyRemoveFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 788) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 788;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 788:
-          break;
         }
       }
 
@@ -10393,16 +9913,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           breakUpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 790) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 790;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 790:
-          break;
         }
         return this;
       }
@@ -10434,16 +9950,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             breakUpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 790) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 790;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 790:
-          break;
         }
         return this;
       }
@@ -10505,16 +10017,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 790) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 790;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 790:
-          break;
         }
         onChanged();
         return breakUpBuilder_;
@@ -10526,16 +10034,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetBreakUpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 790) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 790;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 790:
-          break;
         }
       }
 
@@ -10578,16 +10082,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           discoverRefreshCountBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 908) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 908;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 908:
-          break;
         }
         return this;
       }
@@ -10619,16 +10119,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             discoverRefreshCountBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 908) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 908;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 908:
-          break;
         }
         return this;
       }
@@ -10690,16 +10186,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 908) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 908;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 908:
-          break;
         }
         onChanged();
         return discoverRefreshCountBuilder_;
@@ -10711,16 +10203,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetDiscoverRefreshCountFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 908) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 908;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 908:
-          break;
         }
       }
 
@@ -10763,16 +10251,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           reactionBeginBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1006) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1006;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 1006:
-          break;
         }
         return this;
       }
@@ -10804,16 +10288,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             reactionBeginBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1006) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1006;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 1006:
-          break;
         }
         return this;
       }
@@ -10875,16 +10355,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1006) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1006;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 1006:
-          break;
         }
         onChanged();
         return reactionBeginBuilder_;
@@ -10896,16 +10372,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetReactionBeginFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1006) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1006;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 1006:
-          break;
         }
       }
 
@@ -10948,16 +10420,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           changeCharacterIndexBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1138) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1138;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 1138:
-          break;
         }
         return this;
       }
@@ -10989,16 +10457,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             changeCharacterIndexBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1138) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1138;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 1138:
-          break;
         }
         return this;
       }
@@ -11060,16 +10524,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1138) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1138;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 1138:
-          break;
         }
         onChanged();
         return changeCharacterIndexBuilder_;
@@ -11081,16 +10541,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetChangeCharacterIndexFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1138) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1138;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 1138:
-          break;
         }
       }
 
@@ -11133,16 +10589,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           reactionEndBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1172) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1172;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 1172:
-          break;
         }
         return this;
       }
@@ -11174,16 +10626,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             reactionEndBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1172) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1172;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 1172:
-          break;
         }
         return this;
       }
@@ -11245,16 +10693,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1172) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1172;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 1172:
-          break;
         }
         onChanged();
         return reactionEndBuilder_;
@@ -11266,16 +10710,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetReactionEndFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1172) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1172;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 1172:
-          break;
         }
       }
 
@@ -11318,16 +10758,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           newCardBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1236) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1236;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 1236:
-          break;
         }
         return this;
       }
@@ -11359,16 +10795,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             newCardBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1236) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1236;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 1236:
-          break;
         }
         return this;
       }
@@ -11430,16 +10862,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1236) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1236;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 1236:
-          break;
         }
         onChanged();
         return newCardBuilder_;
@@ -11451,16 +10879,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetNewCardFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1236) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1236;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 1236:
-          break;
         }
       }
 
@@ -11503,16 +10927,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           transferCardToOpponentBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1425) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1425;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 1425:
-          break;
         }
         return this;
       }
@@ -11544,16 +10964,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             transferCardToOpponentBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1425) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1425;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 1425:
-          break;
         }
         return this;
       }
@@ -11615,16 +11031,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1425) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1425;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 1425:
-          break;
         }
         onChanged();
         return transferCardToOpponentBuilder_;
@@ -11636,16 +11048,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetTransferCardToOpponentFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1425) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1425;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 1425:
-          break;
         }
       }
 
@@ -11688,16 +11096,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           zoneShuffleBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1436) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1436;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 1436:
-          break;
         }
         return this;
       }
@@ -11729,16 +11133,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             zoneShuffleBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1436) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1436;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 1436:
-          break;
         }
         return this;
       }
@@ -11800,16 +11200,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1436) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1436;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 1436:
-          break;
         }
         onChanged();
         return zoneShuffleBuilder_;
@@ -11821,16 +11217,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetZoneShuffleFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1436) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1436;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 1436:
-          break;
         }
       }
 
@@ -11873,16 +11265,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           cardUpdateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1463) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1463;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 1463:
-          break;
         }
         return this;
       }
@@ -11914,16 +11302,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             cardUpdateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1463) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1463;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 1463:
-          break;
         }
         return this;
       }
@@ -11985,16 +11369,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1463) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1463;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 1463:
-          break;
         }
         onChanged();
         return cardUpdateBuilder_;
@@ -12006,16 +11386,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetCardUpdateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1463) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1463;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 1463:
-          break;
         }
       }
 
@@ -12058,16 +11434,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           useSkillEndBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1615) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1615;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 1615:
-          break;
         }
         return this;
       }
@@ -12099,16 +11471,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             useSkillEndBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1615) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1615;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 1615:
-          break;
         }
         return this;
       }
@@ -12170,16 +11538,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1615) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1615;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 1615:
-          break;
         }
         onChanged();
         return useSkillEndBuilder_;
@@ -12191,16 +11555,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetUseSkillEndFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1615) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1615;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 1615:
-          break;
         }
       }
 
@@ -12243,16 +11603,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           discoverEndBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1826) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1826;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 1826:
-          break;
         }
         return this;
       }
@@ -12284,16 +11640,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             discoverEndBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1826) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1826;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 1826:
-          break;
         }
         return this;
       }
@@ -12355,16 +11707,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1826) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1826;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 1826:
-          break;
         }
         onChanged();
         return discoverEndBuilder_;
@@ -12376,16 +11724,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetDiscoverEndFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1826) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1826;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 1826:
-          break;
         }
       }
 
@@ -12428,16 +11772,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           skillLimitsChangeBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1828) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1828;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 1828:
-          break;
         }
         return this;
       }
@@ -12469,16 +11809,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             skillLimitsChangeBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1828) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1828;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 1828:
-          break;
         }
         return this;
       }
@@ -12540,16 +11876,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1828) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1828;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 1828:
-          break;
         }
         onChanged();
         return skillLimitsChangeBuilder_;
@@ -12561,16 +11893,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetSkillLimitsChangeFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1828) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1828;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 1828:
-          break;
         }
       }
 
@@ -12613,16 +11941,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           useLegendBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1877) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1877;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 1877:
-          break;
         }
         return this;
       }
@@ -12654,16 +11978,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             useLegendBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1877) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1877;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 1877:
-          break;
         }
         return this;
       }
@@ -12725,16 +12045,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1877) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1877;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 1877:
-          break;
         }
         onChanged();
         return useLegendBuilder_;
@@ -12746,16 +12062,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetUseLegendFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1877) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1877;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 1877:
-          break;
         }
       }
 
@@ -12798,16 +12110,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           phaseContinueBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1944) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1944;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 1944:
-          break;
         }
         return this;
       }
@@ -12839,16 +12147,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             phaseContinueBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1944) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1944;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 1944:
-          break;
         }
         return this;
       }
@@ -12910,16 +12214,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1944) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1944;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 1944:
-          break;
         }
         onChanged();
         return phaseContinueBuilder_;
@@ -12931,16 +12231,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetPhaseContinueFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1944) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1944;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 1944:
-          break;
         }
       }
 
@@ -12983,16 +12279,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           fieldUpdateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1961) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1961;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 1961:
-          break;
         }
         return this;
       }
@@ -13024,16 +12316,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             fieldUpdateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1961) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1961;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 1961:
-          break;
         }
         return this;
       }
@@ -13095,16 +12383,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1961) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1961;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 1961:
-          break;
         }
         onChanged();
         return fieldUpdateBuilder_;
@@ -13116,16 +12400,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetFieldUpdateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1961) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1961;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 1961:
-          break;
         }
       }
 
@@ -13168,16 +12448,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           costReviseBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1962) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1962;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 1962:
-          break;
         }
         return this;
       }
@@ -13209,16 +12485,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             costReviseBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1962) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1962;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 1962:
-          break;
         }
         return this;
       }
@@ -13280,16 +12552,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1962) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1962;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 1962:
-          break;
         }
         onChanged();
         return costReviseBuilder_;
@@ -13301,16 +12569,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetCostReviseFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1962) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1962;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 1962:
-          break;
         }
       }
 
@@ -13353,16 +12617,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           pveIntentionInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2016) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2016;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 2016:
-          break;
         }
         return this;
       }
@@ -13394,16 +12654,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             pveIntentionInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2016) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2016;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 2016:
-          break;
         }
         return this;
       }
@@ -13465,16 +12721,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2016) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2016;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 2016:
-          break;
         }
         onChanged();
         return pveIntentionInfoBuilder_;
@@ -13486,16 +12738,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetPveIntentionInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2016) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2016;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 2016:
-          break;
         }
       }
 
@@ -13538,16 +12786,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           selectOnStageByEffectBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2044) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2044;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 2044:
-          break;
         }
         return this;
       }
@@ -13579,16 +12823,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             selectOnStageByEffectBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2044) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2044;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 2044:
-          break;
         }
         return this;
       }
@@ -13650,16 +12890,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2044) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2044;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 2044:
-          break;
         }
         onChanged();
         return selectOnStageByEffectBuilder_;
@@ -13671,16 +12907,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetSelectOnStageByEffectFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2044) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2044;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 2044:
-          break;
         }
       }
 
@@ -13723,16 +12955,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           cardHenshinBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2046) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2046;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 2046:
-          break;
         }
         return this;
       }
@@ -13764,16 +12992,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
             cardHenshinBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2046) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2046;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 2046:
-          break;
         }
         return this;
       }
@@ -13835,16 +13059,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2046) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2046;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 2046:
-          break;
         }
         onChanged();
         return cardHenshinBuilder_;
@@ -13856,16 +13076,12 @@ public final class GCGMessageOuterClass extends com.google.protobuf.GeneratedFil
         input.readMessage(
             internalGetCardHenshinFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2046) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2046;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 2046:
-          break;
         }
       }
 

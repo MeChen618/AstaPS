@@ -626,16 +626,12 @@ public final class FriendRankRecordBrief extends com.google.protobuf.GeneratedFi
         } else {
           tpsMercenariesRecordBriefBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 817) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 817;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 817:
-          break;
         }
         return this;
       }
@@ -667,16 +663,12 @@ public final class FriendRankRecordBrief extends com.google.protobuf.GeneratedFi
             tpsMercenariesRecordBriefBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 817) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 817;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 817:
-          break;
         }
         return this;
       }
@@ -738,16 +730,12 @@ public final class FriendRankRecordBrief extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 817) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 817;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 817:
-          break;
         }
         onChanged();
         return tpsMercenariesRecordBriefBuilder_;
@@ -759,16 +747,12 @@ public final class FriendRankRecordBrief extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetTpsMercenariesRecordBriefFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 817) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 817;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 817:
-          break;
         }
       }
 

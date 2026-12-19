@@ -821,16 +821,12 @@ public final class InstructionPinTagConfigOuterClass extends com.google.protobuf
         } else {
           mpActionIdBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -862,16 +858,12 @@ public final class InstructionPinTagConfigOuterClass extends com.google.protobuf
             mpActionIdBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -933,16 +925,12 @@ public final class InstructionPinTagConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 100:
-          break;
         }
         onChanged();
         return mpActionIdBuilder_;
@@ -954,16 +942,12 @@ public final class InstructionPinTagConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetMpActionIdFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 100:
-          break;
         }
       }
 
@@ -1006,16 +990,12 @@ public final class InstructionPinTagConfigOuterClass extends com.google.protobuf
         } else {
           configFunctionBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1047,16 +1027,12 @@ public final class InstructionPinTagConfigOuterClass extends com.google.protobuf
             configFunctionBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1118,16 +1094,12 @@ public final class InstructionPinTagConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 101:
-          break;
         }
         onChanged();
         return configFunctionBuilder_;
@@ -1139,16 +1111,12 @@ public final class InstructionPinTagConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetConfigFunctionFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 101:
-          break;
         }
       }
 

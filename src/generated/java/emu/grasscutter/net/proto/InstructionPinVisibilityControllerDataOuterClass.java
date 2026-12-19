@@ -658,16 +658,12 @@ public final class InstructionPinVisibilityControllerDataOuterClass extends com.
         } else {
           dataPinVisibilityControllerV2Builder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -699,16 +695,12 @@ public final class InstructionPinVisibilityControllerDataOuterClass extends com.
             dataPinVisibilityControllerV2Builder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -770,16 +762,12 @@ public final class InstructionPinVisibilityControllerDataOuterClass extends com.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 100:
-          break;
         }
         onChanged();
         return dataPinVisibilityControllerV2Builder_;
@@ -791,16 +779,12 @@ public final class InstructionPinVisibilityControllerDataOuterClass extends com.
         input.readMessage(
             internalGetDataPinVisibilityControllerV2FieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 100:
-          break;
         }
       }
 

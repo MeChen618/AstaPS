@@ -1110,16 +1110,12 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
         } else {
           crucibleInfoBuilder_.setMessage(value);
         }
-        switch (playInfoCase_) {
-        default:
-          clearPlayInfoHasBits();
-        // fall through
-        case 0:
+        if (playInfoCase_ != 21) {
+          if (playInfoCase_ != 0) {
+            clearPlayInfoHasBits();
+          }
           playInfoCase_ = 21;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -1151,16 +1147,12 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
             crucibleInfoBuilder_.setMessage(value);
           }
         }
-        switch (playInfoCase_) {
-        default:
-          clearPlayInfoHasBits();
-        // fall through
-        case 0:
+        if (playInfoCase_ != 21) {
+          if (playInfoCase_ != 0) {
+            clearPlayInfoHasBits();
+          }
           playInfoCase_ = 21;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -1222,16 +1214,12 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
                   isClean());
           playInfo_ = null;
         }
-        switch (playInfoCase_) {
-        default:
-          clearPlayInfoHasBits();
-        // fall through
-        case 0:
+        if (playInfoCase_ != 21) {
+          if (playInfoCase_ != 0) {
+            clearPlayInfoHasBits();
+          }
           playInfoCase_ = 21;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 21:
-          break;
         }
         onChanged();
         return crucibleInfoBuilder_;
@@ -1243,16 +1231,12 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
         input.readMessage(
             internalGetCrucibleInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (playInfoCase_) {
-        default:
-          clearPlayInfoHasBits();
-        // fall through
-        case 0:
+        if (playInfoCase_ != 21) {
+          if (playInfoCase_ != 0) {
+            clearPlayInfoHasBits();
+          }
           playInfoCase_ = 21;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 21:
-          break;
         }
       }
 

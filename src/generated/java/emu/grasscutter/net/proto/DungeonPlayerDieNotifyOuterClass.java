@@ -1687,16 +1687,12 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
        */
       public Builder setGadgetId(int value) {
 
-        switch (entityCase_) {
-        default:
-          clearEntityHasBits();
-        // fall through
-        case 0:
+        if (entityCase_ != 6) {
+          if (entityCase_ != 0) {
+            clearEntityHasBits();
+          }
           entityCase_ = 6;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 6:
-          break;
         }
         entity_ = value;
         onChanged();
@@ -1719,16 +1715,12 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         entity_ = input.readUInt32();
-        switch (entityCase_) {
-        default:
-          clearEntityHasBits();
-        // fall through
-        case 0:
+        if (entityCase_ != 6) {
+          if (entityCase_ != 0) {
+            clearEntityHasBits();
+          }
           entityCase_ = 6;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 6:
-          break;
         }
       }
 
@@ -1756,16 +1748,12 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
        */
       public Builder setMonsterId(int value) {
 
-        switch (entityCase_) {
-        default:
-          clearEntityHasBits();
-        // fall through
-        case 0:
+        if (entityCase_ != 12) {
+          if (entityCase_ != 0) {
+            clearEntityHasBits();
+          }
           entityCase_ = 12;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 12:
-          break;
         }
         entity_ = value;
         onChanged();
@@ -1788,16 +1776,12 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         entity_ = input.readUInt32();
-        switch (entityCase_) {
-        default:
-          clearEntityHasBits();
-        // fall through
-        case 0:
+        if (entityCase_ != 12) {
+          if (entityCase_ != 0) {
+            clearEntityHasBits();
+          }
           entityCase_ = 12;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 12:
-          break;
         }
       }
 

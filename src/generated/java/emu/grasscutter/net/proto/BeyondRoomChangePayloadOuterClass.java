@@ -1152,16 +1152,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
         } else {
           newCaptainBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 578) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 578;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 578:
-          break;
         }
         return this;
       }
@@ -1193,16 +1189,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
             newCaptainBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 578) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 578;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 578:
-          break;
         }
         return this;
       }
@@ -1264,16 +1256,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 578) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 578;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 578:
-          break;
         }
         onChanged();
         return newCaptainBuilder_;
@@ -1285,16 +1273,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetNewCaptainFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 578) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 578;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 578:
-          break;
         }
       }
 
@@ -1337,16 +1321,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
         } else {
           memberLeaveInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1101;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 1101:
-          break;
         }
         return this;
       }
@@ -1378,16 +1358,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
             memberLeaveInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1101;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 1101:
-          break;
         }
         return this;
       }
@@ -1449,16 +1425,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1101;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 1101:
-          break;
         }
         onChanged();
         return memberLeaveInfoBuilder_;
@@ -1470,16 +1442,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetMemberLeaveInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1101;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 1101:
-          break;
         }
       }
 
@@ -1522,16 +1490,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
         } else {
           dungeonInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1129) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1129;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1129:
-          break;
         }
         return this;
       }
@@ -1563,16 +1527,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
             dungeonInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1129) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1129;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1129:
-          break;
         }
         return this;
       }
@@ -1634,16 +1594,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1129) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1129;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1129:
-          break;
         }
         onChanged();
         return dungeonInfoBuilder_;
@@ -1655,16 +1611,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetDungeonInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1129) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1129;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 1129:
-          break;
         }
       }
 
@@ -1707,16 +1659,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
         } else {
           newMemberInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1192) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1192;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1192:
-          break;
         }
         return this;
       }
@@ -1748,16 +1696,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
             newMemberInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1192) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1192;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1192:
-          break;
         }
         return this;
       }
@@ -1819,16 +1763,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1192) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1192;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1192:
-          break;
         }
         onChanged();
         return newMemberInfoBuilder_;
@@ -1840,16 +1780,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetNewMemberInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1192) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1192;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1192:
-          break;
         }
       }
 
@@ -1892,16 +1828,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
         } else {
           newMemberBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1344) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1344;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 1344:
-          break;
         }
         return this;
       }
@@ -1933,16 +1865,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
             newMemberBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1344) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1344;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 1344:
-          break;
         }
         return this;
       }
@@ -2004,16 +1932,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1344) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1344;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 1344:
-          break;
         }
         onChanged();
         return newMemberBuilder_;
@@ -2025,16 +1949,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetNewMemberFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1344) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1344;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 1344:
-          break;
         }
       }
 
@@ -2062,16 +1982,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
        */
       public Builder setIsInNewBeyondRoom(boolean value) {
 
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1365) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1365;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 1365:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -2094,16 +2010,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         detail_ = input.readBool();
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1365) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1365;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 1365:
-          break;
         }
       }
 
@@ -2146,16 +2058,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
         } else {
           newConfigInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1577) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1577;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1577:
-          break;
         }
         return this;
       }
@@ -2187,16 +2095,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
             newConfigInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1577) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1577;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1577:
-          break;
         }
         return this;
       }
@@ -2258,16 +2162,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1577) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1577;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1577:
-          break;
         }
         onChanged();
         return newConfigInfoBuilder_;
@@ -2279,16 +2179,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetNewConfigInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1577) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1577;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1577:
-          break;
         }
       }
 
@@ -2331,16 +2227,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
         } else {
           initInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2040) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2040;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 2040:
-          break;
         }
         return this;
       }
@@ -2372,16 +2264,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
             initInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2040) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2040;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 2040:
-          break;
         }
         return this;
       }
@@ -2443,16 +2331,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2040) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2040;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 2040:
-          break;
         }
         onChanged();
         return initInfoBuilder_;
@@ -2464,16 +2348,12 @@ public final class BeyondRoomChangePayloadOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetInitInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2040) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2040;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 2040:
-          break;
         }
       }
 

@@ -3851,16 +3851,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         } else {
           persistCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -3892,16 +3888,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
             persistCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -3963,16 +3955,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return persistCompBuilder_;
@@ -3984,16 +3972,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         input.readMessage(
             internalGetPersistCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -4036,16 +4020,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         } else {
           syncTopoCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -4077,16 +4057,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
             syncTopoCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -4148,16 +4124,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return syncTopoCompBuilder_;
@@ -4169,16 +4141,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         input.readMessage(
             internalGetSyncTopoCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -4221,16 +4189,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         } else {
           instanceCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -4262,16 +4226,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
             instanceCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -4333,16 +4293,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return instanceCompBuilder_;
@@ -4354,16 +4310,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         input.readMessage(
             internalGetInstanceCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -4406,16 +4358,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         } else {
           prototypeCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -4447,16 +4395,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
             prototypeCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -4518,16 +4462,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return prototypeCompBuilder_;
@@ -4539,16 +4479,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         input.readMessage(
             internalGetPrototypeCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
       }
 
@@ -4591,16 +4527,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         } else {
           layoutCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -4632,16 +4564,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
             layoutCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -4703,16 +4631,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         onChanged();
         return layoutCompBuilder_;
@@ -4724,16 +4648,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         input.readMessage(
             internalGetLayoutCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
       }
 
@@ -4776,16 +4696,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         } else {
           groupCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -4817,16 +4733,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
             groupCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -4888,16 +4800,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
         onChanged();
         return groupCompBuilder_;
@@ -4909,16 +4817,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         input.readMessage(
             internalGetGroupCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
       }
 
@@ -4961,16 +4865,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         } else {
           prototypeHierarchyCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -5002,16 +4902,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
             prototypeHierarchyCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -5073,16 +4969,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
         onChanged();
         return prototypeHierarchyCompBuilder_;
@@ -5094,16 +4986,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         input.readMessage(
             internalGetPrototypeHierarchyCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
       }
 
@@ -5146,16 +5034,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         } else {
           eleGroupHierarchyCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -5187,16 +5071,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
             eleGroupHierarchyCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -5258,16 +5138,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 18:
-          break;
         }
         onChanged();
         return eleGroupHierarchyCompBuilder_;
@@ -5279,16 +5155,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         input.readMessage(
             internalGetEleGroupHierarchyCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 18:
-          break;
         }
       }
 
@@ -5331,16 +5203,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         } else {
           exclusiveEleGroupHierarchyCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 19:
-          break;
         }
         return this;
       }
@@ -5372,16 +5240,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
             exclusiveEleGroupHierarchyCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 19:
-          break;
         }
         return this;
       }
@@ -5443,16 +5307,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 19:
-          break;
         }
         onChanged();
         return exclusiveEleGroupHierarchyCompBuilder_;
@@ -5464,16 +5324,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         input.readMessage(
             internalGetExclusiveEleGroupHierarchyCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 19:
-          break;
         }
       }
 
@@ -5516,16 +5372,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         } else {
           clientUirootHierarchyCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 20:
-          break;
         }
         return this;
       }
@@ -5557,16 +5409,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
             clientUirootHierarchyCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 20:
-          break;
         }
         return this;
       }
@@ -5628,16 +5476,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 20:
-          break;
         }
         onChanged();
         return clientUirootHierarchyCompBuilder_;
@@ -5649,16 +5493,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         input.readMessage(
             internalGetClientUirootHierarchyCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 20:
-          break;
         }
       }
 
@@ -5701,16 +5541,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         } else {
           clientUiprototypeHierarchyCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -5742,16 +5578,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
             clientUiprototypeHierarchyCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -5813,16 +5645,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
         onChanged();
         return clientUiprototypeHierarchyCompBuilder_;
@@ -5834,16 +5662,12 @@ public final class BeyondUiHierarchyComponentConfigOuterClass extends com.google
         input.readMessage(
             internalGetClientUiprototypeHierarchyCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
       }
 

@@ -14945,16 +14945,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           customValueCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -14986,16 +14982,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             customValueCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -15057,16 +15049,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return customValueCompBuilder_;
@@ -15078,16 +15066,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetCustomValueCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -15130,16 +15114,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           timerCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -15171,16 +15151,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             timerCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -15242,16 +15218,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return timerCompBuilder_;
@@ -15263,16 +15235,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetTimerCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -15315,16 +15283,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           moveCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -15356,16 +15320,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             moveCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -15427,16 +15387,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return moveCompBuilder_;
@@ -15448,16 +15404,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetMoveCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 14:
-          break;
         }
       }
 
@@ -15500,16 +15452,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           clientTriggerCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -15541,16 +15489,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             clientTriggerCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -15612,16 +15556,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 15:
-          break;
         }
         onChanged();
         return clientTriggerCompBuilder_;
@@ -15633,16 +15573,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetClientTriggerCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 15:
-          break;
         }
       }
 
@@ -15685,16 +15621,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           effectCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -15726,16 +15658,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             effectCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -15797,16 +15725,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 16:
-          break;
         }
         onChanged();
         return effectCompBuilder_;
@@ -15818,16 +15742,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetEffectCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 16:
-          break;
         }
       }
 
@@ -15870,16 +15790,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           collisionCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -15911,16 +15827,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             collisionCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -15982,16 +15894,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 18:
-          break;
         }
         onChanged();
         return collisionCompBuilder_;
@@ -16003,16 +15911,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetCollisionCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 18:
-          break;
         }
       }
 
@@ -16055,16 +15959,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           followMoveCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 19:
-          break;
         }
         return this;
       }
@@ -16096,16 +15996,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             followMoveCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 19:
-          break;
         }
         return this;
       }
@@ -16167,16 +16063,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 19:
-          break;
         }
         onChanged();
         return followMoveCompBuilder_;
@@ -16188,16 +16080,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetFollowMoveCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 19:
-          break;
         }
       }
 
@@ -16240,16 +16128,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           bulletMoveCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -16281,16 +16165,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             bulletMoveCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -16352,16 +16232,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 21:
-          break;
         }
         onChanged();
         return bulletMoveCompBuilder_;
@@ -16373,16 +16249,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetBulletMoveCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 21:
-          break;
         }
       }
 
@@ -16425,16 +16297,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           hitDetectionCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -16466,16 +16334,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             hitDetectionCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -16537,16 +16401,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 22:
-          break;
         }
         onChanged();
         return hitDetectionCompBuilder_;
@@ -16558,16 +16418,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetHitDetectionCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 22:
-          break;
         }
       }
 
@@ -16610,16 +16466,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           cameraCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 23:
-          break;
         }
         return this;
       }
@@ -16651,16 +16503,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             cameraCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 23:
-          break;
         }
         return this;
       }
@@ -16722,16 +16570,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 23:
-          break;
         }
         onChanged();
         return cameraCompBuilder_;
@@ -16743,16 +16587,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetCameraCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 23:
-          break;
         }
       }
 
@@ -16795,16 +16635,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           roleStatusCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 24:
-          break;
         }
         return this;
       }
@@ -16836,16 +16672,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             roleStatusCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 24:
-          break;
         }
         return this;
       }
@@ -16907,16 +16739,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 24:
-          break;
         }
         onChanged();
         return roleStatusCompBuilder_;
@@ -16928,16 +16756,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetRoleStatusCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 24:
-          break;
         }
       }
 
@@ -16980,16 +16804,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           avatarDisturberCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 25:
-          break;
         }
         return this;
       }
@@ -17021,16 +16841,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             avatarDisturberCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 25:
-          break;
         }
         return this;
       }
@@ -17092,16 +16908,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 25:
-          break;
         }
         onChanged();
         return avatarDisturberCompBuilder_;
@@ -17113,16 +16925,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetAvatarDisturberCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 25:
-          break;
         }
       }
 
@@ -17165,16 +16973,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           countDownCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 26:
-          break;
         }
         return this;
       }
@@ -17206,16 +17010,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             countDownCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 26:
-          break;
         }
         return this;
       }
@@ -17277,16 +17077,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 26:
-          break;
         }
         onChanged();
         return countDownCompBuilder_;
@@ -17298,16 +17094,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetCountDownCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 26:
-          break;
         }
       }
 
@@ -17350,16 +17142,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           optionCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 27:
-          break;
         }
         return this;
       }
@@ -17391,16 +17179,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             optionCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 27:
-          break;
         }
         return this;
       }
@@ -17462,16 +17246,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 27:
-          break;
         }
         onChanged();
         return optionCompBuilder_;
@@ -17483,16 +17263,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetOptionCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 27:
-          break;
         }
       }
 
@@ -17535,16 +17311,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           hitboxCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 28:
-          break;
         }
         return this;
       }
@@ -17576,16 +17348,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             hitboxCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 28:
-          break;
         }
         return this;
       }
@@ -17647,16 +17415,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 28:
-          break;
         }
         onChanged();
         return hitboxCompBuilder_;
@@ -17668,16 +17432,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetHitboxCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 28:
-          break;
         }
       }
 
@@ -17720,16 +17480,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           customSkillCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 29:
-          break;
         }
         return this;
       }
@@ -17761,16 +17517,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             customSkillCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 29:
-          break;
         }
         return this;
       }
@@ -17832,16 +17584,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 29:
-          break;
         }
         onChanged();
         return customSkillCompBuilder_;
@@ -17853,16 +17601,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetCustomSkillCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 29:
-          break;
         }
       }
 
@@ -17905,16 +17649,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           enmityCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 31:
-          break;
         }
         return this;
       }
@@ -17946,16 +17686,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             enmityCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 31:
-          break;
         }
         return this;
       }
@@ -18017,16 +17753,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 31:
-          break;
         }
         onChanged();
         return enmityCompBuilder_;
@@ -18038,16 +17770,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetEnmityCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 31:
-          break;
         }
       }
 
@@ -18090,16 +17818,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           nameplateCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 32:
-          break;
         }
         return this;
       }
@@ -18131,16 +17855,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             nameplateCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 32:
-          break;
         }
         return this;
       }
@@ -18202,16 +17922,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 32:
-          break;
         }
         onChanged();
         return nameplateCompBuilder_;
@@ -18223,16 +17939,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetNameplateCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 32:
-          break;
         }
       }
 
@@ -18275,16 +17987,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           talkCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 33:
-          break;
         }
         return this;
       }
@@ -18316,16 +18024,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             talkCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 33:
-          break;
         }
         return this;
       }
@@ -18387,16 +18091,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 33:
-          break;
         }
         onChanged();
         return talkCompBuilder_;
@@ -18408,16 +18108,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetTalkCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 33:
-          break;
         }
       }
 
@@ -18460,16 +18156,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           soundEffectCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 34:
-          break;
         }
         return this;
       }
@@ -18501,16 +18193,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             soundEffectCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 34:
-          break;
         }
         return this;
       }
@@ -18572,16 +18260,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 34:
-          break;
         }
         onChanged();
         return soundEffectCompBuilder_;
@@ -18593,16 +18277,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetSoundEffectCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 34:
-          break;
         }
       }
 
@@ -18645,16 +18325,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           monsterPatrolCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 35:
-          break;
         }
         return this;
       }
@@ -18686,16 +18362,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             monsterPatrolCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 35:
-          break;
         }
         return this;
       }
@@ -18757,16 +18429,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 35:
-          break;
         }
         onChanged();
         return monsterPatrolCompBuilder_;
@@ -18778,16 +18446,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetMonsterPatrolCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 35:
-          break;
         }
       }
 
@@ -18830,16 +18494,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           minimapMarkCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 37:
-          break;
         }
         return this;
       }
@@ -18871,16 +18531,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             minimapMarkCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 37:
-          break;
         }
         return this;
       }
@@ -18942,16 +18598,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 37:
-          break;
         }
         onChanged();
         return minimapMarkCompBuilder_;
@@ -18963,16 +18615,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetMinimapMarkCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 37:
-          break;
         }
       }
 
@@ -19015,16 +18663,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           stuffBagCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 38) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 38;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 38:
-          break;
         }
         return this;
       }
@@ -19056,16 +18700,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             stuffBagCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 38) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 38;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 38:
-          break;
         }
         return this;
       }
@@ -19127,16 +18767,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 38) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 38;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 38:
-          break;
         }
         onChanged();
         return stuffBagCompBuilder_;
@@ -19148,16 +18784,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetStuffBagCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 38) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 38;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 38:
-          break;
         }
       }
 
@@ -19200,16 +18832,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           equipStuffBagCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 39) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 39;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 39:
-          break;
         }
         return this;
       }
@@ -19241,16 +18869,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             equipStuffBagCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 39) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 39;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 39:
-          break;
         }
         return this;
       }
@@ -19312,16 +18936,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 39) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 39;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 39:
-          break;
         }
         onChanged();
         return equipStuffBagCompBuilder_;
@@ -19333,16 +18953,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetEquipStuffBagCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 39) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 39;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 39:
-          break;
         }
       }
 
@@ -19385,16 +19001,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           dropGatherCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 40:
-          break;
         }
         return this;
       }
@@ -19426,16 +19038,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             dropGatherCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 40:
-          break;
         }
         return this;
       }
@@ -19497,16 +19105,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 40:
-          break;
         }
         onChanged();
         return dropGatherCompBuilder_;
@@ -19518,16 +19122,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetDropGatherCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 40:
-          break;
         }
       }
 
@@ -19570,16 +19170,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           lightGroupCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 41) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 41;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 41:
-          break;
         }
         return this;
       }
@@ -19611,16 +19207,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             lightGroupCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 41) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 41;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 41:
-          break;
         }
         return this;
       }
@@ -19682,16 +19274,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 41) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 41;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 41:
-          break;
         }
         onChanged();
         return lightGroupCompBuilder_;
@@ -19703,16 +19291,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetLightGroupCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 41) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 41;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 41:
-          break;
         }
       }
 
@@ -19755,16 +19339,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           scanEntityCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 42) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 42;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 42:
-          break;
         }
         return this;
       }
@@ -19796,16 +19376,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             scanEntityCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 42) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 42;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 42:
-          break;
         }
         return this;
       }
@@ -19867,16 +19443,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 42) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 42;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 42:
-          break;
         }
         onChanged();
         return scanEntityCompBuilder_;
@@ -19888,16 +19460,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetScanEntityCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 42) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 42;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 42:
-          break;
         }
       }
 
@@ -19940,16 +19508,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           subSwitchCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 43) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 43;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 43:
-          break;
         }
         return this;
       }
@@ -19981,16 +19545,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             subSwitchCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 43) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 43;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 43:
-          break;
         }
         return this;
       }
@@ -20052,16 +19612,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 43) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 43;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 43:
-          break;
         }
         onChanged();
         return subSwitchCompBuilder_;
@@ -20073,16 +19629,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetSubSwitchCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 43) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 43;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 43:
-          break;
         }
       }
 
@@ -20125,16 +19677,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           monsterAiCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 44) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 44;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 44:
-          break;
         }
         return this;
       }
@@ -20166,16 +19714,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             monsterAiCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 44) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 44;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 44:
-          break;
         }
         return this;
       }
@@ -20237,16 +19781,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 44) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 44;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 44:
-          break;
         }
         onChanged();
         return monsterAiCompBuilder_;
@@ -20258,16 +19798,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetMonsterAiCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 44) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 44;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 44:
-          break;
         }
       }
 
@@ -20310,16 +19846,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           vehicleCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 45) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 45;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 45:
-          break;
         }
         return this;
       }
@@ -20351,16 +19883,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             vehicleCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 45) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 45;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 45:
-          break;
         }
         return this;
       }
@@ -20422,16 +19950,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 45) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 45;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 45:
-          break;
         }
         onChanged();
         return vehicleCompBuilder_;
@@ -20443,16 +19967,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetVehicleCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 45) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 45;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 45:
-          break;
         }
       }
 
@@ -20495,16 +20015,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           combatInfoFilterCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 46) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 46;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 46:
-          break;
         }
         return this;
       }
@@ -20536,16 +20052,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             combatInfoFilterCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 46) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 46;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 46:
-          break;
         }
         return this;
       }
@@ -20607,16 +20119,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 46) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 46;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 46:
-          break;
         }
         onChanged();
         return combatInfoFilterCompBuilder_;
@@ -20628,16 +20136,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetCombatInfoFilterCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 46) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 46;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 46:
-          break;
         }
       }
 
@@ -20680,16 +20184,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           monsterDisturberCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 47) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 47;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 47:
-          break;
         }
         return this;
       }
@@ -20721,16 +20221,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             monsterDisturberCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 47) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 47;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 47:
-          break;
         }
         return this;
       }
@@ -20792,16 +20288,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 47) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 47;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 47:
-          break;
         }
         onChanged();
         return monsterDisturberCompBuilder_;
@@ -20813,16 +20305,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetMonsterDisturberCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 47) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 47;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 47:
-          break;
         }
       }
 
@@ -20865,16 +20353,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         } else {
           pushColliderCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 48) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 48;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 48:
-          break;
         }
         return this;
       }
@@ -20906,16 +20390,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
             pushColliderCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 48) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 48;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 48:
-          break;
         }
         return this;
       }
@@ -20977,16 +20457,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 48) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 48;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 48:
-          break;
         }
         onChanged();
         return pushColliderCompBuilder_;
@@ -20998,16 +20474,12 @@ public final class BeyondSceneComponentSnapshotOuterClass extends com.google.pro
         input.readMessage(
             internalGetPushColliderCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 48) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 48;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 48:
-          break;
         }
       }
 

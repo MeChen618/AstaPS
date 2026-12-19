@@ -1095,16 +1095,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
         } else {
           buildOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 34:
-          break;
         }
         return this;
       }
@@ -1136,16 +1132,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
             buildOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 34:
-          break;
         }
         return this;
       }
@@ -1207,16 +1199,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 34:
-          break;
         }
         onChanged();
         return buildOpBuilder_;
@@ -1228,16 +1216,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
         input.readMessage(
             internalGetBuildOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 34:
-          break;
         }
       }
 
@@ -1280,16 +1264,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
         } else {
           destroyOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 177) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 177;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 177:
-          break;
         }
         return this;
       }
@@ -1321,16 +1301,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
             destroyOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 177) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 177;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 177:
-          break;
         }
         return this;
       }
@@ -1392,16 +1368,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 177) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 177;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 177:
-          break;
         }
         onChanged();
         return destroyOpBuilder_;
@@ -1413,16 +1385,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
         input.readMessage(
             internalGetDestroyOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 177) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 177;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 177:
-          break;
         }
       }
 
@@ -1465,16 +1433,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
         } else {
           confirmChallengeFinishOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 771) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 771;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 771:
-          break;
         }
         return this;
       }
@@ -1506,16 +1470,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
             confirmChallengeFinishOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 771) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 771;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 771:
-          break;
         }
         return this;
       }
@@ -1577,16 +1537,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 771) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 771;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 771:
-          break;
         }
         onChanged();
         return confirmChallengeFinishOpBuilder_;
@@ -1598,16 +1554,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
         input.readMessage(
             internalGetConfirmChallengeFinishOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 771) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 771;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 771:
-          break;
         }
       }
 
@@ -1650,16 +1602,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
         } else {
           upgradeOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1300) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1300;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1300:
-          break;
         }
         return this;
       }
@@ -1691,16 +1639,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
             upgradeOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1300) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1300;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1300:
-          break;
         }
         return this;
       }
@@ -1762,16 +1706,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1300) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1300;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1300:
-          break;
         }
         onChanged();
         return upgradeOpBuilder_;
@@ -1783,16 +1723,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
         input.readMessage(
             internalGetUpgradeOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1300) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1300;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1300:
-          break;
         }
       }
 
@@ -1835,16 +1771,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
         } else {
           skillOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1630) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1630;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 1630:
-          break;
         }
         return this;
       }
@@ -1876,16 +1808,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
             skillOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1630) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1630;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 1630:
-          break;
         }
         return this;
       }
@@ -1947,16 +1875,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1630) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1630;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 1630:
-          break;
         }
         onChanged();
         return skillOpBuilder_;
@@ -1968,16 +1892,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
         input.readMessage(
             internalGetSkillOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1630) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1630;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 1630:
-          break;
         }
       }
 
@@ -2020,16 +1940,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
         } else {
           artifactOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1684) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1684;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 1684:
-          break;
         }
         return this;
       }
@@ -2061,16 +1977,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
             artifactOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1684) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1684;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 1684:
-          break;
         }
         return this;
       }
@@ -2132,16 +2044,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1684) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1684;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 1684:
-          break;
         }
         onChanged();
         return artifactOpBuilder_;
@@ -2153,16 +2061,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
         input.readMessage(
             internalGetArtifactOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1684) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1684;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 1684:
-          break;
         }
       }
 
@@ -2205,16 +2109,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
         } else {
           redrawOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1788) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1788;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1788:
-          break;
         }
         return this;
       }
@@ -2246,16 +2146,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
             redrawOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1788) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1788;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1788:
-          break;
         }
         return this;
       }
@@ -2317,16 +2213,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1788) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1788;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1788:
-          break;
         }
         onChanged();
         return redrawOpBuilder_;
@@ -2338,16 +2230,12 @@ public final class TowerDefenseOperationReq extends com.google.protobuf.Generate
         input.readMessage(
             internalGetRedrawOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1788) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1788;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1788:
-          break;
         }
       }
 

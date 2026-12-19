@@ -553,16 +553,12 @@ public final class DAFJOMMBAGGOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           storageBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 7:
-          break;
         }
         return this;
       }
@@ -594,16 +590,12 @@ public final class DAFJOMMBAGGOuterClass extends com.google.protobuf.GeneratedFi
             storageBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 7:
-          break;
         }
         return this;
       }
@@ -665,16 +657,12 @@ public final class DAFJOMMBAGGOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 7:
-          break;
         }
         onChanged();
         return storageBuilder_;
@@ -686,16 +674,12 @@ public final class DAFJOMMBAGGOuterClass extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetStorageFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 7) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 7;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 7:
-          break;
         }
       }
 

@@ -1015,16 +1015,12 @@ public final class GalleryStartNotifyOuterClass extends com.google.protobuf.Gene
         } else {
           flowerStartParamBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -1056,16 +1052,12 @@ public final class GalleryStartNotifyOuterClass extends com.google.protobuf.Gene
             flowerStartParamBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -1127,16 +1119,12 @@ public final class GalleryStartNotifyOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 3:
-          break;
         }
         onChanged();
         return flowerStartParamBuilder_;
@@ -1148,16 +1136,12 @@ public final class GalleryStartNotifyOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetFlowerStartParamFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 3:
-          break;
         }
       }
 
@@ -1200,16 +1184,12 @@ public final class GalleryStartNotifyOuterClass extends com.google.protobuf.Gene
         } else {
           electroherculesStartParamBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -1241,16 +1221,12 @@ public final class GalleryStartNotifyOuterClass extends com.google.protobuf.Gene
             electroherculesStartParamBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -1312,16 +1288,12 @@ public final class GalleryStartNotifyOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return electroherculesStartParamBuilder_;
@@ -1333,16 +1305,12 @@ public final class GalleryStartNotifyOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetElectroherculesStartParamFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
       }
 

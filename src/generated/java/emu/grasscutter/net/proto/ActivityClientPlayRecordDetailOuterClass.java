@@ -788,16 +788,12 @@ public final class ActivityClientPlayRecordDetailOuterClass extends com.google.p
         } else {
           towerChallengeDetailBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 246) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 246;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 246:
-          break;
         }
         return this;
       }
@@ -829,16 +825,12 @@ public final class ActivityClientPlayRecordDetailOuterClass extends com.google.p
             towerChallengeDetailBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 246) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 246;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 246:
-          break;
         }
         return this;
       }
@@ -900,16 +892,12 @@ public final class ActivityClientPlayRecordDetailOuterClass extends com.google.p
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 246) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 246;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 246:
-          break;
         }
         onChanged();
         return towerChallengeDetailBuilder_;
@@ -921,16 +909,12 @@ public final class ActivityClientPlayRecordDetailOuterClass extends com.google.p
         input.readMessage(
             internalGetTowerChallengeDetailFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 246) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 246;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 246:
-          break;
         }
       }
 
@@ -973,16 +957,12 @@ public final class ActivityClientPlayRecordDetailOuterClass extends com.google.p
         } else {
           effigyChallengeV5DetailBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1146) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1146;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1146:
-          break;
         }
         return this;
       }
@@ -1014,16 +994,12 @@ public final class ActivityClientPlayRecordDetailOuterClass extends com.google.p
             effigyChallengeV5DetailBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1146) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1146;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1146:
-          break;
         }
         return this;
       }
@@ -1085,16 +1061,12 @@ public final class ActivityClientPlayRecordDetailOuterClass extends com.google.p
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1146) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1146;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1146:
-          break;
         }
         onChanged();
         return effigyChallengeV5DetailBuilder_;
@@ -1106,16 +1078,12 @@ public final class ActivityClientPlayRecordDetailOuterClass extends com.google.p
         input.readMessage(
             internalGetEffigyChallengeV5DetailFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1146) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1146;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 1146:
-          break;
         }
       }
 

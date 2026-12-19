@@ -3189,16 +3189,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueEntityBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -3230,16 +3226,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueEntityBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -3301,16 +3293,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueEntityBuilder_;
@@ -3322,16 +3310,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueEntityFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -3374,16 +3358,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueEntityListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -3415,16 +3395,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueEntityListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -3486,16 +3462,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueEntityListBuilder_;
@@ -3507,16 +3479,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueEntityListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -3559,16 +3527,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueIntBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -3600,16 +3564,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueIntBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -3671,16 +3631,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueIntBuilder_;
@@ -3692,16 +3648,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueIntFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -3744,16 +3696,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueIntListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -3785,16 +3733,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueIntListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -3856,16 +3800,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueIntListBuilder_;
@@ -3877,16 +3817,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueIntListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 14:
-          break;
         }
       }
 
@@ -3929,16 +3865,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueBoolBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -3970,16 +3902,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueBoolBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -4041,16 +3969,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 15:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueBoolBuilder_;
@@ -4062,16 +3986,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueBoolFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 15:
-          break;
         }
       }
 
@@ -4114,16 +4034,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueBoolListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -4155,16 +4071,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueBoolListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -4226,16 +4138,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 16:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueBoolListBuilder_;
@@ -4247,16 +4155,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueBoolListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 16:
-          break;
         }
       }
 
@@ -4299,16 +4203,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueFloatBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -4340,16 +4240,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueFloatBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -4411,16 +4307,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 17:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueFloatBuilder_;
@@ -4432,16 +4324,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueFloatFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 17:
-          break;
         }
       }
 
@@ -4484,16 +4372,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueFloatListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -4525,16 +4409,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueFloatListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -4596,16 +4476,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 18:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueFloatListBuilder_;
@@ -4617,16 +4493,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueFloatListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 18:
-          break;
         }
       }
 
@@ -4669,16 +4541,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueStringBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 19:
-          break;
         }
         return this;
       }
@@ -4710,16 +4578,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueStringBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 19:
-          break;
         }
         return this;
       }
@@ -4781,16 +4645,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 19:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueStringBuilder_;
@@ -4802,16 +4662,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueStringFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 19:
-          break;
         }
       }
 
@@ -4854,16 +4710,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueStringListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 20:
-          break;
         }
         return this;
       }
@@ -4895,16 +4747,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueStringListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 20:
-          break;
         }
         return this;
       }
@@ -4966,16 +4814,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 20:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueStringListBuilder_;
@@ -4987,16 +4831,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueStringListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 20:
-          break;
         }
       }
 
@@ -5039,16 +4879,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueVector3Builder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -5080,16 +4916,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueVector3Builder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -5151,16 +4983,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 21:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueVector3Builder_;
@@ -5172,16 +5000,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueVector3FieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 21:
-          break;
         }
       }
 
@@ -5224,16 +5048,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueVector3ListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -5265,16 +5085,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueVector3ListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -5336,16 +5152,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 22:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueVector3ListBuilder_;
@@ -5357,16 +5169,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueVector3ListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 22:
-          break;
         }
       }
 
@@ -5409,16 +5217,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueEnumBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 23:
-          break;
         }
         return this;
       }
@@ -5450,16 +5254,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueEnumBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 23:
-          break;
         }
         return this;
       }
@@ -5521,16 +5321,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 23:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueEnumBuilder_;
@@ -5542,16 +5338,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueEnumFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 23:
-          break;
         }
       }
 
@@ -5594,16 +5386,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueGuidBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 24:
-          break;
         }
         return this;
       }
@@ -5635,16 +5423,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueGuidBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 24:
-          break;
         }
         return this;
       }
@@ -5706,16 +5490,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 24:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueGuidBuilder_;
@@ -5727,16 +5507,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueGuidFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 24:
-          break;
         }
       }
 
@@ -5779,16 +5555,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueGuidListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 25:
-          break;
         }
         return this;
       }
@@ -5820,16 +5592,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueGuidListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 25:
-          break;
         }
         return this;
       }
@@ -5891,16 +5659,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 25:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueGuidListBuilder_;
@@ -5912,16 +5676,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueGuidListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 25:
-          break;
         }
       }
 
@@ -5964,16 +5724,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueArmyBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 26:
-          break;
         }
         return this;
       }
@@ -6005,16 +5761,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueArmyBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 26:
-          break;
         }
         return this;
       }
@@ -6076,16 +5828,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 26:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueArmyBuilder_;
@@ -6097,16 +5845,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueArmyFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 26:
-          break;
         }
       }
 
@@ -6149,16 +5893,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueEnumListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 27:
-          break;
         }
         return this;
       }
@@ -6190,16 +5930,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueEnumListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 27:
-          break;
         }
         return this;
       }
@@ -6261,16 +5997,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 27:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueEnumListBuilder_;
@@ -6282,16 +6014,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueEnumListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 27:
-          break;
         }
       }
 
@@ -6334,16 +6062,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueConfigReferenceBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 28:
-          break;
         }
         return this;
       }
@@ -6375,16 +6099,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueConfigReferenceBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 28:
-          break;
         }
         return this;
       }
@@ -6446,16 +6166,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 28:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueConfigReferenceBuilder_;
@@ -6467,16 +6183,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueConfigReferenceFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 28:
-          break;
         }
       }
 
@@ -6519,16 +6231,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueEntityReferenceBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 29:
-          break;
         }
         return this;
       }
@@ -6560,16 +6268,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueEntityReferenceBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 29:
-          break;
         }
         return this;
       }
@@ -6631,16 +6335,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 29:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueEntityReferenceBuilder_;
@@ -6652,16 +6352,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueEntityReferenceFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 29:
-          break;
         }
       }
 
@@ -6704,16 +6400,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueConfigReferenceListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 30:
-          break;
         }
         return this;
       }
@@ -6745,16 +6437,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueConfigReferenceListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 30:
-          break;
         }
         return this;
       }
@@ -6816,16 +6504,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 30:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueConfigReferenceListBuilder_;
@@ -6837,16 +6521,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueConfigReferenceListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 30:
-          break;
         }
       }
 
@@ -6889,16 +6569,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueEntityReferenceListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 31:
-          break;
         }
         return this;
       }
@@ -6930,16 +6606,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueEntityReferenceListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 31:
-          break;
         }
         return this;
       }
@@ -7001,16 +6673,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 31:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueEntityReferenceListBuilder_;
@@ -7022,16 +6690,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueEntityReferenceListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 31:
-          break;
         }
       }
 
@@ -7074,16 +6738,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueStructBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 32:
-          break;
         }
         return this;
       }
@@ -7115,16 +6775,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueStructBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 32:
-          break;
         }
         return this;
       }
@@ -7186,16 +6842,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 32:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueStructBuilder_;
@@ -7207,16 +6859,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueStructFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 32:
-          break;
         }
       }
 
@@ -7259,16 +6907,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueStructListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 33:
-          break;
         }
         return this;
       }
@@ -7300,16 +6944,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueStructListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 33:
-          break;
         }
         return this;
       }
@@ -7371,16 +7011,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 33:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueStructListBuilder_;
@@ -7392,16 +7028,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueStructListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 33:
-          break;
         }
       }
 
@@ -7444,16 +7076,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueDictBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 34:
-          break;
         }
         return this;
       }
@@ -7485,16 +7113,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueDictBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 34:
-          break;
         }
         return this;
       }
@@ -7556,16 +7180,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 34:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueDictBuilder_;
@@ -7577,16 +7197,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueDictFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 34:
-          break;
         }
       }
 
@@ -7629,16 +7245,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueArmyListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 35:
-          break;
         }
         return this;
       }
@@ -7670,16 +7282,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueArmyListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 35:
-          break;
         }
         return this;
       }
@@ -7741,16 +7349,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 35:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueArmyListBuilder_;
@@ -7762,16 +7366,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueArmyListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 35:
-          break;
         }
       }
 
@@ -7814,16 +7414,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueUidBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 36:
-          break;
         }
         return this;
       }
@@ -7855,16 +7451,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueUidBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 36:
-          break;
         }
         return this;
       }
@@ -7926,16 +7518,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 36:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueUidBuilder_;
@@ -7947,16 +7535,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueUidFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 36:
-          break;
         }
       }
 
@@ -7999,16 +7583,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         } else {
           beyondClientFrogprintParamValueUidListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 37:
-          break;
         }
         return this;
       }
@@ -8040,16 +7620,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
             beyondClientFrogprintParamValueUidListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 37:
-          break;
         }
         return this;
       }
@@ -8111,16 +7687,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 37:
-          break;
         }
         onChanged();
         return beyondClientFrogprintParamValueUidListBuilder_;
@@ -8132,16 +7704,12 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         input.readMessage(
             internalGetBeyondClientFrogprintParamValueUidListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 37:
-          break;
         }
       }
 

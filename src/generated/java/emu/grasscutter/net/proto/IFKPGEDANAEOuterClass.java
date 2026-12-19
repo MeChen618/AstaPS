@@ -699,16 +699,12 @@ public final class IFKPGEDANAEOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           towerChallengeExtraBriefBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 958) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 958;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 958:
-          break;
         }
         return this;
       }
@@ -740,16 +736,12 @@ public final class IFKPGEDANAEOuterClass extends com.google.protobuf.GeneratedFi
             towerChallengeExtraBriefBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 958) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 958;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 958:
-          break;
         }
         return this;
       }
@@ -811,16 +803,12 @@ public final class IFKPGEDANAEOuterClass extends com.google.protobuf.GeneratedFi
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 958) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 958;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 958:
-          break;
         }
         onChanged();
         return towerChallengeExtraBriefBuilder_;
@@ -832,16 +820,12 @@ public final class IFKPGEDANAEOuterClass extends com.google.protobuf.GeneratedFi
         input.readMessage(
             internalGetTowerChallengeExtraBriefFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 958) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 958;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 958:
-          break;
         }
       }
 

@@ -2232,16 +2232,12 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
         } else {
           gadgetBaseBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -2273,16 +2269,12 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
             gadgetBaseBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -2344,16 +2336,12 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return gadgetBaseBuilder_;
@@ -2365,16 +2353,12 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetGadgetBaseFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -2417,16 +2401,12 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
         } else {
           playerBaseBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -2458,16 +2438,12 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
             playerBaseBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -2529,16 +2505,12 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return playerBaseBuilder_;
@@ -2550,16 +2522,12 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetPlayerBaseFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -2602,16 +2570,12 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
         } else {
           avatarBaseBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -2643,16 +2607,12 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
             avatarBaseBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -2714,16 +2674,12 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return avatarBaseBuilder_;
@@ -2735,16 +2691,12 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetAvatarBaseFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -2787,16 +2739,12 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
         } else {
           monsterBaseBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -2828,16 +2776,12 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
             monsterBaseBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -2899,16 +2843,12 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return monsterBaseBuilder_;
@@ -2920,16 +2860,12 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
         input.readMessage(
             internalGetMonsterBaseFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 14:
-          break;
         }
       }
 

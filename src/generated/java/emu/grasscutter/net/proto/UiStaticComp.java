@@ -2474,16 +2474,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           } else {
             playerHpBuilder_.setMessage(value);
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 11) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 11;
             bitField0_ |= 0x00000002;
-          // fall through
-          case 11:
-            break;
           }
           return this;
         }
@@ -2515,16 +2511,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
               playerHpBuilder_.setMessage(value);
             }
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 11) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 11;
             bitField0_ |= 0x00000002;
-          // fall through
-          case 11:
-            break;
           }
           return this;
         }
@@ -2586,16 +2578,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                     isClean());
             detail_ = null;
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 11) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 11;
             bitField0_ |= 0x00000002;
-          // fall through
-          case 11:
-            break;
           }
           onChanged();
           return playerHpBuilder_;
@@ -2607,16 +2595,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           input.readMessage(
               internalGetPlayerHpFieldBuilder().getBuilder(),
               extensionRegistry);
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 11) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 11;
             bitField0_ |= 0x00000002;
-          // fall through
-          case 11:
-            break;
           }
         }
 
@@ -2659,16 +2643,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           } else {
             skillAreaBuilder_.setMessage(value);
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 12) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 12;
             bitField0_ |= 0x00000004;
-          // fall through
-          case 12:
-            break;
           }
           return this;
         }
@@ -2700,16 +2680,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
               skillAreaBuilder_.setMessage(value);
             }
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 12) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 12;
             bitField0_ |= 0x00000004;
-          // fall through
-          case 12:
-            break;
           }
           return this;
         }
@@ -2771,16 +2747,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                     isClean());
             detail_ = null;
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 12) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 12;
             bitField0_ |= 0x00000004;
-          // fall through
-          case 12:
-            break;
           }
           onChanged();
           return skillAreaBuilder_;
@@ -2792,16 +2764,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           input.readMessage(
               internalGetSkillAreaFieldBuilder().getBuilder(),
               extensionRegistry);
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 12) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 12;
             bitField0_ |= 0x00000004;
-          // fall through
-          case 12:
-            break;
           }
         }
 
@@ -2844,16 +2812,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           } else {
             teamAndFactionBuilder_.setMessage(value);
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 13) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 13;
             bitField0_ |= 0x00000008;
-          // fall through
-          case 13:
-            break;
           }
           return this;
         }
@@ -2885,16 +2849,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
               teamAndFactionBuilder_.setMessage(value);
             }
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 13) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 13;
             bitField0_ |= 0x00000008;
-          // fall through
-          case 13:
-            break;
           }
           return this;
         }
@@ -2956,16 +2916,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                     isClean());
             detail_ = null;
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 13) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 13;
             bitField0_ |= 0x00000008;
-          // fall through
-          case 13:
-            break;
           }
           onChanged();
           return teamAndFactionBuilder_;
@@ -2977,16 +2933,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           input.readMessage(
               internalGetTeamAndFactionFieldBuilder().getBuilder(),
               extensionRegistry);
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 13) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 13;
             bitField0_ |= 0x00000008;
-          // fall through
-          case 13:
-            break;
           }
         }
 
@@ -3029,16 +2981,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           } else {
             miniMapBuilder_.setMessage(value);
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 14) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 14;
             bitField0_ |= 0x00000010;
-          // fall through
-          case 14:
-            break;
           }
           return this;
         }
@@ -3070,16 +3018,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
               miniMapBuilder_.setMessage(value);
             }
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 14) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 14;
             bitField0_ |= 0x00000010;
-          // fall through
-          case 14:
-            break;
           }
           return this;
         }
@@ -3141,16 +3085,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                     isClean());
             detail_ = null;
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 14) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 14;
             bitField0_ |= 0x00000010;
-          // fall through
-          case 14:
-            break;
           }
           onChanged();
           return miniMapBuilder_;
@@ -3162,16 +3102,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           input.readMessage(
               internalGetMiniMapFieldBuilder().getBuilder(),
               extensionRegistry);
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 14) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 14;
             bitField0_ |= 0x00000010;
-          // fall through
-          case 14:
-            break;
           }
         }
 
@@ -3214,16 +3150,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           } else {
             noneIntrinsicUiBuilder_.setMessage(value);
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 15) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 15;
             bitField0_ |= 0x00000020;
-          // fall through
-          case 15:
-            break;
           }
           return this;
         }
@@ -3255,16 +3187,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
               noneIntrinsicUiBuilder_.setMessage(value);
             }
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 15) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 15;
             bitField0_ |= 0x00000020;
-          // fall through
-          case 15:
-            break;
           }
           return this;
         }
@@ -3326,16 +3254,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                     isClean());
             detail_ = null;
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 15) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 15;
             bitField0_ |= 0x00000020;
-          // fall through
-          case 15:
-            break;
           }
           onChanged();
           return noneIntrinsicUiBuilder_;
@@ -3347,16 +3271,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           input.readMessage(
               internalGetNoneIntrinsicUiFieldBuilder().getBuilder(),
               extensionRegistry);
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 15) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 15;
             bitField0_ |= 0x00000020;
-          // fall through
-          case 15:
-            break;
           }
         }
 
@@ -3399,16 +3319,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           } else {
             basicActiveControlBuilder_.setMessage(value);
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 16) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 16;
             bitField0_ |= 0x00000040;
-          // fall through
-          case 16:
-            break;
           }
           return this;
         }
@@ -3440,16 +3356,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
               basicActiveControlBuilder_.setMessage(value);
             }
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 16) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 16;
             bitField0_ |= 0x00000040;
-          // fall through
-          case 16:
-            break;
           }
           return this;
         }
@@ -3511,16 +3423,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                     isClean());
             detail_ = null;
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 16) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 16;
             bitField0_ |= 0x00000040;
-          // fall through
-          case 16:
-            break;
           }
           onChanged();
           return basicActiveControlBuilder_;
@@ -3532,16 +3440,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           input.readMessage(
               internalGetBasicActiveControlFieldBuilder().getBuilder(),
               extensionRegistry);
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 16) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 16;
             bitField0_ |= 0x00000040;
-          // fall through
-          case 16:
-            break;
           }
         }
 
@@ -3584,16 +3488,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           } else {
             clientUiBuilder_.setMessage(value);
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 17) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 17;
             bitField0_ |= 0x00000080;
-          // fall through
-          case 17:
-            break;
           }
           return this;
         }
@@ -3625,16 +3525,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
               clientUiBuilder_.setMessage(value);
             }
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 17) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 17;
             bitField0_ |= 0x00000080;
-          // fall through
-          case 17:
-            break;
           }
           return this;
         }
@@ -3696,16 +3592,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                     isClean());
             detail_ = null;
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 17) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 17;
             bitField0_ |= 0x00000080;
-          // fall through
-          case 17:
-            break;
           }
           onChanged();
           return clientUiBuilder_;
@@ -3717,16 +3609,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           input.readMessage(
               internalGetClientUiFieldBuilder().getBuilder(),
               extensionRegistry);
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 17) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 17;
             bitField0_ |= 0x00000080;
-          // fall through
-          case 17:
-            break;
           }
         }
 
@@ -3769,16 +3657,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           } else {
             functionButtonAreaBuilder_.setMessage(value);
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 18) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 18;
             bitField0_ |= 0x00000100;
-          // fall through
-          case 18:
-            break;
           }
           return this;
         }
@@ -3810,16 +3694,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
               functionButtonAreaBuilder_.setMessage(value);
             }
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 18) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 18;
             bitField0_ |= 0x00000100;
-          // fall through
-          case 18:
-            break;
           }
           return this;
         }
@@ -3881,16 +3761,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                     isClean());
             detail_ = null;
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 18) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 18;
             bitField0_ |= 0x00000100;
-          // fall through
-          case 18:
-            break;
           }
           onChanged();
           return functionButtonAreaBuilder_;
@@ -3902,16 +3778,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           input.readMessage(
               internalGetFunctionButtonAreaFieldBuilder().getBuilder(),
               extensionRegistry);
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 18) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 18;
             bitField0_ |= 0x00000100;
-          // fall through
-          case 18:
-            break;
           }
         }
 
@@ -5606,16 +5478,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           } else {
             readTransformCompBuilder_.setMessage(value);
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 11) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 11;
             bitField0_ |= 0x00000002;
-          // fall through
-          case 11:
-            break;
           }
           return this;
         }
@@ -5647,16 +5515,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
               readTransformCompBuilder_.setMessage(value);
             }
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 11) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 11;
             bitField0_ |= 0x00000002;
-          // fall through
-          case 11:
-            break;
           }
           return this;
         }
@@ -5718,16 +5582,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                     isClean());
             detail_ = null;
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 11) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 11;
             bitField0_ |= 0x00000002;
-          // fall through
-          case 11:
-            break;
           }
           onChanged();
           return readTransformCompBuilder_;
@@ -5739,16 +5599,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           input.readMessage(
               internalGetReadTransformCompFieldBuilder().getBuilder(),
               extensionRegistry);
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 11) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 11;
             bitField0_ |= 0x00000002;
-          // fall through
-          case 11:
-            break;
           }
         }
 
@@ -5791,16 +5647,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           } else {
             editTransformCompBuilder_.setMessage(value);
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 12) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 12;
             bitField0_ |= 0x00000004;
-          // fall through
-          case 12:
-            break;
           }
           return this;
         }
@@ -5832,16 +5684,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
               editTransformCompBuilder_.setMessage(value);
             }
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 12) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 12;
             bitField0_ |= 0x00000004;
-          // fall through
-          case 12:
-            break;
           }
           return this;
         }
@@ -5903,16 +5751,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                     isClean());
             detail_ = null;
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 12) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 12;
             bitField0_ |= 0x00000004;
-          // fall through
-          case 12:
-            break;
           }
           onChanged();
           return editTransformCompBuilder_;
@@ -5924,16 +5768,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
           input.readMessage(
               internalGetEditTransformCompFieldBuilder().getBuilder(),
               extensionRegistry);
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 12) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 12;
             bitField0_ |= 0x00000004;
-          // fall through
-          case 12:
-            break;
           }
         }
 
@@ -12525,16 +12365,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           transformCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -12566,16 +12402,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             transformCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -12637,16 +12469,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return transformCompBuilder_;
@@ -12658,16 +12486,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetTransformCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -12710,16 +12534,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           basicInfoCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -12751,16 +12571,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             basicInfoCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -12822,16 +12638,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return basicInfoCompBuilder_;
@@ -12843,16 +12655,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetBasicInfoCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -12895,16 +12703,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           intrinsicCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -12936,16 +12740,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             intrinsicCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -13007,16 +12807,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return intrinsicCompBuilder_;
@@ -13028,16 +12824,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetIntrinsicCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -13080,16 +12872,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           activeControlCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -13121,16 +12909,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             activeControlCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -13192,16 +12976,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return activeControlCompBuilder_;
@@ -13213,16 +12993,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetActiveControlCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
       }
 
@@ -13265,16 +13041,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           skillSettingCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -13306,16 +13078,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             skillSettingCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -13377,16 +13145,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         onChanged();
         return skillSettingCompBuilder_;
@@ -13398,16 +13162,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetSkillSettingCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
       }
 
@@ -13450,16 +13210,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           factionSettingCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -13491,16 +13247,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             factionSettingCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -13562,16 +13314,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
         onChanged();
         return factionSettingCompBuilder_;
@@ -13583,16 +13331,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetFactionSettingCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
       }
 
@@ -13635,16 +13379,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           skillButtonCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -13676,16 +13416,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             skillButtonCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -13747,16 +13483,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
         onChanged();
         return skillButtonCompBuilder_;
@@ -13768,16 +13500,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetSkillButtonCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
       }
 
@@ -13820,16 +13548,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           popupWindowCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -13861,16 +13585,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             popupWindowCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -13932,16 +13652,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 18:
-          break;
         }
         onChanged();
         return popupWindowCompBuilder_;
@@ -13953,16 +13669,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetPopupWindowCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 18:
-          break;
         }
       }
 
@@ -14005,16 +13717,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           textFrameCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 19:
-          break;
         }
         return this;
       }
@@ -14046,16 +13754,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             textFrameCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 19:
-          break;
         }
         return this;
       }
@@ -14117,16 +13821,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 19:
-          break;
         }
         onChanged();
         return textFrameCompBuilder_;
@@ -14138,16 +13838,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetTextFrameCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 19:
-          break;
         }
       }
 
@@ -14190,16 +13886,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           progressBarCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 20:
-          break;
         }
         return this;
       }
@@ -14231,16 +13923,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             progressBarCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 20:
-          break;
         }
         return this;
       }
@@ -14302,16 +13990,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 20:
-          break;
         }
         onChanged();
         return progressBarCompBuilder_;
@@ -14323,16 +14007,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetProgressBarCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 20:
-          break;
         }
       }
 
@@ -14375,16 +14055,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           timerCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -14416,16 +14092,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             timerCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -14487,16 +14159,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
         onChanged();
         return timerCompBuilder_;
@@ -14508,16 +14176,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetTimerCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
       }
 
@@ -14560,16 +14224,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           scoreBoardCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -14601,16 +14261,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             scoreBoardCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -14672,16 +14328,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 22:
-          break;
         }
         onChanged();
         return scoreBoardCompBuilder_;
@@ -14693,16 +14345,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetScoreBoardCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 22:
-          break;
         }
       }
 
@@ -14745,16 +14393,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           optionSelectorCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 23:
-          break;
         }
         return this;
       }
@@ -14786,16 +14430,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             optionSelectorCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 23:
-          break;
         }
         return this;
       }
@@ -14857,16 +14497,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 23:
-          break;
         }
         onChanged();
         return optionSelectorCompBuilder_;
@@ -14878,16 +14514,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetOptionSelectorCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 23:
-          break;
         }
       }
 
@@ -14930,16 +14562,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           optionSelectorItemCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 24:
-          break;
         }
         return this;
       }
@@ -14971,16 +14599,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             optionSelectorItemCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 24:
-          break;
         }
         return this;
       }
@@ -15042,16 +14666,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 24:
-          break;
         }
         onChanged();
         return optionSelectorItemCompBuilder_;
@@ -15063,16 +14683,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetOptionSelectorItemCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 24:
-          break;
         }
       }
 
@@ -15115,16 +14731,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           optionSelectorUnkownItemCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 25:
-          break;
         }
         return this;
       }
@@ -15156,16 +14768,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             optionSelectorUnkownItemCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 25:
-          break;
         }
         return this;
       }
@@ -15227,16 +14835,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 25:
-          break;
         }
         onChanged();
         return optionSelectorUnkownItemCompBuilder_;
@@ -15248,16 +14852,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetOptionSelectorUnkownItemCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 25:
-          break;
         }
       }
 
@@ -15300,16 +14900,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           optionSelectorItemLibCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 26:
-          break;
         }
         return this;
       }
@@ -15341,16 +14937,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             optionSelectorItemLibCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 26:
-          break;
         }
         return this;
       }
@@ -15412,16 +15004,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 26:
-          break;
         }
         onChanged();
         return optionSelectorItemLibCompBuilder_;
@@ -15433,16 +15021,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetOptionSelectorItemLibCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 26:
-          break;
         }
       }
 
@@ -15485,16 +15069,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           minimapSettingCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 27:
-          break;
         }
         return this;
       }
@@ -15526,16 +15106,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             minimapSettingCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 27:
-          break;
         }
         return this;
       }
@@ -15597,16 +15173,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 27:
-          break;
         }
         onChanged();
         return minimapSettingCompBuilder_;
@@ -15618,16 +15190,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetMinimapSettingCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 27:
-          break;
         }
       }
 
@@ -15670,16 +15238,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           itemSlotCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 28:
-          break;
         }
         return this;
       }
@@ -15711,16 +15275,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             itemSlotCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 28:
-          break;
         }
         return this;
       }
@@ -15782,16 +15342,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 28:
-          break;
         }
         onChanged();
         return itemSlotCompBuilder_;
@@ -15803,16 +15359,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetItemSlotCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 28:
-          break;
         }
       }
 
@@ -15855,16 +15407,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           classicModeSkillButtonCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 29:
-          break;
         }
         return this;
       }
@@ -15896,16 +15444,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             classicModeSkillButtonCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 29:
-          break;
         }
         return this;
       }
@@ -15967,16 +15511,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 29:
-          break;
         }
         onChanged();
         return classicModeSkillButtonCompBuilder_;
@@ -15988,16 +15528,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetClassicModeSkillButtonCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 29:
-          break;
         }
       }
 
@@ -16040,16 +15576,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           joypadNavigationCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 30:
-          break;
         }
         return this;
       }
@@ -16081,16 +15613,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             joypadNavigationCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 30:
-          break;
         }
         return this;
       }
@@ -16152,16 +15680,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 30:
-          break;
         }
         onChanged();
         return joypadNavigationCompBuilder_;
@@ -16173,16 +15697,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetJoypadNavigationCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 30:
-          break;
         }
       }
 
@@ -16225,16 +15745,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           imageCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 31:
-          break;
         }
         return this;
       }
@@ -16266,16 +15782,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             imageCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 31:
-          break;
         }
         return this;
       }
@@ -16337,16 +15849,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 31:
-          break;
         }
         onChanged();
         return imageCompBuilder_;
@@ -16358,16 +15866,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetImageCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 31:
-          break;
         }
       }
 
@@ -16410,16 +15914,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           effectCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 32:
-          break;
         }
         return this;
       }
@@ -16451,16 +15951,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             effectCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 32:
-          break;
         }
         return this;
       }
@@ -16522,16 +16018,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 32:
-          break;
         }
         onChanged();
         return effectCompBuilder_;
@@ -16543,16 +16035,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetEffectCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 32:
-          break;
         }
       }
 
@@ -16595,16 +16083,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           windowFrameOuterCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 33:
-          break;
         }
         return this;
       }
@@ -16636,16 +16120,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             windowFrameOuterCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 33:
-          break;
         }
         return this;
       }
@@ -16707,16 +16187,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 33:
-          break;
         }
         onChanged();
         return windowFrameOuterCompBuilder_;
@@ -16728,16 +16204,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetWindowFrameOuterCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 33:
-          break;
         }
       }
 
@@ -16780,16 +16252,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           windowFrameValueCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 34:
-          break;
         }
         return this;
       }
@@ -16821,16 +16289,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             windowFrameValueCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 34:
-          break;
         }
         return this;
       }
@@ -16892,16 +16356,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 34:
-          break;
         }
         onChanged();
         return windowFrameValueCompBuilder_;
@@ -16913,16 +16373,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetWindowFrameValueCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 34:
-          break;
         }
       }
 
@@ -16965,16 +16421,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           windowFrameBackGroundCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 35:
-          break;
         }
         return this;
       }
@@ -17006,16 +16458,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             windowFrameBackGroundCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 35:
-          break;
         }
         return this;
       }
@@ -17077,16 +16525,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 35:
-          break;
         }
         onChanged();
         return windowFrameBackGroundCompBuilder_;
@@ -17098,16 +16542,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetWindowFrameBackGroundCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 35:
-          break;
         }
       }
 
@@ -17150,16 +16590,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           windowFrameContainerMainCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 36:
-          break;
         }
         return this;
       }
@@ -17191,16 +16627,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             windowFrameContainerMainCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 36:
-          break;
         }
         return this;
       }
@@ -17262,16 +16694,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 36:
-          break;
         }
         onChanged();
         return windowFrameContainerMainCompBuilder_;
@@ -17283,16 +16711,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetWindowFrameContainerMainCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 36:
-          break;
         }
       }
 
@@ -17335,16 +16759,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           windowFrameContainerSingleCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 37:
-          break;
         }
         return this;
       }
@@ -17376,16 +16796,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             windowFrameContainerSingleCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 37:
-          break;
         }
         return this;
       }
@@ -17447,16 +16863,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 37:
-          break;
         }
         onChanged();
         return windowFrameContainerSingleCompBuilder_;
@@ -17468,16 +16880,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetWindowFrameContainerSingleCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 37:
-          break;
         }
       }
 
@@ -17520,16 +16928,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           textSpriteFrameCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 38) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 38;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 38:
-          break;
         }
         return this;
       }
@@ -17561,16 +16965,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             textSpriteFrameCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 38) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 38;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 38:
-          break;
         }
         return this;
       }
@@ -17632,16 +17032,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 38) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 38;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 38:
-          break;
         }
         onChanged();
         return textSpriteFrameCompBuilder_;
@@ -17653,16 +17049,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetTextSpriteFrameCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 38) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 38;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 38:
-          break;
         }
       }
 
@@ -17705,16 +17097,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           windowFrameTabBaseCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 39) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 39;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 39:
-          break;
         }
         return this;
       }
@@ -17746,16 +17134,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             windowFrameTabBaseCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 39) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 39;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 39:
-          break;
         }
         return this;
       }
@@ -17817,16 +17201,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 39) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 39;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 39:
-          break;
         }
         onChanged();
         return windowFrameTabBaseCompBuilder_;
@@ -17838,16 +17218,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetWindowFrameTabBaseCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 39) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 39;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 39:
-          break;
         }
       }
 
@@ -17890,16 +17266,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           windowFrameTabItemListCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 40:
-          break;
         }
         return this;
       }
@@ -17931,16 +17303,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             windowFrameTabItemListCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 40:
-          break;
         }
         return this;
       }
@@ -18002,16 +17370,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 40:
-          break;
         }
         onChanged();
         return windowFrameTabItemListCompBuilder_;
@@ -18023,16 +17387,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetWindowFrameTabItemListCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 40:
-          break;
         }
       }
 
@@ -18075,16 +17435,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           windowFrameTabInteractCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 41) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 41;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 41:
-          break;
         }
         return this;
       }
@@ -18116,16 +17472,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             windowFrameTabInteractCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 41) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 41;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 41:
-          break;
         }
         return this;
       }
@@ -18187,16 +17539,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 41) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 41;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 41:
-          break;
         }
         onChanged();
         return windowFrameTabInteractCompBuilder_;
@@ -18208,16 +17556,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetWindowFrameTabInteractCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 41) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 41;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 41:
-          break;
         }
       }
 
@@ -18260,16 +17604,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           windowFrameTabStyleCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 42) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 42;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 42:
-          break;
         }
         return this;
       }
@@ -18301,16 +17641,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             windowFrameTabStyleCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 42) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 42;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 42:
-          break;
         }
         return this;
       }
@@ -18372,16 +17708,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 42) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 42;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 42:
-          break;
         }
         onChanged();
         return windowFrameTabStyleCompBuilder_;
@@ -18393,16 +17725,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetWindowFrameTabStyleCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 42) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 42;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 42:
-          break;
         }
       }
 
@@ -18445,16 +17773,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           customButtonStyleCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 43) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 43;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 43:
-          break;
         }
         return this;
       }
@@ -18486,16 +17810,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             customButtonStyleCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 43) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 43;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 43:
-          break;
         }
         return this;
       }
@@ -18557,16 +17877,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 43) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 43;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 43:
-          break;
         }
         onChanged();
         return customButtonStyleCompBuilder_;
@@ -18578,16 +17894,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetCustomButtonStyleCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 43) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 43;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 43:
-          break;
         }
       }
 
@@ -18630,16 +17942,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           customButtonFeatureCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 44) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 44;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 44:
-          break;
         }
         return this;
       }
@@ -18671,16 +17979,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             customButtonFeatureCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 44) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 44;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 44:
-          break;
         }
         return this;
       }
@@ -18742,16 +18046,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 44) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 44;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 44:
-          break;
         }
         onChanged();
         return customButtonFeatureCompBuilder_;
@@ -18763,16 +18063,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetCustomButtonFeatureCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 44) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 44;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 44:
-          break;
         }
       }
 
@@ -18815,16 +18111,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           graphicCastRegionCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 45) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 45;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 45:
-          break;
         }
         return this;
       }
@@ -18856,16 +18148,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             graphicCastRegionCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 45) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 45;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 45:
-          break;
         }
         return this;
       }
@@ -18927,16 +18215,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 45) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 45;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 45:
-          break;
         }
         onChanged();
         return graphicCastRegionCompBuilder_;
@@ -18948,16 +18232,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetGraphicCastRegionCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 45) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 45;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 45:
-          break;
         }
       }
 
@@ -19000,16 +18280,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           maskCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 46) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 46;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 46:
-          break;
         }
         return this;
       }
@@ -19041,16 +18317,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             maskCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 46) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 46;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 46:
-          break;
         }
         return this;
       }
@@ -19112,16 +18384,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 46) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 46;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 46:
-          break;
         }
         onChanged();
         return maskCompBuilder_;
@@ -19133,16 +18401,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetMaskCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 46) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 46;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 46:
-          break;
         }
       }
 
@@ -19185,16 +18449,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           windowFrameTabStyleListCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 47) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 47;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 47:
-          break;
         }
         return this;
       }
@@ -19226,16 +18486,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             windowFrameTabStyleListCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 47) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 47;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 47:
-          break;
         }
         return this;
       }
@@ -19297,16 +18553,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 47) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 47;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 47:
-          break;
         }
         onChanged();
         return windowFrameTabStyleListCompBuilder_;
@@ -19318,16 +18570,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetWindowFrameTabStyleListCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 47) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 47;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 47:
-          break;
         }
       }
 
@@ -19370,16 +18618,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           screenEffectCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 48) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 48;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 48:
-          break;
         }
         return this;
       }
@@ -19411,16 +18655,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             screenEffectCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 48) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 48;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 48:
-          break;
         }
         return this;
       }
@@ -19482,16 +18722,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 48) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 48;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 48:
-          break;
         }
         onChanged();
         return screenEffectCompBuilder_;
@@ -19503,16 +18739,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetScreenEffectCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 48) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 48;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 48:
-          break;
         }
       }
 
@@ -19555,16 +18787,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           windowFrameDragListBaseCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 49) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 49;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 49:
-          break;
         }
         return this;
       }
@@ -19596,16 +18824,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             windowFrameDragListBaseCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 49) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 49;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 49:
-          break;
         }
         return this;
       }
@@ -19667,16 +18891,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 49) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 49;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 49:
-          break;
         }
         onChanged();
         return windowFrameDragListBaseCompBuilder_;
@@ -19688,16 +18908,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetWindowFrameDragListBaseCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 49) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 49;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 49:
-          break;
         }
       }
 
@@ -19740,16 +18956,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           customToggleStyleCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 50) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 50;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 50:
-          break;
         }
         return this;
       }
@@ -19781,16 +18993,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             customToggleStyleCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 50) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 50;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 50:
-          break;
         }
         return this;
       }
@@ -19852,16 +19060,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 50) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 50;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 50:
-          break;
         }
         onChanged();
         return customToggleStyleCompBuilder_;
@@ -19873,16 +19077,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetCustomToggleStyleCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 50) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 50;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 50:
-          break;
         }
       }
 
@@ -19925,16 +19125,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           customToggleFeatureCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 51) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 51;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 51:
-          break;
         }
         return this;
       }
@@ -19966,16 +19162,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             customToggleFeatureCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 51) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 51;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 51:
-          break;
         }
         return this;
       }
@@ -20037,16 +19229,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 51) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 51;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 51:
-          break;
         }
         onChanged();
         return customToggleFeatureCompBuilder_;
@@ -20058,16 +19246,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetCustomToggleFeatureCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 51) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 51;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 51:
-          break;
         }
       }
 
@@ -20110,16 +19294,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           windowFrameContainerCloseButtonCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 52) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 52;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 52:
-          break;
         }
         return this;
       }
@@ -20151,16 +19331,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             windowFrameContainerCloseButtonCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 52) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 52;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 52:
-          break;
         }
         return this;
       }
@@ -20222,16 +19398,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 52) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 52;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 52:
-          break;
         }
         onChanged();
         return windowFrameContainerCloseButtonCompBuilder_;
@@ -20243,16 +19415,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetWindowFrameContainerCloseButtonCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 52) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 52;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 52:
-          break;
         }
       }
 
@@ -20295,16 +19463,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           windowFrameSpecialListListenerCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 53) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 53;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 53:
-          break;
         }
         return this;
       }
@@ -20336,16 +19500,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             windowFrameSpecialListListenerCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 53) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 53;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 53:
-          break;
         }
         return this;
       }
@@ -20407,16 +19567,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 53) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 53;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 53:
-          break;
         }
         onChanged();
         return windowFrameSpecialListListenerCompBuilder_;
@@ -20428,16 +19584,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetWindowFrameSpecialListListenerCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 53) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 53;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 53:
-          break;
         }
       }
 
@@ -20480,16 +19632,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           windowFrameSpecialContainerVisibilityCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 54) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 54;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 54:
-          break;
         }
         return this;
       }
@@ -20521,16 +19669,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             windowFrameSpecialContainerVisibilityCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 54) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 54;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 54:
-          break;
         }
         return this;
       }
@@ -20592,16 +19736,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 54) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 54;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 54:
-          break;
         }
         onChanged();
         return windowFrameSpecialContainerVisibilityCompBuilder_;
@@ -20613,16 +19753,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetWindowFrameSpecialContainerVisibilityCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 54) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 54;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 54:
-          break;
         }
       }
 
@@ -20665,16 +19801,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           windowFrameSpecialWidgetVisibilityCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 55) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 55;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 55:
-          break;
         }
         return this;
       }
@@ -20706,16 +19838,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             windowFrameSpecialWidgetVisibilityCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 55) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 55;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 55:
-          break;
         }
         return this;
       }
@@ -20777,16 +19905,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 55) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 55;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 55:
-          break;
         }
         onChanged();
         return windowFrameSpecialWidgetVisibilityCompBuilder_;
@@ -20798,16 +19922,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetWindowFrameSpecialWidgetVisibilityCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 55) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 55;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 55:
-          break;
         }
       }
 
@@ -20850,16 +19970,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           windowFrameDragTextFrameCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 56) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 56;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 56:
-          break;
         }
         return this;
       }
@@ -20891,16 +20007,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             windowFrameDragTextFrameCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 56) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 56;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 56:
-          break;
         }
         return this;
       }
@@ -20962,16 +20074,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 56) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 56;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 56:
-          break;
         }
         onChanged();
         return windowFrameDragTextFrameCompBuilder_;
@@ -20983,16 +20091,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetWindowFrameDragTextFrameCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 56) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 56;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 56:
-          break;
         }
       }
 
@@ -21035,16 +20139,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           progressBarStyleCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 57) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 57;
           bitField1_ |= 0x00020000;
-        // fall through
-        case 57:
-          break;
         }
         return this;
       }
@@ -21076,16 +20176,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             progressBarStyleCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 57) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 57;
           bitField1_ |= 0x00020000;
-        // fall through
-        case 57:
-          break;
         }
         return this;
       }
@@ -21147,16 +20243,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 57) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 57;
           bitField1_ |= 0x00020000;
-        // fall through
-        case 57:
-          break;
         }
         onChanged();
         return progressBarStyleCompBuilder_;
@@ -21168,16 +20260,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetProgressBarStyleCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 57) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 57;
           bitField1_ |= 0x00020000;
-        // fall through
-        case 57:
-          break;
         }
       }
 
@@ -21220,16 +20308,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           progressBarFeatureCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 58) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 58;
           bitField1_ |= 0x00040000;
-        // fall through
-        case 58:
-          break;
         }
         return this;
       }
@@ -21261,16 +20345,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             progressBarFeatureCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 58) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 58;
           bitField1_ |= 0x00040000;
-        // fall through
-        case 58:
-          break;
         }
         return this;
       }
@@ -21332,16 +20412,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 58) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 58;
           bitField1_ |= 0x00040000;
-        // fall through
-        case 58:
-          break;
         }
         onChanged();
         return progressBarFeatureCompBuilder_;
@@ -21353,16 +20429,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetProgressBarFeatureCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 58) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 58;
           bitField1_ |= 0x00040000;
-        // fall through
-        case 58:
-          break;
         }
       }
 
@@ -21405,16 +20477,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           windowFrameToggleContainerVisibilityCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 59) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 59;
           bitField1_ |= 0x00080000;
-        // fall through
-        case 59:
-          break;
         }
         return this;
       }
@@ -21446,16 +20514,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             windowFrameToggleContainerVisibilityCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 59) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 59;
           bitField1_ |= 0x00080000;
-        // fall through
-        case 59:
-          break;
         }
         return this;
       }
@@ -21517,16 +20581,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 59) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 59;
           bitField1_ |= 0x00080000;
-        // fall through
-        case 59:
-          break;
         }
         onChanged();
         return windowFrameToggleContainerVisibilityCompBuilder_;
@@ -21538,16 +20598,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetWindowFrameToggleContainerVisibilityCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 59) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 59;
           bitField1_ |= 0x00080000;
-        // fall through
-        case 59:
-          break;
         }
       }
 
@@ -21590,16 +20646,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           windowFrameToggleWidgetVisibilityCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 60) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 60;
           bitField1_ |= 0x00100000;
-        // fall through
-        case 60:
-          break;
         }
         return this;
       }
@@ -21631,16 +20683,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             windowFrameToggleWidgetVisibilityCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 60) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 60;
           bitField1_ |= 0x00100000;
-        // fall through
-        case 60:
-          break;
         }
         return this;
       }
@@ -21702,16 +20750,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 60) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 60;
           bitField1_ |= 0x00100000;
-        // fall through
-        case 60:
-          break;
         }
         onChanged();
         return windowFrameToggleWidgetVisibilityCompBuilder_;
@@ -21723,16 +20767,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetWindowFrameToggleWidgetVisibilityCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 60) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 60;
           bitField1_ |= 0x00100000;
-        // fall through
-        case 60:
-          break;
         }
       }
 
@@ -21775,16 +20815,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           specialNumberCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 61) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 61;
           bitField1_ |= 0x00200000;
-        // fall through
-        case 61:
-          break;
         }
         return this;
       }
@@ -21816,16 +20852,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             specialNumberCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 61) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 61;
           bitField1_ |= 0x00200000;
-        // fall through
-        case 61:
-          break;
         }
         return this;
       }
@@ -21887,16 +20919,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 61) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 61;
           bitField1_ |= 0x00200000;
-        // fall through
-        case 61:
-          break;
         }
         onChanged();
         return specialNumberCompBuilder_;
@@ -21908,16 +20936,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetSpecialNumberCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 61) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 61;
           bitField1_ |= 0x00200000;
-        // fall through
-        case 61:
-          break;
         }
       }
 
@@ -21960,16 +20984,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           buffListCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 62) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 62;
           bitField1_ |= 0x00400000;
-        // fall through
-        case 62:
-          break;
         }
         return this;
       }
@@ -22001,16 +21021,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             buffListCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 62) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 62;
           bitField1_ |= 0x00400000;
-        // fall through
-        case 62:
-          break;
         }
         return this;
       }
@@ -22072,16 +21088,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 62) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 62;
           bitField1_ |= 0x00400000;
-        // fall through
-        case 62:
-          break;
         }
         onChanged();
         return buffListCompBuilder_;
@@ -22093,16 +21105,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetBuffListCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 62) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 62;
           bitField1_ |= 0x00400000;
-        // fall through
-        case 62:
-          break;
         }
       }
 
@@ -22145,16 +21153,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           msgQueueBaseCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 63) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 63;
           bitField1_ |= 0x00800000;
-        // fall through
-        case 63:
-          break;
         }
         return this;
       }
@@ -22186,16 +21190,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             msgQueueBaseCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 63) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 63;
           bitField1_ |= 0x00800000;
-        // fall through
-        case 63:
-          break;
         }
         return this;
       }
@@ -22257,16 +21257,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 63) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 63;
           bitField1_ |= 0x00800000;
-        // fall through
-        case 63:
-          break;
         }
         onChanged();
         return msgQueueBaseCompBuilder_;
@@ -22278,16 +21274,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetMsgQueueBaseCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 63) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 63;
           bitField1_ |= 0x00800000;
-        // fall through
-        case 63:
-          break;
         }
       }
 
@@ -22330,16 +21322,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           msgQueueStyleListCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 64) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 64;
           bitField1_ |= 0x01000000;
-        // fall through
-        case 64:
-          break;
         }
         return this;
       }
@@ -22371,16 +21359,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             msgQueueStyleListCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 64) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 64;
           bitField1_ |= 0x01000000;
-        // fall through
-        case 64:
-          break;
         }
         return this;
       }
@@ -22442,16 +21426,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 64) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 64;
           bitField1_ |= 0x01000000;
-        // fall through
-        case 64:
-          break;
         }
         onChanged();
         return msgQueueStyleListCompBuilder_;
@@ -22463,16 +21443,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetMsgQueueStyleListCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 64) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 64;
           bitField1_ |= 0x01000000;
-        // fall through
-        case 64:
-          break;
         }
       }
 
@@ -22515,16 +21491,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           msgQueueValueCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 65) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 65;
           bitField1_ |= 0x02000000;
-        // fall through
-        case 65:
-          break;
         }
         return this;
       }
@@ -22556,16 +21528,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             msgQueueValueCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 65) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 65;
           bitField1_ |= 0x02000000;
-        // fall through
-        case 65:
-          break;
         }
         return this;
       }
@@ -22627,16 +21595,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 65) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 65;
           bitField1_ |= 0x02000000;
-        // fall through
-        case 65:
-          break;
         }
         onChanged();
         return msgQueueValueCompBuilder_;
@@ -22648,16 +21612,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetMsgQueueValueCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 65) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 65;
           bitField1_ |= 0x02000000;
-        // fall through
-        case 65:
-          break;
         }
       }
 
@@ -22700,16 +21660,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           msgQueueItemListCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 66) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 66;
           bitField1_ |= 0x04000000;
-        // fall through
-        case 66:
-          break;
         }
         return this;
       }
@@ -22741,16 +21697,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             msgQueueItemListCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 66) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 66;
           bitField1_ |= 0x04000000;
-        // fall through
-        case 66:
-          break;
         }
         return this;
       }
@@ -22812,16 +21764,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 66) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 66;
           bitField1_ |= 0x04000000;
-        // fall through
-        case 66:
-          break;
         }
         onChanged();
         return msgQueueItemListCompBuilder_;
@@ -22833,16 +21781,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetMsgQueueItemListCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 66) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 66;
           bitField1_ |= 0x04000000;
-        // fall through
-        case 66:
-          break;
         }
       }
 
@@ -22885,16 +21829,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           buffListStyleCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 67) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 67;
           bitField1_ |= 0x08000000;
-        // fall through
-        case 67:
-          break;
         }
         return this;
       }
@@ -22926,16 +21866,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             buffListStyleCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 67) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 67;
           bitField1_ |= 0x08000000;
-        // fall through
-        case 67:
-          break;
         }
         return this;
       }
@@ -22997,16 +21933,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 67) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 67;
           bitField1_ |= 0x08000000;
-        // fall through
-        case 67:
-          break;
         }
         onChanged();
         return buffListStyleCompBuilder_;
@@ -23018,16 +21950,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetBuffListStyleCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 67) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 67;
           bitField1_ |= 0x08000000;
-        // fall through
-        case 67:
-          break;
         }
       }
 
@@ -23070,16 +21998,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           buffListLayoutCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 68) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 68;
           bitField1_ |= 0x10000000;
-        // fall through
-        case 68:
-          break;
         }
         return this;
       }
@@ -23111,16 +22035,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             buffListLayoutCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 68) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 68;
           bitField1_ |= 0x10000000;
-        // fall through
-        case 68:
-          break;
         }
         return this;
       }
@@ -23182,16 +22102,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 68) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 68;
           bitField1_ |= 0x10000000;
-        // fall through
-        case 68:
-          break;
         }
         onChanged();
         return buffListLayoutCompBuilder_;
@@ -23203,16 +22119,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetBuffListLayoutCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 68) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 68;
           bitField1_ |= 0x10000000;
-        // fall through
-        case 68:
-          break;
         }
       }
 
@@ -23255,16 +22167,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           buffListValueCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 69) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 69;
           bitField1_ |= 0x20000000;
-        // fall through
-        case 69:
-          break;
         }
         return this;
       }
@@ -23296,16 +22204,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             buffListValueCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 69) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 69;
           bitField1_ |= 0x20000000;
-        // fall through
-        case 69:
-          break;
         }
         return this;
       }
@@ -23367,16 +22271,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 69) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 69;
           bitField1_ |= 0x20000000;
-        // fall through
-        case 69:
-          break;
         }
         onChanged();
         return buffListValueCompBuilder_;
@@ -23388,16 +22288,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetBuffListValueCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 69) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 69;
           bitField1_ |= 0x20000000;
-        // fall through
-        case 69:
-          break;
         }
       }
 
@@ -23440,16 +22336,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           buffListItemListCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 70) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 70;
           bitField1_ |= 0x40000000;
-        // fall through
-        case 70:
-          break;
         }
         return this;
       }
@@ -23481,16 +22373,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             buffListItemListCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 70) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 70;
           bitField1_ |= 0x40000000;
-        // fall through
-        case 70:
-          break;
         }
         return this;
       }
@@ -23552,16 +22440,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 70) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 70;
           bitField1_ |= 0x40000000;
-        // fall through
-        case 70:
-          break;
         }
         onChanged();
         return buffListItemListCompBuilder_;
@@ -23573,16 +22457,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetBuffListItemListCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 70) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 70;
           bitField1_ |= 0x40000000;
-        // fall through
-        case 70:
-          break;
         }
       }
 
@@ -23625,16 +22505,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           creatorSubscribeCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 71) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 71;
           bitField1_ |= 0x80000000;
-        // fall through
-        case 71:
-          break;
         }
         return this;
       }
@@ -23666,16 +22542,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             creatorSubscribeCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 71) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 71;
           bitField1_ |= 0x80000000;
-        // fall through
-        case 71:
-          break;
         }
         return this;
       }
@@ -23737,16 +22609,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 71) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 71;
           bitField1_ |= 0x80000000;
-        // fall through
-        case 71:
-          break;
         }
         onChanged();
         return creatorSubscribeCompBuilder_;
@@ -23758,16 +22626,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetCreatorSubscribeCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 71) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 71;
           bitField1_ |= 0x80000000;
-        // fall through
-        case 71:
-          break;
         }
       }
 
@@ -23810,16 +22674,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           clientUirootCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 72) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 72;
           bitField2_ |= 0x00000001;
-        // fall through
-        case 72:
-          break;
         }
         return this;
       }
@@ -23851,16 +22711,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             clientUirootCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 72) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 72;
           bitField2_ |= 0x00000001;
-        // fall through
-        case 72:
-          break;
         }
         return this;
       }
@@ -23922,16 +22778,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 72) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 72;
           bitField2_ |= 0x00000001;
-        // fall through
-        case 72:
-          break;
         }
         onChanged();
         return clientUirootCompBuilder_;
@@ -23943,16 +22795,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetClientUirootCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 72) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 72;
           bitField2_ |= 0x00000001;
-        // fall through
-        case 72:
-          break;
         }
       }
 
@@ -23995,16 +22843,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           clientUinodeCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 73) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 73;
           bitField2_ |= 0x00000002;
-        // fall through
-        case 73:
-          break;
         }
         return this;
       }
@@ -24036,16 +22880,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             clientUinodeCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 73) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 73;
           bitField2_ |= 0x00000002;
-        // fall through
-        case 73:
-          break;
         }
         return this;
       }
@@ -24107,16 +22947,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 73) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 73;
           bitField2_ |= 0x00000002;
-        // fall through
-        case 73:
-          break;
         }
         onChanged();
         return clientUinodeCompBuilder_;
@@ -24128,16 +22964,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetClientUinodeCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 73) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 73;
           bitField2_ |= 0x00000002;
-        // fall through
-        case 73:
-          break;
         }
       }
 
@@ -24180,16 +23012,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           clientUitextCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 74) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 74;
           bitField2_ |= 0x00000004;
-        // fall through
-        case 74:
-          break;
         }
         return this;
       }
@@ -24221,16 +23049,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             clientUitextCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 74) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 74;
           bitField2_ |= 0x00000004;
-        // fall through
-        case 74:
-          break;
         }
         return this;
       }
@@ -24292,16 +23116,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 74) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 74;
           bitField2_ |= 0x00000004;
-        // fall through
-        case 74:
-          break;
         }
         onChanged();
         return clientUitextCompBuilder_;
@@ -24313,16 +23133,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetClientUitextCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 74) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 74;
           bitField2_ |= 0x00000004;
-        // fall through
-        case 74:
-          break;
         }
       }
 
@@ -24365,16 +23181,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           clientUieventHandlerCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 75) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 75;
           bitField2_ |= 0x00000008;
-        // fall through
-        case 75:
-          break;
         }
         return this;
       }
@@ -24406,16 +23218,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             clientUieventHandlerCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 75) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 75;
           bitField2_ |= 0x00000008;
-        // fall through
-        case 75:
-          break;
         }
         return this;
       }
@@ -24477,16 +23285,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 75) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 75;
           bitField2_ |= 0x00000008;
-        // fall through
-        case 75:
-          break;
         }
         onChanged();
         return clientUieventHandlerCompBuilder_;
@@ -24498,16 +23302,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetClientUieventHandlerCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 75) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 75;
           bitField2_ |= 0x00000008;
-        // fall through
-        case 75:
-          break;
         }
       }
 
@@ -24550,16 +23350,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           clientUiprototypeReferenceCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 76) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 76;
           bitField2_ |= 0x00000010;
-        // fall through
-        case 76:
-          break;
         }
         return this;
       }
@@ -24591,16 +23387,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             clientUiprototypeReferenceCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 76) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 76;
           bitField2_ |= 0x00000010;
-        // fall through
-        case 76:
-          break;
         }
         return this;
       }
@@ -24662,16 +23454,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 76) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 76;
           bitField2_ |= 0x00000010;
-        // fall through
-        case 76:
-          break;
         }
         onChanged();
         return clientUiprototypeReferenceCompBuilder_;
@@ -24683,16 +23471,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetClientUiprototypeReferenceCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 76) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 76;
           bitField2_ |= 0x00000010;
-        // fall through
-        case 76:
-          break;
         }
       }
 
@@ -24735,16 +23519,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           clientUijoypadNavCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 77) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 77;
           bitField2_ |= 0x00000020;
-        // fall through
-        case 77:
-          break;
         }
         return this;
       }
@@ -24776,16 +23556,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             clientUijoypadNavCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 77) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 77;
           bitField2_ |= 0x00000020;
-        // fall through
-        case 77:
-          break;
         }
         return this;
       }
@@ -24847,16 +23623,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 77) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 77;
           bitField2_ |= 0x00000020;
-        // fall through
-        case 77:
-          break;
         }
         onChanged();
         return clientUijoypadNavCompBuilder_;
@@ -24868,16 +23640,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetClientUijoypadNavCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 77) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 77;
           bitField2_ |= 0x00000020;
-        // fall through
-        case 77:
-          break;
         }
       }
 
@@ -24920,16 +23688,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           clientUipanelCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 78) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 78;
           bitField2_ |= 0x00000040;
-        // fall through
-        case 78:
-          break;
         }
         return this;
       }
@@ -24961,16 +23725,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             clientUipanelCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 78) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 78;
           bitField2_ |= 0x00000040;
-        // fall through
-        case 78:
-          break;
         }
         return this;
       }
@@ -25032,16 +23792,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 78) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 78;
           bitField2_ |= 0x00000040;
-        // fall through
-        case 78:
-          break;
         }
         onChanged();
         return clientUipanelCompBuilder_;
@@ -25053,16 +23809,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetClientUipanelCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 78) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 78;
           bitField2_ |= 0x00000040;
-        // fall through
-        case 78:
-          break;
         }
       }
 
@@ -25105,16 +23857,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           clientUigridScrollerCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 79) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 79;
           bitField2_ |= 0x00000080;
-        // fall through
-        case 79:
-          break;
         }
         return this;
       }
@@ -25146,16 +23894,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             clientUigridScrollerCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 79) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 79;
           bitField2_ |= 0x00000080;
-        // fall through
-        case 79:
-          break;
         }
         return this;
       }
@@ -25217,16 +23961,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 79) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 79;
           bitField2_ |= 0x00000080;
-        // fall through
-        case 79:
-          break;
         }
         onChanged();
         return clientUigridScrollerCompBuilder_;
@@ -25238,16 +23978,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetClientUigridScrollerCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 79) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 79;
           bitField2_ |= 0x00000080;
-        // fall through
-        case 79:
-          break;
         }
       }
 
@@ -25290,16 +24026,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           clientUiencapsulatedButtonCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 80) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 80;
           bitField2_ |= 0x00000100;
-        // fall through
-        case 80:
-          break;
         }
         return this;
       }
@@ -25331,16 +24063,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             clientUiencapsulatedButtonCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 80) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 80;
           bitField2_ |= 0x00000100;
-        // fall through
-        case 80:
-          break;
         }
         return this;
       }
@@ -25402,16 +24130,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 80) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 80;
           bitField2_ |= 0x00000100;
-        // fall through
-        case 80:
-          break;
         }
         onChanged();
         return clientUiencapsulatedButtonCompBuilder_;
@@ -25423,16 +24147,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetClientUiencapsulatedButtonCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 80) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 80;
           bitField2_ |= 0x00000100;
-        // fall through
-        case 80:
-          break;
         }
       }
 
@@ -25475,16 +24195,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           clientUidragTextCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 81) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 81;
           bitField2_ |= 0x00000200;
-        // fall through
-        case 81:
-          break;
         }
         return this;
       }
@@ -25516,16 +24232,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             clientUidragTextCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 81) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 81;
           bitField2_ |= 0x00000200;
-        // fall through
-        case 81:
-          break;
         }
         return this;
       }
@@ -25587,16 +24299,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 81) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 81;
           bitField2_ |= 0x00000200;
-        // fall through
-        case 81:
-          break;
         }
         onChanged();
         return clientUidragTextCompBuilder_;
@@ -25608,16 +24316,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetClientUidragTextCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 81) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 81;
           bitField2_ |= 0x00000200;
-        // fall through
-        case 81:
-          break;
         }
       }
 
@@ -25660,16 +24364,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           clientUibuttonHintCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 82) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 82;
           bitField2_ |= 0x00000400;
-        // fall through
-        case 82:
-          break;
         }
         return this;
       }
@@ -25701,16 +24401,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             clientUibuttonHintCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 82) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 82;
           bitField2_ |= 0x00000400;
-        // fall through
-        case 82:
-          break;
         }
         return this;
       }
@@ -25772,16 +24468,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 82) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 82;
           bitField2_ |= 0x00000400;
-        // fall through
-        case 82:
-          break;
         }
         onChanged();
         return clientUibuttonHintCompBuilder_;
@@ -25793,16 +24485,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetClientUibuttonHintCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 82) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 82;
           bitField2_ |= 0x00000400;
-        // fall through
-        case 82:
-          break;
         }
       }
 
@@ -25845,16 +24533,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           clientUiimageCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 83) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 83;
           bitField2_ |= 0x00000800;
-        // fall through
-        case 83:
-          break;
         }
         return this;
       }
@@ -25886,16 +24570,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             clientUiimageCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 83) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 83;
           bitField2_ |= 0x00000800;
-        // fall through
-        case 83:
-          break;
         }
         return this;
       }
@@ -25957,16 +24637,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 83) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 83;
           bitField2_ |= 0x00000800;
-        // fall through
-        case 83:
-          break;
         }
         onChanged();
         return clientUiimageCompBuilder_;
@@ -25978,16 +24654,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetClientUiimageCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 83) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 83;
           bitField2_ |= 0x00000800;
-        // fall through
-        case 83:
-          break;
         }
       }
 
@@ -26030,16 +24702,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           clientUimaskCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 84) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 84;
           bitField2_ |= 0x00001000;
-        // fall through
-        case 84:
-          break;
         }
         return this;
       }
@@ -26071,16 +24739,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             clientUimaskCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 84) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 84;
           bitField2_ |= 0x00001000;
-        // fall through
-        case 84:
-          break;
         }
         return this;
       }
@@ -26142,16 +24806,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 84) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 84;
           bitField2_ |= 0x00001000;
-        // fall through
-        case 84:
-          break;
         }
         onChanged();
         return clientUimaskCompBuilder_;
@@ -26163,16 +24823,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetClientUimaskCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 84) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 84;
           bitField2_ |= 0x00001000;
-        // fall through
-        case 84:
-          break;
         }
       }
 
@@ -26215,16 +24871,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           clientUieffectCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 85) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 85;
           bitField2_ |= 0x00002000;
-        // fall through
-        case 85:
-          break;
         }
         return this;
       }
@@ -26256,16 +24908,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             clientUieffectCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 85) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 85;
           bitField2_ |= 0x00002000;
-        // fall through
-        case 85:
-          break;
         }
         return this;
       }
@@ -26327,16 +24975,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 85) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 85;
           bitField2_ |= 0x00002000;
-        // fall through
-        case 85:
-          break;
         }
         onChanged();
         return clientUieffectCompBuilder_;
@@ -26348,16 +24992,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetClientUieffectCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 85) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 85;
           bitField2_ |= 0x00002000;
-        // fall through
-        case 85:
-          break;
         }
       }
 
@@ -26400,16 +25040,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         } else {
           clientUiscreenEffectCompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 86) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 86;
           bitField2_ |= 0x00004000;
-        // fall through
-        case 86:
-          break;
         }
         return this;
       }
@@ -26441,16 +25077,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
             clientUiscreenEffectCompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 86) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 86;
           bitField2_ |= 0x00004000;
-        // fall through
-        case 86:
-          break;
         }
         return this;
       }
@@ -26512,16 +25144,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 86) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 86;
           bitField2_ |= 0x00004000;
-        // fall through
-        case 86:
-          break;
         }
         onChanged();
         return clientUiscreenEffectCompBuilder_;
@@ -26533,16 +25161,12 @@ public final class UiStaticComp extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetClientUiscreenEffectCompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 86) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 86;
           bitField2_ |= 0x00004000;
-        // fall through
-        case 86:
-          break;
         }
       }
 

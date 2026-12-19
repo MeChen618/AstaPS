@@ -497,16 +497,12 @@ public final class EIOADNHKGILOuterClass extends com.google.protobuf.GeneratedFi
         if (other == emu.grasscutter.net.proto.EIOADNHKGILOuterClass.EIOADNHKGIL.getDefaultInstance()) return this;
         switch (other.getDetailCase()) {
           case PRIMITIVE_STR: {
-            switch (detailCase_) {
-            default:
-              clearDetailHasBits();
-            // fall through
-            case 0:
+            if (detailCase_ != 1) {
+              if (detailCase_ != 0) {
+                clearDetailHasBits();
+              }
               detailCase_ = 1;
               bitField0_ |= 0x00000001;
-            // fall through
-            case 1:
-              break;
             }
             detail_ = other.detail_;
             onChanged();
@@ -647,16 +643,12 @@ public final class EIOADNHKGILOuterClass extends com.google.protobuf.GeneratedFi
       public Builder setPrimitiveStr(
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -684,16 +676,12 @@ public final class EIOADNHKGILOuterClass extends com.google.protobuf.GeneratedFi
           com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -702,16 +690,12 @@ public final class EIOADNHKGILOuterClass extends com.google.protobuf.GeneratedFi
       private void parsePrimitiveStr(
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         detail_ = input.readStringRequireUtf8();
       }
@@ -740,16 +724,12 @@ public final class EIOADNHKGILOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder setHashCode(int value) {
 
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
         detail_ = value;
         onChanged();
@@ -772,16 +752,12 @@ public final class EIOADNHKGILOuterClass extends com.google.protobuf.GeneratedFi
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         detail_ = input.readUInt32();
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 2) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
       }
 

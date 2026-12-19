@@ -4863,16 +4863,12 @@ public final class BeyondLocalBulletMoveConfigOuterClass extends com.google.prot
         } else {
           beyondBulletMoveVectorBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -4904,16 +4900,12 @@ public final class BeyondLocalBulletMoveConfigOuterClass extends com.google.prot
             beyondBulletMoveVectorBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -4975,16 +4967,12 @@ public final class BeyondLocalBulletMoveConfigOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return beyondBulletMoveVectorBuilder_;
@@ -4996,16 +4984,12 @@ public final class BeyondLocalBulletMoveConfigOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondBulletMoveVectorFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -5048,16 +5032,12 @@ public final class BeyondLocalBulletMoveConfigOuterClass extends com.google.prot
         } else {
           beyondBulletMoveParabolaBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -5089,16 +5069,12 @@ public final class BeyondLocalBulletMoveConfigOuterClass extends com.google.prot
             beyondBulletMoveParabolaBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -5160,16 +5136,12 @@ public final class BeyondLocalBulletMoveConfigOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return beyondBulletMoveParabolaBuilder_;
@@ -5181,16 +5153,12 @@ public final class BeyondLocalBulletMoveConfigOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondBulletMoveParabolaFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -5233,16 +5201,12 @@ public final class BeyondLocalBulletMoveConfigOuterClass extends com.google.prot
         } else {
           beyondBulletMoveFollowBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -5274,16 +5238,12 @@ public final class BeyondLocalBulletMoveConfigOuterClass extends com.google.prot
             beyondBulletMoveFollowBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -5345,16 +5305,12 @@ public final class BeyondLocalBulletMoveConfigOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return beyondBulletMoveFollowBuilder_;
@@ -5366,16 +5322,12 @@ public final class BeyondLocalBulletMoveConfigOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondBulletMoveFollowFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -5418,16 +5370,12 @@ public final class BeyondLocalBulletMoveConfigOuterClass extends com.google.prot
         } else {
           beyondBulletMoveSurroundBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -5459,16 +5407,12 @@ public final class BeyondLocalBulletMoveConfigOuterClass extends com.google.prot
             beyondBulletMoveSurroundBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -5530,16 +5474,12 @@ public final class BeyondLocalBulletMoveConfigOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return beyondBulletMoveSurroundBuilder_;
@@ -5551,16 +5491,12 @@ public final class BeyondLocalBulletMoveConfigOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondBulletMoveSurroundFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 14:
-          break;
         }
       }
 

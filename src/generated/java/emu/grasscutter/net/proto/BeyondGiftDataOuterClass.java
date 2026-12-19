@@ -1229,16 +1229,12 @@ public final class BeyondGiftDataOuterClass extends com.google.protobuf.Generate
         } else {
           beyondShopGiftBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 478) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 478;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 478:
-          break;
         }
         return this;
       }
@@ -1270,16 +1266,12 @@ public final class BeyondGiftDataOuterClass extends com.google.protobuf.Generate
             beyondShopGiftBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 478) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 478;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 478:
-          break;
         }
         return this;
       }
@@ -1341,16 +1333,12 @@ public final class BeyondGiftDataOuterClass extends com.google.protobuf.Generate
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 478) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 478;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 478:
-          break;
         }
         onChanged();
         return beyondShopGiftBuilder_;
@@ -1362,16 +1350,12 @@ public final class BeyondGiftDataOuterClass extends com.google.protobuf.Generate
         input.readMessage(
             internalGetBeyondShopGiftFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 478) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 478;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 478:
-          break;
         }
       }
 
@@ -1414,16 +1398,12 @@ public final class BeyondGiftDataOuterClass extends com.google.protobuf.Generate
         } else {
           beyondGachaGiftBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 528) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 528;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 528:
-          break;
         }
         return this;
       }
@@ -1455,16 +1435,12 @@ public final class BeyondGiftDataOuterClass extends com.google.protobuf.Generate
             beyondGachaGiftBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 528) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 528;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 528:
-          break;
         }
         return this;
       }
@@ -1526,16 +1502,12 @@ public final class BeyondGiftDataOuterClass extends com.google.protobuf.Generate
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 528) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 528;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 528:
-          break;
         }
         onChanged();
         return beyondGachaGiftBuilder_;
@@ -1547,16 +1519,12 @@ public final class BeyondGiftDataOuterClass extends com.google.protobuf.Generate
         input.readMessage(
             internalGetBeyondGachaGiftFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 528) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 528;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 528:
-          break;
         }
       }
 

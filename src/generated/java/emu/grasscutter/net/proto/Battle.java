@@ -731,16 +731,12 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
         } else {
           selectionInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -772,16 +768,12 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
             selectionInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 3:
-          break;
         }
         return this;
       }
@@ -843,16 +835,12 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 3:
-          break;
         }
         onChanged();
         return selectionInfoBuilder_;
@@ -864,16 +852,12 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetSelectionInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 3) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 3;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 3:
-          break;
         }
       }
 
@@ -916,16 +900,12 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
         } else {
           prepareInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 4:
-          break;
         }
         return this;
       }
@@ -957,16 +937,12 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
             prepareInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 4:
-          break;
         }
         return this;
       }
@@ -1028,16 +1004,12 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 4:
-          break;
         }
         onChanged();
         return prepareInfoBuilder_;
@@ -1049,16 +1021,12 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetPrepareInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 4) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 4;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 4:
-          break;
         }
       }
 
@@ -1101,16 +1069,12 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
         } else {
           artifactSelectInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -1142,16 +1106,12 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
             artifactSelectInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -1213,16 +1173,12 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return artifactSelectInfoBuilder_;
@@ -1234,16 +1190,12 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetArtifactSelectInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 13:
-          break;
         }
       }
 

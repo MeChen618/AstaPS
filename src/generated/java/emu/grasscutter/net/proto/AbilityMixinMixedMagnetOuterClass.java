@@ -1668,16 +1668,12 @@ public final class AbilityMixinMixedMagnetOuterClass extends com.google.protobuf
         } else {
           pairOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -1709,16 +1705,12 @@ public final class AbilityMixinMixedMagnetOuterClass extends com.google.protobuf
             pairOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 5:
-          break;
         }
         return this;
       }
@@ -1780,16 +1772,12 @@ public final class AbilityMixinMixedMagnetOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 5:
-          break;
         }
         onChanged();
         return pairOpBuilder_;
@@ -1801,16 +1789,12 @@ public final class AbilityMixinMixedMagnetOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetPairOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 5) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 5;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 5:
-          break;
         }
       }
 
@@ -1853,16 +1837,12 @@ public final class AbilityMixinMixedMagnetOuterClass extends com.google.protobuf
         } else {
           unpairOpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 9:
-          break;
         }
         return this;
       }
@@ -1894,16 +1874,12 @@ public final class AbilityMixinMixedMagnetOuterClass extends com.google.protobuf
             unpairOpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 9:
-          break;
         }
         return this;
       }
@@ -1965,16 +1941,12 @@ public final class AbilityMixinMixedMagnetOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 9:
-          break;
         }
         onChanged();
         return unpairOpBuilder_;
@@ -1986,16 +1958,12 @@ public final class AbilityMixinMixedMagnetOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetUnpairOpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 9:
-          break;
         }
       }
 

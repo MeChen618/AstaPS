@@ -1354,16 +1354,12 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         } else {
           offeringPariDetailDataBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1511) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1511;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1511:
-          break;
         }
         return this;
       }
@@ -1395,16 +1391,12 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
             offeringPariDetailDataBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1511) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1511;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1511:
-          break;
         }
         return this;
       }
@@ -1466,16 +1458,12 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1511) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1511;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1511:
-          break;
         }
         onChanged();
         return offeringPariDetailDataBuilder_;
@@ -1487,16 +1475,12 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         input.readMessage(
             internalGetOfferingPariDetailDataFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1511) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1511;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1511:
-          break;
         }
       }
 

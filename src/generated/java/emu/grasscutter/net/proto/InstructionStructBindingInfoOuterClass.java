@@ -1037,16 +1037,12 @@ public final class InstructionStructBindingInfoOuterClass extends com.google.pro
         } else {
           infoStructIdBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -1078,16 +1074,12 @@ public final class InstructionStructBindingInfoOuterClass extends com.google.pro
             infoStructIdBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 100:
-          break;
         }
         return this;
       }
@@ -1149,16 +1141,12 @@ public final class InstructionStructBindingInfoOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 100:
-          break;
         }
         onChanged();
         return infoStructIdBuilder_;
@@ -1170,16 +1158,12 @@ public final class InstructionStructBindingInfoOuterClass extends com.google.pro
         input.readMessage(
             internalGetInfoStructIdFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 100) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 100;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 100:
-          break;
         }
       }
 
@@ -1222,16 +1206,12 @@ public final class InstructionStructBindingInfoOuterClass extends com.google.pro
         } else {
           infoServerParamDictionaryBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1263,16 +1243,12 @@ public final class InstructionStructBindingInfoOuterClass extends com.google.pro
             infoServerParamDictionaryBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 101:
-          break;
         }
         return this;
       }
@@ -1334,16 +1310,12 @@ public final class InstructionStructBindingInfoOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 101:
-          break;
         }
         onChanged();
         return infoServerParamDictionaryBuilder_;
@@ -1355,16 +1327,12 @@ public final class InstructionStructBindingInfoOuterClass extends com.google.pro
         input.readMessage(
             internalGetInfoServerParamDictionaryFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 101) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 101;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 101:
-          break;
         }
       }
 

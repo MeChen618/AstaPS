@@ -1885,16 +1885,12 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         } else {
           beyondLevelTemplateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -1926,16 +1922,12 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
             beyondLevelTemplateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -1997,16 +1989,12 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 21:
-          break;
         }
         onChanged();
         return beyondLevelTemplateBuilder_;
@@ -2018,16 +2006,12 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         input.readMessage(
             internalGetBeyondLevelTemplateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 21:
-          break;
         }
       }
 
@@ -2070,16 +2054,12 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         } else {
           beyondGadgetTemplateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -2111,16 +2091,12 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
             beyondGadgetTemplateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -2182,16 +2158,12 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 22:
-          break;
         }
         onChanged();
         return beyondGadgetTemplateBuilder_;
@@ -2203,16 +2175,12 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         input.readMessage(
             internalGetBeyondGadgetTemplateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 22:
-          break;
         }
       }
 
@@ -2255,16 +2223,12 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         } else {
           beyondPlayerTemplateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 23:
-          break;
         }
         return this;
       }
@@ -2296,16 +2260,12 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
             beyondPlayerTemplateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 23:
-          break;
         }
         return this;
       }
@@ -2367,16 +2327,12 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 23:
-          break;
         }
         onChanged();
         return beyondPlayerTemplateBuilder_;
@@ -2388,16 +2344,12 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         input.readMessage(
             internalGetBeyondPlayerTemplateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 23:
-          break;
         }
       }
 
@@ -2440,16 +2392,12 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         } else {
           beyondAvatarTemplateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 24:
-          break;
         }
         return this;
       }
@@ -2481,16 +2429,12 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
             beyondAvatarTemplateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 24:
-          break;
         }
         return this;
       }
@@ -2552,16 +2496,12 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 24:
-          break;
         }
         onChanged();
         return beyondAvatarTemplateBuilder_;
@@ -2573,16 +2513,12 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         input.readMessage(
             internalGetBeyondAvatarTemplateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 24:
-          break;
         }
       }
 
@@ -2625,16 +2561,12 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         } else {
           beyondMonsterTemplateBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 25:
-          break;
         }
         return this;
       }
@@ -2666,16 +2598,12 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
             beyondMonsterTemplateBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 25:
-          break;
         }
         return this;
       }
@@ -2737,16 +2665,12 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 25:
-          break;
         }
         onChanged();
         return beyondMonsterTemplateBuilder_;
@@ -2758,16 +2682,12 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         input.readMessage(
             internalGetBeyondMonsterTemplateFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 25:
-          break;
         }
       }
 

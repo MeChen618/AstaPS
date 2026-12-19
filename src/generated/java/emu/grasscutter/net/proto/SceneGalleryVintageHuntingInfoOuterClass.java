@@ -804,16 +804,12 @@ public final class SceneGalleryVintageHuntingInfoOuterClass extends com.google.p
         } else {
           firstStageInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -845,16 +841,12 @@ public final class SceneGalleryVintageHuntingInfoOuterClass extends com.google.p
             firstStageInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -916,16 +908,12 @@ public final class SceneGalleryVintageHuntingInfoOuterClass extends com.google.p
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 10:
-          break;
         }
         onChanged();
         return firstStageInfoBuilder_;
@@ -937,16 +925,12 @@ public final class SceneGalleryVintageHuntingInfoOuterClass extends com.google.p
         input.readMessage(
             internalGetFirstStageInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 10:
-          break;
         }
       }
 
@@ -989,16 +973,12 @@ public final class SceneGalleryVintageHuntingInfoOuterClass extends com.google.p
         } else {
           secondStageInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1030,16 +1010,12 @@ public final class SceneGalleryVintageHuntingInfoOuterClass extends com.google.p
             secondStageInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1101,16 +1077,12 @@ public final class SceneGalleryVintageHuntingInfoOuterClass extends com.google.p
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return secondStageInfoBuilder_;
@@ -1122,16 +1094,12 @@ public final class SceneGalleryVintageHuntingInfoOuterClass extends com.google.p
         input.readMessage(
             internalGetSecondStageInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -1174,16 +1142,12 @@ public final class SceneGalleryVintageHuntingInfoOuterClass extends com.google.p
         } else {
           thirdStageInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1215,16 +1179,12 @@ public final class SceneGalleryVintageHuntingInfoOuterClass extends com.google.p
             thirdStageInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1286,16 +1246,12 @@ public final class SceneGalleryVintageHuntingInfoOuterClass extends com.google.p
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return thirdStageInfoBuilder_;
@@ -1307,16 +1263,12 @@ public final class SceneGalleryVintageHuntingInfoOuterClass extends com.google.p
         input.readMessage(
             internalGetThirdStageInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
       }
 

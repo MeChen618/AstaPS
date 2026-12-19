@@ -731,16 +731,12 @@ public final class AutoChessItem extends com.google.protobuf.GeneratedFile {
         } else {
           chessBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 8:
-          break;
         }
         return this;
       }
@@ -772,16 +768,12 @@ public final class AutoChessItem extends com.google.protobuf.GeneratedFile {
             chessBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 8:
-          break;
         }
         return this;
       }
@@ -843,16 +835,12 @@ public final class AutoChessItem extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 8:
-          break;
         }
         onChanged();
         return chessBuilder_;
@@ -864,16 +852,12 @@ public final class AutoChessItem extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetChessFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 8:
-          break;
         }
       }
 
@@ -916,16 +900,12 @@ public final class AutoChessItem extends com.google.protobuf.GeneratedFile {
         } else {
           equipBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 9:
-          break;
         }
         return this;
       }
@@ -957,16 +937,12 @@ public final class AutoChessItem extends com.google.protobuf.GeneratedFile {
             equipBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 9:
-          break;
         }
         return this;
       }
@@ -1028,16 +1004,12 @@ public final class AutoChessItem extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 9:
-          break;
         }
         onChanged();
         return equipBuilder_;
@@ -1049,16 +1021,12 @@ public final class AutoChessItem extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetEquipFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 9) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 9;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 9:
-          break;
         }
       }
 
@@ -1101,16 +1069,12 @@ public final class AutoChessItem extends com.google.protobuf.GeneratedFile {
         } else {
           counterBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -1142,16 +1106,12 @@ public final class AutoChessItem extends com.google.protobuf.GeneratedFile {
             counterBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -1213,16 +1173,12 @@ public final class AutoChessItem extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 10:
-          break;
         }
         onChanged();
         return counterBuilder_;
@@ -1234,16 +1190,12 @@ public final class AutoChessItem extends com.google.protobuf.GeneratedFile {
         input.readMessage(
             internalGetCounterFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 10:
-          break;
         }
       }
 

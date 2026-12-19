@@ -1314,16 +1314,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           elementWeaponResponseBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 72) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 72;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 72:
-          break;
         }
         return this;
       }
@@ -1355,16 +1351,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
             elementWeaponResponseBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 72) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 72;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 72:
-          break;
         }
         return this;
       }
@@ -1426,16 +1418,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 72) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 72;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 72:
-          break;
         }
         onChanged();
         return elementWeaponResponseBuilder_;
@@ -1447,16 +1435,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         input.readMessage(
             internalGetElementWeaponResponseFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 72) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 72;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 72:
-          break;
         }
       }
 
@@ -1499,16 +1483,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           reliquaryResponseBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 516) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 516;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 516:
-          break;
         }
         return this;
       }
@@ -1540,16 +1520,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
             reliquaryResponseBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 516) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 516;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 516:
-          break;
         }
         return this;
       }
@@ -1611,16 +1587,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 516) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 516;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 516:
-          break;
         }
         onChanged();
         return reliquaryResponseBuilder_;
@@ -1632,16 +1604,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         input.readMessage(
             internalGetReliquaryResponseFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 516) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 516;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 516:
-          break;
         }
       }
 
@@ -1684,16 +1652,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           reliquarySetResponseBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 921) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 921;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 921:
-          break;
         }
         return this;
       }
@@ -1725,16 +1689,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
             reliquarySetResponseBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 921) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 921;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 921:
-          break;
         }
         return this;
       }
@@ -1796,16 +1756,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 921) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 921;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 921:
-          break;
         }
         onChanged();
         return reliquarySetResponseBuilder_;
@@ -1817,16 +1773,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         input.readMessage(
             internalGetReliquarySetResponseFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 921) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 921;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 921:
-          break;
         }
       }
 
@@ -1869,16 +1821,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           weaponResponseBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1060) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1060;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1060:
-          break;
         }
         return this;
       }
@@ -1910,16 +1858,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
             weaponResponseBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1060) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1060;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1060:
-          break;
         }
         return this;
       }
@@ -1981,16 +1925,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1060) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1060;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1060:
-          break;
         }
         onChanged();
         return weaponResponseBuilder_;
@@ -2002,16 +1942,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         input.readMessage(
             internalGetWeaponResponseFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1060) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1060;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 1060:
-          break;
         }
       }
 
@@ -2054,16 +1990,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           elementReliquaryResponseBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1239) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1239;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 1239:
-          break;
         }
         return this;
       }
@@ -2095,16 +2027,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
             elementReliquaryResponseBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1239) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1239;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 1239:
-          break;
         }
         return this;
       }
@@ -2166,16 +2094,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1239) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1239;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 1239:
-          break;
         }
         onChanged();
         return elementReliquaryResponseBuilder_;
@@ -2187,16 +2111,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         input.readMessage(
             internalGetElementReliquaryResponseFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1239) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1239;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 1239:
-          break;
         }
       }
 
@@ -2239,16 +2159,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           elementReliquarySetResponseBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1657) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1657;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 1657:
-          break;
         }
         return this;
       }
@@ -2280,16 +2196,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
             elementReliquarySetResponseBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1657) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1657;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 1657:
-          break;
         }
         return this;
       }
@@ -2351,16 +2263,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1657) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1657;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 1657:
-          break;
         }
         onChanged();
         return elementReliquarySetResponseBuilder_;
@@ -2372,16 +2280,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         input.readMessage(
             internalGetElementReliquarySetResponseFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1657) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1657;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 1657:
-          break;
         }
       }
 
@@ -2424,16 +2328,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         } else {
           skillResponseBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1792) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1792;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 1792:
-          break;
         }
         return this;
       }
@@ -2465,16 +2365,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
             skillResponseBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1792) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1792;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 1792:
-          break;
         }
         return this;
       }
@@ -2536,16 +2432,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1792) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1792;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 1792:
-          break;
         }
         onChanged();
         return skillResponseBuilder_;
@@ -2557,16 +2449,12 @@ public final class GetGameplayRecommendationRspOuterClass extends com.google.pro
         input.readMessage(
             internalGetSkillResponseFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 1792) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 1792;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 1792:
-          break;
         }
       }
 

@@ -739,16 +739,12 @@ public final class GetSearchUgcInfoRspOuterClass extends com.google.protobuf.Gen
         } else {
           musicInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 8:
-          break;
         }
         return this;
       }
@@ -780,16 +776,12 @@ public final class GetSearchUgcInfoRspOuterClass extends com.google.protobuf.Gen
             musicInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 8:
-          break;
         }
         return this;
       }
@@ -851,16 +843,12 @@ public final class GetSearchUgcInfoRspOuterClass extends com.google.protobuf.Gen
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 8:
-          break;
         }
         onChanged();
         return musicInfoBuilder_;
@@ -872,16 +860,12 @@ public final class GetSearchUgcInfoRspOuterClass extends com.google.protobuf.Gen
         input.readMessage(
             internalGetMusicInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 8) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 8;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 8:
-          break;
         }
       }
 

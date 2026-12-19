@@ -34587,16 +34587,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
           } else {
             textSpriteFrameBuilder_.setMessage(value);
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 62) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 62;
             bitField0_ |= 0x00008000;
-          // fall through
-          case 62:
-            break;
           }
           return this;
         }
@@ -34628,16 +34624,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
               textSpriteFrameBuilder_.setMessage(value);
             }
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 62) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 62;
             bitField0_ |= 0x00008000;
-          // fall through
-          case 62:
-            break;
           }
           return this;
         }
@@ -34699,16 +34691,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                     isClean());
             detail_ = null;
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 62) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 62;
             bitField0_ |= 0x00008000;
-          // fall through
-          case 62:
-            break;
           }
           onChanged();
           return textSpriteFrameBuilder_;
@@ -34720,16 +34708,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
           input.readMessage(
               internalGetTextSpriteFrameFieldBuilder().getBuilder(),
               extensionRegistry);
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 62) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 62;
             bitField0_ |= 0x00008000;
-          // fall through
-          case 62:
-            break;
           }
         }
 
@@ -37021,16 +37005,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
           } else {
             readTransformBuilder_.setMessage(value);
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 11) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 11;
             bitField0_ |= 0x00000002;
-          // fall through
-          case 11:
-            break;
           }
           return this;
         }
@@ -37062,16 +37042,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
               readTransformBuilder_.setMessage(value);
             }
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 11) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 11;
             bitField0_ |= 0x00000002;
-          // fall through
-          case 11:
-            break;
           }
           return this;
         }
@@ -37133,16 +37109,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                     isClean());
             detail_ = null;
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 11) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 11;
             bitField0_ |= 0x00000002;
-          // fall through
-          case 11:
-            break;
           }
           onChanged();
           return readTransformBuilder_;
@@ -37154,16 +37126,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
           input.readMessage(
               internalGetReadTransformFieldBuilder().getBuilder(),
               extensionRegistry);
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 11) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 11;
             bitField0_ |= 0x00000002;
-          // fall through
-          case 11:
-            break;
           }
         }
 
@@ -37206,16 +37174,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
           } else {
             editTransformBuilder_.setMessage(value);
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 12) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 12;
             bitField0_ |= 0x00000004;
-          // fall through
-          case 12:
-            break;
           }
           return this;
         }
@@ -37247,16 +37211,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
               editTransformBuilder_.setMessage(value);
             }
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 12) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 12;
             bitField0_ |= 0x00000004;
-          // fall through
-          case 12:
-            break;
           }
           return this;
         }
@@ -37318,16 +37278,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                     isClean());
             detail_ = null;
           }
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 12) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 12;
             bitField0_ |= 0x00000004;
-          // fall through
-          case 12:
-            break;
           }
           onChanged();
           return editTransformBuilder_;
@@ -37339,16 +37295,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
           input.readMessage(
               internalGetEditTransformFieldBuilder().getBuilder(),
               extensionRegistry);
-          switch (detailCase_) {
-          default:
-            clearDetailHasBits();
-          // fall through
-          case 0:
+          if (detailCase_ != 12) {
+            if (detailCase_ != 0) {
+              clearDetailHasBits();
+            }
             detailCase_ = 12;
             bitField0_ |= 0x00000004;
-          // fall through
-          case 12:
-            break;
           }
         }
 
@@ -46667,16 +46619,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           skillSettingBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -46708,16 +46656,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             skillSettingBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -46779,16 +46723,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return skillSettingBuilder_;
@@ -46800,16 +46740,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetSkillSettingFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -46852,16 +46788,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           factionSettingBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -46893,16 +46825,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             factionSettingBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -46964,16 +46892,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return factionSettingBuilder_;
@@ -46985,16 +46909,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetFactionSettingFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -47037,16 +46957,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           transformSettingBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -47078,16 +46994,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             transformSettingBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -47149,16 +47061,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return transformSettingBuilder_;
@@ -47170,16 +47078,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetTransformSettingFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -47222,16 +47126,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           activeControlSettingBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -47263,16 +47163,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             activeControlSettingBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -47334,16 +47230,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return activeControlSettingBuilder_;
@@ -47355,16 +47247,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetActiveControlSettingFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
       }
 
@@ -47407,16 +47295,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           groupControlTransSettingBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -47448,16 +47332,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             groupControlTransSettingBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -47519,16 +47399,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         onChanged();
         return groupControlTransSettingBuilder_;
@@ -47540,16 +47416,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetGroupControlTransSettingFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
       }
 
@@ -47592,16 +47464,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           skillButtonSettingBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -47633,16 +47501,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             skillButtonSettingBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -47704,16 +47568,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
         onChanged();
         return skillButtonSettingBuilder_;
@@ -47725,16 +47585,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetSkillButtonSettingFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
       }
 
@@ -47777,16 +47633,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           layoutApplyDutySettingBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -47818,16 +47670,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             layoutApplyDutySettingBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -47889,16 +47737,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
         onChanged();
         return layoutApplyDutySettingBuilder_;
@@ -47910,16 +47754,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetLayoutApplyDutySettingFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
       }
 
@@ -47962,16 +47802,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           popupWindowBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -48003,16 +47839,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             popupWindowBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -48074,16 +47906,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 18:
-          break;
         }
         onChanged();
         return popupWindowBuilder_;
@@ -48095,16 +47923,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetPopupWindowFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 18:
-          break;
         }
       }
 
@@ -48147,16 +47971,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           textFrameBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 19:
-          break;
         }
         return this;
       }
@@ -48188,16 +48008,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             textFrameBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 19:
-          break;
         }
         return this;
       }
@@ -48259,16 +48075,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 19:
-          break;
         }
         onChanged();
         return textFrameBuilder_;
@@ -48280,16 +48092,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetTextFrameFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 19:
-          break;
         }
       }
 
@@ -48332,16 +48140,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           progressBarBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 20:
-          break;
         }
         return this;
       }
@@ -48373,16 +48177,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             progressBarBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 20:
-          break;
         }
         return this;
       }
@@ -48444,16 +48244,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 20:
-          break;
         }
         onChanged();
         return progressBarBuilder_;
@@ -48465,16 +48261,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetProgressBarFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 20:
-          break;
         }
       }
 
@@ -48517,16 +48309,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           timerBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -48558,16 +48346,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             timerBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -48629,16 +48413,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
         onChanged();
         return timerBuilder_;
@@ -48650,16 +48430,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetTimerFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
       }
 
@@ -48702,16 +48478,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           scoreBoardBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -48743,16 +48515,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             scoreBoardBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -48814,16 +48582,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 22:
-          break;
         }
         onChanged();
         return scoreBoardBuilder_;
@@ -48835,16 +48599,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetScoreBoardFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 22:
-          break;
         }
       }
 
@@ -48887,16 +48647,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           optionSelectorBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 23:
-          break;
         }
         return this;
       }
@@ -48928,16 +48684,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             optionSelectorBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 23:
-          break;
         }
         return this;
       }
@@ -48999,16 +48751,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 23:
-          break;
         }
         onChanged();
         return optionSelectorBuilder_;
@@ -49020,16 +48768,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetOptionSelectorFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 23:
-          break;
         }
       }
 
@@ -49072,16 +48816,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           optionSeletorItemBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 24:
-          break;
         }
         return this;
       }
@@ -49113,16 +48853,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             optionSeletorItemBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 24:
-          break;
         }
         return this;
       }
@@ -49184,16 +48920,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 24:
-          break;
         }
         onChanged();
         return optionSeletorItemBuilder_;
@@ -49205,16 +48937,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetOptionSeletorItemFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 24:
-          break;
         }
       }
 
@@ -49257,16 +48985,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           optionSelectorUnknownItemBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 25:
-          break;
         }
         return this;
       }
@@ -49298,16 +49022,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             optionSelectorUnknownItemBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 25:
-          break;
         }
         return this;
       }
@@ -49369,16 +49089,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 25:
-          break;
         }
         onChanged();
         return optionSelectorUnknownItemBuilder_;
@@ -49390,16 +49106,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetOptionSelectorUnknownItemFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 25:
-          break;
         }
       }
 
@@ -49442,16 +49154,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           optionSelectorItemLibBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 26:
-          break;
         }
         return this;
       }
@@ -49483,16 +49191,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             optionSelectorItemLibBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 26:
-          break;
         }
         return this;
       }
@@ -49554,16 +49258,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 26:
-          break;
         }
         onChanged();
         return optionSelectorItemLibBuilder_;
@@ -49575,16 +49275,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetOptionSelectorItemLibFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 26:
-          break;
         }
       }
 
@@ -49627,16 +49323,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           minimapSettingBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 27:
-          break;
         }
         return this;
       }
@@ -49668,16 +49360,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             minimapSettingBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 27:
-          break;
         }
         return this;
       }
@@ -49739,16 +49427,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 27:
-          break;
         }
         onChanged();
         return minimapSettingBuilder_;
@@ -49760,16 +49444,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetMinimapSettingFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 27:
-          break;
         }
       }
 
@@ -49812,16 +49492,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           itemSlotSettingBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 28:
-          break;
         }
         return this;
       }
@@ -49853,16 +49529,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             itemSlotSettingBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 28:
-          break;
         }
         return this;
       }
@@ -49924,16 +49596,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 28:
-          break;
         }
         onChanged();
         return itemSlotSettingBuilder_;
@@ -49945,16 +49613,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetItemSlotSettingFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 28:
-          break;
         }
       }
 
@@ -49997,16 +49661,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           classicModeSkillButtonSettingBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 29:
-          break;
         }
         return this;
       }
@@ -50038,16 +49698,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             classicModeSkillButtonSettingBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 29:
-          break;
         }
         return this;
       }
@@ -50109,16 +49765,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 29:
-          break;
         }
         onChanged();
         return classicModeSkillButtonSettingBuilder_;
@@ -50130,16 +49782,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetClassicModeSkillButtonSettingFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 29:
-          break;
         }
       }
 
@@ -50182,16 +49830,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           joypadNavigationSettingBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 30:
-          break;
         }
         return this;
       }
@@ -50223,16 +49867,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             joypadNavigationSettingBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 30:
-          break;
         }
         return this;
       }
@@ -50294,16 +49934,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 30:
-          break;
         }
         onChanged();
         return joypadNavigationSettingBuilder_;
@@ -50315,16 +49951,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetJoypadNavigationSettingFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 30:
-          break;
         }
       }
 
@@ -50367,16 +49999,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           imageSettingBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 31:
-          break;
         }
         return this;
       }
@@ -50408,16 +50036,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             imageSettingBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 31:
-          break;
         }
         return this;
       }
@@ -50479,16 +50103,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 31:
-          break;
         }
         onChanged();
         return imageSettingBuilder_;
@@ -50500,16 +50120,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetImageSettingFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 31:
-          break;
         }
       }
 
@@ -50552,16 +50168,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           effectSettingBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 32:
-          break;
         }
         return this;
       }
@@ -50593,16 +50205,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             effectSettingBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 32:
-          break;
         }
         return this;
       }
@@ -50664,16 +50272,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 32:
-          break;
         }
         onChanged();
         return effectSettingBuilder_;
@@ -50685,16 +50289,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetEffectSettingFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 32:
-          break;
         }
       }
 
@@ -50737,16 +50337,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           windowFrameOuterBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 33:
-          break;
         }
         return this;
       }
@@ -50778,16 +50374,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             windowFrameOuterBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 33:
-          break;
         }
         return this;
       }
@@ -50849,16 +50441,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 33:
-          break;
         }
         onChanged();
         return windowFrameOuterBuilder_;
@@ -50870,16 +50458,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetWindowFrameOuterFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 33:
-          break;
         }
       }
 
@@ -50922,16 +50506,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           windowFrameValueBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 34:
-          break;
         }
         return this;
       }
@@ -50963,16 +50543,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             windowFrameValueBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 34:
-          break;
         }
         return this;
       }
@@ -51034,16 +50610,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 34:
-          break;
         }
         onChanged();
         return windowFrameValueBuilder_;
@@ -51055,16 +50627,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetWindowFrameValueFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 34:
-          break;
         }
       }
 
@@ -51107,16 +50675,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           windowFrameBackGroundBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 35:
-          break;
         }
         return this;
       }
@@ -51148,16 +50712,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             windowFrameBackGroundBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 35:
-          break;
         }
         return this;
       }
@@ -51219,16 +50779,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 35:
-          break;
         }
         onChanged();
         return windowFrameBackGroundBuilder_;
@@ -51240,16 +50796,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetWindowFrameBackGroundFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 35:
-          break;
         }
       }
 
@@ -51292,16 +50844,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           windowFramePageMainBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 36:
-          break;
         }
         return this;
       }
@@ -51333,16 +50881,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             windowFramePageMainBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 36:
-          break;
         }
         return this;
       }
@@ -51404,16 +50948,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 36:
-          break;
         }
         onChanged();
         return windowFramePageMainBuilder_;
@@ -51425,16 +50965,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetWindowFramePageMainFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 36:
-          break;
         }
       }
 
@@ -51477,16 +51013,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           windowFramePageSingleBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 37:
-          break;
         }
         return this;
       }
@@ -51518,16 +51050,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             windowFramePageSingleBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 37:
-          break;
         }
         return this;
       }
@@ -51589,16 +51117,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 37:
-          break;
         }
         onChanged();
         return windowFramePageSingleBuilder_;
@@ -51610,16 +51134,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetWindowFramePageSingleFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 37:
-          break;
         }
       }
 
@@ -51662,16 +51182,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           textSpriteFrameBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 38) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 38;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 38:
-          break;
         }
         return this;
       }
@@ -51703,16 +51219,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             textSpriteFrameBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 38) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 38;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 38:
-          break;
         }
         return this;
       }
@@ -51774,16 +51286,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 38) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 38;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 38:
-          break;
         }
         onChanged();
         return textSpriteFrameBuilder_;
@@ -51795,16 +51303,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetTextSpriteFrameFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 38) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 38;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 38:
-          break;
         }
       }
 
@@ -51847,16 +51351,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           windowFrameTabBaseBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 39) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 39;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 39:
-          break;
         }
         return this;
       }
@@ -51888,16 +51388,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             windowFrameTabBaseBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 39) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 39;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 39:
-          break;
         }
         return this;
       }
@@ -51959,16 +51455,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 39) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 39;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 39:
-          break;
         }
         onChanged();
         return windowFrameTabBaseBuilder_;
@@ -51980,16 +51472,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetWindowFrameTabBaseFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 39) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 39;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 39:
-          break;
         }
       }
 
@@ -52032,16 +51520,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           windowFrameTabItemListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 40:
-          break;
         }
         return this;
       }
@@ -52073,16 +51557,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             windowFrameTabItemListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 40:
-          break;
         }
         return this;
       }
@@ -52144,16 +51624,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 40:
-          break;
         }
         onChanged();
         return windowFrameTabItemListBuilder_;
@@ -52165,16 +51641,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetWindowFrameTabItemListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 40:
-          break;
         }
       }
 
@@ -52217,16 +51689,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           windowFrameTabInteractBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 41) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 41;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 41:
-          break;
         }
         return this;
       }
@@ -52258,16 +51726,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             windowFrameTabInteractBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 41) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 41;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 41:
-          break;
         }
         return this;
       }
@@ -52329,16 +51793,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 41) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 41;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 41:
-          break;
         }
         onChanged();
         return windowFrameTabInteractBuilder_;
@@ -52350,16 +51810,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetWindowFrameTabInteractFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 41) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 41;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 41:
-          break;
         }
       }
 
@@ -52402,16 +51858,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           windowFrameTabStyleBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 42) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 42;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 42:
-          break;
         }
         return this;
       }
@@ -52443,16 +51895,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             windowFrameTabStyleBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 42) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 42;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 42:
-          break;
         }
         return this;
       }
@@ -52514,16 +51962,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 42) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 42;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 42:
-          break;
         }
         onChanged();
         return windowFrameTabStyleBuilder_;
@@ -52535,16 +51979,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetWindowFrameTabStyleFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 42) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 42;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 42:
-          break;
         }
       }
 
@@ -52587,16 +52027,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           customButtonStyleBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 43) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 43;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 43:
-          break;
         }
         return this;
       }
@@ -52628,16 +52064,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             customButtonStyleBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 43) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 43;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 43:
-          break;
         }
         return this;
       }
@@ -52699,16 +52131,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 43) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 43;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 43:
-          break;
         }
         onChanged();
         return customButtonStyleBuilder_;
@@ -52720,16 +52148,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetCustomButtonStyleFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 43) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 43;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 43:
-          break;
         }
       }
 
@@ -52772,16 +52196,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           customButtonFeatureBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 44) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 44;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 44:
-          break;
         }
         return this;
       }
@@ -52813,16 +52233,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             customButtonFeatureBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 44) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 44;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 44:
-          break;
         }
         return this;
       }
@@ -52884,16 +52300,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 44) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 44;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 44:
-          break;
         }
         onChanged();
         return customButtonFeatureBuilder_;
@@ -52905,16 +52317,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetCustomButtonFeatureFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 44) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 44;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 44:
-          break;
         }
       }
 
@@ -52957,16 +52365,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           graphicCastRegionBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 45) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 45;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 45:
-          break;
         }
         return this;
       }
@@ -52998,16 +52402,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             graphicCastRegionBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 45) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 45;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 45:
-          break;
         }
         return this;
       }
@@ -53069,16 +52469,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 45) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 45;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 45:
-          break;
         }
         onChanged();
         return graphicCastRegionBuilder_;
@@ -53090,16 +52486,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetGraphicCastRegionFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 45) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 45;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 45:
-          break;
         }
       }
 
@@ -53142,16 +52534,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           eleGroupBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 46) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 46;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 46:
-          break;
         }
         return this;
       }
@@ -53183,16 +52571,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             eleGroupBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 46) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 46;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 46:
-          break;
         }
         return this;
       }
@@ -53254,16 +52638,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 46) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 46;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 46:
-          break;
         }
         onChanged();
         return eleGroupBuilder_;
@@ -53275,16 +52655,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetEleGroupFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 46) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 46;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 46:
-          break;
         }
       }
 
@@ -53327,16 +52703,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           maskBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 47) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 47;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 47:
-          break;
         }
         return this;
       }
@@ -53368,16 +52740,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             maskBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 47) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 47;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 47:
-          break;
         }
         return this;
       }
@@ -53439,16 +52807,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 47) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 47;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 47:
-          break;
         }
         onChanged();
         return maskBuilder_;
@@ -53460,16 +52824,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetMaskFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 47) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 47;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 47:
-          break;
         }
       }
 
@@ -53512,16 +52872,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           windowFrameStyleListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 48) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 48;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 48:
-          break;
         }
         return this;
       }
@@ -53553,16 +52909,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             windowFrameStyleListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 48) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 48;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 48:
-          break;
         }
         return this;
       }
@@ -53624,16 +52976,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 48) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 48;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 48:
-          break;
         }
         onChanged();
         return windowFrameStyleListBuilder_;
@@ -53645,16 +52993,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetWindowFrameStyleListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 48) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 48;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 48:
-          break;
         }
       }
 
@@ -53697,16 +53041,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           screenEffectSettingBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 49) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 49;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 49:
-          break;
         }
         return this;
       }
@@ -53738,16 +53078,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             screenEffectSettingBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 49) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 49;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 49:
-          break;
         }
         return this;
       }
@@ -53809,16 +53145,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 49) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 49;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 49:
-          break;
         }
         onChanged();
         return screenEffectSettingBuilder_;
@@ -53830,16 +53162,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetScreenEffectSettingFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 49) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 49;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 49:
-          break;
         }
       }
 
@@ -53882,16 +53210,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           windowFrameDragListBaseBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 50) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 50;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 50:
-          break;
         }
         return this;
       }
@@ -53923,16 +53247,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             windowFrameDragListBaseBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 50) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 50;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 50:
-          break;
         }
         return this;
       }
@@ -53994,16 +53314,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 50) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 50;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 50:
-          break;
         }
         onChanged();
         return windowFrameDragListBaseBuilder_;
@@ -54015,16 +53331,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetWindowFrameDragListBaseFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 50) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 50;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 50:
-          break;
         }
       }
 
@@ -54067,16 +53379,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           customToggleStyleBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 51) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 51;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 51:
-          break;
         }
         return this;
       }
@@ -54108,16 +53416,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             customToggleStyleBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 51) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 51;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 51:
-          break;
         }
         return this;
       }
@@ -54179,16 +53483,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 51) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 51;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 51:
-          break;
         }
         onChanged();
         return customToggleStyleBuilder_;
@@ -54200,16 +53500,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetCustomToggleStyleFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 51) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 51;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 51:
-          break;
         }
       }
 
@@ -54252,16 +53548,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           customToggleFeatureBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 52) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 52;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 52:
-          break;
         }
         return this;
       }
@@ -54293,16 +53585,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             customToggleFeatureBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 52) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 52;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 52:
-          break;
         }
         return this;
       }
@@ -54364,16 +53652,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 52) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 52;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 52:
-          break;
         }
         onChanged();
         return customToggleFeatureBuilder_;
@@ -54385,16 +53669,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetCustomToggleFeatureFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 52) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 52;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 52:
-          break;
         }
       }
 
@@ -54437,16 +53717,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           windowFramePageCloseButtonBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 53) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 53;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 53:
-          break;
         }
         return this;
       }
@@ -54478,16 +53754,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             windowFramePageCloseButtonBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 53) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 53;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 53:
-          break;
         }
         return this;
       }
@@ -54549,16 +53821,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 53) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 53;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 53:
-          break;
         }
         onChanged();
         return windowFramePageCloseButtonBuilder_;
@@ -54570,16 +53838,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetWindowFramePageCloseButtonFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 53) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 53;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 53:
-          break;
         }
       }
 
@@ -54622,16 +53886,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           windowFrameSpecialListListenerBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 54) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 54;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 54:
-          break;
         }
         return this;
       }
@@ -54663,16 +53923,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             windowFrameSpecialListListenerBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 54) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 54;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 54:
-          break;
         }
         return this;
       }
@@ -54734,16 +53990,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 54) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 54;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 54:
-          break;
         }
         onChanged();
         return windowFrameSpecialListListenerBuilder_;
@@ -54755,16 +54007,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetWindowFrameSpecialListListenerFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 54) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 54;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 54:
-          break;
         }
       }
 
@@ -54807,16 +54055,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           windowFrameSpecialContainerVisibilityBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 55) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 55;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 55:
-          break;
         }
         return this;
       }
@@ -54848,16 +54092,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             windowFrameSpecialContainerVisibilityBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 55) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 55;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 55:
-          break;
         }
         return this;
       }
@@ -54919,16 +54159,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 55) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 55;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 55:
-          break;
         }
         onChanged();
         return windowFrameSpecialContainerVisibilityBuilder_;
@@ -54940,16 +54176,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetWindowFrameSpecialContainerVisibilityFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 55) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 55;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 55:
-          break;
         }
       }
 
@@ -54992,16 +54224,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           windowFrameSpecialWidgetVisibilityBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 56) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 56;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 56:
-          break;
         }
         return this;
       }
@@ -55033,16 +54261,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             windowFrameSpecialWidgetVisibilityBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 56) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 56;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 56:
-          break;
         }
         return this;
       }
@@ -55104,16 +54328,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 56) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 56;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 56:
-          break;
         }
         onChanged();
         return windowFrameSpecialWidgetVisibilityBuilder_;
@@ -55125,16 +54345,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetWindowFrameSpecialWidgetVisibilityFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 56) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 56;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 56:
-          break;
         }
       }
 
@@ -55177,16 +54393,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           windowFrameDragTextFrameBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 57) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 57;
           bitField1_ |= 0x00020000;
-        // fall through
-        case 57:
-          break;
         }
         return this;
       }
@@ -55218,16 +54430,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             windowFrameDragTextFrameBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 57) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 57;
           bitField1_ |= 0x00020000;
-        // fall through
-        case 57:
-          break;
         }
         return this;
       }
@@ -55289,16 +54497,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 57) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 57;
           bitField1_ |= 0x00020000;
-        // fall through
-        case 57:
-          break;
         }
         onChanged();
         return windowFrameDragTextFrameBuilder_;
@@ -55310,16 +54514,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetWindowFrameDragTextFrameFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 57) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 57;
           bitField1_ |= 0x00020000;
-        // fall through
-        case 57:
-          break;
         }
       }
 
@@ -55362,16 +54562,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           progressBarStyleBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 58) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 58;
           bitField1_ |= 0x00040000;
-        // fall through
-        case 58:
-          break;
         }
         return this;
       }
@@ -55403,16 +54599,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             progressBarStyleBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 58) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 58;
           bitField1_ |= 0x00040000;
-        // fall through
-        case 58:
-          break;
         }
         return this;
       }
@@ -55474,16 +54666,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 58) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 58;
           bitField1_ |= 0x00040000;
-        // fall through
-        case 58:
-          break;
         }
         onChanged();
         return progressBarStyleBuilder_;
@@ -55495,16 +54683,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetProgressBarStyleFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 58) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 58;
           bitField1_ |= 0x00040000;
-        // fall through
-        case 58:
-          break;
         }
       }
 
@@ -55547,16 +54731,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           progressBarFeatureBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 59) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 59;
           bitField1_ |= 0x00080000;
-        // fall through
-        case 59:
-          break;
         }
         return this;
       }
@@ -55588,16 +54768,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             progressBarFeatureBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 59) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 59;
           bitField1_ |= 0x00080000;
-        // fall through
-        case 59:
-          break;
         }
         return this;
       }
@@ -55659,16 +54835,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 59) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 59;
           bitField1_ |= 0x00080000;
-        // fall through
-        case 59:
-          break;
         }
         onChanged();
         return progressBarFeatureBuilder_;
@@ -55680,16 +54852,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetProgressBarFeatureFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 59) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 59;
           bitField1_ |= 0x00080000;
-        // fall through
-        case 59:
-          break;
         }
       }
 
@@ -55732,16 +54900,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           windowFrameToggleContainerVisibilityBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 60) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 60;
           bitField1_ |= 0x00100000;
-        // fall through
-        case 60:
-          break;
         }
         return this;
       }
@@ -55773,16 +54937,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             windowFrameToggleContainerVisibilityBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 60) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 60;
           bitField1_ |= 0x00100000;
-        // fall through
-        case 60:
-          break;
         }
         return this;
       }
@@ -55844,16 +55004,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 60) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 60;
           bitField1_ |= 0x00100000;
-        // fall through
-        case 60:
-          break;
         }
         onChanged();
         return windowFrameToggleContainerVisibilityBuilder_;
@@ -55865,16 +55021,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetWindowFrameToggleContainerVisibilityFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 60) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 60;
           bitField1_ |= 0x00100000;
-        // fall through
-        case 60:
-          break;
         }
       }
 
@@ -55917,16 +55069,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           windowFrameToggleWidgetVisibilityBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 61) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 61;
           bitField1_ |= 0x00200000;
-        // fall through
-        case 61:
-          break;
         }
         return this;
       }
@@ -55958,16 +55106,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             windowFrameToggleWidgetVisibilityBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 61) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 61;
           bitField1_ |= 0x00200000;
-        // fall through
-        case 61:
-          break;
         }
         return this;
       }
@@ -56029,16 +55173,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 61) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 61;
           bitField1_ |= 0x00200000;
-        // fall through
-        case 61:
-          break;
         }
         onChanged();
         return windowFrameToggleWidgetVisibilityBuilder_;
@@ -56050,16 +55190,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetWindowFrameToggleWidgetVisibilityFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 61) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 61;
           bitField1_ |= 0x00200000;
-        // fall through
-        case 61:
-          break;
         }
       }
 
@@ -56102,16 +55238,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           specialNumberBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 62) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 62;
           bitField1_ |= 0x00400000;
-        // fall through
-        case 62:
-          break;
         }
         return this;
       }
@@ -56143,16 +55275,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             specialNumberBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 62) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 62;
           bitField1_ |= 0x00400000;
-        // fall through
-        case 62:
-          break;
         }
         return this;
       }
@@ -56214,16 +55342,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 62) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 62;
           bitField1_ |= 0x00400000;
-        // fall through
-        case 62:
-          break;
         }
         onChanged();
         return specialNumberBuilder_;
@@ -56235,16 +55359,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetSpecialNumberFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 62) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 62;
           bitField1_ |= 0x00400000;
-        // fall through
-        case 62:
-          break;
         }
       }
 
@@ -56287,16 +55407,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           buffListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 63) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 63;
           bitField1_ |= 0x00800000;
-        // fall through
-        case 63:
-          break;
         }
         return this;
       }
@@ -56328,16 +55444,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             buffListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 63) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 63;
           bitField1_ |= 0x00800000;
-        // fall through
-        case 63:
-          break;
         }
         return this;
       }
@@ -56399,16 +55511,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 63) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 63;
           bitField1_ |= 0x00800000;
-        // fall through
-        case 63:
-          break;
         }
         onChanged();
         return buffListBuilder_;
@@ -56420,16 +55528,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetBuffListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 63) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 63;
           bitField1_ |= 0x00800000;
-        // fall through
-        case 63:
-          break;
         }
       }
 
@@ -56472,16 +55576,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           buffListStyleBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 64) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 64;
           bitField1_ |= 0x01000000;
-        // fall through
-        case 64:
-          break;
         }
         return this;
       }
@@ -56513,16 +55613,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             buffListStyleBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 64) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 64;
           bitField1_ |= 0x01000000;
-        // fall through
-        case 64:
-          break;
         }
         return this;
       }
@@ -56584,16 +55680,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 64) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 64;
           bitField1_ |= 0x01000000;
-        // fall through
-        case 64:
-          break;
         }
         onChanged();
         return buffListStyleBuilder_;
@@ -56605,16 +55697,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetBuffListStyleFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 64) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 64;
           bitField1_ |= 0x01000000;
-        // fall through
-        case 64:
-          break;
         }
       }
 
@@ -56657,16 +55745,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           buffListLayoutompBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 65) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 65;
           bitField1_ |= 0x02000000;
-        // fall through
-        case 65:
-          break;
         }
         return this;
       }
@@ -56698,16 +55782,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             buffListLayoutompBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 65) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 65;
           bitField1_ |= 0x02000000;
-        // fall through
-        case 65:
-          break;
         }
         return this;
       }
@@ -56769,16 +55849,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 65) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 65;
           bitField1_ |= 0x02000000;
-        // fall through
-        case 65:
-          break;
         }
         onChanged();
         return buffListLayoutompBuilder_;
@@ -56790,16 +55866,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetBuffListLayoutompFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 65) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 65;
           bitField1_ |= 0x02000000;
-        // fall through
-        case 65:
-          break;
         }
       }
 
@@ -56842,16 +55914,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           buffListValueBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 66) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 66;
           bitField1_ |= 0x04000000;
-        // fall through
-        case 66:
-          break;
         }
         return this;
       }
@@ -56883,16 +55951,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             buffListValueBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 66) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 66;
           bitField1_ |= 0x04000000;
-        // fall through
-        case 66:
-          break;
         }
         return this;
       }
@@ -56954,16 +56018,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 66) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 66;
           bitField1_ |= 0x04000000;
-        // fall through
-        case 66:
-          break;
         }
         onChanged();
         return buffListValueBuilder_;
@@ -56975,16 +56035,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetBuffListValueFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 66) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 66;
           bitField1_ |= 0x04000000;
-        // fall through
-        case 66:
-          break;
         }
       }
 
@@ -57027,16 +56083,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           buffListItemListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 67) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 67;
           bitField1_ |= 0x08000000;
-        // fall through
-        case 67:
-          break;
         }
         return this;
       }
@@ -57068,16 +56120,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             buffListItemListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 67) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 67;
           bitField1_ |= 0x08000000;
-        // fall through
-        case 67:
-          break;
         }
         return this;
       }
@@ -57139,16 +56187,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 67) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 67;
           bitField1_ |= 0x08000000;
-        // fall through
-        case 67:
-          break;
         }
         onChanged();
         return buffListItemListBuilder_;
@@ -57160,16 +56204,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetBuffListItemListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 67) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 67;
           bitField1_ |= 0x08000000;
-        // fall through
-        case 67:
-          break;
         }
       }
 
@@ -57212,16 +56252,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           msgQueueBaseBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 68) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 68;
           bitField1_ |= 0x10000000;
-        // fall through
-        case 68:
-          break;
         }
         return this;
       }
@@ -57253,16 +56289,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             msgQueueBaseBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 68) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 68;
           bitField1_ |= 0x10000000;
-        // fall through
-        case 68:
-          break;
         }
         return this;
       }
@@ -57324,16 +56356,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 68) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 68;
           bitField1_ |= 0x10000000;
-        // fall through
-        case 68:
-          break;
         }
         onChanged();
         return msgQueueBaseBuilder_;
@@ -57345,16 +56373,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetMsgQueueBaseFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 68) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 68;
           bitField1_ |= 0x10000000;
-        // fall through
-        case 68:
-          break;
         }
       }
 
@@ -57397,16 +56421,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           msgQueueStyleListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 69) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 69;
           bitField1_ |= 0x20000000;
-        // fall through
-        case 69:
-          break;
         }
         return this;
       }
@@ -57438,16 +56458,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             msgQueueStyleListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 69) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 69;
           bitField1_ |= 0x20000000;
-        // fall through
-        case 69:
-          break;
         }
         return this;
       }
@@ -57509,16 +56525,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 69) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 69;
           bitField1_ |= 0x20000000;
-        // fall through
-        case 69:
-          break;
         }
         onChanged();
         return msgQueueStyleListBuilder_;
@@ -57530,16 +56542,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetMsgQueueStyleListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 69) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 69;
           bitField1_ |= 0x20000000;
-        // fall through
-        case 69:
-          break;
         }
       }
 
@@ -57582,16 +56590,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           msgQueueValueBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 70) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 70;
           bitField1_ |= 0x40000000;
-        // fall through
-        case 70:
-          break;
         }
         return this;
       }
@@ -57623,16 +56627,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             msgQueueValueBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 70) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 70;
           bitField1_ |= 0x40000000;
-        // fall through
-        case 70:
-          break;
         }
         return this;
       }
@@ -57694,16 +56694,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 70) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 70;
           bitField1_ |= 0x40000000;
-        // fall through
-        case 70:
-          break;
         }
         onChanged();
         return msgQueueValueBuilder_;
@@ -57715,16 +56711,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetMsgQueueValueFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 70) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 70;
           bitField1_ |= 0x40000000;
-        // fall through
-        case 70:
-          break;
         }
       }
 
@@ -57767,16 +56759,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           msgQueueItemListBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 71) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 71;
           bitField1_ |= 0x80000000;
-        // fall through
-        case 71:
-          break;
         }
         return this;
       }
@@ -57808,16 +56796,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             msgQueueItemListBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 71) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 71;
           bitField1_ |= 0x80000000;
-        // fall through
-        case 71:
-          break;
         }
         return this;
       }
@@ -57879,16 +56863,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 71) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 71;
           bitField1_ |= 0x80000000;
-        // fall through
-        case 71:
-          break;
         }
         onChanged();
         return msgQueueItemListBuilder_;
@@ -57900,16 +56880,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetMsgQueueItemListFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 71) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 71;
           bitField1_ |= 0x80000000;
-        // fall through
-        case 71:
-          break;
         }
       }
 
@@ -57952,16 +56928,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           creatorSubscribeButtonBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 72) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 72;
           bitField2_ |= 0x00000001;
-        // fall through
-        case 72:
-          break;
         }
         return this;
       }
@@ -57993,16 +56965,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             creatorSubscribeButtonBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 72) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 72;
           bitField2_ |= 0x00000001;
-        // fall through
-        case 72:
-          break;
         }
         return this;
       }
@@ -58064,16 +57032,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 72) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 72;
           bitField2_ |= 0x00000001;
-        // fall through
-        case 72:
-          break;
         }
         onChanged();
         return creatorSubscribeButtonBuilder_;
@@ -58085,16 +57049,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetCreatorSubscribeButtonFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 72) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 72;
           bitField2_ |= 0x00000001;
-        // fall through
-        case 72:
-          break;
         }
       }
 
@@ -58137,16 +57097,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           clientUirootBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 73) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 73;
           bitField2_ |= 0x00000002;
-        // fall through
-        case 73:
-          break;
         }
         return this;
       }
@@ -58178,16 +57134,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             clientUirootBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 73) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 73;
           bitField2_ |= 0x00000002;
-        // fall through
-        case 73:
-          break;
         }
         return this;
       }
@@ -58249,16 +57201,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 73) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 73;
           bitField2_ |= 0x00000002;
-        // fall through
-        case 73:
-          break;
         }
         onChanged();
         return clientUirootBuilder_;
@@ -58270,16 +57218,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetClientUirootFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 73) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 73;
           bitField2_ |= 0x00000002;
-        // fall through
-        case 73:
-          break;
         }
       }
 
@@ -58322,16 +57266,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           clientUinodeBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 74) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 74;
           bitField2_ |= 0x00000004;
-        // fall through
-        case 74:
-          break;
         }
         return this;
       }
@@ -58363,16 +57303,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             clientUinodeBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 74) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 74;
           bitField2_ |= 0x00000004;
-        // fall through
-        case 74:
-          break;
         }
         return this;
       }
@@ -58434,16 +57370,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 74) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 74;
           bitField2_ |= 0x00000004;
-        // fall through
-        case 74:
-          break;
         }
         onChanged();
         return clientUinodeBuilder_;
@@ -58455,16 +57387,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetClientUinodeFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 74) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 74;
           bitField2_ |= 0x00000004;
-        // fall through
-        case 74:
-          break;
         }
       }
 
@@ -58507,16 +57435,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           clientUitextBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 75) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 75;
           bitField2_ |= 0x00000008;
-        // fall through
-        case 75:
-          break;
         }
         return this;
       }
@@ -58548,16 +57472,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             clientUitextBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 75) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 75;
           bitField2_ |= 0x00000008;
-        // fall through
-        case 75:
-          break;
         }
         return this;
       }
@@ -58619,16 +57539,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 75) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 75;
           bitField2_ |= 0x00000008;
-        // fall through
-        case 75:
-          break;
         }
         onChanged();
         return clientUitextBuilder_;
@@ -58640,16 +57556,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetClientUitextFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 75) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 75;
           bitField2_ |= 0x00000008;
-        // fall through
-        case 75:
-          break;
         }
       }
 
@@ -58692,16 +57604,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           clientUieventHandlerBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 76) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 76;
           bitField2_ |= 0x00000010;
-        // fall through
-        case 76:
-          break;
         }
         return this;
       }
@@ -58733,16 +57641,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             clientUieventHandlerBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 76) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 76;
           bitField2_ |= 0x00000010;
-        // fall through
-        case 76:
-          break;
         }
         return this;
       }
@@ -58804,16 +57708,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 76) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 76;
           bitField2_ |= 0x00000010;
-        // fall through
-        case 76:
-          break;
         }
         onChanged();
         return clientUieventHandlerBuilder_;
@@ -58825,16 +57725,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetClientUieventHandlerFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 76) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 76;
           bitField2_ |= 0x00000010;
-        // fall through
-        case 76:
-          break;
         }
       }
 
@@ -58877,16 +57773,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           clientUiprototypeReferenceBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 77) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 77;
           bitField2_ |= 0x00000020;
-        // fall through
-        case 77:
-          break;
         }
         return this;
       }
@@ -58918,16 +57810,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             clientUiprototypeReferenceBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 77) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 77;
           bitField2_ |= 0x00000020;
-        // fall through
-        case 77:
-          break;
         }
         return this;
       }
@@ -58989,16 +57877,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 77) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 77;
           bitField2_ |= 0x00000020;
-        // fall through
-        case 77:
-          break;
         }
         onChanged();
         return clientUiprototypeReferenceBuilder_;
@@ -59010,16 +57894,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetClientUiprototypeReferenceFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 77) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 77;
           bitField2_ |= 0x00000020;
-        // fall through
-        case 77:
-          break;
         }
       }
 
@@ -59062,16 +57942,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           clientUijoypadNavBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 78) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 78;
           bitField2_ |= 0x00000040;
-        // fall through
-        case 78:
-          break;
         }
         return this;
       }
@@ -59103,16 +57979,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             clientUijoypadNavBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 78) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 78;
           bitField2_ |= 0x00000040;
-        // fall through
-        case 78:
-          break;
         }
         return this;
       }
@@ -59174,16 +58046,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 78) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 78;
           bitField2_ |= 0x00000040;
-        // fall through
-        case 78:
-          break;
         }
         onChanged();
         return clientUijoypadNavBuilder_;
@@ -59195,16 +58063,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetClientUijoypadNavFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 78) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 78;
           bitField2_ |= 0x00000040;
-        // fall through
-        case 78:
-          break;
         }
       }
 
@@ -59247,16 +58111,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           clientUipanelBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 79) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 79;
           bitField2_ |= 0x00000080;
-        // fall through
-        case 79:
-          break;
         }
         return this;
       }
@@ -59288,16 +58148,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             clientUipanelBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 79) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 79;
           bitField2_ |= 0x00000080;
-        // fall through
-        case 79:
-          break;
         }
         return this;
       }
@@ -59359,16 +58215,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 79) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 79;
           bitField2_ |= 0x00000080;
-        // fall through
-        case 79:
-          break;
         }
         onChanged();
         return clientUipanelBuilder_;
@@ -59380,16 +58232,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetClientUipanelFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 79) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 79;
           bitField2_ |= 0x00000080;
-        // fall through
-        case 79:
-          break;
         }
       }
 
@@ -59432,16 +58280,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           clientUigridScrollerBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 80) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 80;
           bitField2_ |= 0x00000100;
-        // fall through
-        case 80:
-          break;
         }
         return this;
       }
@@ -59473,16 +58317,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             clientUigridScrollerBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 80) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 80;
           bitField2_ |= 0x00000100;
-        // fall through
-        case 80:
-          break;
         }
         return this;
       }
@@ -59544,16 +58384,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 80) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 80;
           bitField2_ |= 0x00000100;
-        // fall through
-        case 80:
-          break;
         }
         onChanged();
         return clientUigridScrollerBuilder_;
@@ -59565,16 +58401,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetClientUigridScrollerFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 80) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 80;
           bitField2_ |= 0x00000100;
-        // fall through
-        case 80:
-          break;
         }
       }
 
@@ -59617,16 +58449,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           clientUiencapsulatedButtonBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 81) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 81;
           bitField2_ |= 0x00000200;
-        // fall through
-        case 81:
-          break;
         }
         return this;
       }
@@ -59658,16 +58486,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             clientUiencapsulatedButtonBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 81) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 81;
           bitField2_ |= 0x00000200;
-        // fall through
-        case 81:
-          break;
         }
         return this;
       }
@@ -59729,16 +58553,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 81) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 81;
           bitField2_ |= 0x00000200;
-        // fall through
-        case 81:
-          break;
         }
         onChanged();
         return clientUiencapsulatedButtonBuilder_;
@@ -59750,16 +58570,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetClientUiencapsulatedButtonFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 81) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 81;
           bitField2_ |= 0x00000200;
-        // fall through
-        case 81:
-          break;
         }
       }
 
@@ -59802,16 +58618,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           clientUidragTextBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 82) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 82;
           bitField2_ |= 0x00000400;
-        // fall through
-        case 82:
-          break;
         }
         return this;
       }
@@ -59843,16 +58655,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             clientUidragTextBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 82) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 82;
           bitField2_ |= 0x00000400;
-        // fall through
-        case 82:
-          break;
         }
         return this;
       }
@@ -59914,16 +58722,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 82) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 82;
           bitField2_ |= 0x00000400;
-        // fall through
-        case 82:
-          break;
         }
         onChanged();
         return clientUidragTextBuilder_;
@@ -59935,16 +58739,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetClientUidragTextFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 82) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 82;
           bitField2_ |= 0x00000400;
-        // fall through
-        case 82:
-          break;
         }
       }
 
@@ -59987,16 +58787,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           clientUibuttonHintBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 83) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 83;
           bitField2_ |= 0x00000800;
-        // fall through
-        case 83:
-          break;
         }
         return this;
       }
@@ -60028,16 +58824,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             clientUibuttonHintBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 83) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 83;
           bitField2_ |= 0x00000800;
-        // fall through
-        case 83:
-          break;
         }
         return this;
       }
@@ -60099,16 +58891,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 83) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 83;
           bitField2_ |= 0x00000800;
-        // fall through
-        case 83:
-          break;
         }
         onChanged();
         return clientUibuttonHintBuilder_;
@@ -60120,16 +58908,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetClientUibuttonHintFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 83) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 83;
           bitField2_ |= 0x00000800;
-        // fall through
-        case 83:
-          break;
         }
       }
 
@@ -60172,16 +58956,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           clientUiimageBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 84) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 84;
           bitField2_ |= 0x00001000;
-        // fall through
-        case 84:
-          break;
         }
         return this;
       }
@@ -60213,16 +58993,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             clientUiimageBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 84) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 84;
           bitField2_ |= 0x00001000;
-        // fall through
-        case 84:
-          break;
         }
         return this;
       }
@@ -60284,16 +59060,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 84) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 84;
           bitField2_ |= 0x00001000;
-        // fall through
-        case 84:
-          break;
         }
         onChanged();
         return clientUiimageBuilder_;
@@ -60305,16 +59077,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetClientUiimageFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 84) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 84;
           bitField2_ |= 0x00001000;
-        // fall through
-        case 84:
-          break;
         }
       }
 
@@ -60357,16 +59125,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           clientUimaskBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 85) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 85;
           bitField2_ |= 0x00002000;
-        // fall through
-        case 85:
-          break;
         }
         return this;
       }
@@ -60398,16 +59162,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             clientUimaskBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 85) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 85;
           bitField2_ |= 0x00002000;
-        // fall through
-        case 85:
-          break;
         }
         return this;
       }
@@ -60469,16 +59229,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 85) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 85;
           bitField2_ |= 0x00002000;
-        // fall through
-        case 85:
-          break;
         }
         onChanged();
         return clientUimaskBuilder_;
@@ -60490,16 +59246,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetClientUimaskFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 85) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 85;
           bitField2_ |= 0x00002000;
-        // fall through
-        case 85:
-          break;
         }
       }
 
@@ -60542,16 +59294,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           clientUieffectBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 86) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 86;
           bitField2_ |= 0x00004000;
-        // fall through
-        case 86:
-          break;
         }
         return this;
       }
@@ -60583,16 +59331,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             clientUieffectBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 86) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 86;
           bitField2_ |= 0x00004000;
-        // fall through
-        case 86:
-          break;
         }
         return this;
       }
@@ -60654,16 +59398,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 86) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 86;
           bitField2_ |= 0x00004000;
-        // fall through
-        case 86:
-          break;
         }
         onChanged();
         return clientUieffectBuilder_;
@@ -60675,16 +59415,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetClientUieffectFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 86) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 86;
           bitField2_ |= 0x00004000;
-        // fall through
-        case 86:
-          break;
         }
       }
 
@@ -60727,16 +59463,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         } else {
           clientUiscreenEffectBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 87) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 87;
           bitField2_ |= 0x00008000;
-        // fall through
-        case 87:
-          break;
         }
         return this;
       }
@@ -60768,16 +59500,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
             clientUiscreenEffectBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 87) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 87;
           bitField2_ |= 0x00008000;
-        // fall through
-        case 87:
-          break;
         }
         return this;
       }
@@ -60839,16 +59567,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 87) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 87;
           bitField2_ |= 0x00008000;
-        // fall through
-        case 87:
-          break;
         }
         onChanged();
         return clientUiscreenEffectBuilder_;
@@ -60860,16 +59584,12 @@ public final class BeyondUiComponentConfigOuterClass extends com.google.protobuf
         input.readMessage(
             internalGetClientUiscreenEffectFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 87) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 87;
           bitField2_ |= 0x00008000;
-        // fall through
-        case 87:
-          break;
         }
       }
 

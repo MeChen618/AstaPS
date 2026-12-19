@@ -617,16 +617,12 @@ public final class UgcShortVideoAvatarInfo extends com.google.protobuf.Generated
         } else {
           socialShowAvatarInfoBuilder_.setMessage(value);
         }
-        switch (avatarInfoCase_) {
-        default:
-          clearAvatarInfoHasBits();
-        // fall through
-        case 0:
+        if (avatarInfoCase_ != 1) {
+          if (avatarInfoCase_ != 0) {
+            clearAvatarInfoHasBits();
+          }
           avatarInfoCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         return this;
       }
@@ -658,16 +654,12 @@ public final class UgcShortVideoAvatarInfo extends com.google.protobuf.Generated
             socialShowAvatarInfoBuilder_.setMessage(value);
           }
         }
-        switch (avatarInfoCase_) {
-        default:
-          clearAvatarInfoHasBits();
-        // fall through
-        case 0:
+        if (avatarInfoCase_ != 1) {
+          if (avatarInfoCase_ != 0) {
+            clearAvatarInfoHasBits();
+          }
           avatarInfoCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         return this;
       }
@@ -729,16 +721,12 @@ public final class UgcShortVideoAvatarInfo extends com.google.protobuf.Generated
                   isClean());
           avatarInfo_ = null;
         }
-        switch (avatarInfoCase_) {
-        default:
-          clearAvatarInfoHasBits();
-        // fall through
-        case 0:
+        if (avatarInfoCase_ != 1) {
+          if (avatarInfoCase_ != 0) {
+            clearAvatarInfoHasBits();
+          }
           avatarInfoCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
         onChanged();
         return socialShowAvatarInfoBuilder_;
@@ -750,16 +738,12 @@ public final class UgcShortVideoAvatarInfo extends com.google.protobuf.Generated
         input.readMessage(
             internalGetSocialShowAvatarInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (avatarInfoCase_) {
-        default:
-          clearAvatarInfoHasBits();
-        // fall through
-        case 0:
+        if (avatarInfoCase_ != 1) {
+          if (avatarInfoCase_ != 0) {
+            clearAvatarInfoHasBits();
+          }
           avatarInfoCase_ = 1;
           bitField0_ |= 0x00000001;
-        // fall through
-        case 1:
-          break;
         }
       }
 
@@ -787,16 +771,12 @@ public final class UgcShortVideoAvatarInfo extends com.google.protobuf.Generated
        */
       public Builder setTrialAvatarId(int value) {
 
-        switch (avatarInfoCase_) {
-        default:
-          clearAvatarInfoHasBits();
-        // fall through
-        case 0:
+        if (avatarInfoCase_ != 2) {
+          if (avatarInfoCase_ != 0) {
+            clearAvatarInfoHasBits();
+          }
           avatarInfoCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
         avatarInfo_ = value;
         onChanged();
@@ -819,16 +799,12 @@ public final class UgcShortVideoAvatarInfo extends com.google.protobuf.Generated
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         avatarInfo_ = input.readUInt32();
-        switch (avatarInfoCase_) {
-        default:
-          clearAvatarInfoHasBits();
-        // fall through
-        case 0:
+        if (avatarInfoCase_ != 2) {
+          if (avatarInfoCase_ != 0) {
+            clearAvatarInfoHasBits();
+          }
           avatarInfoCase_ = 2;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 2:
-          break;
         }
       }
 

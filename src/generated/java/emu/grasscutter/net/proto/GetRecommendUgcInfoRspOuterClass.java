@@ -1211,16 +1211,12 @@ public final class GetRecommendUgcInfoRspOuterClass extends com.google.protobuf.
         } else {
           lanV5CardBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -1252,16 +1248,12 @@ public final class GetRecommendUgcInfoRspOuterClass extends com.google.protobuf.
             lanV5CardBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 10:
-          break;
         }
         return this;
       }
@@ -1323,16 +1315,12 @@ public final class GetRecommendUgcInfoRspOuterClass extends com.google.protobuf.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 10:
-          break;
         }
         onChanged();
         return lanV5CardBuilder_;
@@ -1344,16 +1332,12 @@ public final class GetRecommendUgcInfoRspOuterClass extends com.google.protobuf.
         input.readMessage(
             internalGetLanV5CardFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 10) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 10;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 10:
-          break;
         }
       }
 
@@ -1396,16 +1380,12 @@ public final class GetRecommendUgcInfoRspOuterClass extends com.google.protobuf.
         } else {
           musicInfoBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1437,16 +1417,12 @@ public final class GetRecommendUgcInfoRspOuterClass extends com.google.protobuf.
             musicInfoBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -1508,16 +1484,12 @@ public final class GetRecommendUgcInfoRspOuterClass extends com.google.protobuf.
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return musicInfoBuilder_;
@@ -1529,16 +1501,12 @@ public final class GetRecommendUgcInfoRspOuterClass extends com.google.protobuf.
         input.readMessage(
             internalGetMusicInfoFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
       }
 

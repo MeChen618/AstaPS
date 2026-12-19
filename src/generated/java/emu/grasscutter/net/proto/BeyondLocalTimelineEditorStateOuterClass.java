@@ -999,16 +999,12 @@ public final class BeyondLocalTimelineEditorStateOuterClass extends com.google.p
         } else {
           effectBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1040,16 +1036,12 @@ public final class BeyondLocalTimelineEditorStateOuterClass extends com.google.p
             effectBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -1111,16 +1103,12 @@ public final class BeyondLocalTimelineEditorStateOuterClass extends com.google.p
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return effectBuilder_;
@@ -1132,16 +1120,12 @@ public final class BeyondLocalTimelineEditorStateOuterClass extends com.google.p
         input.readMessage(
             internalGetEffectFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 11:
-          break;
         }
       }
 

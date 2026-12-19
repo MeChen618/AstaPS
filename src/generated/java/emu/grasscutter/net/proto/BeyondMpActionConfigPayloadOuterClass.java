@@ -6192,16 +6192,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondTriggerAttackEventMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -6233,16 +6229,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondTriggerAttackEventMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -6304,16 +6296,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return beyondTriggerAttackEventMpActionConfigBuilder_;
@@ -6325,16 +6313,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondTriggerAttackEventMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -6377,16 +6361,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondDamageByAttackValueMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -6418,16 +6398,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondDamageByAttackValueMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -6489,16 +6465,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return beyondDamageByAttackValueMpActionConfigBuilder_;
@@ -6510,16 +6482,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondDamageByAttackValueMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -6562,16 +6530,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondAddRoleStatusMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -6603,16 +6567,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondAddRoleStatusMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -6674,16 +6634,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return beyondAddRoleStatusMpActionConfigBuilder_;
@@ -6695,16 +6651,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondAddRoleStatusMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -6747,16 +6699,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondRemoveRoleStatusMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -6788,16 +6736,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondRemoveRoleStatusMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -6859,16 +6803,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return beyondRemoveRoleStatusMpActionConfigBuilder_;
@@ -6880,16 +6820,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondRemoveRoleStatusMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 14:
-          break;
         }
       }
 
@@ -6932,16 +6868,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondSendBlueprintEventMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -6973,16 +6905,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondSendBlueprintEventMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -7044,16 +6972,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
         onChanged();
         return beyondSendBlueprintEventMpActionConfigBuilder_;
@@ -7065,16 +6989,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondSendBlueprintEventMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 15:
-          break;
         }
       }
 
@@ -7117,16 +7037,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondTriggerAttackEventByAbsPosMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -7158,16 +7074,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondTriggerAttackEventByAbsPosMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -7229,16 +7141,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
         onChanged();
         return beyondTriggerAttackEventByAbsPosMpActionConfigBuilder_;
@@ -7250,16 +7158,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondTriggerAttackEventByAbsPosMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 16:
-          break;
         }
       }
 
@@ -7302,16 +7206,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondDamageByAttackValueByAbsPosMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -7343,16 +7243,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondDamageByAttackValueByAbsPosMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -7414,16 +7310,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
         onChanged();
         return beyondDamageByAttackValueByAbsPosMpActionConfigBuilder_;
@@ -7435,16 +7327,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondDamageByAttackValueByAbsPosMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 17:
-          break;
         }
       }
 
@@ -7487,16 +7375,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondFireEffectByAbsPosMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -7528,16 +7412,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondFireEffectByAbsPosMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -7599,16 +7479,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 18:
-          break;
         }
         onChanged();
         return beyondFireEffectByAbsPosMpActionConfigBuilder_;
@@ -7620,16 +7496,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondFireEffectByAbsPosMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000400;
-        // fall through
-        case 18:
-          break;
         }
       }
 
@@ -7672,16 +7544,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondFixedAvatarRushMoveByAbsPosMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 19:
-          break;
         }
         return this;
       }
@@ -7713,16 +7581,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondFixedAvatarRushMoveByAbsPosMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 19:
-          break;
         }
         return this;
       }
@@ -7784,16 +7648,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 19:
-          break;
         }
         onChanged();
         return beyondFixedAvatarRushMoveByAbsPosMpActionConfigBuilder_;
@@ -7805,16 +7665,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondFixedAvatarRushMoveByAbsPosMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 19) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 19;
           bitField0_ |= 0x00000800;
-        // fall through
-        case 19:
-          break;
         }
       }
 
@@ -7857,16 +7713,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondRushMoveMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 20:
-          break;
         }
         return this;
       }
@@ -7898,16 +7750,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondRushMoveMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 20:
-          break;
         }
         return this;
       }
@@ -7969,16 +7817,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 20:
-          break;
         }
         onChanged();
         return beyondRushMoveMpActionConfigBuilder_;
@@ -7990,16 +7834,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondRushMoveMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 20) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 20;
           bitField0_ |= 0x00001000;
-        // fall through
-        case 20:
-          break;
         }
       }
 
@@ -8042,16 +7882,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondRemoveVelocityForceMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -8083,16 +7919,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondRemoveVelocityForceMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
         return this;
       }
@@ -8154,16 +7986,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
         onChanged();
         return beyondRemoveVelocityForceMpActionConfigBuilder_;
@@ -8175,16 +8003,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondRemoveVelocityForceMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 21) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 21;
           bitField0_ |= 0x00002000;
-        // fall through
-        case 21:
-          break;
         }
       }
 
@@ -8227,16 +8051,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondTriggerBulletByAbsPosMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -8268,16 +8088,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondTriggerBulletByAbsPosMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 22:
-          break;
         }
         return this;
       }
@@ -8339,16 +8155,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 22:
-          break;
         }
         onChanged();
         return beyondTriggerBulletByAbsPosMpActionConfigBuilder_;
@@ -8360,16 +8172,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondTriggerBulletByAbsPosMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 22) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 22;
           bitField0_ |= 0x00004000;
-        // fall through
-        case 22:
-          break;
         }
       }
 
@@ -8412,16 +8220,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondTurnDirectionMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 23:
-          break;
         }
         return this;
       }
@@ -8453,16 +8257,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondTurnDirectionMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 23:
-          break;
         }
         return this;
       }
@@ -8524,16 +8324,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 23:
-          break;
         }
         onChanged();
         return beyondTurnDirectionMpActionConfigBuilder_;
@@ -8545,16 +8341,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondTurnDirectionMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 23) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 23;
           bitField0_ |= 0x00008000;
-        // fall through
-        case 23:
-          break;
         }
       }
 
@@ -8597,16 +8389,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondOverrideTargettingParamMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 24:
-          break;
         }
         return this;
       }
@@ -8638,16 +8426,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondOverrideTargettingParamMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 24:
-          break;
         }
         return this;
       }
@@ -8709,16 +8493,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 24:
-          break;
         }
         onChanged();
         return beyondOverrideTargettingParamMpActionConfigBuilder_;
@@ -8730,16 +8510,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondOverrideTargettingParamMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 24) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 24;
           bitField0_ |= 0x00010000;
-        // fall through
-        case 24:
-          break;
         }
       }
 
@@ -8782,16 +8558,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondSetSelfAttackTargetMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 25:
-          break;
         }
         return this;
       }
@@ -8823,16 +8595,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondSetSelfAttackTargetMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 25:
-          break;
         }
         return this;
       }
@@ -8894,16 +8662,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 25:
-          break;
         }
         onChanged();
         return beyondSetSelfAttackTargetMpActionConfigBuilder_;
@@ -8915,16 +8679,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondSetSelfAttackTargetMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 25) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 25;
           bitField0_ |= 0x00020000;
-        // fall through
-        case 25:
-          break;
         }
       }
 
@@ -8967,16 +8727,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondForeachFrogprintTargetsMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 26:
-          break;
         }
         return this;
       }
@@ -9008,16 +8764,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondForeachFrogprintTargetsMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 26:
-          break;
         }
         return this;
       }
@@ -9079,16 +8831,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 26:
-          break;
         }
         onChanged();
         return beyondForeachFrogprintTargetsMpActionConfigBuilder_;
@@ -9100,16 +8848,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondForeachFrogprintTargetsMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 26) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 26;
           bitField0_ |= 0x00040000;
-        // fall through
-        case 26:
-          break;
         }
       }
 
@@ -9152,16 +8896,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondFrogprintPredicatedMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 27:
-          break;
         }
         return this;
       }
@@ -9193,16 +8933,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondFrogprintPredicatedMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 27:
-          break;
         }
         return this;
       }
@@ -9264,16 +9000,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 27:
-          break;
         }
         onChanged();
         return beyondFrogprintPredicatedMpActionConfigBuilder_;
@@ -9285,16 +9017,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondFrogprintPredicatedMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 27) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 27;
           bitField0_ |= 0x00080000;
-        // fall through
-        case 27:
-          break;
         }
       }
 
@@ -9337,16 +9065,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondShootHelperResultMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 28:
-          break;
         }
         return this;
       }
@@ -9378,16 +9102,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondShootHelperResultMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 28:
-          break;
         }
         return this;
       }
@@ -9449,16 +9169,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 28:
-          break;
         }
         onChanged();
         return beyondShootHelperResultMpActionConfigBuilder_;
@@ -9470,16 +9186,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondShootHelperResultMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 28) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 28;
           bitField0_ |= 0x00100000;
-        // fall through
-        case 28:
-          break;
         }
       }
 
@@ -9522,16 +9234,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondBulletTriggerAttackEventMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 29:
-          break;
         }
         return this;
       }
@@ -9563,16 +9271,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondBulletTriggerAttackEventMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 29:
-          break;
         }
         return this;
       }
@@ -9634,16 +9338,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 29:
-          break;
         }
         onChanged();
         return beyondBulletTriggerAttackEventMpActionConfigBuilder_;
@@ -9655,16 +9355,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondBulletTriggerAttackEventMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 29) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 29;
           bitField0_ |= 0x00200000;
-        // fall through
-        case 29:
-          break;
         }
       }
 
@@ -9707,16 +9403,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondBulletDamageByAttackValueMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 30:
-          break;
         }
         return this;
       }
@@ -9748,16 +9440,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondBulletDamageByAttackValueMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 30:
-          break;
         }
         return this;
       }
@@ -9819,16 +9507,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 30:
-          break;
         }
         onChanged();
         return beyondBulletDamageByAttackValueMpActionConfigBuilder_;
@@ -9840,16 +9524,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondBulletDamageByAttackValueMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 30) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 30;
           bitField0_ |= 0x00400000;
-        // fall through
-        case 30:
-          break;
         }
       }
 
@@ -9892,16 +9572,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondBulletFireEffectMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 31:
-          break;
         }
         return this;
       }
@@ -9933,16 +9609,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondBulletFireEffectMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 31:
-          break;
         }
         return this;
       }
@@ -10004,16 +9676,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 31:
-          break;
         }
         onChanged();
         return beyondBulletFireEffectMpActionConfigBuilder_;
@@ -10025,16 +9693,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondBulletFireEffectMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 31) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 31;
           bitField0_ |= 0x00800000;
-        // fall through
-        case 31:
-          break;
         }
       }
 
@@ -10077,16 +9741,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondBulletTriggerBulletMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 32:
-          break;
         }
         return this;
       }
@@ -10118,16 +9778,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondBulletTriggerBulletMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 32:
-          break;
         }
         return this;
       }
@@ -10189,16 +9845,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 32:
-          break;
         }
         onChanged();
         return beyondBulletTriggerBulletMpActionConfigBuilder_;
@@ -10210,16 +9862,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondBulletTriggerBulletMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 32) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 32;
           bitField0_ |= 0x01000000;
-        // fall through
-        case 32:
-          break;
         }
       }
 
@@ -10262,16 +9910,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondKillSelfMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 33:
-          break;
         }
         return this;
       }
@@ -10303,16 +9947,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondKillSelfMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 33:
-          break;
         }
         return this;
       }
@@ -10374,16 +10014,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 33:
-          break;
         }
         onChanged();
         return beyondKillSelfMpActionConfigBuilder_;
@@ -10395,16 +10031,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondKillSelfMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 33) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 33;
           bitField0_ |= 0x02000000;
-        // fall through
-        case 33:
-          break;
         }
       }
 
@@ -10447,16 +10079,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondHealHpMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 34:
-          break;
         }
         return this;
       }
@@ -10488,16 +10116,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondHealHpMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 34:
-          break;
         }
         return this;
       }
@@ -10559,16 +10183,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 34:
-          break;
         }
         onChanged();
         return beyondHealHpMpActionConfigBuilder_;
@@ -10580,16 +10200,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondHealHpMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 34) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 34;
           bitField0_ |= 0x04000000;
-        // fall through
-        case 34:
-          break;
         }
       }
 
@@ -10632,16 +10248,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondLoopCallMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 35:
-          break;
         }
         return this;
       }
@@ -10673,16 +10285,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondLoopCallMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 35:
-          break;
         }
         return this;
       }
@@ -10744,16 +10352,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 35:
-          break;
         }
         onChanged();
         return beyondLoopCallMpActionConfigBuilder_;
@@ -10765,16 +10369,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondLoopCallMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 35) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 35;
           bitField0_ |= 0x08000000;
-        // fall through
-        case 35:
-          break;
         }
       }
 
@@ -10817,16 +10417,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondBreakLoopMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 36:
-          break;
         }
         return this;
       }
@@ -10858,16 +10454,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondBreakLoopMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 36:
-          break;
         }
         return this;
       }
@@ -10929,16 +10521,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 36:
-          break;
         }
         onChanged();
         return beyondBreakLoopMpActionConfigBuilder_;
@@ -10950,16 +10538,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondBreakLoopMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 36) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 36;
           bitField0_ |= 0x10000000;
-        // fall through
-        case 36:
-          break;
         }
       }
 
@@ -11002,16 +10586,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondSetEnmityValueMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 37:
-          break;
         }
         return this;
       }
@@ -11043,16 +10623,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondSetEnmityValueMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 37:
-          break;
         }
         return this;
       }
@@ -11114,16 +10690,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 37:
-          break;
         }
         onChanged();
         return beyondSetEnmityValueMpActionConfigBuilder_;
@@ -11135,16 +10707,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondSetEnmityValueMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 37) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 37;
           bitField0_ |= 0x20000000;
-        // fall through
-        case 37:
-          break;
         }
       }
 
@@ -11187,16 +10755,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondChangeEnmityValueMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 38) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 38;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 38:
-          break;
         }
         return this;
       }
@@ -11228,16 +10792,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondChangeEnmityValueMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 38) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 38;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 38:
-          break;
         }
         return this;
       }
@@ -11299,16 +10859,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 38) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 38;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 38:
-          break;
         }
         onChanged();
         return beyondChangeEnmityValueMpActionConfigBuilder_;
@@ -11320,16 +10876,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondChangeEnmityValueMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 38) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 38;
           bitField0_ |= 0x40000000;
-        // fall through
-        case 38:
-          break;
         }
       }
 
@@ -11372,16 +10924,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondChangeEnmityValueByRatioMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 39) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 39;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 39:
-          break;
         }
         return this;
       }
@@ -11413,16 +10961,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondChangeEnmityValueByRatioMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 39) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 39;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 39:
-          break;
         }
         return this;
       }
@@ -11484,16 +11028,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 39) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 39;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 39:
-          break;
         }
         onChanged();
         return beyondChangeEnmityValueByRatioMpActionConfigBuilder_;
@@ -11505,16 +11045,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondChangeEnmityValueByRatioMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 39) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 39;
           bitField0_ |= 0x80000000;
-        // fall through
-        case 39:
-          break;
         }
       }
 
@@ -11557,16 +11093,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondTransferEnmityValueByRatioMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 40:
-          break;
         }
         return this;
       }
@@ -11598,16 +11130,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondTransferEnmityValueByRatioMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 40:
-          break;
         }
         return this;
       }
@@ -11669,16 +11197,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 40:
-          break;
         }
         onChanged();
         return beyondTransferEnmityValueByRatioMpActionConfigBuilder_;
@@ -11690,16 +11214,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondTransferEnmityValueByRatioMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 40) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 40;
           bitField1_ |= 0x00000001;
-        // fall through
-        case 40:
-          break;
         }
       }
 
@@ -11742,16 +11262,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondClearEnmityListMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 41) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 41;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 41:
-          break;
         }
         return this;
       }
@@ -11783,16 +11299,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondClearEnmityListMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 41) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 41;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 41:
-          break;
         }
         return this;
       }
@@ -11854,16 +11366,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 41) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 41;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 41:
-          break;
         }
         onChanged();
         return beyondClearEnmityListMpActionConfigBuilder_;
@@ -11875,16 +11383,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondClearEnmityListMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 41) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 41;
           bitField1_ |= 0x00000002;
-        // fall through
-        case 41:
-          break;
         }
       }
 
@@ -11927,16 +11431,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondRemoveFromEnmityListMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 42) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 42;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 42:
-          break;
         }
         return this;
       }
@@ -11968,16 +11468,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondRemoveFromEnmityListMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 42) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 42;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 42:
-          break;
         }
         return this;
       }
@@ -12039,16 +11535,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 42) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 42;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 42:
-          break;
         }
         onChanged();
         return beyondRemoveFromEnmityListMpActionConfigBuilder_;
@@ -12060,16 +11552,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondRemoveFromEnmityListMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 42) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 42;
           bitField1_ |= 0x00000004;
-        // fall through
-        case 42:
-          break;
         }
       }
 
@@ -12112,16 +11600,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondTauntMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 43) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 43;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 43:
-          break;
         }
         return this;
       }
@@ -12153,16 +11637,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondTauntMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 43) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 43;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 43:
-          break;
         }
         return this;
       }
@@ -12224,16 +11704,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 43) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 43;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 43:
-          break;
         }
         onChanged();
         return beyondTauntMpActionConfigBuilder_;
@@ -12245,16 +11721,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondTauntMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 43) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 43;
           bitField1_ |= 0x00000008;
-        // fall through
-        case 43:
-          break;
         }
       }
 
@@ -12297,16 +11769,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondSetFrogprintTempValueMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 44) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 44;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 44:
-          break;
         }
         return this;
       }
@@ -12338,16 +11806,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondSetFrogprintTempValueMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 44) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 44;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 44:
-          break;
         }
         return this;
       }
@@ -12409,16 +11873,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 44) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 44;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 44:
-          break;
         }
         onChanged();
         return beyondSetFrogprintTempValueMpActionConfigBuilder_;
@@ -12430,16 +11890,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondSetFrogprintTempValueMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 44) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 44;
           bitField1_ |= 0x00000010;
-        // fall through
-        case 44:
-          break;
         }
       }
 
@@ -12482,16 +11938,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondTurnToDirMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 45) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 45;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 45:
-          break;
         }
         return this;
       }
@@ -12523,16 +11975,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondTurnToDirMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 45) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 45;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 45:
-          break;
         }
         return this;
       }
@@ -12594,16 +12042,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 45) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 45;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 45:
-          break;
         }
         onChanged();
         return beyondTurnToDirMpActionConfigBuilder_;
@@ -12615,16 +12059,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondTurnToDirMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 45) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 45;
           bitField1_ |= 0x00000020;
-        // fall through
-        case 45:
-          break;
         }
       }
 
@@ -12667,16 +12107,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondSelectSkillAttackTargetMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 46) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 46;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 46:
-          break;
         }
         return this;
       }
@@ -12708,16 +12144,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondSelectSkillAttackTargetMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 46) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 46;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 46:
-          break;
         }
         return this;
       }
@@ -12779,16 +12211,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 46) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 46;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 46:
-          break;
         }
         onChanged();
         return beyondSelectSkillAttackTargetMpActionConfigBuilder_;
@@ -12800,16 +12228,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondSelectSkillAttackTargetMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 46) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 46;
           bitField1_ |= 0x00000040;
-        // fall through
-        case 46:
-          break;
         }
       }
 
@@ -12852,16 +12276,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondForceExitFocusStateMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 47) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 47;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 47:
-          break;
         }
         return this;
       }
@@ -12893,16 +12313,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondForceExitFocusStateMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 47) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 47;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 47:
-          break;
         }
         return this;
       }
@@ -12964,16 +12380,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 47) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 47;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 47:
-          break;
         }
         onChanged();
         return beyondForceExitFocusStateMpActionConfigBuilder_;
@@ -12985,16 +12397,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondForceExitFocusStateMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 47) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 47;
           bitField1_ |= 0x00000080;
-        // fall through
-        case 47:
-          break;
         }
       }
 
@@ -13037,16 +12445,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondSendSignalMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 48) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 48;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 48:
-          break;
         }
         return this;
       }
@@ -13078,16 +12482,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondSendSignalMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 48) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 48;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 48:
-          break;
         }
         return this;
       }
@@ -13149,16 +12549,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 48) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 48;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 48:
-          break;
         }
         onChanged();
         return beyondSendSignalMpActionConfigBuilder_;
@@ -13170,16 +12566,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondSendSignalMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 48) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 48;
           bitField1_ |= 0x00000100;
-        // fall through
-        case 48:
-          break;
         }
       }
 
@@ -13222,16 +12614,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondMonsterBlinkByAbsPosMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 49) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 49;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 49:
-          break;
         }
         return this;
       }
@@ -13263,16 +12651,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondMonsterBlinkByAbsPosMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 49) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 49;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 49:
-          break;
         }
         return this;
       }
@@ -13334,16 +12718,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 49) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 49;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 49:
-          break;
         }
         onChanged();
         return beyondMonsterBlinkByAbsPosMpActionConfigBuilder_;
@@ -13355,16 +12735,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondMonsterBlinkByAbsPosMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 49) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 49;
           bitField1_ |= 0x00000200;
-        // fall through
-        case 49:
-          break;
         }
       }
 
@@ -13407,16 +12783,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondFixedMonsterRushMoveByAbsPosMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 50) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 50;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 50:
-          break;
         }
         return this;
       }
@@ -13448,16 +12820,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondFixedMonsterRushMoveByAbsPosMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 50) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 50;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 50:
-          break;
         }
         return this;
       }
@@ -13519,16 +12887,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 50) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 50;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 50:
-          break;
         }
         onChanged();
         return beyondFixedMonsterRushMoveByAbsPosMpActionConfigBuilder_;
@@ -13540,16 +12904,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondFixedMonsterRushMoveByAbsPosMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 50) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 50;
           bitField1_ |= 0x00000400;
-        // fall through
-        case 50:
-          break;
         }
       }
 
@@ -13592,16 +12952,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondSetAiSkillCdAvailableNowMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 51) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 51;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 51:
-          break;
         }
         return this;
       }
@@ -13633,16 +12989,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondSetAiSkillCdAvailableNowMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 51) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 51;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 51:
-          break;
         }
         return this;
       }
@@ -13704,16 +13056,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 51) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 51;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 51:
-          break;
         }
         onChanged();
         return beyondSetAiSkillCdAvailableNowMpActionConfigBuilder_;
@@ -13725,16 +13073,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondSetAiSkillCdAvailableNowMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 51) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 51;
           bitField1_ |= 0x00000800;
-        // fall through
-        case 51:
-          break;
         }
       }
 
@@ -13777,16 +13121,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondTriggerAiSkillCdMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 52) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 52;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 52:
-          break;
         }
         return this;
       }
@@ -13818,16 +13158,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondTriggerAiSkillCdMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 52) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 52;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 52:
-          break;
         }
         return this;
       }
@@ -13889,16 +13225,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 52) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 52;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 52:
-          break;
         }
         onChanged();
         return beyondTriggerAiSkillCdMpActionConfigBuilder_;
@@ -13910,16 +13242,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondTriggerAiSkillCdMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 52) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 52;
           bitField1_ |= 0x00001000;
-        // fall through
-        case 52:
-          break;
         }
       }
 
@@ -13962,16 +13290,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondSetAiSkillCdMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 53) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 53;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 53:
-          break;
         }
         return this;
       }
@@ -14003,16 +13327,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondSetAiSkillCdMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 53) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 53;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 53:
-          break;
         }
         return this;
       }
@@ -14074,16 +13394,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 53) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 53;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 53:
-          break;
         }
         onChanged();
         return beyondSetAiSkillCdMpActionConfigBuilder_;
@@ -14095,16 +13411,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondSetAiSkillCdMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 53) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 53;
           bitField1_ |= 0x00002000;
-        // fall through
-        case 53:
-          break;
         }
       }
 
@@ -14147,16 +13459,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondTriggerAiSkillGroupCdMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 54) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 54;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 54:
-          break;
         }
         return this;
       }
@@ -14188,16 +13496,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondTriggerAiSkillGroupCdMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 54) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 54;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 54:
-          break;
         }
         return this;
       }
@@ -14259,16 +13563,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 54) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 54;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 54:
-          break;
         }
         onChanged();
         return beyondTriggerAiSkillGroupCdMpActionConfigBuilder_;
@@ -14280,16 +13580,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondTriggerAiSkillGroupCdMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 54) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 54;
           bitField1_ |= 0x00004000;
-        // fall through
-        case 54:
-          break;
         }
       }
 
@@ -14332,16 +13628,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondSetAiSkillGroupCdMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 55) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 55;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 55:
-          break;
         }
         return this;
       }
@@ -14373,16 +13665,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondSetAiSkillGroupCdMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 55) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 55;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 55:
-          break;
         }
         return this;
       }
@@ -14444,16 +13732,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 55) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 55;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 55:
-          break;
         }
         onChanged();
         return beyondSetAiSkillGroupCdMpActionConfigBuilder_;
@@ -14465,16 +13749,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondSetAiSkillGroupCdMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 55) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 55;
           bitField1_ |= 0x00008000;
-        // fall through
-        case 55:
-          break;
         }
       }
 
@@ -14517,16 +13797,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondSetAiSkillGcdMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 56) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 56;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 56:
-          break;
         }
         return this;
       }
@@ -14558,16 +13834,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondSetAiSkillGcdMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 56) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 56;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 56:
-          break;
         }
         return this;
       }
@@ -14629,16 +13901,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 56) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 56;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 56:
-          break;
         }
         onChanged();
         return beyondSetAiSkillGcdMpActionConfigBuilder_;
@@ -14650,16 +13918,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondSetAiSkillGcdMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 56) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 56;
           bitField1_ |= 0x00010000;
-        // fall through
-        case 56:
-          break;
         }
       }
 
@@ -14702,16 +13966,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondSetGlobalValueMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 57) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 57;
           bitField1_ |= 0x00020000;
-        // fall through
-        case 57:
-          break;
         }
         return this;
       }
@@ -14743,16 +14003,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondSetGlobalValueMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 57) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 57;
           bitField1_ |= 0x00020000;
-        // fall through
-        case 57:
-          break;
         }
         return this;
       }
@@ -14814,16 +14070,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 57) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 57;
           bitField1_ |= 0x00020000;
-        // fall through
-        case 57:
-          break;
         }
         onChanged();
         return beyondSetGlobalValueMpActionConfigBuilder_;
@@ -14835,16 +14087,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondSetGlobalValueMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 57) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 57;
           bitField1_ |= 0x00020000;
-        // fall through
-        case 57:
-          break;
         }
       }
 
@@ -14887,16 +14135,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondAddGlobalValueMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 58) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 58;
           bitField1_ |= 0x00040000;
-        // fall through
-        case 58:
-          break;
         }
         return this;
       }
@@ -14928,16 +14172,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondAddGlobalValueMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 58) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 58;
           bitField1_ |= 0x00040000;
-        // fall through
-        case 58:
-          break;
         }
         return this;
       }
@@ -14999,16 +14239,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 58) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 58;
           bitField1_ |= 0x00040000;
-        // fall through
-        case 58:
-          break;
         }
         onChanged();
         return beyondAddGlobalValueMpActionConfigBuilder_;
@@ -15020,16 +14256,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondAddGlobalValueMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 58) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 58;
           bitField1_ |= 0x00040000;
-        // fall through
-        case 58:
-          break;
         }
       }
 
@@ -15072,16 +14304,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondInterruptCurSkillMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 59) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 59;
           bitField1_ |= 0x00080000;
-        // fall through
-        case 59:
-          break;
         }
         return this;
       }
@@ -15113,16 +14341,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondInterruptCurSkillMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 59) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 59;
           bitField1_ |= 0x00080000;
-        // fall through
-        case 59:
-          break;
         }
         return this;
       }
@@ -15184,16 +14408,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 59) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 59;
           bitField1_ |= 0x00080000;
-        // fall through
-        case 59:
-          break;
         }
         onChanged();
         return beyondInterruptCurSkillMpActionConfigBuilder_;
@@ -15205,16 +14425,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondInterruptCurSkillMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 59) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 59;
           bitField1_ |= 0x00080000;
-        // fall through
-        case 59:
-          break;
         }
       }
 
@@ -15257,16 +14473,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondBlinkMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 60) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 60;
           bitField1_ |= 0x00100000;
-        // fall through
-        case 60:
-          break;
         }
         return this;
       }
@@ -15298,16 +14510,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondBlinkMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 60) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 60;
           bitField1_ |= 0x00100000;
-        // fall through
-        case 60:
-          break;
         }
         return this;
       }
@@ -15369,16 +14577,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 60) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 60;
           bitField1_ |= 0x00100000;
-        // fall through
-        case 60:
-          break;
         }
         onChanged();
         return beyondBlinkMpActionConfigBuilder_;
@@ -15390,16 +14594,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondBlinkMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 60) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 60;
           bitField1_ |= 0x00100000;
-        // fall through
-        case 60:
-          break;
         }
       }
 
@@ -15442,16 +14642,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondRecordKeyBehaviourMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 61) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 61;
           bitField1_ |= 0x00200000;
-        // fall through
-        case 61:
-          break;
         }
         return this;
       }
@@ -15483,16 +14679,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondRecordKeyBehaviourMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 61) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 61;
           bitField1_ |= 0x00200000;
-        // fall through
-        case 61:
-          break;
         }
         return this;
       }
@@ -15554,16 +14746,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 61) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 61;
           bitField1_ |= 0x00200000;
-        // fall through
-        case 61:
-          break;
         }
         onChanged();
         return beyondRecordKeyBehaviourMpActionConfigBuilder_;
@@ -15575,16 +14763,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondRecordKeyBehaviourMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 61) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 61;
           bitField1_ |= 0x00200000;
-        // fall through
-        case 61:
-          break;
         }
       }
 
@@ -15627,16 +14811,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondClearKeyBehaviourMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 62) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 62;
           bitField1_ |= 0x00400000;
-        // fall through
-        case 62:
-          break;
         }
         return this;
       }
@@ -15668,16 +14848,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondClearKeyBehaviourMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 62) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 62;
           bitField1_ |= 0x00400000;
-        // fall through
-        case 62:
-          break;
         }
         return this;
       }
@@ -15739,16 +14915,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 62) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 62;
           bitField1_ |= 0x00400000;
-        // fall through
-        case 62:
-          break;
         }
         onChanged();
         return beyondClearKeyBehaviourMpActionConfigBuilder_;
@@ -15760,16 +14932,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondClearKeyBehaviourMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 62) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 62;
           bitField1_ |= 0x00400000;
-        // fall through
-        case 62:
-          break;
         }
       }
 
@@ -15812,16 +14980,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondFrogprintMultiPredicatedMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 63) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 63;
           bitField1_ |= 0x00800000;
-        // fall through
-        case 63:
-          break;
         }
         return this;
       }
@@ -15853,16 +15017,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondFrogprintMultiPredicatedMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 63) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 63;
           bitField1_ |= 0x00800000;
-        // fall through
-        case 63:
-          break;
         }
         return this;
       }
@@ -15924,16 +15084,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 63) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 63;
           bitField1_ |= 0x00800000;
-        // fall through
-        case 63:
-          break;
         }
         onChanged();
         return beyondFrogprintMultiPredicatedMpActionConfigBuilder_;
@@ -15945,16 +15101,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondFrogprintMultiPredicatedMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 63) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 63;
           bitField1_ |= 0x00800000;
-        // fall through
-        case 63:
-          break;
         }
       }
 
@@ -15997,16 +15149,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondTryStartCustomSkillByIdMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 64) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 64;
           bitField1_ |= 0x01000000;
-        // fall through
-        case 64:
-          break;
         }
         return this;
       }
@@ -16038,16 +15186,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondTryStartCustomSkillByIdMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 64) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 64;
           bitField1_ |= 0x01000000;
-        // fall through
-        case 64:
-          break;
         }
         return this;
       }
@@ -16109,16 +15253,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 64) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 64;
           bitField1_ |= 0x01000000;
-        // fall through
-        case 64:
-          break;
         }
         onChanged();
         return beyondTryStartCustomSkillByIdMpActionConfigBuilder_;
@@ -16130,16 +15270,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondTryStartCustomSkillByIdMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 64) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 64;
           bitField1_ |= 0x01000000;
-        // fall through
-        case 64:
-          break;
         }
       }
 
@@ -16182,16 +15318,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondTryStartCustomSkillBySlotMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 65) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 65;
           bitField1_ |= 0x02000000;
-        // fall through
-        case 65:
-          break;
         }
         return this;
       }
@@ -16223,16 +15355,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondTryStartCustomSkillBySlotMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 65) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 65;
           bitField1_ |= 0x02000000;
-        // fall through
-        case 65:
-          break;
         }
         return this;
       }
@@ -16294,16 +15422,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 65) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 65;
           bitField1_ |= 0x02000000;
-        // fall through
-        case 65:
-          break;
         }
         onChanged();
         return beyondTryStartCustomSkillBySlotMpActionConfigBuilder_;
@@ -16315,16 +15439,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondTryStartCustomSkillBySlotMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 65) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 65;
           bitField1_ |= 0x02000000;
-        // fall through
-        case 65:
-          break;
         }
       }
 
@@ -16367,16 +15487,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondInterruptCurrentPreTargetingMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 66) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 66;
           bitField1_ |= 0x04000000;
-        // fall through
-        case 66:
-          break;
         }
         return this;
       }
@@ -16408,16 +15524,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondInterruptCurrentPreTargetingMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 66) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 66;
           bitField1_ |= 0x04000000;
-        // fall through
-        case 66:
-          break;
         }
         return this;
       }
@@ -16479,16 +15591,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 66) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 66;
           bitField1_ |= 0x04000000;
-        // fall through
-        case 66:
-          break;
         }
         onChanged();
         return beyondInterruptCurrentPreTargetingMpActionConfigBuilder_;
@@ -16500,16 +15608,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondInterruptCurrentPreTargetingMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 66) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 66;
           bitField1_ |= 0x04000000;
-        // fall through
-        case 66:
-          break;
         }
       }
 
@@ -16552,16 +15656,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondModifyVehicleParamMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 67) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 67;
           bitField1_ |= 0x08000000;
-        // fall through
-        case 67:
-          break;
         }
         return this;
       }
@@ -16593,16 +15693,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondModifyVehicleParamMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 67) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 67;
           bitField1_ |= 0x08000000;
-        // fall through
-        case 67:
-          break;
         }
         return this;
       }
@@ -16664,16 +15760,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 67) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 67;
           bitField1_ |= 0x08000000;
-        // fall through
-        case 67:
-          break;
         }
         onChanged();
         return beyondModifyVehicleParamMpActionConfigBuilder_;
@@ -16685,16 +15777,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondModifyVehicleParamMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 67) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 67;
           bitField1_ |= 0x08000000;
-        // fall through
-        case 67:
-          break;
         }
       }
 
@@ -16737,16 +15825,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondVehicleAddVelocityMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 68) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 68;
           bitField1_ |= 0x10000000;
-        // fall through
-        case 68:
-          break;
         }
         return this;
       }
@@ -16778,16 +15862,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondVehicleAddVelocityMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 68) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 68;
           bitField1_ |= 0x10000000;
-        // fall through
-        case 68:
-          break;
         }
         return this;
       }
@@ -16849,16 +15929,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 68) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 68;
           bitField1_ |= 0x10000000;
-        // fall through
-        case 68:
-          break;
         }
         onChanged();
         return beyondVehicleAddVelocityMpActionConfigBuilder_;
@@ -16870,16 +15946,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondVehicleAddVelocityMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 68) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 68;
           bitField1_ |= 0x10000000;
-        // fall through
-        case 68:
-          break;
         }
       }
 
@@ -16922,16 +15994,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondVehicleAddAccelerationMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 69) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 69;
           bitField1_ |= 0x20000000;
-        // fall through
-        case 69:
-          break;
         }
         return this;
       }
@@ -16963,16 +16031,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondVehicleAddAccelerationMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 69) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 69;
           bitField1_ |= 0x20000000;
-        // fall through
-        case 69:
-          break;
         }
         return this;
       }
@@ -17034,16 +16098,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 69) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 69;
           bitField1_ |= 0x20000000;
-        // fall through
-        case 69:
-          break;
         }
         onChanged();
         return beyondVehicleAddAccelerationMpActionConfigBuilder_;
@@ -17055,16 +16115,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondVehicleAddAccelerationMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 69) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 69;
           bitField1_ |= 0x20000000;
-        // fall through
-        case 69:
-          break;
         }
       }
 
@@ -17107,16 +16163,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         } else {
           beyondVehicleMotionEnterDropMpActionConfigBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 70) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 70;
           bitField1_ |= 0x40000000;
-        // fall through
-        case 70:
-          break;
         }
         return this;
       }
@@ -17148,16 +16200,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
             beyondVehicleMotionEnterDropMpActionConfigBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 70) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 70;
           bitField1_ |= 0x40000000;
-        // fall through
-        case 70:
-          break;
         }
         return this;
       }
@@ -17219,16 +16267,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 70) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 70;
           bitField1_ |= 0x40000000;
-        // fall through
-        case 70:
-          break;
         }
         onChanged();
         return beyondVehicleMotionEnterDropMpActionConfigBuilder_;
@@ -17240,16 +16284,12 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         input.readMessage(
             internalGetBeyondVehicleMotionEnterDropMpActionConfigFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 70) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 70;
           bitField1_ |= 0x40000000;
-        // fall through
-        case 70:
-          break;
         }
       }
 

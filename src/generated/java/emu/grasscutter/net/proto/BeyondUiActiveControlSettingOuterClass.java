@@ -4270,16 +4270,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
         } else {
           playerHpBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -4311,16 +4307,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
             playerHpBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
         return this;
       }
@@ -4382,16 +4374,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
         onChanged();
         return playerHpBuilder_;
@@ -4403,16 +4391,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
         input.readMessage(
             internalGetPlayerHpFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 11) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 11;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 11:
-          break;
         }
       }
 
@@ -4455,16 +4439,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
         } else {
           skillAreaBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -4496,16 +4476,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
             skillAreaBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
         return this;
       }
@@ -4567,16 +4543,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
         onChanged();
         return skillAreaBuilder_;
@@ -4588,16 +4560,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
         input.readMessage(
             internalGetSkillAreaFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 12) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 12;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 12:
-          break;
         }
       }
 
@@ -4640,16 +4608,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
         } else {
           teamAndFactionBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -4681,16 +4645,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
             teamAndFactionBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 13:
-          break;
         }
         return this;
       }
@@ -4752,16 +4712,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 13:
-          break;
         }
         onChanged();
         return teamAndFactionBuilder_;
@@ -4773,16 +4729,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
         input.readMessage(
             internalGetTeamAndFactionFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 13) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 13;
           bitField0_ |= 0x00000010;
-        // fall through
-        case 13:
-          break;
         }
       }
 
@@ -4825,16 +4777,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
         } else {
           miniMapBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -4866,16 +4814,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
             miniMapBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 14:
-          break;
         }
         return this;
       }
@@ -4937,16 +4881,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 14:
-          break;
         }
         onChanged();
         return miniMapBuilder_;
@@ -4958,16 +4898,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
         input.readMessage(
             internalGetMiniMapFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 14) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 14;
           bitField0_ |= 0x00000020;
-        // fall through
-        case 14:
-          break;
         }
       }
 
@@ -5010,16 +4946,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
         } else {
           noneIntrinsicUiBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -5051,16 +4983,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
             noneIntrinsicUiBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 15:
-          break;
         }
         return this;
       }
@@ -5122,16 +5050,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 15:
-          break;
         }
         onChanged();
         return noneIntrinsicUiBuilder_;
@@ -5143,16 +5067,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
         input.readMessage(
             internalGetNoneIntrinsicUiFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 15) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 15;
           bitField0_ |= 0x00000040;
-        // fall through
-        case 15:
-          break;
         }
       }
 
@@ -5195,16 +5115,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
         } else {
           basicActiveControlBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -5236,16 +5152,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
             basicActiveControlBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 16:
-          break;
         }
         return this;
       }
@@ -5307,16 +5219,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 16:
-          break;
         }
         onChanged();
         return basicActiveControlBuilder_;
@@ -5328,16 +5236,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
         input.readMessage(
             internalGetBasicActiveControlFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 16) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 16;
           bitField0_ |= 0x00000080;
-        // fall through
-        case 16:
-          break;
         }
       }
 
@@ -5380,16 +5284,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
         } else {
           clientUiBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -5421,16 +5321,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
             clientUiBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 17:
-          break;
         }
         return this;
       }
@@ -5492,16 +5388,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 17:
-          break;
         }
         onChanged();
         return clientUiBuilder_;
@@ -5513,16 +5405,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
         input.readMessage(
             internalGetClientUiFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 17) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 17;
           bitField0_ |= 0x00000100;
-        // fall through
-        case 17:
-          break;
         }
       }
 
@@ -5565,16 +5453,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
         } else {
           functionButtonAreaBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -5606,16 +5490,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
             functionButtonAreaBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 18:
-          break;
         }
         return this;
       }
@@ -5677,16 +5557,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 18:
-          break;
         }
         onChanged();
         return functionButtonAreaBuilder_;
@@ -5698,16 +5574,12 @@ public final class BeyondUiActiveControlSettingOuterClass extends com.google.pro
         input.readMessage(
             internalGetFunctionButtonAreaFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 18) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 18;
           bitField0_ |= 0x00000200;
-        // fall through
-        case 18:
-          break;
         }
       }
 

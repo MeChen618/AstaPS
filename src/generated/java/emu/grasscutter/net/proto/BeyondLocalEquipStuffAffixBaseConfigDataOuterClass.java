@@ -836,16 +836,12 @@ public final class BeyondLocalEquipStuffAffixBaseConfigDataOuterClass extends co
         } else {
           basePropBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 51) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 51;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 51:
-          break;
         }
         return this;
       }
@@ -877,16 +873,12 @@ public final class BeyondLocalEquipStuffAffixBaseConfigDataOuterClass extends co
             basePropBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 51) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 51;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 51:
-          break;
         }
         return this;
       }
@@ -948,16 +940,12 @@ public final class BeyondLocalEquipStuffAffixBaseConfigDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 51) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 51;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 51:
-          break;
         }
         onChanged();
         return basePropBuilder_;
@@ -969,16 +957,12 @@ public final class BeyondLocalEquipStuffAffixBaseConfigDataOuterClass extends co
         input.readMessage(
             internalGetBasePropFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 51) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 51;
           bitField0_ |= 0x00000002;
-        // fall through
-        case 51:
-          break;
         }
       }
 
@@ -1021,16 +1005,12 @@ public final class BeyondLocalEquipStuffAffixBaseConfigDataOuterClass extends co
         } else {
           customBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 52) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 52;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 52:
-          break;
         }
         return this;
       }
@@ -1062,16 +1042,12 @@ public final class BeyondLocalEquipStuffAffixBaseConfigDataOuterClass extends co
             customBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 52) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 52;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 52:
-          break;
         }
         return this;
       }
@@ -1133,16 +1109,12 @@ public final class BeyondLocalEquipStuffAffixBaseConfigDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 52) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 52;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 52:
-          break;
         }
         onChanged();
         return customBuilder_;
@@ -1154,16 +1126,12 @@ public final class BeyondLocalEquipStuffAffixBaseConfigDataOuterClass extends co
         input.readMessage(
             internalGetCustomFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 52) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 52;
           bitField0_ |= 0x00000004;
-        // fall through
-        case 52:
-          break;
         }
       }
 
@@ -1206,16 +1174,12 @@ public final class BeyondLocalEquipStuffAffixBaseConfigDataOuterClass extends co
         } else {
           roleStatusBuilder_.setMessage(value);
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 53) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 53;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 53:
-          break;
         }
         return this;
       }
@@ -1247,16 +1211,12 @@ public final class BeyondLocalEquipStuffAffixBaseConfigDataOuterClass extends co
             roleStatusBuilder_.setMessage(value);
           }
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 53) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 53;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 53:
-          break;
         }
         return this;
       }
@@ -1318,16 +1278,12 @@ public final class BeyondLocalEquipStuffAffixBaseConfigDataOuterClass extends co
                   isClean());
           detail_ = null;
         }
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 53) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 53;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 53:
-          break;
         }
         onChanged();
         return roleStatusBuilder_;
@@ -1339,16 +1295,12 @@ public final class BeyondLocalEquipStuffAffixBaseConfigDataOuterClass extends co
         input.readMessage(
             internalGetRoleStatusFieldBuilder().getBuilder(),
             extensionRegistry);
-        switch (detailCase_) {
-        default:
-          clearDetailHasBits();
-        // fall through
-        case 0:
+        if (detailCase_ != 53) {
+          if (detailCase_ != 0) {
+            clearDetailHasBits();
+          }
           detailCase_ = 53;
           bitField0_ |= 0x00000008;
-        // fall through
-        case 53:
-          break;
         }
       }
 
