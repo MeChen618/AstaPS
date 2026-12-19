@@ -280,8 +280,8 @@ emu.grasscutter.net.proto.GCGZoneOuterClass.GCGZone defaultValue);
       super(builder);
     }
     private GCGPlayerField() {
-      diceSideList_ = emptyIntList();
-      waitingList_ = emptyList(emu.grasscutter.net.proto.GCGWaitingCharacterOuterClass.GCGWaitingCharacter.class);
+      diceSideList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      waitingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGWaitingCharacterOuterClass.GCGWaitingCharacter.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -350,9 +350,8 @@ emu.grasscutter.net.proto.GCGZoneOuterClass.GCGZone defaultValue);
     }
 
     public static final int DICE_SIDE_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList diceSideList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList diceSideList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
         emu.grasscutter.net.proto.GCGDiceSideTypeOuterClass.GCGDiceSideType> diceSideList_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -635,8 +634,8 @@ emu.grasscutter.net.proto.GCGZoneOuterClass.GCGZone defaultValue) {
     }
 
     public static final int WAITING_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGWaitingCharacterOuterClass.GCGWaitingCharacter> waitingList_ =
-        emptyList(emu.grasscutter.net.proto.GCGWaitingCharacterOuterClass.GCGWaitingCharacter.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGWaitingCharacterOuterClass.GCGWaitingCharacter> waitingList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGWaitingCharacterOuterClass.GCGWaitingCharacter.class);
     /**
      * <code>repeated .GCGWaitingCharacter waiting_list = 11;</code>
      */
@@ -1290,7 +1289,7 @@ emu.grasscutter.net.proto.GCGZoneOuterClass.GCGZone defaultValue) {
           assistZoneBuilder_.dispose();
           assistZoneBuilder_ = null;
         }
-        diceSideList_ = emptyIntList();
+        diceSideList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         diceCount_ = 0;
         isPassed_ = false;
         onStageZone_ = null;
@@ -1312,7 +1311,7 @@ emu.grasscutter.net.proto.GCGZoneOuterClass.GCGZone defaultValue) {
           handZoneBuilder_ = null;
         }
         if (waitingListBuilder_ == null) {
-          waitingList_ = emptyList(emu.grasscutter.net.proto.GCGWaitingCharacterOuterClass.GCGWaitingCharacter.class);
+          waitingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGWaitingCharacterOuterClass.GCGWaitingCharacter.class);
         } else {
           waitingList_ = null;
           waitingListBuilder_.clear();
@@ -1422,7 +1421,7 @@ emu.grasscutter.net.proto.GCGZoneOuterClass.GCGZone defaultValue) {
           waitingList_.makeImmutable();
           result.waitingList_ = waitingList_;
         } else {
-          result.waitingList_ = waitingListBuilder_.buildProtobufList();
+          result.waitingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(waitingListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
@@ -1844,10 +1843,10 @@ emu.grasscutter.net.proto.GCGZoneOuterClass.GCGZone defaultValue) {
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.IntList diceSideList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList diceSideList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDiceSideListIsMutable(int capacity) {
         if (!diceSideList_.isModifiable()) {
-          diceSideList_ = makeMutableCopy(diceSideList_, capacity);
+          diceSideList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(diceSideList_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1921,7 +1920,7 @@ emu.grasscutter.net.proto.GCGZoneOuterClass.GCGZone defaultValue) {
        * @return This builder for chaining.
        */
       public Builder clearDiceSideList() {
-        diceSideList_ = emptyIntList();
+        diceSideList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
@@ -2649,11 +2648,11 @@ emu.grasscutter.net.proto.GCGZoneOuterClass.GCGZone defaultValue) {
         bitField0_ |= 0x00000008;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGWaitingCharacterOuterClass.GCGWaitingCharacter> waitingList_ =
-          emptyList(emu.grasscutter.net.proto.GCGWaitingCharacterOuterClass.GCGWaitingCharacter.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGWaitingCharacterOuterClass.GCGWaitingCharacter> waitingList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGWaitingCharacterOuterClass.GCGWaitingCharacter.class);
       private void ensureWaitingListIsMutable() {
         if (!waitingList_.isModifiable()) {
-          waitingList_ = makeMutableCopy(waitingList_);
+          waitingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(waitingList_);
         }
         bitField0_ |= 0x00000800;
       }
@@ -2771,7 +2770,7 @@ emu.grasscutter.net.proto.GCGZoneOuterClass.GCGZone defaultValue) {
       public Builder addAllWaitingList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGWaitingCharacterOuterClass.GCGWaitingCharacter> values) {
         if (waitingListBuilder_ == null) {
-          waitingList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          waitingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               waitingList_, values);
         } else {
           waitingListBuilder_.addAllMessages(values);
@@ -2787,7 +2786,7 @@ emu.grasscutter.net.proto.GCGZoneOuterClass.GCGZone defaultValue) {
        */
       public Builder clearWaitingList() {
         if (waitingListBuilder_ == null) {
-          waitingList_ = emptyList(emu.grasscutter.net.proto.GCGWaitingCharacterOuterClass.GCGWaitingCharacter.class);
+          waitingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGWaitingCharacterOuterClass.GCGWaitingCharacter.class);
         } else {
           waitingListBuilder_.clear();
         }

@@ -286,13 +286,13 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
       nickname_ = "";
       mpSettingType_ = 0;
       onlineId_ = "";
-      blacklistUidList_ = emptyIntList();
+      blacklistUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       signature_ = "";
       psnId_ = "";
       Xuid_ = "";
       XboxGamertag_ = "";
       platformType_ = 0;
-      BeyondProfileTagList_ = emptyList(emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.class);
+      BeyondProfileTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -477,9 +477,8 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int BLACKLIST_UID_LIST_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList blacklistUidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList blacklistUidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 blacklist_uid_list = 10;</code>
      * @return A list containing the blacklistUidList.
@@ -782,8 +781,8 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int _BEYOND_PROFILE_TAG_LIST_FIELD_NUMBER = 21;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag> BeyondProfileTagList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag> BeyondProfileTagList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.class);
     /**
      * <code>repeated ._BeyondProfileTag _beyond_profile_tag_list = 21;</code>
      */
@@ -1335,7 +1334,7 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
         worldLevel_ = 0;
         onlineId_ = "";
         nameCardId_ = 0;
-        blacklistUidList_ = emptyIntList();
+        blacklistUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         signature_ = "";
         profilePicture_ = null;
         if (profilePictureBuilder_ != null) {
@@ -1355,7 +1354,7 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
           BeyondProfilePictureBuilder_ = null;
         }
         if (BeyondProfileTagListBuilder_ == null) {
-          BeyondProfileTagList_ = emptyList(emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.class);
+          BeyondProfileTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.class);
         } else {
           BeyondProfileTagList_ = null;
           BeyondProfileTagListBuilder_.clear();
@@ -1486,7 +1485,7 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
           BeyondProfileTagList_.makeImmutable();
           result.BeyondProfileTagList_ = BeyondProfileTagList_;
         } else {
-          result.BeyondProfileTagList_ = BeyondProfileTagListBuilder_.buildProtobufList();
+          result.BeyondProfileTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(BeyondProfileTagListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00200000) != 0)) {
@@ -2189,10 +2188,10 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList blacklistUidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList blacklistUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureBlacklistUidListIsMutable(int capacity) {
         if (!blacklistUidList_.isModifiable()) {
-          blacklistUidList_ = makeMutableCopy(blacklistUidList_, capacity);
+          blacklistUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(blacklistUidList_, capacity);
         }
         bitField0_ |= 0x00000800;
       }
@@ -2267,7 +2266,7 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearBlacklistUidList() {
-        blacklistUidList_ = emptyIntList();
+        blacklistUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000800);
         onChanged();
         return this;
@@ -2965,11 +2964,11 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
         bitField0_ |= 0x00000002;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag> BeyondProfileTagList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag> BeyondProfileTagList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.class);
       private void ensureBeyondProfileTagListIsMutable() {
         if (!BeyondProfileTagList_.isModifiable()) {
-          BeyondProfileTagList_ = makeMutableCopy(BeyondProfileTagList_);
+          BeyondProfileTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(BeyondProfileTagList_);
         }
         bitField0_ |= 0x00100000;
       }
@@ -3087,7 +3086,7 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
       public Builder addAllBeyondProfileTagList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag> values) {
         if (BeyondProfileTagListBuilder_ == null) {
-          BeyondProfileTagList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          BeyondProfileTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               BeyondProfileTagList_, values);
         } else {
           BeyondProfileTagListBuilder_.addAllMessages(values);
@@ -3103,7 +3102,7 @@ public final class OnlinePlayerInfoOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearBeyondProfileTagList() {
         if (BeyondProfileTagListBuilder_ == null) {
-          BeyondProfileTagList_ = emptyList(emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.class);
+          BeyondProfileTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.class);
         } else {
           BeyondProfileTagListBuilder_.clear();
         }

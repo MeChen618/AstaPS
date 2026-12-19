@@ -182,8 +182,8 @@ emu.grasscutter.net.proto.DungeonCandidateTeamPlayerStateOuterClass.DungeonCandi
       super(builder);
     }
     private DungeonCandidateTeamInfoNotify() {
-      readyPlayerUid_ = emptyIntList();
-      avatarList_ = emptyList(emu.grasscutter.net.proto.DungeonCandidateTeamAvatarOuterClass.DungeonCandidateTeamAvatar.class);
+      readyPlayerUid_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonCandidateTeamAvatarOuterClass.DungeonCandidateTeamAvatar.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -258,9 +258,8 @@ emu.grasscutter.net.proto.DungeonCandidateTeamPlayerStateOuterClass.DungeonCandi
     }
 
     public static final int READY_PLAYER_UID_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList readyPlayerUid_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList readyPlayerUid_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 ready_player_uid = 1;</code>
      * @return A list containing the readyPlayerUid.
@@ -450,8 +449,8 @@ emu.grasscutter.net.proto.DungeonCandidateTeamPlayerStateOuterClass.DungeonCandi
     }
 
     public static final int AVATAR_LIST_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DungeonCandidateTeamAvatarOuterClass.DungeonCandidateTeamAvatar> avatarList_ =
-        emptyList(emu.grasscutter.net.proto.DungeonCandidateTeamAvatarOuterClass.DungeonCandidateTeamAvatar.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DungeonCandidateTeamAvatarOuterClass.DungeonCandidateTeamAvatar> avatarList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonCandidateTeamAvatarOuterClass.DungeonCandidateTeamAvatar.class);
     /**
      * <code>repeated .DungeonCandidateTeamAvatar avatar_list = 13;</code>
      */
@@ -865,12 +864,12 @@ emu.grasscutter.net.proto.DungeonCandidateTeamPlayerStateOuterClass.DungeonCandi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        readyPlayerUid_ = emptyIntList();
+        readyPlayerUid_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         matchType_ = 0;
         dungeonId_ = 0;
         internalGetMutablePlayerStateMap().clear();
         if (avatarListBuilder_ == null) {
-          avatarList_ = emptyList(emu.grasscutter.net.proto.DungeonCandidateTeamAvatarOuterClass.DungeonCandidateTeamAvatar.class);
+          avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonCandidateTeamAvatarOuterClass.DungeonCandidateTeamAvatar.class);
         } else {
           avatarList_ = null;
           avatarListBuilder_.clear();
@@ -937,7 +936,7 @@ emu.grasscutter.net.proto.DungeonCandidateTeamPlayerStateOuterClass.DungeonCandi
           avatarList_.makeImmutable();
           result.avatarList_ = avatarList_;
         } else {
-          result.avatarList_ = avatarListBuilder_.buildProtobufList();
+          result.avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -1137,10 +1136,10 @@ emu.grasscutter.net.proto.DungeonCandidateTeamPlayerStateOuterClass.DungeonCandi
 
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList readyPlayerUid_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList readyPlayerUid_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureReadyPlayerUidIsMutable(int capacity) {
         if (!readyPlayerUid_.isModifiable()) {
-          readyPlayerUid_ = makeMutableCopy(readyPlayerUid_, capacity);
+          readyPlayerUid_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(readyPlayerUid_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -1215,7 +1214,7 @@ emu.grasscutter.net.proto.DungeonCandidateTeamPlayerStateOuterClass.DungeonCandi
        * @return This builder for chaining.
        */
       public Builder clearReadyPlayerUid() {
-        readyPlayerUid_ = emptyIntList();
+        readyPlayerUid_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -1494,11 +1493,11 @@ emu.grasscutter.net.proto.DungeonCandidateTeamPlayerStateOuterClass.DungeonCandi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DungeonCandidateTeamAvatarOuterClass.DungeonCandidateTeamAvatar> avatarList_ =
-          emptyList(emu.grasscutter.net.proto.DungeonCandidateTeamAvatarOuterClass.DungeonCandidateTeamAvatar.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DungeonCandidateTeamAvatarOuterClass.DungeonCandidateTeamAvatar> avatarList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonCandidateTeamAvatarOuterClass.DungeonCandidateTeamAvatar.class);
       private void ensureAvatarListIsMutable() {
         if (!avatarList_.isModifiable()) {
-          avatarList_ = makeMutableCopy(avatarList_);
+          avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1616,7 +1615,7 @@ emu.grasscutter.net.proto.DungeonCandidateTeamPlayerStateOuterClass.DungeonCandi
       public Builder addAllAvatarList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DungeonCandidateTeamAvatarOuterClass.DungeonCandidateTeamAvatar> values) {
         if (avatarListBuilder_ == null) {
-          avatarList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               avatarList_, values);
         } else {
           avatarListBuilder_.addAllMessages(values);
@@ -1632,7 +1631,7 @@ emu.grasscutter.net.proto.DungeonCandidateTeamPlayerStateOuterClass.DungeonCandi
        */
       public Builder clearAvatarList() {
         if (avatarListBuilder_ == null) {
-          avatarList_ = emptyList(emu.grasscutter.net.proto.DungeonCandidateTeamAvatarOuterClass.DungeonCandidateTeamAvatar.class);
+          avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonCandidateTeamAvatarOuterClass.DungeonCandidateTeamAvatar.class);
         } else {
           avatarListBuilder_.clear();
         }

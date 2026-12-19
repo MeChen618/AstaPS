@@ -86,7 +86,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
       super(builder);
     }
     private GetReliquaryWearCustomDataRsp() {
-      customDataList_ = emptyList(emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.class);
+      customDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,8 +120,8 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
     }
 
     public static final int CUSTOM_DATA_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData> customDataList_ =
-        emptyList(emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData> customDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.class);
     /**
      * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
      */
@@ -387,7 +387,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
         bitField0_ = 0;
         retcode_ = 0;
         if (customDataListBuilder_ == null) {
-          customDataList_ = emptyList(emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.class);
+          customDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.class);
         } else {
           customDataList_ = null;
           customDataListBuilder_.clear();
@@ -436,7 +436,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
           customDataList_.makeImmutable();
           result.customDataList_ = customDataList_;
         } else {
-          result.customDataList_ = customDataListBuilder_.buildProtobufList();
+          result.customDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(customDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -577,11 +577,11 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData> customDataList_ =
-          emptyList(emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData> customDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.class);
       private void ensureCustomDataListIsMutable() {
         if (!customDataList_.isModifiable()) {
-          customDataList_ = makeMutableCopy(customDataList_);
+          customDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(customDataList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -699,7 +699,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
       public Builder addAllCustomDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData> values) {
         if (customDataListBuilder_ == null) {
-          customDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          customDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               customDataList_, values);
         } else {
           customDataListBuilder_.addAllMessages(values);
@@ -715,7 +715,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
        */
       public Builder clearCustomDataList() {
         if (customDataListBuilder_ == null) {
-          customDataList_ = emptyList(emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.class);
+          customDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.class);
         } else {
           customDataListBuilder_.clear();
         }

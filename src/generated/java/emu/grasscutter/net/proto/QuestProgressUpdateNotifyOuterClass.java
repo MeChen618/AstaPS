@@ -96,8 +96,8 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
       super(builder);
     }
     private QuestProgressUpdateNotify() {
-      finishProgressList_ = emptyIntList();
-      failProgressList_ = emptyIntList();
+      finishProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      failProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,9 +120,8 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
 
     private int bitField0_;
     public static final int FINISH_PROGRESS_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList finishProgressList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList finishProgressList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 finish_progress_list = 1;</code>
      * @return A list containing the finishProgressList.
@@ -161,9 +160,8 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
     }
 
     public static final int FAIL_PROGRESS_LIST_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList failProgressList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList failProgressList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 fail_progress_list = 14;</code>
      * @return A list containing the failProgressList.
@@ -444,9 +442,9 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        finishProgressList_ = emptyIntList();
+        finishProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         questId_ = 0;
-        failProgressList_ = emptyIntList();
+        failProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -613,10 +611,10 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList finishProgressList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList finishProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFinishProgressListIsMutable(int capacity) {
         if (!finishProgressList_.isModifiable()) {
-          finishProgressList_ = makeMutableCopy(finishProgressList_, capacity);
+          finishProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(finishProgressList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -691,7 +689,7 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearFinishProgressList() {
-        finishProgressList_ = emptyIntList();
+        finishProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -729,10 +727,10 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList failProgressList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList failProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFailProgressListIsMutable(int capacity) {
         if (!failProgressList_.isModifiable()) {
-          failProgressList_ = makeMutableCopy(failProgressList_, capacity);
+          failProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(failProgressList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -807,7 +805,7 @@ public final class QuestProgressUpdateNotifyOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearFailProgressList() {
-        failProgressList_ = emptyIntList();
+        failProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

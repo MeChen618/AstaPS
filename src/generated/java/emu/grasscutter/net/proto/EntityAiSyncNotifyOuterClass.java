@@ -97,8 +97,8 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private EntityAiSyncNotify() {
-      infoList_ = emptyList(emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.class);
-      localAvatarAlertedMonsterList_ = emptyIntList();
+      infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.class);
+      localAvatarAlertedMonsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -121,8 +121,8 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
 
     private int bitField0_;
     public static final int INFO_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo> infoList_ =
-        emptyList(emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo> infoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.class);
     /**
      * <code>repeated .AiSyncInfo info_list = 2;</code>
      */
@@ -172,9 +172,8 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int LOCAL_AVATAR_ALERTED_MONSTER_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList localAvatarAlertedMonsterList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList localAvatarAlertedMonsterList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 local_avatar_alerted_monster_list = 11;</code>
      * @return A list containing the localAvatarAlertedMonsterList.
@@ -434,13 +433,13 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         super.clear();
         bitField0_ = 0;
         if (infoListBuilder_ == null) {
-          infoList_ = emptyList(emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.class);
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.class);
         } else {
           infoList_ = null;
           infoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
-        localAvatarAlertedMonsterList_ = emptyIntList();
+        localAvatarAlertedMonsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -480,7 +479,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
           infoList_.makeImmutable();
           result.infoList_ = infoList_;
         } else {
-          result.infoList_ = infoListBuilder_.buildProtobufList();
+          result.infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(infoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -613,11 +612,11 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo> infoList_ =
-          emptyList(emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo> infoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.class);
       private void ensureInfoListIsMutable() {
         if (!infoList_.isModifiable()) {
-          infoList_ = makeMutableCopy(infoList_);
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(infoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -735,7 +734,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
       public Builder addAllInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo> values) {
         if (infoListBuilder_ == null) {
-          infoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               infoList_, values);
         } else {
           infoListBuilder_.addAllMessages(values);
@@ -751,7 +750,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearInfoList() {
         if (infoListBuilder_ == null) {
-          infoList_ = emptyList(emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.class);
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.class);
         } else {
           infoListBuilder_.clear();
         }
@@ -847,10 +846,10 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         return infoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList localAvatarAlertedMonsterList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList localAvatarAlertedMonsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLocalAvatarAlertedMonsterListIsMutable(int capacity) {
         if (!localAvatarAlertedMonsterList_.isModifiable()) {
-          localAvatarAlertedMonsterList_ = makeMutableCopy(localAvatarAlertedMonsterList_, capacity);
+          localAvatarAlertedMonsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(localAvatarAlertedMonsterList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -925,7 +924,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearLocalAvatarAlertedMonsterList() {
-        localAvatarAlertedMonsterList_ = emptyIntList();
+        localAvatarAlertedMonsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

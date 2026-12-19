@@ -104,8 +104,8 @@ public final class AnchorPointDataNotifyOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private AnchorPointDataNotify() {
-      anchorPointList_ = emptyList(emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.class);
-      AnchorPointMaterialNextUsableTimeList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      anchorPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.class);
+      AnchorPointMaterialNextUsableTimeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -128,8 +128,8 @@ public final class AnchorPointDataNotifyOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int ANCHOR_POINT_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData> anchorPointList_ =
-        emptyList(emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData> anchorPointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.class);
     /**
      * <code>repeated .AnchorPointData anchor_point_list = 1;</code>
      */
@@ -179,8 +179,8 @@ public final class AnchorPointDataNotifyOuterClass extends com.google.protobuf.G
     }
 
     public static final int _ANCHOR_POINT_MATERIAL_NEXT_USABLE_TIME_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> AnchorPointMaterialNextUsableTimeList_ =
-        emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> AnchorPointMaterialNextUsableTimeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     /**
      * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 11;</code>
      */
@@ -450,14 +450,14 @@ public final class AnchorPointDataNotifyOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         if (anchorPointListBuilder_ == null) {
-          anchorPointList_ = emptyList(emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.class);
+          anchorPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.class);
         } else {
           anchorPointList_ = null;
           anchorPointListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
-          AnchorPointMaterialNextUsableTimeList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          AnchorPointMaterialNextUsableTimeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           AnchorPointMaterialNextUsableTimeList_ = null;
           AnchorPointMaterialNextUsableTimeListBuilder_.clear();
@@ -502,7 +502,7 @@ public final class AnchorPointDataNotifyOuterClass extends com.google.protobuf.G
           anchorPointList_.makeImmutable();
           result.anchorPointList_ = anchorPointList_;
         } else {
-          result.anchorPointList_ = anchorPointListBuilder_.buildProtobufList();
+          result.anchorPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(anchorPointListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -510,7 +510,7 @@ public final class AnchorPointDataNotifyOuterClass extends com.google.protobuf.G
           AnchorPointMaterialNextUsableTimeList_.makeImmutable();
           result.AnchorPointMaterialNextUsableTimeList_ = AnchorPointMaterialNextUsableTimeList_;
         } else {
-          result.AnchorPointMaterialNextUsableTimeList_ = AnchorPointMaterialNextUsableTimeListBuilder_.buildProtobufList();
+          result.AnchorPointMaterialNextUsableTimeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(AnchorPointMaterialNextUsableTimeListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -653,11 +653,11 @@ public final class AnchorPointDataNotifyOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData> anchorPointList_ =
-          emptyList(emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData> anchorPointList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.class);
       private void ensureAnchorPointListIsMutable() {
         if (!anchorPointList_.isModifiable()) {
-          anchorPointList_ = makeMutableCopy(anchorPointList_);
+          anchorPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(anchorPointList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -775,7 +775,7 @@ public final class AnchorPointDataNotifyOuterClass extends com.google.protobuf.G
       public Builder addAllAnchorPointList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData> values) {
         if (anchorPointListBuilder_ == null) {
-          anchorPointList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          anchorPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               anchorPointList_, values);
         } else {
           anchorPointListBuilder_.addAllMessages(values);
@@ -791,7 +791,7 @@ public final class AnchorPointDataNotifyOuterClass extends com.google.protobuf.G
        */
       public Builder clearAnchorPointList() {
         if (anchorPointListBuilder_ == null) {
-          anchorPointList_ = emptyList(emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.class);
+          anchorPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.class);
         } else {
           anchorPointListBuilder_.clear();
         }
@@ -887,11 +887,11 @@ public final class AnchorPointDataNotifyOuterClass extends com.google.protobuf.G
         return anchorPointListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> AnchorPointMaterialNextUsableTimeList_ =
-          emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> AnchorPointMaterialNextUsableTimeList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       private void ensureAnchorPointMaterialNextUsableTimeListIsMutable() {
         if (!AnchorPointMaterialNextUsableTimeList_.isModifiable()) {
-          AnchorPointMaterialNextUsableTimeList_ = makeMutableCopy(AnchorPointMaterialNextUsableTimeList_);
+          AnchorPointMaterialNextUsableTimeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(AnchorPointMaterialNextUsableTimeList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1009,7 +1009,7 @@ public final class AnchorPointDataNotifyOuterClass extends com.google.protobuf.G
       public Builder addAllAnchorPointMaterialNextUsableTimeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
         if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
-          AnchorPointMaterialNextUsableTimeList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          AnchorPointMaterialNextUsableTimeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               AnchorPointMaterialNextUsableTimeList_, values);
         } else {
           AnchorPointMaterialNextUsableTimeListBuilder_.addAllMessages(values);
@@ -1025,7 +1025,7 @@ public final class AnchorPointDataNotifyOuterClass extends com.google.protobuf.G
        */
       public Builder clearAnchorPointMaterialNextUsableTimeList() {
         if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
-          AnchorPointMaterialNextUsableTimeList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          AnchorPointMaterialNextUsableTimeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           AnchorPointMaterialNextUsableTimeListBuilder_.clear();
         }

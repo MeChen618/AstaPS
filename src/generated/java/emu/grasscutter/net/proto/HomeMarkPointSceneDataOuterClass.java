@@ -118,7 +118,7 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
       super(builder);
     }
     private HomeMarkPointSceneData() {
-      furnitureList_ = emptyList(emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.class);
+      furnitureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -186,8 +186,8 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
     }
 
     public static final int FURNITURE_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData> furnitureList_ =
-        emptyList(emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData> furnitureList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.class);
     /**
      * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
      */
@@ -550,7 +550,7 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
           safePointPosBuilder_ = null;
         }
         if (furnitureListBuilder_ == null) {
-          furnitureList_ = emptyList(emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.class);
+          furnitureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.class);
         } else {
           furnitureList_ = null;
           furnitureListBuilder_.clear();
@@ -617,7 +617,7 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
           furnitureList_.makeImmutable();
           result.furnitureList_ = furnitureList_;
         } else {
-          result.furnitureList_ = furnitureListBuilder_.buildProtobufList();
+          result.furnitureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(furnitureListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -912,11 +912,11 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData> furnitureList_ =
-          emptyList(emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData> furnitureList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.class);
       private void ensureFurnitureListIsMutable() {
         if (!furnitureList_.isModifiable()) {
-          furnitureList_ = makeMutableCopy(furnitureList_);
+          furnitureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(furnitureList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1034,7 +1034,7 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
       public Builder addAllFurnitureList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData> values) {
         if (furnitureListBuilder_ == null) {
-          furnitureList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          furnitureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               furnitureList_, values);
         } else {
           furnitureListBuilder_.addAllMessages(values);
@@ -1050,7 +1050,7 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
        */
       public Builder clearFurnitureList() {
         if (furnitureListBuilder_ == null) {
-          furnitureList_ = emptyList(emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.class);
+          furnitureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.class);
         } else {
           furnitureListBuilder_.clear();
         }

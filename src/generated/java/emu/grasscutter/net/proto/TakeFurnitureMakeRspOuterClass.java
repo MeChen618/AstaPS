@@ -131,8 +131,8 @@ public final class TakeFurnitureMakeRspOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private TakeFurnitureMakeRsp() {
-      outputItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
-      returnItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      outputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      returnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -166,8 +166,8 @@ public final class TakeFurnitureMakeRspOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int OUTPUT_ITEM_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> outputItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> outputItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam output_item_list = 2;</code>
      */
@@ -217,8 +217,8 @@ public final class TakeFurnitureMakeRspOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int RETURN_ITEM_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> returnItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> returnItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam return_item_list = 10;</code>
      */
@@ -580,14 +580,14 @@ public final class TakeFurnitureMakeRspOuterClass extends com.google.protobuf.Ge
         bitField0_ = 0;
         retcode_ = 0;
         if (outputItemListBuilder_ == null) {
-          outputItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          outputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           outputItemList_ = null;
           outputItemListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);;
         if (returnItemListBuilder_ == null) {
-          returnItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          returnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           returnItemList_ = null;
           returnItemListBuilder_.clear();
@@ -648,7 +648,7 @@ public final class TakeFurnitureMakeRspOuterClass extends com.google.protobuf.Ge
           outputItemList_.makeImmutable();
           result.outputItemList_ = outputItemList_;
         } else {
-          result.outputItemList_ = outputItemListBuilder_.buildProtobufList();
+          result.outputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(outputItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -656,7 +656,7 @@ public final class TakeFurnitureMakeRspOuterClass extends com.google.protobuf.Ge
           returnItemList_.makeImmutable();
           result.returnItemList_ = returnItemList_;
         } else {
-          result.returnItemList_ = returnItemListBuilder_.buildProtobufList();
+          result.returnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(returnItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -858,11 +858,11 @@ public final class TakeFurnitureMakeRspOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> outputItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> outputItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureOutputItemListIsMutable() {
         if (!outputItemList_.isModifiable()) {
-          outputItemList_ = makeMutableCopy(outputItemList_);
+          outputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(outputItemList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -980,7 +980,7 @@ public final class TakeFurnitureMakeRspOuterClass extends com.google.protobuf.Ge
       public Builder addAllOutputItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (outputItemListBuilder_ == null) {
-          outputItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          outputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               outputItemList_, values);
         } else {
           outputItemListBuilder_.addAllMessages(values);
@@ -996,7 +996,7 @@ public final class TakeFurnitureMakeRspOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearOutputItemList() {
         if (outputItemListBuilder_ == null) {
-          outputItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          outputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           outputItemListBuilder_.clear();
         }
@@ -1092,11 +1092,11 @@ public final class TakeFurnitureMakeRspOuterClass extends com.google.protobuf.Ge
         return outputItemListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> returnItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> returnItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureReturnItemListIsMutable() {
         if (!returnItemList_.isModifiable()) {
-          returnItemList_ = makeMutableCopy(returnItemList_);
+          returnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(returnItemList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1214,7 +1214,7 @@ public final class TakeFurnitureMakeRspOuterClass extends com.google.protobuf.Ge
       public Builder addAllReturnItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (returnItemListBuilder_ == null) {
-          returnItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          returnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               returnItemList_, values);
         } else {
           returnItemListBuilder_.addAllMessages(values);
@@ -1230,7 +1230,7 @@ public final class TakeFurnitureMakeRspOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearReturnItemList() {
         if (returnItemListBuilder_ == null) {
-          returnItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          returnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           returnItemListBuilder_.clear();
         }

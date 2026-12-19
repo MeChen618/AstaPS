@@ -94,7 +94,7 @@ public final class BeyondLocalBornPointConfigDataOuterClass extends com.google.p
     }
     private BeyondLocalBornPointConfigData() {
       spawnPointName_ = "";
-      kJIBDPMFIAB_ = emptyIntList();
+      kJIBDPMFIAB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -178,9 +178,8 @@ public final class BeyondLocalBornPointConfigDataOuterClass extends com.google.p
     }
 
     public static final int KJIBDPMFIAB_FIELD_NUMBER = 502;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList kJIBDPMFIAB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList kJIBDPMFIAB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 KJIBDPMFIAB = 502;</code>
      * @return A list containing the kJIBDPMFIAB.
@@ -454,7 +453,7 @@ public final class BeyondLocalBornPointConfigDataOuterClass extends com.google.p
         id_ = 0;
         pointId_ = 0;
         spawnPointName_ = "";
-        kJIBDPMFIAB_ = emptyIntList();
+        kJIBDPMFIAB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -751,10 +750,10 @@ public final class BeyondLocalBornPointConfigDataOuterClass extends com.google.p
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList kJIBDPMFIAB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList kJIBDPMFIAB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureKJIBDPMFIABIsMutable(int capacity) {
         if (!kJIBDPMFIAB_.isModifiable()) {
-          kJIBDPMFIAB_ = makeMutableCopy(kJIBDPMFIAB_, capacity);
+          kJIBDPMFIAB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kJIBDPMFIAB_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -829,7 +828,7 @@ public final class BeyondLocalBornPointConfigDataOuterClass extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearKJIBDPMFIAB() {
-        kJIBDPMFIAB_ = emptyIntList();
+        kJIBDPMFIAB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

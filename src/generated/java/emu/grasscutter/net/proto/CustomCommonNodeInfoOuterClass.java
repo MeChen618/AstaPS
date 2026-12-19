@@ -94,7 +94,7 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
     }
     private CustomCommonNodeInfo() {
       slotIdentifier_ = "";
-      paramList_ = emptyIntList();
+      paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -178,9 +178,8 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int PARAM_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList paramList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList paramList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 param_list = 4;</code>
      * @return A list containing the paramList.
@@ -454,7 +453,7 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
         parentIndex_ = 0;
         configId_ = 0;
         slotIdentifier_ = "";
-        paramList_ = emptyIntList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -751,10 +750,10 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList paramList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureParamListIsMutable(int capacity) {
         if (!paramList_.isModifiable()) {
-          paramList_ = makeMutableCopy(paramList_, capacity);
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(paramList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -829,7 +828,7 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearParamList() {
-        paramList_ = emptyIntList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

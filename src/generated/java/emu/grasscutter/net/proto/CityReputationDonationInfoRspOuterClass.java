@@ -110,7 +110,7 @@ public final class CityReputationDonationInfoRspOuterClass extends com.google.pr
       super(builder);
     }
     private CityReputationDonationInfoRsp() {
-      ReputationDonationOfferList_ = emptyList(emu.grasscutter.net.proto.CityReputationDonationOfferData._CityReputationDonationOfferData.class);
+      ReputationDonationOfferList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CityReputationDonationOfferData._CityReputationDonationOfferData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -166,8 +166,8 @@ public final class CityReputationDonationInfoRspOuterClass extends com.google.pr
     }
 
     public static final int _REPUTATION_DONATION_OFFER_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CityReputationDonationOfferData._CityReputationDonationOfferData> ReputationDonationOfferList_ =
-        emptyList(emu.grasscutter.net.proto.CityReputationDonationOfferData._CityReputationDonationOfferData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CityReputationDonationOfferData._CityReputationDonationOfferData> ReputationDonationOfferList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CityReputationDonationOfferData._CityReputationDonationOfferData.class);
     /**
      * <code>repeated ._CityReputationDonationOfferData _reputation_donation_offer_list = 9;</code>
      */
@@ -501,7 +501,7 @@ public final class CityReputationDonationInfoRspOuterClass extends com.google.pr
         nextRefreshTime_ = 0;
         cityId_ = 0;
         if (ReputationDonationOfferListBuilder_ == null) {
-          ReputationDonationOfferList_ = emptyList(emu.grasscutter.net.proto.CityReputationDonationOfferData._CityReputationDonationOfferData.class);
+          ReputationDonationOfferList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CityReputationDonationOfferData._CityReputationDonationOfferData.class);
         } else {
           ReputationDonationOfferList_ = null;
           ReputationDonationOfferListBuilder_.clear();
@@ -560,7 +560,7 @@ public final class CityReputationDonationInfoRspOuterClass extends com.google.pr
           ReputationDonationOfferList_.makeImmutable();
           result.ReputationDonationOfferList_ = ReputationDonationOfferList_;
         } else {
-          result.ReputationDonationOfferList_ = ReputationDonationOfferListBuilder_.buildProtobufList();
+          result.ReputationDonationOfferList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ReputationDonationOfferListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -805,11 +805,11 @@ public final class CityReputationDonationInfoRspOuterClass extends com.google.pr
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CityReputationDonationOfferData._CityReputationDonationOfferData> ReputationDonationOfferList_ =
-          emptyList(emu.grasscutter.net.proto.CityReputationDonationOfferData._CityReputationDonationOfferData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CityReputationDonationOfferData._CityReputationDonationOfferData> ReputationDonationOfferList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CityReputationDonationOfferData._CityReputationDonationOfferData.class);
       private void ensureReputationDonationOfferListIsMutable() {
         if (!ReputationDonationOfferList_.isModifiable()) {
-          ReputationDonationOfferList_ = makeMutableCopy(ReputationDonationOfferList_);
+          ReputationDonationOfferList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(ReputationDonationOfferList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -927,7 +927,7 @@ public final class CityReputationDonationInfoRspOuterClass extends com.google.pr
       public Builder addAllReputationDonationOfferList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CityReputationDonationOfferData._CityReputationDonationOfferData> values) {
         if (ReputationDonationOfferListBuilder_ == null) {
-          ReputationDonationOfferList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          ReputationDonationOfferList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               ReputationDonationOfferList_, values);
         } else {
           ReputationDonationOfferListBuilder_.addAllMessages(values);
@@ -943,7 +943,7 @@ public final class CityReputationDonationInfoRspOuterClass extends com.google.pr
        */
       public Builder clearReputationDonationOfferList() {
         if (ReputationDonationOfferListBuilder_ == null) {
-          ReputationDonationOfferList_ = emptyList(emu.grasscutter.net.proto.CityReputationDonationOfferData._CityReputationDonationOfferData.class);
+          ReputationDonationOfferList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CityReputationDonationOfferData._CityReputationDonationOfferData.class);
         } else {
           ReputationDonationOfferListBuilder_.clear();
         }

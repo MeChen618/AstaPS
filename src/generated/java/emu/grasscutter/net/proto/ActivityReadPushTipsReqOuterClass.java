@@ -79,7 +79,7 @@ public final class ActivityReadPushTipsReqOuterClass extends com.google.protobuf
       super(builder);
     }
     private ActivityReadPushTipsReq() {
-      activityPushTipsIdList_ = emptyIntList();
+      activityPushTipsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -102,9 +102,8 @@ public final class ActivityReadPushTipsReqOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int ACTIVITY_PUSH_TIPS_ID_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList activityPushTipsIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList activityPushTipsIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 activity_push_tips_id_list = 6;</code>
      * @return A list containing the activityPushTipsIdList.
@@ -369,7 +368,7 @@ public final class ActivityReadPushTipsReqOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        activityPushTipsIdList_ = emptyIntList();
+        activityPushTipsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         activityId_ = 0;
         return this;
       }
@@ -505,10 +504,10 @@ public final class ActivityReadPushTipsReqOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList activityPushTipsIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList activityPushTipsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureActivityPushTipsIdListIsMutable(int capacity) {
         if (!activityPushTipsIdList_.isModifiable()) {
-          activityPushTipsIdList_ = makeMutableCopy(activityPushTipsIdList_, capacity);
+          activityPushTipsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(activityPushTipsIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -583,7 +582,7 @@ public final class ActivityReadPushTipsReqOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearActivityPushTipsIdList() {
-        activityPushTipsIdList_ = emptyIntList();
+        activityPushTipsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

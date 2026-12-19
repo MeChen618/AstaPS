@@ -100,8 +100,8 @@ public final class GravenInnocencePhotoInfoOuterClass extends com.google.protobu
       super(builder);
     }
     private GravenInnocencePhotoInfo() {
-      stageInfoList_ = emptyList(emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo.class);
-      objectInfoList_ = emptyList(emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo.class);
+      stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo.class);
+      objectInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -124,8 +124,8 @@ public final class GravenInnocencePhotoInfoOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int STAGE_INFO_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo> stageInfoList_ =
-        emptyList(emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo> stageInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo.class);
     /**
      * <code>repeated .GravenInnocencePhotoStageInfo stage_info_list = 1;</code>
      */
@@ -175,8 +175,8 @@ public final class GravenInnocencePhotoInfoOuterClass extends com.google.protobu
     }
 
     public static final int OBJECT_INFO_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo> objectInfoList_ =
-        emptyList(emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo> objectInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo.class);
     /**
      * <code>repeated .GravenInnocencePhotoObjectInfo object_info_list = 2;</code>
      */
@@ -442,14 +442,14 @@ public final class GravenInnocencePhotoInfoOuterClass extends com.google.protobu
         super.clear();
         bitField0_ = 0;
         if (stageInfoListBuilder_ == null) {
-          stageInfoList_ = emptyList(emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo.class);
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo.class);
         } else {
           stageInfoList_ = null;
           stageInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         if (objectInfoListBuilder_ == null) {
-          objectInfoList_ = emptyList(emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo.class);
+          objectInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo.class);
         } else {
           objectInfoList_ = null;
           objectInfoListBuilder_.clear();
@@ -494,7 +494,7 @@ public final class GravenInnocencePhotoInfoOuterClass extends com.google.protobu
           stageInfoList_.makeImmutable();
           result.stageInfoList_ = stageInfoList_;
         } else {
-          result.stageInfoList_ = stageInfoListBuilder_.buildProtobufList();
+          result.stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class GravenInnocencePhotoInfoOuterClass extends com.google.protobu
           objectInfoList_.makeImmutable();
           result.objectInfoList_ = objectInfoList_;
         } else {
-          result.objectInfoList_ = objectInfoListBuilder_.buildProtobufList();
+          result.objectInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(objectInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -645,11 +645,11 @@ public final class GravenInnocencePhotoInfoOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo> stageInfoList_ =
-          emptyList(emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo> stageInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo.class);
       private void ensureStageInfoListIsMutable() {
         if (!stageInfoList_.isModifiable()) {
-          stageInfoList_ = makeMutableCopy(stageInfoList_);
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(stageInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -767,7 +767,7 @@ public final class GravenInnocencePhotoInfoOuterClass extends com.google.protobu
       public Builder addAllStageInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo> values) {
         if (stageInfoListBuilder_ == null) {
-          stageInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               stageInfoList_, values);
         } else {
           stageInfoListBuilder_.addAllMessages(values);
@@ -783,7 +783,7 @@ public final class GravenInnocencePhotoInfoOuterClass extends com.google.protobu
        */
       public Builder clearStageInfoList() {
         if (stageInfoListBuilder_ == null) {
-          stageInfoList_ = emptyList(emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo.class);
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo.class);
         } else {
           stageInfoListBuilder_.clear();
         }
@@ -879,11 +879,11 @@ public final class GravenInnocencePhotoInfoOuterClass extends com.google.protobu
         return stageInfoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo> objectInfoList_ =
-          emptyList(emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo> objectInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo.class);
       private void ensureObjectInfoListIsMutable() {
         if (!objectInfoList_.isModifiable()) {
-          objectInfoList_ = makeMutableCopy(objectInfoList_);
+          objectInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(objectInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1001,7 +1001,7 @@ public final class GravenInnocencePhotoInfoOuterClass extends com.google.protobu
       public Builder addAllObjectInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo> values) {
         if (objectInfoListBuilder_ == null) {
-          objectInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          objectInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               objectInfoList_, values);
         } else {
           objectInfoListBuilder_.addAllMessages(values);
@@ -1017,7 +1017,7 @@ public final class GravenInnocencePhotoInfoOuterClass extends com.google.protobu
        */
       public Builder clearObjectInfoList() {
         if (objectInfoListBuilder_ == null) {
-          objectInfoList_ = emptyList(emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo.class);
+          objectInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo.class);
         } else {
           objectInfoListBuilder_.clear();
         }

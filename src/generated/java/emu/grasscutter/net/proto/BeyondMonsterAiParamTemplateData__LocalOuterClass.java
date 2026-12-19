@@ -76,7 +76,7 @@ public final class BeyondMonsterAiParamTemplateData__LocalOuterClass extends com
       super(builder);
     }
     private BeyondMonsterAiParamTemplateData__Local() {
-      iAPFHJELKBM_ = emptyList(emu.grasscutter.net.proto.BeyondMonsterAiParamTemplate__LocalOuterClass.BeyondMonsterAiParamTemplate__Local.class);
+      iAPFHJELKBM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMonsterAiParamTemplate__LocalOuterClass.BeyondMonsterAiParamTemplate__Local.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondMonsterAiParamTemplateData__LocalOuterClass extends com
 
     private int bitField0_;
     public static final int IAPFHJELKBM_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondMonsterAiParamTemplate__LocalOuterClass.BeyondMonsterAiParamTemplate__Local> iAPFHJELKBM_ =
-        emptyList(emu.grasscutter.net.proto.BeyondMonsterAiParamTemplate__LocalOuterClass.BeyondMonsterAiParamTemplate__Local.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondMonsterAiParamTemplate__LocalOuterClass.BeyondMonsterAiParamTemplate__Local> iAPFHJELKBM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMonsterAiParamTemplate__LocalOuterClass.BeyondMonsterAiParamTemplate__Local.class);
     /**
      * <code>repeated .BeyondMonsterAiParamTemplate__Local IAPFHJELKBM = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondMonsterAiParamTemplateData__LocalOuterClass extends com
         super.clear();
         bitField0_ = 0;
         if (iAPFHJELKBMBuilder_ == null) {
-          iAPFHJELKBM_ = emptyList(emu.grasscutter.net.proto.BeyondMonsterAiParamTemplate__LocalOuterClass.BeyondMonsterAiParamTemplate__Local.class);
+          iAPFHJELKBM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMonsterAiParamTemplate__LocalOuterClass.BeyondMonsterAiParamTemplate__Local.class);
         } else {
           iAPFHJELKBM_ = null;
           iAPFHJELKBMBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondMonsterAiParamTemplateData__LocalOuterClass extends com
           iAPFHJELKBM_.makeImmutable();
           result.iAPFHJELKBM_ = iAPFHJELKBM_;
         } else {
-          result.iAPFHJELKBM_ = iAPFHJELKBMBuilder_.buildProtobufList();
+          result.iAPFHJELKBM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iAPFHJELKBMBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondMonsterAiParamTemplateData__LocalOuterClass extends com
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondMonsterAiParamTemplate__LocalOuterClass.BeyondMonsterAiParamTemplate__Local> iAPFHJELKBM_ =
-          emptyList(emu.grasscutter.net.proto.BeyondMonsterAiParamTemplate__LocalOuterClass.BeyondMonsterAiParamTemplate__Local.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondMonsterAiParamTemplate__LocalOuterClass.BeyondMonsterAiParamTemplate__Local> iAPFHJELKBM_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMonsterAiParamTemplate__LocalOuterClass.BeyondMonsterAiParamTemplate__Local.class);
       private void ensureIAPFHJELKBMIsMutable() {
         if (!iAPFHJELKBM_.isModifiable()) {
-          iAPFHJELKBM_ = makeMutableCopy(iAPFHJELKBM_);
+          iAPFHJELKBM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(iAPFHJELKBM_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondMonsterAiParamTemplateData__LocalOuterClass extends com
       public Builder addAllIAPFHJELKBM(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondMonsterAiParamTemplate__LocalOuterClass.BeyondMonsterAiParamTemplate__Local> values) {
         if (iAPFHJELKBMBuilder_ == null) {
-          iAPFHJELKBM_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          iAPFHJELKBM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               iAPFHJELKBM_, values);
         } else {
           iAPFHJELKBMBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondMonsterAiParamTemplateData__LocalOuterClass extends com
        */
       public Builder clearIAPFHJELKBM() {
         if (iAPFHJELKBMBuilder_ == null) {
-          iAPFHJELKBM_ = emptyList(emu.grasscutter.net.proto.BeyondMonsterAiParamTemplate__LocalOuterClass.BeyondMonsterAiParamTemplate__Local.class);
+          iAPFHJELKBM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMonsterAiParamTemplate__LocalOuterClass.BeyondMonsterAiParamTemplate__Local.class);
         } else {
           iAPFHJELKBMBuilder_.clear();
         }

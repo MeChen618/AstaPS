@@ -88,7 +88,7 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
       super(builder);
     }
     private TanukiTravelActivityDetailInfo() {
-      tanukiTravelLevelDataList_ = emptyList(emu.grasscutter.net.proto.TanukiTravelLevelDataOuterClass.TanukiTravelLevelData.class);
+      tanukiTravelLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TanukiTravelLevelDataOuterClass.TanukiTravelLevelData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -111,8 +111,8 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
 
     private int bitField0_;
     public static final int TANUKI_TRAVEL_LEVEL_DATA_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.TanukiTravelLevelDataOuterClass.TanukiTravelLevelData> tanukiTravelLevelDataList_ =
-        emptyList(emu.grasscutter.net.proto.TanukiTravelLevelDataOuterClass.TanukiTravelLevelData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.TanukiTravelLevelDataOuterClass.TanukiTravelLevelData> tanukiTravelLevelDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TanukiTravelLevelDataOuterClass.TanukiTravelLevelData.class);
     /**
      * <code>repeated .TanukiTravelLevelData tanuki_travel_level_data_list = 1;</code>
      */
@@ -407,7 +407,7 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
         super.clear();
         bitField0_ = 0;
         if (tanukiTravelLevelDataListBuilder_ == null) {
-          tanukiTravelLevelDataList_ = emptyList(emu.grasscutter.net.proto.TanukiTravelLevelDataOuterClass.TanukiTravelLevelData.class);
+          tanukiTravelLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TanukiTravelLevelDataOuterClass.TanukiTravelLevelData.class);
         } else {
           tanukiTravelLevelDataList_ = null;
           tanukiTravelLevelDataListBuilder_.clear();
@@ -454,7 +454,7 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
           tanukiTravelLevelDataList_.makeImmutable();
           result.tanukiTravelLevelDataList_ = tanukiTravelLevelDataList_;
         } else {
-          result.tanukiTravelLevelDataList_ = tanukiTravelLevelDataListBuilder_.buildProtobufList();
+          result.tanukiTravelLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tanukiTravelLevelDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -579,11 +579,11 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.TanukiTravelLevelDataOuterClass.TanukiTravelLevelData> tanukiTravelLevelDataList_ =
-          emptyList(emu.grasscutter.net.proto.TanukiTravelLevelDataOuterClass.TanukiTravelLevelData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.TanukiTravelLevelDataOuterClass.TanukiTravelLevelData> tanukiTravelLevelDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TanukiTravelLevelDataOuterClass.TanukiTravelLevelData.class);
       private void ensureTanukiTravelLevelDataListIsMutable() {
         if (!tanukiTravelLevelDataList_.isModifiable()) {
-          tanukiTravelLevelDataList_ = makeMutableCopy(tanukiTravelLevelDataList_);
+          tanukiTravelLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(tanukiTravelLevelDataList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -701,7 +701,7 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
       public Builder addAllTanukiTravelLevelDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.TanukiTravelLevelDataOuterClass.TanukiTravelLevelData> values) {
         if (tanukiTravelLevelDataListBuilder_ == null) {
-          tanukiTravelLevelDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          tanukiTravelLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               tanukiTravelLevelDataList_, values);
         } else {
           tanukiTravelLevelDataListBuilder_.addAllMessages(values);
@@ -717,7 +717,7 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
        */
       public Builder clearTanukiTravelLevelDataList() {
         if (tanukiTravelLevelDataListBuilder_ == null) {
-          tanukiTravelLevelDataList_ = emptyList(emu.grasscutter.net.proto.TanukiTravelLevelDataOuterClass.TanukiTravelLevelData.class);
+          tanukiTravelLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TanukiTravelLevelDataOuterClass.TanukiTravelLevelData.class);
         } else {
           tanukiTravelLevelDataListBuilder_.clear();
         }

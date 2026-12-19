@@ -97,8 +97,8 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
       super(builder);
     }
     private PlayerWorldSceneInfoListNotify() {
-      infoList_ = emptyList(emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.class);
-      unlockedAreaIdList_ = emptyIntList();
+      infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.class);
+      unlockedAreaIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -121,8 +121,8 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
 
     private int bitField0_;
     public static final int INFO_LIST_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo> infoList_ =
-        emptyList(emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo> infoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.class);
     /**
      * <code>repeated .PlayerWorldSceneInfo info_list = 15;</code>
      */
@@ -172,9 +172,8 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
     }
 
     public static final int UNLOCKED_AREA_ID_LIST_FIELD_NUMBER = 744;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList unlockedAreaIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList unlockedAreaIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 unlocked_area_id_list = 744;</code>
      * @return A list containing the unlockedAreaIdList.
@@ -434,13 +433,13 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         super.clear();
         bitField0_ = 0;
         if (infoListBuilder_ == null) {
-          infoList_ = emptyList(emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.class);
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.class);
         } else {
           infoList_ = null;
           infoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
-        unlockedAreaIdList_ = emptyIntList();
+        unlockedAreaIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -480,7 +479,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
           infoList_.makeImmutable();
           result.infoList_ = infoList_;
         } else {
-          result.infoList_ = infoListBuilder_.buildProtobufList();
+          result.infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(infoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -613,11 +612,11 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo> infoList_ =
-          emptyList(emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo> infoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.class);
       private void ensureInfoListIsMutable() {
         if (!infoList_.isModifiable()) {
-          infoList_ = makeMutableCopy(infoList_);
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(infoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -735,7 +734,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
       public Builder addAllInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo> values) {
         if (infoListBuilder_ == null) {
-          infoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               infoList_, values);
         } else {
           infoListBuilder_.addAllMessages(values);
@@ -751,7 +750,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
        */
       public Builder clearInfoList() {
         if (infoListBuilder_ == null) {
-          infoList_ = emptyList(emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.class);
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.class);
         } else {
           infoListBuilder_.clear();
         }
@@ -847,10 +846,10 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
         return infoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList unlockedAreaIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList unlockedAreaIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUnlockedAreaIdListIsMutable(int capacity) {
         if (!unlockedAreaIdList_.isModifiable()) {
-          unlockedAreaIdList_ = makeMutableCopy(unlockedAreaIdList_, capacity);
+          unlockedAreaIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(unlockedAreaIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -925,7 +924,7 @@ public final class PlayerWorldSceneInfoListNotifyOuterClass extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearUnlockedAreaIdList() {
-        unlockedAreaIdList_ = emptyIntList();
+        unlockedAreaIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

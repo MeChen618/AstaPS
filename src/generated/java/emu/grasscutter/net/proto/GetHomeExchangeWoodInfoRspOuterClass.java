@@ -86,7 +86,7 @@ public final class GetHomeExchangeWoodInfoRspOuterClass extends com.google.proto
       super(builder);
     }
     private GetHomeExchangeWoodInfoRsp() {
-      woodInfoList_ = emptyList(emu.grasscutter.net.proto.HomeExchangeWoodInfoOuterClass.HomeExchangeWoodInfo.class);
+      woodInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeExchangeWoodInfoOuterClass.HomeExchangeWoodInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,8 +109,8 @@ public final class GetHomeExchangeWoodInfoRspOuterClass extends com.google.proto
 
     private int bitField0_;
     public static final int WOOD_INFO_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeExchangeWoodInfoOuterClass.HomeExchangeWoodInfo> woodInfoList_ =
-        emptyList(emu.grasscutter.net.proto.HomeExchangeWoodInfoOuterClass.HomeExchangeWoodInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeExchangeWoodInfoOuterClass.HomeExchangeWoodInfo> woodInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeExchangeWoodInfoOuterClass.HomeExchangeWoodInfo.class);
     /**
      * <code>repeated .HomeExchangeWoodInfo wood_info_list = 3;</code>
      */
@@ -386,7 +386,7 @@ public final class GetHomeExchangeWoodInfoRspOuterClass extends com.google.proto
         super.clear();
         bitField0_ = 0;
         if (woodInfoListBuilder_ == null) {
-          woodInfoList_ = emptyList(emu.grasscutter.net.proto.HomeExchangeWoodInfoOuterClass.HomeExchangeWoodInfo.class);
+          woodInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeExchangeWoodInfoOuterClass.HomeExchangeWoodInfo.class);
         } else {
           woodInfoList_ = null;
           woodInfoListBuilder_.clear();
@@ -432,7 +432,7 @@ public final class GetHomeExchangeWoodInfoRspOuterClass extends com.google.proto
           woodInfoList_.makeImmutable();
           result.woodInfoList_ = woodInfoList_;
         } else {
-          result.woodInfoList_ = woodInfoListBuilder_.buildProtobufList();
+          result.woodInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(woodInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -545,11 +545,11 @@ public final class GetHomeExchangeWoodInfoRspOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeExchangeWoodInfoOuterClass.HomeExchangeWoodInfo> woodInfoList_ =
-          emptyList(emu.grasscutter.net.proto.HomeExchangeWoodInfoOuterClass.HomeExchangeWoodInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeExchangeWoodInfoOuterClass.HomeExchangeWoodInfo> woodInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeExchangeWoodInfoOuterClass.HomeExchangeWoodInfo.class);
       private void ensureWoodInfoListIsMutable() {
         if (!woodInfoList_.isModifiable()) {
-          woodInfoList_ = makeMutableCopy(woodInfoList_);
+          woodInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(woodInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -667,7 +667,7 @@ public final class GetHomeExchangeWoodInfoRspOuterClass extends com.google.proto
       public Builder addAllWoodInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeExchangeWoodInfoOuterClass.HomeExchangeWoodInfo> values) {
         if (woodInfoListBuilder_ == null) {
-          woodInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          woodInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               woodInfoList_, values);
         } else {
           woodInfoListBuilder_.addAllMessages(values);
@@ -683,7 +683,7 @@ public final class GetHomeExchangeWoodInfoRspOuterClass extends com.google.proto
        */
       public Builder clearWoodInfoList() {
         if (woodInfoListBuilder_ == null) {
-          woodInfoList_ = emptyList(emu.grasscutter.net.proto.HomeExchangeWoodInfoOuterClass.HomeExchangeWoodInfo.class);
+          woodInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeExchangeWoodInfoOuterClass.HomeExchangeWoodInfo.class);
         } else {
           woodInfoListBuilder_.clear();
         }

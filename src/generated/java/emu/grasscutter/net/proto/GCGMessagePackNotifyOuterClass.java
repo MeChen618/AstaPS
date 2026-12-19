@@ -86,7 +86,7 @@ public final class GCGMessagePackNotifyOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private GCGMessagePackNotify() {
-      msgPackList_ = emptyList(emu.grasscutter.net.proto.GCGMessagePackOuterClass.GCGMessagePack.class);
+      msgPackList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGMessagePackOuterClass.GCGMessagePack.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,8 +120,8 @@ public final class GCGMessagePackNotifyOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int MSG_PACK_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGMessagePackOuterClass.GCGMessagePack> msgPackList_ =
-        emptyList(emu.grasscutter.net.proto.GCGMessagePackOuterClass.GCGMessagePack.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGMessagePackOuterClass.GCGMessagePack> msgPackList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGMessagePackOuterClass.GCGMessagePack.class);
     /**
      * <code>repeated .GCGMessagePack msg_pack_list = 8;</code>
      */
@@ -387,7 +387,7 @@ public final class GCGMessagePackNotifyOuterClass extends com.google.protobuf.Ge
         bitField0_ = 0;
         serverSeq_ = 0;
         if (msgPackListBuilder_ == null) {
-          msgPackList_ = emptyList(emu.grasscutter.net.proto.GCGMessagePackOuterClass.GCGMessagePack.class);
+          msgPackList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGMessagePackOuterClass.GCGMessagePack.class);
         } else {
           msgPackList_ = null;
           msgPackListBuilder_.clear();
@@ -436,7 +436,7 @@ public final class GCGMessagePackNotifyOuterClass extends com.google.protobuf.Ge
           msgPackList_.makeImmutable();
           result.msgPackList_ = msgPackList_;
         } else {
-          result.msgPackList_ = msgPackListBuilder_.buildProtobufList();
+          result.msgPackList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(msgPackListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -577,11 +577,11 @@ public final class GCGMessagePackNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGMessagePackOuterClass.GCGMessagePack> msgPackList_ =
-          emptyList(emu.grasscutter.net.proto.GCGMessagePackOuterClass.GCGMessagePack.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGMessagePackOuterClass.GCGMessagePack> msgPackList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGMessagePackOuterClass.GCGMessagePack.class);
       private void ensureMsgPackListIsMutable() {
         if (!msgPackList_.isModifiable()) {
-          msgPackList_ = makeMutableCopy(msgPackList_);
+          msgPackList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(msgPackList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -699,7 +699,7 @@ public final class GCGMessagePackNotifyOuterClass extends com.google.protobuf.Ge
       public Builder addAllMsgPackList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGMessagePackOuterClass.GCGMessagePack> values) {
         if (msgPackListBuilder_ == null) {
-          msgPackList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          msgPackList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               msgPackList_, values);
         } else {
           msgPackListBuilder_.addAllMessages(values);
@@ -715,7 +715,7 @@ public final class GCGMessagePackNotifyOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearMsgPackList() {
         if (msgPackListBuilder_ == null) {
-          msgPackList_ = emptyList(emu.grasscutter.net.proto.GCGMessagePackOuterClass.GCGMessagePack.class);
+          msgPackList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGMessagePackOuterClass.GCGMessagePack.class);
         } else {
           msgPackListBuilder_.clear();
         }

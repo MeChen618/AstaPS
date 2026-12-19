@@ -86,7 +86,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
       super(builder);
     }
     private ReliquaryReforgeDataNotify() {
-      reforgeRecordList_ = emptyList(emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.class);
+      reforgeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,8 +120,8 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
     }
 
     public static final int REFORGE_RECORD_LIST_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord> reforgeRecordList_ =
-        emptyList(emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord> reforgeRecordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.class);
     /**
      * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
      */
@@ -387,7 +387,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
         bitField0_ = 0;
         curProgress_ = 0;
         if (reforgeRecordListBuilder_ == null) {
-          reforgeRecordList_ = emptyList(emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.class);
+          reforgeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.class);
         } else {
           reforgeRecordList_ = null;
           reforgeRecordListBuilder_.clear();
@@ -436,7 +436,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
           reforgeRecordList_.makeImmutable();
           result.reforgeRecordList_ = reforgeRecordList_;
         } else {
-          result.reforgeRecordList_ = reforgeRecordListBuilder_.buildProtobufList();
+          result.reforgeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(reforgeRecordListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -577,11 +577,11 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord> reforgeRecordList_ =
-          emptyList(emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord> reforgeRecordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.class);
       private void ensureReforgeRecordListIsMutable() {
         if (!reforgeRecordList_.isModifiable()) {
-          reforgeRecordList_ = makeMutableCopy(reforgeRecordList_);
+          reforgeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(reforgeRecordList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -699,7 +699,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
       public Builder addAllReforgeRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord> values) {
         if (reforgeRecordListBuilder_ == null) {
-          reforgeRecordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          reforgeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               reforgeRecordList_, values);
         } else {
           reforgeRecordListBuilder_.addAllMessages(values);
@@ -715,7 +715,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
        */
       public Builder clearReforgeRecordList() {
         if (reforgeRecordListBuilder_ == null) {
-          reforgeRecordList_ = emptyList(emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.class);
+          reforgeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.class);
         } else {
           reforgeRecordListBuilder_.clear();
         }

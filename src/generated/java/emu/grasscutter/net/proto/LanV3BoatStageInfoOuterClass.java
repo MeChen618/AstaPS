@@ -87,7 +87,7 @@ public final class LanV3BoatStageInfoOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private LanV3BoatStageInfo() {
-      playerUidList_ = emptyIntList();
+      playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -132,9 +132,8 @@ public final class LanV3BoatStageInfoOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int PLAYER_UID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList playerUidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList playerUidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 player_uid_list = 3;</code>
      * @return A list containing the playerUidList.
@@ -420,7 +419,7 @@ public final class LanV3BoatStageInfoOuterClass extends com.google.protobuf.Gene
         bitField0_ = 0;
         mapId_ = 0;
         isSingle_ = false;
-        playerUidList_ = emptyIntList();
+        playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         matchId_ = 0;
         return this;
       }
@@ -644,10 +643,10 @@ public final class LanV3BoatStageInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList playerUidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePlayerUidListIsMutable(int capacity) {
         if (!playerUidList_.isModifiable()) {
-          playerUidList_ = makeMutableCopy(playerUidList_, capacity);
+          playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(playerUidList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -722,7 +721,7 @@ public final class LanV3BoatStageInfoOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearPlayerUidList() {
-        playerUidList_ = emptyIntList();
+        playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

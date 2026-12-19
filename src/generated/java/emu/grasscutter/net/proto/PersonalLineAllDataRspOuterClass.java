@@ -149,10 +149,10 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
       super(builder);
     }
     private PersonalLineAllDataRsp() {
-      lBCKGKIHKGK_ = emptyIntList();
-      nMHGNHOHBLK_ = emptyIntList();
-      pKLMCJHCPOE_ = emptyIntList();
-      lockedPersonalLineList_ = emptyList(emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData.class);
+      lBCKGKIHKGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      nMHGNHOHBLK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      pKLMCJHCPOE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      lockedPersonalLineList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -175,9 +175,8 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
 
     private int bitField0_;
     public static final int LBCKGKIHKGK_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lBCKGKIHKGK_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList lBCKGKIHKGK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 LBCKGKIHKGK = 1;</code>
      * @return A list containing the lBCKGKIHKGK.
@@ -205,9 +204,8 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
     private int lBCKGKIHKGKMemoizedSerializedSize = -1;
 
     public static final int NMHGNHOHBLK_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList nMHGNHOHBLK_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList nMHGNHOHBLK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 NMHGNHOHBLK = 2;</code>
      * @return A list containing the nMHGNHOHBLK.
@@ -246,9 +244,8 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
     }
 
     public static final int PKLMCJHCPOE_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pKLMCJHCPOE_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList pKLMCJHCPOE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 PKLMCJHCPOE = 9;</code>
      * @return A list containing the pKLMCJHCPOE.
@@ -276,8 +273,8 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
     private int pKLMCJHCPOEMemoizedSerializedSize = -1;
 
     public static final int LOCKED_PERSONAL_LINE_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData> lockedPersonalLineList_ =
-        emptyList(emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData> lockedPersonalLineList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData.class);
     /**
      * <code>repeated .LockedPersonallineData locked_personal_line_list = 10;</code>
      */
@@ -667,12 +664,12 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        lBCKGKIHKGK_ = emptyIntList();
-        nMHGNHOHBLK_ = emptyIntList();
+        lBCKGKIHKGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        nMHGNHOHBLK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         lLPLGFLNFFG_ = 0;
-        pKLMCJHCPOE_ = emptyIntList();
+        pKLMCJHCPOE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (lockedPersonalLineListBuilder_ == null) {
-          lockedPersonalLineList_ = emptyList(emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData.class);
+          lockedPersonalLineList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData.class);
         } else {
           lockedPersonalLineList_ = null;
           lockedPersonalLineListBuilder_.clear();
@@ -735,7 +732,7 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
           lockedPersonalLineList_.makeImmutable();
           result.lockedPersonalLineList_ = lockedPersonalLineList_;
         } else {
-          result.lockedPersonalLineList_ = lockedPersonalLineListBuilder_.buildProtobufList();
+          result.lockedPersonalLineList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lockedPersonalLineListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -952,10 +949,10 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList lBCKGKIHKGK_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList lBCKGKIHKGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLBCKGKIHKGKIsMutable(int capacity) {
         if (!lBCKGKIHKGK_.isModifiable()) {
-          lBCKGKIHKGK_ = makeMutableCopy(lBCKGKIHKGK_, capacity);
+          lBCKGKIHKGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lBCKGKIHKGK_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -1030,16 +1027,16 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearLBCKGKIHKGK() {
-        lBCKGKIHKGK_ = emptyIntList();
+        lBCKGKIHKGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList nMHGNHOHBLK_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList nMHGNHOHBLK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureNMHGNHOHBLKIsMutable(int capacity) {
         if (!nMHGNHOHBLK_.isModifiable()) {
-          nMHGNHOHBLK_ = makeMutableCopy(nMHGNHOHBLK_, capacity);
+          nMHGNHOHBLK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nMHGNHOHBLK_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1114,7 +1111,7 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearNMHGNHOHBLK() {
-        nMHGNHOHBLK_ = emptyIntList();
+        nMHGNHOHBLK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -1152,10 +1149,10 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList pKLMCJHCPOE_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList pKLMCJHCPOE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePKLMCJHCPOEIsMutable(int capacity) {
         if (!pKLMCJHCPOE_.isModifiable()) {
-          pKLMCJHCPOE_ = makeMutableCopy(pKLMCJHCPOE_, capacity);
+          pKLMCJHCPOE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pKLMCJHCPOE_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1230,17 +1227,17 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearPKLMCJHCPOE() {
-        pKLMCJHCPOE_ = emptyIntList();
+        pKLMCJHCPOE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData> lockedPersonalLineList_ =
-          emptyList(emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData> lockedPersonalLineList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData.class);
       private void ensureLockedPersonalLineListIsMutable() {
         if (!lockedPersonalLineList_.isModifiable()) {
-          lockedPersonalLineList_ = makeMutableCopy(lockedPersonalLineList_);
+          lockedPersonalLineList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lockedPersonalLineList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1358,7 +1355,7 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
       public Builder addAllLockedPersonalLineList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData> values) {
         if (lockedPersonalLineListBuilder_ == null) {
-          lockedPersonalLineList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          lockedPersonalLineList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               lockedPersonalLineList_, values);
         } else {
           lockedPersonalLineListBuilder_.addAllMessages(values);
@@ -1374,7 +1371,7 @@ public final class PersonalLineAllDataRspOuterClass extends com.google.protobuf.
        */
       public Builder clearLockedPersonalLineList() {
         if (lockedPersonalLineListBuilder_ == null) {
-          lockedPersonalLineList_ = emptyList(emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData.class);
+          lockedPersonalLineList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData.class);
         } else {
           lockedPersonalLineListBuilder_.clear();
         }

@@ -119,7 +119,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
       super(builder);
     }
     private BattlePassAllDataNotify() {
-      missionList_ = emptyList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.class);
+      missionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -153,8 +153,8 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
     }
 
     public static final int MISSION_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission> missionList_ =
-        emptyList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission> missionList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.class);
     /**
      * <code>repeated .BattlePassMission mission_list = 3;</code>
      */
@@ -546,7 +546,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         bitField0_ = 0;
         aBLMPALDOFI_ = false;
         if (missionListBuilder_ == null) {
-          missionList_ = emptyList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.class);
+          missionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.class);
         } else {
           missionList_ = null;
           missionListBuilder_.clear();
@@ -609,7 +609,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
           missionList_.makeImmutable();
           result.missionList_ = missionList_;
         } else {
-          result.missionList_ = missionListBuilder_.buildProtobufList();
+          result.missionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(missionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -793,11 +793,11 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission> missionList_ =
-          emptyList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission> missionList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.class);
       private void ensureMissionListIsMutable() {
         if (!missionList_.isModifiable()) {
-          missionList_ = makeMutableCopy(missionList_);
+          missionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(missionList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -915,7 +915,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
       public Builder addAllMissionList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission> values) {
         if (missionListBuilder_ == null) {
-          missionList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          missionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               missionList_, values);
         } else {
           missionListBuilder_.addAllMessages(values);
@@ -931,7 +931,7 @@ public final class BattlePassAllDataNotifyOuterClass extends com.google.protobuf
        */
       public Builder clearMissionList() {
         if (missionListBuilder_ == null) {
-          missionList_ = emptyList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.class);
+          missionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.class);
         } else {
           missionListBuilder_.clear();
         }

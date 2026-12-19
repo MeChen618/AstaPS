@@ -545,11 +545,11 @@ emu.grasscutter.net.proto.BMAAOINLOLEOuterClass.BMAAOINLOLE defaultValue);
     private PlayerLoginRsp() {
       gameBiz_ = "";
       playerData_ = com.google.protobuf.ByteString.EMPTY;
-      shortAbilityHashMap_ = emptyList(emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.class);
+      shortAbilityHashMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.class);
       clientSilenceMd5_ = "";
       registerCps_ = "";
       clientMd5_ = "";
-      featureBlockInfoList_ = emptyList(emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.class);
+      featureBlockInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.class);
       nextResourceUrl_ = "";
       clientSilenceVersionSuffix_ = "";
       clientVersionSuffix_ = "";
@@ -868,8 +868,8 @@ emu.grasscutter.net.proto.BMAAOINLOLEOuterClass.BMAAOINLOLE defaultValue);
     }
 
     public static final int SHORT_ABILITY_HASH_MAP_FIELD_NUMBER = 139;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair> shortAbilityHashMap_ =
-        emptyList(emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair> shortAbilityHashMap_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.class);
     /**
      * <code>repeated .ShortAbilityHashPair short_ability_hash_map = 139;</code>
      */
@@ -1239,8 +1239,8 @@ emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue) {
     }
 
     public static final int FEATURE_BLOCK_INFO_LIST_FIELD_NUMBER = 991;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo> featureBlockInfoList_ =
-        emptyList(emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo> featureBlockInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.class);
     /**
      * <code>repeated .FeatureBlockInfo feature_block_info_list = 991;</code>
      */
@@ -2581,7 +2581,7 @@ emu.grasscutter.net.proto.BMAAOINLOLEOuterClass.BMAAOINLOLE defaultValue) {
           stopServerBuilder_ = null;
         }
         if (shortAbilityHashMapBuilder_ == null) {
-          shortAbilityHashMap_ = emptyList(emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.class);
+          shortAbilityHashMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.class);
         } else {
           shortAbilityHashMap_ = null;
           shortAbilityHashMapBuilder_.clear();
@@ -2607,7 +2607,7 @@ emu.grasscutter.net.proto.BMAAOINLOLEOuterClass.BMAAOINLOLE defaultValue) {
         }
         clientMd5_ = "";
         if (featureBlockInfoListBuilder_ == null) {
-          featureBlockInfoList_ = emptyList(emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.class);
+          featureBlockInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.class);
         } else {
           featureBlockInfoList_ = null;
           featureBlockInfoListBuilder_.clear();
@@ -2760,7 +2760,7 @@ emu.grasscutter.net.proto.BMAAOINLOLEOuterClass.BMAAOINLOLE defaultValue) {
           shortAbilityHashMap_.makeImmutable();
           result.shortAbilityHashMap_ = shortAbilityHashMap_;
         } else {
-          result.shortAbilityHashMap_ = shortAbilityHashMapBuilder_.buildProtobufList();
+          result.shortAbilityHashMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(shortAbilityHashMapBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00080000) != 0)) {
@@ -2803,7 +2803,7 @@ emu.grasscutter.net.proto.BMAAOINLOLEOuterClass.BMAAOINLOLE defaultValue) {
           featureBlockInfoList_.makeImmutable();
           result.featureBlockInfoList_ = featureBlockInfoList_;
         } else {
-          result.featureBlockInfoList_ = featureBlockInfoListBuilder_.buildProtobufList();
+          result.featureBlockInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(featureBlockInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x20000000) != 0)) {
@@ -4067,11 +4067,11 @@ emu.grasscutter.net.proto.BMAAOINLOLEOuterClass.BMAAOINLOLE defaultValue) {
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair> shortAbilityHashMap_ =
-          emptyList(emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair> shortAbilityHashMap_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.class);
       private void ensureShortAbilityHashMapIsMutable() {
         if (!shortAbilityHashMap_.isModifiable()) {
-          shortAbilityHashMap_ = makeMutableCopy(shortAbilityHashMap_);
+          shortAbilityHashMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(shortAbilityHashMap_);
         }
         bitField0_ |= 0x00040000;
       }
@@ -4189,7 +4189,7 @@ emu.grasscutter.net.proto.BMAAOINLOLEOuterClass.BMAAOINLOLE defaultValue) {
       public Builder addAllShortAbilityHashMap(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair> values) {
         if (shortAbilityHashMapBuilder_ == null) {
-          shortAbilityHashMap_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          shortAbilityHashMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               shortAbilityHashMap_, values);
         } else {
           shortAbilityHashMapBuilder_.addAllMessages(values);
@@ -4205,7 +4205,7 @@ emu.grasscutter.net.proto.BMAAOINLOLEOuterClass.BMAAOINLOLE defaultValue) {
        */
       public Builder clearShortAbilityHashMap() {
         if (shortAbilityHashMapBuilder_ == null) {
-          shortAbilityHashMap_ = emptyList(emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.class);
+          shortAbilityHashMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShortAbilityHashPairOuterClass.ShortAbilityHashPair.class);
         } else {
           shortAbilityHashMapBuilder_.clear();
         }
@@ -5088,11 +5088,11 @@ emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue) {
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo> featureBlockInfoList_ =
-          emptyList(emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo> featureBlockInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.class);
       private void ensureFeatureBlockInfoListIsMutable() {
         if (!featureBlockInfoList_.isModifiable()) {
-          featureBlockInfoList_ = makeMutableCopy(featureBlockInfoList_);
+          featureBlockInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(featureBlockInfoList_);
         }
         bitField0_ |= 0x10000000;
       }
@@ -5210,7 +5210,7 @@ emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue) {
       public Builder addAllFeatureBlockInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo> values) {
         if (featureBlockInfoListBuilder_ == null) {
-          featureBlockInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          featureBlockInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               featureBlockInfoList_, values);
         } else {
           featureBlockInfoListBuilder_.addAllMessages(values);
@@ -5226,7 +5226,7 @@ emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo defaultValue) {
        */
       public Builder clearFeatureBlockInfoList() {
         if (featureBlockInfoListBuilder_ == null) {
-          featureBlockInfoList_ = emptyList(emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.class);
+          featureBlockInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.class);
         } else {
           featureBlockInfoListBuilder_.clear();
         }

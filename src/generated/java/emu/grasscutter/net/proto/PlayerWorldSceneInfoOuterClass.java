@@ -111,7 +111,7 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private PlayerWorldSceneInfo() {
-      sceneTagIdList_ = emptyIntList();
+      sceneTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -179,9 +179,8 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int SCENE_TAG_ID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList sceneTagIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList sceneTagIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 scene_tag_id_list = 3;</code>
      * @return A list containing the sceneTagIdList.
@@ -533,7 +532,7 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
           MapLayerInfoBuilder_ = null;
         }
         isLocked_ = false;
-        sceneTagIdList_ = emptyIntList();
+        sceneTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         sceneId_ = 0;
         LimitedRegionInfo_ = null;
         if (LimitedRegionInfoBuilder_ != null) {
@@ -872,10 +871,10 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList sceneTagIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList sceneTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSceneTagIdListIsMutable(int capacity) {
         if (!sceneTagIdList_.isModifiable()) {
-          sceneTagIdList_ = makeMutableCopy(sceneTagIdList_, capacity);
+          sceneTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(sceneTagIdList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -950,7 +949,7 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearSceneTagIdList() {
-        sceneTagIdList_ = emptyIntList();
+        sceneTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

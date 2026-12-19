@@ -95,7 +95,7 @@ public final class BeyondSequenceMoverMgrDefaultConfigOuterClass extends com.goo
     }
     private BeyondSequenceMoverMgrDefaultConfig() {
       name_ = "";
-      eHJBBHCLNNG_ = emptyList(emu.grasscutter.net.proto.BeyondBaseMoverConfigOuterClass.BeyondBaseMoverConfig.class);
+      eHJBBHCLNNG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseMoverConfigOuterClass.BeyondBaseMoverConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -168,8 +168,8 @@ public final class BeyondSequenceMoverMgrDefaultConfigOuterClass extends com.goo
     }
 
     public static final int EHJBBHCLNNG_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondBaseMoverConfigOuterClass.BeyondBaseMoverConfig> eHJBBHCLNNG_ =
-        emptyList(emu.grasscutter.net.proto.BeyondBaseMoverConfigOuterClass.BeyondBaseMoverConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondBaseMoverConfigOuterClass.BeyondBaseMoverConfig> eHJBBHCLNNG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseMoverConfigOuterClass.BeyondBaseMoverConfig.class);
     /**
      * <code>repeated .BeyondBaseMoverConfig EHJBBHCLNNG = 3;</code>
      */
@@ -443,7 +443,7 @@ public final class BeyondSequenceMoverMgrDefaultConfigOuterClass extends com.goo
         name_ = "";
         isActive_ = false;
         if (eHJBBHCLNNGBuilder_ == null) {
-          eHJBBHCLNNG_ = emptyList(emu.grasscutter.net.proto.BeyondBaseMoverConfigOuterClass.BeyondBaseMoverConfig.class);
+          eHJBBHCLNNG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseMoverConfigOuterClass.BeyondBaseMoverConfig.class);
         } else {
           eHJBBHCLNNG_ = null;
           eHJBBHCLNNGBuilder_.clear();
@@ -496,7 +496,7 @@ public final class BeyondSequenceMoverMgrDefaultConfigOuterClass extends com.goo
           eHJBBHCLNNG_.makeImmutable();
           result.eHJBBHCLNNG_ = eHJBBHCLNNG_;
         } else {
-          result.eHJBBHCLNNG_ = eHJBBHCLNNGBuilder_.buildProtobufList();
+          result.eHJBBHCLNNG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eHJBBHCLNNGBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -719,11 +719,11 @@ public final class BeyondSequenceMoverMgrDefaultConfigOuterClass extends com.goo
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondBaseMoverConfigOuterClass.BeyondBaseMoverConfig> eHJBBHCLNNG_ =
-          emptyList(emu.grasscutter.net.proto.BeyondBaseMoverConfigOuterClass.BeyondBaseMoverConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondBaseMoverConfigOuterClass.BeyondBaseMoverConfig> eHJBBHCLNNG_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseMoverConfigOuterClass.BeyondBaseMoverConfig.class);
       private void ensureEHJBBHCLNNGIsMutable() {
         if (!eHJBBHCLNNG_.isModifiable()) {
-          eHJBBHCLNNG_ = makeMutableCopy(eHJBBHCLNNG_);
+          eHJBBHCLNNG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eHJBBHCLNNG_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -841,7 +841,7 @@ public final class BeyondSequenceMoverMgrDefaultConfigOuterClass extends com.goo
       public Builder addAllEHJBBHCLNNG(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondBaseMoverConfigOuterClass.BeyondBaseMoverConfig> values) {
         if (eHJBBHCLNNGBuilder_ == null) {
-          eHJBBHCLNNG_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          eHJBBHCLNNG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               eHJBBHCLNNG_, values);
         } else {
           eHJBBHCLNNGBuilder_.addAllMessages(values);
@@ -857,7 +857,7 @@ public final class BeyondSequenceMoverMgrDefaultConfigOuterClass extends com.goo
        */
       public Builder clearEHJBBHCLNNG() {
         if (eHJBBHCLNNGBuilder_ == null) {
-          eHJBBHCLNNG_ = emptyList(emu.grasscutter.net.proto.BeyondBaseMoverConfigOuterClass.BeyondBaseMoverConfig.class);
+          eHJBBHCLNNG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseMoverConfigOuterClass.BeyondBaseMoverConfig.class);
         } else {
           eHJBBHCLNNGBuilder_.clear();
         }

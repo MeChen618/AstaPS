@@ -73,7 +73,7 @@ public final class LanV6CardDeleteReqOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private LanV6CardDeleteReq() {
-      cardGuidList_ = emptyLongList();
+      cardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class LanV6CardDeleteReqOuterClass extends com.google.protobuf.Gene
 
     private int bitField0_;
     public static final int CARD_GUID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList cardGuidList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList cardGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 card_guid_list = 3;</code>
      * @return A list containing the cardGuidList.
@@ -341,7 +340,7 @@ public final class LanV6CardDeleteReqOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        cardGuidList_ = emptyLongList();
+        cardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class LanV6CardDeleteReqOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.LongList cardGuidList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList cardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureCardGuidListIsMutable(int capacity) {
         if (!cardGuidList_.isModifiable()) {
-          cardGuidList_ = makeMutableCopy(cardGuidList_, capacity);
+          cardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cardGuidList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class LanV6CardDeleteReqOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearCardGuidList() {
-        cardGuidList_ = emptyLongList();
+        cardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

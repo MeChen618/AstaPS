@@ -92,8 +92,8 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
       super(builder);
     }
     private EnmityComp() {
-      jBBLOLDAFBE_ = emptyIntList();
-      dABLIOGDMIH_ = emptyIntList();
+      jBBLOLDAFBE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      dABLIOGDMIH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -127,9 +127,8 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
     }
 
     public static final int JBBLOLDAFBE_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList jBBLOLDAFBE_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList jBBLOLDAFBE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 JBBLOLDAFBE = 2;</code>
      * @return A list containing the jBBLOLDAFBE.
@@ -157,9 +156,8 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
     private int jBBLOLDAFBEMemoizedSerializedSize = -1;
 
     public static final int DABLIOGDMIH_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList dABLIOGDMIH_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList dABLIOGDMIH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 DABLIOGDMIH = 3;</code>
      * @return A list containing the dABLIOGDMIH.
@@ -437,8 +435,8 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
         super.clear();
         bitField0_ = 0;
         nFHHGLKKEOF_ = 0;
-        jBBLOLDAFBE_ = emptyIntList();
-        dABLIOGDMIH_ = emptyIntList();
+        jBBLOLDAFBE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        dABLIOGDMIH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -637,10 +635,10 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList jBBLOLDAFBE_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList jBBLOLDAFBE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureJBBLOLDAFBEIsMutable(int capacity) {
         if (!jBBLOLDAFBE_.isModifiable()) {
-          jBBLOLDAFBE_ = makeMutableCopy(jBBLOLDAFBE_, capacity);
+          jBBLOLDAFBE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(jBBLOLDAFBE_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -715,16 +713,16 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
        * @return This builder for chaining.
        */
       public Builder clearJBBLOLDAFBE() {
-        jBBLOLDAFBE_ = emptyIntList();
+        jBBLOLDAFBE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList dABLIOGDMIH_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList dABLIOGDMIH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDABLIOGDMIHIsMutable(int capacity) {
         if (!dABLIOGDMIH_.isModifiable()) {
-          dABLIOGDMIH_ = makeMutableCopy(dABLIOGDMIH_, capacity);
+          dABLIOGDMIH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dABLIOGDMIH_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -799,7 +797,7 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
        * @return This builder for chaining.
        */
       public Builder clearDABLIOGDMIH() {
-        dABLIOGDMIH_ = emptyIntList();
+        dABLIOGDMIH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

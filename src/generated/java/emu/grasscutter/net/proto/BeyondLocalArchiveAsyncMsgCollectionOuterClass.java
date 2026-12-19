@@ -76,7 +76,7 @@ public final class BeyondLocalArchiveAsyncMsgCollectionOuterClass extends com.go
       super(builder);
     }
     private BeyondLocalArchiveAsyncMsgCollection() {
-      templateList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalAsyncMsgTemplateDataOuterClass.BeyondLocalAsyncMsgTemplateData.class);
+      templateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAsyncMsgTemplateDataOuterClass.BeyondLocalAsyncMsgTemplateData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalArchiveAsyncMsgCollectionOuterClass extends com.go
 
     private int bitField0_;
     public static final int TEMPLATE_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalAsyncMsgTemplateDataOuterClass.BeyondLocalAsyncMsgTemplateData> templateList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalAsyncMsgTemplateDataOuterClass.BeyondLocalAsyncMsgTemplateData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalAsyncMsgTemplateDataOuterClass.BeyondLocalAsyncMsgTemplateData> templateList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAsyncMsgTemplateDataOuterClass.BeyondLocalAsyncMsgTemplateData.class);
     /**
      * <code>repeated .BeyondLocalAsyncMsgTemplateData template_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalArchiveAsyncMsgCollectionOuterClass extends com.go
         super.clear();
         bitField0_ = 0;
         if (templateListBuilder_ == null) {
-          templateList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalAsyncMsgTemplateDataOuterClass.BeyondLocalAsyncMsgTemplateData.class);
+          templateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAsyncMsgTemplateDataOuterClass.BeyondLocalAsyncMsgTemplateData.class);
         } else {
           templateList_ = null;
           templateListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveAsyncMsgCollectionOuterClass extends com.go
           templateList_.makeImmutable();
           result.templateList_ = templateList_;
         } else {
-          result.templateList_ = templateListBuilder_.buildProtobufList();
+          result.templateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(templateListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalArchiveAsyncMsgCollectionOuterClass extends com.go
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalAsyncMsgTemplateDataOuterClass.BeyondLocalAsyncMsgTemplateData> templateList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalAsyncMsgTemplateDataOuterClass.BeyondLocalAsyncMsgTemplateData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalAsyncMsgTemplateDataOuterClass.BeyondLocalAsyncMsgTemplateData> templateList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAsyncMsgTemplateDataOuterClass.BeyondLocalAsyncMsgTemplateData.class);
       private void ensureTemplateListIsMutable() {
         if (!templateList_.isModifiable()) {
-          templateList_ = makeMutableCopy(templateList_);
+          templateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(templateList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalArchiveAsyncMsgCollectionOuterClass extends com.go
       public Builder addAllTemplateList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalAsyncMsgTemplateDataOuterClass.BeyondLocalAsyncMsgTemplateData> values) {
         if (templateListBuilder_ == null) {
-          templateList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          templateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               templateList_, values);
         } else {
           templateListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalArchiveAsyncMsgCollectionOuterClass extends com.go
        */
       public Builder clearTemplateList() {
         if (templateListBuilder_ == null) {
-          templateList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalAsyncMsgTemplateDataOuterClass.BeyondLocalAsyncMsgTemplateData.class);
+          templateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAsyncMsgTemplateDataOuterClass.BeyondLocalAsyncMsgTemplateData.class);
         } else {
           templateListBuilder_.clear();
         }

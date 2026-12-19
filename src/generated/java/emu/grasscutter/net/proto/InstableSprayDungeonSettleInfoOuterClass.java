@@ -99,7 +99,7 @@ public final class InstableSprayDungeonSettleInfoOuterClass extends com.google.p
       super(builder);
     }
     private InstableSprayDungeonSettleInfo() {
-      scoreList_ = emptyIntList();
+      scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -144,9 +144,8 @@ public final class InstableSprayDungeonSettleInfoOuterClass extends com.google.p
     }
 
     public static final int SCORE_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList scoreList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList scoreList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 score_list = 3;</code>
      * @return A list containing the scoreList.
@@ -476,7 +475,7 @@ public final class InstableSprayDungeonSettleInfoOuterClass extends com.google.p
         bitField0_ = 0;
         stageId_ = 0;
         difficulty_ = 0;
-        scoreList_ = emptyIntList();
+        scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         isNewRecord_ = false;
         levelId_ = 0;
         round_ = 0;
@@ -726,10 +725,10 @@ public final class InstableSprayDungeonSettleInfoOuterClass extends com.google.p
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList scoreList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureScoreListIsMutable(int capacity) {
         if (!scoreList_.isModifiable()) {
-          scoreList_ = makeMutableCopy(scoreList_, capacity);
+          scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(scoreList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -804,7 +803,7 @@ public final class InstableSprayDungeonSettleInfoOuterClass extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearScoreList() {
-        scoreList_ = emptyIntList();
+        scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

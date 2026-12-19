@@ -73,7 +73,7 @@ public final class TakeBattlePassMissionPointReqOuterClass extends com.google.pr
       super(builder);
     }
     private TakeBattlePassMissionPointReq() {
-      missionIdList_ = emptyIntList();
+      missionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class TakeBattlePassMissionPointReqOuterClass extends com.google.pr
 
     private int bitField0_;
     public static final int MISSION_ID_LIST_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList missionIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList missionIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 mission_id_list = 10;</code>
      * @return A list containing the missionIdList.
@@ -341,7 +340,7 @@ public final class TakeBattlePassMissionPointReqOuterClass extends com.google.pr
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        missionIdList_ = emptyIntList();
+        missionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class TakeBattlePassMissionPointReqOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList missionIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList missionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMissionIdListIsMutable(int capacity) {
         if (!missionIdList_.isModifiable()) {
-          missionIdList_ = makeMutableCopy(missionIdList_, capacity);
+          missionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(missionIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class TakeBattlePassMissionPointReqOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearMissionIdList() {
-        missionIdList_ = emptyIntList();
+        missionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

@@ -134,9 +134,9 @@ public final class TakeBeyondBattlePassRewardRspOuterClass extends com.google.pr
       super(builder);
     }
     private TakeBeyondBattlePassRewardRsp() {
-      BeyondItemHintList_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
-      itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
-      takeOptionList_ = emptyList(emu.grasscutter.net.proto.BeyondBattlePassRewardTakeOption._BeyondBattlePassRewardTakeOption.class);
+      BeyondItemHintList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+      itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      takeOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBattlePassRewardTakeOption._BeyondBattlePassRewardTakeOption.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -170,8 +170,8 @@ public final class TakeBeyondBattlePassRewardRspOuterClass extends com.google.pr
     }
 
     public static final int _BEYOND_ITEM_HINT_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> BeyondItemHintList_ =
-        emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> BeyondItemHintList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
     /**
      * <code>repeated .ItemHint _beyond_item_hint_list = 5;</code>
      */
@@ -221,8 +221,8 @@ public final class TakeBeyondBattlePassRewardRspOuterClass extends com.google.pr
     }
 
     public static final int ITEM_LIST_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam item_list = 12;</code>
      */
@@ -272,8 +272,8 @@ public final class TakeBeyondBattlePassRewardRspOuterClass extends com.google.pr
     }
 
     public static final int TAKE_OPTION_LIST_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondBattlePassRewardTakeOption._BeyondBattlePassRewardTakeOption> takeOptionList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondBattlePassRewardTakeOption._BeyondBattlePassRewardTakeOption.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondBattlePassRewardTakeOption._BeyondBattlePassRewardTakeOption> takeOptionList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBattlePassRewardTakeOption._BeyondBattlePassRewardTakeOption.class);
     /**
      * <code>repeated ._BeyondBattlePassRewardTakeOption take_option_list = 15;</code>
      */
@@ -571,21 +571,21 @@ public final class TakeBeyondBattlePassRewardRspOuterClass extends com.google.pr
         bitField0_ = 0;
         retcode_ = 0;
         if (BeyondItemHintListBuilder_ == null) {
-          BeyondItemHintList_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+          BeyondItemHintList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
         } else {
           BeyondItemHintList_ = null;
           BeyondItemHintListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemList_ = null;
           itemListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);;
         if (takeOptionListBuilder_ == null) {
-          takeOptionList_ = emptyList(emu.grasscutter.net.proto.BeyondBattlePassRewardTakeOption._BeyondBattlePassRewardTakeOption.class);
+          takeOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBattlePassRewardTakeOption._BeyondBattlePassRewardTakeOption.class);
         } else {
           takeOptionList_ = null;
           takeOptionListBuilder_.clear();
@@ -634,7 +634,7 @@ public final class TakeBeyondBattlePassRewardRspOuterClass extends com.google.pr
           BeyondItemHintList_.makeImmutable();
           result.BeyondItemHintList_ = BeyondItemHintList_;
         } else {
-          result.BeyondItemHintList_ = BeyondItemHintListBuilder_.buildProtobufList();
+          result.BeyondItemHintList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(BeyondItemHintListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -642,7 +642,7 @@ public final class TakeBeyondBattlePassRewardRspOuterClass extends com.google.pr
           itemList_.makeImmutable();
           result.itemList_ = itemList_;
         } else {
-          result.itemList_ = itemListBuilder_.buildProtobufList();
+          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -650,7 +650,7 @@ public final class TakeBeyondBattlePassRewardRspOuterClass extends com.google.pr
           takeOptionList_.makeImmutable();
           result.takeOptionList_ = takeOptionList_;
         } else {
-          result.takeOptionList_ = takeOptionListBuilder_.buildProtobufList();
+          result.takeOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(takeOptionListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -875,11 +875,11 @@ public final class TakeBeyondBattlePassRewardRspOuterClass extends com.google.pr
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> BeyondItemHintList_ =
-          emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> BeyondItemHintList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
       private void ensureBeyondItemHintListIsMutable() {
         if (!BeyondItemHintList_.isModifiable()) {
-          BeyondItemHintList_ = makeMutableCopy(BeyondItemHintList_);
+          BeyondItemHintList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(BeyondItemHintList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -997,7 +997,7 @@ public final class TakeBeyondBattlePassRewardRspOuterClass extends com.google.pr
       public Builder addAllBeyondItemHintList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> values) {
         if (BeyondItemHintListBuilder_ == null) {
-          BeyondItemHintList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          BeyondItemHintList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               BeyondItemHintList_, values);
         } else {
           BeyondItemHintListBuilder_.addAllMessages(values);
@@ -1013,7 +1013,7 @@ public final class TakeBeyondBattlePassRewardRspOuterClass extends com.google.pr
        */
       public Builder clearBeyondItemHintList() {
         if (BeyondItemHintListBuilder_ == null) {
-          BeyondItemHintList_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+          BeyondItemHintList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
         } else {
           BeyondItemHintListBuilder_.clear();
         }
@@ -1109,11 +1109,11 @@ public final class TakeBeyondBattlePassRewardRspOuterClass extends com.google.pr
         return BeyondItemHintListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureItemListIsMutable() {
         if (!itemList_.isModifiable()) {
-          itemList_ = makeMutableCopy(itemList_);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(itemList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1231,7 +1231,7 @@ public final class TakeBeyondBattlePassRewardRspOuterClass extends com.google.pr
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (itemListBuilder_ == null) {
-          itemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               itemList_, values);
         } else {
           itemListBuilder_.addAllMessages(values);
@@ -1247,7 +1247,7 @@ public final class TakeBeyondBattlePassRewardRspOuterClass extends com.google.pr
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemListBuilder_.clear();
         }
@@ -1343,11 +1343,11 @@ public final class TakeBeyondBattlePassRewardRspOuterClass extends com.google.pr
         return itemListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondBattlePassRewardTakeOption._BeyondBattlePassRewardTakeOption> takeOptionList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondBattlePassRewardTakeOption._BeyondBattlePassRewardTakeOption.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondBattlePassRewardTakeOption._BeyondBattlePassRewardTakeOption> takeOptionList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBattlePassRewardTakeOption._BeyondBattlePassRewardTakeOption.class);
       private void ensureTakeOptionListIsMutable() {
         if (!takeOptionList_.isModifiable()) {
-          takeOptionList_ = makeMutableCopy(takeOptionList_);
+          takeOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(takeOptionList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1465,7 +1465,7 @@ public final class TakeBeyondBattlePassRewardRspOuterClass extends com.google.pr
       public Builder addAllTakeOptionList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondBattlePassRewardTakeOption._BeyondBattlePassRewardTakeOption> values) {
         if (takeOptionListBuilder_ == null) {
-          takeOptionList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          takeOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               takeOptionList_, values);
         } else {
           takeOptionListBuilder_.addAllMessages(values);
@@ -1481,7 +1481,7 @@ public final class TakeBeyondBattlePassRewardRspOuterClass extends com.google.pr
        */
       public Builder clearTakeOptionList() {
         if (takeOptionListBuilder_ == null) {
-          takeOptionList_ = emptyList(emu.grasscutter.net.proto.BeyondBattlePassRewardTakeOption._BeyondBattlePassRewardTakeOption.class);
+          takeOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBattlePassRewardTakeOption._BeyondBattlePassRewardTakeOption.class);
         } else {
           takeOptionListBuilder_.clear();
         }

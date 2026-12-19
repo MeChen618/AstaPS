@@ -140,8 +140,8 @@ public final class PGOGFCMNADHOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private PGOGFCMNADH() {
-      playerUidList_ = emptyIntList();
-      cNCHCJGFAHP_ = emptyIntList();
+      playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      cNCHCJGFAHP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -164,9 +164,8 @@ public final class PGOGFCMNADHOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int PLAYER_UID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList playerUidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList playerUidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 player_uid_list = 3;</code>
      * @return A list containing the playerUidList.
@@ -194,9 +193,8 @@ public final class PGOGFCMNADHOuterClass extends com.google.protobuf.GeneratedFi
     private int playerUidListMemoizedSerializedSize = -1;
 
     public static final int CNCHCJGFAHP_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cNCHCJGFAHP_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList cNCHCJGFAHP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 CNCHCJGFAHP = 5;</code>
      * @return A list containing the cNCHCJGFAHP.
@@ -658,8 +656,8 @@ public final class PGOGFCMNADHOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        playerUidList_ = emptyIntList();
-        cNCHCJGFAHP_ = emptyIntList();
+        playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        cNCHCJGFAHP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         dHIBIFCMHKL_ = 0;
         fFJPJJBEJEN_ = 0;
         templateId_ = 0;
@@ -902,10 +900,10 @@ public final class PGOGFCMNADHOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList playerUidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePlayerUidListIsMutable(int capacity) {
         if (!playerUidList_.isModifiable()) {
-          playerUidList_ = makeMutableCopy(playerUidList_, capacity);
+          playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(playerUidList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -980,16 +978,16 @@ public final class PGOGFCMNADHOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearPlayerUidList() {
-        playerUidList_ = emptyIntList();
+        playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList cNCHCJGFAHP_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList cNCHCJGFAHP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCNCHCJGFAHPIsMutable(int capacity) {
         if (!cNCHCJGFAHP_.isModifiable()) {
-          cNCHCJGFAHP_ = makeMutableCopy(cNCHCJGFAHP_, capacity);
+          cNCHCJGFAHP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cNCHCJGFAHP_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1064,7 +1062,7 @@ public final class PGOGFCMNADHOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearCNCHCJGFAHP() {
-        cNCHCJGFAHP_ = emptyIntList();
+        cNCHCJGFAHP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

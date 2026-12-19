@@ -93,7 +93,7 @@ public final class GCGMsgSkillLimitsChangeOuterClass extends com.google.protobuf
       super(builder);
     }
     private GCGMsgSkillLimitsChange() {
-      CardLimitsChangeList_ = emptyList(emu.grasscutter.net.proto.GCGCardSkillLimitsInfoOuterClass.GCGCardSkillLimitsInfo.class);
+      CardLimitsChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGCardSkillLimitsInfoOuterClass.GCGCardSkillLimitsInfo.class);
       reason_ = 0;
     }
 
@@ -117,8 +117,8 @@ public final class GCGMsgSkillLimitsChangeOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int _CARD_LIMITS_CHANGE_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGCardSkillLimitsInfoOuterClass.GCGCardSkillLimitsInfo> CardLimitsChangeList_ =
-        emptyList(emu.grasscutter.net.proto.GCGCardSkillLimitsInfoOuterClass.GCGCardSkillLimitsInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGCardSkillLimitsInfoOuterClass.GCGCardSkillLimitsInfo> CardLimitsChangeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGCardSkillLimitsInfoOuterClass.GCGCardSkillLimitsInfo.class);
     /**
      * <code>repeated .GCGCardSkillLimitsInfo _card_limits_change_list = 6;</code>
      */
@@ -418,7 +418,7 @@ public final class GCGMsgSkillLimitsChangeOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         if (CardLimitsChangeListBuilder_ == null) {
-          CardLimitsChangeList_ = emptyList(emu.grasscutter.net.proto.GCGCardSkillLimitsInfoOuterClass.GCGCardSkillLimitsInfo.class);
+          CardLimitsChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGCardSkillLimitsInfoOuterClass.GCGCardSkillLimitsInfo.class);
         } else {
           CardLimitsChangeList_ = null;
           CardLimitsChangeListBuilder_.clear();
@@ -465,7 +465,7 @@ public final class GCGMsgSkillLimitsChangeOuterClass extends com.google.protobuf
           CardLimitsChangeList_.makeImmutable();
           result.CardLimitsChangeList_ = CardLimitsChangeList_;
         } else {
-          result.CardLimitsChangeList_ = CardLimitsChangeListBuilder_.buildProtobufList();
+          result.CardLimitsChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(CardLimitsChangeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -590,11 +590,11 @@ public final class GCGMsgSkillLimitsChangeOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGCardSkillLimitsInfoOuterClass.GCGCardSkillLimitsInfo> CardLimitsChangeList_ =
-          emptyList(emu.grasscutter.net.proto.GCGCardSkillLimitsInfoOuterClass.GCGCardSkillLimitsInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGCardSkillLimitsInfoOuterClass.GCGCardSkillLimitsInfo> CardLimitsChangeList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGCardSkillLimitsInfoOuterClass.GCGCardSkillLimitsInfo.class);
       private void ensureCardLimitsChangeListIsMutable() {
         if (!CardLimitsChangeList_.isModifiable()) {
-          CardLimitsChangeList_ = makeMutableCopy(CardLimitsChangeList_);
+          CardLimitsChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(CardLimitsChangeList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -712,7 +712,7 @@ public final class GCGMsgSkillLimitsChangeOuterClass extends com.google.protobuf
       public Builder addAllCardLimitsChangeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGCardSkillLimitsInfoOuterClass.GCGCardSkillLimitsInfo> values) {
         if (CardLimitsChangeListBuilder_ == null) {
-          CardLimitsChangeList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          CardLimitsChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               CardLimitsChangeList_, values);
         } else {
           CardLimitsChangeListBuilder_.addAllMessages(values);
@@ -728,7 +728,7 @@ public final class GCGMsgSkillLimitsChangeOuterClass extends com.google.protobuf
        */
       public Builder clearCardLimitsChangeList() {
         if (CardLimitsChangeListBuilder_ == null) {
-          CardLimitsChangeList_ = emptyList(emu.grasscutter.net.proto.GCGCardSkillLimitsInfoOuterClass.GCGCardSkillLimitsInfo.class);
+          CardLimitsChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGCardSkillLimitsInfoOuterClass.GCGCardSkillLimitsInfo.class);
         } else {
           CardLimitsChangeListBuilder_.clear();
         }

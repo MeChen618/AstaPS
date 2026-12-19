@@ -193,7 +193,7 @@ public final class DFMNLAPMOBKOuterClass extends com.google.protobuf.GeneratedFi
     }
     private DFMNLAPMOBK() {
       fEJBHJFMHHP_ = "";
-      fFLBFKCEKNC_ = emptyIntList();
+      fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -412,9 +412,8 @@ public final class DFMNLAPMOBKOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int FFLBFKCEKNC_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fFLBFKCEKNC_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fFLBFKCEKNC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 FFLBFKCEKNC = 10;</code>
      * @return A list containing the fFLBFKCEKNC.
@@ -924,7 +923,7 @@ public final class DFMNLAPMOBKOuterClass extends com.google.protobuf.GeneratedFi
           aEHFMJKOBOBBuilder_.dispose();
           aEHFMJKOBOBBuilder_ = null;
         }
-        fFLBFKCEKNC_ = emptyIntList();
+        fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         cNGENNDPCAC_ = null;
         if (cNGENNDPCACBuilder_ != null) {
           cNGENNDPCACBuilder_.dispose();
@@ -1825,10 +1824,10 @@ public final class DFMNLAPMOBKOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000004;
       }
 
-      private com.google.protobuf.Internal.IntList fFLBFKCEKNC_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFFLBFKCEKNCIsMutable(int capacity) {
         if (!fFLBFKCEKNC_.isModifiable()) {
-          fFLBFKCEKNC_ = makeMutableCopy(fFLBFKCEKNC_, capacity);
+          fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fFLBFKCEKNC_, capacity);
         }
         bitField0_ |= 0x00000800;
       }
@@ -1903,7 +1902,7 @@ public final class DFMNLAPMOBKOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearFFLBFKCEKNC() {
-        fFLBFKCEKNC_ = emptyIntList();
+        fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000800);
         onChanged();
         return this;

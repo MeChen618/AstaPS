@@ -80,7 +80,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
       super(builder);
     }
     private PlayerOfferingDataNotify() {
-      offeringDataList_ = emptyList(emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.class);
+      offeringDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int OFFERING_DATA_LIST_FIELD_NUMBER = 14;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData> offeringDataList_ =
-        emptyList(emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData> offeringDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.class);
     /**
      * <code>repeated .PlayerOfferingData offering_data_list = 14;</code>
      */
@@ -358,7 +358,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
         super.clear();
         bitField0_ = 0;
         if (offeringDataListBuilder_ == null) {
-          offeringDataList_ = emptyList(emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.class);
+          offeringDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.class);
         } else {
           offeringDataList_ = null;
           offeringDataListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
           offeringDataList_.makeImmutable();
           result.offeringDataList_ = offeringDataList_;
         } else {
-          result.offeringDataList_ = offeringDataListBuilder_.buildProtobufList();
+          result.offeringDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(offeringDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData> offeringDataList_ =
-          emptyList(emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData> offeringDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.class);
       private void ensureOfferingDataListIsMutable() {
         if (!offeringDataList_.isModifiable()) {
-          offeringDataList_ = makeMutableCopy(offeringDataList_);
+          offeringDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(offeringDataList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
       public Builder addAllOfferingDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData> values) {
         if (offeringDataListBuilder_ == null) {
-          offeringDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          offeringDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               offeringDataList_, values);
         } else {
           offeringDataListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class PlayerOfferingDataNotifyOuterClass extends com.google.protobu
        */
       public Builder clearOfferingDataList() {
         if (offeringDataListBuilder_ == null) {
-          offeringDataList_ = emptyList(emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.class);
+          offeringDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerOfferingDataOuterClass.PlayerOfferingData.class);
         } else {
           offeringDataListBuilder_.clear();
         }

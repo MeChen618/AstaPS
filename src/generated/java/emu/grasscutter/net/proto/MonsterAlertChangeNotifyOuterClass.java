@@ -85,7 +85,7 @@ public final class MonsterAlertChangeNotifyOuterClass extends com.google.protobu
       super(builder);
     }
     private MonsterAlertChangeNotify() {
-      monsterEntityList_ = emptyIntList();
+      monsterEntityList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -108,9 +108,8 @@ public final class MonsterAlertChangeNotifyOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int MONSTER_ENTITY_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList monsterEntityList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList monsterEntityList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 monster_entity_list = 1;</code>
      * @return A list containing the monsterEntityList.
@@ -397,7 +396,7 @@ public final class MonsterAlertChangeNotifyOuterClass extends com.google.protobu
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        monsterEntityList_ = emptyIntList();
+        monsterEntityList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         avatarEntityId_ = 0;
         isAlert_ = 0;
         return this;
@@ -546,10 +545,10 @@ public final class MonsterAlertChangeNotifyOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList monsterEntityList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList monsterEntityList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMonsterEntityListIsMutable(int capacity) {
         if (!monsterEntityList_.isModifiable()) {
-          monsterEntityList_ = makeMutableCopy(monsterEntityList_, capacity);
+          monsterEntityList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(monsterEntityList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -624,7 +623,7 @@ public final class MonsterAlertChangeNotifyOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearMonsterEntityList() {
-        monsterEntityList_ = emptyIntList();
+        monsterEntityList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

@@ -99,8 +99,8 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
       super(builder);
     }
     private GravenInnocenceCarveInfo() {
-      stageInfoList_ = emptyList(emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfo.class);
-      hasEditConfigIdList_ = emptyIntList();
+      stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfo.class);
+      hasEditConfigIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -123,8 +123,8 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int STAGE_INFO_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfo> stageInfoList_ =
-        emptyList(emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfo> stageInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfo.class);
     /**
      * <code>repeated .GravenInnocenceCarveStageInfo stage_info_list = 1;</code>
      */
@@ -185,9 +185,8 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
     }
 
     public static final int HAS_EDIT_CONFIG_ID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList hasEditConfigIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList hasEditConfigIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 has_edit_config_id_list = 3;</code>
      * @return A list containing the hasEditConfigIdList.
@@ -454,14 +453,14 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
         super.clear();
         bitField0_ = 0;
         if (stageInfoListBuilder_ == null) {
-          stageInfoList_ = emptyList(emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfo.class);
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfo.class);
         } else {
           stageInfoList_ = null;
           stageInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         canEditCount_ = 0;
-        hasEditConfigIdList_ = emptyIntList();
+        hasEditConfigIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -501,7 +500,7 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
           stageInfoList_.makeImmutable();
           result.stageInfoList_ = stageInfoList_;
         } else {
-          result.stageInfoList_ = stageInfoListBuilder_.buildProtobufList();
+          result.stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -646,11 +645,11 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfo> stageInfoList_ =
-          emptyList(emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfo> stageInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfo.class);
       private void ensureStageInfoListIsMutable() {
         if (!stageInfoList_.isModifiable()) {
-          stageInfoList_ = makeMutableCopy(stageInfoList_);
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(stageInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -768,7 +767,7 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
       public Builder addAllStageInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfo> values) {
         if (stageInfoListBuilder_ == null) {
-          stageInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               stageInfoList_, values);
         } else {
           stageInfoListBuilder_.addAllMessages(values);
@@ -784,7 +783,7 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
        */
       public Builder clearStageInfoList() {
         if (stageInfoListBuilder_ == null) {
-          stageInfoList_ = emptyList(emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfo.class);
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfo.class);
         } else {
           stageInfoListBuilder_.clear();
         }
@@ -912,10 +911,10 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList hasEditConfigIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList hasEditConfigIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureHasEditConfigIdListIsMutable(int capacity) {
         if (!hasEditConfigIdList_.isModifiable()) {
-          hasEditConfigIdList_ = makeMutableCopy(hasEditConfigIdList_, capacity);
+          hasEditConfigIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hasEditConfigIdList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -990,7 +989,7 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearHasEditConfigIdList() {
-        hasEditConfigIdList_ = emptyIntList();
+        hasEditConfigIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

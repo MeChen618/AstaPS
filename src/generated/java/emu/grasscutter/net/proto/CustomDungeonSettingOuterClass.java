@@ -105,7 +105,7 @@ public final class CustomDungeonSettingOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private CustomDungeonSetting() {
-      openRoomList_ = emptyIntList();
+      openRoomList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -139,9 +139,8 @@ public final class CustomDungeonSettingOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int OPEN_ROOM_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList openRoomList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList openRoomList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 open_room_list = 4;</code>
      * @return A list containing the openRoomList.
@@ -504,7 +503,7 @@ public final class CustomDungeonSettingOuterClass extends com.google.protobuf.Ge
         super.clear();
         bitField0_ = 0;
         bJHHFOIPGNB_ = 0;
-        openRoomList_ = emptyIntList();
+        openRoomList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         lifeNum_ = 0;
         iJMDDFNLIJD_ = 0;
         nLAGOBBNFNC_ = 0;
@@ -736,10 +735,10 @@ public final class CustomDungeonSettingOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList openRoomList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList openRoomList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureOpenRoomListIsMutable(int capacity) {
         if (!openRoomList_.isModifiable()) {
-          openRoomList_ = makeMutableCopy(openRoomList_, capacity);
+          openRoomList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(openRoomList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -814,7 +813,7 @@ public final class CustomDungeonSettingOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearOpenRoomList() {
-        openRoomList_ = emptyIntList();
+        openRoomList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

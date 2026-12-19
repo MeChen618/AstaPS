@@ -76,7 +76,7 @@ public final class SeaLampV3CampInfoOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private SeaLampV3CampInfo() {
-      stageInfoList_ = emptyList(emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo.class);
+      stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class SeaLampV3CampInfoOuterClass extends com.google.protobuf.Gener
 
     private int bitField0_;
     public static final int STAGE_INFO_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo> stageInfoList_ =
-        emptyList(emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo> stageInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo.class);
     /**
      * <code>repeated .SeaLampV3CampStageInfo stage_info_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class SeaLampV3CampInfoOuterClass extends com.google.protobuf.Gener
         super.clear();
         bitField0_ = 0;
         if (stageInfoListBuilder_ == null) {
-          stageInfoList_ = emptyList(emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo.class);
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo.class);
         } else {
           stageInfoList_ = null;
           stageInfoListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class SeaLampV3CampInfoOuterClass extends com.google.protobuf.Gener
           stageInfoList_.makeImmutable();
           result.stageInfoList_ = stageInfoList_;
         } else {
-          result.stageInfoList_ = stageInfoListBuilder_.buildProtobufList();
+          result.stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class SeaLampV3CampInfoOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo> stageInfoList_ =
-          emptyList(emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo> stageInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo.class);
       private void ensureStageInfoListIsMutable() {
         if (!stageInfoList_.isModifiable()) {
-          stageInfoList_ = makeMutableCopy(stageInfoList_);
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(stageInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class SeaLampV3CampInfoOuterClass extends com.google.protobuf.Gener
       public Builder addAllStageInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo> values) {
         if (stageInfoListBuilder_ == null) {
-          stageInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               stageInfoList_, values);
         } else {
           stageInfoListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class SeaLampV3CampInfoOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearStageInfoList() {
         if (stageInfoListBuilder_ == null) {
-          stageInfoList_ = emptyList(emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo.class);
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo.class);
         } else {
           stageInfoListBuilder_.clear();
         }

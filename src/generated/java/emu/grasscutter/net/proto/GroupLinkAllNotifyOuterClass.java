@@ -80,7 +80,7 @@ public final class GroupLinkAllNotifyOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private GroupLinkAllNotify() {
-      bundleList_ = emptyList(emu.grasscutter.net.proto.GroupLinkBundleOuterClass.GroupLinkBundle.class);
+      bundleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GroupLinkBundleOuterClass.GroupLinkBundle.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class GroupLinkAllNotifyOuterClass extends com.google.protobuf.Gene
 
     private int bitField0_;
     public static final int BUNDLE_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GroupLinkBundleOuterClass.GroupLinkBundle> bundleList_ =
-        emptyList(emu.grasscutter.net.proto.GroupLinkBundleOuterClass.GroupLinkBundle.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GroupLinkBundleOuterClass.GroupLinkBundle> bundleList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GroupLinkBundleOuterClass.GroupLinkBundle.class);
     /**
      * <code>repeated .GroupLinkBundle bundle_list = 11;</code>
      */
@@ -358,7 +358,7 @@ public final class GroupLinkAllNotifyOuterClass extends com.google.protobuf.Gene
         super.clear();
         bitField0_ = 0;
         if (bundleListBuilder_ == null) {
-          bundleList_ = emptyList(emu.grasscutter.net.proto.GroupLinkBundleOuterClass.GroupLinkBundle.class);
+          bundleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GroupLinkBundleOuterClass.GroupLinkBundle.class);
         } else {
           bundleList_ = null;
           bundleListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class GroupLinkAllNotifyOuterClass extends com.google.protobuf.Gene
           bundleList_.makeImmutable();
           result.bundleList_ = bundleList_;
         } else {
-          result.bundleList_ = bundleListBuilder_.buildProtobufList();
+          result.bundleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bundleListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class GroupLinkAllNotifyOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GroupLinkBundleOuterClass.GroupLinkBundle> bundleList_ =
-          emptyList(emu.grasscutter.net.proto.GroupLinkBundleOuterClass.GroupLinkBundle.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GroupLinkBundleOuterClass.GroupLinkBundle> bundleList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GroupLinkBundleOuterClass.GroupLinkBundle.class);
       private void ensureBundleListIsMutable() {
         if (!bundleList_.isModifiable()) {
-          bundleList_ = makeMutableCopy(bundleList_);
+          bundleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bundleList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class GroupLinkAllNotifyOuterClass extends com.google.protobuf.Gene
       public Builder addAllBundleList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GroupLinkBundleOuterClass.GroupLinkBundle> values) {
         if (bundleListBuilder_ == null) {
-          bundleList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          bundleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               bundleList_, values);
         } else {
           bundleListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class GroupLinkAllNotifyOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearBundleList() {
         if (bundleListBuilder_ == null) {
-          bundleList_ = emptyList(emu.grasscutter.net.proto.GroupLinkBundleOuterClass.GroupLinkBundle.class);
+          bundleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GroupLinkBundleOuterClass.GroupLinkBundle.class);
         } else {
           bundleListBuilder_.clear();
         }

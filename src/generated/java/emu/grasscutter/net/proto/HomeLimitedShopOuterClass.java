@@ -76,7 +76,7 @@ public final class HomeLimitedShopOuterClass extends com.google.protobuf.Generat
       super(builder);
     }
     private HomeLimitedShop() {
-      goodsList_ = emptyList(emu.grasscutter.net.proto.HomeLimitedShopGoodsOuterClass.HomeLimitedShopGoods.class);
+      goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeLimitedShopGoodsOuterClass.HomeLimitedShopGoods.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class HomeLimitedShopOuterClass extends com.google.protobuf.Generat
 
     private int bitField0_;
     public static final int GOODS_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeLimitedShopGoodsOuterClass.HomeLimitedShopGoods> goodsList_ =
-        emptyList(emu.grasscutter.net.proto.HomeLimitedShopGoodsOuterClass.HomeLimitedShopGoods.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeLimitedShopGoodsOuterClass.HomeLimitedShopGoods> goodsList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeLimitedShopGoodsOuterClass.HomeLimitedShopGoods.class);
     /**
      * <code>repeated .HomeLimitedShopGoods goods_list = 7;</code>
      */
@@ -350,7 +350,7 @@ public final class HomeLimitedShopOuterClass extends com.google.protobuf.Generat
         super.clear();
         bitField0_ = 0;
         if (goodsListBuilder_ == null) {
-          goodsList_ = emptyList(emu.grasscutter.net.proto.HomeLimitedShopGoodsOuterClass.HomeLimitedShopGoods.class);
+          goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeLimitedShopGoodsOuterClass.HomeLimitedShopGoods.class);
         } else {
           goodsList_ = null;
           goodsListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class HomeLimitedShopOuterClass extends com.google.protobuf.Generat
           goodsList_.makeImmutable();
           result.goodsList_ = goodsList_;
         } else {
-          result.goodsList_ = goodsListBuilder_.buildProtobufList();
+          result.goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(goodsListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class HomeLimitedShopOuterClass extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeLimitedShopGoodsOuterClass.HomeLimitedShopGoods> goodsList_ =
-          emptyList(emu.grasscutter.net.proto.HomeLimitedShopGoodsOuterClass.HomeLimitedShopGoods.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeLimitedShopGoodsOuterClass.HomeLimitedShopGoods> goodsList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeLimitedShopGoodsOuterClass.HomeLimitedShopGoods.class);
       private void ensureGoodsListIsMutable() {
         if (!goodsList_.isModifiable()) {
-          goodsList_ = makeMutableCopy(goodsList_);
+          goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(goodsList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class HomeLimitedShopOuterClass extends com.google.protobuf.Generat
       public Builder addAllGoodsList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeLimitedShopGoodsOuterClass.HomeLimitedShopGoods> values) {
         if (goodsListBuilder_ == null) {
-          goodsList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               goodsList_, values);
         } else {
           goodsListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class HomeLimitedShopOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearGoodsList() {
         if (goodsListBuilder_ == null) {
-          goodsList_ = emptyList(emu.grasscutter.net.proto.HomeLimitedShopGoodsOuterClass.HomeLimitedShopGoods.class);
+          goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeLimitedShopGoodsOuterClass.HomeLimitedShopGoods.class);
         } else {
           goodsListBuilder_.clear();
         }

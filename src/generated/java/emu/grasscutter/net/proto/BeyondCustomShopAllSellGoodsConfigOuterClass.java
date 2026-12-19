@@ -76,7 +76,7 @@ public final class BeyondCustomShopAllSellGoodsConfigOuterClass extends com.goog
       super(builder);
     }
     private BeyondCustomShopAllSellGoodsConfig() {
-      nOIIJDIEADO_ = emptyList(emu.grasscutter.net.proto.BeyondCustomShopSellGoodConfigOuterClass.BeyondCustomShopSellGoodConfig.class);
+      nOIIJDIEADO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondCustomShopSellGoodConfigOuterClass.BeyondCustomShopSellGoodConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondCustomShopAllSellGoodsConfigOuterClass extends com.goog
 
     private int bitField0_;
     public static final int NOIIJDIEADO_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondCustomShopSellGoodConfigOuterClass.BeyondCustomShopSellGoodConfig> nOIIJDIEADO_ =
-        emptyList(emu.grasscutter.net.proto.BeyondCustomShopSellGoodConfigOuterClass.BeyondCustomShopSellGoodConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondCustomShopSellGoodConfigOuterClass.BeyondCustomShopSellGoodConfig> nOIIJDIEADO_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondCustomShopSellGoodConfigOuterClass.BeyondCustomShopSellGoodConfig.class);
     /**
      * <code>repeated .BeyondCustomShopSellGoodConfig NOIIJDIEADO = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondCustomShopAllSellGoodsConfigOuterClass extends com.goog
         super.clear();
         bitField0_ = 0;
         if (nOIIJDIEADOBuilder_ == null) {
-          nOIIJDIEADO_ = emptyList(emu.grasscutter.net.proto.BeyondCustomShopSellGoodConfigOuterClass.BeyondCustomShopSellGoodConfig.class);
+          nOIIJDIEADO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondCustomShopSellGoodConfigOuterClass.BeyondCustomShopSellGoodConfig.class);
         } else {
           nOIIJDIEADO_ = null;
           nOIIJDIEADOBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondCustomShopAllSellGoodsConfigOuterClass extends com.goog
           nOIIJDIEADO_.makeImmutable();
           result.nOIIJDIEADO_ = nOIIJDIEADO_;
         } else {
-          result.nOIIJDIEADO_ = nOIIJDIEADOBuilder_.buildProtobufList();
+          result.nOIIJDIEADO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nOIIJDIEADOBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondCustomShopAllSellGoodsConfigOuterClass extends com.goog
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondCustomShopSellGoodConfigOuterClass.BeyondCustomShopSellGoodConfig> nOIIJDIEADO_ =
-          emptyList(emu.grasscutter.net.proto.BeyondCustomShopSellGoodConfigOuterClass.BeyondCustomShopSellGoodConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondCustomShopSellGoodConfigOuterClass.BeyondCustomShopSellGoodConfig> nOIIJDIEADO_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondCustomShopSellGoodConfigOuterClass.BeyondCustomShopSellGoodConfig.class);
       private void ensureNOIIJDIEADOIsMutable() {
         if (!nOIIJDIEADO_.isModifiable()) {
-          nOIIJDIEADO_ = makeMutableCopy(nOIIJDIEADO_);
+          nOIIJDIEADO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nOIIJDIEADO_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondCustomShopAllSellGoodsConfigOuterClass extends com.goog
       public Builder addAllNOIIJDIEADO(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondCustomShopSellGoodConfigOuterClass.BeyondCustomShopSellGoodConfig> values) {
         if (nOIIJDIEADOBuilder_ == null) {
-          nOIIJDIEADO_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          nOIIJDIEADO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               nOIIJDIEADO_, values);
         } else {
           nOIIJDIEADOBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondCustomShopAllSellGoodsConfigOuterClass extends com.goog
        */
       public Builder clearNOIIJDIEADO() {
         if (nOIIJDIEADOBuilder_ == null) {
-          nOIIJDIEADO_ = emptyList(emu.grasscutter.net.proto.BeyondCustomShopSellGoodConfigOuterClass.BeyondCustomShopSellGoodConfig.class);
+          nOIIJDIEADO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondCustomShopSellGoodConfigOuterClass.BeyondCustomShopSellGoodConfig.class);
         } else {
           nOIIJDIEADOBuilder_.clear();
         }

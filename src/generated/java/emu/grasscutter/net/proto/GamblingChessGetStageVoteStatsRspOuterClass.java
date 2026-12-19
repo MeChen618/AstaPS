@@ -92,7 +92,7 @@ public final class GamblingChessGetStageVoteStatsRspOuterClass extends com.googl
       super(builder);
     }
     private GamblingChessGetStageVoteStatsRsp() {
-      voteStatsList_ = emptyList(emu.grasscutter.net.proto.GamblingChessStageVoteStatsOuterClass.GamblingChessStageVoteStats.class);
+      voteStatsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessStageVoteStatsOuterClass.GamblingChessStageVoteStats.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -126,8 +126,8 @@ public final class GamblingChessGetStageVoteStatsRspOuterClass extends com.googl
     }
 
     public static final int VOTE_STATS_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GamblingChessStageVoteStatsOuterClass.GamblingChessStageVoteStats> voteStatsList_ =
-        emptyList(emu.grasscutter.net.proto.GamblingChessStageVoteStatsOuterClass.GamblingChessStageVoteStats.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GamblingChessStageVoteStatsOuterClass.GamblingChessStageVoteStats> voteStatsList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessStageVoteStatsOuterClass.GamblingChessStageVoteStats.class);
     /**
      * <code>repeated .GamblingChessStageVoteStats vote_stats_list = 9;</code>
      */
@@ -415,7 +415,7 @@ public final class GamblingChessGetStageVoteStatsRspOuterClass extends com.googl
         bitField0_ = 0;
         retcode_ = 0;
         if (voteStatsListBuilder_ == null) {
-          voteStatsList_ = emptyList(emu.grasscutter.net.proto.GamblingChessStageVoteStatsOuterClass.GamblingChessStageVoteStats.class);
+          voteStatsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessStageVoteStatsOuterClass.GamblingChessStageVoteStats.class);
         } else {
           voteStatsList_ = null;
           voteStatsListBuilder_.clear();
@@ -465,7 +465,7 @@ public final class GamblingChessGetStageVoteStatsRspOuterClass extends com.googl
           voteStatsList_.makeImmutable();
           result.voteStatsList_ = voteStatsList_;
         } else {
-          result.voteStatsList_ = voteStatsListBuilder_.buildProtobufList();
+          result.voteStatsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(voteStatsListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -618,11 +618,11 @@ public final class GamblingChessGetStageVoteStatsRspOuterClass extends com.googl
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GamblingChessStageVoteStatsOuterClass.GamblingChessStageVoteStats> voteStatsList_ =
-          emptyList(emu.grasscutter.net.proto.GamblingChessStageVoteStatsOuterClass.GamblingChessStageVoteStats.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GamblingChessStageVoteStatsOuterClass.GamblingChessStageVoteStats> voteStatsList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessStageVoteStatsOuterClass.GamblingChessStageVoteStats.class);
       private void ensureVoteStatsListIsMutable() {
         if (!voteStatsList_.isModifiable()) {
-          voteStatsList_ = makeMutableCopy(voteStatsList_);
+          voteStatsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(voteStatsList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -740,7 +740,7 @@ public final class GamblingChessGetStageVoteStatsRspOuterClass extends com.googl
       public Builder addAllVoteStatsList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GamblingChessStageVoteStatsOuterClass.GamblingChessStageVoteStats> values) {
         if (voteStatsListBuilder_ == null) {
-          voteStatsList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          voteStatsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               voteStatsList_, values);
         } else {
           voteStatsListBuilder_.addAllMessages(values);
@@ -756,7 +756,7 @@ public final class GamblingChessGetStageVoteStatsRspOuterClass extends com.googl
        */
       public Builder clearVoteStatsList() {
         if (voteStatsListBuilder_ == null) {
-          voteStatsList_ = emptyList(emu.grasscutter.net.proto.GamblingChessStageVoteStatsOuterClass.GamblingChessStageVoteStats.class);
+          voteStatsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessStageVoteStatsOuterClass.GamblingChessStageVoteStats.class);
         } else {
           voteStatsListBuilder_.clear();
         }

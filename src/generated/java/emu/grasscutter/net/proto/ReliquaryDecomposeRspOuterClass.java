@@ -79,7 +79,7 @@ public final class ReliquaryDecomposeRspOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private ReliquaryDecomposeRsp() {
-      guidList_ = emptyLongList();
+      guidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -102,9 +102,8 @@ public final class ReliquaryDecomposeRspOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int GUID_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList guidList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList guidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 guid_list = 8;</code>
      * @return A list containing the guidList.
@@ -369,7 +368,7 @@ public final class ReliquaryDecomposeRspOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        guidList_ = emptyLongList();
+        guidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         retcode_ = 0;
         return this;
       }
@@ -505,10 +504,10 @@ public final class ReliquaryDecomposeRspOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.LongList guidList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList guidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureGuidListIsMutable(int capacity) {
         if (!guidList_.isModifiable()) {
-          guidList_ = makeMutableCopy(guidList_, capacity);
+          guidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(guidList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -583,7 +582,7 @@ public final class ReliquaryDecomposeRspOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearGuidList() {
-        guidList_ = emptyLongList();
+        guidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

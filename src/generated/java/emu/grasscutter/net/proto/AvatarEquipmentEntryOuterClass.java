@@ -165,7 +165,7 @@ public final class AvatarEquipmentEntryOuterClass extends com.google.protobuf.Ge
         super(builder);
       }
       private Reliquary() {
-        appendPropIdList_ = emptyIntList();
+        appendPropIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -210,9 +210,8 @@ public final class AvatarEquipmentEntryOuterClass extends com.google.protobuf.Ge
       }
 
       public static final int APPEND_PROP_ID_LIST_FIELD_NUMBER = 3;
-      @SuppressWarnings("serial")
-      private com.google.protobuf.Internal.IntList appendPropIdList_ =
-          emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList appendPropIdList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       /**
        * <code>repeated uint32 append_prop_id_list = 3;</code>
        * @return A list containing the appendPropIdList.
@@ -475,7 +474,7 @@ public final class AvatarEquipmentEntryOuterClass extends com.google.protobuf.Ge
           bitField0_ = 0;
           level_ = 0;
           mainPropId_ = 0;
-          appendPropIdList_ = emptyIntList();
+          appendPropIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
           return this;
         }
 
@@ -686,10 +685,10 @@ public final class AvatarEquipmentEntryOuterClass extends com.google.protobuf.Ge
           return this;
         }
 
-        private com.google.protobuf.Internal.IntList appendPropIdList_ = emptyIntList();
+        private emu.grasscutter.tools.protocol.SerializableIntList appendPropIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         private void ensureAppendPropIdListIsMutable(int capacity) {
           if (!appendPropIdList_.isModifiable()) {
-            appendPropIdList_ = makeMutableCopy(appendPropIdList_, capacity);
+            appendPropIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(appendPropIdList_, capacity);
           }
           bitField0_ |= 0x00000004;
         }
@@ -764,7 +763,7 @@ public final class AvatarEquipmentEntryOuterClass extends com.google.protobuf.Ge
          * @return This builder for chaining.
          */
         public Builder clearAppendPropIdList() {
-          appendPropIdList_ = emptyIntList();
+          appendPropIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
           bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
           return this;

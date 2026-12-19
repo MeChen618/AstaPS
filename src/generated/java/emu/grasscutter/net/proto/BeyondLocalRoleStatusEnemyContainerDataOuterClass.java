@@ -76,7 +76,7 @@ public final class BeyondLocalRoleStatusEnemyContainerDataOuterClass extends com
       super(builder);
     }
     private BeyondLocalRoleStatusEnemyContainerData() {
-      container_ = emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
+      container_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalRoleStatusEnemyContainerDataOuterClass extends com
 
     private int bitField0_;
     public static final int CONTAINER_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData> container_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData> container_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
     /**
      * <code>repeated .BeyondLocalConfigReferenceData container = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalRoleStatusEnemyContainerDataOuterClass extends com
         super.clear();
         bitField0_ = 0;
         if (containerBuilder_ == null) {
-          container_ = emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
+          container_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
         } else {
           container_ = null;
           containerBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalRoleStatusEnemyContainerDataOuterClass extends com
           container_.makeImmutable();
           result.container_ = container_;
         } else {
-          result.container_ = containerBuilder_.buildProtobufList();
+          result.container_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(containerBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalRoleStatusEnemyContainerDataOuterClass extends com
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData> container_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData> container_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
       private void ensureContainerIsMutable() {
         if (!container_.isModifiable()) {
-          container_ = makeMutableCopy(container_);
+          container_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(container_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalRoleStatusEnemyContainerDataOuterClass extends com
       public Builder addAllContainer(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData> values) {
         if (containerBuilder_ == null) {
-          container_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          container_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               container_, values);
         } else {
           containerBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalRoleStatusEnemyContainerDataOuterClass extends com
        */
       public Builder clearContainer() {
         if (containerBuilder_ == null) {
-          container_ = emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
+          container_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
         } else {
           containerBuilder_.clear();
         }

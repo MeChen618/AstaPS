@@ -73,7 +73,7 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
       super(builder);
     }
     private GetReliquarySetSchemeReq() {
-      reliquarySetIdList_ = emptyIntList();
+      reliquarySetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int RELIQUARY_SET_ID_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList reliquarySetIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList reliquarySetIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 reliquary_set_id_list = 4;</code>
      * @return A list containing the reliquarySetIdList.
@@ -341,7 +340,7 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        reliquarySetIdList_ = emptyIntList();
+        reliquarySetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList reliquarySetIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList reliquarySetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureReliquarySetIdListIsMutable(int capacity) {
         if (!reliquarySetIdList_.isModifiable()) {
-          reliquarySetIdList_ = makeMutableCopy(reliquarySetIdList_, capacity);
+          reliquarySetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(reliquarySetIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearReliquarySetIdList() {
-        reliquarySetIdList_ = emptyIntList();
+        reliquarySetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

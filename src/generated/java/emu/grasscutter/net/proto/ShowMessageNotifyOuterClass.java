@@ -91,7 +91,7 @@ public final class ShowMessageNotifyOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private ShowMessageNotify() {
-      params_ = emptyList(emu.grasscutter.net.proto.MsgParamOuterClass.MsgParam.class);
+      params_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MsgParamOuterClass.MsgParam.class);
       msgId_ = 0;
     }
 
@@ -115,8 +115,8 @@ public final class ShowMessageNotifyOuterClass extends com.google.protobuf.Gener
 
     private int bitField0_;
     public static final int PARAMS_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MsgParamOuterClass.MsgParam> params_ =
-        emptyList(emu.grasscutter.net.proto.MsgParamOuterClass.MsgParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MsgParamOuterClass.MsgParam> params_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MsgParamOuterClass.MsgParam.class);
     /**
      * <code>repeated .MsgParam params = 5;</code>
      */
@@ -398,7 +398,7 @@ public final class ShowMessageNotifyOuterClass extends com.google.protobuf.Gener
         super.clear();
         bitField0_ = 0;
         if (paramsBuilder_ == null) {
-          params_ = emptyList(emu.grasscutter.net.proto.MsgParamOuterClass.MsgParam.class);
+          params_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MsgParamOuterClass.MsgParam.class);
         } else {
           params_ = null;
           paramsBuilder_.clear();
@@ -444,7 +444,7 @@ public final class ShowMessageNotifyOuterClass extends com.google.protobuf.Gener
           params_.makeImmutable();
           result.params_ = params_;
         } else {
-          result.params_ = paramsBuilder_.buildProtobufList();
+          result.params_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(paramsBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -557,11 +557,11 @@ public final class ShowMessageNotifyOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MsgParamOuterClass.MsgParam> params_ =
-          emptyList(emu.grasscutter.net.proto.MsgParamOuterClass.MsgParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MsgParamOuterClass.MsgParam> params_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MsgParamOuterClass.MsgParam.class);
       private void ensureParamsIsMutable() {
         if (!params_.isModifiable()) {
-          params_ = makeMutableCopy(params_);
+          params_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(params_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -679,7 +679,7 @@ public final class ShowMessageNotifyOuterClass extends com.google.protobuf.Gener
       public Builder addAllParams(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MsgParamOuterClass.MsgParam> values) {
         if (paramsBuilder_ == null) {
-          params_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          params_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               params_, values);
         } else {
           paramsBuilder_.addAllMessages(values);
@@ -695,7 +695,7 @@ public final class ShowMessageNotifyOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearParams() {
         if (paramsBuilder_ == null) {
-          params_ = emptyList(emu.grasscutter.net.proto.MsgParamOuterClass.MsgParam.class);
+          params_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MsgParamOuterClass.MsgParam.class);
         } else {
           paramsBuilder_.clear();
         }

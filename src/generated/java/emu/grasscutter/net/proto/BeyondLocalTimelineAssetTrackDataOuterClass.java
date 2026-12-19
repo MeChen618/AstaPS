@@ -90,7 +90,7 @@ public final class BeyondLocalTimelineAssetTrackDataOuterClass extends com.googl
       super(builder);
     }
     private BeyondLocalTimelineAssetTrackData() {
-      clips_ = emptyIntList();
+      clips_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -113,9 +113,8 @@ public final class BeyondLocalTimelineAssetTrackDataOuterClass extends com.googl
 
     private int bitField0_;
     public static final int CLIPS_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList clips_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList clips_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 clips = 1;</code>
      * @return A list containing the clips.
@@ -432,7 +431,7 @@ public final class BeyondLocalTimelineAssetTrackDataOuterClass extends com.googl
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        clips_ = emptyIntList();
+        clips_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         configId_ = 0;
         data_ = null;
         if (dataBuilder_ != null) {
@@ -586,10 +585,10 @@ public final class BeyondLocalTimelineAssetTrackDataOuterClass extends com.googl
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList clips_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList clips_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureClipsIsMutable(int capacity) {
         if (!clips_.isModifiable()) {
-          clips_ = makeMutableCopy(clips_, capacity);
+          clips_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(clips_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -664,7 +663,7 @@ public final class BeyondLocalTimelineAssetTrackDataOuterClass extends com.googl
        * @return This builder for chaining.
        */
       public Builder clearClips() {
-        clips_ = emptyIntList();
+        clips_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

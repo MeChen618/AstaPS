@@ -88,7 +88,7 @@ public final class InstableSprayEnterDungeonReqOuterClass extends com.google.pro
       super(builder);
     }
     private InstableSprayEnterDungeonReq() {
-      avatarInfoList_ = emptyList(emu.grasscutter.net.proto.InstableSprayAvatarInfoOuterClass.InstableSprayAvatarInfo.class);
+      avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstableSprayAvatarInfoOuterClass.InstableSprayAvatarInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,8 +133,8 @@ public final class InstableSprayEnterDungeonReqOuterClass extends com.google.pro
     }
 
     public static final int AVATAR_INFO_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstableSprayAvatarInfoOuterClass.InstableSprayAvatarInfo> avatarInfoList_ =
-        emptyList(emu.grasscutter.net.proto.InstableSprayAvatarInfoOuterClass.InstableSprayAvatarInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstableSprayAvatarInfoOuterClass.InstableSprayAvatarInfo> avatarInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstableSprayAvatarInfoOuterClass.InstableSprayAvatarInfo.class);
     /**
      * <code>repeated .InstableSprayAvatarInfo avatar_info_list = 3;</code>
      */
@@ -408,7 +408,7 @@ public final class InstableSprayEnterDungeonReqOuterClass extends com.google.pro
         stageId_ = 0;
         difficulty_ = 0;
         if (avatarInfoListBuilder_ == null) {
-          avatarInfoList_ = emptyList(emu.grasscutter.net.proto.InstableSprayAvatarInfoOuterClass.InstableSprayAvatarInfo.class);
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstableSprayAvatarInfoOuterClass.InstableSprayAvatarInfo.class);
         } else {
           avatarInfoList_ = null;
           avatarInfoListBuilder_.clear();
@@ -461,7 +461,7 @@ public final class InstableSprayEnterDungeonReqOuterClass extends com.google.pro
           avatarInfoList_.makeImmutable();
           result.avatarInfoList_ = avatarInfoList_;
         } else {
-          result.avatarInfoList_ = avatarInfoListBuilder_.buildProtobufList();
+          result.avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -642,11 +642,11 @@ public final class InstableSprayEnterDungeonReqOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstableSprayAvatarInfoOuterClass.InstableSprayAvatarInfo> avatarInfoList_ =
-          emptyList(emu.grasscutter.net.proto.InstableSprayAvatarInfoOuterClass.InstableSprayAvatarInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstableSprayAvatarInfoOuterClass.InstableSprayAvatarInfo> avatarInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstableSprayAvatarInfoOuterClass.InstableSprayAvatarInfo.class);
       private void ensureAvatarInfoListIsMutable() {
         if (!avatarInfoList_.isModifiable()) {
-          avatarInfoList_ = makeMutableCopy(avatarInfoList_);
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarInfoList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -764,7 +764,7 @@ public final class InstableSprayEnterDungeonReqOuterClass extends com.google.pro
       public Builder addAllAvatarInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InstableSprayAvatarInfoOuterClass.InstableSprayAvatarInfo> values) {
         if (avatarInfoListBuilder_ == null) {
-          avatarInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               avatarInfoList_, values);
         } else {
           avatarInfoListBuilder_.addAllMessages(values);
@@ -780,7 +780,7 @@ public final class InstableSprayEnterDungeonReqOuterClass extends com.google.pro
        */
       public Builder clearAvatarInfoList() {
         if (avatarInfoListBuilder_ == null) {
-          avatarInfoList_ = emptyList(emu.grasscutter.net.proto.InstableSprayAvatarInfoOuterClass.InstableSprayAvatarInfo.class);
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstableSprayAvatarInfoOuterClass.InstableSprayAvatarInfo.class);
         } else {
           avatarInfoListBuilder_.clear();
         }

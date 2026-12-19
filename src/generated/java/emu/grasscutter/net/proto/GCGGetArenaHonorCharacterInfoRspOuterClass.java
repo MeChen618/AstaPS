@@ -92,7 +92,7 @@ public final class GCGGetArenaHonorCharacterInfoRspOuterClass extends com.google
       super(builder);
     }
     private GCGGetArenaHonorCharacterInfoRsp() {
-      aPKNHNNGFAN_ = emptyList(emu.grasscutter.net.proto.ONCHAIAJODMOuterClass.ONCHAIAJODM.class);
+      aPKNHNNGFAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ONCHAIAJODMOuterClass.ONCHAIAJODM.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -137,8 +137,8 @@ public final class GCGGetArenaHonorCharacterInfoRspOuterClass extends com.google
     }
 
     public static final int APKNHNNGFAN_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ONCHAIAJODMOuterClass.ONCHAIAJODM> aPKNHNNGFAN_ =
-        emptyList(emu.grasscutter.net.proto.ONCHAIAJODMOuterClass.ONCHAIAJODM.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ONCHAIAJODMOuterClass.ONCHAIAJODM> aPKNHNNGFAN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ONCHAIAJODMOuterClass.ONCHAIAJODM.class);
     /**
      * <code>repeated .ONCHAIAJODM APKNHNNGFAN = 15;</code>
      */
@@ -416,7 +416,7 @@ public final class GCGGetArenaHonorCharacterInfoRspOuterClass extends com.google
         retcode_ = 0;
         scheduleId_ = 0;
         if (aPKNHNNGFANBuilder_ == null) {
-          aPKNHNNGFAN_ = emptyList(emu.grasscutter.net.proto.ONCHAIAJODMOuterClass.ONCHAIAJODM.class);
+          aPKNHNNGFAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ONCHAIAJODMOuterClass.ONCHAIAJODM.class);
         } else {
           aPKNHNNGFAN_ = null;
           aPKNHNNGFANBuilder_.clear();
@@ -469,7 +469,7 @@ public final class GCGGetArenaHonorCharacterInfoRspOuterClass extends com.google
           aPKNHNNGFAN_.makeImmutable();
           result.aPKNHNNGFAN_ = aPKNHNNGFAN_;
         } else {
-          result.aPKNHNNGFAN_ = aPKNHNNGFANBuilder_.buildProtobufList();
+          result.aPKNHNNGFAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aPKNHNNGFANBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -650,11 +650,11 @@ public final class GCGGetArenaHonorCharacterInfoRspOuterClass extends com.google
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ONCHAIAJODMOuterClass.ONCHAIAJODM> aPKNHNNGFAN_ =
-          emptyList(emu.grasscutter.net.proto.ONCHAIAJODMOuterClass.ONCHAIAJODM.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ONCHAIAJODMOuterClass.ONCHAIAJODM> aPKNHNNGFAN_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ONCHAIAJODMOuterClass.ONCHAIAJODM.class);
       private void ensureAPKNHNNGFANIsMutable() {
         if (!aPKNHNNGFAN_.isModifiable()) {
-          aPKNHNNGFAN_ = makeMutableCopy(aPKNHNNGFAN_);
+          aPKNHNNGFAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aPKNHNNGFAN_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -772,7 +772,7 @@ public final class GCGGetArenaHonorCharacterInfoRspOuterClass extends com.google
       public Builder addAllAPKNHNNGFAN(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ONCHAIAJODMOuterClass.ONCHAIAJODM> values) {
         if (aPKNHNNGFANBuilder_ == null) {
-          aPKNHNNGFAN_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          aPKNHNNGFAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               aPKNHNNGFAN_, values);
         } else {
           aPKNHNNGFANBuilder_.addAllMessages(values);
@@ -788,7 +788,7 @@ public final class GCGGetArenaHonorCharacterInfoRspOuterClass extends com.google
        */
       public Builder clearAPKNHNNGFAN() {
         if (aPKNHNNGFANBuilder_ == null) {
-          aPKNHNNGFAN_ = emptyList(emu.grasscutter.net.proto.ONCHAIAJODMOuterClass.ONCHAIAJODM.class);
+          aPKNHNNGFAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ONCHAIAJODMOuterClass.ONCHAIAJODM.class);
         } else {
           aPKNHNNGFANBuilder_.clear();
         }

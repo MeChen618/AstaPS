@@ -91,7 +91,7 @@ public final class GearActivityDetailInfoOuterClass extends com.google.protobuf.
       super(builder);
     }
     private GearActivityDetailInfo() {
-      gearLevelDataList_ = emptyList(emu.grasscutter.net.proto.GearLevelDataOuterClass.GearLevelData.class);
+      gearLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GearLevelDataOuterClass.GearLevelData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -114,8 +114,8 @@ public final class GearActivityDetailInfoOuterClass extends com.google.protobuf.
 
     private int bitField0_;
     public static final int GEAR_LEVEL_DATA_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GearLevelDataOuterClass.GearLevelData> gearLevelDataList_ =
-        emptyList(emu.grasscutter.net.proto.GearLevelDataOuterClass.GearLevelData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GearLevelDataOuterClass.GearLevelData> gearLevelDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GearLevelDataOuterClass.GearLevelData.class);
     /**
      * <code>repeated .GearLevelData gear_level_data_list = 1;</code>
      */
@@ -422,7 +422,7 @@ public final class GearActivityDetailInfoOuterClass extends com.google.protobuf.
         super.clear();
         bitField0_ = 0;
         if (gearLevelDataListBuilder_ == null) {
-          gearLevelDataList_ = emptyList(emu.grasscutter.net.proto.GearLevelDataOuterClass.GearLevelData.class);
+          gearLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GearLevelDataOuterClass.GearLevelData.class);
         } else {
           gearLevelDataList_ = null;
           gearLevelDataListBuilder_.clear();
@@ -478,7 +478,7 @@ public final class GearActivityDetailInfoOuterClass extends com.google.protobuf.
           gearLevelDataList_.makeImmutable();
           result.gearLevelDataList_ = gearLevelDataList_;
         } else {
-          result.gearLevelDataList_ = gearLevelDataListBuilder_.buildProtobufList();
+          result.gearLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gearLevelDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -586,11 +586,11 @@ public final class GearActivityDetailInfoOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GearLevelDataOuterClass.GearLevelData> gearLevelDataList_ =
-          emptyList(emu.grasscutter.net.proto.GearLevelDataOuterClass.GearLevelData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GearLevelDataOuterClass.GearLevelData> gearLevelDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GearLevelDataOuterClass.GearLevelData.class);
       private void ensureGearLevelDataListIsMutable() {
         if (!gearLevelDataList_.isModifiable()) {
-          gearLevelDataList_ = makeMutableCopy(gearLevelDataList_);
+          gearLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gearLevelDataList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -708,7 +708,7 @@ public final class GearActivityDetailInfoOuterClass extends com.google.protobuf.
       public Builder addAllGearLevelDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GearLevelDataOuterClass.GearLevelData> values) {
         if (gearLevelDataListBuilder_ == null) {
-          gearLevelDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          gearLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               gearLevelDataList_, values);
         } else {
           gearLevelDataListBuilder_.addAllMessages(values);
@@ -724,7 +724,7 @@ public final class GearActivityDetailInfoOuterClass extends com.google.protobuf.
        */
       public Builder clearGearLevelDataList() {
         if (gearLevelDataListBuilder_ == null) {
-          gearLevelDataList_ = emptyList(emu.grasscutter.net.proto.GearLevelDataOuterClass.GearLevelData.class);
+          gearLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GearLevelDataOuterClass.GearLevelData.class);
         } else {
           gearLevelDataListBuilder_.clear();
         }

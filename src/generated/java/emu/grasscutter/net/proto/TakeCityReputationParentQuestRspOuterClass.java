@@ -109,8 +109,8 @@ public final class TakeCityReputationParentQuestRspOuterClass extends com.google
       super(builder);
     }
     private TakeCityReputationParentQuestRsp() {
-      parentQuestList_ = emptyIntList();
-      itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      parentQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,9 +133,8 @@ public final class TakeCityReputationParentQuestRspOuterClass extends com.google
 
     private int bitField0_;
     public static final int PARENT_QUEST_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList parentQuestList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList parentQuestList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 parent_quest_list = 1;</code>
      * @return A list containing the parentQuestList.
@@ -174,8 +173,8 @@ public final class TakeCityReputationParentQuestRspOuterClass extends com.google
     }
 
     public static final int ITEM_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam item_list = 5;</code>
      */
@@ -489,10 +488,10 @@ public final class TakeCityReputationParentQuestRspOuterClass extends com.google
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        parentQuestList_ = emptyIntList();
+        parentQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         retcode_ = 0;
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemList_ = null;
           itemListBuilder_.clear();
@@ -546,7 +545,7 @@ public final class TakeCityReputationParentQuestRspOuterClass extends com.google
           itemList_.makeImmutable();
           result.itemList_ = itemList_;
         } else {
-          result.itemList_ = itemListBuilder_.buildProtobufList();
+          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -695,10 +694,10 @@ public final class TakeCityReputationParentQuestRspOuterClass extends com.google
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList parentQuestList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList parentQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureParentQuestListIsMutable(int capacity) {
         if (!parentQuestList_.isModifiable()) {
-          parentQuestList_ = makeMutableCopy(parentQuestList_, capacity);
+          parentQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(parentQuestList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -773,7 +772,7 @@ public final class TakeCityReputationParentQuestRspOuterClass extends com.google
        * @return This builder for chaining.
        */
       public Builder clearParentQuestList() {
-        parentQuestList_ = emptyIntList();
+        parentQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -811,11 +810,11 @@ public final class TakeCityReputationParentQuestRspOuterClass extends com.google
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureItemListIsMutable() {
         if (!itemList_.isModifiable()) {
-          itemList_ = makeMutableCopy(itemList_);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(itemList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -933,7 +932,7 @@ public final class TakeCityReputationParentQuestRspOuterClass extends com.google
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (itemListBuilder_ == null) {
-          itemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               itemList_, values);
         } else {
           itemListBuilder_.addAllMessages(values);
@@ -949,7 +948,7 @@ public final class TakeCityReputationParentQuestRspOuterClass extends com.google
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemListBuilder_.clear();
         }

@@ -139,8 +139,8 @@ public final class BeyondLocalRouteDataOuterClass extends com.google.protobuf.Ge
     }
     private BeyondLocalRouteData() {
       moveType_ = 0;
-      pointList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData.class);
-      oNGLJCJPJFG_ = emptyList(emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData.class);
+      pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData.class);
+      oNGLJCJPJFG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -192,8 +192,8 @@ public final class BeyondLocalRouteDataOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int POINT_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData> pointList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData> pointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData.class);
     /**
      * <code>repeated .BeyondLocalRoutePointData point_list = 3;</code>
      */
@@ -243,8 +243,8 @@ public final class BeyondLocalRouteDataOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int ONGLJCJPJFG_FIELD_NUMBER = 501;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData> oNGLJCJPJFG_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData> oNGLJCJPJFG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData.class);
     /**
      * <code>repeated .BeyondLocalRoutePointData ONGLJCJPJFG = 501;</code>
      */
@@ -614,14 +614,14 @@ public final class BeyondLocalRouteDataOuterClass extends com.google.protobuf.Ge
         routeId_ = 0;
         moveType_ = 0;
         if (pointListBuilder_ == null) {
-          pointList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData.class);
+          pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData.class);
         } else {
           pointList_ = null;
           pointListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000008);;
         if (oNGLJCJPJFGBuilder_ == null) {
-          oNGLJCJPJFG_ = emptyList(emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData.class);
+          oNGLJCJPJFG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData.class);
         } else {
           oNGLJCJPJFG_ = null;
           oNGLJCJPJFGBuilder_.clear();
@@ -686,7 +686,7 @@ public final class BeyondLocalRouteDataOuterClass extends com.google.protobuf.Ge
           pointList_.makeImmutable();
           result.pointList_ = pointList_;
         } else {
-          result.pointList_ = pointListBuilder_.buildProtobufList();
+          result.pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pointListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -694,7 +694,7 @@ public final class BeyondLocalRouteDataOuterClass extends com.google.protobuf.Ge
           oNGLJCJPJFG_.makeImmutable();
           result.oNGLJCJPJFG_ = oNGLJCJPJFG_;
         } else {
-          result.oNGLJCJPJFG_ = oNGLJCJPJFGBuilder_.buildProtobufList();
+          result.oNGLJCJPJFG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oNGLJCJPJFGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -956,11 +956,11 @@ public final class BeyondLocalRouteDataOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData> pointList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData> pointList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData.class);
       private void ensurePointListIsMutable() {
         if (!pointList_.isModifiable()) {
-          pointList_ = makeMutableCopy(pointList_);
+          pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pointList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1078,7 +1078,7 @@ public final class BeyondLocalRouteDataOuterClass extends com.google.protobuf.Ge
       public Builder addAllPointList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData> values) {
         if (pointListBuilder_ == null) {
-          pointList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               pointList_, values);
         } else {
           pointListBuilder_.addAllMessages(values);
@@ -1094,7 +1094,7 @@ public final class BeyondLocalRouteDataOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearPointList() {
         if (pointListBuilder_ == null) {
-          pointList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData.class);
+          pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData.class);
         } else {
           pointListBuilder_.clear();
         }
@@ -1190,11 +1190,11 @@ public final class BeyondLocalRouteDataOuterClass extends com.google.protobuf.Ge
         return pointListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData> oNGLJCJPJFG_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData> oNGLJCJPJFG_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData.class);
       private void ensureONGLJCJPJFGIsMutable() {
         if (!oNGLJCJPJFG_.isModifiable()) {
-          oNGLJCJPJFG_ = makeMutableCopy(oNGLJCJPJFG_);
+          oNGLJCJPJFG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oNGLJCJPJFG_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1312,7 +1312,7 @@ public final class BeyondLocalRouteDataOuterClass extends com.google.protobuf.Ge
       public Builder addAllONGLJCJPJFG(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData> values) {
         if (oNGLJCJPJFGBuilder_ == null) {
-          oNGLJCJPJFG_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          oNGLJCJPJFG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               oNGLJCJPJFG_, values);
         } else {
           oNGLJCJPJFGBuilder_.addAllMessages(values);
@@ -1328,7 +1328,7 @@ public final class BeyondLocalRouteDataOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearONGLJCJPJFG() {
         if (oNGLJCJPJFGBuilder_ == null) {
-          oNGLJCJPJFG_ = emptyList(emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData.class);
+          oNGLJCJPJFG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRoutePointDataOuterClass.BeyondLocalRoutePointData.class);
         } else {
           oNGLJCJPJFGBuilder_.clear();
         }

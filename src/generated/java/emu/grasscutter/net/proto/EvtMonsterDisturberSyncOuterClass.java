@@ -112,7 +112,7 @@ public final class EvtMonsterDisturberSyncOuterClass extends com.google.protobuf
       super(builder);
     }
     private EvtMonsterDisturberSync() {
-      MonsterDisturberSyncInfo_ = emptyList(emu.grasscutter.net.proto.MonsterDisturberSyncInfo._MonsterDisturberSyncInfo.class);
+      MonsterDisturberSyncInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MonsterDisturberSyncInfo._MonsterDisturberSyncInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -146,8 +146,8 @@ public final class EvtMonsterDisturberSyncOuterClass extends com.google.protobuf
     }
 
     public static final int _MONSTER_DISTURBER_SYNC_INFO_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MonsterDisturberSyncInfo._MonsterDisturberSyncInfo> MonsterDisturberSyncInfo_ =
-        emptyList(emu.grasscutter.net.proto.MonsterDisturberSyncInfo._MonsterDisturberSyncInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MonsterDisturberSyncInfo._MonsterDisturberSyncInfo> MonsterDisturberSyncInfo_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MonsterDisturberSyncInfo._MonsterDisturberSyncInfo.class);
     /**
      * <code>repeated ._MonsterDisturberSyncInfo _monster_disturber_sync_info = 2;</code>
      */
@@ -517,7 +517,7 @@ public final class EvtMonsterDisturberSyncOuterClass extends com.google.protobuf
         bitField0_ = 0;
         entityId_ = 0;
         if (MonsterDisturberSyncInfoBuilder_ == null) {
-          MonsterDisturberSyncInfo_ = emptyList(emu.grasscutter.net.proto.MonsterDisturberSyncInfo._MonsterDisturberSyncInfo.class);
+          MonsterDisturberSyncInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MonsterDisturberSyncInfo._MonsterDisturberSyncInfo.class);
         } else {
           MonsterDisturberSyncInfo_ = null;
           MonsterDisturberSyncInfoBuilder_.clear();
@@ -588,7 +588,7 @@ public final class EvtMonsterDisturberSyncOuterClass extends com.google.protobuf
           MonsterDisturberSyncInfo_.makeImmutable();
           result.MonsterDisturberSyncInfo_ = MonsterDisturberSyncInfo_;
         } else {
-          result.MonsterDisturberSyncInfo_ = MonsterDisturberSyncInfoBuilder_.buildProtobufList();
+          result.MonsterDisturberSyncInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(MonsterDisturberSyncInfoBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -743,11 +743,11 @@ public final class EvtMonsterDisturberSyncOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MonsterDisturberSyncInfo._MonsterDisturberSyncInfo> MonsterDisturberSyncInfo_ =
-          emptyList(emu.grasscutter.net.proto.MonsterDisturberSyncInfo._MonsterDisturberSyncInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MonsterDisturberSyncInfo._MonsterDisturberSyncInfo> MonsterDisturberSyncInfo_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MonsterDisturberSyncInfo._MonsterDisturberSyncInfo.class);
       private void ensureMonsterDisturberSyncInfoIsMutable() {
         if (!MonsterDisturberSyncInfo_.isModifiable()) {
-          MonsterDisturberSyncInfo_ = makeMutableCopy(MonsterDisturberSyncInfo_);
+          MonsterDisturberSyncInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(MonsterDisturberSyncInfo_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -865,7 +865,7 @@ public final class EvtMonsterDisturberSyncOuterClass extends com.google.protobuf
       public Builder addAllMonsterDisturberSyncInfo(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MonsterDisturberSyncInfo._MonsterDisturberSyncInfo> values) {
         if (MonsterDisturberSyncInfoBuilder_ == null) {
-          MonsterDisturberSyncInfo_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          MonsterDisturberSyncInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               MonsterDisturberSyncInfo_, values);
         } else {
           MonsterDisturberSyncInfoBuilder_.addAllMessages(values);
@@ -881,7 +881,7 @@ public final class EvtMonsterDisturberSyncOuterClass extends com.google.protobuf
        */
       public Builder clearMonsterDisturberSyncInfo() {
         if (MonsterDisturberSyncInfoBuilder_ == null) {
-          MonsterDisturberSyncInfo_ = emptyList(emu.grasscutter.net.proto.MonsterDisturberSyncInfo._MonsterDisturberSyncInfo.class);
+          MonsterDisturberSyncInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MonsterDisturberSyncInfo._MonsterDisturberSyncInfo.class);
         } else {
           MonsterDisturberSyncInfoBuilder_.clear();
         }

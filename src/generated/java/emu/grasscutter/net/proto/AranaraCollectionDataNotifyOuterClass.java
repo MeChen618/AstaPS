@@ -80,7 +80,7 @@ public final class AranaraCollectionDataNotifyOuterClass extends com.google.prot
       super(builder);
     }
     private AranaraCollectionDataNotify() {
-      collectionSuiteList_ = emptyList(emu.grasscutter.net.proto.AranaraCollectionSuiteOuterClass.AranaraCollectionSuite.class);
+      collectionSuiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AranaraCollectionSuiteOuterClass.AranaraCollectionSuite.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class AranaraCollectionDataNotifyOuterClass extends com.google.prot
 
     private int bitField0_;
     public static final int COLLECTION_SUITE_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AranaraCollectionSuiteOuterClass.AranaraCollectionSuite> collectionSuiteList_ =
-        emptyList(emu.grasscutter.net.proto.AranaraCollectionSuiteOuterClass.AranaraCollectionSuite.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AranaraCollectionSuiteOuterClass.AranaraCollectionSuite> collectionSuiteList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AranaraCollectionSuiteOuterClass.AranaraCollectionSuite.class);
     /**
      * <code>repeated .AranaraCollectionSuite collection_suite_list = 7;</code>
      */
@@ -358,7 +358,7 @@ public final class AranaraCollectionDataNotifyOuterClass extends com.google.prot
         super.clear();
         bitField0_ = 0;
         if (collectionSuiteListBuilder_ == null) {
-          collectionSuiteList_ = emptyList(emu.grasscutter.net.proto.AranaraCollectionSuiteOuterClass.AranaraCollectionSuite.class);
+          collectionSuiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AranaraCollectionSuiteOuterClass.AranaraCollectionSuite.class);
         } else {
           collectionSuiteList_ = null;
           collectionSuiteListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class AranaraCollectionDataNotifyOuterClass extends com.google.prot
           collectionSuiteList_.makeImmutable();
           result.collectionSuiteList_ = collectionSuiteList_;
         } else {
-          result.collectionSuiteList_ = collectionSuiteListBuilder_.buildProtobufList();
+          result.collectionSuiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(collectionSuiteListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class AranaraCollectionDataNotifyOuterClass extends com.google.prot
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AranaraCollectionSuiteOuterClass.AranaraCollectionSuite> collectionSuiteList_ =
-          emptyList(emu.grasscutter.net.proto.AranaraCollectionSuiteOuterClass.AranaraCollectionSuite.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AranaraCollectionSuiteOuterClass.AranaraCollectionSuite> collectionSuiteList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AranaraCollectionSuiteOuterClass.AranaraCollectionSuite.class);
       private void ensureCollectionSuiteListIsMutable() {
         if (!collectionSuiteList_.isModifiable()) {
-          collectionSuiteList_ = makeMutableCopy(collectionSuiteList_);
+          collectionSuiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(collectionSuiteList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class AranaraCollectionDataNotifyOuterClass extends com.google.prot
       public Builder addAllCollectionSuiteList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AranaraCollectionSuiteOuterClass.AranaraCollectionSuite> values) {
         if (collectionSuiteListBuilder_ == null) {
-          collectionSuiteList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          collectionSuiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               collectionSuiteList_, values);
         } else {
           collectionSuiteListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class AranaraCollectionDataNotifyOuterClass extends com.google.prot
        */
       public Builder clearCollectionSuiteList() {
         if (collectionSuiteListBuilder_ == null) {
-          collectionSuiteList_ = emptyList(emu.grasscutter.net.proto.AranaraCollectionSuiteOuterClass.AranaraCollectionSuite.class);
+          collectionSuiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AranaraCollectionSuiteOuterClass.AranaraCollectionSuite.class);
         } else {
           collectionSuiteListBuilder_.clear();
         }

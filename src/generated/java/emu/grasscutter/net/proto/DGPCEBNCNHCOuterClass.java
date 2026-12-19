@@ -75,7 +75,7 @@ public final class DGPCEBNCNHCOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private DGPCEBNCNHC() {
-      gJABFFHIELM_ = emptyIntList();
+      gJABFFHIELM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,9 +109,8 @@ public final class DGPCEBNCNHCOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int GJABFFHIELM_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gJABFFHIELM_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gJABFFHIELM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 GJABFFHIELM = 2;</code>
      * @return A list containing the gJABFFHIELM.
@@ -362,7 +361,7 @@ public final class DGPCEBNCNHCOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         lCJMOAKBAMN_ = 0;
-        gJABFFHIELM_ = emptyIntList();
+        gJABFFHIELM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -529,10 +528,10 @@ public final class DGPCEBNCNHCOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList gJABFFHIELM_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gJABFFHIELM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGJABFFHIELMIsMutable(int capacity) {
         if (!gJABFFHIELM_.isModifiable()) {
-          gJABFFHIELM_ = makeMutableCopy(gJABFFHIELM_, capacity);
+          gJABFFHIELM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gJABFFHIELM_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -607,7 +606,7 @@ public final class DGPCEBNCNHCOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearGJABFFHIELM() {
-        gJABFFHIELM_ = emptyIntList();
+        gJABFFHIELM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

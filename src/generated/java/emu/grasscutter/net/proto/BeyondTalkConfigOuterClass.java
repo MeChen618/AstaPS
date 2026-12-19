@@ -178,8 +178,8 @@ public final class BeyondTalkConfigOuterClass extends com.google.protobuf.Genera
     }
     private BeyondTalkConfig() {
       attachPoint_ = "";
-      eIJPBIFANPB_ = emptyList(emu.grasscutter.net.proto.BeyondTalkContentConfigOuterClass.BeyondTalkContentConfig.class);
-      fFLBFKCEKNC_ = emptyIntList();
+      eIJPBIFANPB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondTalkContentConfigOuterClass.BeyondTalkContentConfig.class);
+      fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -364,8 +364,8 @@ public final class BeyondTalkConfigOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int EIJPBIFANPB_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondTalkContentConfigOuterClass.BeyondTalkContentConfig> eIJPBIFANPB_ =
-        emptyList(emu.grasscutter.net.proto.BeyondTalkContentConfigOuterClass.BeyondTalkContentConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondTalkContentConfigOuterClass.BeyondTalkContentConfig> eIJPBIFANPB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondTalkContentConfigOuterClass.BeyondTalkContentConfig.class);
     /**
      * <code>repeated .BeyondTalkContentConfig EIJPBIFANPB = 9;</code>
      */
@@ -437,9 +437,8 @@ public final class BeyondTalkConfigOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int FFLBFKCEKNC_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fFLBFKCEKNC_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fFLBFKCEKNC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 FFLBFKCEKNC = 12;</code>
      * @return A list containing the fFLBFKCEKNC.
@@ -843,7 +842,7 @@ public final class BeyondTalkConfigOuterClass extends com.google.protobuf.Genera
         loop_ = false;
         sendEndEvent_ = false;
         if (eIJPBIFANPBBuilder_ == null) {
-          eIJPBIFANPB_ = emptyList(emu.grasscutter.net.proto.BeyondTalkContentConfigOuterClass.BeyondTalkContentConfig.class);
+          eIJPBIFANPB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondTalkContentConfigOuterClass.BeyondTalkContentConfig.class);
         } else {
           eIJPBIFANPB_ = null;
           eIJPBIFANPBBuilder_.clear();
@@ -851,7 +850,7 @@ public final class BeyondTalkConfigOuterClass extends com.google.protobuf.Genera
         bitField0_ = (bitField0_ & ~0x00000100);;
         prefabId_ = 0;
         fontSize_ = 0;
-        fFLBFKCEKNC_ = emptyIntList();
+        fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -927,7 +926,7 @@ public final class BeyondTalkConfigOuterClass extends com.google.protobuf.Genera
           eIJPBIFANPB_.makeImmutable();
           result.eIJPBIFANPB_ = eIJPBIFANPB_;
         } else {
-          result.eIJPBIFANPB_ = eIJPBIFANPBBuilder_.buildProtobufList();
+          result.eIJPBIFANPB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eIJPBIFANPBBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
@@ -1636,11 +1635,11 @@ public final class BeyondTalkConfigOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondTalkContentConfigOuterClass.BeyondTalkContentConfig> eIJPBIFANPB_ =
-          emptyList(emu.grasscutter.net.proto.BeyondTalkContentConfigOuterClass.BeyondTalkContentConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondTalkContentConfigOuterClass.BeyondTalkContentConfig> eIJPBIFANPB_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondTalkContentConfigOuterClass.BeyondTalkContentConfig.class);
       private void ensureEIJPBIFANPBIsMutable() {
         if (!eIJPBIFANPB_.isModifiable()) {
-          eIJPBIFANPB_ = makeMutableCopy(eIJPBIFANPB_);
+          eIJPBIFANPB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eIJPBIFANPB_);
         }
         bitField0_ |= 0x00000100;
       }
@@ -1758,7 +1757,7 @@ public final class BeyondTalkConfigOuterClass extends com.google.protobuf.Genera
       public Builder addAllEIJPBIFANPB(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondTalkContentConfigOuterClass.BeyondTalkContentConfig> values) {
         if (eIJPBIFANPBBuilder_ == null) {
-          eIJPBIFANPB_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          eIJPBIFANPB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               eIJPBIFANPB_, values);
         } else {
           eIJPBIFANPBBuilder_.addAllMessages(values);
@@ -1774,7 +1773,7 @@ public final class BeyondTalkConfigOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearEIJPBIFANPB() {
         if (eIJPBIFANPBBuilder_ == null) {
-          eIJPBIFANPB_ = emptyList(emu.grasscutter.net.proto.BeyondTalkContentConfigOuterClass.BeyondTalkContentConfig.class);
+          eIJPBIFANPB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondTalkContentConfigOuterClass.BeyondTalkContentConfig.class);
         } else {
           eIJPBIFANPBBuilder_.clear();
         }
@@ -1934,10 +1933,10 @@ public final class BeyondTalkConfigOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList fFLBFKCEKNC_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFFLBFKCEKNCIsMutable(int capacity) {
         if (!fFLBFKCEKNC_.isModifiable()) {
-          fFLBFKCEKNC_ = makeMutableCopy(fFLBFKCEKNC_, capacity);
+          fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fFLBFKCEKNC_, capacity);
         }
         bitField0_ |= 0x00000800;
       }
@@ -2012,7 +2011,7 @@ public final class BeyondTalkConfigOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearFFLBFKCEKNC() {
-        fFLBFKCEKNC_ = emptyIntList();
+        fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000800);
         onChanged();
         return this;

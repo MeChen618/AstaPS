@@ -69,7 +69,7 @@ public final class BeyondLocalClientFrogprintParamValueBoolListDataOuterClass ex
       super(builder);
     }
     private BeyondLocalClientFrogprintParamValueBoolListData() {
-      valueList_ = emptyBooleanList();
+      valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -92,9 +92,8 @@ public final class BeyondLocalClientFrogprintParamValueBoolListDataOuterClass ex
 
     private int bitField0_;
     public static final int VALUE_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.BooleanList valueList_ =
-        emptyBooleanList();
+    private emu.grasscutter.tools.protocol.SerializableBooleanList valueList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
     /**
      * <code>repeated bool value_list = 1;</code>
      * @return A list containing the valueList.
@@ -330,7 +329,7 @@ public final class BeyondLocalClientFrogprintParamValueBoolListDataOuterClass ex
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        valueList_ = emptyBooleanList();
+        valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
         return this;
       }
 
@@ -453,10 +452,10 @@ public final class BeyondLocalClientFrogprintParamValueBoolListDataOuterClass ex
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.BooleanList valueList_ = emptyBooleanList();
+      private emu.grasscutter.tools.protocol.SerializableBooleanList valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
       private void ensureValueListIsMutable(int capacity) {
         if (!valueList_.isModifiable()) {
-          valueList_ = makeMutableCopy(valueList_, capacity);
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(valueList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -531,7 +530,7 @@ public final class BeyondLocalClientFrogprintParamValueBoolListDataOuterClass ex
        * @return This builder for chaining.
        */
       public Builder clearValueList() {
-        valueList_ = emptyBooleanList();
+        valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

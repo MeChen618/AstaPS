@@ -73,7 +73,7 @@ public final class CombineDataNotifyOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private CombineDataNotify() {
-      combineIdList_ = emptyIntList();
+      combineIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class CombineDataNotifyOuterClass extends com.google.protobuf.Gener
 
     private int bitField0_;
     public static final int COMBINE_ID_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList combineIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList combineIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 combine_id_list = 15;</code>
      * @return A list containing the combineIdList.
@@ -341,7 +340,7 @@ public final class CombineDataNotifyOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        combineIdList_ = emptyIntList();
+        combineIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class CombineDataNotifyOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList combineIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList combineIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCombineIdListIsMutable(int capacity) {
         if (!combineIdList_.isModifiable()) {
-          combineIdList_ = makeMutableCopy(combineIdList_, capacity);
+          combineIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(combineIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class CombineDataNotifyOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearCombineIdList() {
-        combineIdList_ = emptyIntList();
+        combineIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

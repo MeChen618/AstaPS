@@ -69,7 +69,7 @@ public final class BeyondLocalClientFrogprintParamValueUidListDataOuterClass ext
       super(builder);
     }
     private BeyondLocalClientFrogprintParamValueUidListData() {
-      valueList_ = emptyIntList();
+      valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -92,9 +92,8 @@ public final class BeyondLocalClientFrogprintParamValueUidListDataOuterClass ext
 
     private int bitField0_;
     public static final int VALUE_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList valueList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList valueList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 value_list = 1;</code>
      * @return A list containing the valueList.
@@ -333,7 +332,7 @@ public final class BeyondLocalClientFrogprintParamValueUidListDataOuterClass ext
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        valueList_ = emptyIntList();
+        valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -456,10 +455,10 @@ public final class BeyondLocalClientFrogprintParamValueUidListDataOuterClass ext
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList valueList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureValueListIsMutable(int capacity) {
         if (!valueList_.isModifiable()) {
-          valueList_ = makeMutableCopy(valueList_, capacity);
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(valueList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -534,7 +533,7 @@ public final class BeyondLocalClientFrogprintParamValueUidListDataOuterClass ext
        * @return This builder for chaining.
        */
       public Builder clearValueList() {
-        valueList_ = emptyIntList();
+        valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

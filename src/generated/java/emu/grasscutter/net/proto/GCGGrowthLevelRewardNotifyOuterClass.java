@@ -73,7 +73,7 @@ public final class GCGGrowthLevelRewardNotifyOuterClass extends com.google.proto
       super(builder);
     }
     private GCGGrowthLevelRewardNotify() {
-      levelRewardTakenList_ = emptyIntList();
+      levelRewardTakenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class GCGGrowthLevelRewardNotifyOuterClass extends com.google.proto
 
     private int bitField0_;
     public static final int LEVEL_REWARD_TAKEN_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList levelRewardTakenList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList levelRewardTakenList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 level_reward_taken_list = 1;</code>
      * @return A list containing the levelRewardTakenList.
@@ -341,7 +340,7 @@ public final class GCGGrowthLevelRewardNotifyOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        levelRewardTakenList_ = emptyIntList();
+        levelRewardTakenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class GCGGrowthLevelRewardNotifyOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList levelRewardTakenList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList levelRewardTakenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLevelRewardTakenListIsMutable(int capacity) {
         if (!levelRewardTakenList_.isModifiable()) {
-          levelRewardTakenList_ = makeMutableCopy(levelRewardTakenList_, capacity);
+          levelRewardTakenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(levelRewardTakenList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class GCGGrowthLevelRewardNotifyOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearLevelRewardTakenList() {
-        levelRewardTakenList_ = emptyIntList();
+        levelRewardTakenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

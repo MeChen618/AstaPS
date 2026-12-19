@@ -97,8 +97,8 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private PushTipsChangeNotify() {
-      pushTipsList_ = emptyList(emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.class);
-      RepeatedPushTipsIdList_ = emptyIntList();
+      pushTipsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.class);
+      RepeatedPushTipsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -121,8 +121,8 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
 
     private int bitField0_;
     public static final int PUSH_TIPS_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData> pushTipsList_ =
-        emptyList(emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData> pushTipsList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.class);
     /**
      * <code>repeated .PushTipsData push_tips_list = 4;</code>
      */
@@ -172,9 +172,8 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int _REPEATED_PUSH_TIPS_ID_LIST_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList RepeatedPushTipsIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList RepeatedPushTipsIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 _repeated_push_tips_id_list = 9;</code>
      * @return A list containing the repeatedPushTipsIdList.
@@ -434,13 +433,13 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         super.clear();
         bitField0_ = 0;
         if (pushTipsListBuilder_ == null) {
-          pushTipsList_ = emptyList(emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.class);
+          pushTipsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.class);
         } else {
           pushTipsList_ = null;
           pushTipsListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
-        RepeatedPushTipsIdList_ = emptyIntList();
+        RepeatedPushTipsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -480,7 +479,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
           pushTipsList_.makeImmutable();
           result.pushTipsList_ = pushTipsList_;
         } else {
-          result.pushTipsList_ = pushTipsListBuilder_.buildProtobufList();
+          result.pushTipsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pushTipsListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -613,11 +612,11 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData> pushTipsList_ =
-          emptyList(emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData> pushTipsList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.class);
       private void ensurePushTipsListIsMutable() {
         if (!pushTipsList_.isModifiable()) {
-          pushTipsList_ = makeMutableCopy(pushTipsList_);
+          pushTipsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pushTipsList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -735,7 +734,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
       public Builder addAllPushTipsList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData> values) {
         if (pushTipsListBuilder_ == null) {
-          pushTipsList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          pushTipsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               pushTipsList_, values);
         } else {
           pushTipsListBuilder_.addAllMessages(values);
@@ -751,7 +750,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearPushTipsList() {
         if (pushTipsListBuilder_ == null) {
-          pushTipsList_ = emptyList(emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.class);
+          pushTipsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PushTipsDataOuterClass.PushTipsData.class);
         } else {
           pushTipsListBuilder_.clear();
         }
@@ -847,10 +846,10 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
         return pushTipsListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList RepeatedPushTipsIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList RepeatedPushTipsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureRepeatedPushTipsIdListIsMutable(int capacity) {
         if (!RepeatedPushTipsIdList_.isModifiable()) {
-          RepeatedPushTipsIdList_ = makeMutableCopy(RepeatedPushTipsIdList_, capacity);
+          RepeatedPushTipsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(RepeatedPushTipsIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -925,7 +924,7 @@ public final class PushTipsChangeNotifyOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearRepeatedPushTipsIdList() {
-        RepeatedPushTipsIdList_ = emptyIntList();
+        RepeatedPushTipsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

@@ -156,7 +156,7 @@ public final class EvtFixedRushMoveOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private EvtFixedRushMove() {
-      animatorStateIdList_ = emptyIntList();
+      animatorStateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       overrideCollider_ = "";
     }
 
@@ -180,9 +180,8 @@ public final class EvtFixedRushMoveOuterClass extends com.google.protobuf.Genera
 
     private int bitField0_;
     public static final int ANIMATOR_STATE_ID_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList animatorStateIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList animatorStateIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 animator_state_id_list = 1;</code>
      * @return A list containing the animatorStateIdList.
@@ -760,7 +759,7 @@ public final class EvtFixedRushMoveOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        animatorStateIdList_ = emptyIntList();
+        animatorStateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         hJDECELJHFP_ = false;
         speed_ = 0F;
         overrideCollider_ = "";
@@ -1046,10 +1045,10 @@ public final class EvtFixedRushMoveOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList animatorStateIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList animatorStateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAnimatorStateIdListIsMutable(int capacity) {
         if (!animatorStateIdList_.isModifiable()) {
-          animatorStateIdList_ = makeMutableCopy(animatorStateIdList_, capacity);
+          animatorStateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(animatorStateIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1124,7 +1123,7 @@ public final class EvtFixedRushMoveOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearAnimatorStateIdList() {
-        animatorStateIdList_ = emptyIntList();
+        animatorStateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

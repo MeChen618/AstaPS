@@ -80,7 +80,7 @@ public final class RemotePlayerWidgetNotifyOuterClass extends com.google.protobu
       super(builder);
     }
     private RemotePlayerWidgetNotify() {
-      playerWidgetInfoList_ = emptyList(emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.class);
+      playerWidgetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class RemotePlayerWidgetNotifyOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int PLAYER_WIDGET_INFO_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo> playerWidgetInfoList_ =
-        emptyList(emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo> playerWidgetInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.class);
     /**
      * <code>repeated .PlayerWidgetInfo player_widget_info_list = 8;</code>
      */
@@ -358,7 +358,7 @@ public final class RemotePlayerWidgetNotifyOuterClass extends com.google.protobu
         super.clear();
         bitField0_ = 0;
         if (playerWidgetInfoListBuilder_ == null) {
-          playerWidgetInfoList_ = emptyList(emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.class);
+          playerWidgetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.class);
         } else {
           playerWidgetInfoList_ = null;
           playerWidgetInfoListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class RemotePlayerWidgetNotifyOuterClass extends com.google.protobu
           playerWidgetInfoList_.makeImmutable();
           result.playerWidgetInfoList_ = playerWidgetInfoList_;
         } else {
-          result.playerWidgetInfoList_ = playerWidgetInfoListBuilder_.buildProtobufList();
+          result.playerWidgetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerWidgetInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class RemotePlayerWidgetNotifyOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo> playerWidgetInfoList_ =
-          emptyList(emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo> playerWidgetInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.class);
       private void ensurePlayerWidgetInfoListIsMutable() {
         if (!playerWidgetInfoList_.isModifiable()) {
-          playerWidgetInfoList_ = makeMutableCopy(playerWidgetInfoList_);
+          playerWidgetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(playerWidgetInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class RemotePlayerWidgetNotifyOuterClass extends com.google.protobu
       public Builder addAllPlayerWidgetInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo> values) {
         if (playerWidgetInfoListBuilder_ == null) {
-          playerWidgetInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          playerWidgetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               playerWidgetInfoList_, values);
         } else {
           playerWidgetInfoListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class RemotePlayerWidgetNotifyOuterClass extends com.google.protobu
        */
       public Builder clearPlayerWidgetInfoList() {
         if (playerWidgetInfoListBuilder_ == null) {
-          playerWidgetInfoList_ = emptyList(emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.class);
+          playerWidgetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerWidgetInfoOuterClass.PlayerWidgetInfo.class);
         } else {
           playerWidgetInfoListBuilder_.clear();
         }

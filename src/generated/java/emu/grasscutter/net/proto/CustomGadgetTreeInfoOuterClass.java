@@ -76,7 +76,7 @@ public final class CustomGadgetTreeInfoOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private CustomGadgetTreeInfo() {
-      nodeList_ = emptyList(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class);
+      nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class CustomGadgetTreeInfoOuterClass extends com.google.protobuf.Ge
 
     private int bitField0_;
     public static final int NODE_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo> nodeList_ =
-        emptyList(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo> nodeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class);
     /**
      * <code>repeated .CustomCommonNodeInfo node_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class CustomGadgetTreeInfoOuterClass extends com.google.protobuf.Ge
         super.clear();
         bitField0_ = 0;
         if (nodeListBuilder_ == null) {
-          nodeList_ = emptyList(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class);
+          nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class);
         } else {
           nodeList_ = null;
           nodeListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class CustomGadgetTreeInfoOuterClass extends com.google.protobuf.Ge
           nodeList_.makeImmutable();
           result.nodeList_ = nodeList_;
         } else {
-          result.nodeList_ = nodeListBuilder_.buildProtobufList();
+          result.nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nodeListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class CustomGadgetTreeInfoOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo> nodeList_ =
-          emptyList(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo> nodeList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class);
       private void ensureNodeListIsMutable() {
         if (!nodeList_.isModifiable()) {
-          nodeList_ = makeMutableCopy(nodeList_);
+          nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nodeList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class CustomGadgetTreeInfoOuterClass extends com.google.protobuf.Ge
       public Builder addAllNodeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo> values) {
         if (nodeListBuilder_ == null) {
-          nodeList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               nodeList_, values);
         } else {
           nodeListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class CustomGadgetTreeInfoOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearNodeList() {
         if (nodeListBuilder_ == null) {
-          nodeList_ = emptyList(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class);
+          nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class);
         } else {
           nodeListBuilder_.clear();
         }

@@ -151,8 +151,8 @@ public final class IKJMLLONJJGOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private IKJMLLONJJG() {
-      bEOFJELBONI_ = emptyList(emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry.class);
-      oKBDCCDPPBF_ = emptyList(emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry.class);
+      bEOFJELBONI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry.class);
+      oKBDCCDPPBF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -254,8 +254,8 @@ public final class IKJMLLONJJGOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int BEOFJELBONI_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry> bEOFJELBONI_ =
-        emptyList(emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry> bEOFJELBONI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry.class);
     /**
      * <code>repeated .BeyondSkillCooldownEntry BEOFJELBONI = 4;</code>
      */
@@ -305,8 +305,8 @@ public final class IKJMLLONJJGOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int OKBDCCDPPBF_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry> oKBDCCDPPBF_ =
-        emptyList(emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry> oKBDCCDPPBF_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry.class);
     /**
      * <code>repeated .BeyondSkillCooldownEntry OKBDCCDPPBF = 5;</code>
      */
@@ -686,14 +686,14 @@ public final class IKJMLLONJJGOuterClass extends com.google.protobuf.GeneratedFi
           mDCFHAFPKIHBuilder_ = null;
         }
         if (bEOFJELBONIBuilder_ == null) {
-          bEOFJELBONI_ = emptyList(emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry.class);
+          bEOFJELBONI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry.class);
         } else {
           bEOFJELBONI_ = null;
           bEOFJELBONIBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000010);;
         if (oKBDCCDPPBFBuilder_ == null) {
-          oKBDCCDPPBF_ = emptyList(emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry.class);
+          oKBDCCDPPBF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry.class);
         } else {
           oKBDCCDPPBF_ = null;
           oKBDCCDPPBFBuilder_.clear();
@@ -765,7 +765,7 @@ public final class IKJMLLONJJGOuterClass extends com.google.protobuf.GeneratedFi
           bEOFJELBONI_.makeImmutable();
           result.bEOFJELBONI_ = bEOFJELBONI_;
         } else {
-          result.bEOFJELBONI_ = bEOFJELBONIBuilder_.buildProtobufList();
+          result.bEOFJELBONI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bEOFJELBONIBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -773,7 +773,7 @@ public final class IKJMLLONJJGOuterClass extends com.google.protobuf.GeneratedFi
           oKBDCCDPPBF_.makeImmutable();
           result.oKBDCCDPPBF_ = oKBDCCDPPBF_;
         } else {
-          result.oKBDCCDPPBF_ = oKBDCCDPPBFBuilder_.buildProtobufList();
+          result.oKBDCCDPPBF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oKBDCCDPPBFBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1233,11 +1233,11 @@ public final class IKJMLLONJJGOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000002;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry> bEOFJELBONI_ =
-          emptyList(emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry> bEOFJELBONI_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry.class);
       private void ensureBEOFJELBONIIsMutable() {
         if (!bEOFJELBONI_.isModifiable()) {
-          bEOFJELBONI_ = makeMutableCopy(bEOFJELBONI_);
+          bEOFJELBONI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bEOFJELBONI_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1355,7 +1355,7 @@ public final class IKJMLLONJJGOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllBEOFJELBONI(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry> values) {
         if (bEOFJELBONIBuilder_ == null) {
-          bEOFJELBONI_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          bEOFJELBONI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               bEOFJELBONI_, values);
         } else {
           bEOFJELBONIBuilder_.addAllMessages(values);
@@ -1371,7 +1371,7 @@ public final class IKJMLLONJJGOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearBEOFJELBONI() {
         if (bEOFJELBONIBuilder_ == null) {
-          bEOFJELBONI_ = emptyList(emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry.class);
+          bEOFJELBONI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry.class);
         } else {
           bEOFJELBONIBuilder_.clear();
         }
@@ -1467,11 +1467,11 @@ public final class IKJMLLONJJGOuterClass extends com.google.protobuf.GeneratedFi
         return bEOFJELBONIBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry> oKBDCCDPPBF_ =
-          emptyList(emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry> oKBDCCDPPBF_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry.class);
       private void ensureOKBDCCDPPBFIsMutable() {
         if (!oKBDCCDPPBF_.isModifiable()) {
-          oKBDCCDPPBF_ = makeMutableCopy(oKBDCCDPPBF_);
+          oKBDCCDPPBF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oKBDCCDPPBF_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1589,7 +1589,7 @@ public final class IKJMLLONJJGOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllOKBDCCDPPBF(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry> values) {
         if (oKBDCCDPPBFBuilder_ == null) {
-          oKBDCCDPPBF_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          oKBDCCDPPBF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               oKBDCCDPPBF_, values);
         } else {
           oKBDCCDPPBFBuilder_.addAllMessages(values);
@@ -1605,7 +1605,7 @@ public final class IKJMLLONJJGOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearOKBDCCDPPBF() {
         if (oKBDCCDPPBFBuilder_ == null) {
-          oKBDCCDPPBF_ = emptyList(emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry.class);
+          oKBDCCDPPBF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondSkillCooldownEntryOuterClass.BeyondSkillCooldownEntry.class);
         } else {
           oKBDCCDPPBFBuilder_.clear();
         }

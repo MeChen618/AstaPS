@@ -280,17 +280,17 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private GCGCostReviseInfo() {
-      lCIKIJBPGDA_ = emptyList(emu.grasscutter.net.proto.OAAOAPJEEGFOuterClass.OAAOAPJEEGF.class);
-      hDIMAPGGGCB_ = emptyIntList();
-      gCBHHMLNDJA_ = emptyIntList();
-      playCardCostList_ = emptyList(emu.grasscutter.net.proto.GCGCostReviseInfoOuterClass.GCGCostReviseInfo.PlayCardCostEntry.class);
-      aACOHJNBNOD_ = emptyIntList();
-      kDOEACGONGG_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
-      dBHCKLLOAPN_ = emptyList(emu.grasscutter.net.proto.PACAMMKMOJNOuterClass.PACAMMKMOJN.class);
-      iOFDNNLCOCB_ = emptyIntList();
-      kHMFHJOOIBO_ = emptyIntList();
-      aGCLKMGOINN_ = emptyIntList();
-      selectOnStageCostList_ = emptyList(emu.grasscutter.net.proto.GCGSelectOnStageCostInfoOuterClass.GCGSelectOnStageCostInfo.class);
+      lCIKIJBPGDA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OAAOAPJEEGFOuterClass.OAAOAPJEEGF.class);
+      hDIMAPGGGCB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      gCBHHMLNDJA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      playCardCostList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGCostReviseInfoOuterClass.GCGCostReviseInfo.PlayCardCostEntry.class);
+      aACOHJNBNOD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      kDOEACGONGG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      dBHCKLLOAPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PACAMMKMOJNOuterClass.PACAMMKMOJN.class);
+      iOFDNNLCOCB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      kHMFHJOOIBO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      aGCLKMGOINN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      selectOnStageCostList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSelectOnStageCostInfoOuterClass.GCGSelectOnStageCostInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -379,7 +379,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
         super(builder);
       }
       private PlayCardCostEntry() {
-        costList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+        costList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -413,8 +413,8 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
       }
 
       public static final int COST_LIST_FIELD_NUMBER = 6;
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> costList_ =
-          emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> costList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       /**
        * <code>repeated .Uint32Pair cost_list = 6;</code>
        */
@@ -720,7 +720,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
           bitField0_ = 0;
           bNHMEMAPAHP_ = 0;
           if (costListBuilder_ == null) {
-            costList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+            costList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
           } else {
             costList_ = null;
             costListBuilder_.clear();
@@ -771,7 +771,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
             costList_.makeImmutable();
             result.costList_ = costList_;
           } else {
-            result.costList_ = costListBuilder_.buildProtobufList();
+            result.costList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(costListBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -936,11 +936,11 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
           return this;
         }
 
-        private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> costList_ =
-            emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+        private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> costList_ =
+            emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         private void ensureCostListIsMutable() {
           if (!costList_.isModifiable()) {
-            costList_ = makeMutableCopy(costList_);
+            costList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(costList_);
           }
           bitField0_ |= 0x00000002;
         }
@@ -1058,7 +1058,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
         public Builder addAllCostList(
             java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
           if (costListBuilder_ == null) {
-            costList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+            costList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
                 costList_, values);
           } else {
             costListBuilder_.addAllMessages(values);
@@ -1074,7 +1074,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
          */
         public Builder clearCostList() {
           if (costListBuilder_ == null) {
-            costList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+            costList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
           } else {
             costListBuilder_.clear();
           }
@@ -1282,8 +1282,8 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
 
     private int bitField0_;
     public static final int LCIKIJBPGDA_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.OAAOAPJEEGFOuterClass.OAAOAPJEEGF> lCIKIJBPGDA_ =
-        emptyList(emu.grasscutter.net.proto.OAAOAPJEEGFOuterClass.OAAOAPJEEGF.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.OAAOAPJEEGFOuterClass.OAAOAPJEEGF> lCIKIJBPGDA_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OAAOAPJEEGFOuterClass.OAAOAPJEEGF.class);
     /**
      * <code>repeated .OAAOAPJEEGF LCIKIJBPGDA = 1;</code>
      */
@@ -1333,9 +1333,8 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
     }
 
     public static final int HDIMAPGGGCB_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList hDIMAPGGGCB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList hDIMAPGGGCB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 HDIMAPGGGCB = 2;</code>
      * @return A list containing the hDIMAPGGGCB.
@@ -1374,9 +1373,8 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
     }
 
     public static final int GCBHHMLNDJA_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gCBHHMLNDJA_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gCBHHMLNDJA_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 GCBHHMLNDJA = 4;</code>
      * @return A list containing the gCBHHMLNDJA.
@@ -1404,8 +1402,8 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
     private int gCBHHMLNDJAMemoizedSerializedSize = -1;
 
     public static final int PLAY_CARD_COST_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGCostReviseInfoOuterClass.GCGCostReviseInfo.PlayCardCostEntry> playCardCostList_ =
-        emptyList(emu.grasscutter.net.proto.GCGCostReviseInfoOuterClass.GCGCostReviseInfo.PlayCardCostEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGCostReviseInfoOuterClass.GCGCostReviseInfo.PlayCardCostEntry> playCardCostList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGCostReviseInfoOuterClass.GCGCostReviseInfo.PlayCardCostEntry.class);
     /**
      * <code>repeated .GCGCostReviseInfo.PlayCardCostEntry play_card_cost_list = 5;</code>
      */
@@ -1455,9 +1453,8 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
     }
 
     public static final int AACOHJNBNOD_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aACOHJNBNOD_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList aACOHJNBNOD_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 AACOHJNBNOD = 6;</code>
      * @return A list containing the aACOHJNBNOD.
@@ -1485,8 +1482,8 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
     private int aACOHJNBNODMemoizedSerializedSize = -1;
 
     public static final int KDOEACGONGG_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> kDOEACGONGG_ =
-        emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> kDOEACGONGG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     /**
      * <code>repeated .Uint32Pair KDOEACGONGG = 7;</code>
      */
@@ -1536,8 +1533,8 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
     }
 
     public static final int DBHCKLLOAPN_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PACAMMKMOJNOuterClass.PACAMMKMOJN> dBHCKLLOAPN_ =
-        emptyList(emu.grasscutter.net.proto.PACAMMKMOJNOuterClass.PACAMMKMOJN.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PACAMMKMOJNOuterClass.PACAMMKMOJN> dBHCKLLOAPN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PACAMMKMOJNOuterClass.PACAMMKMOJN.class);
     /**
      * <code>repeated .PACAMMKMOJN DBHCKLLOAPN = 8;</code>
      */
@@ -1587,9 +1584,8 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
     }
 
     public static final int IOFDNNLCOCB_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList iOFDNNLCOCB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList iOFDNNLCOCB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 IOFDNNLCOCB = 10;</code>
      * @return A list containing the iOFDNNLCOCB.
@@ -1617,9 +1613,8 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
     private int iOFDNNLCOCBMemoizedSerializedSize = -1;
 
     public static final int KHMFHJOOIBO_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList kHMFHJOOIBO_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList kHMFHJOOIBO_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 KHMFHJOOIBO = 13;</code>
      * @return A list containing the kHMFHJOOIBO.
@@ -1647,9 +1642,8 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
     private int kHMFHJOOIBOMemoizedSerializedSize = -1;
 
     public static final int AGCLKMGOINN_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aGCLKMGOINN_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList aGCLKMGOINN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 AGCLKMGOINN = 14;</code>
      * @return A list containing the aGCLKMGOINN.
@@ -1677,8 +1671,8 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
     private int aGCLKMGOINNMemoizedSerializedSize = -1;
 
     public static final int SELECT_ON_STAGE_COST_LIST_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGSelectOnStageCostInfoOuterClass.GCGSelectOnStageCostInfo> selectOnStageCostList_ =
-        emptyList(emu.grasscutter.net.proto.GCGSelectOnStageCostInfoOuterClass.GCGSelectOnStageCostInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGSelectOnStageCostInfoOuterClass.GCGSelectOnStageCostInfo> selectOnStageCostList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSelectOnStageCostInfoOuterClass.GCGSelectOnStageCostInfo.class);
     /**
      * <code>repeated .GCGSelectOnStageCostInfo select_on_stage_cost_list = 15;</code>
      */
@@ -2167,42 +2161,42 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
         super.clear();
         bitField0_ = 0;
         if (lCIKIJBPGDABuilder_ == null) {
-          lCIKIJBPGDA_ = emptyList(emu.grasscutter.net.proto.OAAOAPJEEGFOuterClass.OAAOAPJEEGF.class);
+          lCIKIJBPGDA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OAAOAPJEEGFOuterClass.OAAOAPJEEGF.class);
         } else {
           lCIKIJBPGDA_ = null;
           lCIKIJBPGDABuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
-        hDIMAPGGGCB_ = emptyIntList();
+        hDIMAPGGGCB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         isCanAttack_ = false;
-        gCBHHMLNDJA_ = emptyIntList();
+        gCBHHMLNDJA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (playCardCostListBuilder_ == null) {
-          playCardCostList_ = emptyList(emu.grasscutter.net.proto.GCGCostReviseInfoOuterClass.GCGCostReviseInfo.PlayCardCostEntry.class);
+          playCardCostList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGCostReviseInfoOuterClass.GCGCostReviseInfo.PlayCardCostEntry.class);
         } else {
           playCardCostList_ = null;
           playCardCostListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000010);;
-        aACOHJNBNOD_ = emptyIntList();
+        aACOHJNBNOD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (kDOEACGONGGBuilder_ == null) {
-          kDOEACGONGG_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          kDOEACGONGG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           kDOEACGONGG_ = null;
           kDOEACGONGGBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000040);;
         if (dBHCKLLOAPNBuilder_ == null) {
-          dBHCKLLOAPN_ = emptyList(emu.grasscutter.net.proto.PACAMMKMOJNOuterClass.PACAMMKMOJN.class);
+          dBHCKLLOAPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PACAMMKMOJNOuterClass.PACAMMKMOJN.class);
         } else {
           dBHCKLLOAPN_ = null;
           dBHCKLLOAPNBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000080);;
-        iOFDNNLCOCB_ = emptyIntList();
-        kHMFHJOOIBO_ = emptyIntList();
-        aGCLKMGOINN_ = emptyIntList();
+        iOFDNNLCOCB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        kHMFHJOOIBO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        aGCLKMGOINN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (selectOnStageCostListBuilder_ == null) {
-          selectOnStageCostList_ = emptyList(emu.grasscutter.net.proto.GCGSelectOnStageCostInfoOuterClass.GCGSelectOnStageCostInfo.class);
+          selectOnStageCostList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSelectOnStageCostInfoOuterClass.GCGSelectOnStageCostInfo.class);
         } else {
           selectOnStageCostList_ = null;
           selectOnStageCostListBuilder_.clear();
@@ -2247,7 +2241,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
           lCIKIJBPGDA_.makeImmutable();
           result.lCIKIJBPGDA_ = lCIKIJBPGDA_;
         } else {
-          result.lCIKIJBPGDA_ = lCIKIJBPGDABuilder_.buildProtobufList();
+          result.lCIKIJBPGDA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lCIKIJBPGDABuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -2267,7 +2261,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
           playCardCostList_.makeImmutable();
           result.playCardCostList_ = playCardCostList_;
         } else {
-          result.playCardCostList_ = playCardCostListBuilder_.buildProtobufList();
+          result.playCardCostList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playCardCostListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -2279,7 +2273,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
           kDOEACGONGG_.makeImmutable();
           result.kDOEACGONGG_ = kDOEACGONGG_;
         } else {
-          result.kDOEACGONGG_ = kDOEACGONGGBuilder_.buildProtobufList();
+          result.kDOEACGONGG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kDOEACGONGGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -2287,7 +2281,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
           dBHCKLLOAPN_.makeImmutable();
           result.dBHCKLLOAPN_ = dBHCKLLOAPN_;
         } else {
-          result.dBHCKLLOAPN_ = dBHCKLLOAPNBuilder_.buildProtobufList();
+          result.dBHCKLLOAPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dBHCKLLOAPNBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -2307,7 +2301,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
           selectOnStageCostList_.makeImmutable();
           result.selectOnStageCostList_ = selectOnStageCostList_;
         } else {
-          result.selectOnStageCostList_ = selectOnStageCostListBuilder_.buildProtobufList();
+          result.selectOnStageCostList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(selectOnStageCostListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -2752,11 +2746,11 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.OAAOAPJEEGFOuterClass.OAAOAPJEEGF> lCIKIJBPGDA_ =
-          emptyList(emu.grasscutter.net.proto.OAAOAPJEEGFOuterClass.OAAOAPJEEGF.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.OAAOAPJEEGFOuterClass.OAAOAPJEEGF> lCIKIJBPGDA_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OAAOAPJEEGFOuterClass.OAAOAPJEEGF.class);
       private void ensureLCIKIJBPGDAIsMutable() {
         if (!lCIKIJBPGDA_.isModifiable()) {
-          lCIKIJBPGDA_ = makeMutableCopy(lCIKIJBPGDA_);
+          lCIKIJBPGDA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lCIKIJBPGDA_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -2874,7 +2868,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
       public Builder addAllLCIKIJBPGDA(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.OAAOAPJEEGFOuterClass.OAAOAPJEEGF> values) {
         if (lCIKIJBPGDABuilder_ == null) {
-          lCIKIJBPGDA_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          lCIKIJBPGDA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               lCIKIJBPGDA_, values);
         } else {
           lCIKIJBPGDABuilder_.addAllMessages(values);
@@ -2890,7 +2884,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearLCIKIJBPGDA() {
         if (lCIKIJBPGDABuilder_ == null) {
-          lCIKIJBPGDA_ = emptyList(emu.grasscutter.net.proto.OAAOAPJEEGFOuterClass.OAAOAPJEEGF.class);
+          lCIKIJBPGDA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OAAOAPJEEGFOuterClass.OAAOAPJEEGF.class);
         } else {
           lCIKIJBPGDABuilder_.clear();
         }
@@ -2986,10 +2980,10 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
         return lCIKIJBPGDABuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList hDIMAPGGGCB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList hDIMAPGGGCB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureHDIMAPGGGCBIsMutable(int capacity) {
         if (!hDIMAPGGGCB_.isModifiable()) {
-          hDIMAPGGGCB_ = makeMutableCopy(hDIMAPGGGCB_, capacity);
+          hDIMAPGGGCB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hDIMAPGGGCB_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -3064,7 +3058,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearHDIMAPGGGCB() {
-        hDIMAPGGGCB_ = emptyIntList();
+        hDIMAPGGGCB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -3102,10 +3096,10 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList gCBHHMLNDJA_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gCBHHMLNDJA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGCBHHMLNDJAIsMutable(int capacity) {
         if (!gCBHHMLNDJA_.isModifiable()) {
-          gCBHHMLNDJA_ = makeMutableCopy(gCBHHMLNDJA_, capacity);
+          gCBHHMLNDJA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gCBHHMLNDJA_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -3180,17 +3174,17 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearGCBHHMLNDJA() {
-        gCBHHMLNDJA_ = emptyIntList();
+        gCBHHMLNDJA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGCostReviseInfoOuterClass.GCGCostReviseInfo.PlayCardCostEntry> playCardCostList_ =
-          emptyList(emu.grasscutter.net.proto.GCGCostReviseInfoOuterClass.GCGCostReviseInfo.PlayCardCostEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGCostReviseInfoOuterClass.GCGCostReviseInfo.PlayCardCostEntry> playCardCostList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGCostReviseInfoOuterClass.GCGCostReviseInfo.PlayCardCostEntry.class);
       private void ensurePlayCardCostListIsMutable() {
         if (!playCardCostList_.isModifiable()) {
-          playCardCostList_ = makeMutableCopy(playCardCostList_);
+          playCardCostList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(playCardCostList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -3308,7 +3302,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
       public Builder addAllPlayCardCostList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGCostReviseInfoOuterClass.GCGCostReviseInfo.PlayCardCostEntry> values) {
         if (playCardCostListBuilder_ == null) {
-          playCardCostList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          playCardCostList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               playCardCostList_, values);
         } else {
           playCardCostListBuilder_.addAllMessages(values);
@@ -3324,7 +3318,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearPlayCardCostList() {
         if (playCardCostListBuilder_ == null) {
-          playCardCostList_ = emptyList(emu.grasscutter.net.proto.GCGCostReviseInfoOuterClass.GCGCostReviseInfo.PlayCardCostEntry.class);
+          playCardCostList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGCostReviseInfoOuterClass.GCGCostReviseInfo.PlayCardCostEntry.class);
         } else {
           playCardCostListBuilder_.clear();
         }
@@ -3420,10 +3414,10 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
         return playCardCostListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList aACOHJNBNOD_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList aACOHJNBNOD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAACOHJNBNODIsMutable(int capacity) {
         if (!aACOHJNBNOD_.isModifiable()) {
-          aACOHJNBNOD_ = makeMutableCopy(aACOHJNBNOD_, capacity);
+          aACOHJNBNOD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aACOHJNBNOD_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -3498,17 +3492,17 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearAACOHJNBNOD() {
-        aACOHJNBNOD_ = emptyIntList();
+        aACOHJNBNOD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> kDOEACGONGG_ =
-          emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> kDOEACGONGG_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       private void ensureKDOEACGONGGIsMutable() {
         if (!kDOEACGONGG_.isModifiable()) {
-          kDOEACGONGG_ = makeMutableCopy(kDOEACGONGG_);
+          kDOEACGONGG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kDOEACGONGG_);
         }
         bitField0_ |= 0x00000040;
       }
@@ -3626,7 +3620,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
       public Builder addAllKDOEACGONGG(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
         if (kDOEACGONGGBuilder_ == null) {
-          kDOEACGONGG_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          kDOEACGONGG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               kDOEACGONGG_, values);
         } else {
           kDOEACGONGGBuilder_.addAllMessages(values);
@@ -3642,7 +3636,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearKDOEACGONGG() {
         if (kDOEACGONGGBuilder_ == null) {
-          kDOEACGONGG_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          kDOEACGONGG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           kDOEACGONGGBuilder_.clear();
         }
@@ -3738,11 +3732,11 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
         return kDOEACGONGGBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PACAMMKMOJNOuterClass.PACAMMKMOJN> dBHCKLLOAPN_ =
-          emptyList(emu.grasscutter.net.proto.PACAMMKMOJNOuterClass.PACAMMKMOJN.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PACAMMKMOJNOuterClass.PACAMMKMOJN> dBHCKLLOAPN_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PACAMMKMOJNOuterClass.PACAMMKMOJN.class);
       private void ensureDBHCKLLOAPNIsMutable() {
         if (!dBHCKLLOAPN_.isModifiable()) {
-          dBHCKLLOAPN_ = makeMutableCopy(dBHCKLLOAPN_);
+          dBHCKLLOAPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dBHCKLLOAPN_);
         }
         bitField0_ |= 0x00000080;
       }
@@ -3860,7 +3854,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
       public Builder addAllDBHCKLLOAPN(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PACAMMKMOJNOuterClass.PACAMMKMOJN> values) {
         if (dBHCKLLOAPNBuilder_ == null) {
-          dBHCKLLOAPN_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dBHCKLLOAPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dBHCKLLOAPN_, values);
         } else {
           dBHCKLLOAPNBuilder_.addAllMessages(values);
@@ -3876,7 +3870,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearDBHCKLLOAPN() {
         if (dBHCKLLOAPNBuilder_ == null) {
-          dBHCKLLOAPN_ = emptyList(emu.grasscutter.net.proto.PACAMMKMOJNOuterClass.PACAMMKMOJN.class);
+          dBHCKLLOAPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PACAMMKMOJNOuterClass.PACAMMKMOJN.class);
         } else {
           dBHCKLLOAPNBuilder_.clear();
         }
@@ -3972,10 +3966,10 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
         return dBHCKLLOAPNBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList iOFDNNLCOCB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList iOFDNNLCOCB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureIOFDNNLCOCBIsMutable(int capacity) {
         if (!iOFDNNLCOCB_.isModifiable()) {
-          iOFDNNLCOCB_ = makeMutableCopy(iOFDNNLCOCB_, capacity);
+          iOFDNNLCOCB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(iOFDNNLCOCB_, capacity);
         }
         bitField0_ |= 0x00000100;
       }
@@ -4050,16 +4044,16 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearIOFDNNLCOCB() {
-        iOFDNNLCOCB_ = emptyIntList();
+        iOFDNNLCOCB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList kHMFHJOOIBO_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList kHMFHJOOIBO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureKHMFHJOOIBOIsMutable(int capacity) {
         if (!kHMFHJOOIBO_.isModifiable()) {
-          kHMFHJOOIBO_ = makeMutableCopy(kHMFHJOOIBO_, capacity);
+          kHMFHJOOIBO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kHMFHJOOIBO_, capacity);
         }
         bitField0_ |= 0x00000200;
       }
@@ -4134,16 +4128,16 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearKHMFHJOOIBO() {
-        kHMFHJOOIBO_ = emptyIntList();
+        kHMFHJOOIBO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList aGCLKMGOINN_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList aGCLKMGOINN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAGCLKMGOINNIsMutable(int capacity) {
         if (!aGCLKMGOINN_.isModifiable()) {
-          aGCLKMGOINN_ = makeMutableCopy(aGCLKMGOINN_, capacity);
+          aGCLKMGOINN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aGCLKMGOINN_, capacity);
         }
         bitField0_ |= 0x00000400;
       }
@@ -4218,17 +4212,17 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearAGCLKMGOINN() {
-        aGCLKMGOINN_ = emptyIntList();
+        aGCLKMGOINN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGSelectOnStageCostInfoOuterClass.GCGSelectOnStageCostInfo> selectOnStageCostList_ =
-          emptyList(emu.grasscutter.net.proto.GCGSelectOnStageCostInfoOuterClass.GCGSelectOnStageCostInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGSelectOnStageCostInfoOuterClass.GCGSelectOnStageCostInfo> selectOnStageCostList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSelectOnStageCostInfoOuterClass.GCGSelectOnStageCostInfo.class);
       private void ensureSelectOnStageCostListIsMutable() {
         if (!selectOnStageCostList_.isModifiable()) {
-          selectOnStageCostList_ = makeMutableCopy(selectOnStageCostList_);
+          selectOnStageCostList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(selectOnStageCostList_);
         }
         bitField0_ |= 0x00000800;
       }
@@ -4346,7 +4340,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
       public Builder addAllSelectOnStageCostList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGSelectOnStageCostInfoOuterClass.GCGSelectOnStageCostInfo> values) {
         if (selectOnStageCostListBuilder_ == null) {
-          selectOnStageCostList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          selectOnStageCostList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               selectOnStageCostList_, values);
         } else {
           selectOnStageCostListBuilder_.addAllMessages(values);
@@ -4362,7 +4356,7 @@ public final class GCGCostReviseInfoOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearSelectOnStageCostList() {
         if (selectOnStageCostListBuilder_ == null) {
-          selectOnStageCostList_ = emptyList(emu.grasscutter.net.proto.GCGSelectOnStageCostInfoOuterClass.GCGSelectOnStageCostInfo.class);
+          selectOnStageCostList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSelectOnStageCostInfoOuterClass.GCGSelectOnStageCostInfo.class);
         } else {
           selectOnStageCostListBuilder_.clear();
         }

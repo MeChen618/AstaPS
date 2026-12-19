@@ -221,7 +221,7 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
     }
     private BeyondLocalMPActionConfigData() {
       actionType_ = 0;
-      nextActions_ = emptyIntList();
+      nextActions_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       configName_ = "";
     }
 
@@ -328,9 +328,8 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
     }
 
     public static final int NEXT_ACTIONS_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList nextActions_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList nextActions_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 next_actions = 3;</code>
      * @return A list containing the nextActions.
@@ -1082,7 +1081,7 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
         bitField0_ = 0;
         configId_ = 0;
         actionType_ = 0;
-        nextActions_ = emptyIntList();
+        nextActions_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         configName_ = "";
         if (triggerAttackEventBuilder_ != null) {
           triggerAttackEventBuilder_.clear();
@@ -1501,10 +1500,10 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList nextActions_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList nextActions_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureNextActionsIsMutable(int capacity) {
         if (!nextActions_.isModifiable()) {
-          nextActions_ = makeMutableCopy(nextActions_, capacity);
+          nextActions_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nextActions_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1579,7 +1578,7 @@ public final class BeyondLocalMPActionConfigDataOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearNextActions() {
-        nextActions_ = emptyIntList();
+        nextActions_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

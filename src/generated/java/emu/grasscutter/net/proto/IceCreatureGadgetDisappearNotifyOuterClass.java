@@ -91,7 +91,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
       super(builder);
     }
     private IceCreatureGadgetDisappearNotify() {
-      iceCreatureGadgetInfoList_ = emptyList(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.class);
+      iceCreatureGadgetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.class);
       reason_ = 0;
     }
 
@@ -241,8 +241,8 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
 
     private int bitField0_;
     public static final int ICE_CREATURE_GADGET_INFO_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo> iceCreatureGadgetInfoList_ =
-        emptyList(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo> iceCreatureGadgetInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.class);
     /**
      * <code>repeated .IceCreatureGadgetInfo ice_creature_gadget_info_list = 1;</code>
      */
@@ -524,7 +524,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
         super.clear();
         bitField0_ = 0;
         if (iceCreatureGadgetInfoListBuilder_ == null) {
-          iceCreatureGadgetInfoList_ = emptyList(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.class);
+          iceCreatureGadgetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.class);
         } else {
           iceCreatureGadgetInfoList_ = null;
           iceCreatureGadgetInfoListBuilder_.clear();
@@ -570,7 +570,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
           iceCreatureGadgetInfoList_.makeImmutable();
           result.iceCreatureGadgetInfoList_ = iceCreatureGadgetInfoList_;
         } else {
-          result.iceCreatureGadgetInfoList_ = iceCreatureGadgetInfoListBuilder_.buildProtobufList();
+          result.iceCreatureGadgetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iceCreatureGadgetInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -683,11 +683,11 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo> iceCreatureGadgetInfoList_ =
-          emptyList(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo> iceCreatureGadgetInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.class);
       private void ensureIceCreatureGadgetInfoListIsMutable() {
         if (!iceCreatureGadgetInfoList_.isModifiable()) {
-          iceCreatureGadgetInfoList_ = makeMutableCopy(iceCreatureGadgetInfoList_);
+          iceCreatureGadgetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(iceCreatureGadgetInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -805,7 +805,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
       public Builder addAllIceCreatureGadgetInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo> values) {
         if (iceCreatureGadgetInfoListBuilder_ == null) {
-          iceCreatureGadgetInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          iceCreatureGadgetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               iceCreatureGadgetInfoList_, values);
         } else {
           iceCreatureGadgetInfoListBuilder_.addAllMessages(values);
@@ -821,7 +821,7 @@ public final class IceCreatureGadgetDisappearNotifyOuterClass extends com.google
        */
       public Builder clearIceCreatureGadgetInfoList() {
         if (iceCreatureGadgetInfoListBuilder_ == null) {
-          iceCreatureGadgetInfoList_ = emptyList(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.class);
+          iceCreatureGadgetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.class);
         } else {
           iceCreatureGadgetInfoListBuilder_.clear();
         }

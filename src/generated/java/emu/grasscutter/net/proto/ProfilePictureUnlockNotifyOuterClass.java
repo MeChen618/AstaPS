@@ -90,8 +90,8 @@ public final class ProfilePictureUnlockNotifyOuterClass extends com.google.proto
       super(builder);
     }
     private ProfilePictureUnlockNotify() {
-      unlockedProfileFrameList_ = emptyIntList();
-      specialProfilePictureList_ = emptyIntList();
+      unlockedProfileFrameList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      specialProfilePictureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -114,9 +114,8 @@ public final class ProfilePictureUnlockNotifyOuterClass extends com.google.proto
 
     private int bitField0_;
     public static final int UNLOCKED_PROFILE_FRAME_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList unlockedProfileFrameList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList unlockedProfileFrameList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 unlocked_profile_frame_list = 2;</code>
      * @return A list containing the unlockedProfileFrameList.
@@ -144,9 +143,8 @@ public final class ProfilePictureUnlockNotifyOuterClass extends com.google.proto
     private int unlockedProfileFrameListMemoizedSerializedSize = -1;
 
     public static final int SPECIAL_PROFILE_PICTURE_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList specialProfilePictureList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList specialProfilePictureList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 special_profile_picture_list = 12;</code>
      * @return A list containing the specialProfilePictureList.
@@ -416,8 +414,8 @@ public final class ProfilePictureUnlockNotifyOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        unlockedProfileFrameList_ = emptyIntList();
-        specialProfilePictureList_ = emptyIntList();
+        unlockedProfileFrameList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        specialProfilePictureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -572,10 +570,10 @@ public final class ProfilePictureUnlockNotifyOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList unlockedProfileFrameList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList unlockedProfileFrameList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUnlockedProfileFrameListIsMutable(int capacity) {
         if (!unlockedProfileFrameList_.isModifiable()) {
-          unlockedProfileFrameList_ = makeMutableCopy(unlockedProfileFrameList_, capacity);
+          unlockedProfileFrameList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(unlockedProfileFrameList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -650,16 +648,16 @@ public final class ProfilePictureUnlockNotifyOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearUnlockedProfileFrameList() {
-        unlockedProfileFrameList_ = emptyIntList();
+        unlockedProfileFrameList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList specialProfilePictureList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList specialProfilePictureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSpecialProfilePictureListIsMutable(int capacity) {
         if (!specialProfilePictureList_.isModifiable()) {
-          specialProfilePictureList_ = makeMutableCopy(specialProfilePictureList_, capacity);
+          specialProfilePictureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(specialProfilePictureList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -734,7 +732,7 @@ public final class ProfilePictureUnlockNotifyOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearSpecialProfilePictureList() {
-        specialProfilePictureList_ = emptyIntList();
+        specialProfilePictureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

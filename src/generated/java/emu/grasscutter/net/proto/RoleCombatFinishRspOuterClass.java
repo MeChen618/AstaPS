@@ -115,8 +115,8 @@ public final class RoleCombatFinishRspOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private RoleCombatFinishRsp() {
-      passedRoundList_ = emptyIntList();
-      finishedLevelList_ = emptyList(emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo.class);
+      passedRoundList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      finishedLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -139,9 +139,8 @@ public final class RoleCombatFinishRspOuterClass extends com.google.protobuf.Gen
 
     private int bitField0_;
     public static final int PASSED_ROUND_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList passedRoundList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList passedRoundList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 passed_round_list = 1;</code>
      * @return A list containing the passedRoundList.
@@ -202,8 +201,8 @@ public final class RoleCombatFinishRspOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int FINISHED_LEVEL_LIST_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo> finishedLevelList_ =
-        emptyList(emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo> finishedLevelList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo.class);
     /**
      * <code>repeated .RoleCombatFinishedLevelInfo finished_level_list = 15;</code>
      */
@@ -517,12 +516,12 @@ public final class RoleCombatFinishRspOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        passedRoundList_ = emptyIntList();
+        passedRoundList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         difficultyId_ = 0;
         retcode_ = 0;
         finishedRoundNum_ = 0;
         if (finishedLevelListBuilder_ == null) {
-          finishedLevelList_ = emptyList(emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo.class);
+          finishedLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo.class);
         } else {
           finishedLevelList_ = null;
           finishedLevelListBuilder_.clear();
@@ -583,7 +582,7 @@ public final class RoleCombatFinishRspOuterClass extends com.google.protobuf.Gen
           finishedLevelList_.makeImmutable();
           result.finishedLevelList_ = finishedLevelList_;
         } else {
-          result.finishedLevelList_ = finishedLevelListBuilder_.buildProtobufList();
+          result.finishedLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(finishedLevelListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -736,10 +735,10 @@ public final class RoleCombatFinishRspOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList passedRoundList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList passedRoundList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePassedRoundListIsMutable(int capacity) {
         if (!passedRoundList_.isModifiable()) {
-          passedRoundList_ = makeMutableCopy(passedRoundList_, capacity);
+          passedRoundList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(passedRoundList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -814,7 +813,7 @@ public final class RoleCombatFinishRspOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearPassedRoundList() {
-        passedRoundList_ = emptyIntList();
+        passedRoundList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -916,11 +915,11 @@ public final class RoleCombatFinishRspOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo> finishedLevelList_ =
-          emptyList(emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo> finishedLevelList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo.class);
       private void ensureFinishedLevelListIsMutable() {
         if (!finishedLevelList_.isModifiable()) {
-          finishedLevelList_ = makeMutableCopy(finishedLevelList_);
+          finishedLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(finishedLevelList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1038,7 +1037,7 @@ public final class RoleCombatFinishRspOuterClass extends com.google.protobuf.Gen
       public Builder addAllFinishedLevelList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo> values) {
         if (finishedLevelListBuilder_ == null) {
-          finishedLevelList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          finishedLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               finishedLevelList_, values);
         } else {
           finishedLevelListBuilder_.addAllMessages(values);
@@ -1054,7 +1053,7 @@ public final class RoleCombatFinishRspOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearFinishedLevelList() {
         if (finishedLevelListBuilder_ == null) {
-          finishedLevelList_ = emptyList(emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo.class);
+          finishedLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo.class);
         } else {
           finishedLevelListBuilder_.clear();
         }

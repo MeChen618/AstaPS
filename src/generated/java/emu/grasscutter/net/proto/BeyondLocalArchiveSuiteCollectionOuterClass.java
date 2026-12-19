@@ -76,7 +76,7 @@ public final class BeyondLocalArchiveSuiteCollectionOuterClass extends com.googl
       super(builder);
     }
     private BeyondLocalArchiveSuiteCollection() {
-      suiteList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalSuiteDataOuterClass.BeyondLocalSuiteData.class);
+      suiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalSuiteDataOuterClass.BeyondLocalSuiteData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalArchiveSuiteCollectionOuterClass extends com.googl
 
     private int bitField0_;
     public static final int SUITE_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalSuiteDataOuterClass.BeyondLocalSuiteData> suiteList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalSuiteDataOuterClass.BeyondLocalSuiteData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalSuiteDataOuterClass.BeyondLocalSuiteData> suiteList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalSuiteDataOuterClass.BeyondLocalSuiteData.class);
     /**
      * <code>repeated .BeyondLocalSuiteData suite_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalArchiveSuiteCollectionOuterClass extends com.googl
         super.clear();
         bitField0_ = 0;
         if (suiteListBuilder_ == null) {
-          suiteList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalSuiteDataOuterClass.BeyondLocalSuiteData.class);
+          suiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalSuiteDataOuterClass.BeyondLocalSuiteData.class);
         } else {
           suiteList_ = null;
           suiteListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveSuiteCollectionOuterClass extends com.googl
           suiteList_.makeImmutable();
           result.suiteList_ = suiteList_;
         } else {
-          result.suiteList_ = suiteListBuilder_.buildProtobufList();
+          result.suiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(suiteListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalArchiveSuiteCollectionOuterClass extends com.googl
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalSuiteDataOuterClass.BeyondLocalSuiteData> suiteList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalSuiteDataOuterClass.BeyondLocalSuiteData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalSuiteDataOuterClass.BeyondLocalSuiteData> suiteList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalSuiteDataOuterClass.BeyondLocalSuiteData.class);
       private void ensureSuiteListIsMutable() {
         if (!suiteList_.isModifiable()) {
-          suiteList_ = makeMutableCopy(suiteList_);
+          suiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(suiteList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalArchiveSuiteCollectionOuterClass extends com.googl
       public Builder addAllSuiteList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalSuiteDataOuterClass.BeyondLocalSuiteData> values) {
         if (suiteListBuilder_ == null) {
-          suiteList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          suiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               suiteList_, values);
         } else {
           suiteListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalArchiveSuiteCollectionOuterClass extends com.googl
        */
       public Builder clearSuiteList() {
         if (suiteListBuilder_ == null) {
-          suiteList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalSuiteDataOuterClass.BeyondLocalSuiteData.class);
+          suiteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalSuiteDataOuterClass.BeyondLocalSuiteData.class);
         } else {
           suiteListBuilder_.clear();
         }

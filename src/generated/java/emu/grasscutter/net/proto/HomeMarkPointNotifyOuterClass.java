@@ -80,7 +80,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private HomeMarkPointNotify() {
-      markPointDataList_ = emptyList(emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.class);
+      markPointDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
 
     private int bitField0_;
     public static final int MARK_POINT_DATA_LIST_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData> markPointDataList_ =
-        emptyList(emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData> markPointDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.class);
     /**
      * <code>repeated .HomeMarkPointSceneData mark_point_data_list = 12;</code>
      */
@@ -358,7 +358,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
         super.clear();
         bitField0_ = 0;
         if (markPointDataListBuilder_ == null) {
-          markPointDataList_ = emptyList(emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.class);
+          markPointDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.class);
         } else {
           markPointDataList_ = null;
           markPointDataListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
           markPointDataList_.makeImmutable();
           result.markPointDataList_ = markPointDataList_;
         } else {
-          result.markPointDataList_ = markPointDataListBuilder_.buildProtobufList();
+          result.markPointDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(markPointDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData> markPointDataList_ =
-          emptyList(emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData> markPointDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.class);
       private void ensureMarkPointDataListIsMutable() {
         if (!markPointDataList_.isModifiable()) {
-          markPointDataList_ = makeMutableCopy(markPointDataList_);
+          markPointDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(markPointDataList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
       public Builder addAllMarkPointDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData> values) {
         if (markPointDataListBuilder_ == null) {
-          markPointDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          markPointDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               markPointDataList_, values);
         } else {
           markPointDataListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class HomeMarkPointNotifyOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearMarkPointDataList() {
         if (markPointDataListBuilder_ == null) {
-          markPointDataList_ = emptyList(emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.class);
+          markPointDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.class);
         } else {
           markPointDataListBuilder_.clear();
         }

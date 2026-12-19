@@ -88,7 +88,7 @@ public final class PlantFlowerGetRecvFlowerListRspOuterClass extends com.google.
       super(builder);
     }
     private PlantFlowerGetRecvFlowerListRsp() {
-      recvFlowerList_ = emptyList(emu.grasscutter.net.proto.PlantFlowerRecvFlowerDataOuterClass.PlantFlowerRecvFlowerData.class);
+      recvFlowerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlantFlowerRecvFlowerDataOuterClass.PlantFlowerRecvFlowerData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,8 +133,8 @@ public final class PlantFlowerGetRecvFlowerListRspOuterClass extends com.google.
     }
 
     public static final int RECV_FLOWER_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PlantFlowerRecvFlowerDataOuterClass.PlantFlowerRecvFlowerData> recvFlowerList_ =
-        emptyList(emu.grasscutter.net.proto.PlantFlowerRecvFlowerDataOuterClass.PlantFlowerRecvFlowerData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PlantFlowerRecvFlowerDataOuterClass.PlantFlowerRecvFlowerData> recvFlowerList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlantFlowerRecvFlowerDataOuterClass.PlantFlowerRecvFlowerData.class);
     /**
      * <code>repeated .PlantFlowerRecvFlowerData recv_flower_list = 3;</code>
      */
@@ -408,7 +408,7 @@ public final class PlantFlowerGetRecvFlowerListRspOuterClass extends com.google.
         retcode_ = 0;
         scheduleId_ = 0;
         if (recvFlowerListBuilder_ == null) {
-          recvFlowerList_ = emptyList(emu.grasscutter.net.proto.PlantFlowerRecvFlowerDataOuterClass.PlantFlowerRecvFlowerData.class);
+          recvFlowerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlantFlowerRecvFlowerDataOuterClass.PlantFlowerRecvFlowerData.class);
         } else {
           recvFlowerList_ = null;
           recvFlowerListBuilder_.clear();
@@ -461,7 +461,7 @@ public final class PlantFlowerGetRecvFlowerListRspOuterClass extends com.google.
           recvFlowerList_.makeImmutable();
           result.recvFlowerList_ = recvFlowerList_;
         } else {
-          result.recvFlowerList_ = recvFlowerListBuilder_.buildProtobufList();
+          result.recvFlowerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recvFlowerListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -642,11 +642,11 @@ public final class PlantFlowerGetRecvFlowerListRspOuterClass extends com.google.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PlantFlowerRecvFlowerDataOuterClass.PlantFlowerRecvFlowerData> recvFlowerList_ =
-          emptyList(emu.grasscutter.net.proto.PlantFlowerRecvFlowerDataOuterClass.PlantFlowerRecvFlowerData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PlantFlowerRecvFlowerDataOuterClass.PlantFlowerRecvFlowerData> recvFlowerList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlantFlowerRecvFlowerDataOuterClass.PlantFlowerRecvFlowerData.class);
       private void ensureRecvFlowerListIsMutable() {
         if (!recvFlowerList_.isModifiable()) {
-          recvFlowerList_ = makeMutableCopy(recvFlowerList_);
+          recvFlowerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(recvFlowerList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -764,7 +764,7 @@ public final class PlantFlowerGetRecvFlowerListRspOuterClass extends com.google.
       public Builder addAllRecvFlowerList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PlantFlowerRecvFlowerDataOuterClass.PlantFlowerRecvFlowerData> values) {
         if (recvFlowerListBuilder_ == null) {
-          recvFlowerList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          recvFlowerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               recvFlowerList_, values);
         } else {
           recvFlowerListBuilder_.addAllMessages(values);
@@ -780,7 +780,7 @@ public final class PlantFlowerGetRecvFlowerListRspOuterClass extends com.google.
        */
       public Builder clearRecvFlowerList() {
         if (recvFlowerListBuilder_ == null) {
-          recvFlowerList_ = emptyList(emu.grasscutter.net.proto.PlantFlowerRecvFlowerDataOuterClass.PlantFlowerRecvFlowerData.class);
+          recvFlowerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlantFlowerRecvFlowerDataOuterClass.PlantFlowerRecvFlowerData.class);
         } else {
           recvFlowerListBuilder_.clear();
         }

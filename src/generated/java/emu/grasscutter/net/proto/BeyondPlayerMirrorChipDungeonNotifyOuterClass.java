@@ -73,7 +73,7 @@ public final class BeyondPlayerMirrorChipDungeonNotifyOuterClass extends com.goo
       super(builder);
     }
     private BeyondPlayerMirrorChipDungeonNotify() {
-      eHLIGKLLPDD_ = emptyLongList();
+      eHLIGKLLPDD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class BeyondPlayerMirrorChipDungeonNotifyOuterClass extends com.goo
 
     private int bitField0_;
     public static final int EHLIGKLLPDD_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList eHLIGKLLPDD_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList eHLIGKLLPDD_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 EHLIGKLLPDD = 4;</code>
      * @return A list containing the eHLIGKLLPDD.
@@ -341,7 +340,7 @@ public final class BeyondPlayerMirrorChipDungeonNotifyOuterClass extends com.goo
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        eHLIGKLLPDD_ = emptyLongList();
+        eHLIGKLLPDD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class BeyondPlayerMirrorChipDungeonNotifyOuterClass extends com.goo
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.LongList eHLIGKLLPDD_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList eHLIGKLLPDD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureEHLIGKLLPDDIsMutable(int capacity) {
         if (!eHLIGKLLPDD_.isModifiable()) {
-          eHLIGKLLPDD_ = makeMutableCopy(eHLIGKLLPDD_, capacity);
+          eHLIGKLLPDD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eHLIGKLLPDD_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class BeyondPlayerMirrorChipDungeonNotifyOuterClass extends com.goo
        * @return This builder for chaining.
        */
       public Builder clearEHLIGKLLPDD() {
-        eHLIGKLLPDD_ = emptyLongList();
+        eHLIGKLLPDD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

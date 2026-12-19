@@ -88,7 +88,7 @@ public final class RoleCombatLevelInfoOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private RoleCombatLevelInfo() {
-      targetList_ = emptyList(emu.grasscutter.net.proto.RoleCombatTargetInfoOuterClass.RoleCombatTargetInfo.class);
+      targetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatTargetInfoOuterClass.RoleCombatTargetInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -122,8 +122,8 @@ public final class RoleCombatLevelInfoOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int TARGET_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatTargetInfoOuterClass.RoleCombatTargetInfo> targetList_ =
-        emptyList(emu.grasscutter.net.proto.RoleCombatTargetInfoOuterClass.RoleCombatTargetInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatTargetInfoOuterClass.RoleCombatTargetInfo> targetList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatTargetInfoOuterClass.RoleCombatTargetInfo.class);
     /**
      * <code>repeated .RoleCombatTargetInfo target_list = 11;</code>
      */
@@ -407,7 +407,7 @@ public final class RoleCombatLevelInfoOuterClass extends com.google.protobuf.Gen
         bitField0_ = 0;
         levelId_ = 0;
         if (targetListBuilder_ == null) {
-          targetList_ = emptyList(emu.grasscutter.net.proto.RoleCombatTargetInfoOuterClass.RoleCombatTargetInfo.class);
+          targetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatTargetInfoOuterClass.RoleCombatTargetInfo.class);
         } else {
           targetList_ = null;
           targetListBuilder_.clear();
@@ -457,7 +457,7 @@ public final class RoleCombatLevelInfoOuterClass extends com.google.protobuf.Gen
           targetList_.makeImmutable();
           result.targetList_ = targetList_;
         } else {
-          result.targetList_ = targetListBuilder_.buildProtobufList();
+          result.targetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(targetListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -610,11 +610,11 @@ public final class RoleCombatLevelInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatTargetInfoOuterClass.RoleCombatTargetInfo> targetList_ =
-          emptyList(emu.grasscutter.net.proto.RoleCombatTargetInfoOuterClass.RoleCombatTargetInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatTargetInfoOuterClass.RoleCombatTargetInfo> targetList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatTargetInfoOuterClass.RoleCombatTargetInfo.class);
       private void ensureTargetListIsMutable() {
         if (!targetList_.isModifiable()) {
-          targetList_ = makeMutableCopy(targetList_);
+          targetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(targetList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -732,7 +732,7 @@ public final class RoleCombatLevelInfoOuterClass extends com.google.protobuf.Gen
       public Builder addAllTargetList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RoleCombatTargetInfoOuterClass.RoleCombatTargetInfo> values) {
         if (targetListBuilder_ == null) {
-          targetList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          targetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               targetList_, values);
         } else {
           targetListBuilder_.addAllMessages(values);
@@ -748,7 +748,7 @@ public final class RoleCombatLevelInfoOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearTargetList() {
         if (targetListBuilder_ == null) {
-          targetList_ = emptyList(emu.grasscutter.net.proto.RoleCombatTargetInfoOuterClass.RoleCombatTargetInfo.class);
+          targetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatTargetInfoOuterClass.RoleCombatTargetInfo.class);
         } else {
           targetListBuilder_.clear();
         }

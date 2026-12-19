@@ -86,7 +86,7 @@ public final class BonusActivityInfoRspOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private BonusActivityInfoRsp() {
-      bonusActivityInfoList_ = emptyList(emu.grasscutter.net.proto.BonusActivityInfoOuterClass.BonusActivityInfo.class);
+      bonusActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BonusActivityInfoOuterClass.BonusActivityInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,8 +120,8 @@ public final class BonusActivityInfoRspOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int BONUS_ACTIVITY_INFO_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BonusActivityInfoOuterClass.BonusActivityInfo> bonusActivityInfoList_ =
-        emptyList(emu.grasscutter.net.proto.BonusActivityInfoOuterClass.BonusActivityInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BonusActivityInfoOuterClass.BonusActivityInfo> bonusActivityInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BonusActivityInfoOuterClass.BonusActivityInfo.class);
     /**
      * <code>repeated .BonusActivityInfo bonus_activity_info_list = 9;</code>
      */
@@ -387,7 +387,7 @@ public final class BonusActivityInfoRspOuterClass extends com.google.protobuf.Ge
         bitField0_ = 0;
         retcode_ = 0;
         if (bonusActivityInfoListBuilder_ == null) {
-          bonusActivityInfoList_ = emptyList(emu.grasscutter.net.proto.BonusActivityInfoOuterClass.BonusActivityInfo.class);
+          bonusActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BonusActivityInfoOuterClass.BonusActivityInfo.class);
         } else {
           bonusActivityInfoList_ = null;
           bonusActivityInfoListBuilder_.clear();
@@ -436,7 +436,7 @@ public final class BonusActivityInfoRspOuterClass extends com.google.protobuf.Ge
           bonusActivityInfoList_.makeImmutable();
           result.bonusActivityInfoList_ = bonusActivityInfoList_;
         } else {
-          result.bonusActivityInfoList_ = bonusActivityInfoListBuilder_.buildProtobufList();
+          result.bonusActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bonusActivityInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -577,11 +577,11 @@ public final class BonusActivityInfoRspOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BonusActivityInfoOuterClass.BonusActivityInfo> bonusActivityInfoList_ =
-          emptyList(emu.grasscutter.net.proto.BonusActivityInfoOuterClass.BonusActivityInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BonusActivityInfoOuterClass.BonusActivityInfo> bonusActivityInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BonusActivityInfoOuterClass.BonusActivityInfo.class);
       private void ensureBonusActivityInfoListIsMutable() {
         if (!bonusActivityInfoList_.isModifiable()) {
-          bonusActivityInfoList_ = makeMutableCopy(bonusActivityInfoList_);
+          bonusActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bonusActivityInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -699,7 +699,7 @@ public final class BonusActivityInfoRspOuterClass extends com.google.protobuf.Ge
       public Builder addAllBonusActivityInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BonusActivityInfoOuterClass.BonusActivityInfo> values) {
         if (bonusActivityInfoListBuilder_ == null) {
-          bonusActivityInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          bonusActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               bonusActivityInfoList_, values);
         } else {
           bonusActivityInfoListBuilder_.addAllMessages(values);
@@ -715,7 +715,7 @@ public final class BonusActivityInfoRspOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearBonusActivityInfoList() {
         if (bonusActivityInfoListBuilder_ == null) {
-          bonusActivityInfoList_ = emptyList(emu.grasscutter.net.proto.BonusActivityInfoOuterClass.BonusActivityInfo.class);
+          bonusActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BonusActivityInfoOuterClass.BonusActivityInfo.class);
         } else {
           bonusActivityInfoListBuilder_.clear();
         }

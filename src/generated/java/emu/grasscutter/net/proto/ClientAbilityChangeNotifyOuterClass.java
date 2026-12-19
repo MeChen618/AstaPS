@@ -92,7 +92,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
       super(builder);
     }
     private ClientAbilityChangeNotify() {
-      invokes_ = emptyList(emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.class);
+      invokes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -115,8 +115,8 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
 
     private int bitField0_;
     public static final int INVOKES_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry> invokes_ =
-        emptyList(emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry> invokes_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.class);
     /**
      * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
      */
@@ -415,7 +415,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
         super.clear();
         bitField0_ = 0;
         if (invokesBuilder_ == null) {
-          invokes_ = emptyList(emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.class);
+          invokes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.class);
         } else {
           invokes_ = null;
           invokesBuilder_.clear();
@@ -462,7 +462,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
           invokes_.makeImmutable();
           result.invokes_ = invokes_;
         } else {
-          result.invokes_ = invokesBuilder_.buildProtobufList();
+          result.invokes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(invokesBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -587,11 +587,11 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry> invokes_ =
-          emptyList(emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry> invokes_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.class);
       private void ensureInvokesIsMutable() {
         if (!invokes_.isModifiable()) {
-          invokes_ = makeMutableCopy(invokes_);
+          invokes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(invokes_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -709,7 +709,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
       public Builder addAllInvokes(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry> values) {
         if (invokesBuilder_ == null) {
-          invokes_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          invokes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               invokes_, values);
         } else {
           invokesBuilder_.addAllMessages(values);
@@ -725,7 +725,7 @@ public final class ClientAbilityChangeNotifyOuterClass extends com.google.protob
        */
       public Builder clearInvokes() {
         if (invokesBuilder_ == null) {
-          invokes_ = emptyList(emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.class);
+          invokes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.class);
         } else {
           invokesBuilder_.clear();
         }

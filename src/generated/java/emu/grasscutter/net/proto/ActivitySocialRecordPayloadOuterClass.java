@@ -114,7 +114,7 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
       super(builder);
     }
     private ActivitySocialRecordPayload() {
-      mIHHIMGICMG_ = emptyList(emu.grasscutter.net.proto.OKMPGCGEMJCOuterClass.OKMPGCGEMJC.class);
+      mIHHIMGICMG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OKMPGCGEMJCOuterClass.OKMPGCGEMJC.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -179,8 +179,8 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
     }
 
     public static final int MIHHIMGICMG_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.OKMPGCGEMJCOuterClass.OKMPGCGEMJC> mIHHIMGICMG_ =
-        emptyList(emu.grasscutter.net.proto.OKMPGCGEMJCOuterClass.OKMPGCGEMJC.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.OKMPGCGEMJCOuterClass.OKMPGCGEMJC> mIHHIMGICMG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OKMPGCGEMJCOuterClass.OKMPGCGEMJC.class);
     /**
      * <code>repeated .OKMPGCGEMJC MIHHIMGICMG = 10;</code>
      */
@@ -570,7 +570,7 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
         super.clear();
         bitField0_ = 0;
         if (mIHHIMGICMGBuilder_ == null) {
-          mIHHIMGICMG_ = emptyList(emu.grasscutter.net.proto.OKMPGCGEMJCOuterClass.OKMPGCGEMJC.class);
+          mIHHIMGICMG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OKMPGCGEMJCOuterClass.OKMPGCGEMJC.class);
         } else {
           mIHHIMGICMG_ = null;
           mIHHIMGICMGBuilder_.clear();
@@ -625,7 +625,7 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
           mIHHIMGICMG_.makeImmutable();
           result.mIHHIMGICMG_ = mIHHIMGICMG_;
         } else {
-          result.mIHHIMGICMG_ = mIHHIMGICMGBuilder_.buildProtobufList();
+          result.mIHHIMGICMG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mIHHIMGICMGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -794,11 +794,11 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
 
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.OKMPGCGEMJCOuterClass.OKMPGCGEMJC> mIHHIMGICMG_ =
-          emptyList(emu.grasscutter.net.proto.OKMPGCGEMJCOuterClass.OKMPGCGEMJC.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.OKMPGCGEMJCOuterClass.OKMPGCGEMJC> mIHHIMGICMG_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OKMPGCGEMJCOuterClass.OKMPGCGEMJC.class);
       private void ensureMIHHIMGICMGIsMutable() {
         if (!mIHHIMGICMG_.isModifiable()) {
-          mIHHIMGICMG_ = makeMutableCopy(mIHHIMGICMG_);
+          mIHHIMGICMG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mIHHIMGICMG_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -916,7 +916,7 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
       public Builder addAllMIHHIMGICMG(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.OKMPGCGEMJCOuterClass.OKMPGCGEMJC> values) {
         if (mIHHIMGICMGBuilder_ == null) {
-          mIHHIMGICMG_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          mIHHIMGICMG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               mIHHIMGICMG_, values);
         } else {
           mIHHIMGICMGBuilder_.addAllMessages(values);
@@ -932,7 +932,7 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
        */
       public Builder clearMIHHIMGICMG() {
         if (mIHHIMGICMGBuilder_ == null) {
-          mIHHIMGICMG_ = emptyList(emu.grasscutter.net.proto.OKMPGCGEMJCOuterClass.OKMPGCGEMJC.class);
+          mIHHIMGICMG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OKMPGCGEMJCOuterClass.OKMPGCGEMJC.class);
         } else {
           mIHHIMGICMGBuilder_.clear();
         }

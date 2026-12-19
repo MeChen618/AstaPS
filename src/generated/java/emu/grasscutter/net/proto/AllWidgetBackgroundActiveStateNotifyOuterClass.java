@@ -73,7 +73,7 @@ public final class AllWidgetBackgroundActiveStateNotifyOuterClass extends com.go
       super(builder);
     }
     private AllWidgetBackgroundActiveStateNotify() {
-      backgroundActiveWidgetList_ = emptyIntList();
+      backgroundActiveWidgetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class AllWidgetBackgroundActiveStateNotifyOuterClass extends com.go
 
     private int bitField0_;
     public static final int BACKGROUND_ACTIVE_WIDGET_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList backgroundActiveWidgetList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList backgroundActiveWidgetList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 background_active_widget_list = 15;</code>
      * @return A list containing the backgroundActiveWidgetList.
@@ -341,7 +340,7 @@ public final class AllWidgetBackgroundActiveStateNotifyOuterClass extends com.go
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        backgroundActiveWidgetList_ = emptyIntList();
+        backgroundActiveWidgetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class AllWidgetBackgroundActiveStateNotifyOuterClass extends com.go
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList backgroundActiveWidgetList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList backgroundActiveWidgetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureBackgroundActiveWidgetListIsMutable(int capacity) {
         if (!backgroundActiveWidgetList_.isModifiable()) {
-          backgroundActiveWidgetList_ = makeMutableCopy(backgroundActiveWidgetList_, capacity);
+          backgroundActiveWidgetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(backgroundActiveWidgetList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class AllWidgetBackgroundActiveStateNotifyOuterClass extends com.go
        * @return This builder for chaining.
        */
       public Builder clearBackgroundActiveWidgetList() {
-        backgroundActiveWidgetList_ = emptyIntList();
+        backgroundActiveWidgetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

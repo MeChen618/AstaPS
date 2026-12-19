@@ -169,9 +169,9 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
       super(builder);
     }
     private MailData() {
-      itemList_ = emptyList(emu.grasscutter.net.proto.MailItemOuterClass.MailItem.class);
+      itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MailItemOuterClass.MailItem.class);
       argumentList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
       collectState_ = 0;
     }
 
@@ -240,8 +240,8 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
     }
 
     public static final int ITEM_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MailItemOuterClass.MailItem> itemList_ =
-        emptyList(emu.grasscutter.net.proto.MailItemOuterClass.MailItem.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MailItemOuterClass.MailItem> itemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MailItemOuterClass.MailItem.class);
     /**
      * <code>repeated .MailItem item_list = 7;</code>
      */
@@ -359,7 +359,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
     public static final int ARGUMENT_LIST_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList argumentList_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
     /**
      * <code>repeated string argument_list = 14;</code>
      * @return A list containing the argumentList.
@@ -747,7 +747,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
           mailTextContentBuilder_ = null;
         }
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.MailItemOuterClass.MailItem.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MailItemOuterClass.MailItem.class);
         } else {
           itemList_ = null;
           itemListBuilder_.clear();
@@ -760,7 +760,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
         isAttachmentGot_ = false;
         configId_ = 0;
         argumentList_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         collectState_ = 0;
         return this;
       }
@@ -811,7 +811,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
           itemList_.makeImmutable();
           result.itemList_ = itemList_;
         } else {
-          result.itemList_ = itemListBuilder_.buildProtobufList();
+          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -1190,11 +1190,11 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MailItemOuterClass.MailItem> itemList_ =
-          emptyList(emu.grasscutter.net.proto.MailItemOuterClass.MailItem.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MailItemOuterClass.MailItem> itemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MailItemOuterClass.MailItem.class);
       private void ensureItemListIsMutable() {
         if (!itemList_.isModifiable()) {
-          itemList_ = makeMutableCopy(itemList_);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(itemList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1312,7 +1312,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MailItemOuterClass.MailItem> values) {
         if (itemListBuilder_ == null) {
-          itemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               itemList_, values);
         } else {
           itemListBuilder_.addAllMessages(values);
@@ -1328,7 +1328,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.MailItemOuterClass.MailItem.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MailItemOuterClass.MailItem.class);
         } else {
           itemListBuilder_.clear();
         }
@@ -1617,7 +1617,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
       }
 
       private com.google.protobuf.LazyStringArrayList argumentList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
       private void ensureArgumentListIsMutable() {
         if (!argumentList_.isModifiable()) {
           argumentList_ = new com.google.protobuf.LazyStringArrayList(argumentList_);
@@ -1706,7 +1706,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
        */
       public Builder clearArgumentList() {
         argumentList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000200);;
         onChanged();
         return this;

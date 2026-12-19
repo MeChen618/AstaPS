@@ -80,7 +80,7 @@ public final class TakeBattlePassRewardReqOuterClass extends com.google.protobuf
       super(builder);
     }
     private TakeBattlePassRewardReq() {
-      takeOptionList_ = emptyList(emu.grasscutter.net.proto.BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption.class);
+      takeOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class TakeBattlePassRewardReqOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int TAKE_OPTION_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption> takeOptionList_ =
-        emptyList(emu.grasscutter.net.proto.BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption> takeOptionList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption.class);
     /**
      * <code>repeated .BattlePassRewardTakeOption take_option_list = 6;</code>
      */
@@ -358,7 +358,7 @@ public final class TakeBattlePassRewardReqOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         if (takeOptionListBuilder_ == null) {
-          takeOptionList_ = emptyList(emu.grasscutter.net.proto.BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption.class);
+          takeOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption.class);
         } else {
           takeOptionList_ = null;
           takeOptionListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class TakeBattlePassRewardReqOuterClass extends com.google.protobuf
           takeOptionList_.makeImmutable();
           result.takeOptionList_ = takeOptionList_;
         } else {
-          result.takeOptionList_ = takeOptionListBuilder_.buildProtobufList();
+          result.takeOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(takeOptionListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class TakeBattlePassRewardReqOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption> takeOptionList_ =
-          emptyList(emu.grasscutter.net.proto.BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption> takeOptionList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption.class);
       private void ensureTakeOptionListIsMutable() {
         if (!takeOptionList_.isModifiable()) {
-          takeOptionList_ = makeMutableCopy(takeOptionList_);
+          takeOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(takeOptionList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class TakeBattlePassRewardReqOuterClass extends com.google.protobuf
       public Builder addAllTakeOptionList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption> values) {
         if (takeOptionListBuilder_ == null) {
-          takeOptionList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          takeOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               takeOptionList_, values);
         } else {
           takeOptionListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class TakeBattlePassRewardReqOuterClass extends com.google.protobuf
        */
       public Builder clearTakeOptionList() {
         if (takeOptionListBuilder_ == null) {
-          takeOptionList_ = emptyList(emu.grasscutter.net.proto.BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption.class);
+          takeOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption.class);
         } else {
           takeOptionListBuilder_.clear();
         }

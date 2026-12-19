@@ -124,7 +124,7 @@ public final class CustomDungeonResultInfoOuterClass extends com.google.protobuf
     }
     private CustomDungeonResultInfo() {
       finishType_ = 0;
-      childChallengeList_ = emptyList(emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.class);
+      childChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -220,8 +220,8 @@ public final class CustomDungeonResultInfoOuterClass extends com.google.protobuf
     }
 
     public static final int CHILD_CHALLENGE_LIST_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief> childChallengeList_ =
-        emptyList(emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief> childChallengeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.class);
     /**
      * <code>repeated .ChallengeBrief child_challenge_list = 12;</code>
      */
@@ -568,7 +568,7 @@ public final class CustomDungeonResultInfoOuterClass extends com.google.protobuf
         finishType_ = 0;
         isStored_ = false;
         if (childChallengeListBuilder_ == null) {
-          childChallengeList_ = emptyList(emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.class);
+          childChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.class);
         } else {
           childChallengeList_ = null;
           childChallengeListBuilder_.clear();
@@ -638,7 +638,7 @@ public final class CustomDungeonResultInfoOuterClass extends com.google.protobuf
           childChallengeList_.makeImmutable();
           result.childChallengeList_ = childChallengeList_;
         } else {
-          result.childChallengeList_ = childChallengeListBuilder_.buildProtobufList();
+          result.childChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(childChallengeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -1011,11 +1011,11 @@ public final class CustomDungeonResultInfoOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief> childChallengeList_ =
-          emptyList(emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief> childChallengeList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.class);
       private void ensureChildChallengeListIsMutable() {
         if (!childChallengeList_.isModifiable()) {
-          childChallengeList_ = makeMutableCopy(childChallengeList_);
+          childChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(childChallengeList_);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1133,7 +1133,7 @@ public final class CustomDungeonResultInfoOuterClass extends com.google.protobuf
       public Builder addAllChildChallengeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief> values) {
         if (childChallengeListBuilder_ == null) {
-          childChallengeList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          childChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               childChallengeList_, values);
         } else {
           childChallengeListBuilder_.addAllMessages(values);
@@ -1149,7 +1149,7 @@ public final class CustomDungeonResultInfoOuterClass extends com.google.protobuf
        */
       public Builder clearChildChallengeList() {
         if (childChallengeListBuilder_ == null) {
-          childChallengeList_ = emptyList(emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.class);
+          childChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChallengeBriefOuterClass.ChallengeBrief.class);
         } else {
           childChallengeListBuilder_.clear();
         }

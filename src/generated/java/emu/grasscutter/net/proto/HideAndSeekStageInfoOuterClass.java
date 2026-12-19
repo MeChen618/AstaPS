@@ -133,7 +133,7 @@ emu.grasscutter.net.proto.HideAndSeekPlayerBattleInfoOuterClass.HideAndSeekPlaye
     }
     private HideAndSeekStageInfo() {
       stageType_ = 0;
-      hiderUidList_ = emptyIntList();
+      hiderUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -299,9 +299,8 @@ emu.grasscutter.net.proto.HideAndSeekPlayerBattleInfoOuterClass.HideAndSeekPlaye
     }
 
     public static final int HIDER_UID_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList hiderUidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList hiderUidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 hider_uid_list = 15;</code>
      * @return A list containing the hiderUidList.
@@ -637,7 +636,7 @@ emu.grasscutter.net.proto.HideAndSeekPlayerBattleInfoOuterClass.HideAndSeekPlaye
         stageType_ = 0;
         isRecordScore_ = false;
         internalGetMutableBattleInfoMap().clear();
-        hiderUidList_ = emptyIntList();
+        hiderUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -1128,10 +1127,10 @@ emu.grasscutter.net.proto.HideAndSeekPlayerBattleInfoOuterClass.HideAndSeekPlaye
         return (emu.grasscutter.net.proto.HideAndSeekPlayerBattleInfoOuterClass.HideAndSeekPlayerBattleInfo.Builder) entry;
       }
 
-      private com.google.protobuf.Internal.IntList hiderUidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList hiderUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureHiderUidListIsMutable(int capacity) {
         if (!hiderUidList_.isModifiable()) {
-          hiderUidList_ = makeMutableCopy(hiderUidList_, capacity);
+          hiderUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hiderUidList_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1206,7 +1205,7 @@ emu.grasscutter.net.proto.HideAndSeekPlayerBattleInfoOuterClass.HideAndSeekPlaye
        * @return This builder for chaining.
        */
       public Builder clearHiderUidList() {
-        hiderUidList_ = emptyIntList();
+        hiderUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;

@@ -82,7 +82,7 @@ public final class LeyLineChallengeAvatarSnapshotsOuterClass extends com.google.
       super(builder);
     }
     private LeyLineChallengeAvatarSnapshots() {
-      snapshotList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeAvatarSnapshotListOuterClass.LeyLineChallengeAvatarSnapshotList.class);
+      snapshotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeAvatarSnapshotListOuterClass.LeyLineChallengeAvatarSnapshotList.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -105,8 +105,8 @@ public final class LeyLineChallengeAvatarSnapshotsOuterClass extends com.google.
 
     private int bitField0_;
     public static final int SNAPSHOT_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LeyLineChallengeAvatarSnapshotListOuterClass.LeyLineChallengeAvatarSnapshotList> snapshotList_ =
-        emptyList(emu.grasscutter.net.proto.LeyLineChallengeAvatarSnapshotListOuterClass.LeyLineChallengeAvatarSnapshotList.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LeyLineChallengeAvatarSnapshotListOuterClass.LeyLineChallengeAvatarSnapshotList> snapshotList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeAvatarSnapshotListOuterClass.LeyLineChallengeAvatarSnapshotList.class);
     /**
      * <code>repeated .LeyLineChallengeAvatarSnapshotList snapshot_list = 7;</code>
      */
@@ -378,7 +378,7 @@ public final class LeyLineChallengeAvatarSnapshotsOuterClass extends com.google.
         super.clear();
         bitField0_ = 0;
         if (snapshotListBuilder_ == null) {
-          snapshotList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeAvatarSnapshotListOuterClass.LeyLineChallengeAvatarSnapshotList.class);
+          snapshotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeAvatarSnapshotListOuterClass.LeyLineChallengeAvatarSnapshotList.class);
         } else {
           snapshotList_ = null;
           snapshotListBuilder_.clear();
@@ -424,7 +424,7 @@ public final class LeyLineChallengeAvatarSnapshotsOuterClass extends com.google.
           snapshotList_.makeImmutable();
           result.snapshotList_ = snapshotList_;
         } else {
-          result.snapshotList_ = snapshotListBuilder_.buildProtobufList();
+          result.snapshotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(snapshotListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -537,11 +537,11 @@ public final class LeyLineChallengeAvatarSnapshotsOuterClass extends com.google.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LeyLineChallengeAvatarSnapshotListOuterClass.LeyLineChallengeAvatarSnapshotList> snapshotList_ =
-          emptyList(emu.grasscutter.net.proto.LeyLineChallengeAvatarSnapshotListOuterClass.LeyLineChallengeAvatarSnapshotList.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LeyLineChallengeAvatarSnapshotListOuterClass.LeyLineChallengeAvatarSnapshotList> snapshotList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeAvatarSnapshotListOuterClass.LeyLineChallengeAvatarSnapshotList.class);
       private void ensureSnapshotListIsMutable() {
         if (!snapshotList_.isModifiable()) {
-          snapshotList_ = makeMutableCopy(snapshotList_);
+          snapshotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(snapshotList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -659,7 +659,7 @@ public final class LeyLineChallengeAvatarSnapshotsOuterClass extends com.google.
       public Builder addAllSnapshotList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LeyLineChallengeAvatarSnapshotListOuterClass.LeyLineChallengeAvatarSnapshotList> values) {
         if (snapshotListBuilder_ == null) {
-          snapshotList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          snapshotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               snapshotList_, values);
         } else {
           snapshotListBuilder_.addAllMessages(values);
@@ -675,7 +675,7 @@ public final class LeyLineChallengeAvatarSnapshotsOuterClass extends com.google.
        */
       public Builder clearSnapshotList() {
         if (snapshotListBuilder_ == null) {
-          snapshotList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeAvatarSnapshotListOuterClass.LeyLineChallengeAvatarSnapshotList.class);
+          snapshotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeAvatarSnapshotListOuterClass.LeyLineChallengeAvatarSnapshotList.class);
         } else {
           snapshotListBuilder_.clear();
         }

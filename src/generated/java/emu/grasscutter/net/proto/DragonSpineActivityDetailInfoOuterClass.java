@@ -112,7 +112,7 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
       super(builder);
     }
     private DragonSpineActivityDetailInfo() {
-      chapterInfoList_ = emptyList(emu.grasscutter.net.proto.DragonSpineChapterInfoOuterClass.DragonSpineChapterInfo.class);
+      chapterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DragonSpineChapterInfoOuterClass.DragonSpineChapterInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -135,8 +135,8 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
 
     private int bitField0_;
     public static final int CHAPTER_INFO_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DragonSpineChapterInfoOuterClass.DragonSpineChapterInfo> chapterInfoList_ =
-        emptyList(emu.grasscutter.net.proto.DragonSpineChapterInfoOuterClass.DragonSpineChapterInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DragonSpineChapterInfoOuterClass.DragonSpineChapterInfo> chapterInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DragonSpineChapterInfoOuterClass.DragonSpineChapterInfo.class);
     /**
      * <code>repeated .DragonSpineChapterInfo chapter_info_list = 1;</code>
      */
@@ -519,7 +519,7 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
         super.clear();
         bitField0_ = 0;
         if (chapterInfoListBuilder_ == null) {
-          chapterInfoList_ = emptyList(emu.grasscutter.net.proto.DragonSpineChapterInfoOuterClass.DragonSpineChapterInfo.class);
+          chapterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DragonSpineChapterInfoOuterClass.DragonSpineChapterInfo.class);
         } else {
           chapterInfoList_ = null;
           chapterInfoListBuilder_.clear();
@@ -570,7 +570,7 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
           chapterInfoList_.makeImmutable();
           result.chapterInfoList_ = chapterInfoList_;
         } else {
-          result.chapterInfoList_ = chapterInfoListBuilder_.buildProtobufList();
+          result.chapterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(chapterInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -743,11 +743,11 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DragonSpineChapterInfoOuterClass.DragonSpineChapterInfo> chapterInfoList_ =
-          emptyList(emu.grasscutter.net.proto.DragonSpineChapterInfoOuterClass.DragonSpineChapterInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DragonSpineChapterInfoOuterClass.DragonSpineChapterInfo> chapterInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DragonSpineChapterInfoOuterClass.DragonSpineChapterInfo.class);
       private void ensureChapterInfoListIsMutable() {
         if (!chapterInfoList_.isModifiable()) {
-          chapterInfoList_ = makeMutableCopy(chapterInfoList_);
+          chapterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(chapterInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -865,7 +865,7 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
       public Builder addAllChapterInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DragonSpineChapterInfoOuterClass.DragonSpineChapterInfo> values) {
         if (chapterInfoListBuilder_ == null) {
-          chapterInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          chapterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               chapterInfoList_, values);
         } else {
           chapterInfoListBuilder_.addAllMessages(values);
@@ -881,7 +881,7 @@ public final class DragonSpineActivityDetailInfoOuterClass extends com.google.pr
        */
       public Builder clearChapterInfoList() {
         if (chapterInfoListBuilder_ == null) {
-          chapterInfoList_ = emptyList(emu.grasscutter.net.proto.DragonSpineChapterInfoOuterClass.DragonSpineChapterInfo.class);
+          chapterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DragonSpineChapterInfoOuterClass.DragonSpineChapterInfo.class);
         } else {
           chapterInfoListBuilder_.clear();
         }

@@ -86,7 +86,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
       super(builder);
     }
     private MarkMapRsp() {
-      markList_ = emptyList(emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.class);
+      markList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,8 +120,8 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
     }
 
     public static final int MARK_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint> markList_ =
-        emptyList(emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint> markList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.class);
     /**
      * <code>repeated .MapMarkPoint mark_list = 11;</code>
      */
@@ -387,7 +387,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
         bitField0_ = 0;
         retcode_ = 0;
         if (markListBuilder_ == null) {
-          markList_ = emptyList(emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.class);
+          markList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.class);
         } else {
           markList_ = null;
           markListBuilder_.clear();
@@ -436,7 +436,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
           markList_.makeImmutable();
           result.markList_ = markList_;
         } else {
-          result.markList_ = markListBuilder_.buildProtobufList();
+          result.markList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(markListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -577,11 +577,11 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint> markList_ =
-          emptyList(emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint> markList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.class);
       private void ensureMarkListIsMutable() {
         if (!markList_.isModifiable()) {
-          markList_ = makeMutableCopy(markList_);
+          markList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(markList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -699,7 +699,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
       public Builder addAllMarkList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint> values) {
         if (markListBuilder_ == null) {
-          markList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          markList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               markList_, values);
         } else {
           markListBuilder_.addAllMessages(values);
@@ -715,7 +715,7 @@ public final class MarkMapRspOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder clearMarkList() {
         if (markListBuilder_ == null) {
-          markList_ = emptyList(emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.class);
+          markList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.class);
         } else {
           markListBuilder_.clear();
         }

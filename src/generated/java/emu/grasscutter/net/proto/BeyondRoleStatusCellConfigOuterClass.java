@@ -82,7 +82,7 @@ public final class BeyondRoleStatusCellConfigOuterClass extends com.google.proto
       super(builder);
     }
     private BeyondRoleStatusCellConfig() {
-      mDEHCHMGFMB_ = emptyList(emu.grasscutter.net.proto.BeyondRoleStatusCellParamConfigOuterClass.BeyondRoleStatusCellParamConfig.class);
+      mDEHCHMGFMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondRoleStatusCellParamConfigOuterClass.BeyondRoleStatusCellParamConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class BeyondRoleStatusCellConfigOuterClass extends com.google.proto
     }
 
     public static final int MDEHCHMGFMB_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondRoleStatusCellParamConfigOuterClass.BeyondRoleStatusCellParamConfig> mDEHCHMGFMB_ =
-        emptyList(emu.grasscutter.net.proto.BeyondRoleStatusCellParamConfigOuterClass.BeyondRoleStatusCellParamConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondRoleStatusCellParamConfigOuterClass.BeyondRoleStatusCellParamConfig> mDEHCHMGFMB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondRoleStatusCellParamConfigOuterClass.BeyondRoleStatusCellParamConfig.class);
     /**
      * <code>repeated .BeyondRoleStatusCellParamConfig MDEHCHMGFMB = 2;</code>
      */
@@ -379,7 +379,7 @@ public final class BeyondRoleStatusCellConfigOuterClass extends com.google.proto
         bitField0_ = 0;
         cellId_ = 0;
         if (mDEHCHMGFMBBuilder_ == null) {
-          mDEHCHMGFMB_ = emptyList(emu.grasscutter.net.proto.BeyondRoleStatusCellParamConfigOuterClass.BeyondRoleStatusCellParamConfig.class);
+          mDEHCHMGFMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondRoleStatusCellParamConfigOuterClass.BeyondRoleStatusCellParamConfig.class);
         } else {
           mDEHCHMGFMB_ = null;
           mDEHCHMGFMBBuilder_.clear();
@@ -428,7 +428,7 @@ public final class BeyondRoleStatusCellConfigOuterClass extends com.google.proto
           mDEHCHMGFMB_.makeImmutable();
           result.mDEHCHMGFMB_ = mDEHCHMGFMB_;
         } else {
-          result.mDEHCHMGFMB_ = mDEHCHMGFMBBuilder_.buildProtobufList();
+          result.mDEHCHMGFMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mDEHCHMGFMBBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -569,11 +569,11 @@ public final class BeyondRoleStatusCellConfigOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondRoleStatusCellParamConfigOuterClass.BeyondRoleStatusCellParamConfig> mDEHCHMGFMB_ =
-          emptyList(emu.grasscutter.net.proto.BeyondRoleStatusCellParamConfigOuterClass.BeyondRoleStatusCellParamConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondRoleStatusCellParamConfigOuterClass.BeyondRoleStatusCellParamConfig> mDEHCHMGFMB_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondRoleStatusCellParamConfigOuterClass.BeyondRoleStatusCellParamConfig.class);
       private void ensureMDEHCHMGFMBIsMutable() {
         if (!mDEHCHMGFMB_.isModifiable()) {
-          mDEHCHMGFMB_ = makeMutableCopy(mDEHCHMGFMB_);
+          mDEHCHMGFMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mDEHCHMGFMB_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -691,7 +691,7 @@ public final class BeyondRoleStatusCellConfigOuterClass extends com.google.proto
       public Builder addAllMDEHCHMGFMB(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondRoleStatusCellParamConfigOuterClass.BeyondRoleStatusCellParamConfig> values) {
         if (mDEHCHMGFMBBuilder_ == null) {
-          mDEHCHMGFMB_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          mDEHCHMGFMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               mDEHCHMGFMB_, values);
         } else {
           mDEHCHMGFMBBuilder_.addAllMessages(values);
@@ -707,7 +707,7 @@ public final class BeyondRoleStatusCellConfigOuterClass extends com.google.proto
        */
       public Builder clearMDEHCHMGFMB() {
         if (mDEHCHMGFMBBuilder_ == null) {
-          mDEHCHMGFMB_ = emptyList(emu.grasscutter.net.proto.BeyondRoleStatusCellParamConfigOuterClass.BeyondRoleStatusCellParamConfig.class);
+          mDEHCHMGFMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondRoleStatusCellParamConfigOuterClass.BeyondRoleStatusCellParamConfig.class);
         } else {
           mDEHCHMGFMBBuilder_.clear();
         }

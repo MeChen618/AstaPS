@@ -90,7 +90,7 @@ public final class OptionSelectorItemLibOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private OptionSelectorItemLib() {
-      gFDBMBHGPLK_ = emptyIntList();
+      gFDBMBHGPLK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -113,9 +113,8 @@ public final class OptionSelectorItemLibOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int GFDBMBHGPLK_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gFDBMBHGPLK_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gFDBMBHGPLK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 GFDBMBHGPLK = 2;</code>
      * @return A list containing the gFDBMBHGPLK.
@@ -432,7 +431,7 @@ public final class OptionSelectorItemLibOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        gFDBMBHGPLK_ = emptyIntList();
+        gFDBMBHGPLK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         cardLibData_ = null;
         if (cardLibDataBuilder_ != null) {
           cardLibDataBuilder_.dispose();
@@ -586,10 +585,10 @@ public final class OptionSelectorItemLibOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList gFDBMBHGPLK_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gFDBMBHGPLK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGFDBMBHGPLKIsMutable(int capacity) {
         if (!gFDBMBHGPLK_.isModifiable()) {
-          gFDBMBHGPLK_ = makeMutableCopy(gFDBMBHGPLK_, capacity);
+          gFDBMBHGPLK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gFDBMBHGPLK_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -664,7 +663,7 @@ public final class OptionSelectorItemLibOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearGFDBMBHGPLK() {
-        gFDBMBHGPLK_ = emptyIntList();
+        gFDBMBHGPLK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

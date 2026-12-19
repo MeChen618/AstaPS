@@ -130,9 +130,9 @@ public final class BeyondLocalDlcRuleConfigDataOuterClass extends com.google.pro
       super(builder);
     }
     private BeyondLocalDlcRuleConfigData() {
-      dBGCAEBNCEE_ = emptyList(emu.grasscutter.net.proto.BeyondLocalFreeDlcConfigDataOuterClass.BeyondLocalFreeDlcConfigData.class);
-      hDHKLBMAACJ_ = emptyList(emu.grasscutter.net.proto.BeyondLocalPaidDlcConfigDataOuterClass.BeyondLocalPaidDlcConfigData.class);
-      oDOIBFMHDOF_ = emptyList(emu.grasscutter.net.proto.BeyondLocalRewardDlcConfigDataOuterClass.BeyondLocalRewardDlcConfigData.class);
+      dBGCAEBNCEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalFreeDlcConfigDataOuterClass.BeyondLocalFreeDlcConfigData.class);
+      hDHKLBMAACJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPaidDlcConfigDataOuterClass.BeyondLocalPaidDlcConfigData.class);
+      oDOIBFMHDOF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRewardDlcConfigDataOuterClass.BeyondLocalRewardDlcConfigData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -155,8 +155,8 @@ public final class BeyondLocalDlcRuleConfigDataOuterClass extends com.google.pro
 
     private int bitField0_;
     public static final int DBGCAEBNCEE_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalFreeDlcConfigDataOuterClass.BeyondLocalFreeDlcConfigData> dBGCAEBNCEE_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalFreeDlcConfigDataOuterClass.BeyondLocalFreeDlcConfigData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalFreeDlcConfigDataOuterClass.BeyondLocalFreeDlcConfigData> dBGCAEBNCEE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalFreeDlcConfigDataOuterClass.BeyondLocalFreeDlcConfigData.class);
     /**
      * <code>repeated .BeyondLocalFreeDlcConfigData DBGCAEBNCEE = 1;</code>
      */
@@ -206,8 +206,8 @@ public final class BeyondLocalDlcRuleConfigDataOuterClass extends com.google.pro
     }
 
     public static final int HDHKLBMAACJ_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalPaidDlcConfigDataOuterClass.BeyondLocalPaidDlcConfigData> hDHKLBMAACJ_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalPaidDlcConfigDataOuterClass.BeyondLocalPaidDlcConfigData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalPaidDlcConfigDataOuterClass.BeyondLocalPaidDlcConfigData> hDHKLBMAACJ_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPaidDlcConfigDataOuterClass.BeyondLocalPaidDlcConfigData.class);
     /**
      * <code>repeated .BeyondLocalPaidDlcConfigData HDHKLBMAACJ = 2;</code>
      */
@@ -268,8 +268,8 @@ public final class BeyondLocalDlcRuleConfigDataOuterClass extends com.google.pro
     }
 
     public static final int ODOIBFMHDOF_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalRewardDlcConfigDataOuterClass.BeyondLocalRewardDlcConfigData> oDOIBFMHDOF_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalRewardDlcConfigDataOuterClass.BeyondLocalRewardDlcConfigData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalRewardDlcConfigDataOuterClass.BeyondLocalRewardDlcConfigData> oDOIBFMHDOF_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRewardDlcConfigDataOuterClass.BeyondLocalRewardDlcConfigData.class);
     /**
      * <code>repeated .BeyondLocalRewardDlcConfigData ODOIBFMHDOF = 4;</code>
      */
@@ -563,14 +563,14 @@ public final class BeyondLocalDlcRuleConfigDataOuterClass extends com.google.pro
         super.clear();
         bitField0_ = 0;
         if (dBGCAEBNCEEBuilder_ == null) {
-          dBGCAEBNCEE_ = emptyList(emu.grasscutter.net.proto.BeyondLocalFreeDlcConfigDataOuterClass.BeyondLocalFreeDlcConfigData.class);
+          dBGCAEBNCEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalFreeDlcConfigDataOuterClass.BeyondLocalFreeDlcConfigData.class);
         } else {
           dBGCAEBNCEE_ = null;
           dBGCAEBNCEEBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         if (hDHKLBMAACJBuilder_ == null) {
-          hDHKLBMAACJ_ = emptyList(emu.grasscutter.net.proto.BeyondLocalPaidDlcConfigDataOuterClass.BeyondLocalPaidDlcConfigData.class);
+          hDHKLBMAACJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPaidDlcConfigDataOuterClass.BeyondLocalPaidDlcConfigData.class);
         } else {
           hDHKLBMAACJ_ = null;
           hDHKLBMAACJBuilder_.clear();
@@ -578,7 +578,7 @@ public final class BeyondLocalDlcRuleConfigDataOuterClass extends com.google.pro
         bitField0_ = (bitField0_ & ~0x00000002);;
         jIGIMOJGEGB_ = false;
         if (oDOIBFMHDOFBuilder_ == null) {
-          oDOIBFMHDOF_ = emptyList(emu.grasscutter.net.proto.BeyondLocalRewardDlcConfigDataOuterClass.BeyondLocalRewardDlcConfigData.class);
+          oDOIBFMHDOF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRewardDlcConfigDataOuterClass.BeyondLocalRewardDlcConfigData.class);
         } else {
           oDOIBFMHDOF_ = null;
           oDOIBFMHDOFBuilder_.clear();
@@ -623,7 +623,7 @@ public final class BeyondLocalDlcRuleConfigDataOuterClass extends com.google.pro
           dBGCAEBNCEE_.makeImmutable();
           result.dBGCAEBNCEE_ = dBGCAEBNCEE_;
         } else {
-          result.dBGCAEBNCEE_ = dBGCAEBNCEEBuilder_.buildProtobufList();
+          result.dBGCAEBNCEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dBGCAEBNCEEBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -631,7 +631,7 @@ public final class BeyondLocalDlcRuleConfigDataOuterClass extends com.google.pro
           hDHKLBMAACJ_.makeImmutable();
           result.hDHKLBMAACJ_ = hDHKLBMAACJ_;
         } else {
-          result.hDHKLBMAACJ_ = hDHKLBMAACJBuilder_.buildProtobufList();
+          result.hDHKLBMAACJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hDHKLBMAACJBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -643,7 +643,7 @@ public final class BeyondLocalDlcRuleConfigDataOuterClass extends com.google.pro
           oDOIBFMHDOF_.makeImmutable();
           result.oDOIBFMHDOF_ = oDOIBFMHDOF_;
         } else {
-          result.oDOIBFMHDOF_ = oDOIBFMHDOFBuilder_.buildProtobufList();
+          result.oDOIBFMHDOF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oDOIBFMHDOFBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -836,11 +836,11 @@ public final class BeyondLocalDlcRuleConfigDataOuterClass extends com.google.pro
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalFreeDlcConfigDataOuterClass.BeyondLocalFreeDlcConfigData> dBGCAEBNCEE_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalFreeDlcConfigDataOuterClass.BeyondLocalFreeDlcConfigData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalFreeDlcConfigDataOuterClass.BeyondLocalFreeDlcConfigData> dBGCAEBNCEE_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalFreeDlcConfigDataOuterClass.BeyondLocalFreeDlcConfigData.class);
       private void ensureDBGCAEBNCEEIsMutable() {
         if (!dBGCAEBNCEE_.isModifiable()) {
-          dBGCAEBNCEE_ = makeMutableCopy(dBGCAEBNCEE_);
+          dBGCAEBNCEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dBGCAEBNCEE_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -958,7 +958,7 @@ public final class BeyondLocalDlcRuleConfigDataOuterClass extends com.google.pro
       public Builder addAllDBGCAEBNCEE(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalFreeDlcConfigDataOuterClass.BeyondLocalFreeDlcConfigData> values) {
         if (dBGCAEBNCEEBuilder_ == null) {
-          dBGCAEBNCEE_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dBGCAEBNCEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dBGCAEBNCEE_, values);
         } else {
           dBGCAEBNCEEBuilder_.addAllMessages(values);
@@ -974,7 +974,7 @@ public final class BeyondLocalDlcRuleConfigDataOuterClass extends com.google.pro
        */
       public Builder clearDBGCAEBNCEE() {
         if (dBGCAEBNCEEBuilder_ == null) {
-          dBGCAEBNCEE_ = emptyList(emu.grasscutter.net.proto.BeyondLocalFreeDlcConfigDataOuterClass.BeyondLocalFreeDlcConfigData.class);
+          dBGCAEBNCEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalFreeDlcConfigDataOuterClass.BeyondLocalFreeDlcConfigData.class);
         } else {
           dBGCAEBNCEEBuilder_.clear();
         }
@@ -1070,11 +1070,11 @@ public final class BeyondLocalDlcRuleConfigDataOuterClass extends com.google.pro
         return dBGCAEBNCEEBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalPaidDlcConfigDataOuterClass.BeyondLocalPaidDlcConfigData> hDHKLBMAACJ_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalPaidDlcConfigDataOuterClass.BeyondLocalPaidDlcConfigData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalPaidDlcConfigDataOuterClass.BeyondLocalPaidDlcConfigData> hDHKLBMAACJ_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPaidDlcConfigDataOuterClass.BeyondLocalPaidDlcConfigData.class);
       private void ensureHDHKLBMAACJIsMutable() {
         if (!hDHKLBMAACJ_.isModifiable()) {
-          hDHKLBMAACJ_ = makeMutableCopy(hDHKLBMAACJ_);
+          hDHKLBMAACJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hDHKLBMAACJ_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1192,7 +1192,7 @@ public final class BeyondLocalDlcRuleConfigDataOuterClass extends com.google.pro
       public Builder addAllHDHKLBMAACJ(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalPaidDlcConfigDataOuterClass.BeyondLocalPaidDlcConfigData> values) {
         if (hDHKLBMAACJBuilder_ == null) {
-          hDHKLBMAACJ_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          hDHKLBMAACJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               hDHKLBMAACJ_, values);
         } else {
           hDHKLBMAACJBuilder_.addAllMessages(values);
@@ -1208,7 +1208,7 @@ public final class BeyondLocalDlcRuleConfigDataOuterClass extends com.google.pro
        */
       public Builder clearHDHKLBMAACJ() {
         if (hDHKLBMAACJBuilder_ == null) {
-          hDHKLBMAACJ_ = emptyList(emu.grasscutter.net.proto.BeyondLocalPaidDlcConfigDataOuterClass.BeyondLocalPaidDlcConfigData.class);
+          hDHKLBMAACJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPaidDlcConfigDataOuterClass.BeyondLocalPaidDlcConfigData.class);
         } else {
           hDHKLBMAACJBuilder_.clear();
         }
@@ -1336,11 +1336,11 @@ public final class BeyondLocalDlcRuleConfigDataOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalRewardDlcConfigDataOuterClass.BeyondLocalRewardDlcConfigData> oDOIBFMHDOF_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalRewardDlcConfigDataOuterClass.BeyondLocalRewardDlcConfigData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalRewardDlcConfigDataOuterClass.BeyondLocalRewardDlcConfigData> oDOIBFMHDOF_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRewardDlcConfigDataOuterClass.BeyondLocalRewardDlcConfigData.class);
       private void ensureODOIBFMHDOFIsMutable() {
         if (!oDOIBFMHDOF_.isModifiable()) {
-          oDOIBFMHDOF_ = makeMutableCopy(oDOIBFMHDOF_);
+          oDOIBFMHDOF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oDOIBFMHDOF_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1458,7 +1458,7 @@ public final class BeyondLocalDlcRuleConfigDataOuterClass extends com.google.pro
       public Builder addAllODOIBFMHDOF(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalRewardDlcConfigDataOuterClass.BeyondLocalRewardDlcConfigData> values) {
         if (oDOIBFMHDOFBuilder_ == null) {
-          oDOIBFMHDOF_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          oDOIBFMHDOF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               oDOIBFMHDOF_, values);
         } else {
           oDOIBFMHDOFBuilder_.addAllMessages(values);
@@ -1474,7 +1474,7 @@ public final class BeyondLocalDlcRuleConfigDataOuterClass extends com.google.pro
        */
       public Builder clearODOIBFMHDOF() {
         if (oDOIBFMHDOFBuilder_ == null) {
-          oDOIBFMHDOF_ = emptyList(emu.grasscutter.net.proto.BeyondLocalRewardDlcConfigDataOuterClass.BeyondLocalRewardDlcConfigData.class);
+          oDOIBFMHDOF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRewardDlcConfigDataOuterClass.BeyondLocalRewardDlcConfigData.class);
         } else {
           oDOIBFMHDOFBuilder_.clear();
         }

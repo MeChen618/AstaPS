@@ -105,8 +105,8 @@ public final class InstructionNodeFunctionConfigOuterClass extends com.google.pr
       super(builder);
     }
     private InstructionNodeFunctionConfig() {
-      nPOJNCLMPGO_ = emptyIntList();
-      kNEMIKFNFDC_ = emptyList(emu.grasscutter.net.proto.InstructionNodeAudioFunctionConfigOuterClass.InstructionNodeAudioFunctionConfig.class);
+      nPOJNCLMPGO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      kNEMIKFNFDC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeAudioFunctionConfigOuterClass.InstructionNodeAudioFunctionConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -129,9 +129,8 @@ public final class InstructionNodeFunctionConfigOuterClass extends com.google.pr
 
     private int bitField0_;
     public static final int NPOJNCLMPGO_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList nPOJNCLMPGO_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList nPOJNCLMPGO_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
         emu.grasscutter.net.proto.InstructionNodeFunctionKindOuterClass.InstructionNodeFunctionKind> nPOJNCLMPGO_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -188,8 +187,8 @@ public final class InstructionNodeFunctionConfigOuterClass extends com.google.pr
     private int nPOJNCLMPGOMemoizedSerializedSize;
 
     public static final int KNEMIKFNFDC_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionNodeAudioFunctionConfigOuterClass.InstructionNodeAudioFunctionConfig> kNEMIKFNFDC_ =
-        emptyList(emu.grasscutter.net.proto.InstructionNodeAudioFunctionConfigOuterClass.InstructionNodeAudioFunctionConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionNodeAudioFunctionConfigOuterClass.InstructionNodeAudioFunctionConfig> kNEMIKFNFDC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeAudioFunctionConfigOuterClass.InstructionNodeAudioFunctionConfig.class);
     /**
      * <code>repeated .InstructionNodeAudioFunctionConfig KNEMIKFNFDC = 3;</code>
      */
@@ -465,9 +464,9 @@ public final class InstructionNodeFunctionConfigOuterClass extends com.google.pr
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        nPOJNCLMPGO_ = emptyIntList();
+        nPOJNCLMPGO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (kNEMIKFNFDCBuilder_ == null) {
-          kNEMIKFNFDC_ = emptyList(emu.grasscutter.net.proto.InstructionNodeAudioFunctionConfigOuterClass.InstructionNodeAudioFunctionConfig.class);
+          kNEMIKFNFDC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeAudioFunctionConfigOuterClass.InstructionNodeAudioFunctionConfig.class);
         } else {
           kNEMIKFNFDC_ = null;
           kNEMIKFNFDCBuilder_.clear();
@@ -516,7 +515,7 @@ public final class InstructionNodeFunctionConfigOuterClass extends com.google.pr
           kNEMIKFNFDC_.makeImmutable();
           result.kNEMIKFNFDC_ = kNEMIKFNFDC_;
         } else {
-          result.kNEMIKFNFDC_ = kNEMIKFNFDCBuilder_.buildProtobufList();
+          result.kNEMIKFNFDC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kNEMIKFNFDCBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -645,10 +644,10 @@ public final class InstructionNodeFunctionConfigOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList nPOJNCLMPGO_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList nPOJNCLMPGO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureNPOJNCLMPGOIsMutable(int capacity) {
         if (!nPOJNCLMPGO_.isModifiable()) {
-          nPOJNCLMPGO_ = makeMutableCopy(nPOJNCLMPGO_, capacity);
+          nPOJNCLMPGO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nPOJNCLMPGO_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -722,7 +721,7 @@ public final class InstructionNodeFunctionConfigOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearNPOJNCLMPGO() {
-        nPOJNCLMPGO_ = emptyIntList();
+        nPOJNCLMPGO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -783,11 +782,11 @@ public final class InstructionNodeFunctionConfigOuterClass extends com.google.pr
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionNodeAudioFunctionConfigOuterClass.InstructionNodeAudioFunctionConfig> kNEMIKFNFDC_ =
-          emptyList(emu.grasscutter.net.proto.InstructionNodeAudioFunctionConfigOuterClass.InstructionNodeAudioFunctionConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionNodeAudioFunctionConfigOuterClass.InstructionNodeAudioFunctionConfig> kNEMIKFNFDC_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeAudioFunctionConfigOuterClass.InstructionNodeAudioFunctionConfig.class);
       private void ensureKNEMIKFNFDCIsMutable() {
         if (!kNEMIKFNFDC_.isModifiable()) {
-          kNEMIKFNFDC_ = makeMutableCopy(kNEMIKFNFDC_);
+          kNEMIKFNFDC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kNEMIKFNFDC_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -905,7 +904,7 @@ public final class InstructionNodeFunctionConfigOuterClass extends com.google.pr
       public Builder addAllKNEMIKFNFDC(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InstructionNodeAudioFunctionConfigOuterClass.InstructionNodeAudioFunctionConfig> values) {
         if (kNEMIKFNFDCBuilder_ == null) {
-          kNEMIKFNFDC_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          kNEMIKFNFDC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               kNEMIKFNFDC_, values);
         } else {
           kNEMIKFNFDCBuilder_.addAllMessages(values);
@@ -921,7 +920,7 @@ public final class InstructionNodeFunctionConfigOuterClass extends com.google.pr
        */
       public Builder clearKNEMIKFNFDC() {
         if (kNEMIKFNFDCBuilder_ == null) {
-          kNEMIKFNFDC_ = emptyList(emu.grasscutter.net.proto.InstructionNodeAudioFunctionConfigOuterClass.InstructionNodeAudioFunctionConfig.class);
+          kNEMIKFNFDC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeAudioFunctionConfigOuterClass.InstructionNodeAudioFunctionConfig.class);
         } else {
           kNEMIKFNFDCBuilder_.clear();
         }

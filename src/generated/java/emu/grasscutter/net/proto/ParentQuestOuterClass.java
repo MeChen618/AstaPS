@@ -260,10 +260,10 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private ParentQuest() {
-      childQuestList_ = emptyList(emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.class);
-      questVar_ = emptyIntList();
-      inferencePageList_ = emptyList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.class);
-      eNNDOGFHAEF_ = emptyList(emu.grasscutter.net.proto.FleurFairGallerySettleInfoOuterClass.FleurFairGallerySettleInfo.class);
+      childQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.class);
+      questVar_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      inferencePageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.class);
+      eNNDOGFHAEF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FleurFairGallerySettleInfoOuterClass.FleurFairGallerySettleInfo.class);
       videoKey1_ = "";
       videoKey2_ = "";
     }
@@ -300,8 +300,8 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int CHILD_QUEST_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest> childQuestList_ =
-        emptyList(emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest> childQuestList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.class);
     /**
      * <code>repeated .ChildQuest child_quest_list = 1;</code>
      */
@@ -362,9 +362,8 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int QUEST_VAR_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList questVar_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList questVar_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 quest_var = 3;</code>
      * @return A list containing the questVar.
@@ -403,8 +402,8 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int INFERENCE_PAGE_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo> inferencePageList_ =
-        emptyList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo> inferencePageList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.class);
     /**
      * <code>repeated .InferencePageInfo inference_page_list = 5;</code>
      */
@@ -476,8 +475,8 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int ENNDOGFHAEF_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FleurFairGallerySettleInfoOuterClass.FleurFairGallerySettleInfo> eNNDOGFHAEF_ =
-        emptyList(emu.grasscutter.net.proto.FleurFairGallerySettleInfoOuterClass.FleurFairGallerySettleInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FleurFairGallerySettleInfoOuterClass.FleurFairGallerySettleInfo> eNNDOGFHAEF_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FleurFairGallerySettleInfoOuterClass.FleurFairGallerySettleInfo.class);
     /**
      * <code>repeated .FleurFairGallerySettleInfo ENNDOGFHAEF = 8;</code>
      */
@@ -1206,17 +1205,17 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         if (childQuestListBuilder_ == null) {
-          childQuestList_ = emptyList(emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.class);
+          childQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.class);
         } else {
           childQuestList_ = null;
           childQuestListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
         acceptTime_ = 0;
-        questVar_ = emptyIntList();
+        questVar_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         questVarSeq_ = 0;
         if (inferencePageListBuilder_ == null) {
-          inferencePageList_ = emptyList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.class);
+          inferencePageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.class);
         } else {
           inferencePageList_ = null;
           inferencePageListBuilder_.clear();
@@ -1225,7 +1224,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         IsFocusMode_ = false;
         isRandom_ = false;
         if (eNNDOGFHAEFBuilder_ == null) {
-          eNNDOGFHAEF_ = emptyList(emu.grasscutter.net.proto.FleurFairGallerySettleInfoOuterClass.FleurFairGallerySettleInfo.class);
+          eNNDOGFHAEF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FleurFairGallerySettleInfoOuterClass.FleurFairGallerySettleInfo.class);
         } else {
           eNNDOGFHAEF_ = null;
           eNNDOGFHAEFBuilder_.clear();
@@ -1288,7 +1287,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
           childQuestList_.makeImmutable();
           result.childQuestList_ = childQuestList_;
         } else {
-          result.childQuestList_ = childQuestListBuilder_.buildProtobufList();
+          result.childQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(childQuestListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -1308,7 +1307,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
           inferencePageList_.makeImmutable();
           result.inferencePageList_ = inferencePageList_;
         } else {
-          result.inferencePageList_ = inferencePageListBuilder_.buildProtobufList();
+          result.inferencePageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(inferencePageListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -1324,7 +1323,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
           eNNDOGFHAEF_.makeImmutable();
           result.eNNDOGFHAEF_ = eNNDOGFHAEF_;
         } else {
-          result.eNNDOGFHAEF_ = eNNDOGFHAEFBuilder_.buildProtobufList();
+          result.eNNDOGFHAEF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eNNDOGFHAEFBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
@@ -1670,11 +1669,11 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest> childQuestList_ =
-          emptyList(emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest> childQuestList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.class);
       private void ensureChildQuestListIsMutable() {
         if (!childQuestList_.isModifiable()) {
-          childQuestList_ = makeMutableCopy(childQuestList_);
+          childQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(childQuestList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1792,7 +1791,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllChildQuestList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest> values) {
         if (childQuestListBuilder_ == null) {
-          childQuestList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          childQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               childQuestList_, values);
         } else {
           childQuestListBuilder_.addAllMessages(values);
@@ -1808,7 +1807,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearChildQuestList() {
         if (childQuestListBuilder_ == null) {
-          childQuestList_ = emptyList(emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.class);
+          childQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChildQuestOuterClass.ChildQuest.class);
         } else {
           childQuestListBuilder_.clear();
         }
@@ -1936,10 +1935,10 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList questVar_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList questVar_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureQuestVarIsMutable(int capacity) {
         if (!questVar_.isModifiable()) {
-          questVar_ = makeMutableCopy(questVar_, capacity);
+          questVar_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(questVar_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -2014,7 +2013,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearQuestVar() {
-        questVar_ = emptyIntList();
+        questVar_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
@@ -2052,11 +2051,11 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo> inferencePageList_ =
-          emptyList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo> inferencePageList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.class);
       private void ensureInferencePageListIsMutable() {
         if (!inferencePageList_.isModifiable()) {
-          inferencePageList_ = makeMutableCopy(inferencePageList_);
+          inferencePageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(inferencePageList_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -2174,7 +2173,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllInferencePageList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo> values) {
         if (inferencePageListBuilder_ == null) {
-          inferencePageList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          inferencePageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               inferencePageList_, values);
         } else {
           inferencePageListBuilder_.addAllMessages(values);
@@ -2190,7 +2189,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearInferencePageList() {
         if (inferencePageListBuilder_ == null) {
-          inferencePageList_ = emptyList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.class);
+          inferencePageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.class);
         } else {
           inferencePageListBuilder_.clear();
         }
@@ -2350,11 +2349,11 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FleurFairGallerySettleInfoOuterClass.FleurFairGallerySettleInfo> eNNDOGFHAEF_ =
-          emptyList(emu.grasscutter.net.proto.FleurFairGallerySettleInfoOuterClass.FleurFairGallerySettleInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FleurFairGallerySettleInfoOuterClass.FleurFairGallerySettleInfo> eNNDOGFHAEF_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FleurFairGallerySettleInfoOuterClass.FleurFairGallerySettleInfo.class);
       private void ensureENNDOGFHAEFIsMutable() {
         if (!eNNDOGFHAEF_.isModifiable()) {
-          eNNDOGFHAEF_ = makeMutableCopy(eNNDOGFHAEF_);
+          eNNDOGFHAEF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eNNDOGFHAEF_);
         }
         bitField0_ |= 0x00000100;
       }
@@ -2472,7 +2471,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllENNDOGFHAEF(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FleurFairGallerySettleInfoOuterClass.FleurFairGallerySettleInfo> values) {
         if (eNNDOGFHAEFBuilder_ == null) {
-          eNNDOGFHAEF_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          eNNDOGFHAEF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               eNNDOGFHAEF_, values);
         } else {
           eNNDOGFHAEFBuilder_.addAllMessages(values);
@@ -2488,7 +2487,7 @@ public final class ParentQuestOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearENNDOGFHAEF() {
         if (eNNDOGFHAEFBuilder_ == null) {
-          eNNDOGFHAEF_ = emptyList(emu.grasscutter.net.proto.FleurFairGallerySettleInfoOuterClass.FleurFairGallerySettleInfo.class);
+          eNNDOGFHAEF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FleurFairGallerySettleInfoOuterClass.FleurFairGallerySettleInfo.class);
         } else {
           eNNDOGFHAEFBuilder_.clear();
         }

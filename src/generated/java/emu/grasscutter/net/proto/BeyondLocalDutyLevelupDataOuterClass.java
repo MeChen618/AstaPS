@@ -106,7 +106,7 @@ public final class BeyondLocalDutyLevelupDataOuterClass extends com.google.proto
       super(builder);
     }
     private BeyondLocalDutyLevelupData() {
-      eAEECBDPEJO_ = emptyList(emu.grasscutter.net.proto.BeyondLocalDutyLevelUpExpCurveElementDataOuterClass.BeyondLocalDutyLevelUpExpCurveElementData.class);
+      eAEECBDPEJO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDutyLevelUpExpCurveElementDataOuterClass.BeyondLocalDutyLevelUpExpCurveElementData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -184,8 +184,8 @@ public final class BeyondLocalDutyLevelupDataOuterClass extends com.google.proto
     }
 
     public static final int EAEECBDPEJO_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalDutyLevelUpExpCurveElementDataOuterClass.BeyondLocalDutyLevelUpExpCurveElementData> eAEECBDPEJO_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalDutyLevelUpExpCurveElementDataOuterClass.BeyondLocalDutyLevelUpExpCurveElementData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalDutyLevelUpExpCurveElementDataOuterClass.BeyondLocalDutyLevelUpExpCurveElementData> eAEECBDPEJO_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDutyLevelUpExpCurveElementDataOuterClass.BeyondLocalDutyLevelUpExpCurveElementData.class);
     /**
      * <code>repeated .BeyondLocalDutyLevelUpExpCurveElementData EAEECBDPEJO = 6;</code>
      */
@@ -495,7 +495,7 @@ public final class BeyondLocalDutyLevelupDataOuterClass extends com.google.proto
         bCBIKOKCGEL_ = 0;
         pFBIMKAHJDD_ = 0;
         if (eAEECBDPEJOBuilder_ == null) {
-          eAEECBDPEJO_ = emptyList(emu.grasscutter.net.proto.BeyondLocalDutyLevelUpExpCurveElementDataOuterClass.BeyondLocalDutyLevelUpExpCurveElementData.class);
+          eAEECBDPEJO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDutyLevelUpExpCurveElementDataOuterClass.BeyondLocalDutyLevelUpExpCurveElementData.class);
         } else {
           eAEECBDPEJO_ = null;
           eAEECBDPEJOBuilder_.clear();
@@ -560,7 +560,7 @@ public final class BeyondLocalDutyLevelupDataOuterClass extends com.google.proto
           eAEECBDPEJO_.makeImmutable();
           result.eAEECBDPEJO_ = eAEECBDPEJO_;
         } else {
-          result.eAEECBDPEJO_ = eAEECBDPEJOBuilder_.buildProtobufList();
+          result.eAEECBDPEJO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eAEECBDPEJOBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -861,11 +861,11 @@ public final class BeyondLocalDutyLevelupDataOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalDutyLevelUpExpCurveElementDataOuterClass.BeyondLocalDutyLevelUpExpCurveElementData> eAEECBDPEJO_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalDutyLevelUpExpCurveElementDataOuterClass.BeyondLocalDutyLevelUpExpCurveElementData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalDutyLevelUpExpCurveElementDataOuterClass.BeyondLocalDutyLevelUpExpCurveElementData> eAEECBDPEJO_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDutyLevelUpExpCurveElementDataOuterClass.BeyondLocalDutyLevelUpExpCurveElementData.class);
       private void ensureEAEECBDPEJOIsMutable() {
         if (!eAEECBDPEJO_.isModifiable()) {
-          eAEECBDPEJO_ = makeMutableCopy(eAEECBDPEJO_);
+          eAEECBDPEJO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eAEECBDPEJO_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -983,7 +983,7 @@ public final class BeyondLocalDutyLevelupDataOuterClass extends com.google.proto
       public Builder addAllEAEECBDPEJO(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalDutyLevelUpExpCurveElementDataOuterClass.BeyondLocalDutyLevelUpExpCurveElementData> values) {
         if (eAEECBDPEJOBuilder_ == null) {
-          eAEECBDPEJO_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          eAEECBDPEJO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               eAEECBDPEJO_, values);
         } else {
           eAEECBDPEJOBuilder_.addAllMessages(values);
@@ -999,7 +999,7 @@ public final class BeyondLocalDutyLevelupDataOuterClass extends com.google.proto
        */
       public Builder clearEAEECBDPEJO() {
         if (eAEECBDPEJOBuilder_ == null) {
-          eAEECBDPEJO_ = emptyList(emu.grasscutter.net.proto.BeyondLocalDutyLevelUpExpCurveElementDataOuterClass.BeyondLocalDutyLevelUpExpCurveElementData.class);
+          eAEECBDPEJO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDutyLevelUpExpCurveElementDataOuterClass.BeyondLocalDutyLevelUpExpCurveElementData.class);
         } else {
           eAEECBDPEJOBuilder_.clear();
         }

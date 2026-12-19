@@ -99,7 +99,7 @@ public final class BeyondLocalLevelConfigTeamDataOuterClass extends com.google.p
       super(builder);
     }
     private BeyondLocalLevelConfigTeamData() {
-      aGMGADJLACG_ = emptyIntList();
+      aGMGADJLACG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -155,9 +155,8 @@ public final class BeyondLocalLevelConfigTeamDataOuterClass extends com.google.p
     }
 
     public static final int AGMGADJLACG_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aGMGADJLACG_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList aGMGADJLACG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 AGMGADJLACG = 4;</code>
      * @return A list containing the aGMGADJLACG.
@@ -477,7 +476,7 @@ public final class BeyondLocalLevelConfigTeamDataOuterClass extends com.google.p
         id_ = 0;
         oEMGOBGPKOB_ = false;
         minRangePlayer_ = 0;
-        aGMGADJLACG_ = emptyIntList();
+        aGMGADJLACG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         playerCountType_ = 0;
         maxRangePlayerInEditor_ = 0;
         return this;
@@ -758,10 +757,10 @@ public final class BeyondLocalLevelConfigTeamDataOuterClass extends com.google.p
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList aGMGADJLACG_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList aGMGADJLACG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAGMGADJLACGIsMutable(int capacity) {
         if (!aGMGADJLACG_.isModifiable()) {
-          aGMGADJLACG_ = makeMutableCopy(aGMGADJLACG_, capacity);
+          aGMGADJLACG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aGMGADJLACG_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -836,7 +835,7 @@ public final class BeyondLocalLevelConfigTeamDataOuterClass extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearAGMGADJLACG() {
-        aGMGADJLACG_ = emptyIntList();
+        aGMGADJLACG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

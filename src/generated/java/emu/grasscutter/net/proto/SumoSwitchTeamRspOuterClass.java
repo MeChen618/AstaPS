@@ -106,7 +106,7 @@ public final class SumoSwitchTeamRspOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private SumoSwitchTeamRsp() {
-      dungeonTeamList_ = emptyList(emu.grasscutter.net.proto.SumoDungeonTeamOuterClass.SumoDungeonTeam.class);
+      dungeonTeamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SumoDungeonTeamOuterClass.SumoDungeonTeam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -173,8 +173,8 @@ public final class SumoSwitchTeamRspOuterClass extends com.google.protobuf.Gener
     }
 
     public static final int DUNGEON_TEAM_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SumoDungeonTeamOuterClass.SumoDungeonTeam> dungeonTeamList_ =
-        emptyList(emu.grasscutter.net.proto.SumoDungeonTeamOuterClass.SumoDungeonTeam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SumoDungeonTeamOuterClass.SumoDungeonTeam> dungeonTeamList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SumoDungeonTeamOuterClass.SumoDungeonTeam.class);
     /**
      * <code>repeated .SumoDungeonTeam dungeon_team_list = 5;</code>
      */
@@ -494,7 +494,7 @@ public final class SumoSwitchTeamRspOuterClass extends com.google.protobuf.Gener
         stageId_ = 0;
         lOOBJJIFLLE_ = 0;
         if (dungeonTeamListBuilder_ == null) {
-          dungeonTeamList_ = emptyList(emu.grasscutter.net.proto.SumoDungeonTeamOuterClass.SumoDungeonTeam.class);
+          dungeonTeamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SumoDungeonTeamOuterClass.SumoDungeonTeam.class);
         } else {
           dungeonTeamList_ = null;
           dungeonTeamListBuilder_.clear();
@@ -556,7 +556,7 @@ public final class SumoSwitchTeamRspOuterClass extends com.google.protobuf.Gener
           dungeonTeamList_.makeImmutable();
           result.dungeonTeamList_ = dungeonTeamList_;
         } else {
-          result.dungeonTeamList_ = dungeonTeamListBuilder_.buildProtobufList();
+          result.dungeonTeamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dungeonTeamListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -829,11 +829,11 @@ public final class SumoSwitchTeamRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SumoDungeonTeamOuterClass.SumoDungeonTeam> dungeonTeamList_ =
-          emptyList(emu.grasscutter.net.proto.SumoDungeonTeamOuterClass.SumoDungeonTeam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SumoDungeonTeamOuterClass.SumoDungeonTeam> dungeonTeamList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SumoDungeonTeamOuterClass.SumoDungeonTeam.class);
       private void ensureDungeonTeamListIsMutable() {
         if (!dungeonTeamList_.isModifiable()) {
-          dungeonTeamList_ = makeMutableCopy(dungeonTeamList_);
+          dungeonTeamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dungeonTeamList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -951,7 +951,7 @@ public final class SumoSwitchTeamRspOuterClass extends com.google.protobuf.Gener
       public Builder addAllDungeonTeamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SumoDungeonTeamOuterClass.SumoDungeonTeam> values) {
         if (dungeonTeamListBuilder_ == null) {
-          dungeonTeamList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dungeonTeamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dungeonTeamList_, values);
         } else {
           dungeonTeamListBuilder_.addAllMessages(values);
@@ -967,7 +967,7 @@ public final class SumoSwitchTeamRspOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearDungeonTeamList() {
         if (dungeonTeamListBuilder_ == null) {
-          dungeonTeamList_ = emptyList(emu.grasscutter.net.proto.SumoDungeonTeamOuterClass.SumoDungeonTeam.class);
+          dungeonTeamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SumoDungeonTeamOuterClass.SumoDungeonTeam.class);
         } else {
           dungeonTeamListBuilder_.clear();
         }

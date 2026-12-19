@@ -100,8 +100,8 @@ public final class PBNavMeshTileOuterClass extends com.google.protobuf.Generated
       super(builder);
     }
     private PBNavMeshTile() {
-      vecs_ = emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
-      polys_ = emptyList(emu.grasscutter.net.proto.PBNavMeshPolyOuterClass.PBNavMeshPoly.class);
+      vecs_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+      polys_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PBNavMeshPolyOuterClass.PBNavMeshPoly.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -124,8 +124,8 @@ public final class PBNavMeshTileOuterClass extends com.google.protobuf.Generated
 
     private int bitField0_;
     public static final int VECS_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.VectorOuterClass.Vector> vecs_ =
-        emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.VectorOuterClass.Vector> vecs_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
     /**
      * <code>repeated .Vector vecs = 2;</code>
      */
@@ -175,8 +175,8 @@ public final class PBNavMeshTileOuterClass extends com.google.protobuf.Generated
     }
 
     public static final int POLYS_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PBNavMeshPolyOuterClass.PBNavMeshPoly> polys_ =
-        emptyList(emu.grasscutter.net.proto.PBNavMeshPolyOuterClass.PBNavMeshPoly.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PBNavMeshPolyOuterClass.PBNavMeshPoly> polys_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PBNavMeshPolyOuterClass.PBNavMeshPoly.class);
     /**
      * <code>repeated .PBNavMeshPoly polys = 8;</code>
      */
@@ -442,14 +442,14 @@ public final class PBNavMeshTileOuterClass extends com.google.protobuf.Generated
         super.clear();
         bitField0_ = 0;
         if (vecsBuilder_ == null) {
-          vecs_ = emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+          vecs_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
         } else {
           vecs_ = null;
           vecsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         if (polysBuilder_ == null) {
-          polys_ = emptyList(emu.grasscutter.net.proto.PBNavMeshPolyOuterClass.PBNavMeshPoly.class);
+          polys_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PBNavMeshPolyOuterClass.PBNavMeshPoly.class);
         } else {
           polys_ = null;
           polysBuilder_.clear();
@@ -494,7 +494,7 @@ public final class PBNavMeshTileOuterClass extends com.google.protobuf.Generated
           vecs_.makeImmutable();
           result.vecs_ = vecs_;
         } else {
-          result.vecs_ = vecsBuilder_.buildProtobufList();
+          result.vecs_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(vecsBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class PBNavMeshTileOuterClass extends com.google.protobuf.Generated
           polys_.makeImmutable();
           result.polys_ = polys_;
         } else {
-          result.polys_ = polysBuilder_.buildProtobufList();
+          result.polys_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(polysBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -645,11 +645,11 @@ public final class PBNavMeshTileOuterClass extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.VectorOuterClass.Vector> vecs_ =
-          emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.VectorOuterClass.Vector> vecs_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
       private void ensureVecsIsMutable() {
         if (!vecs_.isModifiable()) {
-          vecs_ = makeMutableCopy(vecs_);
+          vecs_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(vecs_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -767,7 +767,7 @@ public final class PBNavMeshTileOuterClass extends com.google.protobuf.Generated
       public Builder addAllVecs(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.VectorOuterClass.Vector> values) {
         if (vecsBuilder_ == null) {
-          vecs_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          vecs_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               vecs_, values);
         } else {
           vecsBuilder_.addAllMessages(values);
@@ -783,7 +783,7 @@ public final class PBNavMeshTileOuterClass extends com.google.protobuf.Generated
        */
       public Builder clearVecs() {
         if (vecsBuilder_ == null) {
-          vecs_ = emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+          vecs_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
         } else {
           vecsBuilder_.clear();
         }
@@ -879,11 +879,11 @@ public final class PBNavMeshTileOuterClass extends com.google.protobuf.Generated
         return vecsBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PBNavMeshPolyOuterClass.PBNavMeshPoly> polys_ =
-          emptyList(emu.grasscutter.net.proto.PBNavMeshPolyOuterClass.PBNavMeshPoly.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PBNavMeshPolyOuterClass.PBNavMeshPoly> polys_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PBNavMeshPolyOuterClass.PBNavMeshPoly.class);
       private void ensurePolysIsMutable() {
         if (!polys_.isModifiable()) {
-          polys_ = makeMutableCopy(polys_);
+          polys_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(polys_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1001,7 +1001,7 @@ public final class PBNavMeshTileOuterClass extends com.google.protobuf.Generated
       public Builder addAllPolys(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PBNavMeshPolyOuterClass.PBNavMeshPoly> values) {
         if (polysBuilder_ == null) {
-          polys_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          polys_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               polys_, values);
         } else {
           polysBuilder_.addAllMessages(values);
@@ -1017,7 +1017,7 @@ public final class PBNavMeshTileOuterClass extends com.google.protobuf.Generated
        */
       public Builder clearPolys() {
         if (polysBuilder_ == null) {
-          polys_ = emptyList(emu.grasscutter.net.proto.PBNavMeshPolyOuterClass.PBNavMeshPoly.class);
+          polys_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PBNavMeshPolyOuterClass.PBNavMeshPoly.class);
         } else {
           polysBuilder_.clear();
         }

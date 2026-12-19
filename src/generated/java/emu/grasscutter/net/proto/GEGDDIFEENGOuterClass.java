@@ -167,12 +167,12 @@ public final class GEGDDIFEENGOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private GEGDDIFEENG() {
-      mMHOJKFIAIN_ = emptyIntList();
+      mMHOJKFIAIN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       onlineId_ = "";
-      ArtifactIdList_ = emptyIntList();
+      ArtifactIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       XboxGamertag_ = "";
       nickName_ = "";
-      MonsterCardList_ = emptyList(emu.grasscutter.net.proto.MonsterChessCardDetail._MonsterChessCardDetail.class);
+      MonsterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MonsterChessCardDetail._MonsterChessCardDetail.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -195,9 +195,8 @@ public final class GEGDDIFEENGOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int MMHOJKFIAIN_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mMHOJKFIAIN_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mMHOJKFIAIN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 MMHOJKFIAIN = 1;</code>
      * @return A list containing the mMHOJKFIAIN.
@@ -275,9 +274,8 @@ public final class GEGDDIFEENGOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int _ARTIFACT_ID_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList ArtifactIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList ArtifactIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 _artifact_id_list = 5;</code>
      * @return A list containing the artifactIdList.
@@ -417,8 +415,8 @@ public final class GEGDDIFEENGOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int _MONSTER_CARD_LIST_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MonsterChessCardDetail._MonsterChessCardDetail> MonsterCardList_ =
-        emptyList(emu.grasscutter.net.proto.MonsterChessCardDetail._MonsterChessCardDetail.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MonsterChessCardDetail._MonsterChessCardDetail> MonsterCardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MonsterChessCardDetail._MonsterChessCardDetail.class);
     /**
      * <code>repeated ._MonsterChessCardDetail _monster_card_list = 15;</code>
      */
@@ -786,10 +784,10 @@ public final class GEGDDIFEENGOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        mMHOJKFIAIN_ = emptyIntList();
+        mMHOJKFIAIN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         onlineId_ = "";
         MonsterChessTeamNum_ = 0;
-        ArtifactIdList_ = emptyIntList();
+        ArtifactIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         XboxGamertag_ = "";
         nickName_ = "";
         profilePicture_ = null;
@@ -798,7 +796,7 @@ public final class GEGDDIFEENGOuterClass extends com.google.protobuf.GeneratedFi
           profilePictureBuilder_ = null;
         }
         if (MonsterCardListBuilder_ == null) {
-          MonsterCardList_ = emptyList(emu.grasscutter.net.proto.MonsterChessCardDetail._MonsterChessCardDetail.class);
+          MonsterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MonsterChessCardDetail._MonsterChessCardDetail.class);
         } else {
           MonsterCardList_ = null;
           MonsterCardListBuilder_.clear();
@@ -873,7 +871,7 @@ public final class GEGDDIFEENGOuterClass extends com.google.protobuf.GeneratedFi
           MonsterCardList_.makeImmutable();
           result.MonsterCardList_ = MonsterCardList_;
         } else {
-          result.MonsterCardList_ = MonsterCardListBuilder_.buildProtobufList();
+          result.MonsterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(MonsterCardListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1075,10 +1073,10 @@ public final class GEGDDIFEENGOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList mMHOJKFIAIN_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mMHOJKFIAIN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMMHOJKFIAINIsMutable(int capacity) {
         if (!mMHOJKFIAIN_.isModifiable()) {
-          mMHOJKFIAIN_ = makeMutableCopy(mMHOJKFIAIN_, capacity);
+          mMHOJKFIAIN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mMHOJKFIAIN_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1153,7 +1151,7 @@ public final class GEGDDIFEENGOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearMMHOJKFIAIN() {
-        mMHOJKFIAIN_ = emptyIntList();
+        mMHOJKFIAIN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -1263,10 +1261,10 @@ public final class GEGDDIFEENGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList ArtifactIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList ArtifactIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureArtifactIdListIsMutable(int capacity) {
         if (!ArtifactIdList_.isModifiable()) {
-          ArtifactIdList_ = makeMutableCopy(ArtifactIdList_, capacity);
+          ArtifactIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(ArtifactIdList_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1341,7 +1339,7 @@ public final class GEGDDIFEENGOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearArtifactIdList() {
-        ArtifactIdList_ = emptyIntList();
+        ArtifactIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
@@ -1619,11 +1617,11 @@ public final class GEGDDIFEENGOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MonsterChessCardDetail._MonsterChessCardDetail> MonsterCardList_ =
-          emptyList(emu.grasscutter.net.proto.MonsterChessCardDetail._MonsterChessCardDetail.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MonsterChessCardDetail._MonsterChessCardDetail> MonsterCardList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MonsterChessCardDetail._MonsterChessCardDetail.class);
       private void ensureMonsterCardListIsMutable() {
         if (!MonsterCardList_.isModifiable()) {
-          MonsterCardList_ = makeMutableCopy(MonsterCardList_);
+          MonsterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(MonsterCardList_);
         }
         bitField0_ |= 0x00000080;
       }
@@ -1741,7 +1739,7 @@ public final class GEGDDIFEENGOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllMonsterCardList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MonsterChessCardDetail._MonsterChessCardDetail> values) {
         if (MonsterCardListBuilder_ == null) {
-          MonsterCardList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          MonsterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               MonsterCardList_, values);
         } else {
           MonsterCardListBuilder_.addAllMessages(values);
@@ -1757,7 +1755,7 @@ public final class GEGDDIFEENGOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearMonsterCardList() {
         if (MonsterCardListBuilder_ == null) {
-          MonsterCardList_ = emptyList(emu.grasscutter.net.proto.MonsterChessCardDetail._MonsterChessCardDetail.class);
+          MonsterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MonsterChessCardDetail._MonsterChessCardDetail.class);
         } else {
           MonsterCardListBuilder_.clear();
         }

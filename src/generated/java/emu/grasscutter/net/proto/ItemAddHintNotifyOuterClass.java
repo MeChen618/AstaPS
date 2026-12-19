@@ -155,8 +155,8 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private ItemAddHintNotify() {
-      itemList_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
-      overflowTransformedItemList_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+      itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+      overflowTransformedItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -179,8 +179,8 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
 
     private int bitField0_;
     public static final int ITEM_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> itemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> itemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
     /**
      * <code>repeated .ItemHint item_list = 2;</code>
      */
@@ -274,8 +274,8 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
     }
 
     public static final int OVERFLOW_TRANSFORMED_ITEM_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> overflowTransformedItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> overflowTransformedItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
     /**
      * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
      */
@@ -695,7 +695,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         super.clear();
         bitField0_ = 0;
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
         } else {
           itemList_ = null;
           itemListBuilder_.clear();
@@ -706,7 +706,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         reason_ = 0;
         dLMMNPBBHMI_ = false;
         if (overflowTransformedItemListBuilder_ == null) {
-          overflowTransformedItemList_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+          overflowTransformedItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
         } else {
           overflowTransformedItemList_ = null;
           overflowTransformedItemListBuilder_.clear();
@@ -764,7 +764,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
           itemList_.makeImmutable();
           result.itemList_ = itemList_;
         } else {
-          result.itemList_ = itemListBuilder_.buildProtobufList();
+          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -788,7 +788,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
           overflowTransformedItemList_.makeImmutable();
           result.overflowTransformedItemList_ = overflowTransformedItemList_;
         } else {
-          result.overflowTransformedItemList_ = overflowTransformedItemListBuilder_.buildProtobufList();
+          result.overflowTransformedItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(overflowTransformedItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -994,11 +994,11 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> itemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> itemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
       private void ensureItemListIsMutable() {
         if (!itemList_.isModifiable()) {
-          itemList_ = makeMutableCopy(itemList_);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(itemList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1116,7 +1116,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> values) {
         if (itemListBuilder_ == null) {
-          itemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               itemList_, values);
         } else {
           itemListBuilder_.addAllMessages(values);
@@ -1132,7 +1132,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
         } else {
           itemListBuilder_.clear();
         }
@@ -1356,11 +1356,11 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> overflowTransformedItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> overflowTransformedItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
       private void ensureOverflowTransformedItemListIsMutable() {
         if (!overflowTransformedItemList_.isModifiable()) {
-          overflowTransformedItemList_ = makeMutableCopy(overflowTransformedItemList_);
+          overflowTransformedItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(overflowTransformedItemList_);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1478,7 +1478,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
       public Builder addAllOverflowTransformedItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> values) {
         if (overflowTransformedItemListBuilder_ == null) {
-          overflowTransformedItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          overflowTransformedItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               overflowTransformedItemList_, values);
         } else {
           overflowTransformedItemListBuilder_.addAllMessages(values);
@@ -1494,7 +1494,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearOverflowTransformedItemList() {
         if (overflowTransformedItemListBuilder_ == null) {
-          overflowTransformedItemList_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+          overflowTransformedItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
         } else {
           overflowTransformedItemListBuilder_.clear();
         }

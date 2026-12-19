@@ -98,7 +98,7 @@ public final class BeyondHandbookDataNotifyOuterClass extends com.google.protobu
       super(builder);
     }
     private BeyondHandbookDataNotify() {
-      taskList_ = emptyList(emu.grasscutter.net.proto.BeyondHandbookTaskOuterClass.BeyondHandbookTask.class);
+      taskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondHandbookTaskOuterClass.BeyondHandbookTask.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -143,8 +143,8 @@ public final class BeyondHandbookDataNotifyOuterClass extends com.google.protobu
     }
 
     public static final int TASK_LIST_FIELD_NUMBER = 14;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondHandbookTaskOuterClass.BeyondHandbookTask> taskList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondHandbookTaskOuterClass.BeyondHandbookTask.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondHandbookTaskOuterClass.BeyondHandbookTask> taskList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondHandbookTaskOuterClass.BeyondHandbookTask.class);
     /**
      * <code>repeated .BeyondHandbookTask task_list = 14;</code>
      */
@@ -446,7 +446,7 @@ public final class BeyondHandbookDataNotifyOuterClass extends com.google.protobu
         dJHAKIOBGMN_ = 0;
         oMBGIAGJANB_ = false;
         if (taskListBuilder_ == null) {
-          taskList_ = emptyList(emu.grasscutter.net.proto.BeyondHandbookTaskOuterClass.BeyondHandbookTask.class);
+          taskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondHandbookTaskOuterClass.BeyondHandbookTask.class);
         } else {
           taskList_ = null;
           taskListBuilder_.clear();
@@ -500,7 +500,7 @@ public final class BeyondHandbookDataNotifyOuterClass extends com.google.protobu
           taskList_.makeImmutable();
           result.taskList_ = taskList_;
         } else {
-          result.taskList_ = taskListBuilder_.buildProtobufList();
+          result.taskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(taskListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -693,11 +693,11 @@ public final class BeyondHandbookDataNotifyOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondHandbookTaskOuterClass.BeyondHandbookTask> taskList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondHandbookTaskOuterClass.BeyondHandbookTask.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondHandbookTaskOuterClass.BeyondHandbookTask> taskList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondHandbookTaskOuterClass.BeyondHandbookTask.class);
       private void ensureTaskListIsMutable() {
         if (!taskList_.isModifiable()) {
-          taskList_ = makeMutableCopy(taskList_);
+          taskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(taskList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -815,7 +815,7 @@ public final class BeyondHandbookDataNotifyOuterClass extends com.google.protobu
       public Builder addAllTaskList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondHandbookTaskOuterClass.BeyondHandbookTask> values) {
         if (taskListBuilder_ == null) {
-          taskList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          taskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               taskList_, values);
         } else {
           taskListBuilder_.addAllMessages(values);
@@ -831,7 +831,7 @@ public final class BeyondHandbookDataNotifyOuterClass extends com.google.protobu
        */
       public Builder clearTaskList() {
         if (taskListBuilder_ == null) {
-          taskList_ = emptyList(emu.grasscutter.net.proto.BeyondHandbookTaskOuterClass.BeyondHandbookTask.class);
+          taskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondHandbookTaskOuterClass.BeyondHandbookTask.class);
         } else {
           taskListBuilder_.clear();
         }

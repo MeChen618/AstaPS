@@ -207,7 +207,7 @@ public final class BeyondSkillPreTargetingBasicSettingsConfigOuterClass extends 
       super(builder);
     }
     private BeyondSkillPreTargetingBasicSettingsConfig() {
-      jFCBMCPBHFI_ = emptyIntList();
+      jFCBMCPBHFI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -364,9 +364,8 @@ public final class BeyondSkillPreTargetingBasicSettingsConfigOuterClass extends 
     }
 
     public static final int JFCBMCPBHFI_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList jFCBMCPBHFI_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList jFCBMCPBHFI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
         emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType> jFCBMCPBHFI_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -978,7 +977,7 @@ public final class BeyondSkillPreTargetingBasicSettingsConfigOuterClass extends 
           heightRangeBuilder_ = null;
         }
         iOHCLMDJODK_ = false;
-        jFCBMCPBHFI_ = emptyIntList();
+        jFCBMCPBHFI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         dKMEAPBBBCC_ = 0F;
         bONDPDBEGOA_ = 0;
         lDDAEPIFPLP_ = 0;
@@ -1748,10 +1747,10 @@ public final class BeyondSkillPreTargetingBasicSettingsConfigOuterClass extends 
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList jFCBMCPBHFI_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList jFCBMCPBHFI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureJFCBMCPBHFIIsMutable(int capacity) {
         if (!jFCBMCPBHFI_.isModifiable()) {
-          jFCBMCPBHFI_ = makeMutableCopy(jFCBMCPBHFI_, capacity);
+          jFCBMCPBHFI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(jFCBMCPBHFI_, capacity);
         }
         bitField0_ |= 0x00000400;
       }
@@ -1825,7 +1824,7 @@ public final class BeyondSkillPreTargetingBasicSettingsConfigOuterClass extends 
        * @return This builder for chaining.
        */
       public Builder clearJFCBMCPBHFI() {
-        jFCBMCPBHFI_ = emptyIntList();
+        jFCBMCPBHFI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;

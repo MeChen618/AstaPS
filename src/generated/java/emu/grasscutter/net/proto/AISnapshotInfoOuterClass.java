@@ -76,7 +76,7 @@ public final class AISnapshotInfoOuterClass extends com.google.protobuf.Generate
       super(builder);
     }
     private AISnapshotInfo() {
-      aiSnapshots_ = emptyList(emu.grasscutter.net.proto.AISnapshotEntityDataOuterClass.AISnapshotEntityData.class);
+      aiSnapshots_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AISnapshotEntityDataOuterClass.AISnapshotEntityData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class AISnapshotInfoOuterClass extends com.google.protobuf.Generate
 
     private int bitField0_;
     public static final int AI_SNAPSHOTS_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AISnapshotEntityDataOuterClass.AISnapshotEntityData> aiSnapshots_ =
-        emptyList(emu.grasscutter.net.proto.AISnapshotEntityDataOuterClass.AISnapshotEntityData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AISnapshotEntityDataOuterClass.AISnapshotEntityData> aiSnapshots_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AISnapshotEntityDataOuterClass.AISnapshotEntityData.class);
     /**
      * <code>repeated .AISnapshotEntityData ai_snapshots = 10;</code>
      */
@@ -350,7 +350,7 @@ public final class AISnapshotInfoOuterClass extends com.google.protobuf.Generate
         super.clear();
         bitField0_ = 0;
         if (aiSnapshotsBuilder_ == null) {
-          aiSnapshots_ = emptyList(emu.grasscutter.net.proto.AISnapshotEntityDataOuterClass.AISnapshotEntityData.class);
+          aiSnapshots_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AISnapshotEntityDataOuterClass.AISnapshotEntityData.class);
         } else {
           aiSnapshots_ = null;
           aiSnapshotsBuilder_.clear();
@@ -395,7 +395,7 @@ public final class AISnapshotInfoOuterClass extends com.google.protobuf.Generate
           aiSnapshots_.makeImmutable();
           result.aiSnapshots_ = aiSnapshots_;
         } else {
-          result.aiSnapshots_ = aiSnapshotsBuilder_.buildProtobufList();
+          result.aiSnapshots_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aiSnapshotsBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class AISnapshotInfoOuterClass extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AISnapshotEntityDataOuterClass.AISnapshotEntityData> aiSnapshots_ =
-          emptyList(emu.grasscutter.net.proto.AISnapshotEntityDataOuterClass.AISnapshotEntityData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AISnapshotEntityDataOuterClass.AISnapshotEntityData> aiSnapshots_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AISnapshotEntityDataOuterClass.AISnapshotEntityData.class);
       private void ensureAiSnapshotsIsMutable() {
         if (!aiSnapshots_.isModifiable()) {
-          aiSnapshots_ = makeMutableCopy(aiSnapshots_);
+          aiSnapshots_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aiSnapshots_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class AISnapshotInfoOuterClass extends com.google.protobuf.Generate
       public Builder addAllAiSnapshots(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AISnapshotEntityDataOuterClass.AISnapshotEntityData> values) {
         if (aiSnapshotsBuilder_ == null) {
-          aiSnapshots_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          aiSnapshots_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               aiSnapshots_, values);
         } else {
           aiSnapshotsBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class AISnapshotInfoOuterClass extends com.google.protobuf.Generate
        */
       public Builder clearAiSnapshots() {
         if (aiSnapshotsBuilder_ == null) {
-          aiSnapshots_ = emptyList(emu.grasscutter.net.proto.AISnapshotEntityDataOuterClass.AISnapshotEntityData.class);
+          aiSnapshots_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AISnapshotEntityDataOuterClass.AISnapshotEntityData.class);
         } else {
           aiSnapshotsBuilder_.clear();
         }

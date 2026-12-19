@@ -79,7 +79,7 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private DungeonWayPointNotify() {
-      activeWayPointList_ = emptyIntList();
+      activeWayPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -113,9 +113,8 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
     }
 
     public static final int ACTIVE_WAY_POINT_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList activeWayPointList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList activeWayPointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 active_way_point_list = 15;</code>
      * @return A list containing the activeWayPointList.
@@ -371,7 +370,7 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         isAdd_ = false;
-        activeWayPointList_ = emptyIntList();
+        activeWayPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -538,10 +537,10 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList activeWayPointList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList activeWayPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureActiveWayPointListIsMutable(int capacity) {
         if (!activeWayPointList_.isModifiable()) {
-          activeWayPointList_ = makeMutableCopy(activeWayPointList_, capacity);
+          activeWayPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(activeWayPointList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -616,7 +615,7 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearActiveWayPointList() {
-        activeWayPointList_ = emptyIntList();
+        activeWayPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

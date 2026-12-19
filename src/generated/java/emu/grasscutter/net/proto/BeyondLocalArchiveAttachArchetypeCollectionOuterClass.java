@@ -100,8 +100,8 @@ public final class BeyondLocalArchiveAttachArchetypeCollectionOuterClass extends
       super(builder);
     }
     private BeyondLocalArchiveAttachArchetypeCollection() {
-      kLFCEDBNIFH_ = emptyList(emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData.class);
-      lOKFJJLFGBN_ = emptyList(emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData.class);
+      kLFCEDBNIFH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData.class);
+      lOKFJJLFGBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -124,8 +124,8 @@ public final class BeyondLocalArchiveAttachArchetypeCollectionOuterClass extends
 
     private int bitField0_;
     public static final int KLFCEDBNIFH_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData> kLFCEDBNIFH_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData> kLFCEDBNIFH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData.class);
     /**
      * <code>repeated .BeyondLocalAttachArchetypeData KLFCEDBNIFH = 1;</code>
      */
@@ -175,8 +175,8 @@ public final class BeyondLocalArchiveAttachArchetypeCollectionOuterClass extends
     }
 
     public static final int LOKFJJLFGBN_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData> lOKFJJLFGBN_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData> lOKFJJLFGBN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData.class);
     /**
      * <code>repeated .BeyondLocalAttachArchetypeData LOKFJJLFGBN = 2;</code>
      */
@@ -442,14 +442,14 @@ public final class BeyondLocalArchiveAttachArchetypeCollectionOuterClass extends
         super.clear();
         bitField0_ = 0;
         if (kLFCEDBNIFHBuilder_ == null) {
-          kLFCEDBNIFH_ = emptyList(emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData.class);
+          kLFCEDBNIFH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData.class);
         } else {
           kLFCEDBNIFH_ = null;
           kLFCEDBNIFHBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         if (lOKFJJLFGBNBuilder_ == null) {
-          lOKFJJLFGBN_ = emptyList(emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData.class);
+          lOKFJJLFGBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData.class);
         } else {
           lOKFJJLFGBN_ = null;
           lOKFJJLFGBNBuilder_.clear();
@@ -494,7 +494,7 @@ public final class BeyondLocalArchiveAttachArchetypeCollectionOuterClass extends
           kLFCEDBNIFH_.makeImmutable();
           result.kLFCEDBNIFH_ = kLFCEDBNIFH_;
         } else {
-          result.kLFCEDBNIFH_ = kLFCEDBNIFHBuilder_.buildProtobufList();
+          result.kLFCEDBNIFH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kLFCEDBNIFHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class BeyondLocalArchiveAttachArchetypeCollectionOuterClass extends
           lOKFJJLFGBN_.makeImmutable();
           result.lOKFJJLFGBN_ = lOKFJJLFGBN_;
         } else {
-          result.lOKFJJLFGBN_ = lOKFJJLFGBNBuilder_.buildProtobufList();
+          result.lOKFJJLFGBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lOKFJJLFGBNBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -645,11 +645,11 @@ public final class BeyondLocalArchiveAttachArchetypeCollectionOuterClass extends
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData> kLFCEDBNIFH_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData> kLFCEDBNIFH_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData.class);
       private void ensureKLFCEDBNIFHIsMutable() {
         if (!kLFCEDBNIFH_.isModifiable()) {
-          kLFCEDBNIFH_ = makeMutableCopy(kLFCEDBNIFH_);
+          kLFCEDBNIFH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kLFCEDBNIFH_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -767,7 +767,7 @@ public final class BeyondLocalArchiveAttachArchetypeCollectionOuterClass extends
       public Builder addAllKLFCEDBNIFH(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData> values) {
         if (kLFCEDBNIFHBuilder_ == null) {
-          kLFCEDBNIFH_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          kLFCEDBNIFH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               kLFCEDBNIFH_, values);
         } else {
           kLFCEDBNIFHBuilder_.addAllMessages(values);
@@ -783,7 +783,7 @@ public final class BeyondLocalArchiveAttachArchetypeCollectionOuterClass extends
        */
       public Builder clearKLFCEDBNIFH() {
         if (kLFCEDBNIFHBuilder_ == null) {
-          kLFCEDBNIFH_ = emptyList(emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData.class);
+          kLFCEDBNIFH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData.class);
         } else {
           kLFCEDBNIFHBuilder_.clear();
         }
@@ -879,11 +879,11 @@ public final class BeyondLocalArchiveAttachArchetypeCollectionOuterClass extends
         return kLFCEDBNIFHBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData> lOKFJJLFGBN_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData> lOKFJJLFGBN_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData.class);
       private void ensureLOKFJJLFGBNIsMutable() {
         if (!lOKFJJLFGBN_.isModifiable()) {
-          lOKFJJLFGBN_ = makeMutableCopy(lOKFJJLFGBN_);
+          lOKFJJLFGBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lOKFJJLFGBN_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1001,7 +1001,7 @@ public final class BeyondLocalArchiveAttachArchetypeCollectionOuterClass extends
       public Builder addAllLOKFJJLFGBN(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData> values) {
         if (lOKFJJLFGBNBuilder_ == null) {
-          lOKFJJLFGBN_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          lOKFJJLFGBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               lOKFJJLFGBN_, values);
         } else {
           lOKFJJLFGBNBuilder_.addAllMessages(values);
@@ -1017,7 +1017,7 @@ public final class BeyondLocalArchiveAttachArchetypeCollectionOuterClass extends
        */
       public Builder clearLOKFJJLFGBN() {
         if (lOKFJJLFGBNBuilder_ == null) {
-          lOKFJJLFGBN_ = emptyList(emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData.class);
+          lOKFJJLFGBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAttachArchetypeDataOuterClass.BeyondLocalAttachArchetypeData.class);
         } else {
           lOKFJJLFGBNBuilder_.clear();
         }

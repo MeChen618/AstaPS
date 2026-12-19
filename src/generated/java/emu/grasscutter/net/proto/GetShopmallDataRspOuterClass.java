@@ -97,7 +97,7 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private GetShopmallDataRsp() {
-      shopTypeList_ = emptyIntList();
+      shopTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -153,9 +153,8 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int SHOP_TYPE_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList shopTypeList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList shopTypeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 shop_type_list = 8;</code>
      * @return A list containing the shopTypeList.
@@ -456,7 +455,7 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
         param_ = 0;
         retcode_ = 0;
         lJANDMBKAOI_ = 0;
-        shopTypeList_ = emptyIntList();
+        shopTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         rerunDiscountNum_ = 0;
         return this;
       }
@@ -724,10 +723,10 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList shopTypeList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList shopTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureShopTypeListIsMutable(int capacity) {
         if (!shopTypeList_.isModifiable()) {
-          shopTypeList_ = makeMutableCopy(shopTypeList_, capacity);
+          shopTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(shopTypeList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -802,7 +801,7 @@ public final class GetShopmallDataRspOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearShopTypeList() {
-        shopTypeList_ = emptyIntList();
+        shopTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

@@ -81,7 +81,7 @@ public final class CityReputationExploreInfoOuterClass extends com.google.protob
       super(builder);
     }
     private CityReputationExploreInfo() {
-      takenExploreRewardList_ = emptyIntList();
+      takenExploreRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -115,9 +115,8 @@ public final class CityReputationExploreInfoOuterClass extends com.google.protob
     }
 
     public static final int TAKEN_EXPLORE_REWARD_LIST_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList takenExploreRewardList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList takenExploreRewardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 taken_explore_reward_list = 10;</code>
      * @return A list containing the takenExploreRewardList.
@@ -391,7 +390,7 @@ public final class CityReputationExploreInfoOuterClass extends com.google.protob
         super.clear();
         bitField0_ = 0;
         explorePercent_ = 0;
-        takenExploreRewardList_ = emptyIntList();
+        takenExploreRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         isOpen_ = false;
         return this;
       }
@@ -571,10 +570,10 @@ public final class CityReputationExploreInfoOuterClass extends com.google.protob
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList takenExploreRewardList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList takenExploreRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTakenExploreRewardListIsMutable(int capacity) {
         if (!takenExploreRewardList_.isModifiable()) {
-          takenExploreRewardList_ = makeMutableCopy(takenExploreRewardList_, capacity);
+          takenExploreRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(takenExploreRewardList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -649,7 +648,7 @@ public final class CityReputationExploreInfoOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearTakenExploreRewardList() {
-        takenExploreRewardList_ = emptyIntList();
+        takenExploreRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

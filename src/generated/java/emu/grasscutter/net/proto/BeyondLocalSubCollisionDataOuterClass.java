@@ -112,7 +112,7 @@ public final class BeyondLocalSubCollisionDataOuterClass extends com.google.prot
       super(builder);
     }
     private BeyondLocalSubCollisionData() {
-      colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+      colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
       collisionName_ = "";
     }
 
@@ -169,8 +169,8 @@ public final class BeyondLocalSubCollisionDataOuterClass extends com.google.prot
     }
 
     public static final int COLLIDER_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> colliderList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> colliderList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
     /**
      * <code>repeated .BeyondLocalBaseColliderData collider_list = 4;</code>
      */
@@ -530,7 +530,7 @@ public final class BeyondLocalSubCollisionDataOuterClass extends com.google.prot
         isActive_ = false;
         climbable_ = false;
         if (colliderListBuilder_ == null) {
-          colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
         } else {
           colliderList_ = null;
           colliderListBuilder_.clear();
@@ -589,7 +589,7 @@ public final class BeyondLocalSubCollisionDataOuterClass extends com.google.prot
           colliderList_.makeImmutable();
           result.colliderList_ = colliderList_;
         } else {
-          result.colliderList_ = colliderListBuilder_.buildProtobufList();
+          result.colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(colliderListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -836,11 +836,11 @@ public final class BeyondLocalSubCollisionDataOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> colliderList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> colliderList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
       private void ensureColliderListIsMutable() {
         if (!colliderList_.isModifiable()) {
-          colliderList_ = makeMutableCopy(colliderList_);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(colliderList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -958,7 +958,7 @@ public final class BeyondLocalSubCollisionDataOuterClass extends com.google.prot
       public Builder addAllColliderList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> values) {
         if (colliderListBuilder_ == null) {
-          colliderList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               colliderList_, values);
         } else {
           colliderListBuilder_.addAllMessages(values);
@@ -974,7 +974,7 @@ public final class BeyondLocalSubCollisionDataOuterClass extends com.google.prot
        */
       public Builder clearColliderList() {
         if (colliderListBuilder_ == null) {
-          colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
         } else {
           colliderListBuilder_.clear();
         }

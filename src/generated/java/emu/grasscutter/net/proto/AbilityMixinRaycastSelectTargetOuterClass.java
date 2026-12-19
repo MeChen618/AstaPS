@@ -69,7 +69,7 @@ public final class AbilityMixinRaycastSelectTargetOuterClass extends com.google.
       super(builder);
     }
     private AbilityMixinRaycastSelectTarget() {
-      abilityParamList_ = emptyIntList();
+      abilityParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -92,9 +92,8 @@ public final class AbilityMixinRaycastSelectTargetOuterClass extends com.google.
 
     private int bitField0_;
     public static final int ABILITY_PARAM_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList abilityParamList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList abilityParamList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 ability_param_list = 11;</code>
      * @return A list containing the abilityParamList.
@@ -333,7 +332,7 @@ public final class AbilityMixinRaycastSelectTargetOuterClass extends com.google.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        abilityParamList_ = emptyIntList();
+        abilityParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -456,10 +455,10 @@ public final class AbilityMixinRaycastSelectTargetOuterClass extends com.google.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList abilityParamList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList abilityParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAbilityParamListIsMutable(int capacity) {
         if (!abilityParamList_.isModifiable()) {
-          abilityParamList_ = makeMutableCopy(abilityParamList_, capacity);
+          abilityParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(abilityParamList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -534,7 +533,7 @@ public final class AbilityMixinRaycastSelectTargetOuterClass extends com.google.
        * @return This builder for chaining.
        */
       public Builder clearAbilityParamList() {
-        abilityParamList_ = emptyIntList();
+        abilityParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

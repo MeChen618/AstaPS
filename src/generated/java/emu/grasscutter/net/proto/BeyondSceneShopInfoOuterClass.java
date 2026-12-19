@@ -153,8 +153,8 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private BeyondSceneShopInfo() {
-      eMFNKODHAKG_ = emptyList(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class);
-      dBNCEKOLFFL_ = emptyList(emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig.class);
+      eMFNKODHAKG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class);
+      dBNCEKOLFFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -264,8 +264,8 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int EMFNKODHAKG_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CurrentPhase._CurrentPhase> eMFNKODHAKG_ =
-        emptyList(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CurrentPhase._CurrentPhase> eMFNKODHAKG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class);
     /**
      * <code>repeated ._CurrentPhase EMFNKODHAKG = 3;</code>
      */
@@ -315,8 +315,8 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int DBNCEKOLFFL_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig> dBNCEKOLFFL_ =
-        emptyList(emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig> dBNCEKOLFFL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig.class);
     /**
      * <code>repeated .BeyondShopBuyBackGoodConfig DBNCEKOLFFL = 4;</code>
      */
@@ -740,14 +740,14 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
           oKOMEFBDKGBBuilder_ = null;
         }
         if (eMFNKODHAKGBuilder_ == null) {
-          eMFNKODHAKG_ = emptyList(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class);
+          eMFNKODHAKG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class);
         } else {
           eMFNKODHAKG_ = null;
           eMFNKODHAKGBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);;
         if (dBNCEKOLFFLBuilder_ == null) {
-          dBNCEKOLFFL_ = emptyList(emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig.class);
+          dBNCEKOLFFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig.class);
         } else {
           dBNCEKOLFFL_ = null;
           dBNCEKOLFFLBuilder_.clear();
@@ -811,7 +811,7 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
           eMFNKODHAKG_.makeImmutable();
           result.eMFNKODHAKG_ = eMFNKODHAKG_;
         } else {
-          result.eMFNKODHAKG_ = eMFNKODHAKGBuilder_.buildProtobufList();
+          result.eMFNKODHAKG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eMFNKODHAKGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -819,7 +819,7 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
           dBNCEKOLFFL_.makeImmutable();
           result.dBNCEKOLFFL_ = dBNCEKOLFFL_;
         } else {
-          result.dBNCEKOLFFL_ = dBNCEKOLFFLBuilder_.buildProtobufList();
+          result.dBNCEKOLFFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dBNCEKOLFFLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -1193,11 +1193,11 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CurrentPhase._CurrentPhase> eMFNKODHAKG_ =
-          emptyList(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CurrentPhase._CurrentPhase> eMFNKODHAKG_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class);
       private void ensureEMFNKODHAKGIsMutable() {
         if (!eMFNKODHAKG_.isModifiable()) {
-          eMFNKODHAKG_ = makeMutableCopy(eMFNKODHAKG_);
+          eMFNKODHAKG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eMFNKODHAKG_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1315,7 +1315,7 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
       public Builder addAllEMFNKODHAKG(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CurrentPhase._CurrentPhase> values) {
         if (eMFNKODHAKGBuilder_ == null) {
-          eMFNKODHAKG_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          eMFNKODHAKG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               eMFNKODHAKG_, values);
         } else {
           eMFNKODHAKGBuilder_.addAllMessages(values);
@@ -1331,7 +1331,7 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearEMFNKODHAKG() {
         if (eMFNKODHAKGBuilder_ == null) {
-          eMFNKODHAKG_ = emptyList(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class);
+          eMFNKODHAKG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class);
         } else {
           eMFNKODHAKGBuilder_.clear();
         }
@@ -1427,11 +1427,11 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
         return eMFNKODHAKGBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig> dBNCEKOLFFL_ =
-          emptyList(emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig> dBNCEKOLFFL_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig.class);
       private void ensureDBNCEKOLFFLIsMutable() {
         if (!dBNCEKOLFFL_.isModifiable()) {
-          dBNCEKOLFFL_ = makeMutableCopy(dBNCEKOLFFL_);
+          dBNCEKOLFFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dBNCEKOLFFL_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1549,7 +1549,7 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
       public Builder addAllDBNCEKOLFFL(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig> values) {
         if (dBNCEKOLFFLBuilder_ == null) {
-          dBNCEKOLFFL_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dBNCEKOLFFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dBNCEKOLFFL_, values);
         } else {
           dBNCEKOLFFLBuilder_.addAllMessages(values);
@@ -1565,7 +1565,7 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearDBNCEKOLFFL() {
         if (dBNCEKOLFFLBuilder_ == null) {
-          dBNCEKOLFFL_ = emptyList(emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig.class);
+          dBNCEKOLFFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig.class);
         } else {
           dBNCEKOLFFLBuilder_.clear();
         }

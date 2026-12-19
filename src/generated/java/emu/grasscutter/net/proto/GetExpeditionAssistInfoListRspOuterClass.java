@@ -82,7 +82,7 @@ public final class GetExpeditionAssistInfoListRspOuterClass extends com.google.p
       super(builder);
     }
     private GetExpeditionAssistInfoListRsp() {
-      assistInfoList_ = emptyList(emu.grasscutter.net.proto.ExpeditionAssistInfoOuterClass.ExpeditionAssistInfo.class);
+      assistInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExpeditionAssistInfoOuterClass.ExpeditionAssistInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class GetExpeditionAssistInfoListRspOuterClass extends com.google.p
     }
 
     public static final int ASSIST_INFO_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ExpeditionAssistInfoOuterClass.ExpeditionAssistInfo> assistInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ExpeditionAssistInfoOuterClass.ExpeditionAssistInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ExpeditionAssistInfoOuterClass.ExpeditionAssistInfo> assistInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExpeditionAssistInfoOuterClass.ExpeditionAssistInfo.class);
     /**
      * <code>repeated .ExpeditionAssistInfo assist_info_list = 2;</code>
      */
@@ -379,7 +379,7 @@ public final class GetExpeditionAssistInfoListRspOuterClass extends com.google.p
         bitField0_ = 0;
         retcode_ = 0;
         if (assistInfoListBuilder_ == null) {
-          assistInfoList_ = emptyList(emu.grasscutter.net.proto.ExpeditionAssistInfoOuterClass.ExpeditionAssistInfo.class);
+          assistInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExpeditionAssistInfoOuterClass.ExpeditionAssistInfo.class);
         } else {
           assistInfoList_ = null;
           assistInfoListBuilder_.clear();
@@ -428,7 +428,7 @@ public final class GetExpeditionAssistInfoListRspOuterClass extends com.google.p
           assistInfoList_.makeImmutable();
           result.assistInfoList_ = assistInfoList_;
         } else {
-          result.assistInfoList_ = assistInfoListBuilder_.buildProtobufList();
+          result.assistInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(assistInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -569,11 +569,11 @@ public final class GetExpeditionAssistInfoListRspOuterClass extends com.google.p
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ExpeditionAssistInfoOuterClass.ExpeditionAssistInfo> assistInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ExpeditionAssistInfoOuterClass.ExpeditionAssistInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ExpeditionAssistInfoOuterClass.ExpeditionAssistInfo> assistInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExpeditionAssistInfoOuterClass.ExpeditionAssistInfo.class);
       private void ensureAssistInfoListIsMutable() {
         if (!assistInfoList_.isModifiable()) {
-          assistInfoList_ = makeMutableCopy(assistInfoList_);
+          assistInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(assistInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -691,7 +691,7 @@ public final class GetExpeditionAssistInfoListRspOuterClass extends com.google.p
       public Builder addAllAssistInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ExpeditionAssistInfoOuterClass.ExpeditionAssistInfo> values) {
         if (assistInfoListBuilder_ == null) {
-          assistInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          assistInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               assistInfoList_, values);
         } else {
           assistInfoListBuilder_.addAllMessages(values);
@@ -707,7 +707,7 @@ public final class GetExpeditionAssistInfoListRspOuterClass extends com.google.p
        */
       public Builder clearAssistInfoList() {
         if (assistInfoListBuilder_ == null) {
-          assistInfoList_ = emptyList(emu.grasscutter.net.proto.ExpeditionAssistInfoOuterClass.ExpeditionAssistInfo.class);
+          assistInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExpeditionAssistInfoOuterClass.ExpeditionAssistInfo.class);
         } else {
           assistInfoListBuilder_.clear();
         }

@@ -109,7 +109,7 @@ public final class BeyondBagShopSellGoodConfigOuterClass extends com.google.prot
       super(builder);
     }
     private BeyondBagShopSellGoodConfig() {
-      sellPriceList_ = emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
+      sellPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -188,8 +188,8 @@ public final class BeyondBagShopSellGoodConfigOuterClass extends com.google.prot
     }
 
     public static final int SELL_PRICE_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig> sellPriceList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig> sellPriceList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
     /**
      * <code>repeated .BeyondStuffValueConfig sell_price_list = 4;</code>
      */
@@ -514,7 +514,7 @@ public final class BeyondBagShopSellGoodConfigOuterClass extends com.google.prot
         sortPriority_ = 0;
         isCanSell_ = false;
         if (sellPriceListBuilder_ == null) {
-          sellPriceList_ = emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
+          sellPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
         } else {
           sellPriceList_ = null;
           sellPriceListBuilder_.clear();
@@ -574,7 +574,7 @@ public final class BeyondBagShopSellGoodConfigOuterClass extends com.google.prot
           sellPriceList_.makeImmutable();
           result.sellPriceList_ = sellPriceList_;
         } else {
-          result.sellPriceList_ = sellPriceListBuilder_.buildProtobufList();
+          result.sellPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(sellPriceListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -902,11 +902,11 @@ public final class BeyondBagShopSellGoodConfigOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig> sellPriceList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig> sellPriceList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
       private void ensureSellPriceListIsMutable() {
         if (!sellPriceList_.isModifiable()) {
-          sellPriceList_ = makeMutableCopy(sellPriceList_);
+          sellPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(sellPriceList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1024,7 +1024,7 @@ public final class BeyondBagShopSellGoodConfigOuterClass extends com.google.prot
       public Builder addAllSellPriceList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig> values) {
         if (sellPriceListBuilder_ == null) {
-          sellPriceList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          sellPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               sellPriceList_, values);
         } else {
           sellPriceListBuilder_.addAllMessages(values);
@@ -1040,7 +1040,7 @@ public final class BeyondBagShopSellGoodConfigOuterClass extends com.google.prot
        */
       public Builder clearSellPriceList() {
         if (sellPriceListBuilder_ == null) {
-          sellPriceList_ = emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
+          sellPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
         } else {
           sellPriceListBuilder_.clear();
         }

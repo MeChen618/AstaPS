@@ -75,7 +75,7 @@ public final class PGPMEDOFHPPOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private PGPMEDOFHPP() {
-      optionList_ = emptyIntList();
+      optionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,9 +109,8 @@ public final class PGPMEDOFHPPOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int OPTION_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList optionList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList optionList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 option_list = 2;</code>
      * @return A list containing the optionList.
@@ -362,7 +361,7 @@ public final class PGPMEDOFHPPOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         value_ = 0;
-        optionList_ = emptyIntList();
+        optionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -529,10 +528,10 @@ public final class PGPMEDOFHPPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList optionList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList optionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureOptionListIsMutable(int capacity) {
         if (!optionList_.isModifiable()) {
-          optionList_ = makeMutableCopy(optionList_, capacity);
+          optionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(optionList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -607,7 +606,7 @@ public final class PGPMEDOFHPPOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearOptionList() {
-        optionList_ = emptyIntList();
+        optionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

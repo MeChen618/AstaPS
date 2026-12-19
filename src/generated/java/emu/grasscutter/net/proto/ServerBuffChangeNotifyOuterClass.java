@@ -131,10 +131,10 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
       super(builder);
     }
     private ServerBuffChangeNotify() {
-      entityIdList_ = emptyIntList();
+      entityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       serverBuffChangeType_ = 0;
-      serverBuffList_ = emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
-      avatarGuidList_ = emptyLongList();
+      serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
+      avatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -274,9 +274,8 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
 
     private int bitField0_;
     public static final int ENTITY_ID_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList entityIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList entityIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 entity_id_list = 1;</code>
      * @return A list containing the entityIdList.
@@ -322,8 +321,8 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
     }
 
     public static final int SERVER_BUFF_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> serverBuffList_ =
-        emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> serverBuffList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
     /**
      * <code>repeated .ServerBuff server_buff_list = 8;</code>
      */
@@ -373,9 +372,8 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
     }
 
     public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList avatarGuidList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList avatarGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 avatar_guid_list = 11;</code>
      * @return A list containing the avatarGuidList.
@@ -694,16 +692,16 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        entityIdList_ = emptyIntList();
+        entityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         serverBuffChangeType_ = 0;
         if (serverBuffListBuilder_ == null) {
-          serverBuffList_ = emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
+          serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
         } else {
           serverBuffList_ = null;
           serverBuffListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);;
-        avatarGuidList_ = emptyLongList();
+        avatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         isCreatureBuff_ = false;
         return this;
       }
@@ -752,7 +750,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
           serverBuffList_.makeImmutable();
           result.serverBuffList_ = serverBuffList_;
         } else {
-          result.serverBuffList_ = serverBuffListBuilder_.buildProtobufList();
+          result.serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(serverBuffListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -933,10 +931,10 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList entityIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList entityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEntityIdListIsMutable(int capacity) {
         if (!entityIdList_.isModifiable()) {
-          entityIdList_ = makeMutableCopy(entityIdList_, capacity);
+          entityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(entityIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -1011,7 +1009,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearEntityIdList() {
-        entityIdList_ = emptyIntList();
+        entityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -1069,11 +1067,11 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> serverBuffList_ =
-          emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> serverBuffList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
       private void ensureServerBuffListIsMutable() {
         if (!serverBuffList_.isModifiable()) {
-          serverBuffList_ = makeMutableCopy(serverBuffList_);
+          serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(serverBuffList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1191,7 +1189,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
       public Builder addAllServerBuffList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> values) {
         if (serverBuffListBuilder_ == null) {
-          serverBuffList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               serverBuffList_, values);
         } else {
           serverBuffListBuilder_.addAllMessages(values);
@@ -1207,7 +1205,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
        */
       public Builder clearServerBuffList() {
         if (serverBuffListBuilder_ == null) {
-          serverBuffList_ = emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
+          serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
         } else {
           serverBuffListBuilder_.clear();
         }
@@ -1303,10 +1301,10 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
         return serverBuffListBuilder_;
       }
 
-      private com.google.protobuf.Internal.LongList avatarGuidList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList avatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureAvatarGuidListIsMutable(int capacity) {
         if (!avatarGuidList_.isModifiable()) {
-          avatarGuidList_ = makeMutableCopy(avatarGuidList_, capacity);
+          avatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarGuidList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1381,7 +1379,7 @@ public final class ServerBuffChangeNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuidList() {
-        avatarGuidList_ = emptyLongList();
+        avatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

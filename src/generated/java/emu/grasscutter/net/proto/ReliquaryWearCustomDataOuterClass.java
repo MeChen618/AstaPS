@@ -151,10 +151,10 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
       super(builder);
     }
     private ReliquaryWearCustomData() {
-      reliquarySetIdList_ = emptyIntList();
-      priorityAppendPropTypeList_ = emptyIntList();
-      subPriorityAppendPropTypeList_ = emptyIntList();
-      mainPropTypeMap_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      reliquarySetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      priorityAppendPropTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      subPriorityAppendPropTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      mainPropTypeMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -188,9 +188,8 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
     }
 
     public static final int RELIQUARY_SET_ID_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList reliquarySetIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList reliquarySetIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 reliquary_set_id_list = 5;</code>
      * @return A list containing the reliquarySetIdList.
@@ -229,9 +228,8 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
     }
 
     public static final int PRIORITY_APPEND_PROP_TYPE_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList priorityAppendPropTypeList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList priorityAppendPropTypeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 priority_append_prop_type_list = 8;</code>
      * @return A list containing the priorityAppendPropTypeList.
@@ -259,9 +257,8 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
     private int priorityAppendPropTypeListMemoizedSerializedSize = -1;
 
     public static final int SUB_PRIORITY_APPEND_PROP_TYPE_LIST_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList subPriorityAppendPropTypeList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList subPriorityAppendPropTypeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 sub_priority_append_prop_type_list = 9;</code>
      * @return A list containing the subPriorityAppendPropTypeList.
@@ -300,8 +297,8 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
     }
 
     public static final int MAIN_PROP_TYPE_MAP_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> mainPropTypeMap_ =
-        emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> mainPropTypeMap_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     /**
      * <code>repeated .Uint32Pair main_prop_type_map = 12;</code>
      */
@@ -689,13 +686,13 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         index_ = 0;
-        reliquarySetIdList_ = emptyIntList();
+        reliquarySetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         AvatarElementType_ = 0;
-        priorityAppendPropTypeList_ = emptyIntList();
-        subPriorityAppendPropTypeList_ = emptyIntList();
+        priorityAppendPropTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        subPriorityAppendPropTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         avatarId_ = 0;
         if (mainPropTypeMapBuilder_ == null) {
-          mainPropTypeMap_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          mainPropTypeMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           mainPropTypeMap_ = null;
           mainPropTypeMapBuilder_.clear();
@@ -765,7 +762,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
           mainPropTypeMap_.makeImmutable();
           result.mainPropTypeMap_ = mainPropTypeMap_;
         } else {
-          result.mainPropTypeMap_ = mainPropTypeMapBuilder_.buildProtobufList();
+          result.mainPropTypeMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mainPropTypeMapBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -1018,10 +1015,10 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList reliquarySetIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList reliquarySetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureReliquarySetIdListIsMutable(int capacity) {
         if (!reliquarySetIdList_.isModifiable()) {
-          reliquarySetIdList_ = makeMutableCopy(reliquarySetIdList_, capacity);
+          reliquarySetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(reliquarySetIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1096,7 +1093,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearReliquarySetIdList() {
-        reliquarySetIdList_ = emptyIntList();
+        reliquarySetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -1134,10 +1131,10 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList priorityAppendPropTypeList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList priorityAppendPropTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePriorityAppendPropTypeListIsMutable(int capacity) {
         if (!priorityAppendPropTypeList_.isModifiable()) {
-          priorityAppendPropTypeList_ = makeMutableCopy(priorityAppendPropTypeList_, capacity);
+          priorityAppendPropTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(priorityAppendPropTypeList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1212,16 +1209,16 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearPriorityAppendPropTypeList() {
-        priorityAppendPropTypeList_ = emptyIntList();
+        priorityAppendPropTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList subPriorityAppendPropTypeList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList subPriorityAppendPropTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSubPriorityAppendPropTypeListIsMutable(int capacity) {
         if (!subPriorityAppendPropTypeList_.isModifiable()) {
-          subPriorityAppendPropTypeList_ = makeMutableCopy(subPriorityAppendPropTypeList_, capacity);
+          subPriorityAppendPropTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(subPriorityAppendPropTypeList_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1296,7 +1293,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearSubPriorityAppendPropTypeList() {
-        subPriorityAppendPropTypeList_ = emptyIntList();
+        subPriorityAppendPropTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
@@ -1334,11 +1331,11 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> mainPropTypeMap_ =
-          emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> mainPropTypeMap_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       private void ensureMainPropTypeMapIsMutable() {
         if (!mainPropTypeMap_.isModifiable()) {
-          mainPropTypeMap_ = makeMutableCopy(mainPropTypeMap_);
+          mainPropTypeMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mainPropTypeMap_);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1456,7 +1453,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
       public Builder addAllMainPropTypeMap(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
         if (mainPropTypeMapBuilder_ == null) {
-          mainPropTypeMap_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          mainPropTypeMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               mainPropTypeMap_, values);
         } else {
           mainPropTypeMapBuilder_.addAllMessages(values);
@@ -1472,7 +1469,7 @@ public final class ReliquaryWearCustomDataOuterClass extends com.google.protobuf
        */
       public Builder clearMainPropTypeMap() {
         if (mainPropTypeMapBuilder_ == null) {
-          mainPropTypeMap_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          mainPropTypeMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           mainPropTypeMapBuilder_.clear();
         }

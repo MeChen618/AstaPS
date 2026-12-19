@@ -93,7 +93,7 @@ public final class BeyondUiWindowFrameOuterConfigOuterClass extends com.google.p
       super(builder);
     }
     private BeyondUiWindowFrameOuterConfig() {
-      widgetList_ = emptyIntList();
+      widgetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -127,9 +127,8 @@ public final class BeyondUiWindowFrameOuterConfigOuterClass extends com.google.p
     }
 
     public static final int WIDGET_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList widgetList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList widgetList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 widget_list = 2;</code>
      * @return A list containing the widgetList.
@@ -447,7 +446,7 @@ public final class BeyondUiWindowFrameOuterConfigOuterClass extends com.google.p
         super.clear();
         bitField0_ = 0;
         nCAHOEIOHBG_ = false;
-        widgetList_ = emptyIntList();
+        widgetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         mFFBLGKKJJJ_ = 0;
         hHDCKGDNLNE_ = 0;
         closeAudio_ = 0;
@@ -653,10 +652,10 @@ public final class BeyondUiWindowFrameOuterConfigOuterClass extends com.google.p
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList widgetList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList widgetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureWidgetListIsMutable(int capacity) {
         if (!widgetList_.isModifiable()) {
-          widgetList_ = makeMutableCopy(widgetList_, capacity);
+          widgetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(widgetList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -731,7 +730,7 @@ public final class BeyondUiWindowFrameOuterConfigOuterClass extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearWidgetList() {
-        widgetList_ = emptyIntList();
+        widgetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

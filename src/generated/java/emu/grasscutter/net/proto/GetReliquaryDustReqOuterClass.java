@@ -79,7 +79,7 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private GetReliquaryDustReq() {
-      appendPropTypeList_ = emptyIntList();
+      appendPropTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -102,9 +102,8 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
 
     private int bitField0_;
     public static final int APPEND_PROP_TYPE_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList appendPropTypeList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList appendPropTypeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 append_prop_type_list = 5;</code>
      * @return A list containing the appendPropTypeList.
@@ -370,7 +369,7 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        appendPropTypeList_ = emptyIntList();
+        appendPropTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         guid_ = 0L;
         return this;
       }
@@ -506,10 +505,10 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList appendPropTypeList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList appendPropTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAppendPropTypeListIsMutable(int capacity) {
         if (!appendPropTypeList_.isModifiable()) {
-          appendPropTypeList_ = makeMutableCopy(appendPropTypeList_, capacity);
+          appendPropTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(appendPropTypeList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -584,7 +583,7 @@ public final class GetReliquaryDustReqOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearAppendPropTypeList() {
-        appendPropTypeList_ = emptyIntList();
+        appendPropTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

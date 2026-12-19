@@ -81,7 +81,7 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
       super(builder);
     }
     private DeliveryActivityDetailInfo() {
-      finishedDeliveryQuestIndex_ = emptyIntList();
+      finishedDeliveryQuestIndex_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -115,9 +115,8 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
     }
 
     public static final int FINISHED_DELIVERY_QUEST_INDEX_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList finishedDeliveryQuestIndex_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList finishedDeliveryQuestIndex_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 finished_delivery_quest_index = 2;</code>
      * @return A list containing the finishedDeliveryQuestIndex.
@@ -391,7 +390,7 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
         super.clear();
         bitField0_ = 0;
         dayIndex_ = 0;
-        finishedDeliveryQuestIndex_ = emptyIntList();
+        finishedDeliveryQuestIndex_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         isTakenReward_ = false;
         return this;
       }
@@ -571,10 +570,10 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList finishedDeliveryQuestIndex_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList finishedDeliveryQuestIndex_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFinishedDeliveryQuestIndexIsMutable(int capacity) {
         if (!finishedDeliveryQuestIndex_.isModifiable()) {
-          finishedDeliveryQuestIndex_ = makeMutableCopy(finishedDeliveryQuestIndex_, capacity);
+          finishedDeliveryQuestIndex_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(finishedDeliveryQuestIndex_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -649,7 +648,7 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearFinishedDeliveryQuestIndex() {
-        finishedDeliveryQuestIndex_ = emptyIntList();
+        finishedDeliveryQuestIndex_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

@@ -93,8 +93,8 @@ public final class IrodoriFlowerDataOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private IrodoriFlowerData() {
-      usedFlowerList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
-      finishedThemeList_ = emptyIntList();
+      usedFlowerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      finishedThemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -117,8 +117,8 @@ public final class IrodoriFlowerDataOuterClass extends com.google.protobuf.Gener
 
     private int bitField0_;
     public static final int USED_FLOWER_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> usedFlowerList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> usedFlowerList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam used_flower_list = 1;</code>
      */
@@ -168,9 +168,8 @@ public final class IrodoriFlowerDataOuterClass extends com.google.protobuf.Gener
     }
 
     public static final int FINISHED_THEME_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList finishedThemeList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList finishedThemeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 finished_theme_list = 2;</code>
      * @return A list containing the finishedThemeList.
@@ -426,13 +425,13 @@ public final class IrodoriFlowerDataOuterClass extends com.google.protobuf.Gener
         super.clear();
         bitField0_ = 0;
         if (usedFlowerListBuilder_ == null) {
-          usedFlowerList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          usedFlowerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           usedFlowerList_ = null;
           usedFlowerListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
-        finishedThemeList_ = emptyIntList();
+        finishedThemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -472,7 +471,7 @@ public final class IrodoriFlowerDataOuterClass extends com.google.protobuf.Gener
           usedFlowerList_.makeImmutable();
           result.usedFlowerList_ = usedFlowerList_;
         } else {
-          result.usedFlowerList_ = usedFlowerListBuilder_.buildProtobufList();
+          result.usedFlowerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(usedFlowerListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -605,11 +604,11 @@ public final class IrodoriFlowerDataOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> usedFlowerList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> usedFlowerList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureUsedFlowerListIsMutable() {
         if (!usedFlowerList_.isModifiable()) {
-          usedFlowerList_ = makeMutableCopy(usedFlowerList_);
+          usedFlowerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(usedFlowerList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -727,7 +726,7 @@ public final class IrodoriFlowerDataOuterClass extends com.google.protobuf.Gener
       public Builder addAllUsedFlowerList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (usedFlowerListBuilder_ == null) {
-          usedFlowerList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          usedFlowerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               usedFlowerList_, values);
         } else {
           usedFlowerListBuilder_.addAllMessages(values);
@@ -743,7 +742,7 @@ public final class IrodoriFlowerDataOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearUsedFlowerList() {
         if (usedFlowerListBuilder_ == null) {
-          usedFlowerList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          usedFlowerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           usedFlowerListBuilder_.clear();
         }
@@ -839,10 +838,10 @@ public final class IrodoriFlowerDataOuterClass extends com.google.protobuf.Gener
         return usedFlowerListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList finishedThemeList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList finishedThemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFinishedThemeListIsMutable(int capacity) {
         if (!finishedThemeList_.isModifiable()) {
-          finishedThemeList_ = makeMutableCopy(finishedThemeList_, capacity);
+          finishedThemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(finishedThemeList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -917,7 +916,7 @@ public final class IrodoriFlowerDataOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearFinishedThemeList() {
-        finishedThemeList_ = emptyIntList();
+        finishedThemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

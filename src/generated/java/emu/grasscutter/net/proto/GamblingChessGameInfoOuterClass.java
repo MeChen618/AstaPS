@@ -124,7 +124,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private GamblingChessGameInfo() {
-      cardResultList_ = emptyList(emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.class);
+      cardResultList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -169,8 +169,8 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
     }
 
     public static final int CARD_RESULT_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult> cardResultList_ =
-        emptyList(emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult> cardResultList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.class);
     /**
      * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
@@ -580,7 +580,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         bCJFIBCJJMD_ = 0F;
         bGJMABNCEGH_ = 0;
         if (cardResultListBuilder_ == null) {
-          cardResultList_ = emptyList(emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.class);
+          cardResultList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.class);
         } else {
           cardResultList_ = null;
           cardResultListBuilder_.clear();
@@ -639,7 +639,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
           cardResultList_.makeImmutable();
           result.cardResultList_ = cardResultList_;
         } else {
-          result.cardResultList_ = cardResultListBuilder_.buildProtobufList();
+          result.cardResultList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cardResultListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -892,11 +892,11 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult> cardResultList_ =
-          emptyList(emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult> cardResultList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.class);
       private void ensureCardResultListIsMutable() {
         if (!cardResultList_.isModifiable()) {
-          cardResultList_ = makeMutableCopy(cardResultList_);
+          cardResultList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cardResultList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1014,7 +1014,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
       public Builder addAllCardResultList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult> values) {
         if (cardResultListBuilder_ == null) {
-          cardResultList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          cardResultList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               cardResultList_, values);
         } else {
           cardResultListBuilder_.addAllMessages(values);
@@ -1030,7 +1030,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
        */
       public Builder clearCardResultList() {
         if (cardResultListBuilder_ == null) {
-          cardResultList_ = emptyList(emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.class);
+          cardResultList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.class);
         } else {
           cardResultListBuilder_.clear();
         }

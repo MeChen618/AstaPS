@@ -75,7 +75,7 @@ public final class BeyondComEditCombatInfoFilterSingleConditionConfigOuterClass 
       super(builder);
     }
     private BeyondComEditCombatInfoFilterSingleConditionConfig() {
-      value_ = emptyIntList();
+      value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,9 +109,8 @@ public final class BeyondComEditCombatInfoFilterSingleConditionConfigOuterClass 
     }
 
     public static final int VALUE_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList value_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList value_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 value = 2;</code>
      * @return A list containing the value.
@@ -362,7 +361,7 @@ public final class BeyondComEditCombatInfoFilterSingleConditionConfigOuterClass 
         super.clear();
         bitField0_ = 0;
         dPAAOINALJC_ = 0;
-        value_ = emptyIntList();
+        value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -529,10 +528,10 @@ public final class BeyondComEditCombatInfoFilterSingleConditionConfigOuterClass 
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList value_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureValueIsMutable(int capacity) {
         if (!value_.isModifiable()) {
-          value_ = makeMutableCopy(value_, capacity);
+          value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(value_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -607,7 +606,7 @@ public final class BeyondComEditCombatInfoFilterSingleConditionConfigOuterClass 
        * @return This builder for chaining.
        */
       public Builder clearValue() {
-        value_ = emptyIntList();
+        value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

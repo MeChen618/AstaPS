@@ -92,7 +92,7 @@ public final class GetSceneNpcPositionRspOuterClass extends com.google.protobuf.
       super(builder);
     }
     private GetSceneNpcPositionRsp() {
-      npcInfoList_ = emptyList(emu.grasscutter.net.proto.NpcPositionInfoOuterClass.NpcPositionInfo.class);
+      npcInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NpcPositionInfoOuterClass.NpcPositionInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -126,8 +126,8 @@ public final class GetSceneNpcPositionRspOuterClass extends com.google.protobuf.
     }
 
     public static final int NPC_INFO_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.NpcPositionInfoOuterClass.NpcPositionInfo> npcInfoList_ =
-        emptyList(emu.grasscutter.net.proto.NpcPositionInfoOuterClass.NpcPositionInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.NpcPositionInfoOuterClass.NpcPositionInfo> npcInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NpcPositionInfoOuterClass.NpcPositionInfo.class);
     /**
      * <code>repeated .NpcPositionInfo npc_info_list = 8;</code>
      */
@@ -415,7 +415,7 @@ public final class GetSceneNpcPositionRspOuterClass extends com.google.protobuf.
         bitField0_ = 0;
         retcode_ = 0;
         if (npcInfoListBuilder_ == null) {
-          npcInfoList_ = emptyList(emu.grasscutter.net.proto.NpcPositionInfoOuterClass.NpcPositionInfo.class);
+          npcInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NpcPositionInfoOuterClass.NpcPositionInfo.class);
         } else {
           npcInfoList_ = null;
           npcInfoListBuilder_.clear();
@@ -465,7 +465,7 @@ public final class GetSceneNpcPositionRspOuterClass extends com.google.protobuf.
           npcInfoList_.makeImmutable();
           result.npcInfoList_ = npcInfoList_;
         } else {
-          result.npcInfoList_ = npcInfoListBuilder_.buildProtobufList();
+          result.npcInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(npcInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -618,11 +618,11 @@ public final class GetSceneNpcPositionRspOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.NpcPositionInfoOuterClass.NpcPositionInfo> npcInfoList_ =
-          emptyList(emu.grasscutter.net.proto.NpcPositionInfoOuterClass.NpcPositionInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.NpcPositionInfoOuterClass.NpcPositionInfo> npcInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NpcPositionInfoOuterClass.NpcPositionInfo.class);
       private void ensureNpcInfoListIsMutable() {
         if (!npcInfoList_.isModifiable()) {
-          npcInfoList_ = makeMutableCopy(npcInfoList_);
+          npcInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(npcInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -740,7 +740,7 @@ public final class GetSceneNpcPositionRspOuterClass extends com.google.protobuf.
       public Builder addAllNpcInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.NpcPositionInfoOuterClass.NpcPositionInfo> values) {
         if (npcInfoListBuilder_ == null) {
-          npcInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          npcInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               npcInfoList_, values);
         } else {
           npcInfoListBuilder_.addAllMessages(values);
@@ -756,7 +756,7 @@ public final class GetSceneNpcPositionRspOuterClass extends com.google.protobuf.
        */
       public Builder clearNpcInfoList() {
         if (npcInfoListBuilder_ == null) {
-          npcInfoList_ = emptyList(emu.grasscutter.net.proto.NpcPositionInfoOuterClass.NpcPositionInfo.class);
+          npcInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NpcPositionInfoOuterClass.NpcPositionInfo.class);
         } else {
           npcInfoListBuilder_.clear();
         }

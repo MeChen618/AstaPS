@@ -79,7 +79,7 @@ public final class GCGPickDetailRspOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private GCGPickDetailRsp() {
-      cIFHOGFGHAM_ = emptyIntList();
+      cIFHOGFGHAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -113,9 +113,8 @@ public final class GCGPickDetailRspOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int CIFHOGFGHAM_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cIFHOGFGHAM_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList cIFHOGFGHAM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 CIFHOGFGHAM = 10;</code>
      * @return A list containing the cIFHOGFGHAM.
@@ -370,7 +369,7 @@ public final class GCGPickDetailRspOuterClass extends com.google.protobuf.Genera
         super.clear();
         bitField0_ = 0;
         retcode_ = 0;
-        cIFHOGFGHAM_ = emptyIntList();
+        cIFHOGFGHAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -537,10 +536,10 @@ public final class GCGPickDetailRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList cIFHOGFGHAM_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList cIFHOGFGHAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCIFHOGFGHAMIsMutable(int capacity) {
         if (!cIFHOGFGHAM_.isModifiable()) {
-          cIFHOGFGHAM_ = makeMutableCopy(cIFHOGFGHAM_, capacity);
+          cIFHOGFGHAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cIFHOGFGHAM_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -615,7 +614,7 @@ public final class GCGPickDetailRspOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearCIFHOGFGHAM() {
-        cIFHOGFGHAM_ = emptyIntList();
+        cIFHOGFGHAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

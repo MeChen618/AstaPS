@@ -156,7 +156,7 @@ public final class BeyondFreeDlcConfigOuterClass extends com.google.protobuf.Gen
       dAGIHBCEGED_ = 0;
       lJNPACEPKGI_ = 0;
       cKLPEKIFFOE_ = 0;
-      dHNMMJOJIIB_ = emptyIntList();
+      dHNMMJOJIIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -277,9 +277,8 @@ public final class BeyondFreeDlcConfigOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int DHNMMJOJIIB_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList dHNMMJOJIIB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList dHNMMJOJIIB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 DHNMMJOJIIB = 10;</code>
      * @return A list containing the dHNMMJOJIIB.
@@ -701,7 +700,7 @@ public final class BeyondFreeDlcConfigOuterClass extends com.google.protobuf.Gen
         dHKGENOHGHE_ = false;
         lBKNKNJIHFI_ = 0;
         cKLPEKIFFOE_ = 0;
-        dHNMMJOJIIB_ = emptyIntList();
+        dHNMMJOJIIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         activeConfig_ = null;
         if (activeConfigBuilder_ != null) {
           activeConfigBuilder_.dispose();
@@ -1236,10 +1235,10 @@ public final class BeyondFreeDlcConfigOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList dHNMMJOJIIB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList dHNMMJOJIIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDHNMMJOJIIBIsMutable(int capacity) {
         if (!dHNMMJOJIIB_.isModifiable()) {
-          dHNMMJOJIIB_ = makeMutableCopy(dHNMMJOJIIB_, capacity);
+          dHNMMJOJIIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dHNMMJOJIIB_, capacity);
         }
         bitField0_ |= 0x00000100;
       }
@@ -1314,7 +1313,7 @@ public final class BeyondFreeDlcConfigOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearDHNMMJOJIIB() {
-        dHNMMJOJIIB_ = emptyIntList();
+        dHNMMJOJIIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;

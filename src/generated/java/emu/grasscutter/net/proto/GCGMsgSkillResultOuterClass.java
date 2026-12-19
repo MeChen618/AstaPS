@@ -136,7 +136,7 @@ public final class GCGMsgSkillResultOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private GCGMsgSkillResult() {
-      detailList_ = emptyList(emu.grasscutter.net.proto.GCGDamageDetailOuterClass.GCGDamageDetail.class);
+      detailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGDamageDetailOuterClass.GCGDamageDetail.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -225,8 +225,8 @@ public final class GCGMsgSkillResultOuterClass extends com.google.protobuf.Gener
     }
 
     public static final int DETAIL_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGDamageDetailOuterClass.GCGDamageDetail> detailList_ =
-        emptyList(emu.grasscutter.net.proto.GCGDamageDetailOuterClass.GCGDamageDetail.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGDamageDetailOuterClass.GCGDamageDetail> detailList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGDamageDetailOuterClass.GCGDamageDetail.class);
     /**
      * <code>repeated .GCGDamageDetail detail_list = 10;</code>
      */
@@ -636,7 +636,7 @@ public final class GCGMsgSkillResultOuterClass extends com.google.protobuf.Gener
         aFCDNCAJJKH_ = 0;
         mANLKEOFFFB_ = 0;
         if (detailListBuilder_ == null) {
-          detailList_ = emptyList(emu.grasscutter.net.proto.GCGDamageDetailOuterClass.GCGDamageDetail.class);
+          detailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGDamageDetailOuterClass.GCGDamageDetail.class);
         } else {
           detailList_ = null;
           detailListBuilder_.clear();
@@ -709,7 +709,7 @@ public final class GCGMsgSkillResultOuterClass extends com.google.protobuf.Gener
           detailList_.makeImmutable();
           result.detailList_ = detailList_;
         } else {
-          result.detailList_ = detailListBuilder_.buildProtobufList();
+          result.detailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(detailListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -1098,11 +1098,11 @@ public final class GCGMsgSkillResultOuterClass extends com.google.protobuf.Gener
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGDamageDetailOuterClass.GCGDamageDetail> detailList_ =
-          emptyList(emu.grasscutter.net.proto.GCGDamageDetailOuterClass.GCGDamageDetail.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGDamageDetailOuterClass.GCGDamageDetail> detailList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGDamageDetailOuterClass.GCGDamageDetail.class);
       private void ensureDetailListIsMutable() {
         if (!detailList_.isModifiable()) {
-          detailList_ = makeMutableCopy(detailList_);
+          detailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(detailList_);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1220,7 +1220,7 @@ public final class GCGMsgSkillResultOuterClass extends com.google.protobuf.Gener
       public Builder addAllDetailList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGDamageDetailOuterClass.GCGDamageDetail> values) {
         if (detailListBuilder_ == null) {
-          detailList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          detailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               detailList_, values);
         } else {
           detailListBuilder_.addAllMessages(values);
@@ -1236,7 +1236,7 @@ public final class GCGMsgSkillResultOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearDetailList() {
         if (detailListBuilder_ == null) {
-          detailList_ = emptyList(emu.grasscutter.net.proto.GCGDamageDetailOuterClass.GCGDamageDetail.class);
+          detailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGDamageDetailOuterClass.GCGDamageDetail.class);
         } else {
           detailListBuilder_.clear();
         }

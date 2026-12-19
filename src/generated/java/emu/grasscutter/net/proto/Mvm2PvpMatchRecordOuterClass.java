@@ -111,8 +111,8 @@ public final class Mvm2PvpMatchRecordOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private Mvm2PvpMatchRecord() {
-      winnerUidList_ = emptyIntList();
-      pDNHBFMCDFE_ = emptyList(emu.grasscutter.net.proto.LGOMLGNMOBKOuterClass.LGOMLGNMOBK.class);
+      winnerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      pDNHBFMCDFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LGOMLGNMOBKOuterClass.LGOMLGNMOBK.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -168,9 +168,8 @@ public final class Mvm2PvpMatchRecordOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int WINNER_UID_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList winnerUidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList winnerUidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 winner_uid_list = 12;</code>
      * @return A list containing the winnerUidList.
@@ -198,8 +197,8 @@ public final class Mvm2PvpMatchRecordOuterClass extends com.google.protobuf.Gene
     private int winnerUidListMemoizedSerializedSize = -1;
 
     public static final int PDNHBFMCDFE_FIELD_NUMBER = 14;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LGOMLGNMOBKOuterClass.LGOMLGNMOBK> pDNHBFMCDFE_ =
-        emptyList(emu.grasscutter.net.proto.LGOMLGNMOBKOuterClass.LGOMLGNMOBK.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LGOMLGNMOBKOuterClass.LGOMLGNMOBK> pDNHBFMCDFE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LGOMLGNMOBKOuterClass.LGOMLGNMOBK.class);
     /**
      * <code>repeated .LGOMLGNMOBK PDNHBFMCDFE = 14;</code>
      */
@@ -513,9 +512,9 @@ public final class Mvm2PvpMatchRecordOuterClass extends com.google.protobuf.Gene
         startTime_ = 0;
         guid_ = 0L;
         finishTime_ = 0;
-        winnerUidList_ = emptyIntList();
+        winnerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (pDNHBFMCDFEBuilder_ == null) {
-          pDNHBFMCDFE_ = emptyList(emu.grasscutter.net.proto.LGOMLGNMOBKOuterClass.LGOMLGNMOBK.class);
+          pDNHBFMCDFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LGOMLGNMOBKOuterClass.LGOMLGNMOBK.class);
         } else {
           pDNHBFMCDFE_ = null;
           pDNHBFMCDFEBuilder_.clear();
@@ -576,7 +575,7 @@ public final class Mvm2PvpMatchRecordOuterClass extends com.google.protobuf.Gene
           pDNHBFMCDFE_.makeImmutable();
           result.pDNHBFMCDFE_ = pDNHBFMCDFE_;
         } else {
-          result.pDNHBFMCDFE_ = pDNHBFMCDFEBuilder_.buildProtobufList();
+          result.pDNHBFMCDFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pDNHBFMCDFEBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -825,10 +824,10 @@ public final class Mvm2PvpMatchRecordOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList winnerUidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList winnerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureWinnerUidListIsMutable(int capacity) {
         if (!winnerUidList_.isModifiable()) {
-          winnerUidList_ = makeMutableCopy(winnerUidList_, capacity);
+          winnerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(winnerUidList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -903,17 +902,17 @@ public final class Mvm2PvpMatchRecordOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearWinnerUidList() {
-        winnerUidList_ = emptyIntList();
+        winnerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LGOMLGNMOBKOuterClass.LGOMLGNMOBK> pDNHBFMCDFE_ =
-          emptyList(emu.grasscutter.net.proto.LGOMLGNMOBKOuterClass.LGOMLGNMOBK.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LGOMLGNMOBKOuterClass.LGOMLGNMOBK> pDNHBFMCDFE_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LGOMLGNMOBKOuterClass.LGOMLGNMOBK.class);
       private void ensurePDNHBFMCDFEIsMutable() {
         if (!pDNHBFMCDFE_.isModifiable()) {
-          pDNHBFMCDFE_ = makeMutableCopy(pDNHBFMCDFE_);
+          pDNHBFMCDFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pDNHBFMCDFE_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1031,7 +1030,7 @@ public final class Mvm2PvpMatchRecordOuterClass extends com.google.protobuf.Gene
       public Builder addAllPDNHBFMCDFE(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LGOMLGNMOBKOuterClass.LGOMLGNMOBK> values) {
         if (pDNHBFMCDFEBuilder_ == null) {
-          pDNHBFMCDFE_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          pDNHBFMCDFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               pDNHBFMCDFE_, values);
         } else {
           pDNHBFMCDFEBuilder_.addAllMessages(values);
@@ -1047,7 +1046,7 @@ public final class Mvm2PvpMatchRecordOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearPDNHBFMCDFE() {
         if (pDNHBFMCDFEBuilder_ == null) {
-          pDNHBFMCDFE_ = emptyList(emu.grasscutter.net.proto.LGOMLGNMOBKOuterClass.LGOMLGNMOBK.class);
+          pDNHBFMCDFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LGOMLGNMOBKOuterClass.LGOMLGNMOBK.class);
         } else {
           pDNHBFMCDFEBuilder_.clear();
         }

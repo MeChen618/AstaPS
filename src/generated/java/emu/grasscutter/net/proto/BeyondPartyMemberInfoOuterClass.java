@@ -174,7 +174,7 @@ public final class BeyondPartyMemberInfoOuterClass extends com.google.protobuf.G
     private BeyondPartyMemberInfo() {
       fBKDKBKEBLA_ = "";
       platformType_ = 0;
-      hDDINLPLNLF_ = emptyIntList();
+      hDDINLPLNLF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -397,9 +397,8 @@ public final class BeyondPartyMemberInfoOuterClass extends com.google.protobuf.G
     }
 
     public static final int HDDINLPLNLF_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList hDDINLPLNLF_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList hDDINLPLNLF_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 HDDINLPLNLF = 8;</code>
      * @return A list containing the hDDINLPLNLF.
@@ -864,7 +863,7 @@ public final class BeyondPartyMemberInfoOuterClass extends com.google.protobuf.G
           gPMICLOFBMDBuilder_.dispose();
           gPMICLOFBMDBuilder_ = null;
         }
-        hDDINLPLNLF_ = emptyIntList();
+        hDDINLPLNLF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (beyondTeamMemberExtraInfoBuilder_ != null) {
           beyondTeamMemberExtraInfoBuilder_.clear();
         }
@@ -1616,10 +1615,10 @@ public final class BeyondPartyMemberInfoOuterClass extends com.google.protobuf.G
         bitField0_ |= 0x00000002;
       }
 
-      private com.google.protobuf.Internal.IntList hDDINLPLNLF_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList hDDINLPLNLF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureHDDINLPLNLFIsMutable(int capacity) {
         if (!hDDINLPLNLF_.isModifiable()) {
-          hDDINLPLNLF_ = makeMutableCopy(hDDINLPLNLF_, capacity);
+          hDDINLPLNLF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hDDINLPLNLF_, capacity);
         }
         bitField0_ |= 0x00000080;
       }
@@ -1694,7 +1693,7 @@ public final class BeyondPartyMemberInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearHDDINLPLNLF() {
-        hDDINLPLNLF_ = emptyIntList();
+        hDDINLPLNLF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;

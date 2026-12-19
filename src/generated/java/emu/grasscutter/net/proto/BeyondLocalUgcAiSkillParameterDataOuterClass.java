@@ -76,7 +76,7 @@ public final class BeyondLocalUgcAiSkillParameterDataOuterClass extends com.goog
       super(builder);
     }
     private BeyondLocalUgcAiSkillParameterData() {
-      hLGFGNFKMKP_ = emptyList(emu.grasscutter.net.proto.BeyondLocalUgcAiGroupSkillParameterDataOuterClass.BeyondLocalUgcAiGroupSkillParameterData.class);
+      hLGFGNFKMKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalUgcAiGroupSkillParameterDataOuterClass.BeyondLocalUgcAiGroupSkillParameterData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalUgcAiSkillParameterDataOuterClass extends com.goog
 
     private int bitField0_;
     public static final int HLGFGNFKMKP_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalUgcAiGroupSkillParameterDataOuterClass.BeyondLocalUgcAiGroupSkillParameterData> hLGFGNFKMKP_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalUgcAiGroupSkillParameterDataOuterClass.BeyondLocalUgcAiGroupSkillParameterData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalUgcAiGroupSkillParameterDataOuterClass.BeyondLocalUgcAiGroupSkillParameterData> hLGFGNFKMKP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalUgcAiGroupSkillParameterDataOuterClass.BeyondLocalUgcAiGroupSkillParameterData.class);
     /**
      * <code>repeated .BeyondLocalUgcAiGroupSkillParameterData HLGFGNFKMKP = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalUgcAiSkillParameterDataOuterClass extends com.goog
         super.clear();
         bitField0_ = 0;
         if (hLGFGNFKMKPBuilder_ == null) {
-          hLGFGNFKMKP_ = emptyList(emu.grasscutter.net.proto.BeyondLocalUgcAiGroupSkillParameterDataOuterClass.BeyondLocalUgcAiGroupSkillParameterData.class);
+          hLGFGNFKMKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalUgcAiGroupSkillParameterDataOuterClass.BeyondLocalUgcAiGroupSkillParameterData.class);
         } else {
           hLGFGNFKMKP_ = null;
           hLGFGNFKMKPBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalUgcAiSkillParameterDataOuterClass extends com.goog
           hLGFGNFKMKP_.makeImmutable();
           result.hLGFGNFKMKP_ = hLGFGNFKMKP_;
         } else {
-          result.hLGFGNFKMKP_ = hLGFGNFKMKPBuilder_.buildProtobufList();
+          result.hLGFGNFKMKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hLGFGNFKMKPBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalUgcAiSkillParameterDataOuterClass extends com.goog
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalUgcAiGroupSkillParameterDataOuterClass.BeyondLocalUgcAiGroupSkillParameterData> hLGFGNFKMKP_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalUgcAiGroupSkillParameterDataOuterClass.BeyondLocalUgcAiGroupSkillParameterData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalUgcAiGroupSkillParameterDataOuterClass.BeyondLocalUgcAiGroupSkillParameterData> hLGFGNFKMKP_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalUgcAiGroupSkillParameterDataOuterClass.BeyondLocalUgcAiGroupSkillParameterData.class);
       private void ensureHLGFGNFKMKPIsMutable() {
         if (!hLGFGNFKMKP_.isModifiable()) {
-          hLGFGNFKMKP_ = makeMutableCopy(hLGFGNFKMKP_);
+          hLGFGNFKMKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hLGFGNFKMKP_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalUgcAiSkillParameterDataOuterClass extends com.goog
       public Builder addAllHLGFGNFKMKP(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalUgcAiGroupSkillParameterDataOuterClass.BeyondLocalUgcAiGroupSkillParameterData> values) {
         if (hLGFGNFKMKPBuilder_ == null) {
-          hLGFGNFKMKP_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          hLGFGNFKMKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               hLGFGNFKMKP_, values);
         } else {
           hLGFGNFKMKPBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalUgcAiSkillParameterDataOuterClass extends com.goog
        */
       public Builder clearHLGFGNFKMKP() {
         if (hLGFGNFKMKPBuilder_ == null) {
-          hLGFGNFKMKP_ = emptyList(emu.grasscutter.net.proto.BeyondLocalUgcAiGroupSkillParameterDataOuterClass.BeyondLocalUgcAiGroupSkillParameterData.class);
+          hLGFGNFKMKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalUgcAiGroupSkillParameterDataOuterClass.BeyondLocalUgcAiGroupSkillParameterData.class);
         } else {
           hLGFGNFKMKPBuilder_.clear();
         }

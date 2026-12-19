@@ -202,7 +202,7 @@ public final class BeginCameraSceneLookWithTemplateNotifyOuterClass extends com.
     private BeginCameraSceneLookWithTemplateNotify() {
       followType_ = 0;
       otherParams_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -458,7 +458,7 @@ public final class BeginCameraSceneLookWithTemplateNotifyOuterClass extends com.
     public static final int OTHER_PARAMS_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList otherParams_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
     /**
      * <code>repeated string other_params = 14;</code>
      * @return A list containing the otherParams.
@@ -917,7 +917,7 @@ public final class BeginCameraSceneLookWithTemplateNotifyOuterClass extends com.
         }
         isBuffValid_ = false;
         otherParams_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         bJOMJHKDNKB_ = false;
         return this;
       }
@@ -1977,7 +1977,7 @@ public final class BeginCameraSceneLookWithTemplateNotifyOuterClass extends com.
       }
 
       private com.google.protobuf.LazyStringArrayList otherParams_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
       private void ensureOtherParamsIsMutable() {
         if (!otherParams_.isModifiable()) {
           otherParams_ = new com.google.protobuf.LazyStringArrayList(otherParams_);
@@ -2066,7 +2066,7 @@ public final class BeginCameraSceneLookWithTemplateNotifyOuterClass extends com.
        */
       public Builder clearOtherParams() {
         otherParams_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         bitField0_ = (bitField0_ & ~0x00001000);;
         onChanged();
         return this;

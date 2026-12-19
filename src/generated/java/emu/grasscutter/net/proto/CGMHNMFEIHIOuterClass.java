@@ -115,9 +115,9 @@ public final class CGMHNMFEIHIOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private CGMHNMFEIHI() {
-      mMBBPFLOEIH_ = emptyIntList();
-      mKDKEIAJJOE_ = emptyIntList();
-      pKNDBEOONJC_ = emptyIntList();
+      mMBBPFLOEIH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      mKDKEIAJJOE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      pKNDBEOONJC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -140,9 +140,8 @@ public final class CGMHNMFEIHIOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int MMBBPFLOEIH_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mMBBPFLOEIH_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mMBBPFLOEIH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 MMBBPFLOEIH = 1;</code>
      * @return A list containing the mMBBPFLOEIH.
@@ -170,9 +169,8 @@ public final class CGMHNMFEIHIOuterClass extends com.google.protobuf.GeneratedFi
     private int mMBBPFLOEIHMemoizedSerializedSize = -1;
 
     public static final int MKDKEIAJJOE_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mKDKEIAJJOE_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mKDKEIAJJOE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 MKDKEIAJJOE = 4;</code>
      * @return A list containing the mKDKEIAJJOE.
@@ -200,9 +198,8 @@ public final class CGMHNMFEIHIOuterClass extends com.google.protobuf.GeneratedFi
     private int mKDKEIAJJOEMemoizedSerializedSize = -1;
 
     public static final int PKNDBEOONJC_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pKNDBEOONJC_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList pKNDBEOONJC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 PKNDBEOONJC = 7;</code>
      * @return A list containing the pKNDBEOONJC.
@@ -539,9 +536,9 @@ public final class CGMHNMFEIHIOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        mMBBPFLOEIH_ = emptyIntList();
-        mKDKEIAJJOE_ = emptyIntList();
-        pKNDBEOONJC_ = emptyIntList();
+        mMBBPFLOEIH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        mKDKEIAJJOE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        pKNDBEOONJC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bKKBPDIEFGN_ = 0;
         aIGHBPOFNGH_ = 0;
         return this;
@@ -754,10 +751,10 @@ public final class CGMHNMFEIHIOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList mMBBPFLOEIH_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mMBBPFLOEIH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMMBBPFLOEIHIsMutable(int capacity) {
         if (!mMBBPFLOEIH_.isModifiable()) {
-          mMBBPFLOEIH_ = makeMutableCopy(mMBBPFLOEIH_, capacity);
+          mMBBPFLOEIH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mMBBPFLOEIH_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -832,16 +829,16 @@ public final class CGMHNMFEIHIOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearMMBBPFLOEIH() {
-        mMBBPFLOEIH_ = emptyIntList();
+        mMBBPFLOEIH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList mKDKEIAJJOE_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mKDKEIAJJOE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMKDKEIAJJOEIsMutable(int capacity) {
         if (!mKDKEIAJJOE_.isModifiable()) {
-          mKDKEIAJJOE_ = makeMutableCopy(mKDKEIAJJOE_, capacity);
+          mKDKEIAJJOE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mKDKEIAJJOE_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -916,16 +913,16 @@ public final class CGMHNMFEIHIOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearMKDKEIAJJOE() {
-        mKDKEIAJJOE_ = emptyIntList();
+        mKDKEIAJJOE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList pKNDBEOONJC_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList pKNDBEOONJC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePKNDBEOONJCIsMutable(int capacity) {
         if (!pKNDBEOONJC_.isModifiable()) {
-          pKNDBEOONJC_ = makeMutableCopy(pKNDBEOONJC_, capacity);
+          pKNDBEOONJC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pKNDBEOONJC_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1000,7 +997,7 @@ public final class CGMHNMFEIHIOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearPKNDBEOONJC() {
-        pKNDBEOONJC_ = emptyIntList();
+        pKNDBEOONJC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

@@ -99,7 +99,7 @@ public final class LeyLineChallengeTeamBuilderPlayerOuterClass extends com.googl
       super(builder);
     }
     private LeyLineChallengeTeamBuilderPlayer() {
-      teamInfoList_ = emptyList(emu.grasscutter.net.proto.DungeonTeamBuilderTeamInfo._DungeonTeamBuilderTeamInfo.class);
+      teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonTeamBuilderTeamInfo._DungeonTeamBuilderTeamInfo.class);
       state_ = 0;
     }
 
@@ -134,8 +134,8 @@ public final class LeyLineChallengeTeamBuilderPlayerOuterClass extends com.googl
     }
 
     public static final int TEAM_INFO_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DungeonTeamBuilderTeamInfo._DungeonTeamBuilderTeamInfo> teamInfoList_ =
-        emptyList(emu.grasscutter.net.proto.DungeonTeamBuilderTeamInfo._DungeonTeamBuilderTeamInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DungeonTeamBuilderTeamInfo._DungeonTeamBuilderTeamInfo> teamInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonTeamBuilderTeamInfo._DungeonTeamBuilderTeamInfo.class);
     /**
      * <code>repeated ._DungeonTeamBuilderTeamInfo team_info_list = 2;</code>
      */
@@ -447,7 +447,7 @@ public final class LeyLineChallengeTeamBuilderPlayerOuterClass extends com.googl
         bitField0_ = 0;
         uid_ = 0;
         if (teamInfoListBuilder_ == null) {
-          teamInfoList_ = emptyList(emu.grasscutter.net.proto.DungeonTeamBuilderTeamInfo._DungeonTeamBuilderTeamInfo.class);
+          teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonTeamBuilderTeamInfo._DungeonTeamBuilderTeamInfo.class);
         } else {
           teamInfoList_ = null;
           teamInfoListBuilder_.clear();
@@ -498,7 +498,7 @@ public final class LeyLineChallengeTeamBuilderPlayerOuterClass extends com.googl
           teamInfoList_.makeImmutable();
           result.teamInfoList_ = teamInfoList_;
         } else {
-          result.teamInfoList_ = teamInfoListBuilder_.buildProtobufList();
+          result.teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(teamInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -663,11 +663,11 @@ public final class LeyLineChallengeTeamBuilderPlayerOuterClass extends com.googl
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DungeonTeamBuilderTeamInfo._DungeonTeamBuilderTeamInfo> teamInfoList_ =
-          emptyList(emu.grasscutter.net.proto.DungeonTeamBuilderTeamInfo._DungeonTeamBuilderTeamInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DungeonTeamBuilderTeamInfo._DungeonTeamBuilderTeamInfo> teamInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonTeamBuilderTeamInfo._DungeonTeamBuilderTeamInfo.class);
       private void ensureTeamInfoListIsMutable() {
         if (!teamInfoList_.isModifiable()) {
-          teamInfoList_ = makeMutableCopy(teamInfoList_);
+          teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(teamInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -785,7 +785,7 @@ public final class LeyLineChallengeTeamBuilderPlayerOuterClass extends com.googl
       public Builder addAllTeamInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DungeonTeamBuilderTeamInfo._DungeonTeamBuilderTeamInfo> values) {
         if (teamInfoListBuilder_ == null) {
-          teamInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               teamInfoList_, values);
         } else {
           teamInfoListBuilder_.addAllMessages(values);
@@ -801,7 +801,7 @@ public final class LeyLineChallengeTeamBuilderPlayerOuterClass extends com.googl
        */
       public Builder clearTeamInfoList() {
         if (teamInfoListBuilder_ == null) {
-          teamInfoList_ = emptyList(emu.grasscutter.net.proto.DungeonTeamBuilderTeamInfo._DungeonTeamBuilderTeamInfo.class);
+          teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonTeamBuilderTeamInfo._DungeonTeamBuilderTeamInfo.class);
         } else {
           teamInfoListBuilder_.clear();
         }

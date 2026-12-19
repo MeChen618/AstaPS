@@ -194,7 +194,7 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
       super(builder);
     }
     private DoGachaRsp() {
-      gachaItemList_ = emptyList(emu.grasscutter.net.proto.GachaItemOuterClass.GachaItem.class);
+      gachaItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GachaItemOuterClass.GachaItem.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -349,8 +349,8 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
     }
 
     public static final int GACHA_ITEM_LIST_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GachaItemOuterClass.GachaItem> gachaItemList_ =
-        emptyList(emu.grasscutter.net.proto.GachaItemOuterClass.GachaItem.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GachaItemOuterClass.GachaItem> gachaItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GachaItemOuterClass.GachaItem.class);
     /**
      * <code>repeated .GachaItem gacha_item_list = 13;</code>
      */
@@ -905,7 +905,7 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
         wishItemId_ = 0;
         costItemNum_ = 0;
         if (gachaItemListBuilder_ == null) {
-          gachaItemList_ = emptyList(emu.grasscutter.net.proto.GachaItemOuterClass.GachaItem.class);
+          gachaItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GachaItemOuterClass.GachaItem.class);
         } else {
           gachaItemList_ = null;
           gachaItemListBuilder_.clear();
@@ -1005,7 +1005,7 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
           gachaItemList_.makeImmutable();
           result.gachaItemList_ = gachaItemList_;
         } else {
-          result.gachaItemList_ = gachaItemListBuilder_.buildProtobufList();
+          result.gachaItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gachaItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
@@ -1670,11 +1670,11 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GachaItemOuterClass.GachaItem> gachaItemList_ =
-          emptyList(emu.grasscutter.net.proto.GachaItemOuterClass.GachaItem.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GachaItemOuterClass.GachaItem> gachaItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GachaItemOuterClass.GachaItem.class);
       private void ensureGachaItemListIsMutable() {
         if (!gachaItemList_.isModifiable()) {
-          gachaItemList_ = makeMutableCopy(gachaItemList_);
+          gachaItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gachaItemList_);
         }
         bitField0_ |= 0x00001000;
       }
@@ -1792,7 +1792,7 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
       public Builder addAllGachaItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GachaItemOuterClass.GachaItem> values) {
         if (gachaItemListBuilder_ == null) {
-          gachaItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          gachaItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               gachaItemList_, values);
         } else {
           gachaItemListBuilder_.addAllMessages(values);
@@ -1808,7 +1808,7 @@ public final class DoGachaRspOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder clearGachaItemList() {
         if (gachaItemListBuilder_ == null) {
-          gachaItemList_ = emptyList(emu.grasscutter.net.proto.GachaItemOuterClass.GachaItem.class);
+          gachaItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GachaItemOuterClass.GachaItem.class);
         } else {
           gachaItemListBuilder_.clear();
         }

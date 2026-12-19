@@ -76,7 +76,7 @@ public final class SumoDungeonTeamOuterClass extends com.google.protobuf.Generat
       super(builder);
     }
     private SumoDungeonTeam() {
-      dungeonAvatarList_ = emptyList(emu.grasscutter.net.proto.SumoDungeonAvatarOuterClass.SumoDungeonAvatar.class);
+      dungeonAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SumoDungeonAvatarOuterClass.SumoDungeonAvatar.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class SumoDungeonTeamOuterClass extends com.google.protobuf.Generat
 
     private int bitField0_;
     public static final int DUNGEON_AVATAR_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SumoDungeonAvatarOuterClass.SumoDungeonAvatar> dungeonAvatarList_ =
-        emptyList(emu.grasscutter.net.proto.SumoDungeonAvatarOuterClass.SumoDungeonAvatar.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SumoDungeonAvatarOuterClass.SumoDungeonAvatar> dungeonAvatarList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SumoDungeonAvatarOuterClass.SumoDungeonAvatar.class);
     /**
      * <code>repeated .SumoDungeonAvatar dungeon_avatar_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class SumoDungeonTeamOuterClass extends com.google.protobuf.Generat
         super.clear();
         bitField0_ = 0;
         if (dungeonAvatarListBuilder_ == null) {
-          dungeonAvatarList_ = emptyList(emu.grasscutter.net.proto.SumoDungeonAvatarOuterClass.SumoDungeonAvatar.class);
+          dungeonAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SumoDungeonAvatarOuterClass.SumoDungeonAvatar.class);
         } else {
           dungeonAvatarList_ = null;
           dungeonAvatarListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class SumoDungeonTeamOuterClass extends com.google.protobuf.Generat
           dungeonAvatarList_.makeImmutable();
           result.dungeonAvatarList_ = dungeonAvatarList_;
         } else {
-          result.dungeonAvatarList_ = dungeonAvatarListBuilder_.buildProtobufList();
+          result.dungeonAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dungeonAvatarListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class SumoDungeonTeamOuterClass extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SumoDungeonAvatarOuterClass.SumoDungeonAvatar> dungeonAvatarList_ =
-          emptyList(emu.grasscutter.net.proto.SumoDungeonAvatarOuterClass.SumoDungeonAvatar.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SumoDungeonAvatarOuterClass.SumoDungeonAvatar> dungeonAvatarList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SumoDungeonAvatarOuterClass.SumoDungeonAvatar.class);
       private void ensureDungeonAvatarListIsMutable() {
         if (!dungeonAvatarList_.isModifiable()) {
-          dungeonAvatarList_ = makeMutableCopy(dungeonAvatarList_);
+          dungeonAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dungeonAvatarList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class SumoDungeonTeamOuterClass extends com.google.protobuf.Generat
       public Builder addAllDungeonAvatarList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SumoDungeonAvatarOuterClass.SumoDungeonAvatar> values) {
         if (dungeonAvatarListBuilder_ == null) {
-          dungeonAvatarList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dungeonAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dungeonAvatarList_, values);
         } else {
           dungeonAvatarListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class SumoDungeonTeamOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearDungeonAvatarList() {
         if (dungeonAvatarListBuilder_ == null) {
-          dungeonAvatarList_ = emptyList(emu.grasscutter.net.proto.SumoDungeonAvatarOuterClass.SumoDungeonAvatar.class);
+          dungeonAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SumoDungeonAvatarOuterClass.SumoDungeonAvatar.class);
         } else {
           dungeonAvatarListBuilder_.clear();
         }

@@ -112,8 +112,8 @@ public final class RoleCombatCardPoolOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private RoleCombatCardPool() {
-      selectedCardInfoList_ = emptyList(emu.grasscutter.net.proto.RoleCombatCardOuterClass.RoleCombatCard.class);
-      eventList_ = emptyList(emu.grasscutter.net.proto.RoleCombatCardEventOuterClass.RoleCombatCardEvent.class);
+      selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatCardOuterClass.RoleCombatCard.class);
+      eventList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatCardEventOuterClass.RoleCombatCardEvent.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -136,8 +136,8 @@ public final class RoleCombatCardPoolOuterClass extends com.google.protobuf.Gene
 
     private int bitField0_;
     public static final int SELECTED_CARD_INFO_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatCardOuterClass.RoleCombatCard> selectedCardInfoList_ =
-        emptyList(emu.grasscutter.net.proto.RoleCombatCardOuterClass.RoleCombatCard.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatCardOuterClass.RoleCombatCard> selectedCardInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatCardOuterClass.RoleCombatCard.class);
     /**
      * <code>repeated .RoleCombatCard selected_card_info_list = 2;</code>
      */
@@ -209,8 +209,8 @@ public final class RoleCombatCardPoolOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int EVENT_LIST_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatCardEventOuterClass.RoleCombatCardEvent> eventList_ =
-        emptyList(emu.grasscutter.net.proto.RoleCombatCardEventOuterClass.RoleCombatCardEvent.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatCardEventOuterClass.RoleCombatCardEvent> eventList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatCardEventOuterClass.RoleCombatCardEvent.class);
     /**
      * <code>repeated .RoleCombatCardEvent event_list = 13;</code>
      */
@@ -498,7 +498,7 @@ public final class RoleCombatCardPoolOuterClass extends com.google.protobuf.Gene
         super.clear();
         bitField0_ = 0;
         if (selectedCardInfoListBuilder_ == null) {
-          selectedCardInfoList_ = emptyList(emu.grasscutter.net.proto.RoleCombatCardOuterClass.RoleCombatCard.class);
+          selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatCardOuterClass.RoleCombatCard.class);
         } else {
           selectedCardInfoList_ = null;
           selectedCardInfoListBuilder_.clear();
@@ -507,7 +507,7 @@ public final class RoleCombatCardPoolOuterClass extends com.google.protobuf.Gene
         selectedIndex_ = 0;
         refreshCount_ = 0;
         if (eventListBuilder_ == null) {
-          eventList_ = emptyList(emu.grasscutter.net.proto.RoleCombatCardEventOuterClass.RoleCombatCardEvent.class);
+          eventList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatCardEventOuterClass.RoleCombatCardEvent.class);
         } else {
           eventList_ = null;
           eventListBuilder_.clear();
@@ -552,7 +552,7 @@ public final class RoleCombatCardPoolOuterClass extends com.google.protobuf.Gene
           selectedCardInfoList_.makeImmutable();
           result.selectedCardInfoList_ = selectedCardInfoList_;
         } else {
-          result.selectedCardInfoList_ = selectedCardInfoListBuilder_.buildProtobufList();
+          result.selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(selectedCardInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -568,7 +568,7 @@ public final class RoleCombatCardPoolOuterClass extends com.google.protobuf.Gene
           eventList_.makeImmutable();
           result.eventList_ = eventList_;
         } else {
-          result.eventList_ = eventListBuilder_.buildProtobufList();
+          result.eventList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eventListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -727,11 +727,11 @@ public final class RoleCombatCardPoolOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatCardOuterClass.RoleCombatCard> selectedCardInfoList_ =
-          emptyList(emu.grasscutter.net.proto.RoleCombatCardOuterClass.RoleCombatCard.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatCardOuterClass.RoleCombatCard> selectedCardInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatCardOuterClass.RoleCombatCard.class);
       private void ensureSelectedCardInfoListIsMutable() {
         if (!selectedCardInfoList_.isModifiable()) {
-          selectedCardInfoList_ = makeMutableCopy(selectedCardInfoList_);
+          selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(selectedCardInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -849,7 +849,7 @@ public final class RoleCombatCardPoolOuterClass extends com.google.protobuf.Gene
       public Builder addAllSelectedCardInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RoleCombatCardOuterClass.RoleCombatCard> values) {
         if (selectedCardInfoListBuilder_ == null) {
-          selectedCardInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               selectedCardInfoList_, values);
         } else {
           selectedCardInfoListBuilder_.addAllMessages(values);
@@ -865,7 +865,7 @@ public final class RoleCombatCardPoolOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearSelectedCardInfoList() {
         if (selectedCardInfoListBuilder_ == null) {
-          selectedCardInfoList_ = emptyList(emu.grasscutter.net.proto.RoleCombatCardOuterClass.RoleCombatCard.class);
+          selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatCardOuterClass.RoleCombatCard.class);
         } else {
           selectedCardInfoListBuilder_.clear();
         }
@@ -1025,11 +1025,11 @@ public final class RoleCombatCardPoolOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatCardEventOuterClass.RoleCombatCardEvent> eventList_ =
-          emptyList(emu.grasscutter.net.proto.RoleCombatCardEventOuterClass.RoleCombatCardEvent.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatCardEventOuterClass.RoleCombatCardEvent> eventList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatCardEventOuterClass.RoleCombatCardEvent.class);
       private void ensureEventListIsMutable() {
         if (!eventList_.isModifiable()) {
-          eventList_ = makeMutableCopy(eventList_);
+          eventList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eventList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1147,7 +1147,7 @@ public final class RoleCombatCardPoolOuterClass extends com.google.protobuf.Gene
       public Builder addAllEventList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RoleCombatCardEventOuterClass.RoleCombatCardEvent> values) {
         if (eventListBuilder_ == null) {
-          eventList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          eventList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               eventList_, values);
         } else {
           eventListBuilder_.addAllMessages(values);
@@ -1163,7 +1163,7 @@ public final class RoleCombatCardPoolOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearEventList() {
         if (eventListBuilder_ == null) {
-          eventList_ = emptyList(emu.grasscutter.net.proto.RoleCombatCardEventOuterClass.RoleCombatCardEvent.class);
+          eventList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatCardEventOuterClass.RoleCombatCardEvent.class);
         } else {
           eventListBuilder_.clear();
         }

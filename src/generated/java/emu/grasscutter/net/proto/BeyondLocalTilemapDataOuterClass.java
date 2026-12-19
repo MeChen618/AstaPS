@@ -112,7 +112,7 @@ public final class BeyondLocalTilemapDataOuterClass extends com.google.protobuf.
       super(builder);
     }
     private BeyondLocalTilemapData() {
-      hNDKMAGFBMJ_ = emptyList(emu.grasscutter.net.proto.FHJFBLMACEEOuterClass.FHJFBLMACEE.class);
+      hNDKMAGFBMJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FHJFBLMACEEOuterClass.FHJFBLMACEE.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -214,8 +214,8 @@ public final class BeyondLocalTilemapDataOuterClass extends com.google.protobuf.
     }
 
     public static final int HNDKMAGFBMJ_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FHJFBLMACEEOuterClass.FHJFBLMACEE> hNDKMAGFBMJ_ =
-        emptyList(emu.grasscutter.net.proto.FHJFBLMACEEOuterClass.FHJFBLMACEE.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FHJFBLMACEEOuterClass.FHJFBLMACEE> hNDKMAGFBMJ_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FHJFBLMACEEOuterClass.FHJFBLMACEE.class);
     /**
      * <code>repeated .FHJFBLMACEE HNDKMAGFBMJ = 4;</code>
      */
@@ -527,7 +527,7 @@ public final class BeyondLocalTilemapDataOuterClass extends com.google.protobuf.
           hMGGJKHOKMNBuilder_ = null;
         }
         if (hNDKMAGFBMJBuilder_ == null) {
-          hNDKMAGFBMJ_ = emptyList(emu.grasscutter.net.proto.FHJFBLMACEEOuterClass.FHJFBLMACEE.class);
+          hNDKMAGFBMJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FHJFBLMACEEOuterClass.FHJFBLMACEE.class);
         } else {
           hNDKMAGFBMJ_ = null;
           hNDKMAGFBMJBuilder_.clear();
@@ -588,7 +588,7 @@ public final class BeyondLocalTilemapDataOuterClass extends com.google.protobuf.
           hNDKMAGFBMJ_.makeImmutable();
           result.hNDKMAGFBMJ_ = hNDKMAGFBMJ_;
         } else {
-          result.hNDKMAGFBMJ_ = hNDKMAGFBMJBuilder_.buildProtobufList();
+          result.hNDKMAGFBMJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hNDKMAGFBMJBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -999,11 +999,11 @@ public final class BeyondLocalTilemapDataOuterClass extends com.google.protobuf.
         bitField0_ |= 0x00000002;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FHJFBLMACEEOuterClass.FHJFBLMACEE> hNDKMAGFBMJ_ =
-          emptyList(emu.grasscutter.net.proto.FHJFBLMACEEOuterClass.FHJFBLMACEE.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FHJFBLMACEEOuterClass.FHJFBLMACEE> hNDKMAGFBMJ_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FHJFBLMACEEOuterClass.FHJFBLMACEE.class);
       private void ensureHNDKMAGFBMJIsMutable() {
         if (!hNDKMAGFBMJ_.isModifiable()) {
-          hNDKMAGFBMJ_ = makeMutableCopy(hNDKMAGFBMJ_);
+          hNDKMAGFBMJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hNDKMAGFBMJ_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1121,7 +1121,7 @@ public final class BeyondLocalTilemapDataOuterClass extends com.google.protobuf.
       public Builder addAllHNDKMAGFBMJ(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FHJFBLMACEEOuterClass.FHJFBLMACEE> values) {
         if (hNDKMAGFBMJBuilder_ == null) {
-          hNDKMAGFBMJ_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          hNDKMAGFBMJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               hNDKMAGFBMJ_, values);
         } else {
           hNDKMAGFBMJBuilder_.addAllMessages(values);
@@ -1137,7 +1137,7 @@ public final class BeyondLocalTilemapDataOuterClass extends com.google.protobuf.
        */
       public Builder clearHNDKMAGFBMJ() {
         if (hNDKMAGFBMJBuilder_ == null) {
-          hNDKMAGFBMJ_ = emptyList(emu.grasscutter.net.proto.FHJFBLMACEEOuterClass.FHJFBLMACEE.class);
+          hNDKMAGFBMJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FHJFBLMACEEOuterClass.FHJFBLMACEE.class);
         } else {
           hNDKMAGFBMJBuilder_.clear();
         }

@@ -131,7 +131,7 @@ public final class BeyondLocalAchievementRuleDataOuterClass extends com.google.p
     }
     private BeyondLocalAchievementRuleData() {
       platinumAchievementName_ = "";
-      achievementList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalAchievementDefinitionOuterClass.BeyondLocalAchievementDefinition.class);
+      achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAchievementDefinitionOuterClass.BeyondLocalAchievementDefinition.class);
       imageBytes_ = "";
     }
 
@@ -216,8 +216,8 @@ public final class BeyondLocalAchievementRuleDataOuterClass extends com.google.p
     }
 
     public static final int ACHIEVEMENT_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalAchievementDefinitionOuterClass.BeyondLocalAchievementDefinition> achievementList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalAchievementDefinitionOuterClass.BeyondLocalAchievementDefinition.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalAchievementDefinitionOuterClass.BeyondLocalAchievementDefinition> achievementList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAchievementDefinitionOuterClass.BeyondLocalAchievementDefinition.class);
     /**
      * <code>repeated .BeyondLocalAchievementDefinition achievement_list = 4;</code>
      */
@@ -620,7 +620,7 @@ public final class BeyondLocalAchievementRuleDataOuterClass extends com.google.p
         fEGLGABCHAF_ = 0;
         platinumAchievementName_ = "";
         if (achievementListBuilder_ == null) {
-          achievementList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalAchievementDefinitionOuterClass.BeyondLocalAchievementDefinition.class);
+          achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAchievementDefinitionOuterClass.BeyondLocalAchievementDefinition.class);
         } else {
           achievementList_ = null;
           achievementListBuilder_.clear();
@@ -681,7 +681,7 @@ public final class BeyondLocalAchievementRuleDataOuterClass extends com.google.p
           achievementList_.makeImmutable();
           result.achievementList_ = achievementList_;
         } else {
-          result.achievementList_ = achievementListBuilder_.buildProtobufList();
+          result.achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(achievementListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -994,11 +994,11 @@ public final class BeyondLocalAchievementRuleDataOuterClass extends com.google.p
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalAchievementDefinitionOuterClass.BeyondLocalAchievementDefinition> achievementList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalAchievementDefinitionOuterClass.BeyondLocalAchievementDefinition.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalAchievementDefinitionOuterClass.BeyondLocalAchievementDefinition> achievementList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAchievementDefinitionOuterClass.BeyondLocalAchievementDefinition.class);
       private void ensureAchievementListIsMutable() {
         if (!achievementList_.isModifiable()) {
-          achievementList_ = makeMutableCopy(achievementList_);
+          achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(achievementList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1116,7 +1116,7 @@ public final class BeyondLocalAchievementRuleDataOuterClass extends com.google.p
       public Builder addAllAchievementList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalAchievementDefinitionOuterClass.BeyondLocalAchievementDefinition> values) {
         if (achievementListBuilder_ == null) {
-          achievementList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               achievementList_, values);
         } else {
           achievementListBuilder_.addAllMessages(values);
@@ -1132,7 +1132,7 @@ public final class BeyondLocalAchievementRuleDataOuterClass extends com.google.p
        */
       public Builder clearAchievementList() {
         if (achievementListBuilder_ == null) {
-          achievementList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalAchievementDefinitionOuterClass.BeyondLocalAchievementDefinition.class);
+          achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAchievementDefinitionOuterClass.BeyondLocalAchievementDefinition.class);
         } else {
           achievementListBuilder_.clear();
         }

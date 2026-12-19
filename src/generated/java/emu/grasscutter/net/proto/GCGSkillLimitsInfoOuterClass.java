@@ -82,7 +82,7 @@ public final class GCGSkillLimitsInfoOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private GCGSkillLimitsInfo() {
-      limitsList_ = emptyList(emu.grasscutter.net.proto.GCGLimitsInfoOuterClass.GCGLimitsInfo.class);
+      limitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGLimitsInfoOuterClass.GCGLimitsInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -105,8 +105,8 @@ public final class GCGSkillLimitsInfoOuterClass extends com.google.protobuf.Gene
 
     private int bitField0_;
     public static final int LIMITS_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGLimitsInfoOuterClass.GCGLimitsInfo> limitsList_ =
-        emptyList(emu.grasscutter.net.proto.GCGLimitsInfoOuterClass.GCGLimitsInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGLimitsInfoOuterClass.GCGLimitsInfo> limitsList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGLimitsInfoOuterClass.GCGLimitsInfo.class);
     /**
      * <code>repeated .GCGLimitsInfo limits_list = 8;</code>
      */
@@ -378,7 +378,7 @@ public final class GCGSkillLimitsInfoOuterClass extends com.google.protobuf.Gene
         super.clear();
         bitField0_ = 0;
         if (limitsListBuilder_ == null) {
-          limitsList_ = emptyList(emu.grasscutter.net.proto.GCGLimitsInfoOuterClass.GCGLimitsInfo.class);
+          limitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGLimitsInfoOuterClass.GCGLimitsInfo.class);
         } else {
           limitsList_ = null;
           limitsListBuilder_.clear();
@@ -424,7 +424,7 @@ public final class GCGSkillLimitsInfoOuterClass extends com.google.protobuf.Gene
           limitsList_.makeImmutable();
           result.limitsList_ = limitsList_;
         } else {
-          result.limitsList_ = limitsListBuilder_.buildProtobufList();
+          result.limitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(limitsListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -537,11 +537,11 @@ public final class GCGSkillLimitsInfoOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGLimitsInfoOuterClass.GCGLimitsInfo> limitsList_ =
-          emptyList(emu.grasscutter.net.proto.GCGLimitsInfoOuterClass.GCGLimitsInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGLimitsInfoOuterClass.GCGLimitsInfo> limitsList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGLimitsInfoOuterClass.GCGLimitsInfo.class);
       private void ensureLimitsListIsMutable() {
         if (!limitsList_.isModifiable()) {
-          limitsList_ = makeMutableCopy(limitsList_);
+          limitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(limitsList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -659,7 +659,7 @@ public final class GCGSkillLimitsInfoOuterClass extends com.google.protobuf.Gene
       public Builder addAllLimitsList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGLimitsInfoOuterClass.GCGLimitsInfo> values) {
         if (limitsListBuilder_ == null) {
-          limitsList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          limitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               limitsList_, values);
         } else {
           limitsListBuilder_.addAllMessages(values);
@@ -675,7 +675,7 @@ public final class GCGSkillLimitsInfoOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearLimitsList() {
         if (limitsListBuilder_ == null) {
-          limitsList_ = emptyList(emu.grasscutter.net.proto.GCGLimitsInfoOuterClass.GCGLimitsInfo.class);
+          limitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGLimitsInfoOuterClass.GCGLimitsInfo.class);
         } else {
           limitsListBuilder_.clear();
         }

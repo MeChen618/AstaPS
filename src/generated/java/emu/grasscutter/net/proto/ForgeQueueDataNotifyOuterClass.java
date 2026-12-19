@@ -107,7 +107,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue);
       super(builder);
     }
     private ForgeQueueDataNotify() {
-      removedForgeQueueList_ = emptyIntList();
+      removedForgeQueueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -222,9 +222,8 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
     }
 
     public static final int REMOVED_FORGE_QUEUE_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList removedForgeQueueList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList removedForgeQueueList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 removed_forge_queue_list = 6;</code>
      * @return A list containing the removedForgeQueueList.
@@ -516,7 +515,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
         super.clear();
         bitField0_ = 0;
         internalGetMutableForgeQueueMap().clear();
-        removedForgeQueueList_ = emptyIntList();
+        removedForgeQueueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -811,10 +810,10 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
         return (emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData.Builder) entry;
       }
 
-      private com.google.protobuf.Internal.IntList removedForgeQueueList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList removedForgeQueueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureRemovedForgeQueueListIsMutable(int capacity) {
         if (!removedForgeQueueList_.isModifiable()) {
-          removedForgeQueueList_ = makeMutableCopy(removedForgeQueueList_, capacity);
+          removedForgeQueueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(removedForgeQueueList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -889,7 +888,7 @@ emu.grasscutter.net.proto.ForgeQueueDataOuterClass.ForgeQueueData defaultValue) 
        * @return This builder for chaining.
        */
       public Builder clearRemovedForgeQueueList() {
-        removedForgeQueueList_ = emptyIntList();
+        removedForgeQueueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

@@ -118,8 +118,8 @@ public final class ReliquaryLockSchemeOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private ReliquaryLockScheme() {
-      mainPropFilterList_ = emptyList(emu.grasscutter.net.proto.ReliquaryLockMainPropFilterOuterClass.ReliquaryLockMainPropFilter.class);
-      appendPropFilterList_ = emptyList(emu.grasscutter.net.proto.ReliquaryLockAppendPropFilterOuterClass.ReliquaryLockAppendPropFilter.class);
+      mainPropFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryLockMainPropFilterOuterClass.ReliquaryLockMainPropFilter.class);
+      appendPropFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryLockAppendPropFilterOuterClass.ReliquaryLockAppendPropFilter.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -153,8 +153,8 @@ public final class ReliquaryLockSchemeOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int MAIN_PROP_FILTER_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReliquaryLockMainPropFilterOuterClass.ReliquaryLockMainPropFilter> mainPropFilterList_ =
-        emptyList(emu.grasscutter.net.proto.ReliquaryLockMainPropFilterOuterClass.ReliquaryLockMainPropFilter.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReliquaryLockMainPropFilterOuterClass.ReliquaryLockMainPropFilter> mainPropFilterList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryLockMainPropFilterOuterClass.ReliquaryLockMainPropFilter.class);
     /**
      * <code>repeated .ReliquaryLockMainPropFilter main_prop_filter_list = 6;</code>
      */
@@ -215,8 +215,8 @@ public final class ReliquaryLockSchemeOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int APPEND_PROP_FILTER_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReliquaryLockAppendPropFilterOuterClass.ReliquaryLockAppendPropFilter> appendPropFilterList_ =
-        emptyList(emu.grasscutter.net.proto.ReliquaryLockAppendPropFilterOuterClass.ReliquaryLockAppendPropFilter.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReliquaryLockAppendPropFilterOuterClass.ReliquaryLockAppendPropFilter> appendPropFilterList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryLockAppendPropFilterOuterClass.ReliquaryLockAppendPropFilter.class);
     /**
      * <code>repeated .ReliquaryLockAppendPropFilter append_prop_filter_list = 11;</code>
      */
@@ -528,7 +528,7 @@ public final class ReliquaryLockSchemeOuterClass extends com.google.protobuf.Gen
         bitField0_ = 0;
         version_ = 0;
         if (mainPropFilterListBuilder_ == null) {
-          mainPropFilterList_ = emptyList(emu.grasscutter.net.proto.ReliquaryLockMainPropFilterOuterClass.ReliquaryLockMainPropFilter.class);
+          mainPropFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryLockMainPropFilterOuterClass.ReliquaryLockMainPropFilter.class);
         } else {
           mainPropFilterList_ = null;
           mainPropFilterListBuilder_.clear();
@@ -536,7 +536,7 @@ public final class ReliquaryLockSchemeOuterClass extends com.google.protobuf.Gen
         bitField0_ = (bitField0_ & ~0x00000002);;
         isDefault_ = false;
         if (appendPropFilterListBuilder_ == null) {
-          appendPropFilterList_ = emptyList(emu.grasscutter.net.proto.ReliquaryLockAppendPropFilterOuterClass.ReliquaryLockAppendPropFilter.class);
+          appendPropFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryLockAppendPropFilterOuterClass.ReliquaryLockAppendPropFilter.class);
         } else {
           appendPropFilterList_ = null;
           appendPropFilterListBuilder_.clear();
@@ -586,7 +586,7 @@ public final class ReliquaryLockSchemeOuterClass extends com.google.protobuf.Gen
           mainPropFilterList_.makeImmutable();
           result.mainPropFilterList_ = mainPropFilterList_;
         } else {
-          result.mainPropFilterList_ = mainPropFilterListBuilder_.buildProtobufList();
+          result.mainPropFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mainPropFilterListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -598,7 +598,7 @@ public final class ReliquaryLockSchemeOuterClass extends com.google.protobuf.Gen
           appendPropFilterList_.makeImmutable();
           result.appendPropFilterList_ = appendPropFilterList_;
         } else {
-          result.appendPropFilterList_ = appendPropFilterListBuilder_.buildProtobufList();
+          result.appendPropFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(appendPropFilterListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -801,11 +801,11 @@ public final class ReliquaryLockSchemeOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReliquaryLockMainPropFilterOuterClass.ReliquaryLockMainPropFilter> mainPropFilterList_ =
-          emptyList(emu.grasscutter.net.proto.ReliquaryLockMainPropFilterOuterClass.ReliquaryLockMainPropFilter.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReliquaryLockMainPropFilterOuterClass.ReliquaryLockMainPropFilter> mainPropFilterList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryLockMainPropFilterOuterClass.ReliquaryLockMainPropFilter.class);
       private void ensureMainPropFilterListIsMutable() {
         if (!mainPropFilterList_.isModifiable()) {
-          mainPropFilterList_ = makeMutableCopy(mainPropFilterList_);
+          mainPropFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mainPropFilterList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -923,7 +923,7 @@ public final class ReliquaryLockSchemeOuterClass extends com.google.protobuf.Gen
       public Builder addAllMainPropFilterList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ReliquaryLockMainPropFilterOuterClass.ReliquaryLockMainPropFilter> values) {
         if (mainPropFilterListBuilder_ == null) {
-          mainPropFilterList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          mainPropFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               mainPropFilterList_, values);
         } else {
           mainPropFilterListBuilder_.addAllMessages(values);
@@ -939,7 +939,7 @@ public final class ReliquaryLockSchemeOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearMainPropFilterList() {
         if (mainPropFilterListBuilder_ == null) {
-          mainPropFilterList_ = emptyList(emu.grasscutter.net.proto.ReliquaryLockMainPropFilterOuterClass.ReliquaryLockMainPropFilter.class);
+          mainPropFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryLockMainPropFilterOuterClass.ReliquaryLockMainPropFilter.class);
         } else {
           mainPropFilterListBuilder_.clear();
         }
@@ -1067,11 +1067,11 @@ public final class ReliquaryLockSchemeOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReliquaryLockAppendPropFilterOuterClass.ReliquaryLockAppendPropFilter> appendPropFilterList_ =
-          emptyList(emu.grasscutter.net.proto.ReliquaryLockAppendPropFilterOuterClass.ReliquaryLockAppendPropFilter.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReliquaryLockAppendPropFilterOuterClass.ReliquaryLockAppendPropFilter> appendPropFilterList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryLockAppendPropFilterOuterClass.ReliquaryLockAppendPropFilter.class);
       private void ensureAppendPropFilterListIsMutable() {
         if (!appendPropFilterList_.isModifiable()) {
-          appendPropFilterList_ = makeMutableCopy(appendPropFilterList_);
+          appendPropFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(appendPropFilterList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1189,7 +1189,7 @@ public final class ReliquaryLockSchemeOuterClass extends com.google.protobuf.Gen
       public Builder addAllAppendPropFilterList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ReliquaryLockAppendPropFilterOuterClass.ReliquaryLockAppendPropFilter> values) {
         if (appendPropFilterListBuilder_ == null) {
-          appendPropFilterList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          appendPropFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               appendPropFilterList_, values);
         } else {
           appendPropFilterListBuilder_.addAllMessages(values);
@@ -1205,7 +1205,7 @@ public final class ReliquaryLockSchemeOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearAppendPropFilterList() {
         if (appendPropFilterListBuilder_ == null) {
-          appendPropFilterList_ = emptyList(emu.grasscutter.net.proto.ReliquaryLockAppendPropFilterOuterClass.ReliquaryLockAppendPropFilter.class);
+          appendPropFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryLockAppendPropFilterOuterClass.ReliquaryLockAppendPropFilter.class);
         } else {
           appendPropFilterListBuilder_.clear();
         }

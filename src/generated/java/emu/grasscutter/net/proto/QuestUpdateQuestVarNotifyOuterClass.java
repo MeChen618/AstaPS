@@ -85,7 +85,7 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
       super(builder);
     }
     private QuestUpdateQuestVarNotify() {
-      questVar_ = emptyIntList();
+      questVar_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -119,9 +119,8 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
     }
 
     public static final int QUEST_VAR_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList questVar_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList questVar_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 quest_var = 13;</code>
      * @return A list containing the questVar.
@@ -398,7 +397,7 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
         super.clear();
         bitField0_ = 0;
         parentQuestId_ = 0;
-        questVar_ = emptyIntList();
+        questVar_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         parentQuestVarSeq_ = 0;
         return this;
       }
@@ -578,10 +577,10 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList questVar_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList questVar_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureQuestVarIsMutable(int capacity) {
         if (!questVar_.isModifiable()) {
-          questVar_ = makeMutableCopy(questVar_, capacity);
+          questVar_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(questVar_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -656,7 +655,7 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearQuestVar() {
-        questVar_ = emptyIntList();
+        questVar_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

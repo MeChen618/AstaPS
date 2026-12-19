@@ -85,7 +85,7 @@ public final class DraftInviteResultNotifyOuterClass extends com.google.protobuf
       super(builder);
     }
     private DraftInviteResultNotify() {
-      oBFDKEOJBIH_ = emptyIntList();
+      oBFDKEOJBIH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -119,9 +119,8 @@ public final class DraftInviteResultNotifyOuterClass extends com.google.protobuf
     }
 
     public static final int OBFDKEOJBIH_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList oBFDKEOJBIH_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList oBFDKEOJBIH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 OBFDKEOJBIH = 8;</code>
      * @return A list containing the oBFDKEOJBIH.
@@ -399,7 +398,7 @@ public final class DraftInviteResultNotifyOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         isAllArgee_ = false;
-        oBFDKEOJBIH_ = emptyIntList();
+        oBFDKEOJBIH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         draftId_ = 0;
         return this;
       }
@@ -579,10 +578,10 @@ public final class DraftInviteResultNotifyOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList oBFDKEOJBIH_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList oBFDKEOJBIH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureOBFDKEOJBIHIsMutable(int capacity) {
         if (!oBFDKEOJBIH_.isModifiable()) {
-          oBFDKEOJBIH_ = makeMutableCopy(oBFDKEOJBIH_, capacity);
+          oBFDKEOJBIH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oBFDKEOJBIH_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -657,7 +656,7 @@ public final class DraftInviteResultNotifyOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearOBFDKEOJBIH() {
-        oBFDKEOJBIH_ = emptyIntList();
+        oBFDKEOJBIH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

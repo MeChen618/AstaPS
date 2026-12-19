@@ -79,7 +79,7 @@ public final class DelTeamEntityNotifyOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private DelTeamEntityNotify() {
-      delEntityIdList_ = emptyIntList();
+      delEntityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -113,9 +113,8 @@ public final class DelTeamEntityNotifyOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int DEL_ENTITY_ID_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList delEntityIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList delEntityIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 del_entity_id_list = 11;</code>
      * @return A list containing the delEntityIdList.
@@ -370,7 +369,7 @@ public final class DelTeamEntityNotifyOuterClass extends com.google.protobuf.Gen
         super.clear();
         bitField0_ = 0;
         sceneId_ = 0;
-        delEntityIdList_ = emptyIntList();
+        delEntityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -537,10 +536,10 @@ public final class DelTeamEntityNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList delEntityIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList delEntityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDelEntityIdListIsMutable(int capacity) {
         if (!delEntityIdList_.isModifiable()) {
-          delEntityIdList_ = makeMutableCopy(delEntityIdList_, capacity);
+          delEntityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(delEntityIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -615,7 +614,7 @@ public final class DelTeamEntityNotifyOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearDelEntityIdList() {
-        delEntityIdList_ = emptyIntList();
+        delEntityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

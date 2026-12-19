@@ -79,7 +79,7 @@ public final class CheckGroupReplacedRspOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private CheckGroupReplacedRsp() {
-      replacedGroupIdList_ = emptyIntList();
+      replacedGroupIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -113,9 +113,8 @@ public final class CheckGroupReplacedRspOuterClass extends com.google.protobuf.G
     }
 
     public static final int REPLACED_GROUP_ID_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList replacedGroupIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList replacedGroupIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 replaced_group_id_list = 15;</code>
      * @return A list containing the replacedGroupIdList.
@@ -370,7 +369,7 @@ public final class CheckGroupReplacedRspOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         retcode_ = 0;
-        replacedGroupIdList_ = emptyIntList();
+        replacedGroupIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -537,10 +536,10 @@ public final class CheckGroupReplacedRspOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList replacedGroupIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList replacedGroupIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureReplacedGroupIdListIsMutable(int capacity) {
         if (!replacedGroupIdList_.isModifiable()) {
-          replacedGroupIdList_ = makeMutableCopy(replacedGroupIdList_, capacity);
+          replacedGroupIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(replacedGroupIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -615,7 +614,7 @@ public final class CheckGroupReplacedRspOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearReplacedGroupIdList() {
-        replacedGroupIdList_ = emptyIntList();
+        replacedGroupIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

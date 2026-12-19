@@ -92,7 +92,7 @@ public final class BeyondCostumeEmojiSaveRspOuterClass extends com.google.protob
       super(builder);
     }
     private BeyondCostumeEmojiSaveRsp() {
-      expressionInfoList_ = emptyList(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class);
+      expressionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -115,8 +115,8 @@ public final class BeyondCostumeEmojiSaveRspOuterClass extends com.google.protob
 
     private int bitField0_;
     public static final int EXPRESSION_INFO_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> expressionInfoList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> expressionInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class);
     /**
      * <code>repeated ._BeyondExpressionInfo expression_info_list = 1;</code>
      */
@@ -415,7 +415,7 @@ public final class BeyondCostumeEmojiSaveRspOuterClass extends com.google.protob
         super.clear();
         bitField0_ = 0;
         if (expressionInfoListBuilder_ == null) {
-          expressionInfoList_ = emptyList(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class);
+          expressionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class);
         } else {
           expressionInfoList_ = null;
           expressionInfoListBuilder_.clear();
@@ -462,7 +462,7 @@ public final class BeyondCostumeEmojiSaveRspOuterClass extends com.google.protob
           expressionInfoList_.makeImmutable();
           result.expressionInfoList_ = expressionInfoList_;
         } else {
-          result.expressionInfoList_ = expressionInfoListBuilder_.buildProtobufList();
+          result.expressionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(expressionInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -587,11 +587,11 @@ public final class BeyondCostumeEmojiSaveRspOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> expressionInfoList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> expressionInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class);
       private void ensureExpressionInfoListIsMutable() {
         if (!expressionInfoList_.isModifiable()) {
-          expressionInfoList_ = makeMutableCopy(expressionInfoList_);
+          expressionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(expressionInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -709,7 +709,7 @@ public final class BeyondCostumeEmojiSaveRspOuterClass extends com.google.protob
       public Builder addAllExpressionInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> values) {
         if (expressionInfoListBuilder_ == null) {
-          expressionInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          expressionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               expressionInfoList_, values);
         } else {
           expressionInfoListBuilder_.addAllMessages(values);
@@ -725,7 +725,7 @@ public final class BeyondCostumeEmojiSaveRspOuterClass extends com.google.protob
        */
       public Builder clearExpressionInfoList() {
         if (expressionInfoListBuilder_ == null) {
-          expressionInfoList_ = emptyList(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class);
+          expressionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class);
         } else {
           expressionInfoListBuilder_.clear();
         }

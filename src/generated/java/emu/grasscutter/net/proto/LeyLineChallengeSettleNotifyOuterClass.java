@@ -184,9 +184,9 @@ public final class LeyLineChallengeSettleNotifyOuterClass extends com.google.pro
       super(builder);
     }
     private LeyLineChallengeSettleNotify() {
-      aGKEPBENHPA_ = emptyIntList();
-      avatarRecordList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeAvatarRecordOuterClass.LeyLineChallengeAvatarRecord.class);
-      recordList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeRecordOuterClass.LeyLineChallengeRecord.class);
+      aGKEPBENHPA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      avatarRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeAvatarRecordOuterClass.LeyLineChallengeAvatarRecord.class);
+      recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeRecordOuterClass.LeyLineChallengeRecord.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -220,9 +220,8 @@ public final class LeyLineChallengeSettleNotifyOuterClass extends com.google.pro
     }
 
     public static final int AGKEPBENHPA_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aGKEPBENHPA_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList aGKEPBENHPA_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 AGKEPBENHPA = 2;</code>
      * @return A list containing the aGKEPBENHPA.
@@ -294,8 +293,8 @@ public final class LeyLineChallengeSettleNotifyOuterClass extends com.google.pro
     }
 
     public static final int AVATAR_RECORD_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LeyLineChallengeAvatarRecordOuterClass.LeyLineChallengeAvatarRecord> avatarRecordList_ =
-        emptyList(emu.grasscutter.net.proto.LeyLineChallengeAvatarRecordOuterClass.LeyLineChallengeAvatarRecord.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LeyLineChallengeAvatarRecordOuterClass.LeyLineChallengeAvatarRecord> avatarRecordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeAvatarRecordOuterClass.LeyLineChallengeAvatarRecord.class);
     /**
      * <code>repeated .LeyLineChallengeAvatarRecord avatar_record_list = 8;</code>
      */
@@ -390,8 +389,8 @@ public final class LeyLineChallengeSettleNotifyOuterClass extends com.google.pro
     }
 
     public static final int RECORD_LIST_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LeyLineChallengeRecordOuterClass.LeyLineChallengeRecord> recordList_ =
-        emptyList(emu.grasscutter.net.proto.LeyLineChallengeRecordOuterClass.LeyLineChallengeRecord.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LeyLineChallengeRecordOuterClass.LeyLineChallengeRecord> recordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeRecordOuterClass.LeyLineChallengeRecord.class);
     /**
      * <code>repeated .LeyLineChallengeRecord record_list = 13;</code>
      */
@@ -829,13 +828,13 @@ public final class LeyLineChallengeSettleNotifyOuterClass extends com.google.pro
         super.clear();
         bitField0_ = 0;
         kKLJHPMEEBC_ = false;
-        aGKEPBENHPA_ = emptyIntList();
+        aGKEPBENHPA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         nAMCGBMFGAO_ = false;
         isNewRecord_ = false;
         difficulty_ = 0;
         isSucc_ = false;
         if (avatarRecordListBuilder_ == null) {
-          avatarRecordList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeAvatarRecordOuterClass.LeyLineChallengeAvatarRecord.class);
+          avatarRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeAvatarRecordOuterClass.LeyLineChallengeAvatarRecord.class);
         } else {
           avatarRecordList_ = null;
           avatarRecordListBuilder_.clear();
@@ -848,7 +847,7 @@ public final class LeyLineChallengeSettleNotifyOuterClass extends com.google.pro
         }
         curRoundNum_ = 0;
         if (recordListBuilder_ == null) {
-          recordList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeRecordOuterClass.LeyLineChallengeRecord.class);
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeRecordOuterClass.LeyLineChallengeRecord.class);
         } else {
           recordList_ = null;
           recordListBuilder_.clear();
@@ -925,7 +924,7 @@ public final class LeyLineChallengeSettleNotifyOuterClass extends com.google.pro
           avatarRecordList_.makeImmutable();
           result.avatarRecordList_ = avatarRecordList_;
         } else {
-          result.avatarRecordList_ = avatarRecordListBuilder_.buildProtobufList();
+          result.avatarRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -937,7 +936,7 @@ public final class LeyLineChallengeSettleNotifyOuterClass extends com.google.pro
           recordList_.makeImmutable();
           result.recordList_ = recordList_;
         } else {
-          result.recordList_ = recordListBuilder_.buildProtobufList();
+          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
@@ -1219,10 +1218,10 @@ public final class LeyLineChallengeSettleNotifyOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList aGKEPBENHPA_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList aGKEPBENHPA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAGKEPBENHPAIsMutable(int capacity) {
         if (!aGKEPBENHPA_.isModifiable()) {
-          aGKEPBENHPA_ = makeMutableCopy(aGKEPBENHPA_, capacity);
+          aGKEPBENHPA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aGKEPBENHPA_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1297,7 +1296,7 @@ public final class LeyLineChallengeSettleNotifyOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearAGKEPBENHPA() {
-        aGKEPBENHPA_ = emptyIntList();
+        aGKEPBENHPA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
@@ -1431,11 +1430,11 @@ public final class LeyLineChallengeSettleNotifyOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LeyLineChallengeAvatarRecordOuterClass.LeyLineChallengeAvatarRecord> avatarRecordList_ =
-          emptyList(emu.grasscutter.net.proto.LeyLineChallengeAvatarRecordOuterClass.LeyLineChallengeAvatarRecord.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LeyLineChallengeAvatarRecordOuterClass.LeyLineChallengeAvatarRecord> avatarRecordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeAvatarRecordOuterClass.LeyLineChallengeAvatarRecord.class);
       private void ensureAvatarRecordListIsMutable() {
         if (!avatarRecordList_.isModifiable()) {
-          avatarRecordList_ = makeMutableCopy(avatarRecordList_);
+          avatarRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarRecordList_);
         }
         bitField0_ |= 0x00000080;
       }
@@ -1553,7 +1552,7 @@ public final class LeyLineChallengeSettleNotifyOuterClass extends com.google.pro
       public Builder addAllAvatarRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LeyLineChallengeAvatarRecordOuterClass.LeyLineChallengeAvatarRecord> values) {
         if (avatarRecordListBuilder_ == null) {
-          avatarRecordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          avatarRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               avatarRecordList_, values);
         } else {
           avatarRecordListBuilder_.addAllMessages(values);
@@ -1569,7 +1568,7 @@ public final class LeyLineChallengeSettleNotifyOuterClass extends com.google.pro
        */
       public Builder clearAvatarRecordList() {
         if (avatarRecordListBuilder_ == null) {
-          avatarRecordList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeAvatarRecordOuterClass.LeyLineChallengeAvatarRecord.class);
+          avatarRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeAvatarRecordOuterClass.LeyLineChallengeAvatarRecord.class);
         } else {
           avatarRecordListBuilder_.clear();
         }
@@ -1825,11 +1824,11 @@ public final class LeyLineChallengeSettleNotifyOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LeyLineChallengeRecordOuterClass.LeyLineChallengeRecord> recordList_ =
-          emptyList(emu.grasscutter.net.proto.LeyLineChallengeRecordOuterClass.LeyLineChallengeRecord.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LeyLineChallengeRecordOuterClass.LeyLineChallengeRecord> recordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeRecordOuterClass.LeyLineChallengeRecord.class);
       private void ensureRecordListIsMutable() {
         if (!recordList_.isModifiable()) {
-          recordList_ = makeMutableCopy(recordList_);
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(recordList_);
         }
         bitField0_ |= 0x00000200;
       }
@@ -1947,7 +1946,7 @@ public final class LeyLineChallengeSettleNotifyOuterClass extends com.google.pro
       public Builder addAllRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LeyLineChallengeRecordOuterClass.LeyLineChallengeRecord> values) {
         if (recordListBuilder_ == null) {
-          recordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               recordList_, values);
         } else {
           recordListBuilder_.addAllMessages(values);
@@ -1963,7 +1962,7 @@ public final class LeyLineChallengeSettleNotifyOuterClass extends com.google.pro
        */
       public Builder clearRecordList() {
         if (recordListBuilder_ == null) {
-          recordList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeRecordOuterClass.LeyLineChallengeRecord.class);
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeRecordOuterClass.LeyLineChallengeRecord.class);
         } else {
           recordListBuilder_.clear();
         }

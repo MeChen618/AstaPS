@@ -106,8 +106,8 @@ public final class SpiceActivityProcessFoodRspOuterClass extends com.google.prot
       super(builder);
     }
     private SpiceActivityProcessFoodRsp() {
-      oGILKGACHKJ_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
-      iGACLCPJHOA_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      oGILKGACHKJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      iGACLCPJHOA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -141,8 +141,8 @@ public final class SpiceActivityProcessFoodRspOuterClass extends com.google.prot
     }
 
     public static final int OGILKGACHKJ_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> oGILKGACHKJ_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> oGILKGACHKJ_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam OGILKGACHKJ = 2;</code>
      */
@@ -192,8 +192,8 @@ public final class SpiceActivityProcessFoodRspOuterClass extends com.google.prot
     }
 
     public static final int IGACLCPJHOA_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> iGACLCPJHOA_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> iGACLCPJHOA_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam IGACLCPJHOA = 3;</code>
      */
@@ -471,14 +471,14 @@ public final class SpiceActivityProcessFoodRspOuterClass extends com.google.prot
         bitField0_ = 0;
         retcode_ = 0;
         if (oGILKGACHKJBuilder_ == null) {
-          oGILKGACHKJ_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          oGILKGACHKJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           oGILKGACHKJ_ = null;
           oGILKGACHKJBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
         if (iGACLCPJHOABuilder_ == null) {
-          iGACLCPJHOA_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          iGACLCPJHOA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           iGACLCPJHOA_ = null;
           iGACLCPJHOABuilder_.clear();
@@ -527,7 +527,7 @@ public final class SpiceActivityProcessFoodRspOuterClass extends com.google.prot
           oGILKGACHKJ_.makeImmutable();
           result.oGILKGACHKJ_ = oGILKGACHKJ_;
         } else {
-          result.oGILKGACHKJ_ = oGILKGACHKJBuilder_.buildProtobufList();
+          result.oGILKGACHKJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oGILKGACHKJBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -535,7 +535,7 @@ public final class SpiceActivityProcessFoodRspOuterClass extends com.google.prot
           iGACLCPJHOA_.makeImmutable();
           result.iGACLCPJHOA_ = iGACLCPJHOA_;
         } else {
-          result.iGACLCPJHOA_ = iGACLCPJHOABuilder_.buildProtobufList();
+          result.iGACLCPJHOA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iGACLCPJHOABuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -718,11 +718,11 @@ public final class SpiceActivityProcessFoodRspOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> oGILKGACHKJ_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> oGILKGACHKJ_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureOGILKGACHKJIsMutable() {
         if (!oGILKGACHKJ_.isModifiable()) {
-          oGILKGACHKJ_ = makeMutableCopy(oGILKGACHKJ_);
+          oGILKGACHKJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oGILKGACHKJ_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -840,7 +840,7 @@ public final class SpiceActivityProcessFoodRspOuterClass extends com.google.prot
       public Builder addAllOGILKGACHKJ(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (oGILKGACHKJBuilder_ == null) {
-          oGILKGACHKJ_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          oGILKGACHKJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               oGILKGACHKJ_, values);
         } else {
           oGILKGACHKJBuilder_.addAllMessages(values);
@@ -856,7 +856,7 @@ public final class SpiceActivityProcessFoodRspOuterClass extends com.google.prot
        */
       public Builder clearOGILKGACHKJ() {
         if (oGILKGACHKJBuilder_ == null) {
-          oGILKGACHKJ_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          oGILKGACHKJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           oGILKGACHKJBuilder_.clear();
         }
@@ -952,11 +952,11 @@ public final class SpiceActivityProcessFoodRspOuterClass extends com.google.prot
         return oGILKGACHKJBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> iGACLCPJHOA_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> iGACLCPJHOA_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureIGACLCPJHOAIsMutable() {
         if (!iGACLCPJHOA_.isModifiable()) {
-          iGACLCPJHOA_ = makeMutableCopy(iGACLCPJHOA_);
+          iGACLCPJHOA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(iGACLCPJHOA_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1074,7 +1074,7 @@ public final class SpiceActivityProcessFoodRspOuterClass extends com.google.prot
       public Builder addAllIGACLCPJHOA(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (iGACLCPJHOABuilder_ == null) {
-          iGACLCPJHOA_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          iGACLCPJHOA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               iGACLCPJHOA_, values);
         } else {
           iGACLCPJHOABuilder_.addAllMessages(values);
@@ -1090,7 +1090,7 @@ public final class SpiceActivityProcessFoodRspOuterClass extends com.google.prot
        */
       public Builder clearIGACLCPJHOA() {
         if (iGACLCPJHOABuilder_ == null) {
-          iGACLCPJHOA_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          iGACLCPJHOA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           iGACLCPJHOABuilder_.clear();
         }

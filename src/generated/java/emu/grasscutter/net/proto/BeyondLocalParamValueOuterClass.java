@@ -622,7 +622,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         super(builder);
       }
       private BeyondParamValueArmyList() {
-        valueList_ = emptyIntList();
+        valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -645,9 +645,8 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
 
       private int bitField0_;
       public static final int VALUE_LIST_FIELD_NUMBER = 1;
-      @SuppressWarnings("serial")
-      private com.google.protobuf.Internal.IntList valueList_ =
-          emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList valueList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       /**
        * <code>repeated uint32 value_list = 1;</code>
        * @return A list containing the valueList.
@@ -886,7 +885,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         public Builder clear() {
           super.clear();
           bitField0_ = 0;
-          valueList_ = emptyIntList();
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
           return this;
         }
 
@@ -1009,10 +1008,10 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         }
         private int bitField0_;
 
-        private com.google.protobuf.Internal.IntList valueList_ = emptyIntList();
+        private emu.grasscutter.tools.protocol.SerializableIntList valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         private void ensureValueListIsMutable(int capacity) {
           if (!valueList_.isModifiable()) {
-            valueList_ = makeMutableCopy(valueList_, capacity);
+            valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(valueList_, capacity);
           }
           bitField0_ |= 0x00000001;
         }
@@ -1087,7 +1086,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
          * @return This builder for chaining.
          */
         public Builder clearValueList() {
-          valueList_ = emptyIntList();
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
           bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
           return this;
@@ -1661,7 +1660,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         super(builder);
       }
       private BeyondParamValueConfigReferenceList() {
-        valueList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
+        valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -1684,8 +1683,8 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
 
       private int bitField0_;
       public static final int VALUE_LIST_FIELD_NUMBER = 1;
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData> valueList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData> valueList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
       /**
        * <code>repeated .BeyondLocalConfigReferenceData value_list = 1;</code>
        */
@@ -1935,7 +1934,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
           super.clear();
           bitField0_ = 0;
           if (valueListBuilder_ == null) {
-            valueList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
+            valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
           } else {
             valueList_ = null;
             valueListBuilder_.clear();
@@ -1980,7 +1979,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             valueList_.makeImmutable();
             result.valueList_ = valueList_;
           } else {
-            result.valueList_ = valueListBuilder_.buildProtobufList();
+            result.valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(valueListBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -2081,11 +2080,11 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         }
         private int bitField0_;
 
-        private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData> valueList_ =
-            emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
+        private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData> valueList_ =
+            emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
         private void ensureValueListIsMutable() {
           if (!valueList_.isModifiable()) {
-            valueList_ = makeMutableCopy(valueList_);
+            valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(valueList_);
           }
           bitField0_ |= 0x00000001;
         }
@@ -2203,7 +2202,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         public Builder addAllValueList(
             java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData> values) {
           if (valueListBuilder_ == null) {
-            valueList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+            valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
                 valueList_, values);
           } else {
             valueListBuilder_.addAllMessages(values);
@@ -2219,7 +2218,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
          */
         public Builder clearValueList() {
           if (valueListBuilder_ == null) {
-            valueList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
+            valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
           } else {
             valueListBuilder_.clear();
           }
@@ -2839,9 +2838,9 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         super(builder);
       }
       private BeyondParamValueDictConst() {
-        jBNCMPJEBHE_ = emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
-        cCHGOLCLEDF_ = emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
-        valueList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+        jBNCMPJEBHE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+        cCHGOLCLEDF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+        valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
         keyType_ = 0;
         valueType_ = 0;
       }
@@ -2866,8 +2865,8 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
 
       private int bitField0_;
       public static final int JBNCMPJEBHE_FIELD_NUMBER = 1;
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> jBNCMPJEBHE_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> jBNCMPJEBHE_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
       /**
        * <code>repeated .BeyondLocalParamValue JBNCMPJEBHE = 1;</code>
        */
@@ -2917,8 +2916,8 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
       }
 
       public static final int CCHGOLCLEDF_FIELD_NUMBER = 501;
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> cCHGOLCLEDF_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> cCHGOLCLEDF_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
       /**
        * <code>repeated .BeyondLocalParamValue CCHGOLCLEDF = 501;</code>
        */
@@ -2968,8 +2967,8 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
       }
 
       public static final int VALUE_LIST_FIELD_NUMBER = 502;
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> valueList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> valueList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
       /**
        * <code>repeated .BeyondLocalParamValue value_list = 502;</code>
        */
@@ -3329,21 +3328,21 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
           super.clear();
           bitField0_ = 0;
           if (jBNCMPJEBHEBuilder_ == null) {
-            jBNCMPJEBHE_ = emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+            jBNCMPJEBHE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
           } else {
             jBNCMPJEBHE_ = null;
             jBNCMPJEBHEBuilder_.clear();
           }
           bitField0_ = (bitField0_ & ~0x00000001);;
           if (cCHGOLCLEDFBuilder_ == null) {
-            cCHGOLCLEDF_ = emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+            cCHGOLCLEDF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
           } else {
             cCHGOLCLEDF_ = null;
             cCHGOLCLEDFBuilder_.clear();
           }
           bitField0_ = (bitField0_ & ~0x00000002);;
           if (valueListBuilder_ == null) {
-            valueList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+            valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
           } else {
             valueList_ = null;
             valueListBuilder_.clear();
@@ -3391,7 +3390,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             jBNCMPJEBHE_.makeImmutable();
             result.jBNCMPJEBHE_ = jBNCMPJEBHE_;
           } else {
-            result.jBNCMPJEBHE_ = jBNCMPJEBHEBuilder_.buildProtobufList();
+            result.jBNCMPJEBHE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jBNCMPJEBHEBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -3399,7 +3398,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             cCHGOLCLEDF_.makeImmutable();
             result.cCHGOLCLEDF_ = cCHGOLCLEDF_;
           } else {
-            result.cCHGOLCLEDF_ = cCHGOLCLEDFBuilder_.buildProtobufList();
+            result.cCHGOLCLEDF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cCHGOLCLEDFBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -3407,7 +3406,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             valueList_.makeImmutable();
             result.valueList_ = valueList_;
           } else {
-            result.valueList_ = valueListBuilder_.buildProtobufList();
+            result.valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(valueListBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -3628,11 +3627,11 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         }
         private int bitField0_;
 
-        private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> jBNCMPJEBHE_ =
-            emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+        private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> jBNCMPJEBHE_ =
+            emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
         private void ensureJBNCMPJEBHEIsMutable() {
           if (!jBNCMPJEBHE_.isModifiable()) {
-            jBNCMPJEBHE_ = makeMutableCopy(jBNCMPJEBHE_);
+            jBNCMPJEBHE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(jBNCMPJEBHE_);
           }
           bitField0_ |= 0x00000001;
         }
@@ -3750,7 +3749,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         public Builder addAllJBNCMPJEBHE(
             java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> values) {
           if (jBNCMPJEBHEBuilder_ == null) {
-            jBNCMPJEBHE_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+            jBNCMPJEBHE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
                 jBNCMPJEBHE_, values);
           } else {
             jBNCMPJEBHEBuilder_.addAllMessages(values);
@@ -3766,7 +3765,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
          */
         public Builder clearJBNCMPJEBHE() {
           if (jBNCMPJEBHEBuilder_ == null) {
-            jBNCMPJEBHE_ = emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+            jBNCMPJEBHE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
           } else {
             jBNCMPJEBHEBuilder_.clear();
           }
@@ -3862,11 +3861,11 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
           return jBNCMPJEBHEBuilder_;
         }
 
-        private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> cCHGOLCLEDF_ =
-            emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+        private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> cCHGOLCLEDF_ =
+            emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
         private void ensureCCHGOLCLEDFIsMutable() {
           if (!cCHGOLCLEDF_.isModifiable()) {
-            cCHGOLCLEDF_ = makeMutableCopy(cCHGOLCLEDF_);
+            cCHGOLCLEDF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cCHGOLCLEDF_);
           }
           bitField0_ |= 0x00000002;
         }
@@ -3984,7 +3983,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         public Builder addAllCCHGOLCLEDF(
             java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> values) {
           if (cCHGOLCLEDFBuilder_ == null) {
-            cCHGOLCLEDF_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+            cCHGOLCLEDF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
                 cCHGOLCLEDF_, values);
           } else {
             cCHGOLCLEDFBuilder_.addAllMessages(values);
@@ -4000,7 +3999,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
          */
         public Builder clearCCHGOLCLEDF() {
           if (cCHGOLCLEDFBuilder_ == null) {
-            cCHGOLCLEDF_ = emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+            cCHGOLCLEDF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
           } else {
             cCHGOLCLEDFBuilder_.clear();
           }
@@ -4096,11 +4095,11 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
           return cCHGOLCLEDFBuilder_;
         }
 
-        private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> valueList_ =
-            emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+        private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> valueList_ =
+            emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
         private void ensureValueListIsMutable() {
           if (!valueList_.isModifiable()) {
-            valueList_ = makeMutableCopy(valueList_);
+            valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(valueList_);
           }
           bitField0_ |= 0x00000004;
         }
@@ -4218,7 +4217,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         public Builder addAllValueList(
             java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> values) {
           if (valueListBuilder_ == null) {
-            valueList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+            valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
                 valueList_, values);
           } else {
             valueListBuilder_.addAllMessages(values);
@@ -4234,7 +4233,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
          */
         public Builder clearValueList() {
           if (valueListBuilder_ == null) {
-            valueList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+            valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
           } else {
             valueListBuilder_.clear();
           }
@@ -5146,7 +5145,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         super(builder);
       }
       private BeyondParamValueEntityReferenceList() {
-        valueList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
+        valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -5169,8 +5168,8 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
 
       private int bitField0_;
       public static final int VALUE_LIST_FIELD_NUMBER = 1;
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData> valueList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData> valueList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
       /**
        * <code>repeated .BeyondLocalEntityReferenceData value_list = 1;</code>
        */
@@ -5420,7 +5419,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
           super.clear();
           bitField0_ = 0;
           if (valueListBuilder_ == null) {
-            valueList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
+            valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
           } else {
             valueList_ = null;
             valueListBuilder_.clear();
@@ -5465,7 +5464,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             valueList_.makeImmutable();
             result.valueList_ = valueList_;
           } else {
-            result.valueList_ = valueListBuilder_.buildProtobufList();
+            result.valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(valueListBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -5566,11 +5565,11 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         }
         private int bitField0_;
 
-        private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData> valueList_ =
-            emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
+        private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData> valueList_ =
+            emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
         private void ensureValueListIsMutable() {
           if (!valueList_.isModifiable()) {
-            valueList_ = makeMutableCopy(valueList_);
+            valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(valueList_);
           }
           bitField0_ |= 0x00000001;
         }
@@ -5688,7 +5687,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         public Builder addAllValueList(
             java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData> values) {
           if (valueListBuilder_ == null) {
-            valueList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+            valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
                 valueList_, values);
           } else {
             valueListBuilder_.addAllMessages(values);
@@ -5704,7 +5703,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
          */
         public Builder clearValueList() {
           if (valueListBuilder_ == null) {
-            valueList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
+            valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
           } else {
             valueListBuilder_.clear();
           }
@@ -5901,7 +5900,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         super(builder);
       }
       private BeyondParamValueEnumList() {
-        valueList_ = emptyIntList();
+        valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -5924,9 +5923,8 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
 
       private int bitField0_;
       public static final int VALUE_LIST_FIELD_NUMBER = 1;
-      @SuppressWarnings("serial")
-      private com.google.protobuf.Internal.IntList valueList_ =
-          emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList valueList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
           emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType> valueList_converter_ =
               new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -6193,7 +6191,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         public Builder clear() {
           super.clear();
           bitField0_ = 0;
-          valueList_ = emptyIntList();
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
           return this;
         }
 
@@ -6316,10 +6314,10 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         }
         private int bitField0_;
 
-        private com.google.protobuf.Internal.IntList valueList_ = emptyIntList();
+        private emu.grasscutter.tools.protocol.SerializableIntList valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         private void ensureValueListIsMutable(int capacity) {
           if (!valueList_.isModifiable()) {
-            valueList_ = makeMutableCopy(valueList_, capacity);
+            valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(valueList_, capacity);
           }
           bitField0_ |= 0x00000001;
         }
@@ -6393,7 +6391,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
          * @return This builder for chaining.
          */
         public Builder clearValueList() {
-          valueList_ = emptyIntList();
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
           bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
           return this;
@@ -6571,7 +6569,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         super(builder);
       }
       private BeyondParamValueStructConst() {
-        memberList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+        memberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -6594,8 +6592,8 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
 
       private int bitField0_;
       public static final int MEMBER_LIST_FIELD_NUMBER = 1;
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> memberList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> memberList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
       /**
        * <code>repeated .BeyondLocalParamValue member_list = 1;</code>
        */
@@ -6924,7 +6922,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
           super.clear();
           bitField0_ = 0;
           if (memberListBuilder_ == null) {
-            memberList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+            memberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
           } else {
             memberList_ = null;
             memberListBuilder_.clear();
@@ -6981,7 +6979,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             memberList_.makeImmutable();
             result.memberList_ = memberList_;
           } else {
-            result.memberList_ = memberListBuilder_.buildProtobufList();
+            result.memberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(memberListBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -7101,11 +7099,11 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         }
         private int bitField0_;
 
-        private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> memberList_ =
-            emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+        private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> memberList_ =
+            emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
         private void ensureMemberListIsMutable() {
           if (!memberList_.isModifiable()) {
-            memberList_ = makeMutableCopy(memberList_);
+            memberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(memberList_);
           }
           bitField0_ |= 0x00000002;
         }
@@ -7223,7 +7221,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         public Builder addAllMemberList(
             java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> values) {
           if (memberListBuilder_ == null) {
-            memberList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+            memberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
                 memberList_, values);
           } else {
             memberListBuilder_.addAllMessages(values);
@@ -7239,7 +7237,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
          */
         public Builder clearMemberList() {
           if (memberListBuilder_ == null) {
-            memberList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+            memberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
           } else {
             memberListBuilder_.clear();
           }
@@ -7597,7 +7595,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         super(builder);
       }
       private BeyondParamValueStructListConst() {
-        structList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+        structList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -7620,8 +7618,8 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
 
       private int bitField0_;
       public static final int STRUCT_LIST_FIELD_NUMBER = 1;
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> structList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> structList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
       /**
        * <code>repeated .BeyondLocalParamValue struct_list = 1;</code>
        */
@@ -7893,7 +7891,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
           super.clear();
           bitField0_ = 0;
           if (structListBuilder_ == null) {
-            structList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+            structList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
           } else {
             structList_ = null;
             structListBuilder_.clear();
@@ -7939,7 +7937,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
             structList_.makeImmutable();
             result.structList_ = structList_;
           } else {
-            result.structList_ = structListBuilder_.buildProtobufList();
+            result.structList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(structListBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -8052,11 +8050,11 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         }
         private int bitField0_;
 
-        private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> structList_ =
-            emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+        private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> structList_ =
+            emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
         private void ensureStructListIsMutable() {
           if (!structList_.isModifiable()) {
-            structList_ = makeMutableCopy(structList_);
+            structList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(structList_);
           }
           bitField0_ |= 0x00000001;
         }
@@ -8174,7 +8172,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         public Builder addAllStructList(
             java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue> values) {
           if (structListBuilder_ == null) {
-            structList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+            structList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
                 structList_, values);
           } else {
             structListBuilder_.addAllMessages(values);
@@ -8190,7 +8188,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
          */
         public Builder clearStructList() {
           if (structListBuilder_ == null) {
-            structList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
+            structList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalParamValueOuterClass.BeyondLocalParamValue.class);
           } else {
             structListBuilder_.clear();
           }
@@ -8407,7 +8405,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         super(builder);
       }
       private BeyondParamValueUidList() {
-        valueList_ = emptyIntList();
+        valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -8430,9 +8428,8 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
 
       private int bitField0_;
       public static final int VALUE_LIST_FIELD_NUMBER = 1;
-      @SuppressWarnings("serial")
-      private com.google.protobuf.Internal.IntList valueList_ =
-          emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList valueList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       /**
        * <code>repeated uint32 value_list = 1;</code>
        * @return A list containing the valueList.
@@ -8671,7 +8668,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         public Builder clear() {
           super.clear();
           bitField0_ = 0;
-          valueList_ = emptyIntList();
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
           return this;
         }
 
@@ -8794,10 +8791,10 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
         }
         private int bitField0_;
 
-        private com.google.protobuf.Internal.IntList valueList_ = emptyIntList();
+        private emu.grasscutter.tools.protocol.SerializableIntList valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         private void ensureValueListIsMutable(int capacity) {
           if (!valueList_.isModifiable()) {
-            valueList_ = makeMutableCopy(valueList_, capacity);
+            valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(valueList_, capacity);
           }
           bitField0_ |= 0x00000001;
         }
@@ -8872,7 +8869,7 @@ public final class BeyondLocalParamValueOuterClass extends com.google.protobuf.G
          * @return This builder for chaining.
          */
         public Builder clearValueList() {
-          valueList_ = emptyIntList();
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
           bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
           return this;

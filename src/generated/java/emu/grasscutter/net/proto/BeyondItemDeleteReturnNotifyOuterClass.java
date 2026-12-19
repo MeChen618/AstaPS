@@ -73,7 +73,7 @@ public final class BeyondItemDeleteReturnNotifyOuterClass extends com.google.pro
       super(builder);
     }
     private BeyondItemDeleteReturnNotify() {
-      aJCBKDOACCM_ = emptyIntList();
+      aJCBKDOACCM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class BeyondItemDeleteReturnNotifyOuterClass extends com.google.pro
 
     private int bitField0_;
     public static final int AJCBKDOACCM_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aJCBKDOACCM_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList aJCBKDOACCM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 AJCBKDOACCM = 14;</code>
      * @return A list containing the aJCBKDOACCM.
@@ -341,7 +340,7 @@ public final class BeyondItemDeleteReturnNotifyOuterClass extends com.google.pro
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        aJCBKDOACCM_ = emptyIntList();
+        aJCBKDOACCM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class BeyondItemDeleteReturnNotifyOuterClass extends com.google.pro
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList aJCBKDOACCM_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList aJCBKDOACCM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAJCBKDOACCMIsMutable(int capacity) {
         if (!aJCBKDOACCM_.isModifiable()) {
-          aJCBKDOACCM_ = makeMutableCopy(aJCBKDOACCM_, capacity);
+          aJCBKDOACCM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aJCBKDOACCM_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class BeyondItemDeleteReturnNotifyOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearAJCBKDOACCM() {
-        aJCBKDOACCM_ = emptyIntList();
+        aJCBKDOACCM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

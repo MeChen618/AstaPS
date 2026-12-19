@@ -94,7 +94,7 @@ public final class BeyondRouteConfigOuterClass extends com.google.protobuf.Gener
     }
     private BeyondRouteConfig() {
       moveType_ = 0;
-      pointList_ = emptyList(emu.grasscutter.net.proto.BeyondRoutePointConfigOuterClass.BeyondRoutePointConfig.class);
+      pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondRoutePointConfigOuterClass.BeyondRoutePointConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -146,8 +146,8 @@ public final class BeyondRouteConfigOuterClass extends com.google.protobuf.Gener
     }
 
     public static final int POINT_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondRoutePointConfigOuterClass.BeyondRoutePointConfig> pointList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondRoutePointConfigOuterClass.BeyondRoutePointConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondRoutePointConfigOuterClass.BeyondRoutePointConfig> pointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondRoutePointConfigOuterClass.BeyondRoutePointConfig.class);
     /**
      * <code>repeated .BeyondRoutePointConfig point_list = 3;</code>
      */
@@ -420,7 +420,7 @@ public final class BeyondRouteConfigOuterClass extends com.google.protobuf.Gener
         routeId_ = 0;
         moveType_ = 0;
         if (pointListBuilder_ == null) {
-          pointList_ = emptyList(emu.grasscutter.net.proto.BeyondRoutePointConfigOuterClass.BeyondRoutePointConfig.class);
+          pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondRoutePointConfigOuterClass.BeyondRoutePointConfig.class);
         } else {
           pointList_ = null;
           pointListBuilder_.clear();
@@ -473,7 +473,7 @@ public final class BeyondRouteConfigOuterClass extends com.google.protobuf.Gener
           pointList_.makeImmutable();
           result.pointList_ = pointList_;
         } else {
-          result.pointList_ = pointListBuilder_.buildProtobufList();
+          result.pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pointListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -674,11 +674,11 @@ public final class BeyondRouteConfigOuterClass extends com.google.protobuf.Gener
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondRoutePointConfigOuterClass.BeyondRoutePointConfig> pointList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondRoutePointConfigOuterClass.BeyondRoutePointConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondRoutePointConfigOuterClass.BeyondRoutePointConfig> pointList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondRoutePointConfigOuterClass.BeyondRoutePointConfig.class);
       private void ensurePointListIsMutable() {
         if (!pointList_.isModifiable()) {
-          pointList_ = makeMutableCopy(pointList_);
+          pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pointList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -796,7 +796,7 @@ public final class BeyondRouteConfigOuterClass extends com.google.protobuf.Gener
       public Builder addAllPointList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondRoutePointConfigOuterClass.BeyondRoutePointConfig> values) {
         if (pointListBuilder_ == null) {
-          pointList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               pointList_, values);
         } else {
           pointListBuilder_.addAllMessages(values);
@@ -812,7 +812,7 @@ public final class BeyondRouteConfigOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearPointList() {
         if (pointListBuilder_ == null) {
-          pointList_ = emptyList(emu.grasscutter.net.proto.BeyondRoutePointConfigOuterClass.BeyondRoutePointConfig.class);
+          pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondRoutePointConfigOuterClass.BeyondRoutePointConfig.class);
         } else {
           pointListBuilder_.clear();
         }

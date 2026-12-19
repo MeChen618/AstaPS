@@ -73,7 +73,7 @@ public final class FinishedTalkIdListNotifyOuterClass extends com.google.protobu
       super(builder);
     }
     private FinishedTalkIdListNotify() {
-      finishedTalkIdList_ = emptyIntList();
+      finishedTalkIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class FinishedTalkIdListNotifyOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int FINISHED_TALK_ID_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList finishedTalkIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList finishedTalkIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 finished_talk_id_list = 4;</code>
      * @return A list containing the finishedTalkIdList.
@@ -341,7 +340,7 @@ public final class FinishedTalkIdListNotifyOuterClass extends com.google.protobu
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        finishedTalkIdList_ = emptyIntList();
+        finishedTalkIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class FinishedTalkIdListNotifyOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList finishedTalkIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList finishedTalkIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFinishedTalkIdListIsMutable(int capacity) {
         if (!finishedTalkIdList_.isModifiable()) {
-          finishedTalkIdList_ = makeMutableCopy(finishedTalkIdList_, capacity);
+          finishedTalkIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(finishedTalkIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class FinishedTalkIdListNotifyOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearFinishedTalkIdList() {
-        finishedTalkIdList_ = emptyIntList();
+        finishedTalkIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

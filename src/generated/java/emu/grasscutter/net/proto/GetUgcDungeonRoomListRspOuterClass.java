@@ -121,9 +121,9 @@ public final class GetUgcDungeonRoomListRspOuterClass extends com.google.protobu
       super(builder);
     }
     private GetUgcDungeonRoomListRsp() {
-      oKNGHIHDDFN_ = emptyList(emu.grasscutter.net.proto.MPHAACLDKDBOuterClass.MPHAACLDKDB.class);
+      oKNGHIHDDFN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MPHAACLDKDBOuterClass.MPHAACLDKDB.class);
       listSource_ = 0;
-      dungeonBriefList_ = emptyList(emu.grasscutter.net.proto.UgcDungeonBrief._UgcDungeonBrief.class);
+      dungeonBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.UgcDungeonBrief._UgcDungeonBrief.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -157,8 +157,8 @@ public final class GetUgcDungeonRoomListRspOuterClass extends com.google.protobu
     }
 
     public static final int OKNGHIHDDFN_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MPHAACLDKDBOuterClass.MPHAACLDKDB> oKNGHIHDDFN_ =
-        emptyList(emu.grasscutter.net.proto.MPHAACLDKDBOuterClass.MPHAACLDKDB.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MPHAACLDKDBOuterClass.MPHAACLDKDB> oKNGHIHDDFN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MPHAACLDKDBOuterClass.MPHAACLDKDB.class);
     /**
      * <code>repeated .MPHAACLDKDB OKNGHIHDDFN = 10;</code>
      */
@@ -226,8 +226,8 @@ public final class GetUgcDungeonRoomListRspOuterClass extends com.google.protobu
     }
 
     public static final int DUNGEON_BRIEF_LIST_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.UgcDungeonBrief._UgcDungeonBrief> dungeonBriefList_ =
-        emptyList(emu.grasscutter.net.proto.UgcDungeonBrief._UgcDungeonBrief.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.UgcDungeonBrief._UgcDungeonBrief> dungeonBriefList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.UgcDungeonBrief._UgcDungeonBrief.class);
     /**
      * <code>repeated ._UgcDungeonBrief dungeon_brief_list = 15;</code>
      */
@@ -519,7 +519,7 @@ public final class GetUgcDungeonRoomListRspOuterClass extends com.google.protobu
         bitField0_ = 0;
         retcode_ = 0;
         if (oKNGHIHDDFNBuilder_ == null) {
-          oKNGHIHDDFN_ = emptyList(emu.grasscutter.net.proto.MPHAACLDKDBOuterClass.MPHAACLDKDB.class);
+          oKNGHIHDDFN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MPHAACLDKDBOuterClass.MPHAACLDKDB.class);
         } else {
           oKNGHIHDDFN_ = null;
           oKNGHIHDDFNBuilder_.clear();
@@ -527,7 +527,7 @@ public final class GetUgcDungeonRoomListRspOuterClass extends com.google.protobu
         bitField0_ = (bitField0_ & ~0x00000002);;
         listSource_ = 0;
         if (dungeonBriefListBuilder_ == null) {
-          dungeonBriefList_ = emptyList(emu.grasscutter.net.proto.UgcDungeonBrief._UgcDungeonBrief.class);
+          dungeonBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.UgcDungeonBrief._UgcDungeonBrief.class);
         } else {
           dungeonBriefList_ = null;
           dungeonBriefListBuilder_.clear();
@@ -576,7 +576,7 @@ public final class GetUgcDungeonRoomListRspOuterClass extends com.google.protobu
           oKNGHIHDDFN_.makeImmutable();
           result.oKNGHIHDDFN_ = oKNGHIHDDFN_;
         } else {
-          result.oKNGHIHDDFN_ = oKNGHIHDDFNBuilder_.buildProtobufList();
+          result.oKNGHIHDDFN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oKNGHIHDDFNBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -588,7 +588,7 @@ public final class GetUgcDungeonRoomListRspOuterClass extends com.google.protobu
           dungeonBriefList_.makeImmutable();
           result.dungeonBriefList_ = dungeonBriefList_;
         } else {
-          result.dungeonBriefList_ = dungeonBriefListBuilder_.buildProtobufList();
+          result.dungeonBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dungeonBriefListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -779,11 +779,11 @@ public final class GetUgcDungeonRoomListRspOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MPHAACLDKDBOuterClass.MPHAACLDKDB> oKNGHIHDDFN_ =
-          emptyList(emu.grasscutter.net.proto.MPHAACLDKDBOuterClass.MPHAACLDKDB.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MPHAACLDKDBOuterClass.MPHAACLDKDB> oKNGHIHDDFN_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MPHAACLDKDBOuterClass.MPHAACLDKDB.class);
       private void ensureOKNGHIHDDFNIsMutable() {
         if (!oKNGHIHDDFN_.isModifiable()) {
-          oKNGHIHDDFN_ = makeMutableCopy(oKNGHIHDDFN_);
+          oKNGHIHDDFN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oKNGHIHDDFN_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -901,7 +901,7 @@ public final class GetUgcDungeonRoomListRspOuterClass extends com.google.protobu
       public Builder addAllOKNGHIHDDFN(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MPHAACLDKDBOuterClass.MPHAACLDKDB> values) {
         if (oKNGHIHDDFNBuilder_ == null) {
-          oKNGHIHDDFN_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          oKNGHIHDDFN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               oKNGHIHDDFN_, values);
         } else {
           oKNGHIHDDFNBuilder_.addAllMessages(values);
@@ -917,7 +917,7 @@ public final class GetUgcDungeonRoomListRspOuterClass extends com.google.protobu
        */
       public Builder clearOKNGHIHDDFN() {
         if (oKNGHIHDDFNBuilder_ == null) {
-          oKNGHIHDDFN_ = emptyList(emu.grasscutter.net.proto.MPHAACLDKDBOuterClass.MPHAACLDKDB.class);
+          oKNGHIHDDFN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MPHAACLDKDBOuterClass.MPHAACLDKDB.class);
         } else {
           oKNGHIHDDFNBuilder_.clear();
         }
@@ -1065,11 +1065,11 @@ public final class GetUgcDungeonRoomListRspOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.UgcDungeonBrief._UgcDungeonBrief> dungeonBriefList_ =
-          emptyList(emu.grasscutter.net.proto.UgcDungeonBrief._UgcDungeonBrief.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.UgcDungeonBrief._UgcDungeonBrief> dungeonBriefList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.UgcDungeonBrief._UgcDungeonBrief.class);
       private void ensureDungeonBriefListIsMutable() {
         if (!dungeonBriefList_.isModifiable()) {
-          dungeonBriefList_ = makeMutableCopy(dungeonBriefList_);
+          dungeonBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dungeonBriefList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1187,7 +1187,7 @@ public final class GetUgcDungeonRoomListRspOuterClass extends com.google.protobu
       public Builder addAllDungeonBriefList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.UgcDungeonBrief._UgcDungeonBrief> values) {
         if (dungeonBriefListBuilder_ == null) {
-          dungeonBriefList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dungeonBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dungeonBriefList_, values);
         } else {
           dungeonBriefListBuilder_.addAllMessages(values);
@@ -1203,7 +1203,7 @@ public final class GetUgcDungeonRoomListRspOuterClass extends com.google.protobu
        */
       public Builder clearDungeonBriefList() {
         if (dungeonBriefListBuilder_ == null) {
-          dungeonBriefList_ = emptyList(emu.grasscutter.net.proto.UgcDungeonBrief._UgcDungeonBrief.class);
+          dungeonBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.UgcDungeonBrief._UgcDungeonBrief.class);
         } else {
           dungeonBriefListBuilder_.clear();
         }

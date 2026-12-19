@@ -297,7 +297,7 @@ public final class BeyondLocalMPActionConfigDetailTriggerAttackEventDataOuterCla
     }
     private BeyondLocalMPActionConfigDetailTriggerAttackEventData() {
       targetType_ = 0;
-      fCFBEKKLJIL_ = emptyIntList();
+      fCFBEKKLJIL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       triggerType_ = 0;
       checkHitLayerType_ = 0;
       attachPoint_ = "";
@@ -342,9 +342,8 @@ public final class BeyondLocalMPActionConfigDetailTriggerAttackEventDataOuterCla
     }
 
     public static final int FCFBEKKLJIL_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fCFBEKKLJIL_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fCFBEKKLJIL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
         emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType> fCFBEKKLJIL_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -1311,7 +1310,7 @@ public final class BeyondLocalMPActionConfigDetailTriggerAttackEventDataOuterCla
         super.clear();
         bitField0_ = 0;
         targetType_ = 0;
-        fCFBEKKLJIL_ = emptyIntList();
+        fCFBEKKLJIL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         triggerType_ = 0;
         attackShape_ = null;
         if (attackShapeBuilder_ != null) {
@@ -1766,10 +1765,10 @@ public final class BeyondLocalMPActionConfigDetailTriggerAttackEventDataOuterCla
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList fCFBEKKLJIL_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fCFBEKKLJIL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFCFBEKKLJILIsMutable(int capacity) {
         if (!fCFBEKKLJIL_.isModifiable()) {
-          fCFBEKKLJIL_ = makeMutableCopy(fCFBEKKLJIL_, capacity);
+          fCFBEKKLJIL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fCFBEKKLJIL_, capacity);
         }
         bitField0_ |= 0x00000400;
       }
@@ -1843,7 +1842,7 @@ public final class BeyondLocalMPActionConfigDetailTriggerAttackEventDataOuterCla
        * @return This builder for chaining.
        */
       public Builder clearFCFBEKKLJIL() {
-        fCFBEKKLJIL_ = emptyIntList();
+        fCFBEKKLJIL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;

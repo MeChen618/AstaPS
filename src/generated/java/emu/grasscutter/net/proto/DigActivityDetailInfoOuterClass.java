@@ -99,8 +99,8 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private DigActivityDetailInfo() {
-      digMarkPointList_ = emptyList(emu.grasscutter.net.proto.DigMarkPointOuterClass.DigMarkPoint.class);
-      stageIdList_ = emptyIntList();
+      digMarkPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DigMarkPointOuterClass.DigMarkPoint.class);
+      stageIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -134,8 +134,8 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
     }
 
     public static final int DIG_MARK_POINT_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DigMarkPointOuterClass.DigMarkPoint> digMarkPointList_ =
-        emptyList(emu.grasscutter.net.proto.DigMarkPointOuterClass.DigMarkPoint.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DigMarkPointOuterClass.DigMarkPoint> digMarkPointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DigMarkPointOuterClass.DigMarkPoint.class);
     /**
      * <code>repeated .DigMarkPoint dig_mark_point_list = 2;</code>
      */
@@ -185,9 +185,8 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
     }
 
     public static final int STAGE_ID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList stageIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList stageIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 stage_id_list = 3;</code>
      * @return A list containing the stageIdList.
@@ -455,13 +454,13 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
         bitField0_ = 0;
         stageId_ = 0;
         if (digMarkPointListBuilder_ == null) {
-          digMarkPointList_ = emptyList(emu.grasscutter.net.proto.DigMarkPointOuterClass.DigMarkPoint.class);
+          digMarkPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DigMarkPointOuterClass.DigMarkPoint.class);
         } else {
           digMarkPointList_ = null;
           digMarkPointListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
-        stageIdList_ = emptyIntList();
+        stageIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -505,7 +504,7 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
           digMarkPointList_.makeImmutable();
           result.digMarkPointList_ = digMarkPointList_;
         } else {
-          result.digMarkPointList_ = digMarkPointListBuilder_.buildProtobufList();
+          result.digMarkPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(digMarkPointListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -678,11 +677,11 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DigMarkPointOuterClass.DigMarkPoint> digMarkPointList_ =
-          emptyList(emu.grasscutter.net.proto.DigMarkPointOuterClass.DigMarkPoint.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DigMarkPointOuterClass.DigMarkPoint> digMarkPointList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DigMarkPointOuterClass.DigMarkPoint.class);
       private void ensureDigMarkPointListIsMutable() {
         if (!digMarkPointList_.isModifiable()) {
-          digMarkPointList_ = makeMutableCopy(digMarkPointList_);
+          digMarkPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(digMarkPointList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -800,7 +799,7 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
       public Builder addAllDigMarkPointList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DigMarkPointOuterClass.DigMarkPoint> values) {
         if (digMarkPointListBuilder_ == null) {
-          digMarkPointList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          digMarkPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               digMarkPointList_, values);
         } else {
           digMarkPointListBuilder_.addAllMessages(values);
@@ -816,7 +815,7 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
        */
       public Builder clearDigMarkPointList() {
         if (digMarkPointListBuilder_ == null) {
-          digMarkPointList_ = emptyList(emu.grasscutter.net.proto.DigMarkPointOuterClass.DigMarkPoint.class);
+          digMarkPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DigMarkPointOuterClass.DigMarkPoint.class);
         } else {
           digMarkPointListBuilder_.clear();
         }
@@ -912,10 +911,10 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
         return digMarkPointListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList stageIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList stageIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureStageIdListIsMutable(int capacity) {
         if (!stageIdList_.isModifiable()) {
-          stageIdList_ = makeMutableCopy(stageIdList_, capacity);
+          stageIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(stageIdList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -990,7 +989,7 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearStageIdList() {
-        stageIdList_ = emptyIntList();
+        stageIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

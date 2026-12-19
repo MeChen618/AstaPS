@@ -69,7 +69,7 @@ public final class BeyondLocalEntityTagCompDataOuterClass extends com.google.pro
       super(builder);
     }
     private BeyondLocalEntityTagCompData() {
-      dMGDKFJLBLI_ = emptyIntList();
+      dMGDKFJLBLI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -92,9 +92,8 @@ public final class BeyondLocalEntityTagCompDataOuterClass extends com.google.pro
 
     private int bitField0_;
     public static final int DMGDKFJLBLI_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList dMGDKFJLBLI_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList dMGDKFJLBLI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 DMGDKFJLBLI = 1;</code>
      * @return A list containing the dMGDKFJLBLI.
@@ -333,7 +332,7 @@ public final class BeyondLocalEntityTagCompDataOuterClass extends com.google.pro
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        dMGDKFJLBLI_ = emptyIntList();
+        dMGDKFJLBLI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -456,10 +455,10 @@ public final class BeyondLocalEntityTagCompDataOuterClass extends com.google.pro
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList dMGDKFJLBLI_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList dMGDKFJLBLI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDMGDKFJLBLIIsMutable(int capacity) {
         if (!dMGDKFJLBLI_.isModifiable()) {
-          dMGDKFJLBLI_ = makeMutableCopy(dMGDKFJLBLI_, capacity);
+          dMGDKFJLBLI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dMGDKFJLBLI_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -534,7 +533,7 @@ public final class BeyondLocalEntityTagCompDataOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearDMGDKFJLBLI() {
-        dMGDKFJLBLI_ = emptyIntList();
+        dMGDKFJLBLI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

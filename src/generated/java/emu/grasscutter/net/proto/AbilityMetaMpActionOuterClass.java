@@ -277,8 +277,8 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
         super(builder);
       }
       private TriggerAttackEvent() {
-        bFNBJPDFFIJ_ = emptyList(emu.grasscutter.net.proto.GAKLNAKHPKFOuterClass.GAKLNAKHPKF.class);
-        cFMOAKNPGNE_ = emptyList(emu.grasscutter.net.proto.EACJMOPIKAEOuterClass.EACJMOPIKAE.class);
+        bFNBJPDFFIJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GAKLNAKHPKFOuterClass.GAKLNAKHPKF.class);
+        cFMOAKNPGNE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EACJMOPIKAEOuterClass.EACJMOPIKAE.class);
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -301,8 +301,8 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
 
       private int bitField0_;
       public static final int BFNBJPDFFIJ_FIELD_NUMBER = 5;
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GAKLNAKHPKFOuterClass.GAKLNAKHPKF> bFNBJPDFFIJ_ =
-          emptyList(emu.grasscutter.net.proto.GAKLNAKHPKFOuterClass.GAKLNAKHPKF.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GAKLNAKHPKFOuterClass.GAKLNAKHPKF> bFNBJPDFFIJ_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GAKLNAKHPKFOuterClass.GAKLNAKHPKF.class);
       /**
        * <code>repeated .GAKLNAKHPKF BFNBJPDFFIJ = 5;</code>
        */
@@ -386,8 +386,8 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
       }
 
       public static final int CFMOAKNPGNE_FIELD_NUMBER = 8;
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EACJMOPIKAEOuterClass.EACJMOPIKAE> cFMOAKNPGNE_ =
-          emptyList(emu.grasscutter.net.proto.EACJMOPIKAEOuterClass.EACJMOPIKAE.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EACJMOPIKAEOuterClass.EACJMOPIKAE> cFMOAKNPGNE_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EACJMOPIKAEOuterClass.EACJMOPIKAE.class);
       /**
        * <code>repeated .EACJMOPIKAE CFMOAKNPGNE = 8;</code>
        */
@@ -750,7 +750,7 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
           super.clear();
           bitField0_ = 0;
           if (bFNBJPDFFIJBuilder_ == null) {
-            bFNBJPDFFIJ_ = emptyList(emu.grasscutter.net.proto.GAKLNAKHPKFOuterClass.GAKLNAKHPKF.class);
+            bFNBJPDFFIJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GAKLNAKHPKFOuterClass.GAKLNAKHPKF.class);
           } else {
             bFNBJPDFFIJ_ = null;
             bFNBJPDFFIJBuilder_.clear();
@@ -762,7 +762,7 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
             kFMHDEEMNJPBuilder_ = null;
           }
           if (cFMOAKNPGNEBuilder_ == null) {
-            cFMOAKNPGNE_ = emptyList(emu.grasscutter.net.proto.EACJMOPIKAEOuterClass.EACJMOPIKAE.class);
+            cFMOAKNPGNE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EACJMOPIKAEOuterClass.EACJMOPIKAE.class);
           } else {
             cFMOAKNPGNE_ = null;
             cFMOAKNPGNEBuilder_.clear();
@@ -825,7 +825,7 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
             bFNBJPDFFIJ_.makeImmutable();
             result.bFNBJPDFFIJ_ = bFNBJPDFFIJ_;
           } else {
-            result.bFNBJPDFFIJ_ = bFNBJPDFFIJBuilder_.buildProtobufList();
+            result.bFNBJPDFFIJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bFNBJPDFFIJBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -833,7 +833,7 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
             cFMOAKNPGNE_.makeImmutable();
             result.cFMOAKNPGNE_ = cFMOAKNPGNE_;
           } else {
-            result.cFMOAKNPGNE_ = cFMOAKNPGNEBuilder_.buildProtobufList();
+            result.cFMOAKNPGNE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cFMOAKNPGNEBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -1002,11 +1002,11 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
         }
         private int bitField0_;
 
-        private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GAKLNAKHPKFOuterClass.GAKLNAKHPKF> bFNBJPDFFIJ_ =
-            emptyList(emu.grasscutter.net.proto.GAKLNAKHPKFOuterClass.GAKLNAKHPKF.class);
+        private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GAKLNAKHPKFOuterClass.GAKLNAKHPKF> bFNBJPDFFIJ_ =
+            emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GAKLNAKHPKFOuterClass.GAKLNAKHPKF.class);
         private void ensureBFNBJPDFFIJIsMutable() {
           if (!bFNBJPDFFIJ_.isModifiable()) {
-            bFNBJPDFFIJ_ = makeMutableCopy(bFNBJPDFFIJ_);
+            bFNBJPDFFIJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bFNBJPDFFIJ_);
           }
           bitField0_ |= 0x00000004;
         }
@@ -1124,7 +1124,7 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
         public Builder addAllBFNBJPDFFIJ(
             java.lang.Iterable<? extends emu.grasscutter.net.proto.GAKLNAKHPKFOuterClass.GAKLNAKHPKF> values) {
           if (bFNBJPDFFIJBuilder_ == null) {
-            bFNBJPDFFIJ_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+            bFNBJPDFFIJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
                 bFNBJPDFFIJ_, values);
           } else {
             bFNBJPDFFIJBuilder_.addAllMessages(values);
@@ -1140,7 +1140,7 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
          */
         public Builder clearBFNBJPDFFIJ() {
           if (bFNBJPDFFIJBuilder_ == null) {
-            bFNBJPDFFIJ_ = emptyList(emu.grasscutter.net.proto.GAKLNAKHPKFOuterClass.GAKLNAKHPKF.class);
+            bFNBJPDFFIJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GAKLNAKHPKFOuterClass.GAKLNAKHPKF.class);
           } else {
             bFNBJPDFFIJBuilder_.clear();
           }
@@ -1364,11 +1364,11 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
           bitField0_ |= 0x00000001;
         }
 
-        private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EACJMOPIKAEOuterClass.EACJMOPIKAE> cFMOAKNPGNE_ =
-            emptyList(emu.grasscutter.net.proto.EACJMOPIKAEOuterClass.EACJMOPIKAE.class);
+        private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EACJMOPIKAEOuterClass.EACJMOPIKAE> cFMOAKNPGNE_ =
+            emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EACJMOPIKAEOuterClass.EACJMOPIKAE.class);
         private void ensureCFMOAKNPGNEIsMutable() {
           if (!cFMOAKNPGNE_.isModifiable()) {
-            cFMOAKNPGNE_ = makeMutableCopy(cFMOAKNPGNE_);
+            cFMOAKNPGNE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cFMOAKNPGNE_);
           }
           bitField0_ |= 0x00000008;
         }
@@ -1486,7 +1486,7 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
         public Builder addAllCFMOAKNPGNE(
             java.lang.Iterable<? extends emu.grasscutter.net.proto.EACJMOPIKAEOuterClass.EACJMOPIKAE> values) {
           if (cFMOAKNPGNEBuilder_ == null) {
-            cFMOAKNPGNE_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+            cFMOAKNPGNE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
                 cFMOAKNPGNE_, values);
           } else {
             cFMOAKNPGNEBuilder_.addAllMessages(values);
@@ -1502,7 +1502,7 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
          */
         public Builder clearCFMOAKNPGNE() {
           if (cFMOAKNPGNEBuilder_ == null) {
-            cFMOAKNPGNE_ = emptyList(emu.grasscutter.net.proto.EACJMOPIKAEOuterClass.EACJMOPIKAE.class);
+            cFMOAKNPGNE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EACJMOPIKAEOuterClass.EACJMOPIKAE.class);
           } else {
             cFMOAKNPGNEBuilder_.clear();
           }

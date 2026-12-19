@@ -80,7 +80,7 @@ public final class ClientCollectorDataNotifyOuterClass extends com.google.protob
       super(builder);
     }
     private ClientCollectorDataNotify() {
-      clientCollectorDataList_ = emptyList(emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.class);
+      clientCollectorDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class ClientCollectorDataNotifyOuterClass extends com.google.protob
 
     private int bitField0_;
     public static final int CLIENT_COLLECTOR_DATA_LIST_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData> clientCollectorDataList_ =
-        emptyList(emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData> clientCollectorDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.class);
     /**
      * <code>repeated .ClientCollectorData client_collector_data_list = 12;</code>
      */
@@ -358,7 +358,7 @@ public final class ClientCollectorDataNotifyOuterClass extends com.google.protob
         super.clear();
         bitField0_ = 0;
         if (clientCollectorDataListBuilder_ == null) {
-          clientCollectorDataList_ = emptyList(emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.class);
+          clientCollectorDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.class);
         } else {
           clientCollectorDataList_ = null;
           clientCollectorDataListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class ClientCollectorDataNotifyOuterClass extends com.google.protob
           clientCollectorDataList_.makeImmutable();
           result.clientCollectorDataList_ = clientCollectorDataList_;
         } else {
-          result.clientCollectorDataList_ = clientCollectorDataListBuilder_.buildProtobufList();
+          result.clientCollectorDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(clientCollectorDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class ClientCollectorDataNotifyOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData> clientCollectorDataList_ =
-          emptyList(emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData> clientCollectorDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.class);
       private void ensureClientCollectorDataListIsMutable() {
         if (!clientCollectorDataList_.isModifiable()) {
-          clientCollectorDataList_ = makeMutableCopy(clientCollectorDataList_);
+          clientCollectorDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(clientCollectorDataList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class ClientCollectorDataNotifyOuterClass extends com.google.protob
       public Builder addAllClientCollectorDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData> values) {
         if (clientCollectorDataListBuilder_ == null) {
-          clientCollectorDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          clientCollectorDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               clientCollectorDataList_, values);
         } else {
           clientCollectorDataListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class ClientCollectorDataNotifyOuterClass extends com.google.protob
        */
       public Builder clearClientCollectorDataList() {
         if (clientCollectorDataListBuilder_ == null) {
-          clientCollectorDataList_ = emptyList(emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.class);
+          clientCollectorDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.class);
         } else {
           clientCollectorDataListBuilder_.clear();
         }

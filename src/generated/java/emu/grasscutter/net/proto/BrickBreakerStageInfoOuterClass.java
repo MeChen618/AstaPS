@@ -94,7 +94,7 @@ public final class BrickBreakerStageInfoOuterClass extends com.google.protobuf.G
     }
     private BrickBreakerStageInfo() {
       stageType_ = 0;
-      battleInfoList_ = emptyList(emu.grasscutter.net.proto.BrickBreakerPlayerBattleInfoOuterClass.BrickBreakerPlayerBattleInfo.class);
+      battleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BrickBreakerPlayerBattleInfoOuterClass.BrickBreakerPlayerBattleInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -146,8 +146,8 @@ public final class BrickBreakerStageInfoOuterClass extends com.google.protobuf.G
     }
 
     public static final int BATTLE_INFO_LIST_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BrickBreakerPlayerBattleInfoOuterClass.BrickBreakerPlayerBattleInfo> battleInfoList_ =
-        emptyList(emu.grasscutter.net.proto.BrickBreakerPlayerBattleInfoOuterClass.BrickBreakerPlayerBattleInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BrickBreakerPlayerBattleInfoOuterClass.BrickBreakerPlayerBattleInfo> battleInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BrickBreakerPlayerBattleInfoOuterClass.BrickBreakerPlayerBattleInfo.class);
     /**
      * <code>repeated .BrickBreakerPlayerBattleInfo battle_info_list = 13;</code>
      */
@@ -420,7 +420,7 @@ public final class BrickBreakerStageInfoOuterClass extends com.google.protobuf.G
         stageType_ = 0;
         levelId_ = 0;
         if (battleInfoListBuilder_ == null) {
-          battleInfoList_ = emptyList(emu.grasscutter.net.proto.BrickBreakerPlayerBattleInfoOuterClass.BrickBreakerPlayerBattleInfo.class);
+          battleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BrickBreakerPlayerBattleInfoOuterClass.BrickBreakerPlayerBattleInfo.class);
         } else {
           battleInfoList_ = null;
           battleInfoListBuilder_.clear();
@@ -473,7 +473,7 @@ public final class BrickBreakerStageInfoOuterClass extends com.google.protobuf.G
           battleInfoList_.makeImmutable();
           result.battleInfoList_ = battleInfoList_;
         } else {
-          result.battleInfoList_ = battleInfoListBuilder_.buildProtobufList();
+          result.battleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(battleInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -674,11 +674,11 @@ public final class BrickBreakerStageInfoOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BrickBreakerPlayerBattleInfoOuterClass.BrickBreakerPlayerBattleInfo> battleInfoList_ =
-          emptyList(emu.grasscutter.net.proto.BrickBreakerPlayerBattleInfoOuterClass.BrickBreakerPlayerBattleInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BrickBreakerPlayerBattleInfoOuterClass.BrickBreakerPlayerBattleInfo> battleInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BrickBreakerPlayerBattleInfoOuterClass.BrickBreakerPlayerBattleInfo.class);
       private void ensureBattleInfoListIsMutable() {
         if (!battleInfoList_.isModifiable()) {
-          battleInfoList_ = makeMutableCopy(battleInfoList_);
+          battleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(battleInfoList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -796,7 +796,7 @@ public final class BrickBreakerStageInfoOuterClass extends com.google.protobuf.G
       public Builder addAllBattleInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BrickBreakerPlayerBattleInfoOuterClass.BrickBreakerPlayerBattleInfo> values) {
         if (battleInfoListBuilder_ == null) {
-          battleInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          battleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               battleInfoList_, values);
         } else {
           battleInfoListBuilder_.addAllMessages(values);
@@ -812,7 +812,7 @@ public final class BrickBreakerStageInfoOuterClass extends com.google.protobuf.G
        */
       public Builder clearBattleInfoList() {
         if (battleInfoListBuilder_ == null) {
-          battleInfoList_ = emptyList(emu.grasscutter.net.proto.BrickBreakerPlayerBattleInfoOuterClass.BrickBreakerPlayerBattleInfo.class);
+          battleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BrickBreakerPlayerBattleInfoOuterClass.BrickBreakerPlayerBattleInfo.class);
         } else {
           battleInfoListBuilder_.clear();
         }

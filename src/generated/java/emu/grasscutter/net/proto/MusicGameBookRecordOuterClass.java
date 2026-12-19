@@ -87,7 +87,7 @@ public final class MusicGameBookRecordOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private MusicGameBookRecord() {
-      gEFGNJNPBDE_ = emptyIntList();
+      gEFGNJNPBDE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -143,9 +143,8 @@ public final class MusicGameBookRecordOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int GEFGNJNPBDE_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gEFGNJNPBDE_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gEFGNJNPBDE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 GEFGNJNPBDE = 14;</code>
      * @return A list containing the gEFGNJNPBDE.
@@ -421,7 +420,7 @@ public final class MusicGameBookRecordOuterClass extends com.google.protobuf.Gen
         IsRewardClaimed_ = false;
         BeatmapId_ = 0;
         maxScore_ = 0;
-        gEFGNJNPBDE_ = emptyIntList();
+        gEFGNJNPBDE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -676,10 +675,10 @@ public final class MusicGameBookRecordOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList gEFGNJNPBDE_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gEFGNJNPBDE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGEFGNJNPBDEIsMutable(int capacity) {
         if (!gEFGNJNPBDE_.isModifiable()) {
-          gEFGNJNPBDE_ = makeMutableCopy(gEFGNJNPBDE_, capacity);
+          gEFGNJNPBDE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gEFGNJNPBDE_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -754,7 +753,7 @@ public final class MusicGameBookRecordOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearGEFGNJNPBDE() {
-        gEFGNJNPBDE_ = emptyIntList();
+        gEFGNJNPBDE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

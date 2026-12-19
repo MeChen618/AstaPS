@@ -156,7 +156,7 @@ public final class CustomDungeonBriefOuterClass extends com.google.protobuf.Gene
     }
     private CustomDungeonBrief() {
       state_ = 0;
-      tagList_ = emptyIntList();
+      tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -275,9 +275,8 @@ public final class CustomDungeonBriefOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int TAG_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList tagList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList tagList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 tag_list = 8;</code>
      * @return A list containing the tagList.
@@ -728,7 +727,7 @@ public final class CustomDungeonBriefOuterClass extends com.google.protobuf.Gene
           settingBuilder_.dispose();
           settingBuilder_ = null;
         }
-        tagList_ = emptyIntList();
+        tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         social_ = null;
         if (socialBuilder_ != null) {
           socialBuilder_.dispose();
@@ -1281,10 +1280,10 @@ public final class CustomDungeonBriefOuterClass extends com.google.protobuf.Gene
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.IntList tagList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTagListIsMutable(int capacity) {
         if (!tagList_.isModifiable()) {
-          tagList_ = makeMutableCopy(tagList_, capacity);
+          tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(tagList_, capacity);
         }
         bitField0_ |= 0x00000100;
       }
@@ -1359,7 +1358,7 @@ public final class CustomDungeonBriefOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearTagList() {
-        tagList_ = emptyIntList();
+        tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;

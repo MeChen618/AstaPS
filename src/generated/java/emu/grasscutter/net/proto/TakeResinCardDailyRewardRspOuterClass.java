@@ -92,7 +92,7 @@ public final class TakeResinCardDailyRewardRspOuterClass extends com.google.prot
       super(builder);
     }
     private TakeResinCardDailyRewardRsp() {
-      itemVec_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      itemVec_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -137,8 +137,8 @@ public final class TakeResinCardDailyRewardRspOuterClass extends com.google.prot
     }
 
     public static final int ITEM_VEC_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemVec_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemVec_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam item_vec = 13;</code>
      */
@@ -416,7 +416,7 @@ public final class TakeResinCardDailyRewardRspOuterClass extends com.google.prot
         productConfigId_ = 0;
         retcode_ = 0;
         if (itemVecBuilder_ == null) {
-          itemVec_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemVec_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemVec_ = null;
           itemVecBuilder_.clear();
@@ -469,7 +469,7 @@ public final class TakeResinCardDailyRewardRspOuterClass extends com.google.prot
           itemVec_.makeImmutable();
           result.itemVec_ = itemVec_;
         } else {
-          result.itemVec_ = itemVecBuilder_.buildProtobufList();
+          result.itemVec_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemVecBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -650,11 +650,11 @@ public final class TakeResinCardDailyRewardRspOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemVec_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemVec_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureItemVecIsMutable() {
         if (!itemVec_.isModifiable()) {
-          itemVec_ = makeMutableCopy(itemVec_);
+          itemVec_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(itemVec_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -772,7 +772,7 @@ public final class TakeResinCardDailyRewardRspOuterClass extends com.google.prot
       public Builder addAllItemVec(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (itemVecBuilder_ == null) {
-          itemVec_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          itemVec_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               itemVec_, values);
         } else {
           itemVecBuilder_.addAllMessages(values);
@@ -788,7 +788,7 @@ public final class TakeResinCardDailyRewardRspOuterClass extends com.google.prot
        */
       public Builder clearItemVec() {
         if (itemVecBuilder_ == null) {
-          itemVec_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemVec_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemVecBuilder_.clear();
         }

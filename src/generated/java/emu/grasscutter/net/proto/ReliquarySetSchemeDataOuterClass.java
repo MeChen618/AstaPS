@@ -106,8 +106,8 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
       super(builder);
     }
     private ReliquarySetSchemeData() {
-      defaultSchemeList_ = emptyList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.class);
-      customSchemeList_ = emptyList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.class);
+      defaultSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.class);
+      customSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -141,8 +141,8 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
     }
 
     public static final int DEFAULT_SCHEME_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> defaultSchemeList_ =
-        emptyList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> defaultSchemeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.class);
     /**
      * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
      */
@@ -192,8 +192,8 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
     }
 
     public static final int CUSTOM_SCHEME_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> customSchemeList_ =
-        emptyList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> customSchemeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.class);
     /**
      * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
      */
@@ -471,14 +471,14 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
         bitField0_ = 0;
         reliquarySetId_ = 0;
         if (defaultSchemeListBuilder_ == null) {
-          defaultSchemeList_ = emptyList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.class);
+          defaultSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.class);
         } else {
           defaultSchemeList_ = null;
           defaultSchemeListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
         if (customSchemeListBuilder_ == null) {
-          customSchemeList_ = emptyList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.class);
+          customSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.class);
         } else {
           customSchemeList_ = null;
           customSchemeListBuilder_.clear();
@@ -527,7 +527,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
           defaultSchemeList_.makeImmutable();
           result.defaultSchemeList_ = defaultSchemeList_;
         } else {
-          result.defaultSchemeList_ = defaultSchemeListBuilder_.buildProtobufList();
+          result.defaultSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(defaultSchemeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -535,7 +535,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
           customSchemeList_.makeImmutable();
           result.customSchemeList_ = customSchemeList_;
         } else {
-          result.customSchemeList_ = customSchemeListBuilder_.buildProtobufList();
+          result.customSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(customSchemeListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -718,11 +718,11 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> defaultSchemeList_ =
-          emptyList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> defaultSchemeList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.class);
       private void ensureDefaultSchemeListIsMutable() {
         if (!defaultSchemeList_.isModifiable()) {
-          defaultSchemeList_ = makeMutableCopy(defaultSchemeList_);
+          defaultSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(defaultSchemeList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -840,7 +840,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
       public Builder addAllDefaultSchemeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> values) {
         if (defaultSchemeListBuilder_ == null) {
-          defaultSchemeList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          defaultSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               defaultSchemeList_, values);
         } else {
           defaultSchemeListBuilder_.addAllMessages(values);
@@ -856,7 +856,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
        */
       public Builder clearDefaultSchemeList() {
         if (defaultSchemeListBuilder_ == null) {
-          defaultSchemeList_ = emptyList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.class);
+          defaultSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.class);
         } else {
           defaultSchemeListBuilder_.clear();
         }
@@ -952,11 +952,11 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
         return defaultSchemeListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> customSchemeList_ =
-          emptyList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> customSchemeList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.class);
       private void ensureCustomSchemeListIsMutable() {
         if (!customSchemeList_.isModifiable()) {
-          customSchemeList_ = makeMutableCopy(customSchemeList_);
+          customSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(customSchemeList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1074,7 +1074,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
       public Builder addAllCustomSchemeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> values) {
         if (customSchemeListBuilder_ == null) {
-          customSchemeList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          customSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               customSchemeList_, values);
         } else {
           customSchemeListBuilder_.addAllMessages(values);
@@ -1090,7 +1090,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
        */
       public Builder clearCustomSchemeList() {
         if (customSchemeListBuilder_ == null) {
-          customSchemeList_ = emptyList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.class);
+          customSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.class);
         } else {
           customSchemeListBuilder_.clear();
         }

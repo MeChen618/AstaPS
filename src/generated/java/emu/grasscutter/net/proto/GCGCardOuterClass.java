@@ -193,11 +193,11 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
       super(builder);
     }
     private GCGCard() {
-      tagList_ = emptyIntList();
-      skillLimitsList_ = emptyList(emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo.class);
-      tokenList_ = emptyList(emu.grasscutter.net.proto.GCGTokenOuterClass.GCGToken.class);
-      gKJCBJBABIB_ = emptyIntList();
-      skillIdList_ = emptyIntList();
+      tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      skillLimitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo.class);
+      tokenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGTokenOuterClass.GCGToken.class);
+      gKJCBJBABIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      skillIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -220,9 +220,8 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
 
     private int bitField0_;
     public static final int TAG_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList tagList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList tagList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 tag_list = 1;</code>
      * @return A list containing the tagList.
@@ -250,8 +249,8 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
     private int tagListMemoizedSerializedSize = -1;
 
     public static final int SKILL_LIMITS_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo> skillLimitsList_ =
-        emptyList(emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo> skillLimitsList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo.class);
     /**
      * <code>repeated .GCGSkillLimitsInfo skill_limits_list = 4;</code>
      */
@@ -345,8 +344,8 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
     }
 
     public static final int TOKEN_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGTokenOuterClass.GCGToken> tokenList_ =
-        emptyList(emu.grasscutter.net.proto.GCGTokenOuterClass.GCGToken.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGTokenOuterClass.GCGToken> tokenList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGTokenOuterClass.GCGToken.class);
     /**
      * <code>repeated .GCGToken token_list = 10;</code>
      */
@@ -407,9 +406,8 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
     }
 
     public static final int GKJCBJBABIB_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gKJCBJBABIB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gKJCBJBABIB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 GKJCBJBABIB = 12;</code>
      * @return A list containing the gKJCBJBABIB.
@@ -459,9 +457,8 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
     }
 
     public static final int SKILL_ID_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList skillIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList skillIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 skill_id_list = 15;</code>
      * @return A list containing the skillIdList.
@@ -864,9 +861,9 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        tagList_ = emptyIntList();
+        tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (skillLimitsListBuilder_ == null) {
-          skillLimitsList_ = emptyList(emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo.class);
+          skillLimitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo.class);
         } else {
           skillLimitsList_ = null;
           skillLimitsListBuilder_.clear();
@@ -877,17 +874,17 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
         kLOPAMGPFGI_ = 0;
         faceType_ = 0;
         if (tokenListBuilder_ == null) {
-          tokenList_ = emptyList(emu.grasscutter.net.proto.GCGTokenOuterClass.GCGToken.class);
+          tokenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGTokenOuterClass.GCGToken.class);
         } else {
           tokenList_ = null;
           tokenListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000040);;
         guid_ = 0;
-        gKJCBJBABIB_ = emptyIntList();
+        gKJCBJBABIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         id_ = 0;
         isShow_ = false;
-        skillIdList_ = emptyIntList();
+        skillIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -931,7 +928,7 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
           skillLimitsList_.makeImmutable();
           result.skillLimitsList_ = skillLimitsList_;
         } else {
-          result.skillLimitsList_ = skillLimitsListBuilder_.buildProtobufList();
+          result.skillLimitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(skillLimitsListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -955,7 +952,7 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
           tokenList_.makeImmutable();
           result.tokenList_ = tokenList_;
         } else {
-          result.tokenList_ = tokenListBuilder_.buildProtobufList();
+          result.tokenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tokenListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -1258,10 +1255,10 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList tagList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTagListIsMutable(int capacity) {
         if (!tagList_.isModifiable()) {
-          tagList_ = makeMutableCopy(tagList_, capacity);
+          tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(tagList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -1336,17 +1333,17 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
        * @return This builder for chaining.
        */
       public Builder clearTagList() {
-        tagList_ = emptyIntList();
+        tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo> skillLimitsList_ =
-          emptyList(emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo> skillLimitsList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo.class);
       private void ensureSkillLimitsListIsMutable() {
         if (!skillLimitsList_.isModifiable()) {
-          skillLimitsList_ = makeMutableCopy(skillLimitsList_);
+          skillLimitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(skillLimitsList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1464,7 +1461,7 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
       public Builder addAllSkillLimitsList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo> values) {
         if (skillLimitsListBuilder_ == null) {
-          skillLimitsList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          skillLimitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               skillLimitsList_, values);
         } else {
           skillLimitsListBuilder_.addAllMessages(values);
@@ -1480,7 +1477,7 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
        */
       public Builder clearSkillLimitsList() {
         if (skillLimitsListBuilder_ == null) {
-          skillLimitsList_ = emptyList(emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo.class);
+          skillLimitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo.class);
         } else {
           skillLimitsListBuilder_.clear();
         }
@@ -1704,11 +1701,11 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGTokenOuterClass.GCGToken> tokenList_ =
-          emptyList(emu.grasscutter.net.proto.GCGTokenOuterClass.GCGToken.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGTokenOuterClass.GCGToken> tokenList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGTokenOuterClass.GCGToken.class);
       private void ensureTokenListIsMutable() {
         if (!tokenList_.isModifiable()) {
-          tokenList_ = makeMutableCopy(tokenList_);
+          tokenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(tokenList_);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1826,7 +1823,7 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
       public Builder addAllTokenList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGTokenOuterClass.GCGToken> values) {
         if (tokenListBuilder_ == null) {
-          tokenList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          tokenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               tokenList_, values);
         } else {
           tokenListBuilder_.addAllMessages(values);
@@ -1842,7 +1839,7 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
        */
       public Builder clearTokenList() {
         if (tokenListBuilder_ == null) {
-          tokenList_ = emptyList(emu.grasscutter.net.proto.GCGTokenOuterClass.GCGToken.class);
+          tokenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGTokenOuterClass.GCGToken.class);
         } else {
           tokenListBuilder_.clear();
         }
@@ -1970,10 +1967,10 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList gKJCBJBABIB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gKJCBJBABIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGKJCBJBABIBIsMutable(int capacity) {
         if (!gKJCBJBABIB_.isModifiable()) {
-          gKJCBJBABIB_ = makeMutableCopy(gKJCBJBABIB_, capacity);
+          gKJCBJBABIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gKJCBJBABIB_, capacity);
         }
         bitField0_ |= 0x00000100;
       }
@@ -2048,7 +2045,7 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
        * @return This builder for chaining.
        */
       public Builder clearGKJCBJBABIB() {
-        gKJCBJBABIB_ = emptyIntList();
+        gKJCBJBABIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
@@ -2118,10 +2115,10 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList skillIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList skillIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSkillIdListIsMutable(int capacity) {
         if (!skillIdList_.isModifiable()) {
-          skillIdList_ = makeMutableCopy(skillIdList_, capacity);
+          skillIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(skillIdList_, capacity);
         }
         bitField0_ |= 0x00000800;
       }
@@ -2196,7 +2193,7 @@ public final class GCGCardOuterClass extends com.google.protobuf.GeneratedFile {
        * @return This builder for chaining.
        */
       public Builder clearSkillIdList() {
-        skillIdList_ = emptyIntList();
+        skillIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000800);
         onChanged();
         return this;

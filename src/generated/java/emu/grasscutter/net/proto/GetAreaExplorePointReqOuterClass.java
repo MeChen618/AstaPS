@@ -73,7 +73,7 @@ public final class GetAreaExplorePointReqOuterClass extends com.google.protobuf.
       super(builder);
     }
     private GetAreaExplorePointReq() {
-      areaIdList_ = emptyIntList();
+      areaIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class GetAreaExplorePointReqOuterClass extends com.google.protobuf.
 
     private int bitField0_;
     public static final int AREA_ID_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList areaIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList areaIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 area_id_list = 12;</code>
      * @return A list containing the areaIdList.
@@ -341,7 +340,7 @@ public final class GetAreaExplorePointReqOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        areaIdList_ = emptyIntList();
+        areaIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class GetAreaExplorePointReqOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList areaIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList areaIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAreaIdListIsMutable(int capacity) {
         if (!areaIdList_.isModifiable()) {
-          areaIdList_ = makeMutableCopy(areaIdList_, capacity);
+          areaIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(areaIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class GetAreaExplorePointReqOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearAreaIdList() {
-        areaIdList_ = emptyIntList();
+        areaIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

@@ -195,8 +195,8 @@ public final class MotionInfoOuterClass extends com.google.protobuf.GeneratedFil
     }
     private MotionInfo() {
       state_ = 0;
-      params_ = emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
-      dJGMCIGJIAP_ = emptyIntList();
+      params_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+      dJGMCIGJIAP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -339,8 +339,8 @@ public final class MotionInfoOuterClass extends com.google.protobuf.GeneratedFil
     }
 
     public static final int PARAMS_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.VectorOuterClass.Vector> params_ =
-        emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.VectorOuterClass.Vector> params_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
     /**
      * <code>repeated .Vector params = 5;</code>
      */
@@ -479,9 +479,8 @@ public final class MotionInfoOuterClass extends com.google.protobuf.GeneratedFil
     }
 
     public static final int DJGMCIGJIAP_FIELD_NUMBER = 100;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList dJGMCIGJIAP_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList dJGMCIGJIAP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 DJGMCIGJIAP = 100;</code>
      * @return A list containing the dJGMCIGJIAP.
@@ -893,7 +892,7 @@ public final class MotionInfoOuterClass extends com.google.protobuf.GeneratedFil
         }
         state_ = 0;
         if (paramsBuilder_ == null) {
-          params_ = emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+          params_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
         } else {
           params_ = null;
           paramsBuilder_.clear();
@@ -909,7 +908,7 @@ public final class MotionInfoOuterClass extends com.google.protobuf.GeneratedFil
         intervalVelocity_ = 0L;
         curveId_ = 0;
         layer_ = 0;
-        dJGMCIGJIAP_ = emptyIntList();
+        dJGMCIGJIAP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -977,7 +976,7 @@ public final class MotionInfoOuterClass extends com.google.protobuf.GeneratedFil
           params_.makeImmutable();
           result.params_ = params_;
         } else {
-          result.params_ = paramsBuilder_.buildProtobufList();
+          result.params_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(paramsBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -1642,11 +1641,11 @@ public final class MotionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.VectorOuterClass.Vector> params_ =
-          emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.VectorOuterClass.Vector> params_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
       private void ensureParamsIsMutable() {
         if (!params_.isModifiable()) {
-          params_ = makeMutableCopy(params_);
+          params_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(params_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1764,7 +1763,7 @@ public final class MotionInfoOuterClass extends com.google.protobuf.GeneratedFil
       public Builder addAllParams(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.VectorOuterClass.Vector> values) {
         if (paramsBuilder_ == null) {
-          params_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          params_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               params_, values);
         } else {
           paramsBuilder_.addAllMessages(values);
@@ -1780,7 +1779,7 @@ public final class MotionInfoOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder clearParams() {
         if (paramsBuilder_ == null) {
-          params_ = emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+          params_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
         } else {
           paramsBuilder_.clear();
         }
@@ -2164,10 +2163,10 @@ public final class MotionInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList dJGMCIGJIAP_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList dJGMCIGJIAP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDJGMCIGJIAPIsMutable(int capacity) {
         if (!dJGMCIGJIAP_.isModifiable()) {
-          dJGMCIGJIAP_ = makeMutableCopy(dJGMCIGJIAP_, capacity);
+          dJGMCIGJIAP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dJGMCIGJIAP_, capacity);
         }
         bitField0_ |= 0x00000800;
       }
@@ -2242,7 +2241,7 @@ public final class MotionInfoOuterClass extends com.google.protobuf.GeneratedFil
        * @return This builder for chaining.
        */
       public Builder clearDJGMCIGJIAP() {
-        dJGMCIGJIAP_ = emptyIntList();
+        dJGMCIGJIAP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000800);
         onChanged();
         return this;

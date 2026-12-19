@@ -81,7 +81,7 @@ public final class PHNBANNODHKOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private PHNBANNODHK() {
-      tagList_ = emptyIntList();
+      tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       kOIADAOLOCF_ = "";
     }
 
@@ -105,9 +105,8 @@ public final class PHNBANNODHKOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int TAG_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList tagList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList tagList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 tag_list = 2;</code>
      * @return A list containing the tagList.
@@ -395,7 +394,7 @@ public final class PHNBANNODHKOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        tagList_ = emptyIntList();
+        tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         kOIADAOLOCF_ = "";
         return this;
       }
@@ -533,10 +532,10 @@ public final class PHNBANNODHKOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList tagList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTagListIsMutable(int capacity) {
         if (!tagList_.isModifiable()) {
-          tagList_ = makeMutableCopy(tagList_, capacity);
+          tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(tagList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -611,7 +610,7 @@ public final class PHNBANNODHKOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearTagList() {
-        tagList_ = emptyIntList();
+        tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

@@ -92,7 +92,7 @@ public final class GamblingChessSettlePreviewRspOuterClass extends com.google.pr
       super(builder);
     }
     private GamblingChessSettlePreviewRsp() {
-      SettleList_ = emptyList(emu.grasscutter.net.proto.GamblingChessSettlePreviewInfo._GamblingChessSettlePreviewInfo.class);
+      SettleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessSettlePreviewInfo._GamblingChessSettlePreviewInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -115,8 +115,8 @@ public final class GamblingChessSettlePreviewRspOuterClass extends com.google.pr
 
     private int bitField0_;
     public static final int _SETTLE_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GamblingChessSettlePreviewInfo._GamblingChessSettlePreviewInfo> SettleList_ =
-        emptyList(emu.grasscutter.net.proto.GamblingChessSettlePreviewInfo._GamblingChessSettlePreviewInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GamblingChessSettlePreviewInfo._GamblingChessSettlePreviewInfo> SettleList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessSettlePreviewInfo._GamblingChessSettlePreviewInfo.class);
     /**
      * <code>repeated ._GamblingChessSettlePreviewInfo _settle_list = 6;</code>
      */
@@ -414,7 +414,7 @@ public final class GamblingChessSettlePreviewRspOuterClass extends com.google.pr
         super.clear();
         bitField0_ = 0;
         if (SettleListBuilder_ == null) {
-          SettleList_ = emptyList(emu.grasscutter.net.proto.GamblingChessSettlePreviewInfo._GamblingChessSettlePreviewInfo.class);
+          SettleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessSettlePreviewInfo._GamblingChessSettlePreviewInfo.class);
         } else {
           SettleList_ = null;
           SettleListBuilder_.clear();
@@ -461,7 +461,7 @@ public final class GamblingChessSettlePreviewRspOuterClass extends com.google.pr
           SettleList_.makeImmutable();
           result.SettleList_ = SettleList_;
         } else {
-          result.SettleList_ = SettleListBuilder_.buildProtobufList();
+          result.SettleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(SettleListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -586,11 +586,11 @@ public final class GamblingChessSettlePreviewRspOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GamblingChessSettlePreviewInfo._GamblingChessSettlePreviewInfo> SettleList_ =
-          emptyList(emu.grasscutter.net.proto.GamblingChessSettlePreviewInfo._GamblingChessSettlePreviewInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GamblingChessSettlePreviewInfo._GamblingChessSettlePreviewInfo> SettleList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessSettlePreviewInfo._GamblingChessSettlePreviewInfo.class);
       private void ensureSettleListIsMutable() {
         if (!SettleList_.isModifiable()) {
-          SettleList_ = makeMutableCopy(SettleList_);
+          SettleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(SettleList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -708,7 +708,7 @@ public final class GamblingChessSettlePreviewRspOuterClass extends com.google.pr
       public Builder addAllSettleList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GamblingChessSettlePreviewInfo._GamblingChessSettlePreviewInfo> values) {
         if (SettleListBuilder_ == null) {
-          SettleList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          SettleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               SettleList_, values);
         } else {
           SettleListBuilder_.addAllMessages(values);
@@ -724,7 +724,7 @@ public final class GamblingChessSettlePreviewRspOuterClass extends com.google.pr
        */
       public Builder clearSettleList() {
         if (SettleListBuilder_ == null) {
-          SettleList_ = emptyList(emu.grasscutter.net.proto.GamblingChessSettlePreviewInfo._GamblingChessSettlePreviewInfo.class);
+          SettleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessSettlePreviewInfo._GamblingChessSettlePreviewInfo.class);
         } else {
           SettleListBuilder_.clear();
         }

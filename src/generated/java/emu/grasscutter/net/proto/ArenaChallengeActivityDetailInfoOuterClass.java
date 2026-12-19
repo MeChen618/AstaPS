@@ -120,7 +120,7 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
       super(builder);
     }
     private ArenaChallengeActivityDetailInfo() {
-      levelList_ = emptyList(emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel.class);
+      levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -166,8 +166,8 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
     }
 
     public static final int LEVEL_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel> levelList_ =
-        emptyList(emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel> levelList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel.class);
     /**
      * <code>repeated .ArenaChallengeMonsterLevel level_list = 2;</code>
      */
@@ -578,7 +578,7 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
         bitField0_ = 0;
         worldLevel_ = 0;
         if (levelListBuilder_ == null) {
-          levelList_ = emptyList(emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel.class);
+          levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel.class);
         } else {
           levelList_ = null;
           levelListBuilder_.clear();
@@ -629,7 +629,7 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
           levelList_.makeImmutable();
           result.levelList_ = levelList_;
         } else {
-          result.levelList_ = levelListBuilder_.buildProtobufList();
+          result.levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -800,11 +800,11 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel> levelList_ =
-          emptyList(emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel> levelList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel.class);
       private void ensureLevelListIsMutable() {
         if (!levelList_.isModifiable()) {
-          levelList_ = makeMutableCopy(levelList_);
+          levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(levelList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -922,7 +922,7 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
       public Builder addAllLevelList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel> values) {
         if (levelListBuilder_ == null) {
-          levelList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               levelList_, values);
         } else {
           levelListBuilder_.addAllMessages(values);
@@ -938,7 +938,7 @@ public final class ArenaChallengeActivityDetailInfoOuterClass extends com.google
        */
       public Builder clearLevelList() {
         if (levelListBuilder_ == null) {
-          levelList_ = emptyList(emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel.class);
+          levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel.class);
         } else {
           levelListBuilder_.clear();
         }

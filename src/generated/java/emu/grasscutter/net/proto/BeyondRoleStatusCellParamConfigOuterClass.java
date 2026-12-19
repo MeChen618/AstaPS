@@ -223,10 +223,10 @@ public final class BeyondRoleStatusCellParamConfigOuterClass extends com.google.
     private BeyondRoleStatusCellParamConfig() {
       paramType_ = 0;
       stringParam_ = "";
-      aOENGNDDGBH_ = emptyIntList();
+      aOENGNDDGBH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       stringParamList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      intParamList_ = emptyIntList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+      intParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -361,9 +361,8 @@ public final class BeyondRoleStatusCellParamConfigOuterClass extends com.google.
     }
 
     public static final int AOENGNDDGBH_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aOENGNDDGBH_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList aOENGNDDGBH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
         emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType> aOENGNDDGBH_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -422,7 +421,7 @@ public final class BeyondRoleStatusCellParamConfigOuterClass extends com.google.
     public static final int STRING_PARAM_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList stringParamList_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
     /**
      * <code>repeated string string_param_list = 9;</code>
      * @return A list containing the stringParamList.
@@ -491,9 +490,8 @@ public final class BeyondRoleStatusCellParamConfigOuterClass extends com.google.
     }
 
     public static final int INT_PARAM_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList intParamList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList intParamList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 int_param_list = 11;</code>
      * @return A list containing the intParamList.
@@ -984,15 +982,15 @@ public final class BeyondRoleStatusCellParamConfigOuterClass extends com.google.
         floatParam_ = 0F;
         kJEFCNBGGBH_ = false;
         stringParam_ = "";
-        aOENGNDDGBH_ = emptyIntList();
+        aOENGNDDGBH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         stringParamList_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         eCGLKGKNJPF_ = null;
         if (eCGLKGKNJPFBuilder_ != null) {
           eCGLKGKNJPFBuilder_.dispose();
           eCGLKGKNJPFBuilder_ = null;
         }
-        intParamList_ = emptyIntList();
+        intParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         cMJICEDFIOA_ = null;
         if (cMJICEDFIOABuilder_ != null) {
           cMJICEDFIOABuilder_.dispose();
@@ -1585,10 +1583,10 @@ public final class BeyondRoleStatusCellParamConfigOuterClass extends com.google.
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList aOENGNDDGBH_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList aOENGNDDGBH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAOENGNDDGBHIsMutable(int capacity) {
         if (!aOENGNDDGBH_.isModifiable()) {
-          aOENGNDDGBH_ = makeMutableCopy(aOENGNDDGBH_, capacity);
+          aOENGNDDGBH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aOENGNDDGBH_, capacity);
         }
         bitField0_ |= 0x00000400;
       }
@@ -1662,7 +1660,7 @@ public final class BeyondRoleStatusCellParamConfigOuterClass extends com.google.
        * @return This builder for chaining.
        */
       public Builder clearAOENGNDDGBH() {
-        aOENGNDDGBH_ = emptyIntList();
+        aOENGNDDGBH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
@@ -1724,7 +1722,7 @@ public final class BeyondRoleStatusCellParamConfigOuterClass extends com.google.
       }
 
       private com.google.protobuf.LazyStringArrayList stringParamList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
       private void ensureStringParamListIsMutable() {
         if (!stringParamList_.isModifiable()) {
           stringParamList_ = new com.google.protobuf.LazyStringArrayList(stringParamList_);
@@ -1813,7 +1811,7 @@ public final class BeyondRoleStatusCellParamConfigOuterClass extends com.google.
        */
       public Builder clearStringParamList() {
         stringParamList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000800);;
         onChanged();
         return this;
@@ -1962,10 +1960,10 @@ public final class BeyondRoleStatusCellParamConfigOuterClass extends com.google.
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.IntList intParamList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList intParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureIntParamListIsMutable(int capacity) {
         if (!intParamList_.isModifiable()) {
-          intParamList_ = makeMutableCopy(intParamList_, capacity);
+          intParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(intParamList_, capacity);
         }
         bitField0_ |= 0x00001000;
       }
@@ -2040,7 +2038,7 @@ public final class BeyondRoleStatusCellParamConfigOuterClass extends com.google.
        * @return This builder for chaining.
        */
       public Builder clearIntParamList() {
-        intParamList_ = emptyIntList();
+        intParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00001000);
         onChanged();
         return this;

@@ -80,7 +80,7 @@ public final class OneoffGatherPointDetectorDataNotifyOuterClass extends com.goo
       super(builder);
     }
     private OneoffGatherPointDetectorDataNotify() {
-      oneoffGatherPointDetectorDataList_ = emptyList(emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.class);
+      oneoffGatherPointDetectorDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class OneoffGatherPointDetectorDataNotifyOuterClass extends com.goo
 
     private int bitField0_;
     public static final int ONEOFF_GATHER_POINT_DETECTOR_DATA_LIST_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData> oneoffGatherPointDetectorDataList_ =
-        emptyList(emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData> oneoffGatherPointDetectorDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.class);
     /**
      * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 13;</code>
      */
@@ -358,7 +358,7 @@ public final class OneoffGatherPointDetectorDataNotifyOuterClass extends com.goo
         super.clear();
         bitField0_ = 0;
         if (oneoffGatherPointDetectorDataListBuilder_ == null) {
-          oneoffGatherPointDetectorDataList_ = emptyList(emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.class);
+          oneoffGatherPointDetectorDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.class);
         } else {
           oneoffGatherPointDetectorDataList_ = null;
           oneoffGatherPointDetectorDataListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class OneoffGatherPointDetectorDataNotifyOuterClass extends com.goo
           oneoffGatherPointDetectorDataList_.makeImmutable();
           result.oneoffGatherPointDetectorDataList_ = oneoffGatherPointDetectorDataList_;
         } else {
-          result.oneoffGatherPointDetectorDataList_ = oneoffGatherPointDetectorDataListBuilder_.buildProtobufList();
+          result.oneoffGatherPointDetectorDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oneoffGatherPointDetectorDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class OneoffGatherPointDetectorDataNotifyOuterClass extends com.goo
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData> oneoffGatherPointDetectorDataList_ =
-          emptyList(emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData> oneoffGatherPointDetectorDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.class);
       private void ensureOneoffGatherPointDetectorDataListIsMutable() {
         if (!oneoffGatherPointDetectorDataList_.isModifiable()) {
-          oneoffGatherPointDetectorDataList_ = makeMutableCopy(oneoffGatherPointDetectorDataList_);
+          oneoffGatherPointDetectorDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oneoffGatherPointDetectorDataList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class OneoffGatherPointDetectorDataNotifyOuterClass extends com.goo
       public Builder addAllOneoffGatherPointDetectorDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData> values) {
         if (oneoffGatherPointDetectorDataListBuilder_ == null) {
-          oneoffGatherPointDetectorDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          oneoffGatherPointDetectorDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               oneoffGatherPointDetectorDataList_, values);
         } else {
           oneoffGatherPointDetectorDataListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class OneoffGatherPointDetectorDataNotifyOuterClass extends com.goo
        */
       public Builder clearOneoffGatherPointDetectorDataList() {
         if (oneoffGatherPointDetectorDataListBuilder_ == null) {
-          oneoffGatherPointDetectorDataList_ = emptyList(emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.class);
+          oneoffGatherPointDetectorDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.class);
         } else {
           oneoffGatherPointDetectorDataListBuilder_.clear();
         }

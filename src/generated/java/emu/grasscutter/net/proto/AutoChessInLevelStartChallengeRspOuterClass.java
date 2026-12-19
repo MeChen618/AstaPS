@@ -104,7 +104,7 @@ public final class AutoChessInLevelStartChallengeRspOuterClass extends com.googl
       super(builder);
     }
     private AutoChessInLevelStartChallengeRsp() {
-      pALFOCBDJMB_ = emptyList(emu.grasscutter.net.proto.ENHEBDCIDEMOuterClass.ENHEBDCIDEM.class);
+      pALFOCBDJMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ENHEBDCIDEMOuterClass.ENHEBDCIDEM.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -171,8 +171,8 @@ public final class AutoChessInLevelStartChallengeRspOuterClass extends com.googl
     }
 
     public static final int PALFOCBDJMB_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ENHEBDCIDEMOuterClass.ENHEBDCIDEM> pALFOCBDJMB_ =
-        emptyList(emu.grasscutter.net.proto.ENHEBDCIDEMOuterClass.ENHEBDCIDEM.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ENHEBDCIDEMOuterClass.ENHEBDCIDEM> pALFOCBDJMB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ENHEBDCIDEMOuterClass.ENHEBDCIDEM.class);
     /**
      * <code>repeated .ENHEBDCIDEM PALFOCBDJMB = 10;</code>
      */
@@ -474,7 +474,7 @@ public final class AutoChessInLevelStartChallengeRspOuterClass extends com.googl
         endTime_ = 0;
         retcode_ = 0;
         if (pALFOCBDJMBBuilder_ == null) {
-          pALFOCBDJMB_ = emptyList(emu.grasscutter.net.proto.ENHEBDCIDEMOuterClass.ENHEBDCIDEM.class);
+          pALFOCBDJMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ENHEBDCIDEMOuterClass.ENHEBDCIDEM.class);
         } else {
           pALFOCBDJMB_ = null;
           pALFOCBDJMBBuilder_.clear();
@@ -535,7 +535,7 @@ public final class AutoChessInLevelStartChallengeRspOuterClass extends com.googl
           pALFOCBDJMB_.makeImmutable();
           result.pALFOCBDJMB_ = pALFOCBDJMB_;
         } else {
-          result.pALFOCBDJMB_ = pALFOCBDJMBBuilder_.buildProtobufList();
+          result.pALFOCBDJMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pALFOCBDJMBBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -796,11 +796,11 @@ public final class AutoChessInLevelStartChallengeRspOuterClass extends com.googl
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ENHEBDCIDEMOuterClass.ENHEBDCIDEM> pALFOCBDJMB_ =
-          emptyList(emu.grasscutter.net.proto.ENHEBDCIDEMOuterClass.ENHEBDCIDEM.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ENHEBDCIDEMOuterClass.ENHEBDCIDEM> pALFOCBDJMB_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ENHEBDCIDEMOuterClass.ENHEBDCIDEM.class);
       private void ensurePALFOCBDJMBIsMutable() {
         if (!pALFOCBDJMB_.isModifiable()) {
-          pALFOCBDJMB_ = makeMutableCopy(pALFOCBDJMB_);
+          pALFOCBDJMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pALFOCBDJMB_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -918,7 +918,7 @@ public final class AutoChessInLevelStartChallengeRspOuterClass extends com.googl
       public Builder addAllPALFOCBDJMB(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ENHEBDCIDEMOuterClass.ENHEBDCIDEM> values) {
         if (pALFOCBDJMBBuilder_ == null) {
-          pALFOCBDJMB_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          pALFOCBDJMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               pALFOCBDJMB_, values);
         } else {
           pALFOCBDJMBBuilder_.addAllMessages(values);
@@ -934,7 +934,7 @@ public final class AutoChessInLevelStartChallengeRspOuterClass extends com.googl
        */
       public Builder clearPALFOCBDJMB() {
         if (pALFOCBDJMBBuilder_ == null) {
-          pALFOCBDJMB_ = emptyList(emu.grasscutter.net.proto.ENHEBDCIDEMOuterClass.ENHEBDCIDEM.class);
+          pALFOCBDJMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ENHEBDCIDEMOuterClass.ENHEBDCIDEM.class);
         } else {
           pALFOCBDJMBBuilder_.clear();
         }

@@ -73,7 +73,7 @@ public final class BattlePassMissionDelNotifyOuterClass extends com.google.proto
       super(builder);
     }
     private BattlePassMissionDelNotify() {
-      delMissionIdList_ = emptyIntList();
+      delMissionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class BattlePassMissionDelNotifyOuterClass extends com.google.proto
 
     private int bitField0_;
     public static final int DEL_MISSION_ID_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList delMissionIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList delMissionIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 del_mission_id_list = 11;</code>
      * @return A list containing the delMissionIdList.
@@ -341,7 +340,7 @@ public final class BattlePassMissionDelNotifyOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        delMissionIdList_ = emptyIntList();
+        delMissionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class BattlePassMissionDelNotifyOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList delMissionIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList delMissionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDelMissionIdListIsMutable(int capacity) {
         if (!delMissionIdList_.isModifiable()) {
-          delMissionIdList_ = makeMutableCopy(delMissionIdList_, capacity);
+          delMissionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(delMissionIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class BattlePassMissionDelNotifyOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearDelMissionIdList() {
-        delMissionIdList_ = emptyIntList();
+        delMissionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

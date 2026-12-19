@@ -82,7 +82,7 @@ public final class ScenePlayBattleSettleRewardInfoOuterClass extends com.google.
       super(builder);
     }
     private ScenePlayBattleSettleRewardInfo() {
-      rewardItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class ScenePlayBattleSettleRewardInfoOuterClass extends com.google.
     }
 
     public static final int REWARD_ITEM_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> rewardItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> rewardItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam reward_item_list = 10;</code>
      */
@@ -379,7 +379,7 @@ public final class ScenePlayBattleSettleRewardInfoOuterClass extends com.google.
         bitField0_ = 0;
         uid_ = 0;
         if (rewardItemListBuilder_ == null) {
-          rewardItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           rewardItemList_ = null;
           rewardItemListBuilder_.clear();
@@ -428,7 +428,7 @@ public final class ScenePlayBattleSettleRewardInfoOuterClass extends com.google.
           rewardItemList_.makeImmutable();
           result.rewardItemList_ = rewardItemList_;
         } else {
-          result.rewardItemList_ = rewardItemListBuilder_.buildProtobufList();
+          result.rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rewardItemListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -569,11 +569,11 @@ public final class ScenePlayBattleSettleRewardInfoOuterClass extends com.google.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> rewardItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> rewardItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureRewardItemListIsMutable() {
         if (!rewardItemList_.isModifiable()) {
-          rewardItemList_ = makeMutableCopy(rewardItemList_);
+          rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(rewardItemList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -691,7 +691,7 @@ public final class ScenePlayBattleSettleRewardInfoOuterClass extends com.google.
       public Builder addAllRewardItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (rewardItemListBuilder_ == null) {
-          rewardItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               rewardItemList_, values);
         } else {
           rewardItemListBuilder_.addAllMessages(values);
@@ -707,7 +707,7 @@ public final class ScenePlayBattleSettleRewardInfoOuterClass extends com.google.
        */
       public Builder clearRewardItemList() {
         if (rewardItemListBuilder_ == null) {
-          rewardItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           rewardItemListBuilder_.clear();
         }

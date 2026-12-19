@@ -88,7 +88,7 @@ public final class BeyondEntitySubObstacleConfigOuterClass extends com.google.pr
       super(builder);
     }
     private BeyondEntitySubObstacleConfig() {
-      kBAODPEOMFP_ = emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+      kBAODPEOMFP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,8 +133,8 @@ public final class BeyondEntitySubObstacleConfigOuterClass extends com.google.pr
     }
 
     public static final int KBAODPEOMFP_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> kBAODPEOMFP_ =
-        emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> kBAODPEOMFP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
     /**
      * <code>repeated .BeyondBaseColliderConfig KBAODPEOMFP = 3;</code>
      */
@@ -409,7 +409,7 @@ public final class BeyondEntitySubObstacleConfigOuterClass extends com.google.pr
         index_ = 0;
         isActive_ = false;
         if (kBAODPEOMFPBuilder_ == null) {
-          kBAODPEOMFP_ = emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+          kBAODPEOMFP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
         } else {
           kBAODPEOMFP_ = null;
           kBAODPEOMFPBuilder_.clear();
@@ -462,7 +462,7 @@ public final class BeyondEntitySubObstacleConfigOuterClass extends com.google.pr
           kBAODPEOMFP_.makeImmutable();
           result.kBAODPEOMFP_ = kBAODPEOMFP_;
         } else {
-          result.kBAODPEOMFP_ = kBAODPEOMFPBuilder_.buildProtobufList();
+          result.kBAODPEOMFP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kBAODPEOMFPBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -643,11 +643,11 @@ public final class BeyondEntitySubObstacleConfigOuterClass extends com.google.pr
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> kBAODPEOMFP_ =
-          emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> kBAODPEOMFP_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
       private void ensureKBAODPEOMFPIsMutable() {
         if (!kBAODPEOMFP_.isModifiable()) {
-          kBAODPEOMFP_ = makeMutableCopy(kBAODPEOMFP_);
+          kBAODPEOMFP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kBAODPEOMFP_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -765,7 +765,7 @@ public final class BeyondEntitySubObstacleConfigOuterClass extends com.google.pr
       public Builder addAllKBAODPEOMFP(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> values) {
         if (kBAODPEOMFPBuilder_ == null) {
-          kBAODPEOMFP_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          kBAODPEOMFP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               kBAODPEOMFP_, values);
         } else {
           kBAODPEOMFPBuilder_.addAllMessages(values);
@@ -781,7 +781,7 @@ public final class BeyondEntitySubObstacleConfigOuterClass extends com.google.pr
        */
       public Builder clearKBAODPEOMFP() {
         if (kBAODPEOMFPBuilder_ == null) {
-          kBAODPEOMFP_ = emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+          kBAODPEOMFP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
         } else {
           kBAODPEOMFPBuilder_.clear();
         }

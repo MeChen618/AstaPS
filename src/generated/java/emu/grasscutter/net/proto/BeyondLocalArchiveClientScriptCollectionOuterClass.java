@@ -82,7 +82,7 @@ public final class BeyondLocalArchiveClientScriptCollectionOuterClass extends co
       super(builder);
     }
     private BeyondLocalArchiveClientScriptCollection() {
-      scriptList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientScriptDataOuterClass.BeyondLocalClientScriptData.class);
+      scriptList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientScriptDataOuterClass.BeyondLocalClientScriptData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -105,8 +105,8 @@ public final class BeyondLocalArchiveClientScriptCollectionOuterClass extends co
 
     private int bitField0_;
     public static final int SCRIPT_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalClientScriptDataOuterClass.BeyondLocalClientScriptData> scriptList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalClientScriptDataOuterClass.BeyondLocalClientScriptData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalClientScriptDataOuterClass.BeyondLocalClientScriptData> scriptList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientScriptDataOuterClass.BeyondLocalClientScriptData.class);
     /**
      * <code>repeated .BeyondLocalClientScriptData script_list = 1;</code>
      */
@@ -378,7 +378,7 @@ public final class BeyondLocalArchiveClientScriptCollectionOuterClass extends co
         super.clear();
         bitField0_ = 0;
         if (scriptListBuilder_ == null) {
-          scriptList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientScriptDataOuterClass.BeyondLocalClientScriptData.class);
+          scriptList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientScriptDataOuterClass.BeyondLocalClientScriptData.class);
         } else {
           scriptList_ = null;
           scriptListBuilder_.clear();
@@ -424,7 +424,7 @@ public final class BeyondLocalArchiveClientScriptCollectionOuterClass extends co
           scriptList_.makeImmutable();
           result.scriptList_ = scriptList_;
         } else {
-          result.scriptList_ = scriptListBuilder_.buildProtobufList();
+          result.scriptList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(scriptListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -537,11 +537,11 @@ public final class BeyondLocalArchiveClientScriptCollectionOuterClass extends co
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalClientScriptDataOuterClass.BeyondLocalClientScriptData> scriptList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalClientScriptDataOuterClass.BeyondLocalClientScriptData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalClientScriptDataOuterClass.BeyondLocalClientScriptData> scriptList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientScriptDataOuterClass.BeyondLocalClientScriptData.class);
       private void ensureScriptListIsMutable() {
         if (!scriptList_.isModifiable()) {
-          scriptList_ = makeMutableCopy(scriptList_);
+          scriptList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(scriptList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -659,7 +659,7 @@ public final class BeyondLocalArchiveClientScriptCollectionOuterClass extends co
       public Builder addAllScriptList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalClientScriptDataOuterClass.BeyondLocalClientScriptData> values) {
         if (scriptListBuilder_ == null) {
-          scriptList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          scriptList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               scriptList_, values);
         } else {
           scriptListBuilder_.addAllMessages(values);
@@ -675,7 +675,7 @@ public final class BeyondLocalArchiveClientScriptCollectionOuterClass extends co
        */
       public Builder clearScriptList() {
         if (scriptListBuilder_ == null) {
-          scriptList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientScriptDataOuterClass.BeyondLocalClientScriptData.class);
+          scriptList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientScriptDataOuterClass.BeyondLocalClientScriptData.class);
         } else {
           scriptListBuilder_.clear();
         }

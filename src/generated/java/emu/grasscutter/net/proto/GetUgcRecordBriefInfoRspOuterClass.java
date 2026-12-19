@@ -142,7 +142,7 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
     }
     private GetUgcRecordBriefInfoRsp() {
       ugcType_ = 0;
-      recordBriefInfoList_ = emptyList(emu.grasscutter.net.proto.UgcRecordBriefInfo._UgcRecordBriefInfo.class);
+      recordBriefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.UgcRecordBriefInfo._UgcRecordBriefInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -213,7 +213,7 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
         super(builder);
       }
       private LanV5CardInfo() {
-        briefInfoList_ = emptyList(emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.class);
+        briefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.class);
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -236,8 +236,8 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
 
       private int bitField0_;
       public static final int BRIEF_INFO_LIST_FIELD_NUMBER = 7;
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo> briefInfoList_ =
-          emptyList(emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo> briefInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.class);
       /**
        * <code>repeated ._UgcLanV5CardBriefInfo brief_info_list = 7;</code>
        */
@@ -487,7 +487,7 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
           super.clear();
           bitField0_ = 0;
           if (briefInfoListBuilder_ == null) {
-            briefInfoList_ = emptyList(emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.class);
+            briefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.class);
           } else {
             briefInfoList_ = null;
             briefInfoListBuilder_.clear();
@@ -532,7 +532,7 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
             briefInfoList_.makeImmutable();
             result.briefInfoList_ = briefInfoList_;
           } else {
-            result.briefInfoList_ = briefInfoListBuilder_.buildProtobufList();
+            result.briefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(briefInfoListBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -633,11 +633,11 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
         }
         private int bitField0_;
 
-        private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo> briefInfoList_ =
-            emptyList(emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.class);
+        private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo> briefInfoList_ =
+            emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.class);
         private void ensureBriefInfoListIsMutable() {
           if (!briefInfoList_.isModifiable()) {
-            briefInfoList_ = makeMutableCopy(briefInfoList_);
+            briefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(briefInfoList_);
           }
           bitField0_ |= 0x00000001;
         }
@@ -755,7 +755,7 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
         public Builder addAllBriefInfoList(
             java.lang.Iterable<? extends emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo> values) {
           if (briefInfoListBuilder_ == null) {
-            briefInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+            briefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
                 briefInfoList_, values);
           } else {
             briefInfoListBuilder_.addAllMessages(values);
@@ -771,7 +771,7 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
          */
         public Builder clearBriefInfoList() {
           if (briefInfoListBuilder_ == null) {
-            briefInfoList_ = emptyList(emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.class);
+            briefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._UgcLanV5CardBriefInfoOuterClass._UgcLanV5CardBriefInfo.class);
           } else {
             briefInfoListBuilder_.clear();
           }
@@ -1008,8 +1008,8 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
     }
 
     public static final int RECORD_BRIEF_INFO_LIST_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.UgcRecordBriefInfo._UgcRecordBriefInfo> recordBriefInfoList_ =
-        emptyList(emu.grasscutter.net.proto.UgcRecordBriefInfo._UgcRecordBriefInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.UgcRecordBriefInfo._UgcRecordBriefInfo> recordBriefInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.UgcRecordBriefInfo._UgcRecordBriefInfo.class);
     /**
      * <code>repeated ._UgcRecordBriefInfo record_brief_info_list = 13;</code>
      */
@@ -1428,7 +1428,7 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
         ugcType_ = 0;
         retcode_ = 0;
         if (recordBriefInfoListBuilder_ == null) {
-          recordBriefInfoList_ = emptyList(emu.grasscutter.net.proto.UgcRecordBriefInfo._UgcRecordBriefInfo.class);
+          recordBriefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.UgcRecordBriefInfo._UgcRecordBriefInfo.class);
         } else {
           recordBriefInfoList_ = null;
           recordBriefInfoListBuilder_.clear();
@@ -1498,7 +1498,7 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
           recordBriefInfoList_.makeImmutable();
           result.recordBriefInfoList_ = recordBriefInfoList_;
         } else {
-          result.recordBriefInfoList_ = recordBriefInfoListBuilder_.buildProtobufList();
+          result.recordBriefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recordBriefInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -1835,11 +1835,11 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.UgcRecordBriefInfo._UgcRecordBriefInfo> recordBriefInfoList_ =
-          emptyList(emu.grasscutter.net.proto.UgcRecordBriefInfo._UgcRecordBriefInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.UgcRecordBriefInfo._UgcRecordBriefInfo> recordBriefInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.UgcRecordBriefInfo._UgcRecordBriefInfo.class);
       private void ensureRecordBriefInfoListIsMutable() {
         if (!recordBriefInfoList_.isModifiable()) {
-          recordBriefInfoList_ = makeMutableCopy(recordBriefInfoList_);
+          recordBriefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(recordBriefInfoList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1957,7 +1957,7 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
       public Builder addAllRecordBriefInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.UgcRecordBriefInfo._UgcRecordBriefInfo> values) {
         if (recordBriefInfoListBuilder_ == null) {
-          recordBriefInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          recordBriefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               recordBriefInfoList_, values);
         } else {
           recordBriefInfoListBuilder_.addAllMessages(values);
@@ -1973,7 +1973,7 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
        */
       public Builder clearRecordBriefInfoList() {
         if (recordBriefInfoListBuilder_ == null) {
-          recordBriefInfoList_ = emptyList(emu.grasscutter.net.proto.UgcRecordBriefInfo._UgcRecordBriefInfo.class);
+          recordBriefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.UgcRecordBriefInfo._UgcRecordBriefInfo.class);
         } else {
           recordBriefInfoListBuilder_.clear();
         }

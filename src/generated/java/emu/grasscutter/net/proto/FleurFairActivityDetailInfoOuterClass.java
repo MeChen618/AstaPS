@@ -174,7 +174,7 @@ emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeon
       super(builder);
     }
     private FleurFairActivityDetailInfo() {
-      chapterInfoList_ = emptyList(emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfo.class);
+      chapterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -211,8 +211,8 @@ emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeon
 
     private int bitField0_;
     public static final int CHAPTER_INFO_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfo> chapterInfoList_ =
-        emptyList(emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfo> chapterInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfo.class);
     /**
      * <code>repeated .FleurFairChapterInfo chapter_info_list = 1;</code>
      */
@@ -812,7 +812,7 @@ emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeon
         super.clear();
         bitField0_ = 0;
         if (chapterInfoListBuilder_ == null) {
-          chapterInfoList_ = emptyList(emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfo.class);
+          chapterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfo.class);
         } else {
           chapterInfoList_ = null;
           chapterInfoListBuilder_.clear();
@@ -864,7 +864,7 @@ emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeon
           chapterInfoList_.makeImmutable();
           result.chapterInfoList_ = chapterInfoList_;
         } else {
-          result.chapterInfoList_ = chapterInfoListBuilder_.buildProtobufList();
+          result.chapterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(chapterInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -1059,11 +1059,11 @@ emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeon
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfo> chapterInfoList_ =
-          emptyList(emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfo> chapterInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfo.class);
       private void ensureChapterInfoListIsMutable() {
         if (!chapterInfoList_.isModifiable()) {
-          chapterInfoList_ = makeMutableCopy(chapterInfoList_);
+          chapterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(chapterInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -1181,7 +1181,7 @@ emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeon
       public Builder addAllChapterInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfo> values) {
         if (chapterInfoListBuilder_ == null) {
-          chapterInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          chapterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               chapterInfoList_, values);
         } else {
           chapterInfoListBuilder_.addAllMessages(values);
@@ -1197,7 +1197,7 @@ emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeon
        */
       public Builder clearChapterInfoList() {
         if (chapterInfoListBuilder_ == null) {
-          chapterInfoList_ = emptyList(emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfo.class);
+          chapterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfo.class);
         } else {
           chapterInfoListBuilder_.clear();
         }

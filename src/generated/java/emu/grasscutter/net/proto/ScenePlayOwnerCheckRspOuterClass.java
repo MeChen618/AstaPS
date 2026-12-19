@@ -97,7 +97,7 @@ public final class ScenePlayOwnerCheckRspOuterClass extends com.google.protobuf.
       super(builder);
     }
     private ScenePlayOwnerCheckRsp() {
-      paramList_ = emptyIntList();
+      paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -142,9 +142,8 @@ public final class ScenePlayOwnerCheckRspOuterClass extends com.google.protobuf.
     }
 
     public static final int PARAM_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList paramList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList paramList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 param_list = 8;</code>
      * @return A list containing the paramList.
@@ -456,7 +455,7 @@ public final class ScenePlayOwnerCheckRspOuterClass extends com.google.protobuf.
         bitField0_ = 0;
         retcode_ = 0;
         playId_ = 0;
-        paramList_ = emptyIntList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         wrongUid_ = 0;
         isSkipMatch_ = false;
         return this;
@@ -693,10 +692,10 @@ public final class ScenePlayOwnerCheckRspOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList paramList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureParamListIsMutable(int capacity) {
         if (!paramList_.isModifiable()) {
-          paramList_ = makeMutableCopy(paramList_, capacity);
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(paramList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -771,7 +770,7 @@ public final class ScenePlayOwnerCheckRspOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearParamList() {
-        paramList_ = emptyIntList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

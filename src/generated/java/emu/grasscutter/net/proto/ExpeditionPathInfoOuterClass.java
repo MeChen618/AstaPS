@@ -129,7 +129,7 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
     }
     private ExpeditionPathInfo() {
       state_ = 0;
-      avatarIdList_ = emptyIntList();
+      avatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -192,9 +192,8 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int AVATAR_ID_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList avatarIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList avatarIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 avatar_id_list = 4;</code>
      * @return A list containing the avatarIdList.
@@ -602,7 +601,7 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
         pathId_ = 0;
         state_ = 0;
         startTime_ = 0;
-        avatarIdList_ = emptyIntList();
+        avatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         kBFCGCEBMKG_ = 0;
         cHCJDFFOEDI_ = 0;
         jCLHKKDGNCD_ = 0;
@@ -955,10 +954,10 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList avatarIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList avatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAvatarIdListIsMutable(int capacity) {
         if (!avatarIdList_.isModifiable()) {
-          avatarIdList_ = makeMutableCopy(avatarIdList_, capacity);
+          avatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarIdList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1033,7 +1032,7 @@ public final class ExpeditionPathInfoOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearAvatarIdList() {
-        avatarIdList_ = emptyIntList();
+        avatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

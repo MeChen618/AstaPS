@@ -86,7 +86,7 @@ public final class SyncScenePlayTeamEntityNotifyOuterClass extends com.google.pr
       super(builder);
     }
     private SyncScenePlayTeamEntityNotify() {
-      entityInfoList_ = emptyList(emu.grasscutter.net.proto.PlayTeamEntityInfoOuterClass.PlayTeamEntityInfo.class);
+      entityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayTeamEntityInfoOuterClass.PlayTeamEntityInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,8 +120,8 @@ public final class SyncScenePlayTeamEntityNotifyOuterClass extends com.google.pr
     }
 
     public static final int ENTITY_INFO_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PlayTeamEntityInfoOuterClass.PlayTeamEntityInfo> entityInfoList_ =
-        emptyList(emu.grasscutter.net.proto.PlayTeamEntityInfoOuterClass.PlayTeamEntityInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PlayTeamEntityInfoOuterClass.PlayTeamEntityInfo> entityInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayTeamEntityInfoOuterClass.PlayTeamEntityInfo.class);
     /**
      * <code>repeated .PlayTeamEntityInfo entity_info_list = 8;</code>
      */
@@ -387,7 +387,7 @@ public final class SyncScenePlayTeamEntityNotifyOuterClass extends com.google.pr
         bitField0_ = 0;
         sceneId_ = 0;
         if (entityInfoListBuilder_ == null) {
-          entityInfoList_ = emptyList(emu.grasscutter.net.proto.PlayTeamEntityInfoOuterClass.PlayTeamEntityInfo.class);
+          entityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayTeamEntityInfoOuterClass.PlayTeamEntityInfo.class);
         } else {
           entityInfoList_ = null;
           entityInfoListBuilder_.clear();
@@ -436,7 +436,7 @@ public final class SyncScenePlayTeamEntityNotifyOuterClass extends com.google.pr
           entityInfoList_.makeImmutable();
           result.entityInfoList_ = entityInfoList_;
         } else {
-          result.entityInfoList_ = entityInfoListBuilder_.buildProtobufList();
+          result.entityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(entityInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -577,11 +577,11 @@ public final class SyncScenePlayTeamEntityNotifyOuterClass extends com.google.pr
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PlayTeamEntityInfoOuterClass.PlayTeamEntityInfo> entityInfoList_ =
-          emptyList(emu.grasscutter.net.proto.PlayTeamEntityInfoOuterClass.PlayTeamEntityInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PlayTeamEntityInfoOuterClass.PlayTeamEntityInfo> entityInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayTeamEntityInfoOuterClass.PlayTeamEntityInfo.class);
       private void ensureEntityInfoListIsMutable() {
         if (!entityInfoList_.isModifiable()) {
-          entityInfoList_ = makeMutableCopy(entityInfoList_);
+          entityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(entityInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -699,7 +699,7 @@ public final class SyncScenePlayTeamEntityNotifyOuterClass extends com.google.pr
       public Builder addAllEntityInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PlayTeamEntityInfoOuterClass.PlayTeamEntityInfo> values) {
         if (entityInfoListBuilder_ == null) {
-          entityInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          entityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               entityInfoList_, values);
         } else {
           entityInfoListBuilder_.addAllMessages(values);
@@ -715,7 +715,7 @@ public final class SyncScenePlayTeamEntityNotifyOuterClass extends com.google.pr
        */
       public Builder clearEntityInfoList() {
         if (entityInfoListBuilder_ == null) {
-          entityInfoList_ = emptyList(emu.grasscutter.net.proto.PlayTeamEntityInfoOuterClass.PlayTeamEntityInfo.class);
+          entityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayTeamEntityInfoOuterClass.PlayTeamEntityInfo.class);
         } else {
           entityInfoListBuilder_.clear();
         }

@@ -166,7 +166,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass extends com.googl
       changeEnergyReson_ = 0;
       reason_ = 0;
       ChangeHpDebtsReason_ = 0;
-      paramList_ = emptyIntList();
+      paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -350,9 +350,8 @@ public final class EntityFightPropChangeReasonNotifyOuterClass extends com.googl
     }
 
     public static final int PARAM_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList paramList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList paramList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 param_list = 15;</code>
      * @return A list containing the paramList.
@@ -730,7 +729,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass extends com.googl
         entityId_ = 0;
         reason_ = 0;
         ChangeHpDebtsReason_ = 0;
-        paramList_ = emptyIntList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -1470,10 +1469,10 @@ public final class EntityFightPropChangeReasonNotifyOuterClass extends com.googl
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList paramList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureParamListIsMutable(int capacity) {
         if (!paramList_.isModifiable()) {
-          paramList_ = makeMutableCopy(paramList_, capacity);
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(paramList_, capacity);
         }
         bitField0_ |= 0x00000400;
       }
@@ -1548,7 +1547,7 @@ public final class EntityFightPropChangeReasonNotifyOuterClass extends com.googl
        * @return This builder for chaining.
        */
       public Builder clearParamList() {
-        paramList_ = emptyIntList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;

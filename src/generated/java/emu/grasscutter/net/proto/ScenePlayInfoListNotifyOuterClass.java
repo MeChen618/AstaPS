@@ -80,7 +80,7 @@ public final class ScenePlayInfoListNotifyOuterClass extends com.google.protobuf
       super(builder);
     }
     private ScenePlayInfoListNotify() {
-      playInfoList_ = emptyList(emu.grasscutter.net.proto.ScenePlayInfoOuterClass.ScenePlayInfo.class);
+      playInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayInfoOuterClass.ScenePlayInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class ScenePlayInfoListNotifyOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int PLAY_INFO_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ScenePlayInfoOuterClass.ScenePlayInfo> playInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ScenePlayInfoOuterClass.ScenePlayInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ScenePlayInfoOuterClass.ScenePlayInfo> playInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayInfoOuterClass.ScenePlayInfo.class);
     /**
      * <code>repeated .ScenePlayInfo play_info_list = 3;</code>
      */
@@ -358,7 +358,7 @@ public final class ScenePlayInfoListNotifyOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         if (playInfoListBuilder_ == null) {
-          playInfoList_ = emptyList(emu.grasscutter.net.proto.ScenePlayInfoOuterClass.ScenePlayInfo.class);
+          playInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayInfoOuterClass.ScenePlayInfo.class);
         } else {
           playInfoList_ = null;
           playInfoListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class ScenePlayInfoListNotifyOuterClass extends com.google.protobuf
           playInfoList_.makeImmutable();
           result.playInfoList_ = playInfoList_;
         } else {
-          result.playInfoList_ = playInfoListBuilder_.buildProtobufList();
+          result.playInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class ScenePlayInfoListNotifyOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ScenePlayInfoOuterClass.ScenePlayInfo> playInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ScenePlayInfoOuterClass.ScenePlayInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ScenePlayInfoOuterClass.ScenePlayInfo> playInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayInfoOuterClass.ScenePlayInfo.class);
       private void ensurePlayInfoListIsMutable() {
         if (!playInfoList_.isModifiable()) {
-          playInfoList_ = makeMutableCopy(playInfoList_);
+          playInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(playInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class ScenePlayInfoListNotifyOuterClass extends com.google.protobuf
       public Builder addAllPlayInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ScenePlayInfoOuterClass.ScenePlayInfo> values) {
         if (playInfoListBuilder_ == null) {
-          playInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          playInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               playInfoList_, values);
         } else {
           playInfoListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class ScenePlayInfoListNotifyOuterClass extends com.google.protobuf
        */
       public Builder clearPlayInfoList() {
         if (playInfoListBuilder_ == null) {
-          playInfoList_ = emptyList(emu.grasscutter.net.proto.ScenePlayInfoOuterClass.ScenePlayInfo.class);
+          playInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayInfoOuterClass.ScenePlayInfo.class);
         } else {
           playInfoListBuilder_.clear();
         }

@@ -80,7 +80,7 @@ public final class DeathZoneInfoNotifyOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private DeathZoneInfoNotify() {
-      deathZoneInfoList_ = emptyList(emu.grasscutter.net.proto.DeathZoneInfoOuterClass.DeathZoneInfo.class);
+      deathZoneInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DeathZoneInfoOuterClass.DeathZoneInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class DeathZoneInfoNotifyOuterClass extends com.google.protobuf.Gen
 
     private int bitField0_;
     public static final int DEATH_ZONE_INFO_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DeathZoneInfoOuterClass.DeathZoneInfo> deathZoneInfoList_ =
-        emptyList(emu.grasscutter.net.proto.DeathZoneInfoOuterClass.DeathZoneInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DeathZoneInfoOuterClass.DeathZoneInfo> deathZoneInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DeathZoneInfoOuterClass.DeathZoneInfo.class);
     /**
      * <code>repeated .DeathZoneInfo death_zone_info_list = 10;</code>
      */
@@ -358,7 +358,7 @@ public final class DeathZoneInfoNotifyOuterClass extends com.google.protobuf.Gen
         super.clear();
         bitField0_ = 0;
         if (deathZoneInfoListBuilder_ == null) {
-          deathZoneInfoList_ = emptyList(emu.grasscutter.net.proto.DeathZoneInfoOuterClass.DeathZoneInfo.class);
+          deathZoneInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DeathZoneInfoOuterClass.DeathZoneInfo.class);
         } else {
           deathZoneInfoList_ = null;
           deathZoneInfoListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class DeathZoneInfoNotifyOuterClass extends com.google.protobuf.Gen
           deathZoneInfoList_.makeImmutable();
           result.deathZoneInfoList_ = deathZoneInfoList_;
         } else {
-          result.deathZoneInfoList_ = deathZoneInfoListBuilder_.buildProtobufList();
+          result.deathZoneInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(deathZoneInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class DeathZoneInfoNotifyOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DeathZoneInfoOuterClass.DeathZoneInfo> deathZoneInfoList_ =
-          emptyList(emu.grasscutter.net.proto.DeathZoneInfoOuterClass.DeathZoneInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DeathZoneInfoOuterClass.DeathZoneInfo> deathZoneInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DeathZoneInfoOuterClass.DeathZoneInfo.class);
       private void ensureDeathZoneInfoListIsMutable() {
         if (!deathZoneInfoList_.isModifiable()) {
-          deathZoneInfoList_ = makeMutableCopy(deathZoneInfoList_);
+          deathZoneInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(deathZoneInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class DeathZoneInfoNotifyOuterClass extends com.google.protobuf.Gen
       public Builder addAllDeathZoneInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DeathZoneInfoOuterClass.DeathZoneInfo> values) {
         if (deathZoneInfoListBuilder_ == null) {
-          deathZoneInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          deathZoneInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               deathZoneInfoList_, values);
         } else {
           deathZoneInfoListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class DeathZoneInfoNotifyOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearDeathZoneInfoList() {
         if (deathZoneInfoListBuilder_ == null) {
-          deathZoneInfoList_ = emptyList(emu.grasscutter.net.proto.DeathZoneInfoOuterClass.DeathZoneInfo.class);
+          deathZoneInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DeathZoneInfoOuterClass.DeathZoneInfo.class);
         } else {
           deathZoneInfoListBuilder_.clear();
         }

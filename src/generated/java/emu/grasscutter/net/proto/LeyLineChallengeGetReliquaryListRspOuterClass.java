@@ -79,7 +79,7 @@ public final class LeyLineChallengeGetReliquaryListRspOuterClass extends com.goo
       super(builder);
     }
     private LeyLineChallengeGetReliquaryListRsp() {
-      reliquaryIdList_ = emptyIntList();
+      reliquaryIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -113,9 +113,8 @@ public final class LeyLineChallengeGetReliquaryListRspOuterClass extends com.goo
     }
 
     public static final int RELIQUARY_ID_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList reliquaryIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList reliquaryIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 reliquary_id_list = 12;</code>
      * @return A list containing the reliquaryIdList.
@@ -370,7 +369,7 @@ public final class LeyLineChallengeGetReliquaryListRspOuterClass extends com.goo
         super.clear();
         bitField0_ = 0;
         retcode_ = 0;
-        reliquaryIdList_ = emptyIntList();
+        reliquaryIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -537,10 +536,10 @@ public final class LeyLineChallengeGetReliquaryListRspOuterClass extends com.goo
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList reliquaryIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList reliquaryIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureReliquaryIdListIsMutable(int capacity) {
         if (!reliquaryIdList_.isModifiable()) {
-          reliquaryIdList_ = makeMutableCopy(reliquaryIdList_, capacity);
+          reliquaryIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(reliquaryIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -615,7 +614,7 @@ public final class LeyLineChallengeGetReliquaryListRspOuterClass extends com.goo
        * @return This builder for chaining.
        */
       public Builder clearReliquaryIdList() {
-        reliquaryIdList_ = emptyIntList();
+        reliquaryIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

@@ -100,8 +100,8 @@ public final class CrystalLinkTeamInfoOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private CrystalLinkTeamInfo() {
-      avatarInfoList_ = emptyList(emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo.class);
-      buffInfoList_ = emptyList(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class);
+      avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo.class);
+      buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -124,8 +124,8 @@ public final class CrystalLinkTeamInfoOuterClass extends com.google.protobuf.Gen
 
     private int bitField0_;
     public static final int AVATAR_INFO_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo> avatarInfoList_ =
-        emptyList(emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo> avatarInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo.class);
     /**
      * <code>repeated .CrystalLinkAvatarInfo avatar_info_list = 1;</code>
      */
@@ -175,8 +175,8 @@ public final class CrystalLinkTeamInfoOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int BUFF_INFO_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo> buffInfoList_ =
-        emptyList(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo> buffInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class);
     /**
      * <code>repeated .CrystalLinkBuffInfo buff_info_list = 2;</code>
      */
@@ -442,14 +442,14 @@ public final class CrystalLinkTeamInfoOuterClass extends com.google.protobuf.Gen
         super.clear();
         bitField0_ = 0;
         if (avatarInfoListBuilder_ == null) {
-          avatarInfoList_ = emptyList(emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo.class);
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo.class);
         } else {
           avatarInfoList_ = null;
           avatarInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         if (buffInfoListBuilder_ == null) {
-          buffInfoList_ = emptyList(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class);
+          buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class);
         } else {
           buffInfoList_ = null;
           buffInfoListBuilder_.clear();
@@ -494,7 +494,7 @@ public final class CrystalLinkTeamInfoOuterClass extends com.google.protobuf.Gen
           avatarInfoList_.makeImmutable();
           result.avatarInfoList_ = avatarInfoList_;
         } else {
-          result.avatarInfoList_ = avatarInfoListBuilder_.buildProtobufList();
+          result.avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class CrystalLinkTeamInfoOuterClass extends com.google.protobuf.Gen
           buffInfoList_.makeImmutable();
           result.buffInfoList_ = buffInfoList_;
         } else {
-          result.buffInfoList_ = buffInfoListBuilder_.buildProtobufList();
+          result.buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(buffInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -645,11 +645,11 @@ public final class CrystalLinkTeamInfoOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo> avatarInfoList_ =
-          emptyList(emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo> avatarInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo.class);
       private void ensureAvatarInfoListIsMutable() {
         if (!avatarInfoList_.isModifiable()) {
-          avatarInfoList_ = makeMutableCopy(avatarInfoList_);
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -767,7 +767,7 @@ public final class CrystalLinkTeamInfoOuterClass extends com.google.protobuf.Gen
       public Builder addAllAvatarInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo> values) {
         if (avatarInfoListBuilder_ == null) {
-          avatarInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               avatarInfoList_, values);
         } else {
           avatarInfoListBuilder_.addAllMessages(values);
@@ -783,7 +783,7 @@ public final class CrystalLinkTeamInfoOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearAvatarInfoList() {
         if (avatarInfoListBuilder_ == null) {
-          avatarInfoList_ = emptyList(emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo.class);
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkAvatarInfoOuterClass.CrystalLinkAvatarInfo.class);
         } else {
           avatarInfoListBuilder_.clear();
         }
@@ -879,11 +879,11 @@ public final class CrystalLinkTeamInfoOuterClass extends com.google.protobuf.Gen
         return avatarInfoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo> buffInfoList_ =
-          emptyList(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo> buffInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class);
       private void ensureBuffInfoListIsMutable() {
         if (!buffInfoList_.isModifiable()) {
-          buffInfoList_ = makeMutableCopy(buffInfoList_);
+          buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(buffInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1001,7 +1001,7 @@ public final class CrystalLinkTeamInfoOuterClass extends com.google.protobuf.Gen
       public Builder addAllBuffInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo> values) {
         if (buffInfoListBuilder_ == null) {
-          buffInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               buffInfoList_, values);
         } else {
           buffInfoListBuilder_.addAllMessages(values);
@@ -1017,7 +1017,7 @@ public final class CrystalLinkTeamInfoOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearBuffInfoList() {
         if (buffInfoListBuilder_ == null) {
-          buffInfoList_ = emptyList(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class);
+          buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class);
         } else {
           buffInfoListBuilder_.clear();
         }

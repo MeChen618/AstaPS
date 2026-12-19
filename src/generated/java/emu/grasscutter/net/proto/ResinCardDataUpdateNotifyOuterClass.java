@@ -86,7 +86,7 @@ public final class ResinCardDataUpdateNotifyOuterClass extends com.google.protob
       super(builder);
     }
     private ResinCardDataUpdateNotify() {
-      cardDataList_ = emptyList(emu.grasscutter.net.proto.ResinCardDataOuterClass.ResinCardData.class);
+      cardDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ResinCardDataOuterClass.ResinCardData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,8 +120,8 @@ public final class ResinCardDataUpdateNotifyOuterClass extends com.google.protob
     }
 
     public static final int CARD_DATA_LIST_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ResinCardDataOuterClass.ResinCardData> cardDataList_ =
-        emptyList(emu.grasscutter.net.proto.ResinCardDataOuterClass.ResinCardData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ResinCardDataOuterClass.ResinCardData> cardDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ResinCardDataOuterClass.ResinCardData.class);
     /**
      * <code>repeated .ResinCardData card_data_list = 15;</code>
      */
@@ -387,7 +387,7 @@ public final class ResinCardDataUpdateNotifyOuterClass extends com.google.protob
         bitField0_ = 0;
         todayStartTime_ = 0;
         if (cardDataListBuilder_ == null) {
-          cardDataList_ = emptyList(emu.grasscutter.net.proto.ResinCardDataOuterClass.ResinCardData.class);
+          cardDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ResinCardDataOuterClass.ResinCardData.class);
         } else {
           cardDataList_ = null;
           cardDataListBuilder_.clear();
@@ -436,7 +436,7 @@ public final class ResinCardDataUpdateNotifyOuterClass extends com.google.protob
           cardDataList_.makeImmutable();
           result.cardDataList_ = cardDataList_;
         } else {
-          result.cardDataList_ = cardDataListBuilder_.buildProtobufList();
+          result.cardDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cardDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -577,11 +577,11 @@ public final class ResinCardDataUpdateNotifyOuterClass extends com.google.protob
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ResinCardDataOuterClass.ResinCardData> cardDataList_ =
-          emptyList(emu.grasscutter.net.proto.ResinCardDataOuterClass.ResinCardData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ResinCardDataOuterClass.ResinCardData> cardDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ResinCardDataOuterClass.ResinCardData.class);
       private void ensureCardDataListIsMutable() {
         if (!cardDataList_.isModifiable()) {
-          cardDataList_ = makeMutableCopy(cardDataList_);
+          cardDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cardDataList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -699,7 +699,7 @@ public final class ResinCardDataUpdateNotifyOuterClass extends com.google.protob
       public Builder addAllCardDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ResinCardDataOuterClass.ResinCardData> values) {
         if (cardDataListBuilder_ == null) {
-          cardDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          cardDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               cardDataList_, values);
         } else {
           cardDataListBuilder_.addAllMessages(values);
@@ -715,7 +715,7 @@ public final class ResinCardDataUpdateNotifyOuterClass extends com.google.protob
        */
       public Builder clearCardDataList() {
         if (cardDataListBuilder_ == null) {
-          cardDataList_ = emptyList(emu.grasscutter.net.proto.ResinCardDataOuterClass.ResinCardData.class);
+          cardDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ResinCardDataOuterClass.ResinCardData.class);
         } else {
           cardDataListBuilder_.clear();
         }

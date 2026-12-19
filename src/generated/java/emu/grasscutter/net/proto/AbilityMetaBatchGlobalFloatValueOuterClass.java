@@ -76,7 +76,7 @@ public final class AbilityMetaBatchGlobalFloatValueOuterClass extends com.google
       super(builder);
     }
     private AbilityMetaBatchGlobalFloatValue() {
-      scalarValueEntries_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+      scalarValueEntries_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class AbilityMetaBatchGlobalFloatValueOuterClass extends com.google
 
     private int bitField0_;
     public static final int SCALAR_VALUE_ENTRIES_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> scalarValueEntries_ =
-        emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> scalarValueEntries_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
     /**
      * <code>repeated .AbilityScalarValueEntry scalar_value_entries = 15;</code>
      */
@@ -350,7 +350,7 @@ public final class AbilityMetaBatchGlobalFloatValueOuterClass extends com.google
         super.clear();
         bitField0_ = 0;
         if (scalarValueEntriesBuilder_ == null) {
-          scalarValueEntries_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+          scalarValueEntries_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
         } else {
           scalarValueEntries_ = null;
           scalarValueEntriesBuilder_.clear();
@@ -395,7 +395,7 @@ public final class AbilityMetaBatchGlobalFloatValueOuterClass extends com.google
           scalarValueEntries_.makeImmutable();
           result.scalarValueEntries_ = scalarValueEntries_;
         } else {
-          result.scalarValueEntries_ = scalarValueEntriesBuilder_.buildProtobufList();
+          result.scalarValueEntries_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(scalarValueEntriesBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class AbilityMetaBatchGlobalFloatValueOuterClass extends com.google
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> scalarValueEntries_ =
-          emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> scalarValueEntries_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
       private void ensureScalarValueEntriesIsMutable() {
         if (!scalarValueEntries_.isModifiable()) {
-          scalarValueEntries_ = makeMutableCopy(scalarValueEntries_);
+          scalarValueEntries_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(scalarValueEntries_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class AbilityMetaBatchGlobalFloatValueOuterClass extends com.google
       public Builder addAllScalarValueEntries(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> values) {
         if (scalarValueEntriesBuilder_ == null) {
-          scalarValueEntries_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          scalarValueEntries_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               scalarValueEntries_, values);
         } else {
           scalarValueEntriesBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class AbilityMetaBatchGlobalFloatValueOuterClass extends com.google
        */
       public Builder clearScalarValueEntries() {
         if (scalarValueEntriesBuilder_ == null) {
-          scalarValueEntries_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+          scalarValueEntries_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
         } else {
           scalarValueEntriesBuilder_.clear();
         }

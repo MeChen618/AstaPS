@@ -100,8 +100,8 @@ public final class BeyondUgcAiSkillParameterConfigOuterClass extends com.google.
       super(builder);
     }
     private BeyondUgcAiSkillParameterConfig() {
-      hLGFGNFKMKP_ = emptyList(emu.grasscutter.net.proto.BeyondUgcAiGroupSkillParameterConfigOuterClass.BeyondUgcAiGroupSkillParameterConfig.class);
-      fAGHGCEAKIF_ = emptyList(emu.grasscutter.net.proto.DLJCJEMMHIJOuterClass.DLJCJEMMHIJ.class);
+      hLGFGNFKMKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondUgcAiGroupSkillParameterConfigOuterClass.BeyondUgcAiGroupSkillParameterConfig.class);
+      fAGHGCEAKIF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DLJCJEMMHIJOuterClass.DLJCJEMMHIJ.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -124,8 +124,8 @@ public final class BeyondUgcAiSkillParameterConfigOuterClass extends com.google.
 
     private int bitField0_;
     public static final int HLGFGNFKMKP_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondUgcAiGroupSkillParameterConfigOuterClass.BeyondUgcAiGroupSkillParameterConfig> hLGFGNFKMKP_ =
-        emptyList(emu.grasscutter.net.proto.BeyondUgcAiGroupSkillParameterConfigOuterClass.BeyondUgcAiGroupSkillParameterConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondUgcAiGroupSkillParameterConfigOuterClass.BeyondUgcAiGroupSkillParameterConfig> hLGFGNFKMKP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondUgcAiGroupSkillParameterConfigOuterClass.BeyondUgcAiGroupSkillParameterConfig.class);
     /**
      * <code>repeated .BeyondUgcAiGroupSkillParameterConfig HLGFGNFKMKP = 1;</code>
      */
@@ -175,8 +175,8 @@ public final class BeyondUgcAiSkillParameterConfigOuterClass extends com.google.
     }
 
     public static final int FAGHGCEAKIF_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DLJCJEMMHIJOuterClass.DLJCJEMMHIJ> fAGHGCEAKIF_ =
-        emptyList(emu.grasscutter.net.proto.DLJCJEMMHIJOuterClass.DLJCJEMMHIJ.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DLJCJEMMHIJOuterClass.DLJCJEMMHIJ> fAGHGCEAKIF_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DLJCJEMMHIJOuterClass.DLJCJEMMHIJ.class);
     /**
      * <code>repeated .DLJCJEMMHIJ FAGHGCEAKIF = 2;</code>
      */
@@ -442,14 +442,14 @@ public final class BeyondUgcAiSkillParameterConfigOuterClass extends com.google.
         super.clear();
         bitField0_ = 0;
         if (hLGFGNFKMKPBuilder_ == null) {
-          hLGFGNFKMKP_ = emptyList(emu.grasscutter.net.proto.BeyondUgcAiGroupSkillParameterConfigOuterClass.BeyondUgcAiGroupSkillParameterConfig.class);
+          hLGFGNFKMKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondUgcAiGroupSkillParameterConfigOuterClass.BeyondUgcAiGroupSkillParameterConfig.class);
         } else {
           hLGFGNFKMKP_ = null;
           hLGFGNFKMKPBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         if (fAGHGCEAKIFBuilder_ == null) {
-          fAGHGCEAKIF_ = emptyList(emu.grasscutter.net.proto.DLJCJEMMHIJOuterClass.DLJCJEMMHIJ.class);
+          fAGHGCEAKIF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DLJCJEMMHIJOuterClass.DLJCJEMMHIJ.class);
         } else {
           fAGHGCEAKIF_ = null;
           fAGHGCEAKIFBuilder_.clear();
@@ -494,7 +494,7 @@ public final class BeyondUgcAiSkillParameterConfigOuterClass extends com.google.
           hLGFGNFKMKP_.makeImmutable();
           result.hLGFGNFKMKP_ = hLGFGNFKMKP_;
         } else {
-          result.hLGFGNFKMKP_ = hLGFGNFKMKPBuilder_.buildProtobufList();
+          result.hLGFGNFKMKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hLGFGNFKMKPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class BeyondUgcAiSkillParameterConfigOuterClass extends com.google.
           fAGHGCEAKIF_.makeImmutable();
           result.fAGHGCEAKIF_ = fAGHGCEAKIF_;
         } else {
-          result.fAGHGCEAKIF_ = fAGHGCEAKIFBuilder_.buildProtobufList();
+          result.fAGHGCEAKIF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fAGHGCEAKIFBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -645,11 +645,11 @@ public final class BeyondUgcAiSkillParameterConfigOuterClass extends com.google.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondUgcAiGroupSkillParameterConfigOuterClass.BeyondUgcAiGroupSkillParameterConfig> hLGFGNFKMKP_ =
-          emptyList(emu.grasscutter.net.proto.BeyondUgcAiGroupSkillParameterConfigOuterClass.BeyondUgcAiGroupSkillParameterConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondUgcAiGroupSkillParameterConfigOuterClass.BeyondUgcAiGroupSkillParameterConfig> hLGFGNFKMKP_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondUgcAiGroupSkillParameterConfigOuterClass.BeyondUgcAiGroupSkillParameterConfig.class);
       private void ensureHLGFGNFKMKPIsMutable() {
         if (!hLGFGNFKMKP_.isModifiable()) {
-          hLGFGNFKMKP_ = makeMutableCopy(hLGFGNFKMKP_);
+          hLGFGNFKMKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hLGFGNFKMKP_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -767,7 +767,7 @@ public final class BeyondUgcAiSkillParameterConfigOuterClass extends com.google.
       public Builder addAllHLGFGNFKMKP(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondUgcAiGroupSkillParameterConfigOuterClass.BeyondUgcAiGroupSkillParameterConfig> values) {
         if (hLGFGNFKMKPBuilder_ == null) {
-          hLGFGNFKMKP_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          hLGFGNFKMKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               hLGFGNFKMKP_, values);
         } else {
           hLGFGNFKMKPBuilder_.addAllMessages(values);
@@ -783,7 +783,7 @@ public final class BeyondUgcAiSkillParameterConfigOuterClass extends com.google.
        */
       public Builder clearHLGFGNFKMKP() {
         if (hLGFGNFKMKPBuilder_ == null) {
-          hLGFGNFKMKP_ = emptyList(emu.grasscutter.net.proto.BeyondUgcAiGroupSkillParameterConfigOuterClass.BeyondUgcAiGroupSkillParameterConfig.class);
+          hLGFGNFKMKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondUgcAiGroupSkillParameterConfigOuterClass.BeyondUgcAiGroupSkillParameterConfig.class);
         } else {
           hLGFGNFKMKPBuilder_.clear();
         }
@@ -879,11 +879,11 @@ public final class BeyondUgcAiSkillParameterConfigOuterClass extends com.google.
         return hLGFGNFKMKPBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DLJCJEMMHIJOuterClass.DLJCJEMMHIJ> fAGHGCEAKIF_ =
-          emptyList(emu.grasscutter.net.proto.DLJCJEMMHIJOuterClass.DLJCJEMMHIJ.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DLJCJEMMHIJOuterClass.DLJCJEMMHIJ> fAGHGCEAKIF_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DLJCJEMMHIJOuterClass.DLJCJEMMHIJ.class);
       private void ensureFAGHGCEAKIFIsMutable() {
         if (!fAGHGCEAKIF_.isModifiable()) {
-          fAGHGCEAKIF_ = makeMutableCopy(fAGHGCEAKIF_);
+          fAGHGCEAKIF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fAGHGCEAKIF_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1001,7 +1001,7 @@ public final class BeyondUgcAiSkillParameterConfigOuterClass extends com.google.
       public Builder addAllFAGHGCEAKIF(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DLJCJEMMHIJOuterClass.DLJCJEMMHIJ> values) {
         if (fAGHGCEAKIFBuilder_ == null) {
-          fAGHGCEAKIF_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          fAGHGCEAKIF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               fAGHGCEAKIF_, values);
         } else {
           fAGHGCEAKIFBuilder_.addAllMessages(values);
@@ -1017,7 +1017,7 @@ public final class BeyondUgcAiSkillParameterConfigOuterClass extends com.google.
        */
       public Builder clearFAGHGCEAKIF() {
         if (fAGHGCEAKIFBuilder_ == null) {
-          fAGHGCEAKIF_ = emptyList(emu.grasscutter.net.proto.DLJCJEMMHIJOuterClass.DLJCJEMMHIJ.class);
+          fAGHGCEAKIF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DLJCJEMMHIJOuterClass.DLJCJEMMHIJ.class);
         } else {
           fAGHGCEAKIFBuilder_.clear();
         }

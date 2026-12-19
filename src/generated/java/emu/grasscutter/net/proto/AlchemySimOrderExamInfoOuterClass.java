@@ -101,7 +101,7 @@ public final class AlchemySimOrderExamInfoOuterClass extends com.google.protobuf
       super(builder);
     }
     private AlchemySimOrderExamInfo() {
-      aLDLPKIDFGH_ = emptyIntList();
+      aLDLPKIDFGH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -166,9 +166,8 @@ public final class AlchemySimOrderExamInfoOuterClass extends com.google.protobuf
     }
 
     public static final int ALDLPKIDFGH_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aLDLPKIDFGH_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList aLDLPKIDFGH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 ALDLPKIDFGH = 8;</code>
      * @return A list containing the aLDLPKIDFGH.
@@ -524,7 +523,7 @@ public final class AlchemySimOrderExamInfoOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        aLDLPKIDFGH_ = emptyIntList();
+        aLDLPKIDFGH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (orderInfoBuilder_ != null) {
           orderInfoBuilder_.clear();
         }
@@ -712,10 +711,10 @@ public final class AlchemySimOrderExamInfoOuterClass extends com.google.protobuf
 
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList aLDLPKIDFGH_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList aLDLPKIDFGH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureALDLPKIDFGHIsMutable(int capacity) {
         if (!aLDLPKIDFGH_.isModifiable()) {
-          aLDLPKIDFGH_ = makeMutableCopy(aLDLPKIDFGH_, capacity);
+          aLDLPKIDFGH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aLDLPKIDFGH_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -790,7 +789,7 @@ public final class AlchemySimOrderExamInfoOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearALDLPKIDFGH() {
-        aLDLPKIDFGH_ = emptyIntList();
+        aLDLPKIDFGH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

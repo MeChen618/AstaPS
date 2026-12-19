@@ -116,8 +116,8 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
       super(builder);
     }
     private IrodoriPoetryThemeData() {
-      lHGBDMJENKN_ = emptyIntList();
-      lFBFEEAEOAP_ = emptyIntList();
+      lHGBDMJENKN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      lFBFEEAEOAP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -173,9 +173,8 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
     }
 
     public static final int LHGBDMJENKN_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lHGBDMJENKN_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList lHGBDMJENKN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 LHGBDMJENKN = 4;</code>
      * @return A list containing the lHGBDMJENKN.
@@ -214,9 +213,8 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
     }
 
     public static final int LFBFEEAEOAP_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lFBFEEAEOAP_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList lFBFEEAEOAP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 LFBFEEAEOAP = 6;</code>
      * @return A list containing the lFBFEEAEOAP.
@@ -551,9 +549,9 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
         themeId_ = 0;
         progress_ = 0;
         maxProgress_ = 0;
-        lHGBDMJENKN_ = emptyIntList();
+        lHGBDMJENKN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         cMJNIJLLEGG_ = 0;
-        lFBFEEAEOAP_ = emptyIntList();
+        lFBFEEAEOAP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         oNJDAPFEKDD_ = 0;
         return this;
       }
@@ -865,10 +863,10 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList lHGBDMJENKN_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList lHGBDMJENKN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLHGBDMJENKNIsMutable(int capacity) {
         if (!lHGBDMJENKN_.isModifiable()) {
-          lHGBDMJENKN_ = makeMutableCopy(lHGBDMJENKN_, capacity);
+          lHGBDMJENKN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lHGBDMJENKN_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -943,7 +941,7 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearLHGBDMJENKN() {
-        lHGBDMJENKN_ = emptyIntList();
+        lHGBDMJENKN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
@@ -981,10 +979,10 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList lFBFEEAEOAP_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList lFBFEEAEOAP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLFBFEEAEOAPIsMutable(int capacity) {
         if (!lFBFEEAEOAP_.isModifiable()) {
-          lFBFEEAEOAP_ = makeMutableCopy(lFBFEEAEOAP_, capacity);
+          lFBFEEAEOAP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lFBFEEAEOAP_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1059,7 +1057,7 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearLFBFEEAEOAP() {
-        lFBFEEAEOAP_ = emptyIntList();
+        lFBFEEAEOAP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;

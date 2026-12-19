@@ -112,8 +112,8 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
       super(builder);
     }
     private BlitzRushActivityDetailInfo() {
-      stageList_ = emptyList(emu.grasscutter.net.proto.BlitzRushStageOuterClass.BlitzRushStage.class);
-      parkourLevelInfoList_ = emptyList(emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo.class);
+      stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BlitzRushStageOuterClass.BlitzRushStage.class);
+      parkourLevelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -136,8 +136,8 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
 
     private int bitField0_;
     public static final int STAGE_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BlitzRushStageOuterClass.BlitzRushStage> stageList_ =
-        emptyList(emu.grasscutter.net.proto.BlitzRushStageOuterClass.BlitzRushStage.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BlitzRushStageOuterClass.BlitzRushStage> stageList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BlitzRushStageOuterClass.BlitzRushStage.class);
     /**
      * <code>repeated .BlitzRushStage stage_list = 1;</code>
      */
@@ -198,8 +198,8 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
     }
 
     public static final int PARKOUR_LEVEL_INFO_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo> parkourLevelInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo> parkourLevelInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo.class);
     /**
      * <code>repeated .ParkourLevelInfo parkour_level_info_list = 3;</code>
      */
@@ -499,7 +499,7 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
         super.clear();
         bitField0_ = 0;
         if (stageListBuilder_ == null) {
-          stageList_ = emptyList(emu.grasscutter.net.proto.BlitzRushStageOuterClass.BlitzRushStage.class);
+          stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BlitzRushStageOuterClass.BlitzRushStage.class);
         } else {
           stageList_ = null;
           stageListBuilder_.clear();
@@ -507,7 +507,7 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
         bitField0_ = (bitField0_ & ~0x00000001);;
         contentCloseTime_ = 0;
         if (parkourLevelInfoListBuilder_ == null) {
-          parkourLevelInfoList_ = emptyList(emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo.class);
+          parkourLevelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo.class);
         } else {
           parkourLevelInfoList_ = null;
           parkourLevelInfoListBuilder_.clear();
@@ -553,7 +553,7 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
           stageList_.makeImmutable();
           result.stageList_ = stageList_;
         } else {
-          result.stageList_ = stageListBuilder_.buildProtobufList();
+          result.stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -565,7 +565,7 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
           parkourLevelInfoList_.makeImmutable();
           result.parkourLevelInfoList_ = parkourLevelInfoList_;
         } else {
-          result.parkourLevelInfoList_ = parkourLevelInfoListBuilder_.buildProtobufList();
+          result.parkourLevelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(parkourLevelInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -728,11 +728,11 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BlitzRushStageOuterClass.BlitzRushStage> stageList_ =
-          emptyList(emu.grasscutter.net.proto.BlitzRushStageOuterClass.BlitzRushStage.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BlitzRushStageOuterClass.BlitzRushStage> stageList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BlitzRushStageOuterClass.BlitzRushStage.class);
       private void ensureStageListIsMutable() {
         if (!stageList_.isModifiable()) {
-          stageList_ = makeMutableCopy(stageList_);
+          stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(stageList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -850,7 +850,7 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
       public Builder addAllStageList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BlitzRushStageOuterClass.BlitzRushStage> values) {
         if (stageListBuilder_ == null) {
-          stageList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               stageList_, values);
         } else {
           stageListBuilder_.addAllMessages(values);
@@ -866,7 +866,7 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
        */
       public Builder clearStageList() {
         if (stageListBuilder_ == null) {
-          stageList_ = emptyList(emu.grasscutter.net.proto.BlitzRushStageOuterClass.BlitzRushStage.class);
+          stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BlitzRushStageOuterClass.BlitzRushStage.class);
         } else {
           stageListBuilder_.clear();
         }
@@ -994,11 +994,11 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo> parkourLevelInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo> parkourLevelInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo.class);
       private void ensureParkourLevelInfoListIsMutable() {
         if (!parkourLevelInfoList_.isModifiable()) {
-          parkourLevelInfoList_ = makeMutableCopy(parkourLevelInfoList_);
+          parkourLevelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(parkourLevelInfoList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1116,7 +1116,7 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
       public Builder addAllParkourLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo> values) {
         if (parkourLevelInfoListBuilder_ == null) {
-          parkourLevelInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          parkourLevelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               parkourLevelInfoList_, values);
         } else {
           parkourLevelInfoListBuilder_.addAllMessages(values);
@@ -1132,7 +1132,7 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
        */
       public Builder clearParkourLevelInfoList() {
         if (parkourLevelInfoListBuilder_ == null) {
-          parkourLevelInfoList_ = emptyList(emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo.class);
+          parkourLevelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo.class);
         } else {
           parkourLevelInfoListBuilder_.clear();
         }

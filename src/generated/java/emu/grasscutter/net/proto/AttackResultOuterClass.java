@@ -382,7 +382,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
     }
     private AttackResult() {
       animEventId_ = "";
-      reactionSourceEntityIdList_ = emptyIntList();
+      reactionSourceEntityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -913,9 +913,8 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
     }
 
     public static final int REACTION_SOURCE_ENTITY_ID_LIST_FIELD_NUMBER = 1339;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList reactionSourceEntityIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList reactionSourceEntityIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 reaction_source_entity_id_list = 1339;</code>
      * @return A list containing the reactionSourceEntityIdList.
@@ -1847,7 +1846,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         gHHJOJNJIEO_ = 0;
         gGLFPMPEGDK_ = 0;
         mJHKDAGDGAB_ = 0F;
-        reactionSourceEntityIdList_ = emptyIntList();
+        reactionSourceEntityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         kFNLOALEFEJ_ = null;
         if (kFNLOALEFEJBuilder_ != null) {
           kFNLOALEFEJBuilder_.dispose();
@@ -4088,10 +4087,10 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList reactionSourceEntityIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList reactionSourceEntityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureReactionSourceEntityIdListIsMutable(int capacity) {
         if (!reactionSourceEntityIdList_.isModifiable()) {
-          reactionSourceEntityIdList_ = makeMutableCopy(reactionSourceEntityIdList_, capacity);
+          reactionSourceEntityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(reactionSourceEntityIdList_, capacity);
         }
         bitField1_ |= 0x00000002;
       }
@@ -4166,7 +4165,7 @@ public final class AttackResultOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearReactionSourceEntityIdList() {
-        reactionSourceEntityIdList_ = emptyIntList();
+        reactionSourceEntityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField1_ = (bitField1_ & ~0x00000002);
         onChanged();
         return this;

@@ -134,7 +134,7 @@ public final class CooperateChallengePlayerInfoOuterClass extends com.google.pro
       super(builder);
     }
     private CooperateChallengePlayerInfo() {
-      jLFMADPNCNJ_ = emptyIntList();
+      jLFMADPNCNJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       state_ = 0;
     }
 
@@ -169,9 +169,8 @@ public final class CooperateChallengePlayerInfoOuterClass extends com.google.pro
     }
 
     public static final int JLFMADPNCNJ_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList jLFMADPNCNJ_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList jLFMADPNCNJ_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 JLFMADPNCNJ = 2;</code>
      * @return A list containing the jLFMADPNCNJ.
@@ -627,7 +626,7 @@ public final class CooperateChallengePlayerInfoOuterClass extends com.google.pro
         super.clear();
         bitField0_ = 0;
         costumeId_ = 0;
-        jLFMADPNCNJ_ = emptyIntList();
+        jLFMADPNCNJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         uid_ = 0;
         jCHIONCJNMB_ = 0;
         reviveCount_ = 0;
@@ -911,10 +910,10 @@ public final class CooperateChallengePlayerInfoOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList jLFMADPNCNJ_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList jLFMADPNCNJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureJLFMADPNCNJIsMutable(int capacity) {
         if (!jLFMADPNCNJ_.isModifiable()) {
-          jLFMADPNCNJ_ = makeMutableCopy(jLFMADPNCNJ_, capacity);
+          jLFMADPNCNJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(jLFMADPNCNJ_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -989,7 +988,7 @@ public final class CooperateChallengePlayerInfoOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearJLFMADPNCNJ() {
-        jLFMADPNCNJ_ = emptyIntList();
+        jLFMADPNCNJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

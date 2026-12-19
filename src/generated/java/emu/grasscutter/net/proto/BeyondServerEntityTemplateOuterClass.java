@@ -200,8 +200,8 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
     }
     private BeyondServerEntityTemplate() {
       entityType_ = 0;
-      componentList_ = emptyList(emu.grasscutter.net.proto.BeyondServerComponentConfigOuterClass.BeyondServerComponentConfig.class);
-      propertyList_ = emptyList(emu.grasscutter.net.proto.BeyondServerPropertyConfigOuterClass.BeyondServerPropertyConfig.class);
+      componentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondServerComponentConfigOuterClass.BeyondServerComponentConfig.class);
+      propertyList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondServerPropertyConfigOuterClass.BeyondServerPropertyConfig.class);
       dINKKKMEAHE_ = 0;
     }
 
@@ -291,8 +291,8 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
     }
 
     public static final int COMPONENT_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondServerComponentConfigOuterClass.BeyondServerComponentConfig> componentList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondServerComponentConfigOuterClass.BeyondServerComponentConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondServerComponentConfigOuterClass.BeyondServerComponentConfig> componentList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondServerComponentConfigOuterClass.BeyondServerComponentConfig.class);
     /**
      * <code>repeated .BeyondServerComponentConfig component_list = 2;</code>
      */
@@ -342,8 +342,8 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
     }
 
     public static final int PROPERTY_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondServerPropertyConfigOuterClass.BeyondServerPropertyConfig> propertyList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondServerPropertyConfigOuterClass.BeyondServerPropertyConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondServerPropertyConfigOuterClass.BeyondServerPropertyConfig> propertyList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondServerPropertyConfigOuterClass.BeyondServerPropertyConfig.class);
     /**
      * <code>repeated .BeyondServerPropertyConfig property_list = 3;</code>
      */
@@ -927,14 +927,14 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         bitField0_ = 0;
         entityType_ = 0;
         if (componentListBuilder_ == null) {
-          componentList_ = emptyList(emu.grasscutter.net.proto.BeyondServerComponentConfigOuterClass.BeyondServerComponentConfig.class);
+          componentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondServerComponentConfigOuterClass.BeyondServerComponentConfig.class);
         } else {
           componentList_ = null;
           componentListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
         if (propertyListBuilder_ == null) {
-          propertyList_ = emptyList(emu.grasscutter.net.proto.BeyondServerPropertyConfigOuterClass.BeyondServerPropertyConfig.class);
+          propertyList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondServerPropertyConfigOuterClass.BeyondServerPropertyConfig.class);
         } else {
           propertyList_ = null;
           propertyListBuilder_.clear();
@@ -1002,7 +1002,7 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
           componentList_.makeImmutable();
           result.componentList_ = componentList_;
         } else {
-          result.componentList_ = componentListBuilder_.buildProtobufList();
+          result.componentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(componentListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -1010,7 +1010,7 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
           propertyList_.makeImmutable();
           result.propertyList_ = propertyList_;
         } else {
-          result.propertyList_ = propertyListBuilder_.buildProtobufList();
+          result.propertyList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(propertyListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -1326,11 +1326,11 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondServerComponentConfigOuterClass.BeyondServerComponentConfig> componentList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondServerComponentConfigOuterClass.BeyondServerComponentConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondServerComponentConfigOuterClass.BeyondServerComponentConfig> componentList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondServerComponentConfigOuterClass.BeyondServerComponentConfig.class);
       private void ensureComponentListIsMutable() {
         if (!componentList_.isModifiable()) {
-          componentList_ = makeMutableCopy(componentList_);
+          componentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(componentList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1448,7 +1448,7 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
       public Builder addAllComponentList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondServerComponentConfigOuterClass.BeyondServerComponentConfig> values) {
         if (componentListBuilder_ == null) {
-          componentList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          componentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               componentList_, values);
         } else {
           componentListBuilder_.addAllMessages(values);
@@ -1464,7 +1464,7 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
        */
       public Builder clearComponentList() {
         if (componentListBuilder_ == null) {
-          componentList_ = emptyList(emu.grasscutter.net.proto.BeyondServerComponentConfigOuterClass.BeyondServerComponentConfig.class);
+          componentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondServerComponentConfigOuterClass.BeyondServerComponentConfig.class);
         } else {
           componentListBuilder_.clear();
         }
@@ -1560,11 +1560,11 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         return componentListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondServerPropertyConfigOuterClass.BeyondServerPropertyConfig> propertyList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondServerPropertyConfigOuterClass.BeyondServerPropertyConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondServerPropertyConfigOuterClass.BeyondServerPropertyConfig> propertyList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondServerPropertyConfigOuterClass.BeyondServerPropertyConfig.class);
       private void ensurePropertyListIsMutable() {
         if (!propertyList_.isModifiable()) {
-          propertyList_ = makeMutableCopy(propertyList_);
+          propertyList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(propertyList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1682,7 +1682,7 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
       public Builder addAllPropertyList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondServerPropertyConfigOuterClass.BeyondServerPropertyConfig> values) {
         if (propertyListBuilder_ == null) {
-          propertyList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          propertyList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               propertyList_, values);
         } else {
           propertyListBuilder_.addAllMessages(values);
@@ -1698,7 +1698,7 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
        */
       public Builder clearPropertyList() {
         if (propertyListBuilder_ == null) {
-          propertyList_ = emptyList(emu.grasscutter.net.proto.BeyondServerPropertyConfigOuterClass.BeyondServerPropertyConfig.class);
+          propertyList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondServerPropertyConfigOuterClass.BeyondServerPropertyConfig.class);
         } else {
           propertyListBuilder_.clear();
         }

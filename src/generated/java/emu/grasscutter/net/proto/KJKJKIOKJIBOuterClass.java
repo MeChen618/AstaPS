@@ -69,7 +69,7 @@ public final class KJKJKIOKJIBOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private KJKJKIOKJIB() {
-      kCIHPILGLMG_ = emptyIntList();
+      kCIHPILGLMG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -92,9 +92,8 @@ public final class KJKJKIOKJIBOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int KCIHPILGLMG_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList kCIHPILGLMG_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList kCIHPILGLMG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 KCIHPILGLMG = 1;</code>
      * @return A list containing the kCIHPILGLMG.
@@ -333,7 +332,7 @@ public final class KJKJKIOKJIBOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        kCIHPILGLMG_ = emptyIntList();
+        kCIHPILGLMG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -456,10 +455,10 @@ public final class KJKJKIOKJIBOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList kCIHPILGLMG_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList kCIHPILGLMG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureKCIHPILGLMGIsMutable(int capacity) {
         if (!kCIHPILGLMG_.isModifiable()) {
-          kCIHPILGLMG_ = makeMutableCopy(kCIHPILGLMG_, capacity);
+          kCIHPILGLMG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kCIHPILGLMG_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -534,7 +533,7 @@ public final class KJKJKIOKJIBOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearKCIHPILGLMG() {
-        kCIHPILGLMG_ = emptyIntList();
+        kCIHPILGLMG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

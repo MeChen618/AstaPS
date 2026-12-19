@@ -124,7 +124,7 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
       super(builder);
     }
     private LanternRiteActivityDetailInfo() {
-      stageInfoList_ = emptyList(emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo.class);
+      stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -181,8 +181,8 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
     }
 
     public static final int STAGE_INFO_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo> stageInfoList_ =
-        emptyList(emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo> stageInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo.class);
     /**
      * <code>repeated .SalvageStageInfo stage_info_list = 2;</code>
      */
@@ -580,7 +580,7 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
           projectionInfoBuilder_ = null;
         }
         if (stageInfoListBuilder_ == null) {
-          stageInfoList_ = emptyList(emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo.class);
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo.class);
         } else {
           stageInfoList_ = null;
           stageInfoListBuilder_.clear();
@@ -645,7 +645,7 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
           stageInfoList_.makeImmutable();
           result.stageInfoList_ = stageInfoList_;
         } else {
-          result.stageInfoList_ = stageInfoListBuilder_.buildProtobufList();
+          result.stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -924,11 +924,11 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo> stageInfoList_ =
-          emptyList(emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo> stageInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo.class);
       private void ensureStageInfoListIsMutable() {
         if (!stageInfoList_.isModifiable()) {
-          stageInfoList_ = makeMutableCopy(stageInfoList_);
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(stageInfoList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1046,7 +1046,7 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
       public Builder addAllStageInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo> values) {
         if (stageInfoListBuilder_ == null) {
-          stageInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               stageInfoList_, values);
         } else {
           stageInfoListBuilder_.addAllMessages(values);
@@ -1062,7 +1062,7 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
        */
       public Builder clearStageInfoList() {
         if (stageInfoListBuilder_ == null) {
-          stageInfoList_ = emptyList(emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo.class);
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo.class);
         } else {
           stageInfoListBuilder_.clear();
         }

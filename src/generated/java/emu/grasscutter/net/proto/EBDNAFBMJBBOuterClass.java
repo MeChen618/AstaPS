@@ -69,7 +69,7 @@ public final class EBDNAFBMJBBOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private EBDNAFBMJBB() {
-      snapshotList_ = emptyList(com.google.protobuf.ByteString.class);
+      snapshotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(com.google.protobuf.ByteString.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -92,9 +92,8 @@ public final class EBDNAFBMJBBOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int SNAPSHOT_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.ProtobufList<com.google.protobuf.ByteString> snapshotList_ =
-        emptyList(com.google.protobuf.ByteString.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<com.google.protobuf.ByteString> snapshotList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(com.google.protobuf.ByteString.class);
     /**
      * <code>repeated bytes snapshot_list = 1;</code>
      * @return A list containing the snapshotList.
@@ -324,7 +323,7 @@ public final class EBDNAFBMJBBOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        snapshotList_ = emptyList(com.google.protobuf.ByteString.class);
+        snapshotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(com.google.protobuf.ByteString.class);
         return this;
       }
 
@@ -436,10 +435,10 @@ public final class EBDNAFBMJBBOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<com.google.protobuf.ByteString> snapshotList_ = emptyList(com.google.protobuf.ByteString.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<com.google.protobuf.ByteString> snapshotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(com.google.protobuf.ByteString.class);
       private void ensureSnapshotListIsMutable(int capacity) {
         if (!snapshotList_.isModifiable()) {
-          snapshotList_ = makeMutableCopy(snapshotList_, capacity);
+          snapshotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(snapshotList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -514,7 +513,7 @@ public final class EBDNAFBMJBBOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearSnapshotList() {
-        snapshotList_ = emptyList(com.google.protobuf.ByteString.class);
+        snapshotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(com.google.protobuf.ByteString.class);
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

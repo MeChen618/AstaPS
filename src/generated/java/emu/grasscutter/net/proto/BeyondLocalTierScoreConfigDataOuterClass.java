@@ -111,7 +111,7 @@ public final class BeyondLocalTierScoreConfigDataOuterClass extends com.google.p
       super(builder);
     }
     private BeyondLocalTierScoreConfigData() {
-      pBOEJIGGPOM_ = emptyIntList();
+      pBOEJIGGPOM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       name_ = "";
     }
 
@@ -190,9 +190,8 @@ public final class BeyondLocalTierScoreConfigDataOuterClass extends com.google.p
     }
 
     public static final int PBOEJIGGPOM_FIELD_NUMBER = 501;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pBOEJIGGPOM_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList pBOEJIGGPOM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 PBOEJIGGPOM = 501;</code>
      * @return A list containing the pBOEJIGGPOM.
@@ -540,7 +539,7 @@ public final class BeyondLocalTierScoreConfigDataOuterClass extends com.google.p
         pGEBPIOKNOG_ = 0;
         ePMFKLNMFFB_ = 0;
         iMEMOPNGDPC_ = 0;
-        pBOEJIGGPOM_ = emptyIntList();
+        pBOEJIGGPOM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         name_ = "";
         return this;
       }
@@ -898,10 +897,10 @@ public final class BeyondLocalTierScoreConfigDataOuterClass extends com.google.p
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList pBOEJIGGPOM_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList pBOEJIGGPOM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePBOEJIGGPOMIsMutable(int capacity) {
         if (!pBOEJIGGPOM_.isModifiable()) {
-          pBOEJIGGPOM_ = makeMutableCopy(pBOEJIGGPOM_, capacity);
+          pBOEJIGGPOM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pBOEJIGGPOM_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -976,7 +975,7 @@ public final class BeyondLocalTierScoreConfigDataOuterClass extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearPBOEJIGGPOM() {
-        pBOEJIGGPOM_ = emptyIntList();
+        pBOEJIGGPOM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;

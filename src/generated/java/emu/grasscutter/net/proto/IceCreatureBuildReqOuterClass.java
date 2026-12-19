@@ -171,8 +171,8 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private IceCreatureBuildReq() {
-      globalValueList_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
-      replaceGuidList_ = emptyLongList();
+      globalValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+      replaceGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       limitType_ = 0;
     }
 
@@ -275,8 +275,8 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int GLOBAL_VALUE_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> globalValueList_ =
-        emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> globalValueList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
     /**
      * <code>repeated .AbilityScalarValueEntry global_value_list = 4;</code>
      */
@@ -337,9 +337,8 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int REPLACE_GUID_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList replaceGuidList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList replaceGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 replace_guid_list = 7;</code>
      * @return A list containing the replaceGuidList.
@@ -774,14 +773,14 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
           rotBuilder_ = null;
         }
         if (globalValueListBuilder_ == null) {
-          globalValueList_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+          globalValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
         } else {
           globalValueList_ = null;
           globalValueListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000010);;
         gadgetId_ = 0;
-        replaceGuidList_ = emptyLongList();
+        replaceGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         mapLayerId_ = 0;
         pos_ = null;
         if (posBuilder_ != null) {
@@ -850,7 +849,7 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
           globalValueList_.makeImmutable();
           result.globalValueList_ = globalValueList_;
         } else {
-          result.globalValueList_ = globalValueListBuilder_.buildProtobufList();
+          result.globalValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(globalValueListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -1336,11 +1335,11 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
         bitField0_ |= 0x00000002;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> globalValueList_ =
-          emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> globalValueList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
       private void ensureGlobalValueListIsMutable() {
         if (!globalValueList_.isModifiable()) {
-          globalValueList_ = makeMutableCopy(globalValueList_);
+          globalValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(globalValueList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1458,7 +1457,7 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
       public Builder addAllGlobalValueList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> values) {
         if (globalValueListBuilder_ == null) {
-          globalValueList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          globalValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               globalValueList_, values);
         } else {
           globalValueListBuilder_.addAllMessages(values);
@@ -1474,7 +1473,7 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearGlobalValueList() {
         if (globalValueListBuilder_ == null) {
-          globalValueList_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+          globalValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
         } else {
           globalValueListBuilder_.clear();
         }
@@ -1602,10 +1601,10 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList replaceGuidList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList replaceGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureReplaceGuidListIsMutable(int capacity) {
         if (!replaceGuidList_.isModifiable()) {
-          replaceGuidList_ = makeMutableCopy(replaceGuidList_, capacity);
+          replaceGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(replaceGuidList_, capacity);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1680,7 +1679,7 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearReplaceGuidList() {
-        replaceGuidList_ = emptyLongList();
+        replaceGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;

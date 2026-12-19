@@ -108,8 +108,8 @@ public final class GCGDSDeckSaveReqOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private GCGDSDeckSaveReq() {
-      cardList_ = emptyIntList();
-      characterCardList_ = emptyIntList();
+      cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      characterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       name_ = "";
     }
 
@@ -144,9 +144,8 @@ public final class GCGDSDeckSaveReqOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int CARD_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cardList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList cardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 card_list = 5;</code>
      * @return A list containing the cardList.
@@ -174,9 +173,8 @@ public final class GCGDSDeckSaveReqOuterClass extends com.google.protobuf.Genera
     private int cardListMemoizedSerializedSize = -1;
 
     public static final int CHARACTER_CARD_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList characterCardList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList characterCardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 character_card_list = 6;</code>
      * @return A list containing the characterCardList.
@@ -507,8 +505,8 @@ public final class GCGDSDeckSaveReqOuterClass extends com.google.protobuf.Genera
         super.clear();
         bitField0_ = 0;
         deckId_ = 0;
-        cardList_ = emptyIntList();
-        characterCardList_ = emptyIntList();
+        cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        characterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         name_ = "";
         return this;
       }
@@ -722,10 +720,10 @@ public final class GCGDSDeckSaveReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList cardList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCardListIsMutable(int capacity) {
         if (!cardList_.isModifiable()) {
-          cardList_ = makeMutableCopy(cardList_, capacity);
+          cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cardList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -800,16 +798,16 @@ public final class GCGDSDeckSaveReqOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearCardList() {
-        cardList_ = emptyIntList();
+        cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList characterCardList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList characterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCharacterCardListIsMutable(int capacity) {
         if (!characterCardList_.isModifiable()) {
-          characterCardList_ = makeMutableCopy(characterCardList_, capacity);
+          characterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(characterCardList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -884,7 +882,7 @@ public final class GCGDSDeckSaveReqOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearCharacterCardList() {
-        characterCardList_ = emptyIntList();
+        characterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

@@ -215,13 +215,13 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private FungusCultivateReq() {
-      nIHMPPGHCJG_ = emptyIntList();
-      eBKBABGGFOH_ = emptyFloatList();
-      fAMHALPKHGB_ = emptyFloatList();
+      nIHMPPGHCJG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      eBKBABGGFOH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
+      fAMHALPKHGB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
       eFDBONLCHHC_ = com.google.protobuf.ByteString.EMPTY;
-      fFMJGKJFGHN_ = emptyList(emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP.class);
-      bKJAJDCCCCN_ = emptyIntList();
-      dBBKPJHGDKC_ = emptyIntList();
+      fFMJGKJFGHN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP.class);
+      bKJAJDCCCCN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      dBBKPJHGDKC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -255,9 +255,8 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int NIHMPPGHCJG_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList nIHMPPGHCJG_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList nIHMPPGHCJG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
         emu.grasscutter.net.proto.GKBEKJIEPCEOuterClass.GKBEKJIEPCE> nIHMPPGHCJG_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -314,9 +313,8 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
     private int nIHMPPGHCJGMemoizedSerializedSize;
 
     public static final int EBKBABGGFOH_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.FloatList eBKBABGGFOH_ =
-        emptyFloatList();
+    private emu.grasscutter.tools.protocol.SerializableFloatList eBKBABGGFOH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
     /**
      * <code>repeated float EBKBABGGFOH = 3;</code>
      * @return A list containing the eBKBABGGFOH.
@@ -344,9 +342,8 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
     private int eBKBABGGFOHMemoizedSerializedSize = -1;
 
     public static final int FAMHALPKHGB_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.FloatList fAMHALPKHGB_ =
-        emptyFloatList();
+    private emu.grasscutter.tools.protocol.SerializableFloatList fAMHALPKHGB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
     /**
      * <code>repeated float FAMHALPKHGB = 4;</code>
      * @return A list containing the fAMHALPKHGB.
@@ -453,8 +450,8 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int FFMJGKJFGHN_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP> fFMJGKJFGHN_ =
-        emptyList(emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP> fFMJGKJFGHN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP.class);
     /**
      * <code>repeated .ALIFDJAMMGP FFMJGKJFGHN = 8;</code>
      */
@@ -504,9 +501,8 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int BKJAJDCCCCN_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList bKJAJDCCCCN_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList bKJAJDCCCCN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 BKJAJDCCCCN = 9;</code>
      * @return A list containing the bKJAJDCCCCN.
@@ -534,9 +530,8 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
     private int bKJAJDCCCCNMemoizedSerializedSize = -1;
 
     public static final int DBBKPJHGDKC_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList dBBKPJHGDKC_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList dBBKPJHGDKC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 DBBKPJHGDKC = 10;</code>
      * @return A list containing the dBBKPJHGDKC.
@@ -955,9 +950,9 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
         super.clear();
         bitField0_ = 0;
         time_ = 0;
-        nIHMPPGHCJG_ = emptyIntList();
-        eBKBABGGFOH_ = emptyFloatList();
-        fAMHALPKHGB_ = emptyFloatList();
+        nIHMPPGHCJG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        eBKBABGGFOH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
+        fAMHALPKHGB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
         eFDBONLCHHC_ = com.google.protobuf.ByteString.EMPTY;
         bPHICNDNGFO_ = null;
         if (bPHICNDNGFOBuilder_ != null) {
@@ -970,14 +965,14 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
           kNDKIKADHGLBuilder_ = null;
         }
         if (fFMJGKJFGHNBuilder_ == null) {
-          fFMJGKJFGHN_ = emptyList(emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP.class);
+          fFMJGKJFGHN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP.class);
         } else {
           fFMJGKJFGHN_ = null;
           fFMJGKJFGHNBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000080);;
-        bKJAJDCCCCN_ = emptyIntList();
-        dBBKPJHGDKC_ = emptyIntList();
+        bKJAJDCCCCN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        dBBKPJHGDKC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -1049,7 +1044,7 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
           fFMJGKJFGHN_.makeImmutable();
           result.fFMJGKJFGHN_ = fFMJGKJFGHN_;
         } else {
-          result.fFMJGKJFGHN_ = fFMJGKJFGHNBuilder_.buildProtobufList();
+          result.fFMJGKJFGHN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fFMJGKJFGHNBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -1360,10 +1355,10 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList nIHMPPGHCJG_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList nIHMPPGHCJG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureNIHMPPGHCJGIsMutable(int capacity) {
         if (!nIHMPPGHCJG_.isModifiable()) {
-          nIHMPPGHCJG_ = makeMutableCopy(nIHMPPGHCJG_, capacity);
+          nIHMPPGHCJG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nIHMPPGHCJG_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1437,7 +1432,7 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearNIHMPPGHCJG() {
-        nIHMPPGHCJG_ = emptyIntList();
+        nIHMPPGHCJG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
@@ -1498,10 +1493,10 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.FloatList eBKBABGGFOH_ = emptyFloatList();
+      private emu.grasscutter.tools.protocol.SerializableFloatList eBKBABGGFOH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
       private void ensureEBKBABGGFOHIsMutable(int capacity) {
         if (!eBKBABGGFOH_.isModifiable()) {
-          eBKBABGGFOH_ = makeMutableCopy(eBKBABGGFOH_, capacity);
+          eBKBABGGFOH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eBKBABGGFOH_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1576,16 +1571,16 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearEBKBABGGFOH() {
-        eBKBABGGFOH_ = emptyFloatList();
+        eBKBABGGFOH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.FloatList fAMHALPKHGB_ = emptyFloatList();
+      private emu.grasscutter.tools.protocol.SerializableFloatList fAMHALPKHGB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
       private void ensureFAMHALPKHGBIsMutable(int capacity) {
         if (!fAMHALPKHGB_.isModifiable()) {
-          fAMHALPKHGB_ = makeMutableCopy(fAMHALPKHGB_, capacity);
+          fAMHALPKHGB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fAMHALPKHGB_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1660,7 +1655,7 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearFAMHALPKHGB() {
-        fAMHALPKHGB_ = emptyFloatList();
+        fAMHALPKHGB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
@@ -1954,11 +1949,11 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
         bitField0_ |= 0x00000002;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP> fFMJGKJFGHN_ =
-          emptyList(emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP> fFMJGKJFGHN_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP.class);
       private void ensureFFMJGKJFGHNIsMutable() {
         if (!fFMJGKJFGHN_.isModifiable()) {
-          fFMJGKJFGHN_ = makeMutableCopy(fFMJGKJFGHN_);
+          fFMJGKJFGHN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fFMJGKJFGHN_);
         }
         bitField0_ |= 0x00000080;
       }
@@ -2076,7 +2071,7 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
       public Builder addAllFFMJGKJFGHN(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP> values) {
         if (fFMJGKJFGHNBuilder_ == null) {
-          fFMJGKJFGHN_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          fFMJGKJFGHN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               fFMJGKJFGHN_, values);
         } else {
           fFMJGKJFGHNBuilder_.addAllMessages(values);
@@ -2092,7 +2087,7 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearFFMJGKJFGHN() {
         if (fFMJGKJFGHNBuilder_ == null) {
-          fFMJGKJFGHN_ = emptyList(emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP.class);
+          fFMJGKJFGHN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP.class);
         } else {
           fFMJGKJFGHNBuilder_.clear();
         }
@@ -2188,10 +2183,10 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
         return fFMJGKJFGHNBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList bKJAJDCCCCN_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList bKJAJDCCCCN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureBKJAJDCCCCNIsMutable(int capacity) {
         if (!bKJAJDCCCCN_.isModifiable()) {
-          bKJAJDCCCCN_ = makeMutableCopy(bKJAJDCCCCN_, capacity);
+          bKJAJDCCCCN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bKJAJDCCCCN_, capacity);
         }
         bitField0_ |= 0x00000100;
       }
@@ -2266,16 +2261,16 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearBKJAJDCCCCN() {
-        bKJAJDCCCCN_ = emptyIntList();
+        bKJAJDCCCCN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList dBBKPJHGDKC_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList dBBKPJHGDKC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDBBKPJHGDKCIsMutable(int capacity) {
         if (!dBBKPJHGDKC_.isModifiable()) {
-          dBBKPJHGDKC_ = makeMutableCopy(dBBKPJHGDKC_, capacity);
+          dBBKPJHGDKC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dBBKPJHGDKC_, capacity);
         }
         bitField0_ |= 0x00000200;
       }
@@ -2350,7 +2345,7 @@ public final class FungusCultivateReqOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearDBBKPJHGDKC() {
-        dBBKPJHGDKC_ = emptyIntList();
+        dBBKPJHGDKC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;

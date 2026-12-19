@@ -88,7 +88,7 @@ public final class BeyondLocalClientEnvironmentWeatherInfoDataOuterClass extends
       super(builder);
     }
     private BeyondLocalClientEnvironmentWeatherInfoData() {
-      weatherList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientEnvironmentWeatherConfigDataOuterClass.BeyondLocalClientEnvironmentWeatherConfigData.class);
+      weatherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientEnvironmentWeatherConfigDataOuterClass.BeyondLocalClientEnvironmentWeatherConfigData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -122,8 +122,8 @@ public final class BeyondLocalClientEnvironmentWeatherInfoDataOuterClass extends
     }
 
     public static final int WEATHER_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalClientEnvironmentWeatherConfigDataOuterClass.BeyondLocalClientEnvironmentWeatherConfigData> weatherList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalClientEnvironmentWeatherConfigDataOuterClass.BeyondLocalClientEnvironmentWeatherConfigData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalClientEnvironmentWeatherConfigDataOuterClass.BeyondLocalClientEnvironmentWeatherConfigData> weatherList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientEnvironmentWeatherConfigDataOuterClass.BeyondLocalClientEnvironmentWeatherConfigData.class);
     /**
      * <code>repeated .BeyondLocalClientEnvironmentWeatherConfigData weather_list = 2;</code>
      */
@@ -408,7 +408,7 @@ public final class BeyondLocalClientEnvironmentWeatherInfoDataOuterClass extends
         bitField0_ = 0;
         initWeatherId_ = 0;
         if (weatherListBuilder_ == null) {
-          weatherList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientEnvironmentWeatherConfigDataOuterClass.BeyondLocalClientEnvironmentWeatherConfigData.class);
+          weatherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientEnvironmentWeatherConfigDataOuterClass.BeyondLocalClientEnvironmentWeatherConfigData.class);
         } else {
           weatherList_ = null;
           weatherListBuilder_.clear();
@@ -458,7 +458,7 @@ public final class BeyondLocalClientEnvironmentWeatherInfoDataOuterClass extends
           weatherList_.makeImmutable();
           result.weatherList_ = weatherList_;
         } else {
-          result.weatherList_ = weatherListBuilder_.buildProtobufList();
+          result.weatherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(weatherListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -611,11 +611,11 @@ public final class BeyondLocalClientEnvironmentWeatherInfoDataOuterClass extends
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalClientEnvironmentWeatherConfigDataOuterClass.BeyondLocalClientEnvironmentWeatherConfigData> weatherList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalClientEnvironmentWeatherConfigDataOuterClass.BeyondLocalClientEnvironmentWeatherConfigData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalClientEnvironmentWeatherConfigDataOuterClass.BeyondLocalClientEnvironmentWeatherConfigData> weatherList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientEnvironmentWeatherConfigDataOuterClass.BeyondLocalClientEnvironmentWeatherConfigData.class);
       private void ensureWeatherListIsMutable() {
         if (!weatherList_.isModifiable()) {
-          weatherList_ = makeMutableCopy(weatherList_);
+          weatherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(weatherList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -733,7 +733,7 @@ public final class BeyondLocalClientEnvironmentWeatherInfoDataOuterClass extends
       public Builder addAllWeatherList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalClientEnvironmentWeatherConfigDataOuterClass.BeyondLocalClientEnvironmentWeatherConfigData> values) {
         if (weatherListBuilder_ == null) {
-          weatherList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          weatherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               weatherList_, values);
         } else {
           weatherListBuilder_.addAllMessages(values);
@@ -749,7 +749,7 @@ public final class BeyondLocalClientEnvironmentWeatherInfoDataOuterClass extends
        */
       public Builder clearWeatherList() {
         if (weatherListBuilder_ == null) {
-          weatherList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientEnvironmentWeatherConfigDataOuterClass.BeyondLocalClientEnvironmentWeatherConfigData.class);
+          weatherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientEnvironmentWeatherConfigDataOuterClass.BeyondLocalClientEnvironmentWeatherConfigData.class);
         } else {
           weatherListBuilder_.clear();
         }

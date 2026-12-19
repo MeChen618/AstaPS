@@ -100,7 +100,7 @@ public final class BeyondSubCollisionConfigOuterClass extends com.google.protobu
       super(builder);
     }
     private BeyondSubCollisionConfig() {
-      colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+      colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -156,8 +156,8 @@ public final class BeyondSubCollisionConfigOuterClass extends com.google.protobu
     }
 
     public static final int COLLIDER_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> colliderList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> colliderList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
     /**
      * <code>repeated .BeyondBaseColliderConfig collider_list = 4;</code>
      */
@@ -468,7 +468,7 @@ public final class BeyondSubCollisionConfigOuterClass extends com.google.protobu
         isActive_ = false;
         climbable_ = false;
         if (colliderListBuilder_ == null) {
-          colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
         } else {
           colliderList_ = null;
           colliderListBuilder_.clear();
@@ -526,7 +526,7 @@ public final class BeyondSubCollisionConfigOuterClass extends com.google.protobu
           colliderList_.makeImmutable();
           result.colliderList_ = colliderList_;
         } else {
-          result.colliderList_ = colliderListBuilder_.buildProtobufList();
+          result.colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(colliderListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -759,11 +759,11 @@ public final class BeyondSubCollisionConfigOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> colliderList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> colliderList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
       private void ensureColliderListIsMutable() {
         if (!colliderList_.isModifiable()) {
-          colliderList_ = makeMutableCopy(colliderList_);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(colliderList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -881,7 +881,7 @@ public final class BeyondSubCollisionConfigOuterClass extends com.google.protobu
       public Builder addAllColliderList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> values) {
         if (colliderListBuilder_ == null) {
-          colliderList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               colliderList_, values);
         } else {
           colliderListBuilder_.addAllMessages(values);
@@ -897,7 +897,7 @@ public final class BeyondSubCollisionConfigOuterClass extends com.google.protobu
        */
       public Builder clearColliderList() {
         if (colliderListBuilder_ == null) {
-          colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
         } else {
           colliderListBuilder_.clear();
         }

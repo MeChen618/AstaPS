@@ -82,7 +82,7 @@ public final class GCGSelectOnStageCostInfoOuterClass extends com.google.protobu
       super(builder);
     }
     private GCGSelectOnStageCostInfo() {
-      costList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      costList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -105,8 +105,8 @@ public final class GCGSelectOnStageCostInfoOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int COST_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> costList_ =
-        emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> costList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     /**
      * <code>repeated .Uint32Pair cost_list = 8;</code>
      */
@@ -378,7 +378,7 @@ public final class GCGSelectOnStageCostInfoOuterClass extends com.google.protobu
         super.clear();
         bitField0_ = 0;
         if (costListBuilder_ == null) {
-          costList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          costList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           costList_ = null;
           costListBuilder_.clear();
@@ -424,7 +424,7 @@ public final class GCGSelectOnStageCostInfoOuterClass extends com.google.protobu
           costList_.makeImmutable();
           result.costList_ = costList_;
         } else {
-          result.costList_ = costListBuilder_.buildProtobufList();
+          result.costList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(costListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -537,11 +537,11 @@ public final class GCGSelectOnStageCostInfoOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> costList_ =
-          emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> costList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       private void ensureCostListIsMutable() {
         if (!costList_.isModifiable()) {
-          costList_ = makeMutableCopy(costList_);
+          costList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(costList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -659,7 +659,7 @@ public final class GCGSelectOnStageCostInfoOuterClass extends com.google.protobu
       public Builder addAllCostList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
         if (costListBuilder_ == null) {
-          costList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          costList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               costList_, values);
         } else {
           costListBuilder_.addAllMessages(values);
@@ -675,7 +675,7 @@ public final class GCGSelectOnStageCostInfoOuterClass extends com.google.protobu
        */
       public Builder clearCostList() {
         if (costListBuilder_ == null) {
-          costList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          costList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           costListBuilder_.clear();
         }

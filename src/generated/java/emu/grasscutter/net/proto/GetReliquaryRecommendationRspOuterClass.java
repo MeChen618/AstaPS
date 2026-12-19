@@ -152,8 +152,8 @@ public final class GetReliquaryRecommendationRspOuterClass extends com.google.pr
       super(builder);
     }
     private GetReliquaryRecommendationRsp() {
-      reliquaryList_ = emptyList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.class);
-      elementReliquaryList_ = emptyList(emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.class);
+      reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.class);
+      elementReliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -176,8 +176,8 @@ public final class GetReliquaryRecommendationRspOuterClass extends com.google.pr
 
     private int bitField0_;
     public static final int RELIQUARY_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse> reliquaryList_ =
-        emptyList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse> reliquaryList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.class);
     /**
      * <code>repeated .GameplayRecommendationReliquaryResponse reliquary_list = 1;</code>
      */
@@ -283,8 +283,8 @@ public final class GetReliquaryRecommendationRspOuterClass extends com.google.pr
     }
 
     public static final int ELEMENT_RELIQUARY_LIST_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse> elementReliquaryList_ =
-        emptyList(emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse> elementReliquaryList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.class);
     /**
      * <code>repeated .GameplayRecommendationElementReliquaryResponse element_reliquary_list = 12;</code>
      */
@@ -673,7 +673,7 @@ public final class GetReliquaryRecommendationRspOuterClass extends com.google.pr
         super.clear();
         bitField0_ = 0;
         if (reliquaryListBuilder_ == null) {
-          reliquaryList_ = emptyList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.class);
+          reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.class);
         } else {
           reliquaryList_ = null;
           reliquaryListBuilder_.clear();
@@ -687,7 +687,7 @@ public final class GetReliquaryRecommendationRspOuterClass extends com.google.pr
         }
         retcode_ = 0;
         if (elementReliquaryListBuilder_ == null) {
-          elementReliquaryList_ = emptyList(emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.class);
+          elementReliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.class);
         } else {
           elementReliquaryList_ = null;
           elementReliquaryListBuilder_.clear();
@@ -750,7 +750,7 @@ public final class GetReliquaryRecommendationRspOuterClass extends com.google.pr
           reliquaryList_.makeImmutable();
           result.reliquaryList_ = reliquaryList_;
         } else {
-          result.reliquaryList_ = reliquaryListBuilder_.buildProtobufList();
+          result.reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(reliquaryListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -766,7 +766,7 @@ public final class GetReliquaryRecommendationRspOuterClass extends com.google.pr
           elementReliquaryList_.makeImmutable();
           result.elementReliquaryList_ = elementReliquaryList_;
         } else {
-          result.elementReliquaryList_ = elementReliquaryListBuilder_.buildProtobufList();
+          result.elementReliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(elementReliquaryListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -951,11 +951,11 @@ public final class GetReliquaryRecommendationRspOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse> reliquaryList_ =
-          emptyList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse> reliquaryList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.class);
       private void ensureReliquaryListIsMutable() {
         if (!reliquaryList_.isModifiable()) {
-          reliquaryList_ = makeMutableCopy(reliquaryList_);
+          reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(reliquaryList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1073,7 +1073,7 @@ public final class GetReliquaryRecommendationRspOuterClass extends com.google.pr
       public Builder addAllReliquaryList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse> values) {
         if (reliquaryListBuilder_ == null) {
-          reliquaryList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               reliquaryList_, values);
         } else {
           reliquaryListBuilder_.addAllMessages(values);
@@ -1089,7 +1089,7 @@ public final class GetReliquaryRecommendationRspOuterClass extends com.google.pr
        */
       public Builder clearReliquaryList() {
         if (reliquaryListBuilder_ == null) {
-          reliquaryList_ = emptyList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.class);
+          reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.class);
         } else {
           reliquaryListBuilder_.clear();
         }
@@ -1377,11 +1377,11 @@ public final class GetReliquaryRecommendationRspOuterClass extends com.google.pr
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse> elementReliquaryList_ =
-          emptyList(emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse> elementReliquaryList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.class);
       private void ensureElementReliquaryListIsMutable() {
         if (!elementReliquaryList_.isModifiable()) {
-          elementReliquaryList_ = makeMutableCopy(elementReliquaryList_);
+          elementReliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(elementReliquaryList_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1499,7 +1499,7 @@ public final class GetReliquaryRecommendationRspOuterClass extends com.google.pr
       public Builder addAllElementReliquaryList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse> values) {
         if (elementReliquaryListBuilder_ == null) {
-          elementReliquaryList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          elementReliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               elementReliquaryList_, values);
         } else {
           elementReliquaryListBuilder_.addAllMessages(values);
@@ -1515,7 +1515,7 @@ public final class GetReliquaryRecommendationRspOuterClass extends com.google.pr
        */
       public Builder clearElementReliquaryList() {
         if (elementReliquaryListBuilder_ == null) {
-          elementReliquaryList_ = emptyList(emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.class);
+          elementReliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryResponseOuterClass.GameplayRecommendationElementReliquaryResponse.class);
         } else {
           elementReliquaryListBuilder_.clear();
         }

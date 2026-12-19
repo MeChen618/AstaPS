@@ -88,7 +88,7 @@ public final class FlightActivityDetailInfoOuterClass extends com.google.protobu
       super(builder);
     }
     private FlightActivityDetailInfo() {
-      dailyRecordList_ = emptyList(emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord.class);
+      dailyRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -111,8 +111,8 @@ public final class FlightActivityDetailInfoOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int DAILY_RECORD_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord> dailyRecordList_ =
-        emptyList(emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord> dailyRecordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord.class);
     /**
      * <code>repeated .FlightDailyRecord daily_record_list = 1;</code>
      */
@@ -406,7 +406,7 @@ public final class FlightActivityDetailInfoOuterClass extends com.google.protobu
         super.clear();
         bitField0_ = 0;
         if (dailyRecordListBuilder_ == null) {
-          dailyRecordList_ = emptyList(emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord.class);
+          dailyRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord.class);
         } else {
           dailyRecordList_ = null;
           dailyRecordListBuilder_.clear();
@@ -453,7 +453,7 @@ public final class FlightActivityDetailInfoOuterClass extends com.google.protobu
           dailyRecordList_.makeImmutable();
           result.dailyRecordList_ = dailyRecordList_;
         } else {
-          result.dailyRecordList_ = dailyRecordListBuilder_.buildProtobufList();
+          result.dailyRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dailyRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -578,11 +578,11 @@ public final class FlightActivityDetailInfoOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord> dailyRecordList_ =
-          emptyList(emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord> dailyRecordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord.class);
       private void ensureDailyRecordListIsMutable() {
         if (!dailyRecordList_.isModifiable()) {
-          dailyRecordList_ = makeMutableCopy(dailyRecordList_);
+          dailyRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dailyRecordList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -700,7 +700,7 @@ public final class FlightActivityDetailInfoOuterClass extends com.google.protobu
       public Builder addAllDailyRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord> values) {
         if (dailyRecordListBuilder_ == null) {
-          dailyRecordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dailyRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dailyRecordList_, values);
         } else {
           dailyRecordListBuilder_.addAllMessages(values);
@@ -716,7 +716,7 @@ public final class FlightActivityDetailInfoOuterClass extends com.google.protobu
        */
       public Builder clearDailyRecordList() {
         if (dailyRecordListBuilder_ == null) {
-          dailyRecordList_ = emptyList(emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord.class);
+          dailyRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord.class);
         } else {
           dailyRecordListBuilder_.clear();
         }

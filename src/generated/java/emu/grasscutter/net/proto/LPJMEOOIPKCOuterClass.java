@@ -109,7 +109,7 @@ public final class LPJMEOOIPKCOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private LPJMEOOIPKC() {
-      gNGPEGENLCN_ = emptyList(emu.grasscutter.net.proto.EPHDJPNHNHGOuterClass.EPHDJPNHNHG.class);
+      gNGPEGENLCN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EPHDJPNHNHGOuterClass.EPHDJPNHNHG.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -132,8 +132,8 @@ public final class LPJMEOOIPKCOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int GNGPEGENLCN_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EPHDJPNHNHGOuterClass.EPHDJPNHNHG> gNGPEGENLCN_ =
-        emptyList(emu.grasscutter.net.proto.EPHDJPNHNHGOuterClass.EPHDJPNHNHG.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EPHDJPNHNHGOuterClass.EPHDJPNHNHG> gNGPEGENLCN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EPHDJPNHNHGOuterClass.EPHDJPNHNHG.class);
     /**
      * <code>repeated .EPHDJPNHNHG GNGPEGENLCN = 4;</code>
      */
@@ -506,7 +506,7 @@ public final class LPJMEOOIPKCOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         if (gNGPEGENLCNBuilder_ == null) {
-          gNGPEGENLCN_ = emptyList(emu.grasscutter.net.proto.EPHDJPNHNHGOuterClass.EPHDJPNHNHG.class);
+          gNGPEGENLCN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EPHDJPNHNHGOuterClass.EPHDJPNHNHG.class);
         } else {
           gNGPEGENLCN_ = null;
           gNGPEGENLCNBuilder_.clear();
@@ -565,7 +565,7 @@ public final class LPJMEOOIPKCOuterClass extends com.google.protobuf.GeneratedFi
           gNGPEGENLCN_.makeImmutable();
           result.gNGPEGENLCN_ = gNGPEGENLCN_;
         } else {
-          result.gNGPEGENLCN_ = gNGPEGENLCNBuilder_.buildProtobufList();
+          result.gNGPEGENLCN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gNGPEGENLCNBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -709,11 +709,11 @@ public final class LPJMEOOIPKCOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EPHDJPNHNHGOuterClass.EPHDJPNHNHG> gNGPEGENLCN_ =
-          emptyList(emu.grasscutter.net.proto.EPHDJPNHNHGOuterClass.EPHDJPNHNHG.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EPHDJPNHNHGOuterClass.EPHDJPNHNHG> gNGPEGENLCN_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EPHDJPNHNHGOuterClass.EPHDJPNHNHG.class);
       private void ensureGNGPEGENLCNIsMutable() {
         if (!gNGPEGENLCN_.isModifiable()) {
-          gNGPEGENLCN_ = makeMutableCopy(gNGPEGENLCN_);
+          gNGPEGENLCN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gNGPEGENLCN_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -831,7 +831,7 @@ public final class LPJMEOOIPKCOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllGNGPEGENLCN(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EPHDJPNHNHGOuterClass.EPHDJPNHNHG> values) {
         if (gNGPEGENLCNBuilder_ == null) {
-          gNGPEGENLCN_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          gNGPEGENLCN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               gNGPEGENLCN_, values);
         } else {
           gNGPEGENLCNBuilder_.addAllMessages(values);
@@ -847,7 +847,7 @@ public final class LPJMEOOIPKCOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearGNGPEGENLCN() {
         if (gNGPEGENLCNBuilder_ == null) {
-          gNGPEGENLCN_ = emptyList(emu.grasscutter.net.proto.EPHDJPNHNHGOuterClass.EPHDJPNHNHG.class);
+          gNGPEGENLCN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EPHDJPNHNHGOuterClass.EPHDJPNHNHG.class);
         } else {
           gNGPEGENLCNBuilder_.clear();
         }

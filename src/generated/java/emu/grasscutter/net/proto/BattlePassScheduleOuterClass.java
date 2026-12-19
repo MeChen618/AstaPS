@@ -201,9 +201,9 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private BattlePassSchedule() {
-      RewardPlanOptionList_ = emptyList(emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.class);
+      RewardPlanOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.class);
       unlockStatus_ = 0;
-      rewardTakenList_ = emptyList(emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.class);
+      rewardTakenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -327,8 +327,8 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int _REWARD_PLAN_OPTION_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption> RewardPlanOptionList_ =
-        emptyList(emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption> RewardPlanOptionList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.class);
     /**
      * <code>repeated ._BattlePassRewardPlanOption _reward_plan_option_list = 6;</code>
      */
@@ -473,8 +473,8 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int REWARD_TAKEN_LIST_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag> rewardTakenList_ =
-        emptyList(emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag> rewardTakenList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.class);
     /**
      * <code>repeated .BattlePassRewardTag reward_taken_list = 15;</code>
      */
@@ -917,7 +917,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
           productInfoBuilder_ = null;
         }
         if (RewardPlanOptionListBuilder_ == null) {
-          RewardPlanOptionList_ = emptyList(emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.class);
+          RewardPlanOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.class);
         } else {
           RewardPlanOptionList_ = null;
           RewardPlanOptionListBuilder_.clear();
@@ -932,7 +932,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         scheduleId_ = 0;
         level_ = 0;
         if (rewardTakenListBuilder_ == null) {
-          rewardTakenList_ = emptyList(emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.class);
+          rewardTakenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.class);
         } else {
           rewardTakenList_ = null;
           rewardTakenListBuilder_.clear();
@@ -1001,7 +1001,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
           RewardPlanOptionList_.makeImmutable();
           result.RewardPlanOptionList_ = RewardPlanOptionList_;
         } else {
-          result.RewardPlanOptionList_ = RewardPlanOptionListBuilder_.buildProtobufList();
+          result.RewardPlanOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(RewardPlanOptionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -1041,7 +1041,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
           rewardTakenList_.makeImmutable();
           result.rewardTakenList_ = rewardTakenList_;
         } else {
-          result.rewardTakenList_ = rewardTakenListBuilder_.buildProtobufList();
+          result.rewardTakenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rewardTakenListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1638,11 +1638,11 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         bitField0_ |= 0x00000002;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption> RewardPlanOptionList_ =
-          emptyList(emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption> RewardPlanOptionList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.class);
       private void ensureRewardPlanOptionListIsMutable() {
         if (!RewardPlanOptionList_.isModifiable()) {
-          RewardPlanOptionList_ = makeMutableCopy(RewardPlanOptionList_);
+          RewardPlanOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(RewardPlanOptionList_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1760,7 +1760,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       public Builder addAllRewardPlanOptionList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption> values) {
         if (RewardPlanOptionListBuilder_ == null) {
-          RewardPlanOptionList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          RewardPlanOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               RewardPlanOptionList_, values);
         } else {
           RewardPlanOptionListBuilder_.addAllMessages(values);
@@ -1776,7 +1776,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearRewardPlanOptionList() {
         if (RewardPlanOptionListBuilder_ == null) {
-          RewardPlanOptionList_ = emptyList(emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.class);
+          RewardPlanOptionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.class);
         } else {
           RewardPlanOptionListBuilder_.clear();
         }
@@ -2148,11 +2148,11 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag> rewardTakenList_ =
-          emptyList(emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag> rewardTakenList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.class);
       private void ensureRewardTakenListIsMutable() {
         if (!rewardTakenList_.isModifiable()) {
-          rewardTakenList_ = makeMutableCopy(rewardTakenList_);
+          rewardTakenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(rewardTakenList_);
         }
         bitField0_ |= 0x00004000;
       }
@@ -2270,7 +2270,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
       public Builder addAllRewardTakenList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag> values) {
         if (rewardTakenListBuilder_ == null) {
-          rewardTakenList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          rewardTakenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               rewardTakenList_, values);
         } else {
           rewardTakenListBuilder_.addAllMessages(values);
@@ -2286,7 +2286,7 @@ public final class BattlePassScheduleOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearRewardTakenList() {
         if (rewardTakenListBuilder_ == null) {
-          rewardTakenList_ = emptyList(emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.class);
+          rewardTakenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.class);
         } else {
           rewardTakenListBuilder_.clear();
         }

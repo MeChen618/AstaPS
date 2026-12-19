@@ -92,7 +92,7 @@ public final class ParentQuestInferenceDataNotifyOuterClass extends com.google.p
       super(builder);
     }
     private ParentQuestInferenceDataNotify() {
-      inferencePageList_ = emptyList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.class);
+      inferencePageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -137,8 +137,8 @@ public final class ParentQuestInferenceDataNotifyOuterClass extends com.google.p
     }
 
     public static final int INFERENCE_PAGE_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo> inferencePageList_ =
-        emptyList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo> inferencePageList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.class);
     /**
      * <code>repeated .InferencePageInfo inference_page_list = 10;</code>
      */
@@ -417,7 +417,7 @@ public final class ParentQuestInferenceDataNotifyOuterClass extends com.google.p
         parentQuestId_ = 0;
         aFCOCPJKJMG_ = false;
         if (inferencePageListBuilder_ == null) {
-          inferencePageList_ = emptyList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.class);
+          inferencePageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.class);
         } else {
           inferencePageList_ = null;
           inferencePageListBuilder_.clear();
@@ -470,7 +470,7 @@ public final class ParentQuestInferenceDataNotifyOuterClass extends com.google.p
           inferencePageList_.makeImmutable();
           result.inferencePageList_ = inferencePageList_;
         } else {
-          result.inferencePageList_ = inferencePageListBuilder_.buildProtobufList();
+          result.inferencePageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(inferencePageListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -651,11 +651,11 @@ public final class ParentQuestInferenceDataNotifyOuterClass extends com.google.p
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo> inferencePageList_ =
-          emptyList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo> inferencePageList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.class);
       private void ensureInferencePageListIsMutable() {
         if (!inferencePageList_.isModifiable()) {
-          inferencePageList_ = makeMutableCopy(inferencePageList_);
+          inferencePageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(inferencePageList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -773,7 +773,7 @@ public final class ParentQuestInferenceDataNotifyOuterClass extends com.google.p
       public Builder addAllInferencePageList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo> values) {
         if (inferencePageListBuilder_ == null) {
-          inferencePageList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          inferencePageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               inferencePageList_, values);
         } else {
           inferencePageListBuilder_.addAllMessages(values);
@@ -789,7 +789,7 @@ public final class ParentQuestInferenceDataNotifyOuterClass extends com.google.p
        */
       public Builder clearInferencePageList() {
         if (inferencePageListBuilder_ == null) {
-          inferencePageList_ = emptyList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.class);
+          inferencePageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InferencePageInfoOuterClass.InferencePageInfo.class);
         } else {
           inferencePageListBuilder_.clear();
         }

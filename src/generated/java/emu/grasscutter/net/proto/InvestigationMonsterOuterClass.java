@@ -100,7 +100,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
     }
     private InvestigationMonster() {
       lockState_ = 0;
-      InvestigationMonsterDetailList_ = emptyList(emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.class);
+      InvestigationMonsterDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -280,8 +280,8 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int _INVESTIGATION_MONSTER_DETAIL_LIST_FIELD_NUMBER = 437;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail> InvestigationMonsterDetailList_ =
-        emptyList(emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail> InvestigationMonsterDetailList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.class);
     /**
      * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
      */
@@ -566,7 +566,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
         id_ = 0;
         cityId_ = 0;
         if (InvestigationMonsterDetailListBuilder_ == null) {
-          InvestigationMonsterDetailList_ = emptyList(emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.class);
+          InvestigationMonsterDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.class);
         } else {
           InvestigationMonsterDetailList_ = null;
           InvestigationMonsterDetailListBuilder_.clear();
@@ -623,7 +623,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
           InvestigationMonsterDetailList_.makeImmutable();
           result.InvestigationMonsterDetailList_ = InvestigationMonsterDetailList_;
         } else {
-          result.InvestigationMonsterDetailList_ = InvestigationMonsterDetailListBuilder_.buildProtobufList();
+          result.InvestigationMonsterDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(InvestigationMonsterDetailListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -864,11 +864,11 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail> InvestigationMonsterDetailList_ =
-          emptyList(emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail> InvestigationMonsterDetailList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.class);
       private void ensureInvestigationMonsterDetailListIsMutable() {
         if (!InvestigationMonsterDetailList_.isModifiable()) {
-          InvestigationMonsterDetailList_ = makeMutableCopy(InvestigationMonsterDetailList_);
+          InvestigationMonsterDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(InvestigationMonsterDetailList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -986,7 +986,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
       public Builder addAllInvestigationMonsterDetailList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail> values) {
         if (InvestigationMonsterDetailListBuilder_ == null) {
-          InvestigationMonsterDetailList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          InvestigationMonsterDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               InvestigationMonsterDetailList_, values);
         } else {
           InvestigationMonsterDetailListBuilder_.addAllMessages(values);
@@ -1002,7 +1002,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearInvestigationMonsterDetailList() {
         if (InvestigationMonsterDetailListBuilder_ == null) {
-          InvestigationMonsterDetailList_ = emptyList(emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.class);
+          InvestigationMonsterDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.class);
         } else {
           InvestigationMonsterDetailListBuilder_.clear();
         }

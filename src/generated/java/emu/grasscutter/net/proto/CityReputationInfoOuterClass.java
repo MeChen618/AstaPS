@@ -176,8 +176,8 @@ public final class CityReputationInfoOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private CityReputationInfo() {
-      jLNLAMCLMBE_ = emptyIntList();
-      takenLevelRewardList_ = emptyIntList();
+      jLNLAMCLMBE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      takenLevelRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -312,9 +312,8 @@ public final class CityReputationInfoOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int JLNLAMCLMBE_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList jLNLAMCLMBE_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList jLNLAMCLMBE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 JLNLAMCLMBE = 9;</code>
      * @return A list containing the jLNLAMCLMBE.
@@ -421,9 +420,8 @@ public final class CityReputationInfoOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int TAKEN_LEVEL_REWARD_LIST_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList takenLevelRewardList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList takenLevelRewardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 taken_level_reward_list = 14;</code>
      * @return A list containing the takenLevelRewardList.
@@ -831,7 +829,7 @@ public final class CityReputationInfoOuterClass extends com.google.protobuf.Gene
         }
         TransformLevelRewardList_ = 0;
         level_ = 0;
-        jLNLAMCLMBE_ = emptyIntList();
+        jLNLAMCLMBE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         exp_ = 0;
         requestInfo_ = null;
         if (requestInfoBuilder_ != null) {
@@ -843,7 +841,7 @@ public final class CityReputationInfoOuterClass extends com.google.protobuf.Gene
           exploreInfoBuilder_.dispose();
           exploreInfoBuilder_ = null;
         }
-        takenLevelRewardList_ = emptyIntList();
+        takenLevelRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -1494,10 +1492,10 @@ public final class CityReputationInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList jLNLAMCLMBE_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList jLNLAMCLMBE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureJLNLAMCLMBEIsMutable(int capacity) {
         if (!jLNLAMCLMBE_.isModifiable()) {
-          jLNLAMCLMBE_ = makeMutableCopy(jLNLAMCLMBE_, capacity);
+          jLNLAMCLMBE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(jLNLAMCLMBE_, capacity);
         }
         bitField0_ |= 0x00000100;
       }
@@ -1572,7 +1570,7 @@ public final class CityReputationInfoOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearJLNLAMCLMBE() {
-        jLNLAMCLMBE_ = emptyIntList();
+        jLNLAMCLMBE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
@@ -1866,10 +1864,10 @@ public final class CityReputationInfoOuterClass extends com.google.protobuf.Gene
         bitField0_ |= 0x00000008;
       }
 
-      private com.google.protobuf.Internal.IntList takenLevelRewardList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList takenLevelRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTakenLevelRewardListIsMutable(int capacity) {
         if (!takenLevelRewardList_.isModifiable()) {
-          takenLevelRewardList_ = makeMutableCopy(takenLevelRewardList_, capacity);
+          takenLevelRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(takenLevelRewardList_, capacity);
         }
         bitField0_ |= 0x00000400;
       }
@@ -1944,7 +1942,7 @@ public final class CityReputationInfoOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearTakenLevelRewardList() {
-        takenLevelRewardList_ = emptyIntList();
+        takenLevelRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;

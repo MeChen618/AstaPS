@@ -287,7 +287,7 @@ public final class MEOLFMGJKNEOuterClass extends com.google.protobuf.GeneratedFi
       LevelName_ = "";
       status_ = 0;
       mCDDHOOHFGL_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
       oCGIAHMJHAJ_ = "";
       iKIHJPMEAHO_ = 0;
       ePNMBDHCHAP_ = 0;
@@ -428,7 +428,7 @@ public final class MEOLFMGJKNEOuterClass extends com.google.protobuf.GeneratedFi
     public static final int MCDDHOOHFGL_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList mCDDHOOHFGL_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
     /**
      * <code>repeated string MCDDHOOHFGL = 6;</code>
      * @return A list containing the mCDDHOOHFGL.
@@ -1270,7 +1270,7 @@ public final class MEOLFMGJKNEOuterClass extends com.google.protobuf.GeneratedFi
         status_ = 0;
         mIAPLCNKADJ_ = 0L;
         mCDDHOOHFGL_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         lHCGCHACAAC_ = false;
         pMHJKBINNLC_ = null;
         if (pMHJKBINNLCBuilder_ != null) {
@@ -1966,7 +1966,7 @@ public final class MEOLFMGJKNEOuterClass extends com.google.protobuf.GeneratedFi
       }
 
       private com.google.protobuf.LazyStringArrayList mCDDHOOHFGL_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
       private void ensureMCDDHOOHFGLIsMutable() {
         if (!mCDDHOOHFGL_.isModifiable()) {
           mCDDHOOHFGL_ = new com.google.protobuf.LazyStringArrayList(mCDDHOOHFGL_);
@@ -2055,7 +2055,7 @@ public final class MEOLFMGJKNEOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearMCDDHOOHFGL() {
         mCDDHOOHFGL_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         bitField0_ = (bitField0_ & ~0x00001000);;
         onChanged();
         return this;

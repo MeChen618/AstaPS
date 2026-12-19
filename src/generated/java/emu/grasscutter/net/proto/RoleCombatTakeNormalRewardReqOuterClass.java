@@ -90,8 +90,8 @@ public final class RoleCombatTakeNormalRewardReqOuterClass extends com.google.pr
       super(builder);
     }
     private RoleCombatTakeNormalRewardReq() {
-      rewardLevelList_ = emptyIntList();
-      tarotRewardLevelList_ = emptyIntList();
+      rewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      tarotRewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -114,9 +114,8 @@ public final class RoleCombatTakeNormalRewardReqOuterClass extends com.google.pr
 
     private int bitField0_;
     public static final int REWARD_LEVEL_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList rewardLevelList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList rewardLevelList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 reward_level_list = 2;</code>
      * @return A list containing the rewardLevelList.
@@ -144,9 +143,8 @@ public final class RoleCombatTakeNormalRewardReqOuterClass extends com.google.pr
     private int rewardLevelListMemoizedSerializedSize = -1;
 
     public static final int TAROT_REWARD_LEVEL_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList tarotRewardLevelList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList tarotRewardLevelList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 tarot_reward_level_list = 13;</code>
      * @return A list containing the tarotRewardLevelList.
@@ -416,8 +414,8 @@ public final class RoleCombatTakeNormalRewardReqOuterClass extends com.google.pr
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        rewardLevelList_ = emptyIntList();
-        tarotRewardLevelList_ = emptyIntList();
+        rewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        tarotRewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -572,10 +570,10 @@ public final class RoleCombatTakeNormalRewardReqOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList rewardLevelList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList rewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureRewardLevelListIsMutable(int capacity) {
         if (!rewardLevelList_.isModifiable()) {
-          rewardLevelList_ = makeMutableCopy(rewardLevelList_, capacity);
+          rewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(rewardLevelList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -650,16 +648,16 @@ public final class RoleCombatTakeNormalRewardReqOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearRewardLevelList() {
-        rewardLevelList_ = emptyIntList();
+        rewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList tarotRewardLevelList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList tarotRewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTarotRewardLevelListIsMutable(int capacity) {
         if (!tarotRewardLevelList_.isModifiable()) {
-          tarotRewardLevelList_ = makeMutableCopy(tarotRewardLevelList_, capacity);
+          tarotRewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(tarotRewardLevelList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -734,7 +732,7 @@ public final class RoleCombatTakeNormalRewardReqOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearTarotRewardLevelList() {
-        tarotRewardLevelList_ = emptyIntList();
+        tarotRewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

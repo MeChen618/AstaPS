@@ -120,9 +120,9 @@ public final class MiracleRingDeliverItemReqOuterClass extends com.google.protob
       super(builder);
     }
     private MiracleRingDeliverItemReq() {
-      foodWeaponGuidList_ = emptyLongList();
+      foodWeaponGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       opType_ = 0;
-      itemParamList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -167,9 +167,8 @@ public final class MiracleRingDeliverItemReqOuterClass extends com.google.protob
     }
 
     public static final int FOOD_WEAPON_GUID_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList foodWeaponGuidList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList foodWeaponGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 food_weapon_guid_list = 6;</code>
      * @return A list containing the foodWeaponGuidList.
@@ -215,8 +214,8 @@ public final class MiracleRingDeliverItemReqOuterClass extends com.google.protob
     }
 
     public static final int ITEM_PARAM_LIST_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam item_param_list = 12;</code>
      */
@@ -531,10 +530,10 @@ public final class MiracleRingDeliverItemReqOuterClass extends com.google.protob
         bitField0_ = 0;
         gadgetId_ = 0;
         gadgetEntityId_ = 0;
-        foodWeaponGuidList_ = emptyLongList();
+        foodWeaponGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         opType_ = 0;
         if (itemParamListBuilder_ == null) {
-          itemParamList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemParamList_ = null;
           itemParamListBuilder_.clear();
@@ -595,7 +594,7 @@ public final class MiracleRingDeliverItemReqOuterClass extends com.google.protob
           itemParamList_.makeImmutable();
           result.itemParamList_ = itemParamList_;
         } else {
-          result.itemParamList_ = itemParamListBuilder_.buildProtobufList();
+          result.itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemParamListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -812,10 +811,10 @@ public final class MiracleRingDeliverItemReqOuterClass extends com.google.protob
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList foodWeaponGuidList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList foodWeaponGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureFoodWeaponGuidListIsMutable(int capacity) {
         if (!foodWeaponGuidList_.isModifiable()) {
-          foodWeaponGuidList_ = makeMutableCopy(foodWeaponGuidList_, capacity);
+          foodWeaponGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(foodWeaponGuidList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -890,7 +889,7 @@ public final class MiracleRingDeliverItemReqOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearFoodWeaponGuidList() {
-        foodWeaponGuidList_ = emptyLongList();
+        foodWeaponGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
@@ -948,11 +947,11 @@ public final class MiracleRingDeliverItemReqOuterClass extends com.google.protob
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureItemParamListIsMutable() {
         if (!itemParamList_.isModifiable()) {
-          itemParamList_ = makeMutableCopy(itemParamList_);
+          itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(itemParamList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1070,7 +1069,7 @@ public final class MiracleRingDeliverItemReqOuterClass extends com.google.protob
       public Builder addAllItemParamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (itemParamListBuilder_ == null) {
-          itemParamList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               itemParamList_, values);
         } else {
           itemParamListBuilder_.addAllMessages(values);
@@ -1086,7 +1085,7 @@ public final class MiracleRingDeliverItemReqOuterClass extends com.google.protob
        */
       public Builder clearItemParamList() {
         if (itemParamListBuilder_ == null) {
-          itemParamList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemParamListBuilder_.clear();
         }

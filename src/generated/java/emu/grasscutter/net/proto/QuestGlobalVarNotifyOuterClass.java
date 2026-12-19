@@ -80,7 +80,7 @@ public final class QuestGlobalVarNotifyOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private QuestGlobalVarNotify() {
-      varList_ = emptyList(emu.grasscutter.net.proto.QuestGlobalVarOuterClass.QuestGlobalVar.class);
+      varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.QuestGlobalVarOuterClass.QuestGlobalVar.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class QuestGlobalVarNotifyOuterClass extends com.google.protobuf.Ge
 
     private int bitField0_;
     public static final int VAR_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.QuestGlobalVarOuterClass.QuestGlobalVar> varList_ =
-        emptyList(emu.grasscutter.net.proto.QuestGlobalVarOuterClass.QuestGlobalVar.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.QuestGlobalVarOuterClass.QuestGlobalVar> varList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.QuestGlobalVarOuterClass.QuestGlobalVar.class);
     /**
      * <code>repeated .QuestGlobalVar var_list = 7;</code>
      */
@@ -358,7 +358,7 @@ public final class QuestGlobalVarNotifyOuterClass extends com.google.protobuf.Ge
         super.clear();
         bitField0_ = 0;
         if (varListBuilder_ == null) {
-          varList_ = emptyList(emu.grasscutter.net.proto.QuestGlobalVarOuterClass.QuestGlobalVar.class);
+          varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.QuestGlobalVarOuterClass.QuestGlobalVar.class);
         } else {
           varList_ = null;
           varListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class QuestGlobalVarNotifyOuterClass extends com.google.protobuf.Ge
           varList_.makeImmutable();
           result.varList_ = varList_;
         } else {
-          result.varList_ = varListBuilder_.buildProtobufList();
+          result.varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(varListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class QuestGlobalVarNotifyOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.QuestGlobalVarOuterClass.QuestGlobalVar> varList_ =
-          emptyList(emu.grasscutter.net.proto.QuestGlobalVarOuterClass.QuestGlobalVar.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.QuestGlobalVarOuterClass.QuestGlobalVar> varList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.QuestGlobalVarOuterClass.QuestGlobalVar.class);
       private void ensureVarListIsMutable() {
         if (!varList_.isModifiable()) {
-          varList_ = makeMutableCopy(varList_);
+          varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(varList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class QuestGlobalVarNotifyOuterClass extends com.google.protobuf.Ge
       public Builder addAllVarList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.QuestGlobalVarOuterClass.QuestGlobalVar> values) {
         if (varListBuilder_ == null) {
-          varList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               varList_, values);
         } else {
           varListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class QuestGlobalVarNotifyOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearVarList() {
         if (varListBuilder_ == null) {
-          varList_ = emptyList(emu.grasscutter.net.proto.QuestGlobalVarOuterClass.QuestGlobalVar.class);
+          varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.QuestGlobalVarOuterClass.QuestGlobalVar.class);
         } else {
           varListBuilder_.clear();
         }

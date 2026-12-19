@@ -98,7 +98,7 @@ public final class GetAllMailRspOuterClass extends com.google.protobuf.Generated
       super(builder);
     }
     private GetAllMailRsp() {
-      mailList_ = emptyList(emu.grasscutter.net.proto.MailDataOuterClass.MailData.class);
+      mailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MailDataOuterClass.MailData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -132,8 +132,8 @@ public final class GetAllMailRspOuterClass extends com.google.protobuf.Generated
     }
 
     public static final int MAIL_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MailDataOuterClass.MailData> mailList_ =
-        emptyList(emu.grasscutter.net.proto.MailDataOuterClass.MailData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MailDataOuterClass.MailData> mailList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MailDataOuterClass.MailData.class);
     /**
      * <code>repeated .MailData mail_list = 8;</code>
      */
@@ -445,7 +445,7 @@ public final class GetAllMailRspOuterClass extends com.google.protobuf.Generated
         bitField0_ = 0;
         isTruncated_ = false;
         if (mailListBuilder_ == null) {
-          mailList_ = emptyList(emu.grasscutter.net.proto.MailDataOuterClass.MailData.class);
+          mailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MailDataOuterClass.MailData.class);
         } else {
           mailList_ = null;
           mailListBuilder_.clear();
@@ -496,7 +496,7 @@ public final class GetAllMailRspOuterClass extends com.google.protobuf.Generated
           mailList_.makeImmutable();
           result.mailList_ = mailList_;
         } else {
-          result.mailList_ = mailListBuilder_.buildProtobufList();
+          result.mailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mailListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -661,11 +661,11 @@ public final class GetAllMailRspOuterClass extends com.google.protobuf.Generated
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MailDataOuterClass.MailData> mailList_ =
-          emptyList(emu.grasscutter.net.proto.MailDataOuterClass.MailData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MailDataOuterClass.MailData> mailList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MailDataOuterClass.MailData.class);
       private void ensureMailListIsMutable() {
         if (!mailList_.isModifiable()) {
-          mailList_ = makeMutableCopy(mailList_);
+          mailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mailList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -783,7 +783,7 @@ public final class GetAllMailRspOuterClass extends com.google.protobuf.Generated
       public Builder addAllMailList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MailDataOuterClass.MailData> values) {
         if (mailListBuilder_ == null) {
-          mailList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          mailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               mailList_, values);
         } else {
           mailListBuilder_.addAllMessages(values);
@@ -799,7 +799,7 @@ public final class GetAllMailRspOuterClass extends com.google.protobuf.Generated
        */
       public Builder clearMailList() {
         if (mailListBuilder_ == null) {
-          mailList_ = emptyList(emu.grasscutter.net.proto.MailDataOuterClass.MailData.class);
+          mailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MailDataOuterClass.MailData.class);
         } else {
           mailListBuilder_.clear();
         }

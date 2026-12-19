@@ -81,7 +81,7 @@ public final class AvatarSkillInfoOuterClass extends com.google.protobuf.Generat
       super(builder);
     }
     private AvatarSkillInfo() {
-      fullCdTimeList_ = emptyIntList();
+      fullCdTimeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -115,9 +115,8 @@ public final class AvatarSkillInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int FULL_CD_TIME_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fullCdTimeList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fullCdTimeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 full_cd_time_list = 2;</code>
      * @return A list containing the fullCdTimeList.
@@ -390,7 +389,7 @@ public final class AvatarSkillInfoOuterClass extends com.google.protobuf.Generat
         super.clear();
         bitField0_ = 0;
         passCdTime_ = 0;
-        fullCdTimeList_ = emptyIntList();
+        fullCdTimeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         maxChargeCount_ = 0;
         return this;
       }
@@ -570,10 +569,10 @@ public final class AvatarSkillInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList fullCdTimeList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fullCdTimeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFullCdTimeListIsMutable(int capacity) {
         if (!fullCdTimeList_.isModifiable()) {
-          fullCdTimeList_ = makeMutableCopy(fullCdTimeList_, capacity);
+          fullCdTimeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fullCdTimeList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -648,7 +647,7 @@ public final class AvatarSkillInfoOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearFullCdTimeList() {
-        fullCdTimeList_ = emptyIntList();
+        fullCdTimeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

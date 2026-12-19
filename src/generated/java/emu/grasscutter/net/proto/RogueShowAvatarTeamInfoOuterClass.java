@@ -76,7 +76,7 @@ public final class RogueShowAvatarTeamInfoOuterClass extends com.google.protobuf
       super(builder);
     }
     private RogueShowAvatarTeamInfo() {
-      avatarList_ = emptyList(emu.grasscutter.net.proto.RogueAvatarInfoOuterClass.RogueAvatarInfo.class);
+      avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RogueAvatarInfoOuterClass.RogueAvatarInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class RogueShowAvatarTeamInfoOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int AVATAR_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RogueAvatarInfoOuterClass.RogueAvatarInfo> avatarList_ =
-        emptyList(emu.grasscutter.net.proto.RogueAvatarInfoOuterClass.RogueAvatarInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RogueAvatarInfoOuterClass.RogueAvatarInfo> avatarList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RogueAvatarInfoOuterClass.RogueAvatarInfo.class);
     /**
      * <code>repeated .RogueAvatarInfo avatar_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class RogueShowAvatarTeamInfoOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         if (avatarListBuilder_ == null) {
-          avatarList_ = emptyList(emu.grasscutter.net.proto.RogueAvatarInfoOuterClass.RogueAvatarInfo.class);
+          avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RogueAvatarInfoOuterClass.RogueAvatarInfo.class);
         } else {
           avatarList_ = null;
           avatarListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class RogueShowAvatarTeamInfoOuterClass extends com.google.protobuf
           avatarList_.makeImmutable();
           result.avatarList_ = avatarList_;
         } else {
-          result.avatarList_ = avatarListBuilder_.buildProtobufList();
+          result.avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class RogueShowAvatarTeamInfoOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RogueAvatarInfoOuterClass.RogueAvatarInfo> avatarList_ =
-          emptyList(emu.grasscutter.net.proto.RogueAvatarInfoOuterClass.RogueAvatarInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RogueAvatarInfoOuterClass.RogueAvatarInfo> avatarList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RogueAvatarInfoOuterClass.RogueAvatarInfo.class);
       private void ensureAvatarListIsMutable() {
         if (!avatarList_.isModifiable()) {
-          avatarList_ = makeMutableCopy(avatarList_);
+          avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class RogueShowAvatarTeamInfoOuterClass extends com.google.protobuf
       public Builder addAllAvatarList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RogueAvatarInfoOuterClass.RogueAvatarInfo> values) {
         if (avatarListBuilder_ == null) {
-          avatarList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               avatarList_, values);
         } else {
           avatarListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class RogueShowAvatarTeamInfoOuterClass extends com.google.protobuf
        */
       public Builder clearAvatarList() {
         if (avatarListBuilder_ == null) {
-          avatarList_ = emptyList(emu.grasscutter.net.proto.RogueAvatarInfoOuterClass.RogueAvatarInfo.class);
+          avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RogueAvatarInfoOuterClass.RogueAvatarInfo.class);
         } else {
           avatarListBuilder_.clear();
         }

@@ -106,7 +106,7 @@ public final class BeyondAchievementRuleConfigOuterClass extends com.google.prot
       super(builder);
     }
     private BeyondAchievementRuleConfig() {
-      achievementList_ = emptyList(emu.grasscutter.net.proto.BeyondAchievementConfigOuterClass.BeyondAchievementConfig.class);
+      achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondAchievementConfigOuterClass.BeyondAchievementConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -151,8 +151,8 @@ public final class BeyondAchievementRuleConfigOuterClass extends com.google.prot
     }
 
     public static final int ACHIEVEMENT_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondAchievementConfigOuterClass.BeyondAchievementConfig> achievementList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondAchievementConfigOuterClass.BeyondAchievementConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondAchievementConfigOuterClass.BeyondAchievementConfig> achievementList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondAchievementConfigOuterClass.BeyondAchievementConfig.class);
     /**
      * <code>repeated .BeyondAchievementConfig achievement_list = 4;</code>
      */
@@ -495,7 +495,7 @@ public final class BeyondAchievementRuleConfigOuterClass extends com.google.prot
         gADGBCEDLEG_ = false;
         fEGLGABCHAF_ = 0;
         if (achievementListBuilder_ == null) {
-          achievementList_ = emptyList(emu.grasscutter.net.proto.BeyondAchievementConfigOuterClass.BeyondAchievementConfig.class);
+          achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondAchievementConfigOuterClass.BeyondAchievementConfig.class);
         } else {
           achievementList_ = null;
           achievementListBuilder_.clear();
@@ -551,7 +551,7 @@ public final class BeyondAchievementRuleConfigOuterClass extends com.google.prot
           achievementList_.makeImmutable();
           result.achievementList_ = achievementList_;
         } else {
-          result.achievementList_ = achievementListBuilder_.buildProtobufList();
+          result.achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(achievementListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -768,11 +768,11 @@ public final class BeyondAchievementRuleConfigOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondAchievementConfigOuterClass.BeyondAchievementConfig> achievementList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondAchievementConfigOuterClass.BeyondAchievementConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondAchievementConfigOuterClass.BeyondAchievementConfig> achievementList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondAchievementConfigOuterClass.BeyondAchievementConfig.class);
       private void ensureAchievementListIsMutable() {
         if (!achievementList_.isModifiable()) {
-          achievementList_ = makeMutableCopy(achievementList_);
+          achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(achievementList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -890,7 +890,7 @@ public final class BeyondAchievementRuleConfigOuterClass extends com.google.prot
       public Builder addAllAchievementList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondAchievementConfigOuterClass.BeyondAchievementConfig> values) {
         if (achievementListBuilder_ == null) {
-          achievementList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               achievementList_, values);
         } else {
           achievementListBuilder_.addAllMessages(values);
@@ -906,7 +906,7 @@ public final class BeyondAchievementRuleConfigOuterClass extends com.google.prot
        */
       public Builder clearAchievementList() {
         if (achievementListBuilder_ == null) {
-          achievementList_ = emptyList(emu.grasscutter.net.proto.BeyondAchievementConfigOuterClass.BeyondAchievementConfig.class);
+          achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondAchievementConfigOuterClass.BeyondAchievementConfig.class);
         } else {
           achievementListBuilder_.clear();
         }

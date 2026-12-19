@@ -1585,9 +1585,9 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue);
       super(builder);
     }
     private DungeonSettleNotify() {
-      failCondList_ = emptyIntList();
-      exhibitionInfoList_ = emptyList(emu.grasscutter.net.proto.DungeonSettleExhibitionInfoOuterClass.DungeonSettleExhibitionInfo.class);
-      playerUidList_ = emptyIntList();
+      failCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      exhibitionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonSettleExhibitionInfoOuterClass.DungeonSettleExhibitionInfo.class);
+      playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -1869,9 +1869,8 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue);
     }
 
     public static final int FAIL_COND_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList failCondList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList failCondList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 fail_cond_list = 3;</code>
      * @return A list containing the failCondList.
@@ -1990,8 +1989,8 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
     }
 
     public static final int EXHIBITION_INFO_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DungeonSettleExhibitionInfoOuterClass.DungeonSettleExhibitionInfo> exhibitionInfoList_ =
-        emptyList(emu.grasscutter.net.proto.DungeonSettleExhibitionInfoOuterClass.DungeonSettleExhibitionInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DungeonSettleExhibitionInfoOuterClass.DungeonSettleExhibitionInfo> exhibitionInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonSettleExhibitionInfoOuterClass.DungeonSettleExhibitionInfo.class);
     /**
      * <code>repeated .DungeonSettleExhibitionInfo exhibition_info_list = 8;</code>
      */
@@ -2041,9 +2040,8 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
     }
 
     public static final int PLAYER_UID_LIST_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList playerUidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList playerUidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 player_uid_list = 9;</code>
      * @return A list containing the playerUidList.
@@ -7530,17 +7528,17 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         bitField3_ = 0;
         useTime_ = 0;
         result_ = 0;
-        failCondList_ = emptyIntList();
+        failCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         internalGetMutableStrengthenPointDataMap().clear();
         dungeonId_ = 0;
         if (exhibitionInfoListBuilder_ == null) {
-          exhibitionInfoList_ = emptyList(emu.grasscutter.net.proto.DungeonSettleExhibitionInfoOuterClass.DungeonSettleExhibitionInfo.class);
+          exhibitionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonSettleExhibitionInfoOuterClass.DungeonSettleExhibitionInfo.class);
         } else {
           exhibitionInfoList_ = null;
           exhibitionInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000020);;
-        playerUidList_ = emptyIntList();
+        playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         createPlayerUid_ = 0;
         closeTime_ = 0;
         isSuccess_ = false;
@@ -7885,7 +7883,7 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
           exhibitionInfoList_.makeImmutable();
           result.exhibitionInfoList_ = exhibitionInfoList_;
         } else {
-          result.exhibitionInfoList_ = exhibitionInfoListBuilder_.buildProtobufList();
+          result.exhibitionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(exhibitionInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -9619,10 +9617,10 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList failCondList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList failCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFailCondListIsMutable(int capacity) {
         if (!failCondList_.isModifiable()) {
-          failCondList_ = makeMutableCopy(failCondList_, capacity);
+          failCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(failCondList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -9697,7 +9695,7 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
        * @return This builder for chaining.
        */
       public Builder clearFailCondList() {
-        failCondList_ = emptyIntList();
+        failCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
@@ -9890,11 +9888,11 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DungeonSettleExhibitionInfoOuterClass.DungeonSettleExhibitionInfo> exhibitionInfoList_ =
-          emptyList(emu.grasscutter.net.proto.DungeonSettleExhibitionInfoOuterClass.DungeonSettleExhibitionInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DungeonSettleExhibitionInfoOuterClass.DungeonSettleExhibitionInfo> exhibitionInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonSettleExhibitionInfoOuterClass.DungeonSettleExhibitionInfo.class);
       private void ensureExhibitionInfoListIsMutable() {
         if (!exhibitionInfoList_.isModifiable()) {
-          exhibitionInfoList_ = makeMutableCopy(exhibitionInfoList_);
+          exhibitionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(exhibitionInfoList_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -10012,7 +10010,7 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
       public Builder addAllExhibitionInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DungeonSettleExhibitionInfoOuterClass.DungeonSettleExhibitionInfo> values) {
         if (exhibitionInfoListBuilder_ == null) {
-          exhibitionInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          exhibitionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               exhibitionInfoList_, values);
         } else {
           exhibitionInfoListBuilder_.addAllMessages(values);
@@ -10028,7 +10026,7 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
        */
       public Builder clearExhibitionInfoList() {
         if (exhibitionInfoListBuilder_ == null) {
-          exhibitionInfoList_ = emptyList(emu.grasscutter.net.proto.DungeonSettleExhibitionInfoOuterClass.DungeonSettleExhibitionInfo.class);
+          exhibitionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonSettleExhibitionInfoOuterClass.DungeonSettleExhibitionInfo.class);
         } else {
           exhibitionInfoListBuilder_.clear();
         }
@@ -10124,10 +10122,10 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         return exhibitionInfoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList playerUidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePlayerUidListIsMutable(int capacity) {
         if (!playerUidList_.isModifiable()) {
-          playerUidList_ = makeMutableCopy(playerUidList_, capacity);
+          playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(playerUidList_, capacity);
         }
         bitField0_ |= 0x00000040;
       }
@@ -10202,7 +10200,7 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
        * @return This builder for chaining.
        */
       public Builder clearPlayerUidList() {
-        playerUidList_ = emptyIntList();
+        playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;

@@ -493,18 +493,18 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
       super(builder);
     }
     private SceneAvatarInfo() {
-      equipIdList_ = emptyIntList();
-      talentIdList_ = emptyIntList();
-      reliquaryList_ = emptyList(emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo.class);
-      inherentProudSkillList_ = emptyIntList();
-      serverBuffList_ = emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
-      teamResonanceList_ = emptyIntList();
-      CostumeSetList_ = emptyList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.class);
-      ExpressionList_ = emptyList(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class);
-      SpecialProudSkillList_ = emptyIntList();
-      UnlockedSkillDepotIdList_ = emptyIntList();
-      weaponList_ = emptyList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.class);
-      aBIGPHPOFOI_ = emptyIntList();
+      equipIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      talentIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo.class);
+      inherentProudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
+      teamResonanceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      CostumeSetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.class);
+      ExpressionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class);
+      SpecialProudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      UnlockedSkillDepotIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.class);
+      aBIGPHPOFOI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -585,9 +585,8 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int EQUIP_ID_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList equipIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList equipIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 equip_id_list = 5;</code>
      * @return A list containing the equipIdList.
@@ -626,9 +625,8 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int TALENT_ID_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList talentIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList talentIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 talent_id_list = 7;</code>
      * @return A list containing the talentIdList.
@@ -690,8 +688,8 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int RELIQUARY_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo> reliquaryList_ =
-        emptyList(emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo> reliquaryList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo.class);
     /**
      * <code>repeated .SceneReliquaryInfo reliquary_list = 9;</code>
      */
@@ -752,9 +750,8 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int INHERENT_PROUD_SKILL_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList inherentProudSkillList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList inherentProudSkillList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 inherent_proud_skill_list = 12;</code>
      * @return A list containing the inherentProudSkillList.
@@ -938,8 +935,8 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int SERVER_BUFF_LIST_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> serverBuffList_ =
-        emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> serverBuffList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
     /**
      * <code>repeated .ServerBuff server_buff_list = 15;</code>
      */
@@ -989,9 +986,8 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int TEAM_RESONANCE_LIST_FIELD_NUMBER = 16;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList teamResonanceList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList teamResonanceList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 team_resonance_list = 16;</code>
      * @return A list containing the teamResonanceList.
@@ -1198,8 +1194,8 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int _COSTUME_SET_LIST_FIELD_NUMBER = 27;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo> CostumeSetList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo> CostumeSetList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.class);
     /**
      * <code>repeated ._BeyondCostumeSetInfo _costume_set_list = 27;</code>
      */
@@ -1249,8 +1245,8 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int _EXPRESSION_LIST_FIELD_NUMBER = 28;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> ExpressionList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> ExpressionList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class);
     /**
      * <code>repeated ._BeyondExpressionInfo _expression_list = 28;</code>
      */
@@ -1300,9 +1296,8 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int _SPECIAL_PROUD_SKILL_LIST_FIELD_NUMBER = 29;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList SpecialProudSkillList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList SpecialProudSkillList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 _special_proud_skill_list = 29;</code>
      * @return A list containing the specialProudSkillList.
@@ -1330,9 +1325,8 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
     private int SpecialProudSkillListMemoizedSerializedSize = -1;
 
     public static final int _UNLOCKED_SKILL_DEPOT_ID_LIST_FIELD_NUMBER = 30;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList UnlockedSkillDepotIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList UnlockedSkillDepotIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 _unlocked_skill_depot_id_list = 30;</code>
      * @return A list containing the unlockedSkillDepotIdList.
@@ -1360,8 +1354,8 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
     private int UnlockedSkillDepotIdListMemoizedSerializedSize = -1;
 
     public static final int WEAPON_LIST_FIELD_NUMBER = 31;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> weaponList_ =
-        emptyList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> weaponList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.class);
     /**
      * <code>repeated .SceneWeaponInfo weapon_list = 31;</code>
      */
@@ -1411,9 +1405,8 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int ABIGPHPOFOI_FIELD_NUMBER = 32;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aBIGPHPOFOI_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList aBIGPHPOFOI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 ABIGPHPOFOI = 32;</code>
      * @return A list containing the aBIGPHPOFOI.
@@ -2198,33 +2191,33 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
         avatarId_ = 0;
         guid_ = 0L;
         peerId_ = 0;
-        equipIdList_ = emptyIntList();
+        equipIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         skillDepotId_ = 0;
-        talentIdList_ = emptyIntList();
+        talentIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         weapon_ = null;
         if (weaponBuilder_ != null) {
           weaponBuilder_.dispose();
           weaponBuilder_ = null;
         }
         if (reliquaryListBuilder_ == null) {
-          reliquaryList_ = emptyList(emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo.class);
+          reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo.class);
         } else {
           reliquaryList_ = null;
           reliquaryListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000800);;
         coreProudSkillLevel_ = 0;
-        inherentProudSkillList_ = emptyIntList();
+        inherentProudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         internalGetMutableSkillLevelMap().clear();
         internalGetMutableProudSkillExtraLevelMap().clear();
         if (serverBuffListBuilder_ == null) {
-          serverBuffList_ = emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
+          serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
         } else {
           serverBuffList_ = null;
           serverBuffListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00010000);;
-        teamResonanceList_ = emptyIntList();
+        teamResonanceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         wearingFlycloakId_ = 0;
         bornTime_ = 0;
         costumeId_ = 0;
@@ -2248,29 +2241,29 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
         }
         VoiceId_ = 0;
         if (CostumeSetListBuilder_ == null) {
-          CostumeSetList_ = emptyList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.class);
+          CostumeSetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.class);
         } else {
           CostumeSetList_ = null;
           CostumeSetListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x02000000);;
         if (ExpressionListBuilder_ == null) {
-          ExpressionList_ = emptyList(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class);
+          ExpressionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class);
         } else {
           ExpressionList_ = null;
           ExpressionListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x04000000);;
-        SpecialProudSkillList_ = emptyIntList();
-        UnlockedSkillDepotIdList_ = emptyIntList();
+        SpecialProudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        UnlockedSkillDepotIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (weaponListBuilder_ == null) {
-          weaponList_ = emptyList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.class);
+          weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.class);
         } else {
           weaponList_ = null;
           weaponListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x20000000);;
-        aBIGPHPOFOI_ = emptyIntList();
+        aBIGPHPOFOI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -2362,7 +2355,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
           reliquaryList_.makeImmutable();
           result.reliquaryList_ = reliquaryList_;
         } else {
-          result.reliquaryList_ = reliquaryListBuilder_.buildProtobufList();
+          result.reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(reliquaryListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
@@ -2386,7 +2379,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
           serverBuffList_.makeImmutable();
           result.serverBuffList_ = serverBuffList_;
         } else {
-          result.serverBuffList_ = serverBuffListBuilder_.buildProtobufList();
+          result.serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(serverBuffListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00020000) != 0)) {
@@ -2426,7 +2419,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
           CostumeSetList_.makeImmutable();
           result.CostumeSetList_ = CostumeSetList_;
         } else {
-          result.CostumeSetList_ = CostumeSetListBuilder_.buildProtobufList();
+          result.CostumeSetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(CostumeSetListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x04000000) != 0)) {
@@ -2434,7 +2427,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
           ExpressionList_.makeImmutable();
           result.ExpressionList_ = ExpressionList_;
         } else {
-          result.ExpressionList_ = ExpressionListBuilder_.buildProtobufList();
+          result.ExpressionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ExpressionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x08000000) != 0)) {
@@ -2450,7 +2443,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
           weaponList_.makeImmutable();
           result.weaponList_ = weaponList_;
         } else {
-          result.weaponList_ = weaponListBuilder_.buildProtobufList();
+          result.weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(weaponListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x40000000) != 0)) {
@@ -3207,10 +3200,10 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList equipIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList equipIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEquipIdListIsMutable(int capacity) {
         if (!equipIdList_.isModifiable()) {
-          equipIdList_ = makeMutableCopy(equipIdList_, capacity);
+          equipIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(equipIdList_, capacity);
         }
         bitField0_ |= 0x00000100;
       }
@@ -3285,7 +3278,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearEquipIdList() {
-        equipIdList_ = emptyIntList();
+        equipIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
@@ -3323,10 +3316,10 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList talentIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList talentIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTalentIdListIsMutable(int capacity) {
         if (!talentIdList_.isModifiable()) {
-          talentIdList_ = makeMutableCopy(talentIdList_, capacity);
+          talentIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(talentIdList_, capacity);
         }
         bitField0_ |= 0x00000400;
       }
@@ -3401,7 +3394,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearTalentIdList() {
-        talentIdList_ = emptyIntList();
+        talentIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
@@ -3535,11 +3528,11 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo> reliquaryList_ =
-          emptyList(emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo> reliquaryList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo.class);
       private void ensureReliquaryListIsMutable() {
         if (!reliquaryList_.isModifiable()) {
-          reliquaryList_ = makeMutableCopy(reliquaryList_);
+          reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(reliquaryList_);
         }
         bitField0_ |= 0x00000800;
       }
@@ -3657,7 +3650,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
       public Builder addAllReliquaryList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo> values) {
         if (reliquaryListBuilder_ == null) {
-          reliquaryList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               reliquaryList_, values);
         } else {
           reliquaryListBuilder_.addAllMessages(values);
@@ -3673,7 +3666,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearReliquaryList() {
         if (reliquaryListBuilder_ == null) {
-          reliquaryList_ = emptyList(emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo.class);
+          reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneReliquaryInfoOuterClass.SceneReliquaryInfo.class);
         } else {
           reliquaryListBuilder_.clear();
         }
@@ -3801,10 +3794,10 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList inherentProudSkillList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList inherentProudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureInherentProudSkillListIsMutable(int capacity) {
         if (!inherentProudSkillList_.isModifiable()) {
-          inherentProudSkillList_ = makeMutableCopy(inherentProudSkillList_, capacity);
+          inherentProudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(inherentProudSkillList_, capacity);
         }
         bitField0_ |= 0x00002000;
       }
@@ -3879,7 +3872,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearInherentProudSkillList() {
-        inherentProudSkillList_ = emptyIntList();
+        inherentProudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00002000);
         onChanged();
         return this;
@@ -4137,11 +4130,11 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> serverBuffList_ =
-          emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> serverBuffList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
       private void ensureServerBuffListIsMutable() {
         if (!serverBuffList_.isModifiable()) {
-          serverBuffList_ = makeMutableCopy(serverBuffList_);
+          serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(serverBuffList_);
         }
         bitField0_ |= 0x00010000;
       }
@@ -4259,7 +4252,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
       public Builder addAllServerBuffList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> values) {
         if (serverBuffListBuilder_ == null) {
-          serverBuffList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               serverBuffList_, values);
         } else {
           serverBuffListBuilder_.addAllMessages(values);
@@ -4275,7 +4268,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearServerBuffList() {
         if (serverBuffListBuilder_ == null) {
-          serverBuffList_ = emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
+          serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
         } else {
           serverBuffListBuilder_.clear();
         }
@@ -4371,10 +4364,10 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
         return serverBuffListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList teamResonanceList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList teamResonanceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTeamResonanceListIsMutable(int capacity) {
         if (!teamResonanceList_.isModifiable()) {
-          teamResonanceList_ = makeMutableCopy(teamResonanceList_, capacity);
+          teamResonanceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(teamResonanceList_, capacity);
         }
         bitField0_ |= 0x00020000;
       }
@@ -4449,7 +4442,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearTeamResonanceList() {
-        teamResonanceList_ = emptyIntList();
+        teamResonanceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00020000);
         onChanged();
         return this;
@@ -5063,11 +5056,11 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo> CostumeSetList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo> CostumeSetList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.class);
       private void ensureCostumeSetListIsMutable() {
         if (!CostumeSetList_.isModifiable()) {
-          CostumeSetList_ = makeMutableCopy(CostumeSetList_);
+          CostumeSetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(CostumeSetList_);
         }
         bitField0_ |= 0x02000000;
       }
@@ -5185,7 +5178,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
       public Builder addAllCostumeSetList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo> values) {
         if (CostumeSetListBuilder_ == null) {
-          CostumeSetList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          CostumeSetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               CostumeSetList_, values);
         } else {
           CostumeSetListBuilder_.addAllMessages(values);
@@ -5201,7 +5194,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearCostumeSetList() {
         if (CostumeSetListBuilder_ == null) {
-          CostumeSetList_ = emptyList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.class);
+          CostumeSetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.class);
         } else {
           CostumeSetListBuilder_.clear();
         }
@@ -5297,11 +5290,11 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
         return CostumeSetListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> ExpressionList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> ExpressionList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class);
       private void ensureExpressionListIsMutable() {
         if (!ExpressionList_.isModifiable()) {
-          ExpressionList_ = makeMutableCopy(ExpressionList_);
+          ExpressionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(ExpressionList_);
         }
         bitField0_ |= 0x04000000;
       }
@@ -5419,7 +5412,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
       public Builder addAllExpressionList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> values) {
         if (ExpressionListBuilder_ == null) {
-          ExpressionList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          ExpressionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               ExpressionList_, values);
         } else {
           ExpressionListBuilder_.addAllMessages(values);
@@ -5435,7 +5428,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearExpressionList() {
         if (ExpressionListBuilder_ == null) {
-          ExpressionList_ = emptyList(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class);
+          ExpressionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class);
         } else {
           ExpressionListBuilder_.clear();
         }
@@ -5531,10 +5524,10 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
         return ExpressionListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList SpecialProudSkillList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList SpecialProudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSpecialProudSkillListIsMutable(int capacity) {
         if (!SpecialProudSkillList_.isModifiable()) {
-          SpecialProudSkillList_ = makeMutableCopy(SpecialProudSkillList_, capacity);
+          SpecialProudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(SpecialProudSkillList_, capacity);
         }
         bitField0_ |= 0x08000000;
       }
@@ -5609,16 +5602,16 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearSpecialProudSkillList() {
-        SpecialProudSkillList_ = emptyIntList();
+        SpecialProudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x08000000);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList UnlockedSkillDepotIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList UnlockedSkillDepotIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUnlockedSkillDepotIdListIsMutable(int capacity) {
         if (!UnlockedSkillDepotIdList_.isModifiable()) {
-          UnlockedSkillDepotIdList_ = makeMutableCopy(UnlockedSkillDepotIdList_, capacity);
+          UnlockedSkillDepotIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(UnlockedSkillDepotIdList_, capacity);
         }
         bitField0_ |= 0x10000000;
       }
@@ -5693,17 +5686,17 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearUnlockedSkillDepotIdList() {
-        UnlockedSkillDepotIdList_ = emptyIntList();
+        UnlockedSkillDepotIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x10000000);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> weaponList_ =
-          emptyList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> weaponList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.class);
       private void ensureWeaponListIsMutable() {
         if (!weaponList_.isModifiable()) {
-          weaponList_ = makeMutableCopy(weaponList_);
+          weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(weaponList_);
         }
         bitField0_ |= 0x20000000;
       }
@@ -5821,7 +5814,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
       public Builder addAllWeaponList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> values) {
         if (weaponListBuilder_ == null) {
-          weaponList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               weaponList_, values);
         } else {
           weaponListBuilder_.addAllMessages(values);
@@ -5837,7 +5830,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearWeaponList() {
         if (weaponListBuilder_ == null) {
-          weaponList_ = emptyList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.class);
+          weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.class);
         } else {
           weaponListBuilder_.clear();
         }
@@ -5933,10 +5926,10 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
         return weaponListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList aBIGPHPOFOI_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList aBIGPHPOFOI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureABIGPHPOFOIIsMutable(int capacity) {
         if (!aBIGPHPOFOI_.isModifiable()) {
-          aBIGPHPOFOI_ = makeMutableCopy(aBIGPHPOFOI_, capacity);
+          aBIGPHPOFOI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aBIGPHPOFOI_, capacity);
         }
         bitField0_ |= 0x40000000;
       }
@@ -6011,7 +6004,7 @@ public final class SceneAvatarInfoOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearABIGPHPOFOI() {
-        aBIGPHPOFOI_ = emptyIntList();
+        aBIGPHPOFOI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x40000000);
         onChanged();
         return this;

@@ -80,7 +80,7 @@ public final class AvatarRenameInfoNotifyOuterClass extends com.google.protobuf.
       super(builder);
     }
     private AvatarRenameInfoNotify() {
-      avatarRenameList_ = emptyList(emu.grasscutter.net.proto.AvatarRenameInfoOuterClass.AvatarRenameInfo.class);
+      avatarRenameList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarRenameInfoOuterClass.AvatarRenameInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class AvatarRenameInfoNotifyOuterClass extends com.google.protobuf.
 
     private int bitField0_;
     public static final int AVATAR_RENAME_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AvatarRenameInfoOuterClass.AvatarRenameInfo> avatarRenameList_ =
-        emptyList(emu.grasscutter.net.proto.AvatarRenameInfoOuterClass.AvatarRenameInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AvatarRenameInfoOuterClass.AvatarRenameInfo> avatarRenameList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarRenameInfoOuterClass.AvatarRenameInfo.class);
     /**
      * <code>repeated .AvatarRenameInfo avatar_rename_list = 1;</code>
      */
@@ -358,7 +358,7 @@ public final class AvatarRenameInfoNotifyOuterClass extends com.google.protobuf.
         super.clear();
         bitField0_ = 0;
         if (avatarRenameListBuilder_ == null) {
-          avatarRenameList_ = emptyList(emu.grasscutter.net.proto.AvatarRenameInfoOuterClass.AvatarRenameInfo.class);
+          avatarRenameList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarRenameInfoOuterClass.AvatarRenameInfo.class);
         } else {
           avatarRenameList_ = null;
           avatarRenameListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class AvatarRenameInfoNotifyOuterClass extends com.google.protobuf.
           avatarRenameList_.makeImmutable();
           result.avatarRenameList_ = avatarRenameList_;
         } else {
-          result.avatarRenameList_ = avatarRenameListBuilder_.buildProtobufList();
+          result.avatarRenameList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarRenameListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class AvatarRenameInfoNotifyOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AvatarRenameInfoOuterClass.AvatarRenameInfo> avatarRenameList_ =
-          emptyList(emu.grasscutter.net.proto.AvatarRenameInfoOuterClass.AvatarRenameInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AvatarRenameInfoOuterClass.AvatarRenameInfo> avatarRenameList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarRenameInfoOuterClass.AvatarRenameInfo.class);
       private void ensureAvatarRenameListIsMutable() {
         if (!avatarRenameList_.isModifiable()) {
-          avatarRenameList_ = makeMutableCopy(avatarRenameList_);
+          avatarRenameList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarRenameList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class AvatarRenameInfoNotifyOuterClass extends com.google.protobuf.
       public Builder addAllAvatarRenameList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AvatarRenameInfoOuterClass.AvatarRenameInfo> values) {
         if (avatarRenameListBuilder_ == null) {
-          avatarRenameList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          avatarRenameList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               avatarRenameList_, values);
         } else {
           avatarRenameListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class AvatarRenameInfoNotifyOuterClass extends com.google.protobuf.
        */
       public Builder clearAvatarRenameList() {
         if (avatarRenameListBuilder_ == null) {
-          avatarRenameList_ = emptyList(emu.grasscutter.net.proto.AvatarRenameInfoOuterClass.AvatarRenameInfo.class);
+          avatarRenameList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarRenameInfoOuterClass.AvatarRenameInfo.class);
         } else {
           avatarRenameListBuilder_.clear();
         }

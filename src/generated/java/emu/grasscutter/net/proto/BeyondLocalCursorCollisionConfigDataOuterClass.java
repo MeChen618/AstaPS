@@ -100,7 +100,7 @@ public final class BeyondLocalCursorCollisionConfigDataOuterClass extends com.go
       super(builder);
     }
     private BeyondLocalCursorCollisionConfigData() {
-      cursorColliderList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+      cursorColliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
       collisionName_ = "";
     }
 
@@ -146,8 +146,8 @@ public final class BeyondLocalCursorCollisionConfigDataOuterClass extends com.go
     }
 
     public static final int CURSOR_COLLIDER_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> cursorColliderList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> cursorColliderList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
     /**
      * <code>repeated .BeyondLocalBaseColliderData cursor_collider_list = 3;</code>
      */
@@ -471,7 +471,7 @@ public final class BeyondLocalCursorCollisionConfigDataOuterClass extends com.go
         id_ = 0;
         isActive_ = false;
         if (cursorColliderListBuilder_ == null) {
-          cursorColliderList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+          cursorColliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
         } else {
           cursorColliderList_ = null;
           cursorColliderListBuilder_.clear();
@@ -525,7 +525,7 @@ public final class BeyondLocalCursorCollisionConfigDataOuterClass extends com.go
           cursorColliderList_.makeImmutable();
           result.cursorColliderList_ = cursorColliderList_;
         } else {
-          result.cursorColliderList_ = cursorColliderListBuilder_.buildProtobufList();
+          result.cursorColliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cursorColliderListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -720,11 +720,11 @@ public final class BeyondLocalCursorCollisionConfigDataOuterClass extends com.go
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> cursorColliderList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> cursorColliderList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
       private void ensureCursorColliderListIsMutable() {
         if (!cursorColliderList_.isModifiable()) {
-          cursorColliderList_ = makeMutableCopy(cursorColliderList_);
+          cursorColliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cursorColliderList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -842,7 +842,7 @@ public final class BeyondLocalCursorCollisionConfigDataOuterClass extends com.go
       public Builder addAllCursorColliderList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> values) {
         if (cursorColliderListBuilder_ == null) {
-          cursorColliderList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          cursorColliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               cursorColliderList_, values);
         } else {
           cursorColliderListBuilder_.addAllMessages(values);
@@ -858,7 +858,7 @@ public final class BeyondLocalCursorCollisionConfigDataOuterClass extends com.go
        */
       public Builder clearCursorColliderList() {
         if (cursorColliderListBuilder_ == null) {
-          cursorColliderList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+          cursorColliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
         } else {
           cursorColliderListBuilder_.clear();
         }

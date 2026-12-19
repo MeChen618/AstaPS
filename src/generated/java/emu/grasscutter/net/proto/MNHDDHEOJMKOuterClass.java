@@ -93,8 +93,8 @@ public final class MNHDDHEOJMKOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private MNHDDHEOJMK() {
-      gAEFMCNJBIO_ = emptyIntList();
-      levelInfoList_ = emptyList(emu.grasscutter.net.proto.MGLJGDAFOMKOuterClass.MGLJGDAFOMK.class);
+      gAEFMCNJBIO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MGLJGDAFOMKOuterClass.MGLJGDAFOMK.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -117,9 +117,8 @@ public final class MNHDDHEOJMKOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int GAEFMCNJBIO_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gAEFMCNJBIO_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gAEFMCNJBIO_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 GAEFMCNJBIO = 4;</code>
      * @return A list containing the gAEFMCNJBIO.
@@ -147,8 +146,8 @@ public final class MNHDDHEOJMKOuterClass extends com.google.protobuf.GeneratedFi
     private int gAEFMCNJBIOMemoizedSerializedSize = -1;
 
     public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MGLJGDAFOMKOuterClass.MGLJGDAFOMK> levelInfoList_ =
-        emptyList(emu.grasscutter.net.proto.MGLJGDAFOMKOuterClass.MGLJGDAFOMK.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MGLJGDAFOMKOuterClass.MGLJGDAFOMK> levelInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MGLJGDAFOMKOuterClass.MGLJGDAFOMK.class);
     /**
      * <code>repeated .MGLJGDAFOMK level_info_list = 15;</code>
      */
@@ -425,9 +424,9 @@ public final class MNHDDHEOJMKOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        gAEFMCNJBIO_ = emptyIntList();
+        gAEFMCNJBIO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (levelInfoListBuilder_ == null) {
-          levelInfoList_ = emptyList(emu.grasscutter.net.proto.MGLJGDAFOMKOuterClass.MGLJGDAFOMK.class);
+          levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MGLJGDAFOMKOuterClass.MGLJGDAFOMK.class);
         } else {
           levelInfoList_ = null;
           levelInfoListBuilder_.clear();
@@ -476,7 +475,7 @@ public final class MNHDDHEOJMKOuterClass extends com.google.protobuf.GeneratedFi
           levelInfoList_.makeImmutable();
           result.levelInfoList_ = levelInfoList_;
         } else {
-          result.levelInfoList_ = levelInfoListBuilder_.buildProtobufList();
+          result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -605,10 +604,10 @@ public final class MNHDDHEOJMKOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList gAEFMCNJBIO_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gAEFMCNJBIO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGAEFMCNJBIOIsMutable(int capacity) {
         if (!gAEFMCNJBIO_.isModifiable()) {
-          gAEFMCNJBIO_ = makeMutableCopy(gAEFMCNJBIO_, capacity);
+          gAEFMCNJBIO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gAEFMCNJBIO_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -683,17 +682,17 @@ public final class MNHDDHEOJMKOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearGAEFMCNJBIO() {
-        gAEFMCNJBIO_ = emptyIntList();
+        gAEFMCNJBIO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MGLJGDAFOMKOuterClass.MGLJGDAFOMK> levelInfoList_ =
-          emptyList(emu.grasscutter.net.proto.MGLJGDAFOMKOuterClass.MGLJGDAFOMK.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MGLJGDAFOMKOuterClass.MGLJGDAFOMK> levelInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MGLJGDAFOMKOuterClass.MGLJGDAFOMK.class);
       private void ensureLevelInfoListIsMutable() {
         if (!levelInfoList_.isModifiable()) {
-          levelInfoList_ = makeMutableCopy(levelInfoList_);
+          levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(levelInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -811,7 +810,7 @@ public final class MNHDDHEOJMKOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MGLJGDAFOMKOuterClass.MGLJGDAFOMK> values) {
         if (levelInfoListBuilder_ == null) {
-          levelInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               levelInfoList_, values);
         } else {
           levelInfoListBuilder_.addAllMessages(values);
@@ -827,7 +826,7 @@ public final class MNHDDHEOJMKOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
-          levelInfoList_ = emptyList(emu.grasscutter.net.proto.MGLJGDAFOMKOuterClass.MGLJGDAFOMK.class);
+          levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MGLJGDAFOMKOuterClass.MGLJGDAFOMK.class);
         } else {
           levelInfoListBuilder_.clear();
         }

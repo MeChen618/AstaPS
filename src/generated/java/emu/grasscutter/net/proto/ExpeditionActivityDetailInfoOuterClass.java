@@ -124,8 +124,8 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
       super(builder);
     }
     private ExpeditionActivityDetailInfo() {
-      pathInfoList_ = emptyList(emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo.class);
-      challengeInfoList_ = emptyList(emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo.class);
+      pathInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo.class);
+      challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -148,8 +148,8 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
 
     private int bitField0_;
     public static final int PATH_INFO_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo> pathInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo> pathInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo.class);
     /**
      * <code>repeated .ExpeditionPathInfo path_info_list = 1;</code>
      */
@@ -210,8 +210,8 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
     }
 
     public static final int CHALLENGE_INFO_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo> challengeInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo> challengeInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo.class);
     /**
      * <code>repeated .ExpeditionChallengeInfo challenge_info_list = 3;</code>
      */
@@ -555,7 +555,7 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
         super.clear();
         bitField0_ = 0;
         if (pathInfoListBuilder_ == null) {
-          pathInfoList_ = emptyList(emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo.class);
+          pathInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo.class);
         } else {
           pathInfoList_ = null;
           pathInfoListBuilder_.clear();
@@ -563,7 +563,7 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
         bitField0_ = (bitField0_ & ~0x00000001);;
         iBBBAGHDDPJ_ = 0;
         if (challengeInfoListBuilder_ == null) {
-          challengeInfoList_ = emptyList(emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo.class);
+          challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo.class);
         } else {
           challengeInfoList_ = null;
           challengeInfoListBuilder_.clear();
@@ -611,7 +611,7 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
           pathInfoList_.makeImmutable();
           result.pathInfoList_ = pathInfoList_;
         } else {
-          result.pathInfoList_ = pathInfoListBuilder_.buildProtobufList();
+          result.pathInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pathInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -623,7 +623,7 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
           challengeInfoList_.makeImmutable();
           result.challengeInfoList_ = challengeInfoList_;
         } else {
-          result.challengeInfoList_ = challengeInfoListBuilder_.buildProtobufList();
+          result.challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(challengeInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -810,11 +810,11 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo> pathInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo> pathInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo.class);
       private void ensurePathInfoListIsMutable() {
         if (!pathInfoList_.isModifiable()) {
-          pathInfoList_ = makeMutableCopy(pathInfoList_);
+          pathInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pathInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -932,7 +932,7 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
       public Builder addAllPathInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo> values) {
         if (pathInfoListBuilder_ == null) {
-          pathInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          pathInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               pathInfoList_, values);
         } else {
           pathInfoListBuilder_.addAllMessages(values);
@@ -948,7 +948,7 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
        */
       public Builder clearPathInfoList() {
         if (pathInfoListBuilder_ == null) {
-          pathInfoList_ = emptyList(emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo.class);
+          pathInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.ExpeditionPathInfo.class);
         } else {
           pathInfoListBuilder_.clear();
         }
@@ -1076,11 +1076,11 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo> challengeInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo> challengeInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo.class);
       private void ensureChallengeInfoListIsMutable() {
         if (!challengeInfoList_.isModifiable()) {
-          challengeInfoList_ = makeMutableCopy(challengeInfoList_);
+          challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(challengeInfoList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1198,7 +1198,7 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
       public Builder addAllChallengeInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo> values) {
         if (challengeInfoListBuilder_ == null) {
-          challengeInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               challengeInfoList_, values);
         } else {
           challengeInfoListBuilder_.addAllMessages(values);
@@ -1214,7 +1214,7 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
        */
       public Builder clearChallengeInfoList() {
         if (challengeInfoListBuilder_ == null) {
-          challengeInfoList_ = emptyList(emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo.class);
+          challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo.class);
         } else {
           challengeInfoListBuilder_.clear();
         }

@@ -101,8 +101,8 @@ public final class IrodoriChessMysteryInfoOuterClass extends com.google.protobuf
       super(builder);
     }
     private IrodoriChessMysteryInfo() {
-      entrancePointIdList_ = emptyIntList();
-      exitPointIdList_ = emptyIntList();
+      entrancePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      exitPointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -125,9 +125,8 @@ public final class IrodoriChessMysteryInfoOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int ENTRANCE_POINT_ID_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList entrancePointIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList entrancePointIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 entrance_point_id_list = 1;</code>
      * @return A list containing the entrancePointIdList.
@@ -155,9 +154,8 @@ public final class IrodoriChessMysteryInfoOuterClass extends com.google.protobuf
     private int entrancePointIdListMemoizedSerializedSize = -1;
 
     public static final int EXIT_POINT_ID_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList exitPointIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList exitPointIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 exit_point_id_list = 2;</code>
      * @return A list containing the exitPointIdList.
@@ -479,8 +477,8 @@ public final class IrodoriChessMysteryInfoOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        entrancePointIdList_ = emptyIntList();
-        exitPointIdList_ = emptyIntList();
+        entrancePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        exitPointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         entranceDetailInfo_ = null;
         if (entranceDetailInfoBuilder_ != null) {
           entranceDetailInfoBuilder_.dispose();
@@ -653,10 +651,10 @@ public final class IrodoriChessMysteryInfoOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList entrancePointIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList entrancePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEntrancePointIdListIsMutable(int capacity) {
         if (!entrancePointIdList_.isModifiable()) {
-          entrancePointIdList_ = makeMutableCopy(entrancePointIdList_, capacity);
+          entrancePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(entrancePointIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -731,16 +729,16 @@ public final class IrodoriChessMysteryInfoOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearEntrancePointIdList() {
-        entrancePointIdList_ = emptyIntList();
+        entrancePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList exitPointIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList exitPointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureExitPointIdListIsMutable(int capacity) {
         if (!exitPointIdList_.isModifiable()) {
-          exitPointIdList_ = makeMutableCopy(exitPointIdList_, capacity);
+          exitPointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(exitPointIdList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -815,7 +813,7 @@ public final class IrodoriChessMysteryInfoOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearExitPointIdList() {
-        exitPointIdList_ = emptyIntList();
+        exitPointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

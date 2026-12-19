@@ -73,7 +73,7 @@ public final class HomeAllUnlockedBgmIdListNotifyOuterClass extends com.google.p
       super(builder);
     }
     private HomeAllUnlockedBgmIdListNotify() {
-      allUnlockedBgmIdList_ = emptyIntList();
+      allUnlockedBgmIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class HomeAllUnlockedBgmIdListNotifyOuterClass extends com.google.p
 
     private int bitField0_;
     public static final int ALL_UNLOCKED_BGM_ID_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList allUnlockedBgmIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList allUnlockedBgmIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 all_unlocked_bgm_id_list = 15;</code>
      * @return A list containing the allUnlockedBgmIdList.
@@ -341,7 +340,7 @@ public final class HomeAllUnlockedBgmIdListNotifyOuterClass extends com.google.p
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        allUnlockedBgmIdList_ = emptyIntList();
+        allUnlockedBgmIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class HomeAllUnlockedBgmIdListNotifyOuterClass extends com.google.p
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList allUnlockedBgmIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList allUnlockedBgmIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAllUnlockedBgmIdListIsMutable(int capacity) {
         if (!allUnlockedBgmIdList_.isModifiable()) {
-          allUnlockedBgmIdList_ = makeMutableCopy(allUnlockedBgmIdList_, capacity);
+          allUnlockedBgmIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(allUnlockedBgmIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class HomeAllUnlockedBgmIdListNotifyOuterClass extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearAllUnlockedBgmIdList() {
-        allUnlockedBgmIdList_ = emptyIntList();
+        allUnlockedBgmIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

@@ -109,8 +109,8 @@ public final class GetSceneAreaRspOuterClass extends com.google.protobuf.Generat
       super(builder);
     }
     private GetSceneAreaRsp() {
-      cityInfoList_ = emptyList(emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo.class);
-      areaIdList_ = emptyIntList();
+      cityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo.class);
+      areaIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,8 +133,8 @@ public final class GetSceneAreaRspOuterClass extends com.google.protobuf.Generat
 
     private int bitField0_;
     public static final int CITY_INFO_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo> cityInfoList_ =
-        emptyList(emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo> cityInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo.class);
     /**
      * <code>repeated .CityInfo city_info_list = 6;</code>
      */
@@ -195,9 +195,8 @@ public final class GetSceneAreaRspOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int AREA_ID_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList areaIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList areaIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 area_id_list = 12;</code>
      * @return A list containing the areaIdList.
@@ -490,14 +489,14 @@ public final class GetSceneAreaRspOuterClass extends com.google.protobuf.Generat
         super.clear();
         bitField0_ = 0;
         if (cityInfoListBuilder_ == null) {
-          cityInfoList_ = emptyList(emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo.class);
+          cityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo.class);
         } else {
           cityInfoList_ = null;
           cityInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         retcode_ = 0;
-        areaIdList_ = emptyIntList();
+        areaIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         sceneId_ = 0;
         return this;
       }
@@ -538,7 +537,7 @@ public final class GetSceneAreaRspOuterClass extends com.google.protobuf.Generat
           cityInfoList_.makeImmutable();
           result.cityInfoList_ = cityInfoList_;
         } else {
-          result.cityInfoList_ = cityInfoListBuilder_.buildProtobufList();
+          result.cityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cityInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -695,11 +694,11 @@ public final class GetSceneAreaRspOuterClass extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo> cityInfoList_ =
-          emptyList(emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo> cityInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo.class);
       private void ensureCityInfoListIsMutable() {
         if (!cityInfoList_.isModifiable()) {
-          cityInfoList_ = makeMutableCopy(cityInfoList_);
+          cityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cityInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -817,7 +816,7 @@ public final class GetSceneAreaRspOuterClass extends com.google.protobuf.Generat
       public Builder addAllCityInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo> values) {
         if (cityInfoListBuilder_ == null) {
-          cityInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          cityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               cityInfoList_, values);
         } else {
           cityInfoListBuilder_.addAllMessages(values);
@@ -833,7 +832,7 @@ public final class GetSceneAreaRspOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearCityInfoList() {
         if (cityInfoListBuilder_ == null) {
-          cityInfoList_ = emptyList(emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo.class);
+          cityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo.class);
         } else {
           cityInfoListBuilder_.clear();
         }
@@ -961,10 +960,10 @@ public final class GetSceneAreaRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList areaIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList areaIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAreaIdListIsMutable(int capacity) {
         if (!areaIdList_.isModifiable()) {
-          areaIdList_ = makeMutableCopy(areaIdList_, capacity);
+          areaIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(areaIdList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1039,7 +1038,7 @@ public final class GetSceneAreaRspOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearAreaIdList() {
-        areaIdList_ = emptyIntList();
+        areaIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

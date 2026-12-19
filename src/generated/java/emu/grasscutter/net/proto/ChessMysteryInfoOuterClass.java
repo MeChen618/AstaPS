@@ -135,7 +135,7 @@ emu.grasscutter.net.proto.ChessEntranceDetailInfoOuterClass.ChessEntranceDetailI
       super(builder);
     }
     private ChessMysteryInfo() {
-      exitPointIdList_ = emptyIntList();
+      exitPointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -250,9 +250,8 @@ emu.grasscutter.net.proto.ChessEntranceDetailInfoOuterClass.ChessEntranceDetailI
     }
 
     public static final int EXIT_POINT_ID_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList exitPointIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList exitPointIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 exit_point_id_list = 2;</code>
      * @return A list containing the exitPointIdList.
@@ -650,7 +649,7 @@ emu.grasscutter.net.proto.ChessEntranceDetailInfoOuterClass.ChessEntranceDetailI
         super.clear();
         bitField0_ = 0;
         internalGetMutableEntrancePointMap().clear();
-        exitPointIdList_ = emptyIntList();
+        exitPointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         internalGetMutableDetailInfoMap().clear();
         return this;
       }
@@ -935,10 +934,10 @@ emu.grasscutter.net.proto.ChessEntranceDetailInfoOuterClass.ChessEntranceDetailI
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList exitPointIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList exitPointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureExitPointIdListIsMutable(int capacity) {
         if (!exitPointIdList_.isModifiable()) {
-          exitPointIdList_ = makeMutableCopy(exitPointIdList_, capacity);
+          exitPointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(exitPointIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1013,7 +1012,7 @@ emu.grasscutter.net.proto.ChessEntranceDetailInfoOuterClass.ChessEntranceDetailI
        * @return This builder for chaining.
        */
       public Builder clearExitPointIdList() {
-        exitPointIdList_ = emptyIntList();
+        exitPointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

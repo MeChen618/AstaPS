@@ -76,7 +76,7 @@ public final class BuoyantCombatDetailInfoOuterClass extends com.google.protobuf
       super(builder);
     }
     private BuoyantCombatDetailInfo() {
-      dailyInfoList_ = emptyList(emu.grasscutter.net.proto.BuoyantCombatDailyInfoOuterClass.BuoyantCombatDailyInfo.class);
+      dailyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BuoyantCombatDailyInfoOuterClass.BuoyantCombatDailyInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BuoyantCombatDetailInfoOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int DAILY_INFO_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BuoyantCombatDailyInfoOuterClass.BuoyantCombatDailyInfo> dailyInfoList_ =
-        emptyList(emu.grasscutter.net.proto.BuoyantCombatDailyInfoOuterClass.BuoyantCombatDailyInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BuoyantCombatDailyInfoOuterClass.BuoyantCombatDailyInfo> dailyInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BuoyantCombatDailyInfoOuterClass.BuoyantCombatDailyInfo.class);
     /**
      * <code>repeated .BuoyantCombatDailyInfo daily_info_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BuoyantCombatDetailInfoOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         if (dailyInfoListBuilder_ == null) {
-          dailyInfoList_ = emptyList(emu.grasscutter.net.proto.BuoyantCombatDailyInfoOuterClass.BuoyantCombatDailyInfo.class);
+          dailyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BuoyantCombatDailyInfoOuterClass.BuoyantCombatDailyInfo.class);
         } else {
           dailyInfoList_ = null;
           dailyInfoListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BuoyantCombatDetailInfoOuterClass extends com.google.protobuf
           dailyInfoList_.makeImmutable();
           result.dailyInfoList_ = dailyInfoList_;
         } else {
-          result.dailyInfoList_ = dailyInfoListBuilder_.buildProtobufList();
+          result.dailyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dailyInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BuoyantCombatDetailInfoOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BuoyantCombatDailyInfoOuterClass.BuoyantCombatDailyInfo> dailyInfoList_ =
-          emptyList(emu.grasscutter.net.proto.BuoyantCombatDailyInfoOuterClass.BuoyantCombatDailyInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BuoyantCombatDailyInfoOuterClass.BuoyantCombatDailyInfo> dailyInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BuoyantCombatDailyInfoOuterClass.BuoyantCombatDailyInfo.class);
       private void ensureDailyInfoListIsMutable() {
         if (!dailyInfoList_.isModifiable()) {
-          dailyInfoList_ = makeMutableCopy(dailyInfoList_);
+          dailyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dailyInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BuoyantCombatDetailInfoOuterClass extends com.google.protobuf
       public Builder addAllDailyInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BuoyantCombatDailyInfoOuterClass.BuoyantCombatDailyInfo> values) {
         if (dailyInfoListBuilder_ == null) {
-          dailyInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dailyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dailyInfoList_, values);
         } else {
           dailyInfoListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BuoyantCombatDetailInfoOuterClass extends com.google.protobuf
        */
       public Builder clearDailyInfoList() {
         if (dailyInfoListBuilder_ == null) {
-          dailyInfoList_ = emptyList(emu.grasscutter.net.proto.BuoyantCombatDailyInfoOuterClass.BuoyantCombatDailyInfo.class);
+          dailyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BuoyantCombatDailyInfoOuterClass.BuoyantCombatDailyInfo.class);
         } else {
           dailyInfoListBuilder_.clear();
         }

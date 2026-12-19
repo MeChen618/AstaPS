@@ -86,7 +86,7 @@ public final class DungeonTeamBuilderOperationRspOuterClass extends com.google.p
       super(builder);
     }
     private DungeonTeamBuilderOperationRsp() {
-      operationResult_ = emptyList(emu.grasscutter.net.proto.DungeonTeamBuilderPlayerOperationResultOuterClass.DungeonTeamBuilderPlayerOperationResult.class);
+      operationResult_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonTeamBuilderPlayerOperationResultOuterClass.DungeonTeamBuilderPlayerOperationResult.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,8 +120,8 @@ public final class DungeonTeamBuilderOperationRspOuterClass extends com.google.p
     }
 
     public static final int OPERATION_RESULT_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DungeonTeamBuilderPlayerOperationResultOuterClass.DungeonTeamBuilderPlayerOperationResult> operationResult_ =
-        emptyList(emu.grasscutter.net.proto.DungeonTeamBuilderPlayerOperationResultOuterClass.DungeonTeamBuilderPlayerOperationResult.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DungeonTeamBuilderPlayerOperationResultOuterClass.DungeonTeamBuilderPlayerOperationResult> operationResult_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonTeamBuilderPlayerOperationResultOuterClass.DungeonTeamBuilderPlayerOperationResult.class);
     /**
      * <code>repeated .DungeonTeamBuilderPlayerOperationResult operation_result = 8;</code>
      */
@@ -387,7 +387,7 @@ public final class DungeonTeamBuilderOperationRspOuterClass extends com.google.p
         bitField0_ = 0;
         retcode_ = 0;
         if (operationResultBuilder_ == null) {
-          operationResult_ = emptyList(emu.grasscutter.net.proto.DungeonTeamBuilderPlayerOperationResultOuterClass.DungeonTeamBuilderPlayerOperationResult.class);
+          operationResult_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonTeamBuilderPlayerOperationResultOuterClass.DungeonTeamBuilderPlayerOperationResult.class);
         } else {
           operationResult_ = null;
           operationResultBuilder_.clear();
@@ -436,7 +436,7 @@ public final class DungeonTeamBuilderOperationRspOuterClass extends com.google.p
           operationResult_.makeImmutable();
           result.operationResult_ = operationResult_;
         } else {
-          result.operationResult_ = operationResultBuilder_.buildProtobufList();
+          result.operationResult_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(operationResultBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -577,11 +577,11 @@ public final class DungeonTeamBuilderOperationRspOuterClass extends com.google.p
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DungeonTeamBuilderPlayerOperationResultOuterClass.DungeonTeamBuilderPlayerOperationResult> operationResult_ =
-          emptyList(emu.grasscutter.net.proto.DungeonTeamBuilderPlayerOperationResultOuterClass.DungeonTeamBuilderPlayerOperationResult.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DungeonTeamBuilderPlayerOperationResultOuterClass.DungeonTeamBuilderPlayerOperationResult> operationResult_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonTeamBuilderPlayerOperationResultOuterClass.DungeonTeamBuilderPlayerOperationResult.class);
       private void ensureOperationResultIsMutable() {
         if (!operationResult_.isModifiable()) {
-          operationResult_ = makeMutableCopy(operationResult_);
+          operationResult_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(operationResult_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -699,7 +699,7 @@ public final class DungeonTeamBuilderOperationRspOuterClass extends com.google.p
       public Builder addAllOperationResult(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DungeonTeamBuilderPlayerOperationResultOuterClass.DungeonTeamBuilderPlayerOperationResult> values) {
         if (operationResultBuilder_ == null) {
-          operationResult_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          operationResult_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               operationResult_, values);
         } else {
           operationResultBuilder_.addAllMessages(values);
@@ -715,7 +715,7 @@ public final class DungeonTeamBuilderOperationRspOuterClass extends com.google.p
        */
       public Builder clearOperationResult() {
         if (operationResultBuilder_ == null) {
-          operationResult_ = emptyList(emu.grasscutter.net.proto.DungeonTeamBuilderPlayerOperationResultOuterClass.DungeonTeamBuilderPlayerOperationResult.class);
+          operationResult_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonTeamBuilderPlayerOperationResultOuterClass.DungeonTeamBuilderPlayerOperationResult.class);
         } else {
           operationResultBuilder_.clear();
         }

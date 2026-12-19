@@ -80,7 +80,7 @@ public final class HomeComfortInfoNotifyOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private HomeComfortInfoNotify() {
-      moduleInfoList_ = emptyList(emu.grasscutter.net.proto.HomeModuleComfortInfoOuterClass.HomeModuleComfortInfo.class);
+      moduleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeModuleComfortInfoOuterClass.HomeModuleComfortInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class HomeComfortInfoNotifyOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int MODULE_INFO_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeModuleComfortInfoOuterClass.HomeModuleComfortInfo> moduleInfoList_ =
-        emptyList(emu.grasscutter.net.proto.HomeModuleComfortInfoOuterClass.HomeModuleComfortInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeModuleComfortInfoOuterClass.HomeModuleComfortInfo> moduleInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeModuleComfortInfoOuterClass.HomeModuleComfortInfo.class);
     /**
      * <code>repeated .HomeModuleComfortInfo module_info_list = 5;</code>
      */
@@ -358,7 +358,7 @@ public final class HomeComfortInfoNotifyOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         if (moduleInfoListBuilder_ == null) {
-          moduleInfoList_ = emptyList(emu.grasscutter.net.proto.HomeModuleComfortInfoOuterClass.HomeModuleComfortInfo.class);
+          moduleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeModuleComfortInfoOuterClass.HomeModuleComfortInfo.class);
         } else {
           moduleInfoList_ = null;
           moduleInfoListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class HomeComfortInfoNotifyOuterClass extends com.google.protobuf.G
           moduleInfoList_.makeImmutable();
           result.moduleInfoList_ = moduleInfoList_;
         } else {
-          result.moduleInfoList_ = moduleInfoListBuilder_.buildProtobufList();
+          result.moduleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(moduleInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class HomeComfortInfoNotifyOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeModuleComfortInfoOuterClass.HomeModuleComfortInfo> moduleInfoList_ =
-          emptyList(emu.grasscutter.net.proto.HomeModuleComfortInfoOuterClass.HomeModuleComfortInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeModuleComfortInfoOuterClass.HomeModuleComfortInfo> moduleInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeModuleComfortInfoOuterClass.HomeModuleComfortInfo.class);
       private void ensureModuleInfoListIsMutable() {
         if (!moduleInfoList_.isModifiable()) {
-          moduleInfoList_ = makeMutableCopy(moduleInfoList_);
+          moduleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(moduleInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class HomeComfortInfoNotifyOuterClass extends com.google.protobuf.G
       public Builder addAllModuleInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeModuleComfortInfoOuterClass.HomeModuleComfortInfo> values) {
         if (moduleInfoListBuilder_ == null) {
-          moduleInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          moduleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               moduleInfoList_, values);
         } else {
           moduleInfoListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class HomeComfortInfoNotifyOuterClass extends com.google.protobuf.G
        */
       public Builder clearModuleInfoList() {
         if (moduleInfoListBuilder_ == null) {
-          moduleInfoList_ = emptyList(emu.grasscutter.net.proto.HomeModuleComfortInfoOuterClass.HomeModuleComfortInfo.class);
+          moduleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeModuleComfortInfoOuterClass.HomeModuleComfortInfo.class);
         } else {
           moduleInfoListBuilder_.clear();
         }

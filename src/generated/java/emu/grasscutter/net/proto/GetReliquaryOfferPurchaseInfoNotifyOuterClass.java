@@ -110,7 +110,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
       super(builder);
     }
     private GetReliquaryOfferPurchaseInfoNotify() {
-      purchaseRecordList_ = emptyList(emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.class);
+      purchaseRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -166,8 +166,8 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
     }
 
     public static final int PURCHASE_RECORD_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord> purchaseRecordList_ =
-        emptyList(emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord> purchaseRecordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.class);
     /**
      * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
      */
@@ -503,7 +503,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
         scheduleId_ = 0;
         offeringProgress_ = 0;
         if (purchaseRecordListBuilder_ == null) {
-          purchaseRecordList_ = emptyList(emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.class);
+          purchaseRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.class);
         } else {
           purchaseRecordList_ = null;
           purchaseRecordListBuilder_.clear();
@@ -562,7 +562,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
           purchaseRecordList_.makeImmutable();
           result.purchaseRecordList_ = purchaseRecordList_;
         } else {
-          result.purchaseRecordList_ = purchaseRecordListBuilder_.buildProtobufList();
+          result.purchaseRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(purchaseRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -807,11 +807,11 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord> purchaseRecordList_ =
-          emptyList(emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord> purchaseRecordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.class);
       private void ensurePurchaseRecordListIsMutable() {
         if (!purchaseRecordList_.isModifiable()) {
-          purchaseRecordList_ = makeMutableCopy(purchaseRecordList_);
+          purchaseRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(purchaseRecordList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -929,7 +929,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
       public Builder addAllPurchaseRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord> values) {
         if (purchaseRecordListBuilder_ == null) {
-          purchaseRecordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          purchaseRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               purchaseRecordList_, values);
         } else {
           purchaseRecordListBuilder_.addAllMessages(values);
@@ -945,7 +945,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
        */
       public Builder clearPurchaseRecordList() {
         if (purchaseRecordListBuilder_ == null) {
-          purchaseRecordList_ = emptyList(emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.class);
+          purchaseRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.class);
         } else {
           purchaseRecordListBuilder_.clear();
         }

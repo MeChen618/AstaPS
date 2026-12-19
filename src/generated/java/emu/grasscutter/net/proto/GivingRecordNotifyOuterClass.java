@@ -80,7 +80,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private GivingRecordNotify() {
-      givingRecordList_ = emptyList(emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.class);
+      givingRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
 
     private int bitField0_;
     public static final int GIVING_RECORD_LIST_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord> givingRecordList_ =
-        emptyList(emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord> givingRecordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.class);
     /**
      * <code>repeated .GivingRecord giving_record_list = 15;</code>
      */
@@ -358,7 +358,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
         super.clear();
         bitField0_ = 0;
         if (givingRecordListBuilder_ == null) {
-          givingRecordList_ = emptyList(emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.class);
+          givingRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.class);
         } else {
           givingRecordList_ = null;
           givingRecordListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
           givingRecordList_.makeImmutable();
           result.givingRecordList_ = givingRecordList_;
         } else {
-          result.givingRecordList_ = givingRecordListBuilder_.buildProtobufList();
+          result.givingRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(givingRecordListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord> givingRecordList_ =
-          emptyList(emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord> givingRecordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.class);
       private void ensureGivingRecordListIsMutable() {
         if (!givingRecordList_.isModifiable()) {
-          givingRecordList_ = makeMutableCopy(givingRecordList_);
+          givingRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(givingRecordList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
       public Builder addAllGivingRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord> values) {
         if (givingRecordListBuilder_ == null) {
-          givingRecordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          givingRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               givingRecordList_, values);
         } else {
           givingRecordListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearGivingRecordList() {
         if (givingRecordListBuilder_ == null) {
-          givingRecordList_ = emptyList(emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.class);
+          givingRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.class);
         } else {
           givingRecordListBuilder_.clear();
         }

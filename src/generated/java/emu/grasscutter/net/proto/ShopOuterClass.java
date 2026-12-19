@@ -217,11 +217,11 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       super(builder);
     }
     private Shop() {
-      cardProductList_ = emptyList(emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.class);
-      concertProductList_ = emptyList(emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.class);
-      goodsList_ = emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
-      BeyondMcoinProductList_ = emptyList(emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.class);
-      mcoinProductList_ = emptyList(emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.class);
+      cardProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.class);
+      concertProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.class);
+      goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
+      BeyondMcoinProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.class);
+      mcoinProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -244,8 +244,8 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
 
     private int bitField0_;
     public static final int CARD_PRODUCT_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct> cardProductList_ =
-        emptyList(emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct> cardProductList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.class);
     /**
      * <code>repeated .ShopCardProduct card_product_list = 2;</code>
      */
@@ -317,8 +317,8 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
     }
 
     public static final int CONCERT_PRODUCT_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct> concertProductList_ =
-        emptyList(emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct> concertProductList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.class);
     /**
      * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
      */
@@ -401,8 +401,8 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
     }
 
     public static final int GOODS_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> goodsList_ =
-        emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> goodsList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
     /**
      * <code>repeated .ShopGoods goods_list = 11;</code>
      */
@@ -452,8 +452,8 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
     }
 
     public static final int _BEYOND_MCOIN_PRODUCT_LIST_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct> BeyondMcoinProductList_ =
-        emptyList(emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct> BeyondMcoinProductList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.class);
     /**
      * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
      */
@@ -537,8 +537,8 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
     }
 
     public static final int MCOIN_PRODUCT_LIST_FIELD_NUMBER = 14;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct> mcoinProductList_ =
-        emptyList(emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct> mcoinProductList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.class);
     /**
      * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
      */
@@ -934,7 +934,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         super.clear();
         bitField0_ = 0;
         if (cardProductListBuilder_ == null) {
-          cardProductList_ = emptyList(emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.class);
+          cardProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.class);
         } else {
           cardProductList_ = null;
           cardProductListBuilder_.clear();
@@ -943,7 +943,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         nextRefreshTime_ = 0;
         cityId_ = 0;
         if (concertProductListBuilder_ == null) {
-          concertProductList_ = emptyList(emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.class);
+          concertProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.class);
         } else {
           concertProductList_ = null;
           concertProductListBuilder_.clear();
@@ -953,14 +953,14 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         cityReputationDiscountLevel_ = 0;
         shopType_ = 0;
         if (goodsListBuilder_ == null) {
-          goodsList_ = emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
+          goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
         } else {
           goodsList_ = null;
           goodsListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000100);;
         if (BeyondMcoinProductListBuilder_ == null) {
-          BeyondMcoinProductList_ = emptyList(emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.class);
+          BeyondMcoinProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.class);
         } else {
           BeyondMcoinProductList_ = null;
           BeyondMcoinProductListBuilder_.clear();
@@ -972,7 +972,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
           hAFGMEEEMMPBuilder_ = null;
         }
         if (mcoinProductListBuilder_ == null) {
-          mcoinProductList_ = emptyList(emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.class);
+          mcoinProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.class);
         } else {
           mcoinProductList_ = null;
           mcoinProductListBuilder_.clear();
@@ -1023,7 +1023,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
           cardProductList_.makeImmutable();
           result.cardProductList_ = cardProductList_;
         } else {
-          result.cardProductList_ = cardProductListBuilder_.buildProtobufList();
+          result.cardProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cardProductListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -1039,7 +1039,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
           concertProductList_.makeImmutable();
           result.concertProductList_ = concertProductList_;
         } else {
-          result.concertProductList_ = concertProductListBuilder_.buildProtobufList();
+          result.concertProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(concertProductListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -1059,7 +1059,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
           goodsList_.makeImmutable();
           result.goodsList_ = goodsList_;
         } else {
-          result.goodsList_ = goodsListBuilder_.buildProtobufList();
+          result.goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(goodsListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
@@ -1067,7 +1067,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
           BeyondMcoinProductList_.makeImmutable();
           result.BeyondMcoinProductList_ = BeyondMcoinProductList_;
         } else {
-          result.BeyondMcoinProductList_ = BeyondMcoinProductListBuilder_.buildProtobufList();
+          result.BeyondMcoinProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(BeyondMcoinProductListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
@@ -1075,7 +1075,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
           mcoinProductList_.makeImmutable();
           result.mcoinProductList_ = mcoinProductList_;
         } else {
-          result.mcoinProductList_ = mcoinProductListBuilder_.buildProtobufList();
+          result.mcoinProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mcoinProductListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1391,11 +1391,11 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct> cardProductList_ =
-          emptyList(emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct> cardProductList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.class);
       private void ensureCardProductListIsMutable() {
         if (!cardProductList_.isModifiable()) {
-          cardProductList_ = makeMutableCopy(cardProductList_);
+          cardProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cardProductList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1513,7 +1513,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       public Builder addAllCardProductList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct> values) {
         if (cardProductListBuilder_ == null) {
-          cardProductList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          cardProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               cardProductList_, values);
         } else {
           cardProductListBuilder_.addAllMessages(values);
@@ -1529,7 +1529,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
        */
       public Builder clearCardProductList() {
         if (cardProductListBuilder_ == null) {
-          cardProductList_ = emptyList(emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.class);
+          cardProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.class);
         } else {
           cardProductListBuilder_.clear();
         }
@@ -1689,11 +1689,11 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct> concertProductList_ =
-          emptyList(emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct> concertProductList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.class);
       private void ensureConcertProductListIsMutable() {
         if (!concertProductList_.isModifiable()) {
-          concertProductList_ = makeMutableCopy(concertProductList_);
+          concertProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(concertProductList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1811,7 +1811,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       public Builder addAllConcertProductList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct> values) {
         if (concertProductListBuilder_ == null) {
-          concertProductList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          concertProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               concertProductList_, values);
         } else {
           concertProductListBuilder_.addAllMessages(values);
@@ -1827,7 +1827,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
        */
       public Builder clearConcertProductList() {
         if (concertProductListBuilder_ == null) {
-          concertProductList_ = emptyList(emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.class);
+          concertProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.class);
         } else {
           concertProductListBuilder_.clear();
         }
@@ -2019,11 +2019,11 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> goodsList_ =
-          emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> goodsList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
       private void ensureGoodsListIsMutable() {
         if (!goodsList_.isModifiable()) {
-          goodsList_ = makeMutableCopy(goodsList_);
+          goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(goodsList_);
         }
         bitField0_ |= 0x00000100;
       }
@@ -2141,7 +2141,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       public Builder addAllGoodsList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> values) {
         if (goodsListBuilder_ == null) {
-          goodsList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               goodsList_, values);
         } else {
           goodsListBuilder_.addAllMessages(values);
@@ -2157,7 +2157,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
        */
       public Builder clearGoodsList() {
         if (goodsListBuilder_ == null) {
-          goodsList_ = emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
+          goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
         } else {
           goodsListBuilder_.clear();
         }
@@ -2253,11 +2253,11 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return goodsListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct> BeyondMcoinProductList_ =
-          emptyList(emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct> BeyondMcoinProductList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.class);
       private void ensureBeyondMcoinProductListIsMutable() {
         if (!BeyondMcoinProductList_.isModifiable()) {
-          BeyondMcoinProductList_ = makeMutableCopy(BeyondMcoinProductList_);
+          BeyondMcoinProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(BeyondMcoinProductList_);
         }
         bitField0_ |= 0x00000200;
       }
@@ -2375,7 +2375,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       public Builder addAllBeyondMcoinProductList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct> values) {
         if (BeyondMcoinProductListBuilder_ == null) {
-          BeyondMcoinProductList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          BeyondMcoinProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               BeyondMcoinProductList_, values);
         } else {
           BeyondMcoinProductListBuilder_.addAllMessages(values);
@@ -2391,7 +2391,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
        */
       public Builder clearBeyondMcoinProductList() {
         if (BeyondMcoinProductListBuilder_ == null) {
-          BeyondMcoinProductList_ = emptyList(emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.class);
+          BeyondMcoinProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.class);
         } else {
           BeyondMcoinProductListBuilder_.clear();
         }
@@ -2615,11 +2615,11 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct> mcoinProductList_ =
-          emptyList(emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct> mcoinProductList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.class);
       private void ensureMcoinProductListIsMutable() {
         if (!mcoinProductList_.isModifiable()) {
-          mcoinProductList_ = makeMutableCopy(mcoinProductList_);
+          mcoinProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mcoinProductList_);
         }
         bitField0_ |= 0x00000400;
       }
@@ -2737,7 +2737,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       public Builder addAllMcoinProductList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct> values) {
         if (mcoinProductListBuilder_ == null) {
-          mcoinProductList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          mcoinProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               mcoinProductList_, values);
         } else {
           mcoinProductListBuilder_.addAllMessages(values);
@@ -2753,7 +2753,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
        */
       public Builder clearMcoinProductList() {
         if (mcoinProductListBuilder_ == null) {
-          mcoinProductList_ = emptyList(emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.class);
+          mcoinProductList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.class);
         } else {
           mcoinProductListBuilder_.clear();
         }

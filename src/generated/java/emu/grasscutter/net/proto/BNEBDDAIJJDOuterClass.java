@@ -92,8 +92,8 @@ public final class BNEBDDAIJJDOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private BNEBDDAIJJD() {
-      oPAGBAFGAKI_ = emptyIntList();
-      kDCMDFNFLAM_ = emptyIntList();
+      oPAGBAFGAKI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      kDCMDFNFLAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -127,9 +127,8 @@ public final class BNEBDDAIJJDOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int OPAGBAFGAKI_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList oPAGBAFGAKI_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList oPAGBAFGAKI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 OPAGBAFGAKI = 2;</code>
      * @return A list containing the oPAGBAFGAKI.
@@ -157,9 +156,8 @@ public final class BNEBDDAIJJDOuterClass extends com.google.protobuf.GeneratedFi
     private int oPAGBAFGAKIMemoizedSerializedSize = -1;
 
     public static final int KDCMDFNFLAM_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList kDCMDFNFLAM_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList kDCMDFNFLAM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 KDCMDFNFLAM = 3;</code>
      * @return A list containing the kDCMDFNFLAM.
@@ -437,8 +435,8 @@ public final class BNEBDDAIJJDOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         dOLIPGCGGBE_ = 0;
-        oPAGBAFGAKI_ = emptyIntList();
-        kDCMDFNFLAM_ = emptyIntList();
+        oPAGBAFGAKI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        kDCMDFNFLAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -637,10 +635,10 @@ public final class BNEBDDAIJJDOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList oPAGBAFGAKI_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList oPAGBAFGAKI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureOPAGBAFGAKIIsMutable(int capacity) {
         if (!oPAGBAFGAKI_.isModifiable()) {
-          oPAGBAFGAKI_ = makeMutableCopy(oPAGBAFGAKI_, capacity);
+          oPAGBAFGAKI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oPAGBAFGAKI_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -715,16 +713,16 @@ public final class BNEBDDAIJJDOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearOPAGBAFGAKI() {
-        oPAGBAFGAKI_ = emptyIntList();
+        oPAGBAFGAKI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList kDCMDFNFLAM_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList kDCMDFNFLAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureKDCMDFNFLAMIsMutable(int capacity) {
         if (!kDCMDFNFLAM_.isModifiable()) {
-          kDCMDFNFLAM_ = makeMutableCopy(kDCMDFNFLAM_, capacity);
+          kDCMDFNFLAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kDCMDFNFLAM_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -799,7 +797,7 @@ public final class BNEBDDAIJJDOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearKDCMDFNFLAM() {
-        kDCMDFNFLAM_ = emptyIntList();
+        kDCMDFNFLAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

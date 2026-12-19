@@ -80,7 +80,7 @@ public final class CheckSegmentCRCNotifyOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private CheckSegmentCRCNotify() {
-      infoList_ = emptyList(emu.grasscutter.net.proto.SegmentInfoOuterClass.SegmentInfo.class);
+      infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SegmentInfoOuterClass.SegmentInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class CheckSegmentCRCNotifyOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int INFO_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SegmentInfoOuterClass.SegmentInfo> infoList_ =
-        emptyList(emu.grasscutter.net.proto.SegmentInfoOuterClass.SegmentInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SegmentInfoOuterClass.SegmentInfo> infoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SegmentInfoOuterClass.SegmentInfo.class);
     /**
      * <code>repeated .SegmentInfo info_list = 5;</code>
      */
@@ -358,7 +358,7 @@ public final class CheckSegmentCRCNotifyOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         if (infoListBuilder_ == null) {
-          infoList_ = emptyList(emu.grasscutter.net.proto.SegmentInfoOuterClass.SegmentInfo.class);
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SegmentInfoOuterClass.SegmentInfo.class);
         } else {
           infoList_ = null;
           infoListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class CheckSegmentCRCNotifyOuterClass extends com.google.protobuf.G
           infoList_.makeImmutable();
           result.infoList_ = infoList_;
         } else {
-          result.infoList_ = infoListBuilder_.buildProtobufList();
+          result.infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(infoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class CheckSegmentCRCNotifyOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SegmentInfoOuterClass.SegmentInfo> infoList_ =
-          emptyList(emu.grasscutter.net.proto.SegmentInfoOuterClass.SegmentInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SegmentInfoOuterClass.SegmentInfo> infoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SegmentInfoOuterClass.SegmentInfo.class);
       private void ensureInfoListIsMutable() {
         if (!infoList_.isModifiable()) {
-          infoList_ = makeMutableCopy(infoList_);
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(infoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class CheckSegmentCRCNotifyOuterClass extends com.google.protobuf.G
       public Builder addAllInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SegmentInfoOuterClass.SegmentInfo> values) {
         if (infoListBuilder_ == null) {
-          infoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               infoList_, values);
         } else {
           infoListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class CheckSegmentCRCNotifyOuterClass extends com.google.protobuf.G
        */
       public Builder clearInfoList() {
         if (infoListBuilder_ == null) {
-          infoList_ = emptyList(emu.grasscutter.net.proto.SegmentInfoOuterClass.SegmentInfo.class);
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SegmentInfoOuterClass.SegmentInfo.class);
         } else {
           infoListBuilder_.clear();
         }

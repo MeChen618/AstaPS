@@ -76,7 +76,7 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private FleurFairV2PhotoInfo() {
-      photoPosDataList_ = emptyList(emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.class);
+      photoPosDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -977,8 +977,8 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
 
     private int bitField0_;
     public static final int PHOTO_POS_DATA_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry> photoPosDataList_ =
-        emptyList(emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry> photoPosDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.class);
     /**
      * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
      */
@@ -1228,7 +1228,7 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
         super.clear();
         bitField0_ = 0;
         if (photoPosDataListBuilder_ == null) {
-          photoPosDataList_ = emptyList(emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.class);
+          photoPosDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.class);
         } else {
           photoPosDataList_ = null;
           photoPosDataListBuilder_.clear();
@@ -1273,7 +1273,7 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
           photoPosDataList_.makeImmutable();
           result.photoPosDataList_ = photoPosDataList_;
         } else {
-          result.photoPosDataList_ = photoPosDataListBuilder_.buildProtobufList();
+          result.photoPosDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(photoPosDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1374,11 +1374,11 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry> photoPosDataList_ =
-          emptyList(emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry> photoPosDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.class);
       private void ensurePhotoPosDataListIsMutable() {
         if (!photoPosDataList_.isModifiable()) {
-          photoPosDataList_ = makeMutableCopy(photoPosDataList_);
+          photoPosDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(photoPosDataList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -1496,7 +1496,7 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
       public Builder addAllPhotoPosDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry> values) {
         if (photoPosDataListBuilder_ == null) {
-          photoPosDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          photoPosDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               photoPosDataList_, values);
         } else {
           photoPosDataListBuilder_.addAllMessages(values);
@@ -1512,7 +1512,7 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearPhotoPosDataList() {
         if (photoPosDataListBuilder_ == null) {
-          photoPosDataList_ = emptyList(emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.class);
+          photoPosDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.class);
         } else {
           photoPosDataListBuilder_.clear();
         }

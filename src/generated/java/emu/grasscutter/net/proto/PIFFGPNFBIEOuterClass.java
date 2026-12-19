@@ -122,9 +122,9 @@ public final class PIFFGPNFBIEOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private PIFFGPNFBIE() {
-      aHMNPCEAPIH_ = emptyIntList();
-      cIOBIMEPOIC_ = emptyIntList();
-      aPKNHNNGFAN_ = emptyList(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.class);
+      aHMNPCEAPIH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      cIOBIMEPOIC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      aPKNHNNGFAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -158,9 +158,8 @@ public final class PIFFGPNFBIEOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int AHMNPCEAPIH_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aHMNPCEAPIH_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList aHMNPCEAPIH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 AHMNPCEAPIH = 6;</code>
      * @return A list containing the aHMNPCEAPIH.
@@ -188,9 +187,8 @@ public final class PIFFGPNFBIEOuterClass extends com.google.protobuf.GeneratedFi
     private int aHMNPCEAPIHMemoizedSerializedSize = -1;
 
     public static final int CIOBIMEPOIC_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cIOBIMEPOIC_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList cIOBIMEPOIC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 CIOBIMEPOIC = 7;</code>
      * @return A list containing the cIOBIMEPOIC.
@@ -229,8 +227,8 @@ public final class PIFFGPNFBIEOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int APKNHNNGFAN_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo> aPKNHNNGFAN_ =
-        emptyList(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo> aPKNHNNGFAN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.class);
     /**
      * <code>repeated .GCGPlayCardCostInfo APKNHNNGFAN = 12;</code>
      */
@@ -557,11 +555,11 @@ public final class PIFFGPNFBIEOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         jEEEIDKBBFO_ = 0;
-        aHMNPCEAPIH_ = emptyIntList();
-        cIOBIMEPOIC_ = emptyIntList();
+        aHMNPCEAPIH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        cIOBIMEPOIC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         kLDKGMBNALB_ = 0;
         if (aPKNHNNGFANBuilder_ == null) {
-          aPKNHNNGFAN_ = emptyList(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.class);
+          aPKNHNNGFAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.class);
         } else {
           aPKNHNNGFAN_ = null;
           aPKNHNNGFANBuilder_.clear();
@@ -622,7 +620,7 @@ public final class PIFFGPNFBIEOuterClass extends com.google.protobuf.GeneratedFi
           aPKNHNNGFAN_.makeImmutable();
           result.aPKNHNNGFAN_ = aPKNHNNGFAN_;
         } else {
-          result.aPKNHNNGFAN_ = aPKNHNNGFANBuilder_.buildProtobufList();
+          result.aPKNHNNGFAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aPKNHNNGFANBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -827,10 +825,10 @@ public final class PIFFGPNFBIEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList aHMNPCEAPIH_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList aHMNPCEAPIH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAHMNPCEAPIHIsMutable(int capacity) {
         if (!aHMNPCEAPIH_.isModifiable()) {
-          aHMNPCEAPIH_ = makeMutableCopy(aHMNPCEAPIH_, capacity);
+          aHMNPCEAPIH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aHMNPCEAPIH_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -905,16 +903,16 @@ public final class PIFFGPNFBIEOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearAHMNPCEAPIH() {
-        aHMNPCEAPIH_ = emptyIntList();
+        aHMNPCEAPIH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList cIOBIMEPOIC_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList cIOBIMEPOIC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCIOBIMEPOICIsMutable(int capacity) {
         if (!cIOBIMEPOIC_.isModifiable()) {
-          cIOBIMEPOIC_ = makeMutableCopy(cIOBIMEPOIC_, capacity);
+          cIOBIMEPOIC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cIOBIMEPOIC_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -989,7 +987,7 @@ public final class PIFFGPNFBIEOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearCIOBIMEPOIC() {
-        cIOBIMEPOIC_ = emptyIntList();
+        cIOBIMEPOIC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
@@ -1027,11 +1025,11 @@ public final class PIFFGPNFBIEOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo> aPKNHNNGFAN_ =
-          emptyList(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo> aPKNHNNGFAN_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.class);
       private void ensureAPKNHNNGFANIsMutable() {
         if (!aPKNHNNGFAN_.isModifiable()) {
-          aPKNHNNGFAN_ = makeMutableCopy(aPKNHNNGFAN_);
+          aPKNHNNGFAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aPKNHNNGFAN_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1149,7 +1147,7 @@ public final class PIFFGPNFBIEOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllAPKNHNNGFAN(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo> values) {
         if (aPKNHNNGFANBuilder_ == null) {
-          aPKNHNNGFAN_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          aPKNHNNGFAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               aPKNHNNGFAN_, values);
         } else {
           aPKNHNNGFANBuilder_.addAllMessages(values);
@@ -1165,7 +1163,7 @@ public final class PIFFGPNFBIEOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearAPKNHNNGFAN() {
         if (aPKNHNNGFANBuilder_ == null) {
-          aPKNHNNGFAN_ = emptyList(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.class);
+          aPKNHNNGFAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.class);
         } else {
           aPKNHNNGFANBuilder_.clear();
         }

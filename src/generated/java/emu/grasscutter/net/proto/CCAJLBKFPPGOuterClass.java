@@ -200,10 +200,10 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
     private CCAJLBKFPPG() {
       onlineId_ = "";
       nickName_ = "";
-      FlagInfoList_ = emptyList(emu.grasscutter.net.proto._MonsterChessV2FlagInfoOuterClass._MonsterChessV2FlagInfo.class);
-      ArtifactIdList_ = emptyIntList();
-      teamInfoList_ = emptyList(emu.grasscutter.net.proto._MonsterChessV2TeamInfoOuterClass._MonsterChessV2TeamInfo.class);
-      MonsterCardList_ = emptyList(emu.grasscutter.net.proto._MonsterChessV2CardDetailOuterClass._MonsterChessV2CardDetail.class);
+      FlagInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._MonsterChessV2FlagInfoOuterClass._MonsterChessV2FlagInfo.class);
+      ArtifactIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._MonsterChessV2TeamInfoOuterClass._MonsterChessV2TeamInfo.class);
+      MonsterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._MonsterChessV2CardDetailOuterClass._MonsterChessV2CardDetail.class);
       XboxGamertag_ = "";
     }
 
@@ -339,8 +339,8 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int _FLAG_INFO_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto._MonsterChessV2FlagInfoOuterClass._MonsterChessV2FlagInfo> FlagInfoList_ =
-        emptyList(emu.grasscutter.net.proto._MonsterChessV2FlagInfoOuterClass._MonsterChessV2FlagInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto._MonsterChessV2FlagInfoOuterClass._MonsterChessV2FlagInfo> FlagInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._MonsterChessV2FlagInfoOuterClass._MonsterChessV2FlagInfo.class);
     /**
      * <code>repeated ._MonsterChessV2FlagInfo _flag_info_list = 9;</code>
      */
@@ -390,9 +390,8 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int _ARTIFACT_ID_LIST_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList ArtifactIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList ArtifactIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 _artifact_id_list = 10;</code>
      * @return A list containing the artifactIdList.
@@ -420,8 +419,8 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
     private int ArtifactIdListMemoizedSerializedSize = -1;
 
     public static final int TEAM_INFO_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto._MonsterChessV2TeamInfoOuterClass._MonsterChessV2TeamInfo> teamInfoList_ =
-        emptyList(emu.grasscutter.net.proto._MonsterChessV2TeamInfoOuterClass._MonsterChessV2TeamInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto._MonsterChessV2TeamInfoOuterClass._MonsterChessV2TeamInfo> teamInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._MonsterChessV2TeamInfoOuterClass._MonsterChessV2TeamInfo.class);
     /**
      * <code>repeated ._MonsterChessV2TeamInfo team_info_list = 11;</code>
      */
@@ -471,8 +470,8 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int _MONSTER_CARD_LIST_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto._MonsterChessV2CardDetailOuterClass._MonsterChessV2CardDetail> MonsterCardList_ =
-        emptyList(emu.grasscutter.net.proto._MonsterChessV2CardDetailOuterClass._MonsterChessV2CardDetail.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto._MonsterChessV2CardDetailOuterClass._MonsterChessV2CardDetail> MonsterCardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._MonsterChessV2CardDetailOuterClass._MonsterChessV2CardDetail.class);
     /**
      * <code>repeated ._MonsterChessV2CardDetail _monster_card_list = 12;</code>
      */
@@ -905,22 +904,22 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
         onlineId_ = "";
         nickName_ = "";
         if (FlagInfoListBuilder_ == null) {
-          FlagInfoList_ = emptyList(emu.grasscutter.net.proto._MonsterChessV2FlagInfoOuterClass._MonsterChessV2FlagInfo.class);
+          FlagInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._MonsterChessV2FlagInfoOuterClass._MonsterChessV2FlagInfo.class);
         } else {
           FlagInfoList_ = null;
           FlagInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000008);;
-        ArtifactIdList_ = emptyIntList();
+        ArtifactIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (teamInfoListBuilder_ == null) {
-          teamInfoList_ = emptyList(emu.grasscutter.net.proto._MonsterChessV2TeamInfoOuterClass._MonsterChessV2TeamInfo.class);
+          teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._MonsterChessV2TeamInfoOuterClass._MonsterChessV2TeamInfo.class);
         } else {
           teamInfoList_ = null;
           teamInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000020);;
         if (MonsterCardListBuilder_ == null) {
-          MonsterCardList_ = emptyList(emu.grasscutter.net.proto._MonsterChessV2CardDetailOuterClass._MonsterChessV2CardDetail.class);
+          MonsterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._MonsterChessV2CardDetailOuterClass._MonsterChessV2CardDetail.class);
         } else {
           MonsterCardList_ = null;
           MonsterCardListBuilder_.clear();
@@ -981,7 +980,7 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
           FlagInfoList_.makeImmutable();
           result.FlagInfoList_ = FlagInfoList_;
         } else {
-          result.FlagInfoList_ = FlagInfoListBuilder_.buildProtobufList();
+          result.FlagInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(FlagInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -993,7 +992,7 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
           teamInfoList_.makeImmutable();
           result.teamInfoList_ = teamInfoList_;
         } else {
-          result.teamInfoList_ = teamInfoListBuilder_.buildProtobufList();
+          result.teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(teamInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -1001,7 +1000,7 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
           MonsterCardList_.makeImmutable();
           result.MonsterCardList_ = MonsterCardList_;
         } else {
-          result.MonsterCardList_ = MonsterCardListBuilder_.buildProtobufList();
+          result.MonsterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(MonsterCardListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -1539,11 +1538,11 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto._MonsterChessV2FlagInfoOuterClass._MonsterChessV2FlagInfo> FlagInfoList_ =
-          emptyList(emu.grasscutter.net.proto._MonsterChessV2FlagInfoOuterClass._MonsterChessV2FlagInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto._MonsterChessV2FlagInfoOuterClass._MonsterChessV2FlagInfo> FlagInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._MonsterChessV2FlagInfoOuterClass._MonsterChessV2FlagInfo.class);
       private void ensureFlagInfoListIsMutable() {
         if (!FlagInfoList_.isModifiable()) {
-          FlagInfoList_ = makeMutableCopy(FlagInfoList_);
+          FlagInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(FlagInfoList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1661,7 +1660,7 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllFlagInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto._MonsterChessV2FlagInfoOuterClass._MonsterChessV2FlagInfo> values) {
         if (FlagInfoListBuilder_ == null) {
-          FlagInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          FlagInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               FlagInfoList_, values);
         } else {
           FlagInfoListBuilder_.addAllMessages(values);
@@ -1677,7 +1676,7 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearFlagInfoList() {
         if (FlagInfoListBuilder_ == null) {
-          FlagInfoList_ = emptyList(emu.grasscutter.net.proto._MonsterChessV2FlagInfoOuterClass._MonsterChessV2FlagInfo.class);
+          FlagInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._MonsterChessV2FlagInfoOuterClass._MonsterChessV2FlagInfo.class);
         } else {
           FlagInfoListBuilder_.clear();
         }
@@ -1773,10 +1772,10 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
         return FlagInfoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList ArtifactIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList ArtifactIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureArtifactIdListIsMutable(int capacity) {
         if (!ArtifactIdList_.isModifiable()) {
-          ArtifactIdList_ = makeMutableCopy(ArtifactIdList_, capacity);
+          ArtifactIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(ArtifactIdList_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1851,17 +1850,17 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearArtifactIdList() {
-        ArtifactIdList_ = emptyIntList();
+        ArtifactIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto._MonsterChessV2TeamInfoOuterClass._MonsterChessV2TeamInfo> teamInfoList_ =
-          emptyList(emu.grasscutter.net.proto._MonsterChessV2TeamInfoOuterClass._MonsterChessV2TeamInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto._MonsterChessV2TeamInfoOuterClass._MonsterChessV2TeamInfo> teamInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._MonsterChessV2TeamInfoOuterClass._MonsterChessV2TeamInfo.class);
       private void ensureTeamInfoListIsMutable() {
         if (!teamInfoList_.isModifiable()) {
-          teamInfoList_ = makeMutableCopy(teamInfoList_);
+          teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(teamInfoList_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1979,7 +1978,7 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllTeamInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto._MonsterChessV2TeamInfoOuterClass._MonsterChessV2TeamInfo> values) {
         if (teamInfoListBuilder_ == null) {
-          teamInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               teamInfoList_, values);
         } else {
           teamInfoListBuilder_.addAllMessages(values);
@@ -1995,7 +1994,7 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearTeamInfoList() {
         if (teamInfoListBuilder_ == null) {
-          teamInfoList_ = emptyList(emu.grasscutter.net.proto._MonsterChessV2TeamInfoOuterClass._MonsterChessV2TeamInfo.class);
+          teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._MonsterChessV2TeamInfoOuterClass._MonsterChessV2TeamInfo.class);
         } else {
           teamInfoListBuilder_.clear();
         }
@@ -2091,11 +2090,11 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
         return teamInfoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto._MonsterChessV2CardDetailOuterClass._MonsterChessV2CardDetail> MonsterCardList_ =
-          emptyList(emu.grasscutter.net.proto._MonsterChessV2CardDetailOuterClass._MonsterChessV2CardDetail.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto._MonsterChessV2CardDetailOuterClass._MonsterChessV2CardDetail> MonsterCardList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._MonsterChessV2CardDetailOuterClass._MonsterChessV2CardDetail.class);
       private void ensureMonsterCardListIsMutable() {
         if (!MonsterCardList_.isModifiable()) {
-          MonsterCardList_ = makeMutableCopy(MonsterCardList_);
+          MonsterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(MonsterCardList_);
         }
         bitField0_ |= 0x00000040;
       }
@@ -2213,7 +2212,7 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllMonsterCardList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto._MonsterChessV2CardDetailOuterClass._MonsterChessV2CardDetail> values) {
         if (MonsterCardListBuilder_ == null) {
-          MonsterCardList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          MonsterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               MonsterCardList_, values);
         } else {
           MonsterCardListBuilder_.addAllMessages(values);
@@ -2229,7 +2228,7 @@ public final class CCAJLBKFPPGOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearMonsterCardList() {
         if (MonsterCardListBuilder_ == null) {
-          MonsterCardList_ = emptyList(emu.grasscutter.net.proto._MonsterChessV2CardDetailOuterClass._MonsterChessV2CardDetail.class);
+          MonsterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._MonsterChessV2CardDetailOuterClass._MonsterChessV2CardDetail.class);
         } else {
           MonsterCardListBuilder_.clear();
         }

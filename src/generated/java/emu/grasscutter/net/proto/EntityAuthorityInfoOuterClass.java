@@ -181,7 +181,7 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private EntityAuthorityInfo() {
-      poseParaList_ = emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
+      poseParaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -340,8 +340,8 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int POSE_PARA_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair> poseParaList_ =
-        emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair> poseParaList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
     /**
      * <code>repeated .AnimatorParameterValueInfoPair pose_para_list = 5;</code>
      */
@@ -838,7 +838,7 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
           bornPosBuilder_ = null;
         }
         if (poseParaListBuilder_ == null) {
-          poseParaList_ = emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
+          poseParaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
         } else {
           poseParaList_ = null;
           poseParaListBuilder_.clear();
@@ -940,7 +940,7 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
           poseParaList_.makeImmutable();
           result.poseParaList_ = poseParaList_;
         } else {
-          result.poseParaList_ = poseParaListBuilder_.buildProtobufList();
+          result.poseParaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(poseParaListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1602,11 +1602,11 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
         bitField0_ |= 0x00000008;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair> poseParaList_ =
-          emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair> poseParaList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
       private void ensurePoseParaListIsMutable() {
         if (!poseParaList_.isModifiable()) {
-          poseParaList_ = makeMutableCopy(poseParaList_);
+          poseParaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(poseParaList_);
         }
         bitField0_ |= 0x00000080;
       }
@@ -1724,7 +1724,7 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
       public Builder addAllPoseParaList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair> values) {
         if (poseParaListBuilder_ == null) {
-          poseParaList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          poseParaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               poseParaList_, values);
         } else {
           poseParaListBuilder_.addAllMessages(values);
@@ -1740,7 +1740,7 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearPoseParaList() {
         if (poseParaListBuilder_ == null) {
-          poseParaList_ = emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
+          poseParaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
         } else {
           poseParaListBuilder_.clear();
         }

@@ -132,7 +132,7 @@ public final class GCGArenaInfoOuterClass extends com.google.protobuf.GeneratedF
       super(builder);
     }
     private GCGArenaInfo() {
-      characterCardList_ = emptyIntList();
+      characterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -277,9 +277,8 @@ public final class GCGArenaInfoOuterClass extends com.google.protobuf.GeneratedF
     }
 
     public static final int CHARACTER_CARD_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList characterCardList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList characterCardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 character_card_list = 15;</code>
      * @return A list containing the characterCardList.
@@ -642,7 +641,7 @@ public final class GCGArenaInfoOuterClass extends com.google.protobuf.GeneratedF
         oMPOEOKIBKO_ = 0;
         mMFBDHJGHIB_ = false;
         scheduleId_ = 0;
-        characterCardList_ = emptyIntList();
+        characterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -1258,10 +1257,10 @@ public final class GCGArenaInfoOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList characterCardList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList characterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCharacterCardListIsMutable(int capacity) {
         if (!characterCardList_.isModifiable()) {
-          characterCardList_ = makeMutableCopy(characterCardList_, capacity);
+          characterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(characterCardList_, capacity);
         }
         bitField0_ |= 0x00000200;
       }
@@ -1336,7 +1335,7 @@ public final class GCGArenaInfoOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearCharacterCardList() {
-        characterCardList_ = emptyIntList();
+        characterCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;

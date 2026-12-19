@@ -88,7 +88,7 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
       super(builder);
     }
     private SpiceActivityDetailInfo() {
-      spiceStageDataList_ = emptyList(emu.grasscutter.net.proto.SpiceStageDataOuterClass.SpiceStageData.class);
+      spiceStageDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SpiceStageDataOuterClass.SpiceStageData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -111,8 +111,8 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int SPICE_STAGE_DATA_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SpiceStageDataOuterClass.SpiceStageData> spiceStageDataList_ =
-        emptyList(emu.grasscutter.net.proto.SpiceStageDataOuterClass.SpiceStageData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SpiceStageDataOuterClass.SpiceStageData> spiceStageDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SpiceStageDataOuterClass.SpiceStageData.class);
     /**
      * <code>repeated .SpiceStageData spice_stage_data_list = 1;</code>
      */
@@ -406,7 +406,7 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         if (spiceStageDataListBuilder_ == null) {
-          spiceStageDataList_ = emptyList(emu.grasscutter.net.proto.SpiceStageDataOuterClass.SpiceStageData.class);
+          spiceStageDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SpiceStageDataOuterClass.SpiceStageData.class);
         } else {
           spiceStageDataList_ = null;
           spiceStageDataListBuilder_.clear();
@@ -453,7 +453,7 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
           spiceStageDataList_.makeImmutable();
           result.spiceStageDataList_ = spiceStageDataList_;
         } else {
-          result.spiceStageDataList_ = spiceStageDataListBuilder_.buildProtobufList();
+          result.spiceStageDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(spiceStageDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -578,11 +578,11 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SpiceStageDataOuterClass.SpiceStageData> spiceStageDataList_ =
-          emptyList(emu.grasscutter.net.proto.SpiceStageDataOuterClass.SpiceStageData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SpiceStageDataOuterClass.SpiceStageData> spiceStageDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SpiceStageDataOuterClass.SpiceStageData.class);
       private void ensureSpiceStageDataListIsMutable() {
         if (!spiceStageDataList_.isModifiable()) {
-          spiceStageDataList_ = makeMutableCopy(spiceStageDataList_);
+          spiceStageDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(spiceStageDataList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -700,7 +700,7 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
       public Builder addAllSpiceStageDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SpiceStageDataOuterClass.SpiceStageData> values) {
         if (spiceStageDataListBuilder_ == null) {
-          spiceStageDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          spiceStageDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               spiceStageDataList_, values);
         } else {
           spiceStageDataListBuilder_.addAllMessages(values);
@@ -716,7 +716,7 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
        */
       public Builder clearSpiceStageDataList() {
         if (spiceStageDataListBuilder_ == null) {
-          spiceStageDataList_ = emptyList(emu.grasscutter.net.proto.SpiceStageDataOuterClass.SpiceStageData.class);
+          spiceStageDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SpiceStageDataOuterClass.SpiceStageData.class);
         } else {
           spiceStageDataListBuilder_.clear();
         }

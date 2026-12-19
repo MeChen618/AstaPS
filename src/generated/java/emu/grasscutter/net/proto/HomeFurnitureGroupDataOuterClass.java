@@ -82,7 +82,7 @@ public final class HomeFurnitureGroupDataOuterClass extends com.google.protobuf.
       super(builder);
     }
     private HomeFurnitureGroupData() {
-      virtualFurniureList_ = emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
+      virtualFurniureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -105,8 +105,8 @@ public final class HomeFurnitureGroupDataOuterClass extends com.google.protobuf.
 
     private int bitField0_;
     public static final int VIRTUAL_FURNIURE_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> virtualFurniureList_ =
-        emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> virtualFurniureList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
     /**
      * <code>repeated .HomeFurnitureData virtual_furniure_list = 4;</code>
      */
@@ -378,7 +378,7 @@ public final class HomeFurnitureGroupDataOuterClass extends com.google.protobuf.
         super.clear();
         bitField0_ = 0;
         if (virtualFurniureListBuilder_ == null) {
-          virtualFurniureList_ = emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
+          virtualFurniureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
         } else {
           virtualFurniureList_ = null;
           virtualFurniureListBuilder_.clear();
@@ -424,7 +424,7 @@ public final class HomeFurnitureGroupDataOuterClass extends com.google.protobuf.
           virtualFurniureList_.makeImmutable();
           result.virtualFurniureList_ = virtualFurniureList_;
         } else {
-          result.virtualFurniureList_ = virtualFurniureListBuilder_.buildProtobufList();
+          result.virtualFurniureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(virtualFurniureListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -537,11 +537,11 @@ public final class HomeFurnitureGroupDataOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> virtualFurniureList_ =
-          emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> virtualFurniureList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
       private void ensureVirtualFurniureListIsMutable() {
         if (!virtualFurniureList_.isModifiable()) {
-          virtualFurniureList_ = makeMutableCopy(virtualFurniureList_);
+          virtualFurniureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(virtualFurniureList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -659,7 +659,7 @@ public final class HomeFurnitureGroupDataOuterClass extends com.google.protobuf.
       public Builder addAllVirtualFurniureList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> values) {
         if (virtualFurniureListBuilder_ == null) {
-          virtualFurniureList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          virtualFurniureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               virtualFurniureList_, values);
         } else {
           virtualFurniureListBuilder_.addAllMessages(values);
@@ -675,7 +675,7 @@ public final class HomeFurnitureGroupDataOuterClass extends com.google.protobuf.
        */
       public Builder clearVirtualFurniureList() {
         if (virtualFurniureListBuilder_ == null) {
-          virtualFurniureList_ = emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
+          virtualFurniureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
         } else {
           virtualFurniureListBuilder_.clear();
         }

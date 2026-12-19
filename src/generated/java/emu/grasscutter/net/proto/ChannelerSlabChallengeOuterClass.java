@@ -82,7 +82,7 @@ public final class ChannelerSlabChallengeOuterClass extends com.google.protobuf.
       super(builder);
     }
     private ChannelerSlabChallenge() {
-      campList_ = emptyList(emu.grasscutter.net.proto.ChannelerSlabCampOuterClass.ChannelerSlabCamp.class);
+      campList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChannelerSlabCampOuterClass.ChannelerSlabCamp.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -105,8 +105,8 @@ public final class ChannelerSlabChallengeOuterClass extends com.google.protobuf.
 
     private int bitField0_;
     public static final int CAMP_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChannelerSlabCampOuterClass.ChannelerSlabCamp> campList_ =
-        emptyList(emu.grasscutter.net.proto.ChannelerSlabCampOuterClass.ChannelerSlabCamp.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChannelerSlabCampOuterClass.ChannelerSlabCamp> campList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChannelerSlabCampOuterClass.ChannelerSlabCamp.class);
     /**
      * <code>repeated .ChannelerSlabCamp camp_list = 1;</code>
      */
@@ -378,7 +378,7 @@ public final class ChannelerSlabChallengeOuterClass extends com.google.protobuf.
         super.clear();
         bitField0_ = 0;
         if (campListBuilder_ == null) {
-          campList_ = emptyList(emu.grasscutter.net.proto.ChannelerSlabCampOuterClass.ChannelerSlabCamp.class);
+          campList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChannelerSlabCampOuterClass.ChannelerSlabCamp.class);
         } else {
           campList_ = null;
           campListBuilder_.clear();
@@ -424,7 +424,7 @@ public final class ChannelerSlabChallengeOuterClass extends com.google.protobuf.
           campList_.makeImmutable();
           result.campList_ = campList_;
         } else {
-          result.campList_ = campListBuilder_.buildProtobufList();
+          result.campList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(campListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -537,11 +537,11 @@ public final class ChannelerSlabChallengeOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChannelerSlabCampOuterClass.ChannelerSlabCamp> campList_ =
-          emptyList(emu.grasscutter.net.proto.ChannelerSlabCampOuterClass.ChannelerSlabCamp.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChannelerSlabCampOuterClass.ChannelerSlabCamp> campList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChannelerSlabCampOuterClass.ChannelerSlabCamp.class);
       private void ensureCampListIsMutable() {
         if (!campList_.isModifiable()) {
-          campList_ = makeMutableCopy(campList_);
+          campList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(campList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -659,7 +659,7 @@ public final class ChannelerSlabChallengeOuterClass extends com.google.protobuf.
       public Builder addAllCampList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ChannelerSlabCampOuterClass.ChannelerSlabCamp> values) {
         if (campListBuilder_ == null) {
-          campList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          campList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               campList_, values);
         } else {
           campListBuilder_.addAllMessages(values);
@@ -675,7 +675,7 @@ public final class ChannelerSlabChallengeOuterClass extends com.google.protobuf.
        */
       public Builder clearCampList() {
         if (campListBuilder_ == null) {
-          campList_ = emptyList(emu.grasscutter.net.proto.ChannelerSlabCampOuterClass.ChannelerSlabCamp.class);
+          campList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChannelerSlabCampOuterClass.ChannelerSlabCamp.class);
         } else {
           campListBuilder_.clear();
         }

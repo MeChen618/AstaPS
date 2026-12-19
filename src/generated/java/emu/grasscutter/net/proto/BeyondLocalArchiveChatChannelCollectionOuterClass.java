@@ -91,7 +91,7 @@ public final class BeyondLocalArchiveChatChannelCollectionOuterClass extends com
       super(builder);
     }
     private BeyondLocalArchiveChatChannelCollection() {
-      bKKGOKGHEIF_ = emptyList(emu.grasscutter.net.proto.BeyondLocalChatChannelConfigDataOuterClass.BeyondLocalChatChannelConfigData.class);
+      bKKGOKGHEIF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalChatChannelConfigDataOuterClass.BeyondLocalChatChannelConfigData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -114,8 +114,8 @@ public final class BeyondLocalArchiveChatChannelCollectionOuterClass extends com
 
     private int bitField0_;
     public static final int BKKGOKGHEIF_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalChatChannelConfigDataOuterClass.BeyondLocalChatChannelConfigData> bKKGOKGHEIF_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalChatChannelConfigDataOuterClass.BeyondLocalChatChannelConfigData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalChatChannelConfigDataOuterClass.BeyondLocalChatChannelConfigData> bKKGOKGHEIF_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalChatChannelConfigDataOuterClass.BeyondLocalChatChannelConfigData.class);
     /**
      * <code>repeated .BeyondLocalChatChannelConfigData BKKGOKGHEIF = 1;</code>
      */
@@ -422,7 +422,7 @@ public final class BeyondLocalArchiveChatChannelCollectionOuterClass extends com
         super.clear();
         bitField0_ = 0;
         if (bKKGOKGHEIFBuilder_ == null) {
-          bKKGOKGHEIF_ = emptyList(emu.grasscutter.net.proto.BeyondLocalChatChannelConfigDataOuterClass.BeyondLocalChatChannelConfigData.class);
+          bKKGOKGHEIF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalChatChannelConfigDataOuterClass.BeyondLocalChatChannelConfigData.class);
         } else {
           bKKGOKGHEIF_ = null;
           bKKGOKGHEIFBuilder_.clear();
@@ -478,7 +478,7 @@ public final class BeyondLocalArchiveChatChannelCollectionOuterClass extends com
           bKKGOKGHEIF_.makeImmutable();
           result.bKKGOKGHEIF_ = bKKGOKGHEIF_;
         } else {
-          result.bKKGOKGHEIF_ = bKKGOKGHEIFBuilder_.buildProtobufList();
+          result.bKKGOKGHEIF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bKKGOKGHEIFBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -586,11 +586,11 @@ public final class BeyondLocalArchiveChatChannelCollectionOuterClass extends com
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalChatChannelConfigDataOuterClass.BeyondLocalChatChannelConfigData> bKKGOKGHEIF_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalChatChannelConfigDataOuterClass.BeyondLocalChatChannelConfigData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalChatChannelConfigDataOuterClass.BeyondLocalChatChannelConfigData> bKKGOKGHEIF_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalChatChannelConfigDataOuterClass.BeyondLocalChatChannelConfigData.class);
       private void ensureBKKGOKGHEIFIsMutable() {
         if (!bKKGOKGHEIF_.isModifiable()) {
-          bKKGOKGHEIF_ = makeMutableCopy(bKKGOKGHEIF_);
+          bKKGOKGHEIF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bKKGOKGHEIF_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -708,7 +708,7 @@ public final class BeyondLocalArchiveChatChannelCollectionOuterClass extends com
       public Builder addAllBKKGOKGHEIF(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalChatChannelConfigDataOuterClass.BeyondLocalChatChannelConfigData> values) {
         if (bKKGOKGHEIFBuilder_ == null) {
-          bKKGOKGHEIF_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          bKKGOKGHEIF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               bKKGOKGHEIF_, values);
         } else {
           bKKGOKGHEIFBuilder_.addAllMessages(values);
@@ -724,7 +724,7 @@ public final class BeyondLocalArchiveChatChannelCollectionOuterClass extends com
        */
       public Builder clearBKKGOKGHEIF() {
         if (bKKGOKGHEIFBuilder_ == null) {
-          bKKGOKGHEIF_ = emptyList(emu.grasscutter.net.proto.BeyondLocalChatChannelConfigDataOuterClass.BeyondLocalChatChannelConfigData.class);
+          bKKGOKGHEIF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalChatChannelConfigDataOuterClass.BeyondLocalChatChannelConfigData.class);
         } else {
           bKKGOKGHEIFBuilder_.clear();
         }

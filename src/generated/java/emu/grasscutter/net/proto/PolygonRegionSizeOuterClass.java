@@ -82,7 +82,7 @@ public final class PolygonRegionSizeOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private PolygonRegionSize() {
-      pointList_ = emptyList(emu.grasscutter.net.proto.VectorPlaneOuterClass.VectorPlane.class);
+      pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorPlaneOuterClass.VectorPlane.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -105,8 +105,8 @@ public final class PolygonRegionSizeOuterClass extends com.google.protobuf.Gener
 
     private int bitField0_;
     public static final int POINT_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.VectorPlaneOuterClass.VectorPlane> pointList_ =
-        emptyList(emu.grasscutter.net.proto.VectorPlaneOuterClass.VectorPlane.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.VectorPlaneOuterClass.VectorPlane> pointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorPlaneOuterClass.VectorPlane.class);
     /**
      * <code>repeated .VectorPlane point_list = 4;</code>
      */
@@ -380,7 +380,7 @@ public final class PolygonRegionSizeOuterClass extends com.google.protobuf.Gener
         super.clear();
         bitField0_ = 0;
         if (pointListBuilder_ == null) {
-          pointList_ = emptyList(emu.grasscutter.net.proto.VectorPlaneOuterClass.VectorPlane.class);
+          pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorPlaneOuterClass.VectorPlane.class);
         } else {
           pointList_ = null;
           pointListBuilder_.clear();
@@ -426,7 +426,7 @@ public final class PolygonRegionSizeOuterClass extends com.google.protobuf.Gener
           pointList_.makeImmutable();
           result.pointList_ = pointList_;
         } else {
-          result.pointList_ = pointListBuilder_.buildProtobufList();
+          result.pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pointListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -539,11 +539,11 @@ public final class PolygonRegionSizeOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.VectorPlaneOuterClass.VectorPlane> pointList_ =
-          emptyList(emu.grasscutter.net.proto.VectorPlaneOuterClass.VectorPlane.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.VectorPlaneOuterClass.VectorPlane> pointList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorPlaneOuterClass.VectorPlane.class);
       private void ensurePointListIsMutable() {
         if (!pointList_.isModifiable()) {
-          pointList_ = makeMutableCopy(pointList_);
+          pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pointList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -661,7 +661,7 @@ public final class PolygonRegionSizeOuterClass extends com.google.protobuf.Gener
       public Builder addAllPointList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.VectorPlaneOuterClass.VectorPlane> values) {
         if (pointListBuilder_ == null) {
-          pointList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               pointList_, values);
         } else {
           pointListBuilder_.addAllMessages(values);
@@ -677,7 +677,7 @@ public final class PolygonRegionSizeOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearPointList() {
         if (pointListBuilder_ == null) {
-          pointList_ = emptyList(emu.grasscutter.net.proto.VectorPlaneOuterClass.VectorPlane.class);
+          pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorPlaneOuterClass.VectorPlane.class);
         } else {
           pointListBuilder_.clear();
         }

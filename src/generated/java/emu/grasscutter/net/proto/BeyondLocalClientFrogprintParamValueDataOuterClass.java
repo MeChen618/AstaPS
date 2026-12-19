@@ -8025,7 +8025,7 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
       super(builder);
     }
     private BeyondLocalClientFrogprintParamValueDictData() {
-      pairList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
+      pairList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -8048,8 +8048,8 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
 
     private int bitField0_;
     public static final int PAIR_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData> pairList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData> pairList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
     /**
      * <code>repeated .BeyondLocalClientFrogprintParamValueData pair_list = 1;</code>
      */
@@ -8299,7 +8299,7 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         super.clear();
         bitField0_ = 0;
         if (pairListBuilder_ == null) {
-          pairList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
+          pairList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
         } else {
           pairList_ = null;
           pairListBuilder_.clear();
@@ -8344,7 +8344,7 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
           pairList_.makeImmutable();
           result.pairList_ = pairList_;
         } else {
-          result.pairList_ = pairListBuilder_.buildProtobufList();
+          result.pairList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pairListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -8445,11 +8445,11 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData> pairList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData> pairList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
       private void ensurePairListIsMutable() {
         if (!pairList_.isModifiable()) {
-          pairList_ = makeMutableCopy(pairList_);
+          pairList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pairList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -8567,7 +8567,7 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
       public Builder addAllPairList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData> values) {
         if (pairListBuilder_ == null) {
-          pairList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          pairList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               pairList_, values);
         } else {
           pairListBuilder_.addAllMessages(values);
@@ -8583,7 +8583,7 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
        */
       public Builder clearPairList() {
         if (pairListBuilder_ == null) {
-          pairList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
+          pairList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
         } else {
           pairListBuilder_.clear();
         }
@@ -8775,7 +8775,7 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
       super(builder);
     }
     private BeyondLocalClientFrogprintParamValueStructData() {
-      memberList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
+      memberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -8798,8 +8798,8 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
 
     private int bitField0_;
     public static final int MEMBER_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData> memberList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData> memberList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
     /**
      * <code>repeated .BeyondLocalClientFrogprintParamValueData member_list = 1;</code>
      */
@@ -9049,7 +9049,7 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         super.clear();
         bitField0_ = 0;
         if (memberListBuilder_ == null) {
-          memberList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
+          memberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
         } else {
           memberList_ = null;
           memberListBuilder_.clear();
@@ -9094,7 +9094,7 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
           memberList_.makeImmutable();
           result.memberList_ = memberList_;
         } else {
-          result.memberList_ = memberListBuilder_.buildProtobufList();
+          result.memberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(memberListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -9195,11 +9195,11 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData> memberList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData> memberList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
       private void ensureMemberListIsMutable() {
         if (!memberList_.isModifiable()) {
-          memberList_ = makeMutableCopy(memberList_);
+          memberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(memberList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -9317,7 +9317,7 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
       public Builder addAllMemberList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData> values) {
         if (memberListBuilder_ == null) {
-          memberList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          memberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               memberList_, values);
         } else {
           memberListBuilder_.addAllMessages(values);
@@ -9333,7 +9333,7 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
        */
       public Builder clearMemberList() {
         if (memberListBuilder_ == null) {
-          memberList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
+          memberList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
         } else {
           memberListBuilder_.clear();
         }
@@ -9525,7 +9525,7 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
       super(builder);
     }
     private BeyondLocalClientFrogprintParamValueStructListData() {
-      valueList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
+      valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -9548,8 +9548,8 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
 
     private int bitField0_;
     public static final int VALUE_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData> valueList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData> valueList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
     /**
      * <code>repeated .BeyondLocalClientFrogprintParamValueData value_list = 1;</code>
      */
@@ -9799,7 +9799,7 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
         super.clear();
         bitField0_ = 0;
         if (valueListBuilder_ == null) {
-          valueList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
         } else {
           valueList_ = null;
           valueListBuilder_.clear();
@@ -9844,7 +9844,7 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
           valueList_.makeImmutable();
           result.valueList_ = valueList_;
         } else {
-          result.valueList_ = valueListBuilder_.buildProtobufList();
+          result.valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(valueListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -9945,11 +9945,11 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData> valueList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData> valueList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
       private void ensureValueListIsMutable() {
         if (!valueList_.isModifiable()) {
-          valueList_ = makeMutableCopy(valueList_);
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(valueList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -10067,7 +10067,7 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
       public Builder addAllValueList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData> values) {
         if (valueListBuilder_ == null) {
-          valueList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               valueList_, values);
         } else {
           valueListBuilder_.addAllMessages(values);
@@ -10083,7 +10083,7 @@ public final class BeyondLocalClientFrogprintParamValueDataOuterClass extends co
        */
       public Builder clearValueList() {
         if (valueListBuilder_ == null) {
-          valueList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientFrogprintParamValueDataOuterClass.BeyondLocalClientFrogprintParamValueData.class);
         } else {
           valueListBuilder_.clear();
         }

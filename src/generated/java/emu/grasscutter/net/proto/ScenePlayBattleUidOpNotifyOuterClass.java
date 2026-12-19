@@ -155,10 +155,10 @@ public final class ScenePlayBattleUidOpNotifyOuterClass extends com.google.proto
       super(builder);
     }
     private ScenePlayBattleUidOpNotify() {
-      paramList_ = emptyIntList();
+      paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       paramStr_ = "";
-      uidList_ = emptyIntList();
-      paramTargetList_ = emptyIntList();
+      uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      paramTargetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -181,9 +181,8 @@ public final class ScenePlayBattleUidOpNotifyOuterClass extends com.google.proto
 
     private int bitField0_;
     public static final int PARAM_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList paramList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList paramList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 param_list = 2;</code>
      * @return A list containing the paramList.
@@ -305,9 +304,8 @@ public final class ScenePlayBattleUidOpNotifyOuterClass extends com.google.proto
     }
 
     public static final int UID_LIST_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList uidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList uidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 uid_list = 10;</code>
      * @return A list containing the uidList.
@@ -335,9 +333,8 @@ public final class ScenePlayBattleUidOpNotifyOuterClass extends com.google.proto
     private int uidListMemoizedSerializedSize = -1;
 
     public static final int PARAM_TARGET_LIST_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList paramTargetList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList paramTargetList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 param_target_list = 14;</code>
      * @return A list containing the paramTargetList.
@@ -721,15 +718,15 @@ public final class ScenePlayBattleUidOpNotifyOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        paramList_ = emptyIntList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         op_ = 0;
         playId_ = 0;
         paramDuration_ = 0;
         paramStr_ = "";
         playType_ = 0;
         entityId_ = 0;
-        uidList_ = emptyIntList();
-        paramTargetList_ = emptyIntList();
+        uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        paramTargetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         paramIndex_ = 0;
         return this;
       }
@@ -1003,10 +1000,10 @@ public final class ScenePlayBattleUidOpNotifyOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList paramList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureParamListIsMutable(int capacity) {
         if (!paramList_.isModifiable()) {
-          paramList_ = makeMutableCopy(paramList_, capacity);
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(paramList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -1081,7 +1078,7 @@ public final class ScenePlayBattleUidOpNotifyOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearParamList() {
-        paramList_ = emptyIntList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -1319,10 +1316,10 @@ public final class ScenePlayBattleUidOpNotifyOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList uidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUidListIsMutable(int capacity) {
         if (!uidList_.isModifiable()) {
-          uidList_ = makeMutableCopy(uidList_, capacity);
+          uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(uidList_, capacity);
         }
         bitField0_ |= 0x00000080;
       }
@@ -1397,16 +1394,16 @@ public final class ScenePlayBattleUidOpNotifyOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearUidList() {
-        uidList_ = emptyIntList();
+        uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList paramTargetList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList paramTargetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureParamTargetListIsMutable(int capacity) {
         if (!paramTargetList_.isModifiable()) {
-          paramTargetList_ = makeMutableCopy(paramTargetList_, capacity);
+          paramTargetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(paramTargetList_, capacity);
         }
         bitField0_ |= 0x00000100;
       }
@@ -1481,7 +1478,7 @@ public final class ScenePlayBattleUidOpNotifyOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearParamTargetList() {
-        paramTargetList_ = emptyIntList();
+        paramTargetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;

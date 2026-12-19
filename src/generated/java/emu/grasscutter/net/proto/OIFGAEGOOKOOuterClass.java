@@ -94,7 +94,7 @@ public final class OIFGAEGOOKOOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private OIFGAEGOOKO() {
-      teamList_ = emptyList(emu.grasscutter.net.proto.NCIOFIPNIENOuterClass.NCIOFIPNIEN.class);
+      teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NCIOFIPNIENOuterClass.NCIOFIPNIEN.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -117,8 +117,8 @@ public final class OIFGAEGOOKOOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int TEAM_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.NCIOFIPNIENOuterClass.NCIOFIPNIEN> teamList_ =
-        emptyList(emu.grasscutter.net.proto.NCIOFIPNIENOuterClass.NCIOFIPNIEN.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.NCIOFIPNIENOuterClass.NCIOFIPNIEN> teamList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NCIOFIPNIENOuterClass.NCIOFIPNIEN.class);
     /**
      * <code>repeated .NCIOFIPNIEN team_list = 1;</code>
      */
@@ -434,7 +434,7 @@ public final class OIFGAEGOOKOOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         if (teamListBuilder_ == null) {
-          teamList_ = emptyList(emu.grasscutter.net.proto.NCIOFIPNIENOuterClass.NCIOFIPNIEN.class);
+          teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NCIOFIPNIENOuterClass.NCIOFIPNIEN.class);
         } else {
           teamList_ = null;
           teamListBuilder_.clear();
@@ -482,7 +482,7 @@ public final class OIFGAEGOOKOOuterClass extends com.google.protobuf.GeneratedFi
           teamList_.makeImmutable();
           result.teamList_ = teamList_;
         } else {
-          result.teamList_ = teamListBuilder_.buildProtobufList();
+          result.teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(teamListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -619,11 +619,11 @@ public final class OIFGAEGOOKOOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.NCIOFIPNIENOuterClass.NCIOFIPNIEN> teamList_ =
-          emptyList(emu.grasscutter.net.proto.NCIOFIPNIENOuterClass.NCIOFIPNIEN.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.NCIOFIPNIENOuterClass.NCIOFIPNIEN> teamList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NCIOFIPNIENOuterClass.NCIOFIPNIEN.class);
       private void ensureTeamListIsMutable() {
         if (!teamList_.isModifiable()) {
-          teamList_ = makeMutableCopy(teamList_);
+          teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(teamList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -741,7 +741,7 @@ public final class OIFGAEGOOKOOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllTeamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.NCIOFIPNIENOuterClass.NCIOFIPNIEN> values) {
         if (teamListBuilder_ == null) {
-          teamList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               teamList_, values);
         } else {
           teamListBuilder_.addAllMessages(values);
@@ -757,7 +757,7 @@ public final class OIFGAEGOOKOOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearTeamList() {
         if (teamListBuilder_ == null) {
-          teamList_ = emptyList(emu.grasscutter.net.proto.NCIOFIPNIENOuterClass.NCIOFIPNIEN.class);
+          teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NCIOFIPNIENOuterClass.NCIOFIPNIEN.class);
         } else {
           teamListBuilder_.clear();
         }

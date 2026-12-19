@@ -76,7 +76,7 @@ public final class HomeBalloonRecordOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private HomeBalloonRecord() {
-      recordList_ = emptyList(emu.grasscutter.net.proto.HomeBalloonGalleryRecordOuterClass.HomeBalloonGalleryRecord.class);
+      recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeBalloonGalleryRecordOuterClass.HomeBalloonGalleryRecord.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class HomeBalloonRecordOuterClass extends com.google.protobuf.Gener
 
     private int bitField0_;
     public static final int RECORD_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeBalloonGalleryRecordOuterClass.HomeBalloonGalleryRecord> recordList_ =
-        emptyList(emu.grasscutter.net.proto.HomeBalloonGalleryRecordOuterClass.HomeBalloonGalleryRecord.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeBalloonGalleryRecordOuterClass.HomeBalloonGalleryRecord> recordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeBalloonGalleryRecordOuterClass.HomeBalloonGalleryRecord.class);
     /**
      * <code>repeated .HomeBalloonGalleryRecord record_list = 8;</code>
      */
@@ -350,7 +350,7 @@ public final class HomeBalloonRecordOuterClass extends com.google.protobuf.Gener
         super.clear();
         bitField0_ = 0;
         if (recordListBuilder_ == null) {
-          recordList_ = emptyList(emu.grasscutter.net.proto.HomeBalloonGalleryRecordOuterClass.HomeBalloonGalleryRecord.class);
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeBalloonGalleryRecordOuterClass.HomeBalloonGalleryRecord.class);
         } else {
           recordList_ = null;
           recordListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class HomeBalloonRecordOuterClass extends com.google.protobuf.Gener
           recordList_.makeImmutable();
           result.recordList_ = recordList_;
         } else {
-          result.recordList_ = recordListBuilder_.buildProtobufList();
+          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recordListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class HomeBalloonRecordOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeBalloonGalleryRecordOuterClass.HomeBalloonGalleryRecord> recordList_ =
-          emptyList(emu.grasscutter.net.proto.HomeBalloonGalleryRecordOuterClass.HomeBalloonGalleryRecord.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeBalloonGalleryRecordOuterClass.HomeBalloonGalleryRecord> recordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeBalloonGalleryRecordOuterClass.HomeBalloonGalleryRecord.class);
       private void ensureRecordListIsMutable() {
         if (!recordList_.isModifiable()) {
-          recordList_ = makeMutableCopy(recordList_);
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(recordList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class HomeBalloonRecordOuterClass extends com.google.protobuf.Gener
       public Builder addAllRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeBalloonGalleryRecordOuterClass.HomeBalloonGalleryRecord> values) {
         if (recordListBuilder_ == null) {
-          recordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               recordList_, values);
         } else {
           recordListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class HomeBalloonRecordOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearRecordList() {
         if (recordListBuilder_ == null) {
-          recordList_ = emptyList(emu.grasscutter.net.proto.HomeBalloonGalleryRecordOuterClass.HomeBalloonGalleryRecord.class);
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeBalloonGalleryRecordOuterClass.HomeBalloonGalleryRecord.class);
         } else {
           recordListBuilder_.clear();
         }

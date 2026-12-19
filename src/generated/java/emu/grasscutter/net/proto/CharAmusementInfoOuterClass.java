@@ -100,7 +100,7 @@ public final class CharAmusementInfoOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private CharAmusementInfo() {
-      avatarInfoList_ = emptyList(emu.grasscutter.net.proto.CharAmusementAvatarInfoOuterClass.CharAmusementAvatarInfo.class);
+      avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CharAmusementAvatarInfoOuterClass.CharAmusementAvatarInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -156,8 +156,8 @@ public final class CharAmusementInfoOuterClass extends com.google.protobuf.Gener
     }
 
     public static final int AVATAR_INFO_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CharAmusementAvatarInfoOuterClass.CharAmusementAvatarInfo> avatarInfoList_ =
-        emptyList(emu.grasscutter.net.proto.CharAmusementAvatarInfoOuterClass.CharAmusementAvatarInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CharAmusementAvatarInfoOuterClass.CharAmusementAvatarInfo> avatarInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CharAmusementAvatarInfoOuterClass.CharAmusementAvatarInfo.class);
     /**
      * <code>repeated .CharAmusementAvatarInfo avatar_info_list = 4;</code>
      */
@@ -465,7 +465,7 @@ public final class CharAmusementInfoOuterClass extends com.google.protobuf.Gener
         totalCostTime_ = 0;
         levelId_ = 0;
         if (avatarInfoListBuilder_ == null) {
-          avatarInfoList_ = emptyList(emu.grasscutter.net.proto.CharAmusementAvatarInfoOuterClass.CharAmusementAvatarInfo.class);
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CharAmusementAvatarInfoOuterClass.CharAmusementAvatarInfo.class);
         } else {
           avatarInfoList_ = null;
           avatarInfoListBuilder_.clear();
@@ -523,7 +523,7 @@ public final class CharAmusementInfoOuterClass extends com.google.protobuf.Gener
           avatarInfoList_.makeImmutable();
           result.avatarInfoList_ = avatarInfoList_;
         } else {
-          result.avatarInfoList_ = avatarInfoListBuilder_.buildProtobufList();
+          result.avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -756,11 +756,11 @@ public final class CharAmusementInfoOuterClass extends com.google.protobuf.Gener
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CharAmusementAvatarInfoOuterClass.CharAmusementAvatarInfo> avatarInfoList_ =
-          emptyList(emu.grasscutter.net.proto.CharAmusementAvatarInfoOuterClass.CharAmusementAvatarInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CharAmusementAvatarInfoOuterClass.CharAmusementAvatarInfo> avatarInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CharAmusementAvatarInfoOuterClass.CharAmusementAvatarInfo.class);
       private void ensureAvatarInfoListIsMutable() {
         if (!avatarInfoList_.isModifiable()) {
-          avatarInfoList_ = makeMutableCopy(avatarInfoList_);
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarInfoList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -878,7 +878,7 @@ public final class CharAmusementInfoOuterClass extends com.google.protobuf.Gener
       public Builder addAllAvatarInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CharAmusementAvatarInfoOuterClass.CharAmusementAvatarInfo> values) {
         if (avatarInfoListBuilder_ == null) {
-          avatarInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               avatarInfoList_, values);
         } else {
           avatarInfoListBuilder_.addAllMessages(values);
@@ -894,7 +894,7 @@ public final class CharAmusementInfoOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearAvatarInfoList() {
         if (avatarInfoListBuilder_ == null) {
-          avatarInfoList_ = emptyList(emu.grasscutter.net.proto.CharAmusementAvatarInfoOuterClass.CharAmusementAvatarInfo.class);
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CharAmusementAvatarInfoOuterClass.CharAmusementAvatarInfo.class);
         } else {
           avatarInfoListBuilder_.clear();
         }

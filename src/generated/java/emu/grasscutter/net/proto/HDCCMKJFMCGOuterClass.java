@@ -142,8 +142,8 @@ public final class HDCCMKJFMCGOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private HDCCMKJFMCG() {
-      weaponList_ = emptyList(emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry.class);
-      reliquaryList_ = emptyList(emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry.class);
+      weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry.class);
+      reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -243,8 +243,8 @@ public final class HDCCMKJFMCGOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int WEAPON_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry> weaponList_ =
-        emptyList(emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry> weaponList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry.class);
     /**
      * <code>repeated .AvatarEquipmentEntry weapon_list = 8;</code>
      */
@@ -294,8 +294,8 @@ public final class HDCCMKJFMCGOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int RELIQUARY_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry> reliquaryList_ =
-        emptyList(emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry> reliquaryList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry.class);
     /**
      * <code>repeated .AvatarEquipmentEntry reliquary_list = 9;</code>
      */
@@ -646,14 +646,14 @@ public final class HDCCMKJFMCGOuterClass extends com.google.protobuf.GeneratedFi
         AvatarElementType_ = 0;
         fAINGLKFOFH_ = false;
         if (weaponListBuilder_ == null) {
-          weaponList_ = emptyList(emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry.class);
+          weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry.class);
         } else {
           weaponList_ = null;
           weaponListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000080);;
         if (reliquaryListBuilder_ == null) {
-          reliquaryList_ = emptyList(emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry.class);
+          reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry.class);
         } else {
           reliquaryList_ = null;
           reliquaryListBuilder_.clear();
@@ -726,7 +726,7 @@ public final class HDCCMKJFMCGOuterClass extends com.google.protobuf.GeneratedFi
           weaponList_.makeImmutable();
           result.weaponList_ = weaponList_;
         } else {
-          result.weaponList_ = weaponListBuilder_.buildProtobufList();
+          result.weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(weaponListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -734,7 +734,7 @@ public final class HDCCMKJFMCGOuterClass extends com.google.protobuf.GeneratedFi
           reliquaryList_.makeImmutable();
           result.reliquaryList_ = reliquaryList_;
         } else {
-          result.reliquaryList_ = reliquaryListBuilder_.buildProtobufList();
+          result.reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(reliquaryListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1157,11 +1157,11 @@ public final class HDCCMKJFMCGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry> weaponList_ =
-          emptyList(emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry> weaponList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry.class);
       private void ensureWeaponListIsMutable() {
         if (!weaponList_.isModifiable()) {
-          weaponList_ = makeMutableCopy(weaponList_);
+          weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(weaponList_);
         }
         bitField0_ |= 0x00000080;
       }
@@ -1279,7 +1279,7 @@ public final class HDCCMKJFMCGOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllWeaponList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry> values) {
         if (weaponListBuilder_ == null) {
-          weaponList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               weaponList_, values);
         } else {
           weaponListBuilder_.addAllMessages(values);
@@ -1295,7 +1295,7 @@ public final class HDCCMKJFMCGOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearWeaponList() {
         if (weaponListBuilder_ == null) {
-          weaponList_ = emptyList(emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry.class);
+          weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry.class);
         } else {
           weaponListBuilder_.clear();
         }
@@ -1391,11 +1391,11 @@ public final class HDCCMKJFMCGOuterClass extends com.google.protobuf.GeneratedFi
         return weaponListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry> reliquaryList_ =
-          emptyList(emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry> reliquaryList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry.class);
       private void ensureReliquaryListIsMutable() {
         if (!reliquaryList_.isModifiable()) {
-          reliquaryList_ = makeMutableCopy(reliquaryList_);
+          reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(reliquaryList_);
         }
         bitField0_ |= 0x00000100;
       }
@@ -1513,7 +1513,7 @@ public final class HDCCMKJFMCGOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllReliquaryList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry> values) {
         if (reliquaryListBuilder_ == null) {
-          reliquaryList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               reliquaryList_, values);
         } else {
           reliquaryListBuilder_.addAllMessages(values);
@@ -1529,7 +1529,7 @@ public final class HDCCMKJFMCGOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearReliquaryList() {
         if (reliquaryListBuilder_ == null) {
-          reliquaryList_ = emptyList(emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry.class);
+          reliquaryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarEquipmentEntryOuterClass.AvatarEquipmentEntry.class);
         } else {
           reliquaryListBuilder_.clear();
         }

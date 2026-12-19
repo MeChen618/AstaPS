@@ -103,7 +103,7 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
       super(builder);
     }
     private RogueDiaryActivityDetailInfo() {
-      stageList_ = emptyList(emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo.class);
+      stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -137,8 +137,8 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
     }
 
     public static final int STAGE_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo> stageList_ =
-        emptyList(emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo> stageList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo.class);
     /**
      * <code>repeated .RogueDiaryStageInfo stage_list = 2;</code>
      */
@@ -481,7 +481,7 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
         bitField0_ = 0;
         isContentClosed_ = false;
         if (stageListBuilder_ == null) {
-          stageList_ = emptyList(emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo.class);
+          stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo.class);
         } else {
           stageList_ = null;
           stageListBuilder_.clear();
@@ -542,7 +542,7 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
           stageList_.makeImmutable();
           result.stageList_ = stageList_;
         } else {
-          result.stageList_ = stageListBuilder_.buildProtobufList();
+          result.stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -702,11 +702,11 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo> stageList_ =
-          emptyList(emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo> stageList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo.class);
       private void ensureStageListIsMutable() {
         if (!stageList_.isModifiable()) {
-          stageList_ = makeMutableCopy(stageList_);
+          stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(stageList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -824,7 +824,7 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
       public Builder addAllStageList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo> values) {
         if (stageListBuilder_ == null) {
-          stageList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               stageList_, values);
         } else {
           stageListBuilder_.addAllMessages(values);
@@ -840,7 +840,7 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
        */
       public Builder clearStageList() {
         if (stageListBuilder_ == null) {
-          stageList_ = emptyList(emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo.class);
+          stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo.class);
         } else {
           stageListBuilder_.clear();
         }

@@ -76,7 +76,7 @@ public final class BeyondLocalArchiveTilemapCollectionOuterClass extends com.goo
       super(builder);
     }
     private BeyondLocalArchiveTilemapCollection() {
-      tilemapList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTilemapDataOuterClass.BeyondLocalTilemapData.class);
+      tilemapList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTilemapDataOuterClass.BeyondLocalTilemapData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalArchiveTilemapCollectionOuterClass extends com.goo
 
     private int bitField0_;
     public static final int TILEMAP_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalTilemapDataOuterClass.BeyondLocalTilemapData> tilemapList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalTilemapDataOuterClass.BeyondLocalTilemapData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalTilemapDataOuterClass.BeyondLocalTilemapData> tilemapList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTilemapDataOuterClass.BeyondLocalTilemapData.class);
     /**
      * <code>repeated .BeyondLocalTilemapData tilemap_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalArchiveTilemapCollectionOuterClass extends com.goo
         super.clear();
         bitField0_ = 0;
         if (tilemapListBuilder_ == null) {
-          tilemapList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTilemapDataOuterClass.BeyondLocalTilemapData.class);
+          tilemapList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTilemapDataOuterClass.BeyondLocalTilemapData.class);
         } else {
           tilemapList_ = null;
           tilemapListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveTilemapCollectionOuterClass extends com.goo
           tilemapList_.makeImmutable();
           result.tilemapList_ = tilemapList_;
         } else {
-          result.tilemapList_ = tilemapListBuilder_.buildProtobufList();
+          result.tilemapList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tilemapListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalArchiveTilemapCollectionOuterClass extends com.goo
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalTilemapDataOuterClass.BeyondLocalTilemapData> tilemapList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalTilemapDataOuterClass.BeyondLocalTilemapData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalTilemapDataOuterClass.BeyondLocalTilemapData> tilemapList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTilemapDataOuterClass.BeyondLocalTilemapData.class);
       private void ensureTilemapListIsMutable() {
         if (!tilemapList_.isModifiable()) {
-          tilemapList_ = makeMutableCopy(tilemapList_);
+          tilemapList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(tilemapList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalArchiveTilemapCollectionOuterClass extends com.goo
       public Builder addAllTilemapList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalTilemapDataOuterClass.BeyondLocalTilemapData> values) {
         if (tilemapListBuilder_ == null) {
-          tilemapList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          tilemapList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               tilemapList_, values);
         } else {
           tilemapListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalArchiveTilemapCollectionOuterClass extends com.goo
        */
       public Builder clearTilemapList() {
         if (tilemapListBuilder_ == null) {
-          tilemapList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTilemapDataOuterClass.BeyondLocalTilemapData.class);
+          tilemapList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTilemapDataOuterClass.BeyondLocalTilemapData.class);
         } else {
           tilemapListBuilder_.clear();
         }

@@ -124,8 +124,8 @@ public final class CrystalLinkDungeonInfoNotifyOuterClass extends com.google.pro
       super(builder);
     }
     private CrystalLinkDungeonInfoNotify() {
-      dungeonAvatarInfoList_ = emptyList(emu.grasscutter.net.proto.CrystalLinkDungeonAvatarInfoOuterClass.CrystalLinkDungeonAvatarInfo.class);
-      buffInfoList_ = emptyList(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class);
+      dungeonAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkDungeonAvatarInfoOuterClass.CrystalLinkDungeonAvatarInfo.class);
+      buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -181,8 +181,8 @@ public final class CrystalLinkDungeonInfoNotifyOuterClass extends com.google.pro
     }
 
     public static final int DUNGEON_AVATAR_INFO_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CrystalLinkDungeonAvatarInfoOuterClass.CrystalLinkDungeonAvatarInfo> dungeonAvatarInfoList_ =
-        emptyList(emu.grasscutter.net.proto.CrystalLinkDungeonAvatarInfoOuterClass.CrystalLinkDungeonAvatarInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CrystalLinkDungeonAvatarInfoOuterClass.CrystalLinkDungeonAvatarInfo> dungeonAvatarInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkDungeonAvatarInfoOuterClass.CrystalLinkDungeonAvatarInfo.class);
     /**
      * <code>repeated .CrystalLinkDungeonAvatarInfo dungeon_avatar_info_list = 4;</code>
      */
@@ -232,8 +232,8 @@ public final class CrystalLinkDungeonInfoNotifyOuterClass extends com.google.pro
     }
 
     public static final int BUFF_INFO_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo> buffInfoList_ =
-        emptyList(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo> buffInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class);
     /**
      * <code>repeated .CrystalLinkBuffInfo buff_info_list = 5;</code>
      */
@@ -558,14 +558,14 @@ public final class CrystalLinkDungeonInfoNotifyOuterClass extends com.google.pro
         difficultyId_ = 0;
         isUpperPart_ = false;
         if (dungeonAvatarInfoListBuilder_ == null) {
-          dungeonAvatarInfoList_ = emptyList(emu.grasscutter.net.proto.CrystalLinkDungeonAvatarInfoOuterClass.CrystalLinkDungeonAvatarInfo.class);
+          dungeonAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkDungeonAvatarInfoOuterClass.CrystalLinkDungeonAvatarInfo.class);
         } else {
           dungeonAvatarInfoList_ = null;
           dungeonAvatarInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000008);;
         if (buffInfoListBuilder_ == null) {
-          buffInfoList_ = emptyList(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class);
+          buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class);
         } else {
           buffInfoList_ = null;
           buffInfoListBuilder_.clear();
@@ -623,7 +623,7 @@ public final class CrystalLinkDungeonInfoNotifyOuterClass extends com.google.pro
           dungeonAvatarInfoList_.makeImmutable();
           result.dungeonAvatarInfoList_ = dungeonAvatarInfoList_;
         } else {
-          result.dungeonAvatarInfoList_ = dungeonAvatarInfoListBuilder_.buildProtobufList();
+          result.dungeonAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dungeonAvatarInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -631,7 +631,7 @@ public final class CrystalLinkDungeonInfoNotifyOuterClass extends com.google.pro
           buffInfoList_.makeImmutable();
           result.buffInfoList_ = buffInfoList_;
         } else {
-          result.buffInfoList_ = buffInfoListBuilder_.buildProtobufList();
+          result.buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(buffInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -906,11 +906,11 @@ public final class CrystalLinkDungeonInfoNotifyOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CrystalLinkDungeonAvatarInfoOuterClass.CrystalLinkDungeonAvatarInfo> dungeonAvatarInfoList_ =
-          emptyList(emu.grasscutter.net.proto.CrystalLinkDungeonAvatarInfoOuterClass.CrystalLinkDungeonAvatarInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CrystalLinkDungeonAvatarInfoOuterClass.CrystalLinkDungeonAvatarInfo> dungeonAvatarInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkDungeonAvatarInfoOuterClass.CrystalLinkDungeonAvatarInfo.class);
       private void ensureDungeonAvatarInfoListIsMutable() {
         if (!dungeonAvatarInfoList_.isModifiable()) {
-          dungeonAvatarInfoList_ = makeMutableCopy(dungeonAvatarInfoList_);
+          dungeonAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dungeonAvatarInfoList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1028,7 +1028,7 @@ public final class CrystalLinkDungeonInfoNotifyOuterClass extends com.google.pro
       public Builder addAllDungeonAvatarInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CrystalLinkDungeonAvatarInfoOuterClass.CrystalLinkDungeonAvatarInfo> values) {
         if (dungeonAvatarInfoListBuilder_ == null) {
-          dungeonAvatarInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dungeonAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dungeonAvatarInfoList_, values);
         } else {
           dungeonAvatarInfoListBuilder_.addAllMessages(values);
@@ -1044,7 +1044,7 @@ public final class CrystalLinkDungeonInfoNotifyOuterClass extends com.google.pro
        */
       public Builder clearDungeonAvatarInfoList() {
         if (dungeonAvatarInfoListBuilder_ == null) {
-          dungeonAvatarInfoList_ = emptyList(emu.grasscutter.net.proto.CrystalLinkDungeonAvatarInfoOuterClass.CrystalLinkDungeonAvatarInfo.class);
+          dungeonAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkDungeonAvatarInfoOuterClass.CrystalLinkDungeonAvatarInfo.class);
         } else {
           dungeonAvatarInfoListBuilder_.clear();
         }
@@ -1140,11 +1140,11 @@ public final class CrystalLinkDungeonInfoNotifyOuterClass extends com.google.pro
         return dungeonAvatarInfoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo> buffInfoList_ =
-          emptyList(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo> buffInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class);
       private void ensureBuffInfoListIsMutable() {
         if (!buffInfoList_.isModifiable()) {
-          buffInfoList_ = makeMutableCopy(buffInfoList_);
+          buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(buffInfoList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1262,7 +1262,7 @@ public final class CrystalLinkDungeonInfoNotifyOuterClass extends com.google.pro
       public Builder addAllBuffInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo> values) {
         if (buffInfoListBuilder_ == null) {
-          buffInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               buffInfoList_, values);
         } else {
           buffInfoListBuilder_.addAllMessages(values);
@@ -1278,7 +1278,7 @@ public final class CrystalLinkDungeonInfoNotifyOuterClass extends com.google.pro
        */
       public Builder clearBuffInfoList() {
         if (buffInfoListBuilder_ == null) {
-          buffInfoList_ = emptyList(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class);
+          buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class);
         } else {
           buffInfoListBuilder_.clear();
         }

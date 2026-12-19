@@ -91,7 +91,7 @@ public final class MCPGJKJPLGGOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private MCPGJKJPLGG() {
-      actionList_ = emptyList(emu.grasscutter.net.proto.InstructionNodeTypeEditOperationOuterClass.InstructionNodeTypeEditOperation.class);
+      actionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeTypeEditOperationOuterClass.InstructionNodeTypeEditOperation.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -148,8 +148,8 @@ public final class MCPGJKJPLGGOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int ACTION_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionNodeTypeEditOperationOuterClass.InstructionNodeTypeEditOperation> actionList_ =
-        emptyList(emu.grasscutter.net.proto.InstructionNodeTypeEditOperationOuterClass.InstructionNodeTypeEditOperation.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionNodeTypeEditOperationOuterClass.InstructionNodeTypeEditOperation> actionList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeTypeEditOperationOuterClass.InstructionNodeTypeEditOperation.class);
     /**
      * <code>repeated .InstructionNodeTypeEditOperation action_list = 2;</code>
      */
@@ -427,7 +427,7 @@ public final class MCPGJKJPLGGOuterClass extends com.google.protobuf.GeneratedFi
           valueBuilder_ = null;
         }
         if (actionListBuilder_ == null) {
-          actionList_ = emptyList(emu.grasscutter.net.proto.InstructionNodeTypeEditOperationOuterClass.InstructionNodeTypeEditOperation.class);
+          actionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeTypeEditOperationOuterClass.InstructionNodeTypeEditOperation.class);
         } else {
           actionList_ = null;
           actionListBuilder_.clear();
@@ -478,7 +478,7 @@ public final class MCPGJKJPLGGOuterClass extends com.google.protobuf.GeneratedFi
           actionList_.makeImmutable();
           result.actionList_ = actionList_;
         } else {
-          result.actionList_ = actionListBuilder_.buildProtobufList();
+          result.actionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(actionListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -714,11 +714,11 @@ public final class MCPGJKJPLGGOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionNodeTypeEditOperationOuterClass.InstructionNodeTypeEditOperation> actionList_ =
-          emptyList(emu.grasscutter.net.proto.InstructionNodeTypeEditOperationOuterClass.InstructionNodeTypeEditOperation.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionNodeTypeEditOperationOuterClass.InstructionNodeTypeEditOperation> actionList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeTypeEditOperationOuterClass.InstructionNodeTypeEditOperation.class);
       private void ensureActionListIsMutable() {
         if (!actionList_.isModifiable()) {
-          actionList_ = makeMutableCopy(actionList_);
+          actionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(actionList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -836,7 +836,7 @@ public final class MCPGJKJPLGGOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllActionList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InstructionNodeTypeEditOperationOuterClass.InstructionNodeTypeEditOperation> values) {
         if (actionListBuilder_ == null) {
-          actionList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          actionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               actionList_, values);
         } else {
           actionListBuilder_.addAllMessages(values);
@@ -852,7 +852,7 @@ public final class MCPGJKJPLGGOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearActionList() {
         if (actionListBuilder_ == null) {
-          actionList_ = emptyList(emu.grasscutter.net.proto.InstructionNodeTypeEditOperationOuterClass.InstructionNodeTypeEditOperation.class);
+          actionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeTypeEditOperationOuterClass.InstructionNodeTypeEditOperation.class);
         } else {
           actionListBuilder_.clear();
         }

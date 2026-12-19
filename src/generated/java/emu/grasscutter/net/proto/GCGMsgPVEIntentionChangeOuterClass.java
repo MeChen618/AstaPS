@@ -88,7 +88,7 @@ public final class GCGMsgPVEIntentionChangeOuterClass extends com.google.protobu
     }
     private GCGMsgPVEIntentionChange() {
       changeType_ = 0;
-      changeIntentionList_ = emptyList(emu.grasscutter.net.proto.GCGMsgPVEIntentionOuterClass.GCGMsgPVEIntention.class);
+      changeIntentionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGMsgPVEIntentionOuterClass.GCGMsgPVEIntention.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -129,8 +129,8 @@ public final class GCGMsgPVEIntentionChangeOuterClass extends com.google.protobu
     }
 
     public static final int CHANGE_INTENTION_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGMsgPVEIntentionOuterClass.GCGMsgPVEIntention> changeIntentionList_ =
-        emptyList(emu.grasscutter.net.proto.GCGMsgPVEIntentionOuterClass.GCGMsgPVEIntention.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGMsgPVEIntentionOuterClass.GCGMsgPVEIntention> changeIntentionList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGMsgPVEIntentionOuterClass.GCGMsgPVEIntention.class);
     /**
      * <code>repeated .GCGMsgPVEIntention change_intention_list = 11;</code>
      */
@@ -391,7 +391,7 @@ public final class GCGMsgPVEIntentionChangeOuterClass extends com.google.protobu
         bitField0_ = 0;
         changeType_ = 0;
         if (changeIntentionListBuilder_ == null) {
-          changeIntentionList_ = emptyList(emu.grasscutter.net.proto.GCGMsgPVEIntentionOuterClass.GCGMsgPVEIntention.class);
+          changeIntentionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGMsgPVEIntentionOuterClass.GCGMsgPVEIntention.class);
         } else {
           changeIntentionList_ = null;
           changeIntentionListBuilder_.clear();
@@ -440,7 +440,7 @@ public final class GCGMsgPVEIntentionChangeOuterClass extends com.google.protobu
           changeIntentionList_.makeImmutable();
           result.changeIntentionList_ = changeIntentionList_;
         } else {
-          result.changeIntentionList_ = changeIntentionListBuilder_.buildProtobufList();
+          result.changeIntentionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(changeIntentionListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -601,11 +601,11 @@ public final class GCGMsgPVEIntentionChangeOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGMsgPVEIntentionOuterClass.GCGMsgPVEIntention> changeIntentionList_ =
-          emptyList(emu.grasscutter.net.proto.GCGMsgPVEIntentionOuterClass.GCGMsgPVEIntention.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGMsgPVEIntentionOuterClass.GCGMsgPVEIntention> changeIntentionList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGMsgPVEIntentionOuterClass.GCGMsgPVEIntention.class);
       private void ensureChangeIntentionListIsMutable() {
         if (!changeIntentionList_.isModifiable()) {
-          changeIntentionList_ = makeMutableCopy(changeIntentionList_);
+          changeIntentionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(changeIntentionList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -723,7 +723,7 @@ public final class GCGMsgPVEIntentionChangeOuterClass extends com.google.protobu
       public Builder addAllChangeIntentionList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGMsgPVEIntentionOuterClass.GCGMsgPVEIntention> values) {
         if (changeIntentionListBuilder_ == null) {
-          changeIntentionList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          changeIntentionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               changeIntentionList_, values);
         } else {
           changeIntentionListBuilder_.addAllMessages(values);
@@ -739,7 +739,7 @@ public final class GCGMsgPVEIntentionChangeOuterClass extends com.google.protobu
        */
       public Builder clearChangeIntentionList() {
         if (changeIntentionListBuilder_ == null) {
-          changeIntentionList_ = emptyList(emu.grasscutter.net.proto.GCGMsgPVEIntentionOuterClass.GCGMsgPVEIntention.class);
+          changeIntentionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGMsgPVEIntentionOuterClass.GCGMsgPVEIntention.class);
         } else {
           changeIntentionListBuilder_.clear();
         }

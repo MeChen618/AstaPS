@@ -69,7 +69,7 @@ public final class SalvageBundleChallengeInfoOuterClass extends com.google.proto
       super(builder);
     }
     private SalvageBundleChallengeInfo() {
-      finishedBundleList_ = emptyIntList();
+      finishedBundleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -92,9 +92,8 @@ public final class SalvageBundleChallengeInfoOuterClass extends com.google.proto
 
     private int bitField0_;
     public static final int FINISHED_BUNDLE_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList finishedBundleList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList finishedBundleList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 finished_bundle_list = 1;</code>
      * @return A list containing the finishedBundleList.
@@ -333,7 +332,7 @@ public final class SalvageBundleChallengeInfoOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        finishedBundleList_ = emptyIntList();
+        finishedBundleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -456,10 +455,10 @@ public final class SalvageBundleChallengeInfoOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList finishedBundleList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList finishedBundleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFinishedBundleListIsMutable(int capacity) {
         if (!finishedBundleList_.isModifiable()) {
-          finishedBundleList_ = makeMutableCopy(finishedBundleList_, capacity);
+          finishedBundleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(finishedBundleList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -534,7 +533,7 @@ public final class SalvageBundleChallengeInfoOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearFinishedBundleList() {
-        finishedBundleList_ = emptyIntList();
+        finishedBundleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

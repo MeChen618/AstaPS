@@ -224,8 +224,8 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
     }
     private BeyondSceneEntityInfo() {
       pALMAIAJABE_ = 0;
-      pPJEOBPNBPN_ = emptyList(emu.grasscutter.net.proto.BeyondSceneComponentSnapshotOuterClass.BeyondSceneComponentSnapshot.class);
-      tagList_ = emptyIntList();
+      pPJEOBPNBPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondSceneComponentSnapshotOuterClass.BeyondSceneComponentSnapshot.class);
+      tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -323,8 +323,8 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
     }
 
     public static final int PPJEOBPNBPN_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondSceneComponentSnapshotOuterClass.BeyondSceneComponentSnapshot> pPJEOBPNBPN_ =
-        emptyList(emu.grasscutter.net.proto.BeyondSceneComponentSnapshotOuterClass.BeyondSceneComponentSnapshot.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondSceneComponentSnapshotOuterClass.BeyondSceneComponentSnapshot> pPJEOBPNBPN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondSceneComponentSnapshotOuterClass.BeyondSceneComponentSnapshot.class);
     /**
      * <code>repeated .BeyondSceneComponentSnapshot PPJEOBPNBPN = 3;</code>
      */
@@ -463,9 +463,8 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
     }
 
     public static final int TAG_LIST_FIELD_NUMBER = 51;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList tagList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList tagList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 tag_list = 51;</code>
      * @return A list containing the tagList.
@@ -1072,7 +1071,7 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
         fMMIFHBNPCF_ = 0;
         pALMAIAJABE_ = 0;
         if (pPJEOBPNBPNBuilder_ == null) {
-          pPJEOBPNBPN_ = emptyList(emu.grasscutter.net.proto.BeyondSceneComponentSnapshotOuterClass.BeyondSceneComponentSnapshot.class);
+          pPJEOBPNBPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondSceneComponentSnapshotOuterClass.BeyondSceneComponentSnapshot.class);
         } else {
           pPJEOBPNBPN_ = null;
           pPJEOBPNBPNBuilder_.clear();
@@ -1088,7 +1087,7 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
           cKAMIJPEPGHBuilder_.dispose();
           cKAMIJPEPGHBuilder_ = null;
         }
-        tagList_ = emptyIntList();
+        tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         lKPCMMPJIGN_ = 0;
         if (gadgetBaseBuilder_ != null) {
           gadgetBaseBuilder_.clear();
@@ -1158,7 +1157,7 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
           pPJEOBPNBPN_.makeImmutable();
           result.pPJEOBPNBPN_ = pPJEOBPNBPN_;
         } else {
-          result.pPJEOBPNBPN_ = pPJEOBPNBPNBuilder_.buildProtobufList();
+          result.pPJEOBPNBPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pPJEOBPNBPNBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -1556,11 +1555,11 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondSceneComponentSnapshotOuterClass.BeyondSceneComponentSnapshot> pPJEOBPNBPN_ =
-          emptyList(emu.grasscutter.net.proto.BeyondSceneComponentSnapshotOuterClass.BeyondSceneComponentSnapshot.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondSceneComponentSnapshotOuterClass.BeyondSceneComponentSnapshot> pPJEOBPNBPN_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondSceneComponentSnapshotOuterClass.BeyondSceneComponentSnapshot.class);
       private void ensurePPJEOBPNBPNIsMutable() {
         if (!pPJEOBPNBPN_.isModifiable()) {
-          pPJEOBPNBPN_ = makeMutableCopy(pPJEOBPNBPN_);
+          pPJEOBPNBPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pPJEOBPNBPN_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1678,7 +1677,7 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
       public Builder addAllPPJEOBPNBPN(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondSceneComponentSnapshotOuterClass.BeyondSceneComponentSnapshot> values) {
         if (pPJEOBPNBPNBuilder_ == null) {
-          pPJEOBPNBPN_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          pPJEOBPNBPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               pPJEOBPNBPN_, values);
         } else {
           pPJEOBPNBPNBuilder_.addAllMessages(values);
@@ -1694,7 +1693,7 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
        */
       public Builder clearPPJEOBPNBPN() {
         if (pPJEOBPNBPNBuilder_ == null) {
-          pPJEOBPNBPN_ = emptyList(emu.grasscutter.net.proto.BeyondSceneComponentSnapshotOuterClass.BeyondSceneComponentSnapshot.class);
+          pPJEOBPNBPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondSceneComponentSnapshotOuterClass.BeyondSceneComponentSnapshot.class);
         } else {
           pPJEOBPNBPNBuilder_.clear();
         }
@@ -2078,10 +2077,10 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.IntList tagList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTagListIsMutable(int capacity) {
         if (!tagList_.isModifiable()) {
-          tagList_ = makeMutableCopy(tagList_, capacity);
+          tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(tagList_, capacity);
         }
         bitField0_ |= 0x00000200;
       }
@@ -2156,7 +2155,7 @@ public final class BeyondSceneEntityInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearTagList() {
-        tagList_ = emptyIntList();
+        tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;

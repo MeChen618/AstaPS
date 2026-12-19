@@ -98,7 +98,7 @@ public final class DraftOwnerStartInviteRspOuterClass extends com.google.protobu
       super(builder);
     }
     private DraftOwnerStartInviteRsp() {
-      inviteFailInfoList_ = emptyList(emu.grasscutter.net.proto.DraftInviteFailInfoOuterClass.DraftInviteFailInfo.class);
+      inviteFailInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DraftInviteFailInfoOuterClass.DraftInviteFailInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -143,8 +143,8 @@ public final class DraftOwnerStartInviteRspOuterClass extends com.google.protobu
     }
 
     public static final int INVITE_FAIL_INFO_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DraftInviteFailInfoOuterClass.DraftInviteFailInfo> inviteFailInfoList_ =
-        emptyList(emu.grasscutter.net.proto.DraftInviteFailInfoOuterClass.DraftInviteFailInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DraftInviteFailInfoOuterClass.DraftInviteFailInfo> inviteFailInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DraftInviteFailInfoOuterClass.DraftInviteFailInfo.class);
     /**
      * <code>repeated .DraftInviteFailInfo invite_fail_info_list = 8;</code>
      */
@@ -444,7 +444,7 @@ public final class DraftOwnerStartInviteRspOuterClass extends com.google.protobu
         retcode_ = 0;
         wrongUid_ = 0;
         if (inviteFailInfoListBuilder_ == null) {
-          inviteFailInfoList_ = emptyList(emu.grasscutter.net.proto.DraftInviteFailInfoOuterClass.DraftInviteFailInfo.class);
+          inviteFailInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DraftInviteFailInfoOuterClass.DraftInviteFailInfo.class);
         } else {
           inviteFailInfoList_ = null;
           inviteFailInfoListBuilder_.clear();
@@ -498,7 +498,7 @@ public final class DraftOwnerStartInviteRspOuterClass extends com.google.protobu
           inviteFailInfoList_.makeImmutable();
           result.inviteFailInfoList_ = inviteFailInfoList_;
         } else {
-          result.inviteFailInfoList_ = inviteFailInfoListBuilder_.buildProtobufList();
+          result.inviteFailInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(inviteFailInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -691,11 +691,11 @@ public final class DraftOwnerStartInviteRspOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DraftInviteFailInfoOuterClass.DraftInviteFailInfo> inviteFailInfoList_ =
-          emptyList(emu.grasscutter.net.proto.DraftInviteFailInfoOuterClass.DraftInviteFailInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DraftInviteFailInfoOuterClass.DraftInviteFailInfo> inviteFailInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DraftInviteFailInfoOuterClass.DraftInviteFailInfo.class);
       private void ensureInviteFailInfoListIsMutable() {
         if (!inviteFailInfoList_.isModifiable()) {
-          inviteFailInfoList_ = makeMutableCopy(inviteFailInfoList_);
+          inviteFailInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(inviteFailInfoList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -813,7 +813,7 @@ public final class DraftOwnerStartInviteRspOuterClass extends com.google.protobu
       public Builder addAllInviteFailInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DraftInviteFailInfoOuterClass.DraftInviteFailInfo> values) {
         if (inviteFailInfoListBuilder_ == null) {
-          inviteFailInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          inviteFailInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               inviteFailInfoList_, values);
         } else {
           inviteFailInfoListBuilder_.addAllMessages(values);
@@ -829,7 +829,7 @@ public final class DraftOwnerStartInviteRspOuterClass extends com.google.protobu
        */
       public Builder clearInviteFailInfoList() {
         if (inviteFailInfoListBuilder_ == null) {
-          inviteFailInfoList_ = emptyList(emu.grasscutter.net.proto.DraftInviteFailInfoOuterClass.DraftInviteFailInfo.class);
+          inviteFailInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DraftInviteFailInfoOuterClass.DraftInviteFailInfo.class);
         } else {
           inviteFailInfoListBuilder_.clear();
         }

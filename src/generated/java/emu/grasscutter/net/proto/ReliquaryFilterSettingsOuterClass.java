@@ -99,8 +99,8 @@ public final class ReliquaryFilterSettingsOuterClass extends com.google.protobuf
       super(builder);
     }
     private ReliquaryFilterSettings() {
-      equipFilterList_ = emptyList(emu.grasscutter.net.proto.ReliquaryEquipFilterOuterClass.ReliquaryEquipFilter.class);
-      reliquarySetIdList_ = emptyIntList();
+      equipFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryEquipFilterOuterClass.ReliquaryEquipFilter.class);
+      reliquarySetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -123,8 +123,8 @@ public final class ReliquaryFilterSettingsOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int EQUIP_FILTER_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReliquaryEquipFilterOuterClass.ReliquaryEquipFilter> equipFilterList_ =
-        emptyList(emu.grasscutter.net.proto.ReliquaryEquipFilterOuterClass.ReliquaryEquipFilter.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReliquaryEquipFilterOuterClass.ReliquaryEquipFilter> equipFilterList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryEquipFilterOuterClass.ReliquaryEquipFilter.class);
     /**
      * <code>repeated .ReliquaryEquipFilter equip_filter_list = 4;</code>
      */
@@ -185,9 +185,8 @@ public final class ReliquaryFilterSettingsOuterClass extends com.google.protobuf
     }
 
     public static final int RELIQUARY_SET_ID_LIST_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList reliquarySetIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList reliquarySetIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 reliquary_set_id_list = 14;</code>
      * @return A list containing the reliquarySetIdList.
@@ -454,14 +453,14 @@ public final class ReliquaryFilterSettingsOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         if (equipFilterListBuilder_ == null) {
-          equipFilterList_ = emptyList(emu.grasscutter.net.proto.ReliquaryEquipFilterOuterClass.ReliquaryEquipFilter.class);
+          equipFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryEquipFilterOuterClass.ReliquaryEquipFilter.class);
         } else {
           equipFilterList_ = null;
           equipFilterListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         avatarId_ = 0;
-        reliquarySetIdList_ = emptyIntList();
+        reliquarySetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -501,7 +500,7 @@ public final class ReliquaryFilterSettingsOuterClass extends com.google.protobuf
           equipFilterList_.makeImmutable();
           result.equipFilterList_ = equipFilterList_;
         } else {
-          result.equipFilterList_ = equipFilterListBuilder_.buildProtobufList();
+          result.equipFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(equipFilterListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -646,11 +645,11 @@ public final class ReliquaryFilterSettingsOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReliquaryEquipFilterOuterClass.ReliquaryEquipFilter> equipFilterList_ =
-          emptyList(emu.grasscutter.net.proto.ReliquaryEquipFilterOuterClass.ReliquaryEquipFilter.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReliquaryEquipFilterOuterClass.ReliquaryEquipFilter> equipFilterList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryEquipFilterOuterClass.ReliquaryEquipFilter.class);
       private void ensureEquipFilterListIsMutable() {
         if (!equipFilterList_.isModifiable()) {
-          equipFilterList_ = makeMutableCopy(equipFilterList_);
+          equipFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(equipFilterList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -768,7 +767,7 @@ public final class ReliquaryFilterSettingsOuterClass extends com.google.protobuf
       public Builder addAllEquipFilterList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ReliquaryEquipFilterOuterClass.ReliquaryEquipFilter> values) {
         if (equipFilterListBuilder_ == null) {
-          equipFilterList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          equipFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               equipFilterList_, values);
         } else {
           equipFilterListBuilder_.addAllMessages(values);
@@ -784,7 +783,7 @@ public final class ReliquaryFilterSettingsOuterClass extends com.google.protobuf
        */
       public Builder clearEquipFilterList() {
         if (equipFilterListBuilder_ == null) {
-          equipFilterList_ = emptyList(emu.grasscutter.net.proto.ReliquaryEquipFilterOuterClass.ReliquaryEquipFilter.class);
+          equipFilterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryEquipFilterOuterClass.ReliquaryEquipFilter.class);
         } else {
           equipFilterListBuilder_.clear();
         }
@@ -912,10 +911,10 @@ public final class ReliquaryFilterSettingsOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList reliquarySetIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList reliquarySetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureReliquarySetIdListIsMutable(int capacity) {
         if (!reliquarySetIdList_.isModifiable()) {
-          reliquarySetIdList_ = makeMutableCopy(reliquarySetIdList_, capacity);
+          reliquarySetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(reliquarySetIdList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -990,7 +989,7 @@ public final class ReliquaryFilterSettingsOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearReliquarySetIdList() {
-        reliquarySetIdList_ = emptyIntList();
+        reliquarySetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

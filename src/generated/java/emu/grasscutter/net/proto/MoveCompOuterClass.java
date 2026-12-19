@@ -172,7 +172,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       super(builder);
     }
     private MoveComp() {
-      cIGCGOCIIAK_ = emptyList(emu.grasscutter.net.proto.BeyondMoverRuntimeInfoOuterClass.BeyondMoverRuntimeInfo.class);
+      cIGCGOCIIAK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMoverRuntimeInfoOuterClass.BeyondMoverRuntimeInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -195,8 +195,8 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
 
     private int bitField0_;
     public static final int CIGCGOCIIAK_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondMoverRuntimeInfoOuterClass.BeyondMoverRuntimeInfo> cIGCGOCIIAK_ =
-        emptyList(emu.grasscutter.net.proto.BeyondMoverRuntimeInfoOuterClass.BeyondMoverRuntimeInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondMoverRuntimeInfoOuterClass.BeyondMoverRuntimeInfo> cIGCGOCIIAK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMoverRuntimeInfoOuterClass.BeyondMoverRuntimeInfo.class);
     /**
      * <code>repeated .BeyondMoverRuntimeInfo CIGCGOCIIAK = 1;</code>
      */
@@ -781,7 +781,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
         super.clear();
         bitField0_ = 0;
         if (cIGCGOCIIAKBuilder_ == null) {
-          cIGCGOCIIAK_ = emptyList(emu.grasscutter.net.proto.BeyondMoverRuntimeInfoOuterClass.BeyondMoverRuntimeInfo.class);
+          cIGCGOCIIAK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMoverRuntimeInfoOuterClass.BeyondMoverRuntimeInfo.class);
         } else {
           cIGCGOCIIAK_ = null;
           cIGCGOCIIAKBuilder_.clear();
@@ -893,7 +893,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
           cIGCGOCIIAK_.makeImmutable();
           result.cIGCGOCIIAK_ = cIGCGOCIIAK_;
         } else {
-          result.cIGCGOCIIAK_ = cIGCGOCIIAKBuilder_.buildProtobufList();
+          result.cIGCGOCIIAK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cIGCGOCIIAKBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -1048,11 +1048,11 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondMoverRuntimeInfoOuterClass.BeyondMoverRuntimeInfo> cIGCGOCIIAK_ =
-          emptyList(emu.grasscutter.net.proto.BeyondMoverRuntimeInfoOuterClass.BeyondMoverRuntimeInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondMoverRuntimeInfoOuterClass.BeyondMoverRuntimeInfo> cIGCGOCIIAK_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMoverRuntimeInfoOuterClass.BeyondMoverRuntimeInfo.class);
       private void ensureCIGCGOCIIAKIsMutable() {
         if (!cIGCGOCIIAK_.isModifiable()) {
-          cIGCGOCIIAK_ = makeMutableCopy(cIGCGOCIIAK_);
+          cIGCGOCIIAK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cIGCGOCIIAK_);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1170,7 +1170,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
       public Builder addAllCIGCGOCIIAK(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondMoverRuntimeInfoOuterClass.BeyondMoverRuntimeInfo> values) {
         if (cIGCGOCIIAKBuilder_ == null) {
-          cIGCGOCIIAK_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          cIGCGOCIIAK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               cIGCGOCIIAK_, values);
         } else {
           cIGCGOCIIAKBuilder_.addAllMessages(values);
@@ -1186,7 +1186,7 @@ public final class MoveCompOuterClass extends com.google.protobuf.GeneratedFile 
        */
       public Builder clearCIGCGOCIIAK() {
         if (cIGCGOCIIAKBuilder_ == null) {
-          cIGCGOCIIAK_ = emptyList(emu.grasscutter.net.proto.BeyondMoverRuntimeInfoOuterClass.BeyondMoverRuntimeInfo.class);
+          cIGCGOCIIAK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMoverRuntimeInfoOuterClass.BeyondMoverRuntimeInfo.class);
         } else {
           cIGCGOCIIAKBuilder_.clear();
         }

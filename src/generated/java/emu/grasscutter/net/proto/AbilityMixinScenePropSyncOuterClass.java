@@ -99,8 +99,8 @@ public final class AbilityMixinScenePropSyncOuterClass extends com.google.protob
       super(builder);
     }
     private AbilityMixinScenePropSync() {
-      deleteIdList_ = emptyLongList();
-      massivePropList_ = emptyList(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class);
+      deleteIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
+      massivePropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -134,9 +134,8 @@ public final class AbilityMixinScenePropSyncOuterClass extends com.google.protob
     }
 
     public static final int DELETE_ID_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList deleteIdList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList deleteIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated int64 delete_id_list = 6;</code>
      * @return A list containing the deleteIdList.
@@ -164,8 +163,8 @@ public final class AbilityMixinScenePropSyncOuterClass extends com.google.protob
     private int deleteIdListMemoizedSerializedSize = -1;
 
     public static final int MASSIVE_PROP_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo> massivePropList_ =
-        emptyList(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo> massivePropList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class);
     /**
      * <code>repeated .MassivePropSyncInfo massive_prop_list = 8;</code>
      */
@@ -455,9 +454,9 @@ public final class AbilityMixinScenePropSyncOuterClass extends com.google.protob
         super.clear();
         bitField0_ = 0;
         isClearAll_ = false;
-        deleteIdList_ = emptyLongList();
+        deleteIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         if (massivePropListBuilder_ == null) {
-          massivePropList_ = emptyList(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class);
+          massivePropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class);
         } else {
           massivePropList_ = null;
           massivePropListBuilder_.clear();
@@ -510,7 +509,7 @@ public final class AbilityMixinScenePropSyncOuterClass extends com.google.protob
           massivePropList_.makeImmutable();
           result.massivePropList_ = massivePropList_;
         } else {
-          result.massivePropList_ = massivePropListBuilder_.buildProtobufList();
+          result.massivePropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(massivePropListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -679,10 +678,10 @@ public final class AbilityMixinScenePropSyncOuterClass extends com.google.protob
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList deleteIdList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList deleteIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureDeleteIdListIsMutable(int capacity) {
         if (!deleteIdList_.isModifiable()) {
-          deleteIdList_ = makeMutableCopy(deleteIdList_, capacity);
+          deleteIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(deleteIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -757,17 +756,17 @@ public final class AbilityMixinScenePropSyncOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearDeleteIdList() {
-        deleteIdList_ = emptyLongList();
+        deleteIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo> massivePropList_ =
-          emptyList(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo> massivePropList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class);
       private void ensureMassivePropListIsMutable() {
         if (!massivePropList_.isModifiable()) {
-          massivePropList_ = makeMutableCopy(massivePropList_);
+          massivePropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(massivePropList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -885,7 +884,7 @@ public final class AbilityMixinScenePropSyncOuterClass extends com.google.protob
       public Builder addAllMassivePropList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo> values) {
         if (massivePropListBuilder_ == null) {
-          massivePropList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          massivePropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               massivePropList_, values);
         } else {
           massivePropListBuilder_.addAllMessages(values);
@@ -901,7 +900,7 @@ public final class AbilityMixinScenePropSyncOuterClass extends com.google.protob
        */
       public Builder clearMassivePropList() {
         if (massivePropListBuilder_ == null) {
-          massivePropList_ = emptyList(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class);
+          massivePropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class);
         } else {
           massivePropListBuilder_.clear();
         }

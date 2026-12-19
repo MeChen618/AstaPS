@@ -307,7 +307,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
     }
     private PlayerEnterSceneNotify() {
       type_ = 0;
-      sceneTagIdList_ = emptyIntList();
+      sceneTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       sceneTransaction_ = "";
     }
 
@@ -471,9 +471,8 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
     }
 
     public static final int SCENE_TAG_ID_LIST_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList sceneTagIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList sceneTagIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 scene_tag_id_list = 14;</code>
      * @return A list containing the sceneTagIdList.
@@ -1413,7 +1412,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         type_ = 0;
         enterSceneToken_ = 0;
         sceneBeginTime_ = 0L;
-        sceneTagIdList_ = emptyIntList();
+        sceneTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         prevPos_ = null;
         if (prevPosBuilder_ != null) {
           prevPosBuilder_.dispose();
@@ -2325,10 +2324,10 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList sceneTagIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList sceneTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSceneTagIdListIsMutable(int capacity) {
         if (!sceneTagIdList_.isModifiable()) {
-          sceneTagIdList_ = makeMutableCopy(sceneTagIdList_, capacity);
+          sceneTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(sceneTagIdList_, capacity);
         }
         bitField0_ |= 0x00020000;
       }
@@ -2403,7 +2402,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearSceneTagIdList() {
-        sceneTagIdList_ = emptyIntList();
+        sceneTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00020000);
         onChanged();
         return this;

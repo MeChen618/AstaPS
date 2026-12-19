@@ -80,7 +80,7 @@ public final class FinishedParentQuestUpdateNotifyOuterClass extends com.google.
       super(builder);
     }
     private FinishedParentQuestUpdateNotify() {
-      parentQuestList_ = emptyList(emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.class);
+      parentQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class FinishedParentQuestUpdateNotifyOuterClass extends com.google.
 
     private int bitField0_;
     public static final int PARENT_QUEST_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest> parentQuestList_ =
-        emptyList(emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest> parentQuestList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.class);
     /**
      * <code>repeated .ParentQuest parent_quest_list = 9;</code>
      */
@@ -358,7 +358,7 @@ public final class FinishedParentQuestUpdateNotifyOuterClass extends com.google.
         super.clear();
         bitField0_ = 0;
         if (parentQuestListBuilder_ == null) {
-          parentQuestList_ = emptyList(emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.class);
+          parentQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.class);
         } else {
           parentQuestList_ = null;
           parentQuestListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class FinishedParentQuestUpdateNotifyOuterClass extends com.google.
           parentQuestList_.makeImmutable();
           result.parentQuestList_ = parentQuestList_;
         } else {
-          result.parentQuestList_ = parentQuestListBuilder_.buildProtobufList();
+          result.parentQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(parentQuestListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class FinishedParentQuestUpdateNotifyOuterClass extends com.google.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest> parentQuestList_ =
-          emptyList(emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest> parentQuestList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.class);
       private void ensureParentQuestListIsMutable() {
         if (!parentQuestList_.isModifiable()) {
-          parentQuestList_ = makeMutableCopy(parentQuestList_);
+          parentQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(parentQuestList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class FinishedParentQuestUpdateNotifyOuterClass extends com.google.
       public Builder addAllParentQuestList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest> values) {
         if (parentQuestListBuilder_ == null) {
-          parentQuestList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          parentQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               parentQuestList_, values);
         } else {
           parentQuestListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class FinishedParentQuestUpdateNotifyOuterClass extends com.google.
        */
       public Builder clearParentQuestList() {
         if (parentQuestListBuilder_ == null) {
-          parentQuestList_ = emptyList(emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.class);
+          parentQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.class);
         } else {
           parentQuestListBuilder_.clear();
         }

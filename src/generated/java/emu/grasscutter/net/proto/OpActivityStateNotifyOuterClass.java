@@ -97,8 +97,8 @@ public final class OpActivityStateNotifyOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private OpActivityStateNotify() {
-      finishedBonusActivityIdList_ = emptyIntList();
-      openedOpActivityInfoList_ = emptyList(emu.grasscutter.net.proto.OpActivityTagBriefInfoOuterClass.OpActivityTagBriefInfo.class);
+      finishedBonusActivityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      openedOpActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OpActivityTagBriefInfoOuterClass.OpActivityTagBriefInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -121,9 +121,8 @@ public final class OpActivityStateNotifyOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int FINISHED_BONUS_ACTIVITY_ID_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList finishedBonusActivityIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList finishedBonusActivityIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 finished_bonus_activity_id_list = 5;</code>
      * @return A list containing the finishedBonusActivityIdList.
@@ -151,8 +150,8 @@ public final class OpActivityStateNotifyOuterClass extends com.google.protobuf.G
     private int finishedBonusActivityIdListMemoizedSerializedSize = -1;
 
     public static final int OPENED_OP_ACTIVITY_INFO_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.OpActivityTagBriefInfoOuterClass.OpActivityTagBriefInfo> openedOpActivityInfoList_ =
-        emptyList(emu.grasscutter.net.proto.OpActivityTagBriefInfoOuterClass.OpActivityTagBriefInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.OpActivityTagBriefInfoOuterClass.OpActivityTagBriefInfo> openedOpActivityInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OpActivityTagBriefInfoOuterClass.OpActivityTagBriefInfo.class);
     /**
      * <code>repeated .OpActivityTagBriefInfo opened_op_activity_info_list = 9;</code>
      */
@@ -433,9 +432,9 @@ public final class OpActivityStateNotifyOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        finishedBonusActivityIdList_ = emptyIntList();
+        finishedBonusActivityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (openedOpActivityInfoListBuilder_ == null) {
-          openedOpActivityInfoList_ = emptyList(emu.grasscutter.net.proto.OpActivityTagBriefInfoOuterClass.OpActivityTagBriefInfo.class);
+          openedOpActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OpActivityTagBriefInfoOuterClass.OpActivityTagBriefInfo.class);
         } else {
           openedOpActivityInfoList_ = null;
           openedOpActivityInfoListBuilder_.clear();
@@ -484,7 +483,7 @@ public final class OpActivityStateNotifyOuterClass extends com.google.protobuf.G
           openedOpActivityInfoList_.makeImmutable();
           result.openedOpActivityInfoList_ = openedOpActivityInfoList_;
         } else {
-          result.openedOpActivityInfoList_ = openedOpActivityInfoListBuilder_.buildProtobufList();
+          result.openedOpActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(openedOpActivityInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -613,10 +612,10 @@ public final class OpActivityStateNotifyOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList finishedBonusActivityIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList finishedBonusActivityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFinishedBonusActivityIdListIsMutable(int capacity) {
         if (!finishedBonusActivityIdList_.isModifiable()) {
-          finishedBonusActivityIdList_ = makeMutableCopy(finishedBonusActivityIdList_, capacity);
+          finishedBonusActivityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(finishedBonusActivityIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -691,17 +690,17 @@ public final class OpActivityStateNotifyOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearFinishedBonusActivityIdList() {
-        finishedBonusActivityIdList_ = emptyIntList();
+        finishedBonusActivityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.OpActivityTagBriefInfoOuterClass.OpActivityTagBriefInfo> openedOpActivityInfoList_ =
-          emptyList(emu.grasscutter.net.proto.OpActivityTagBriefInfoOuterClass.OpActivityTagBriefInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.OpActivityTagBriefInfoOuterClass.OpActivityTagBriefInfo> openedOpActivityInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OpActivityTagBriefInfoOuterClass.OpActivityTagBriefInfo.class);
       private void ensureOpenedOpActivityInfoListIsMutable() {
         if (!openedOpActivityInfoList_.isModifiable()) {
-          openedOpActivityInfoList_ = makeMutableCopy(openedOpActivityInfoList_);
+          openedOpActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(openedOpActivityInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -819,7 +818,7 @@ public final class OpActivityStateNotifyOuterClass extends com.google.protobuf.G
       public Builder addAllOpenedOpActivityInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.OpActivityTagBriefInfoOuterClass.OpActivityTagBriefInfo> values) {
         if (openedOpActivityInfoListBuilder_ == null) {
-          openedOpActivityInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          openedOpActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               openedOpActivityInfoList_, values);
         } else {
           openedOpActivityInfoListBuilder_.addAllMessages(values);
@@ -835,7 +834,7 @@ public final class OpActivityStateNotifyOuterClass extends com.google.protobuf.G
        */
       public Builder clearOpenedOpActivityInfoList() {
         if (openedOpActivityInfoListBuilder_ == null) {
-          openedOpActivityInfoList_ = emptyList(emu.grasscutter.net.proto.OpActivityTagBriefInfoOuterClass.OpActivityTagBriefInfo.class);
+          openedOpActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OpActivityTagBriefInfoOuterClass.OpActivityTagBriefInfo.class);
         } else {
           openedOpActivityInfoListBuilder_.clear();
         }

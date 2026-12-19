@@ -240,12 +240,12 @@ public final class BeyondLocalChatChannelConfigDataOuterClass extends com.google
     }
     private BeyondLocalChatChannelConfigData() {
       channelType_ = 0;
-      fGOENONHCJJ_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
+      fGOENONHCJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
       clientVersion_ = "";
       cOKGKOEFOIM_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      aGMGADJLACG_ = emptyIntList();
-      pGCDKPIJJDI_ = emptyIntList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+      aGMGADJLACG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      pGCDKPIJJDI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -286,8 +286,8 @@ public final class BeyondLocalChatChannelConfigDataOuterClass extends com.google
     }
 
     public static final int FGOENONHCJJ_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData> fGOENONHCJJ_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData> fGOENONHCJJ_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
     /**
      * <code>repeated .BeyondLocalEntityReferenceData FGOENONHCJJ = 3;</code>
      */
@@ -500,7 +500,7 @@ public final class BeyondLocalChatChannelConfigDataOuterClass extends com.google
     public static final int COKGKOEFOIM_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList cOKGKOEFOIM_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
     /**
      * <code>repeated string COKGKOEFOIM = 14;</code>
      * @return A list containing the cOKGKOEFOIM.
@@ -557,9 +557,8 @@ public final class BeyondLocalChatChannelConfigDataOuterClass extends com.google
     }
 
     public static final int AGMGADJLACG_FIELD_NUMBER = 17;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aGMGADJLACG_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList aGMGADJLACG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 AGMGADJLACG = 17;</code>
      * @return A list containing the aGMGADJLACG.
@@ -587,9 +586,8 @@ public final class BeyondLocalChatChannelConfigDataOuterClass extends com.google
     private int aGMGADJLACGMemoizedSerializedSize = -1;
 
     public static final int PGCDKPIJJDI_FIELD_NUMBER = 18;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pGCDKPIJJDI_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList pGCDKPIJJDI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 PGCDKPIJJDI = 18;</code>
      * @return A list containing the pGCDKPIJJDI.
@@ -1073,7 +1071,7 @@ public final class BeyondLocalChatChannelConfigDataOuterClass extends com.google
         bitField0_ = 0;
         channelType_ = 0;
         if (fGOENONHCJJBuilder_ == null) {
-          fGOENONHCJJ_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
+          fGOENONHCJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
         } else {
           fGOENONHCJJ_ = null;
           fGOENONHCJJBuilder_.clear();
@@ -1094,11 +1092,11 @@ public final class BeyondLocalChatChannelConfigDataOuterClass extends com.google
         receiveRange_ = 0F;
         iBNIHABCFNI_ = false;
         cOKGKOEFOIM_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         iODIFDODMKJ_ = 0;
         armyId_ = 0;
-        aGMGADJLACG_ = emptyIntList();
-        pGCDKPIJJDI_ = emptyIntList();
+        aGMGADJLACG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        pGCDKPIJJDI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         voiceRange_ = 0;
         return this;
       }
@@ -1149,7 +1147,7 @@ public final class BeyondLocalChatChannelConfigDataOuterClass extends com.google
           fGOENONHCJJ_.makeImmutable();
           result.fGOENONHCJJ_ = fGOENONHCJJ_;
         } else {
-          result.fGOENONHCJJ_ = fGOENONHCJJBuilder_.buildProtobufList();
+          result.fGOENONHCJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fGOENONHCJJBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -1546,11 +1544,11 @@ public final class BeyondLocalChatChannelConfigDataOuterClass extends com.google
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData> fGOENONHCJJ_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData> fGOENONHCJJ_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
       private void ensureFGOENONHCJJIsMutable() {
         if (!fGOENONHCJJ_.isModifiable()) {
-          fGOENONHCJJ_ = makeMutableCopy(fGOENONHCJJ_);
+          fGOENONHCJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fGOENONHCJJ_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1668,7 +1666,7 @@ public final class BeyondLocalChatChannelConfigDataOuterClass extends com.google
       public Builder addAllFGOENONHCJJ(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData> values) {
         if (fGOENONHCJJBuilder_ == null) {
-          fGOENONHCJJ_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          fGOENONHCJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               fGOENONHCJJ_, values);
         } else {
           fGOENONHCJJBuilder_.addAllMessages(values);
@@ -1684,7 +1682,7 @@ public final class BeyondLocalChatChannelConfigDataOuterClass extends com.google
        */
       public Builder clearFGOENONHCJJ() {
         if (fGOENONHCJJBuilder_ == null) {
-          fGOENONHCJJ_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
+          fGOENONHCJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
         } else {
           fGOENONHCJJBuilder_.clear();
         }
@@ -2237,7 +2235,7 @@ public final class BeyondLocalChatChannelConfigDataOuterClass extends com.google
       }
 
       private com.google.protobuf.LazyStringArrayList cOKGKOEFOIM_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
       private void ensureCOKGKOEFOIMIsMutable() {
         if (!cOKGKOEFOIM_.isModifiable()) {
           cOKGKOEFOIM_ = new com.google.protobuf.LazyStringArrayList(cOKGKOEFOIM_);
@@ -2326,7 +2324,7 @@ public final class BeyondLocalChatChannelConfigDataOuterClass extends com.google
        */
       public Builder clearCOKGKOEFOIM() {
         cOKGKOEFOIM_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         bitField0_ = (bitField0_ & ~0x00001000);;
         onChanged();
         return this;
@@ -2411,10 +2409,10 @@ public final class BeyondLocalChatChannelConfigDataOuterClass extends com.google
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList aGMGADJLACG_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList aGMGADJLACG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAGMGADJLACGIsMutable(int capacity) {
         if (!aGMGADJLACG_.isModifiable()) {
-          aGMGADJLACG_ = makeMutableCopy(aGMGADJLACG_, capacity);
+          aGMGADJLACG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aGMGADJLACG_, capacity);
         }
         bitField0_ |= 0x00008000;
       }
@@ -2489,16 +2487,16 @@ public final class BeyondLocalChatChannelConfigDataOuterClass extends com.google
        * @return This builder for chaining.
        */
       public Builder clearAGMGADJLACG() {
-        aGMGADJLACG_ = emptyIntList();
+        aGMGADJLACG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00008000);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList pGCDKPIJJDI_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList pGCDKPIJJDI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePGCDKPIJJDIIsMutable(int capacity) {
         if (!pGCDKPIJJDI_.isModifiable()) {
-          pGCDKPIJJDI_ = makeMutableCopy(pGCDKPIJJDI_, capacity);
+          pGCDKPIJJDI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pGCDKPIJJDI_, capacity);
         }
         bitField0_ |= 0x00010000;
       }
@@ -2573,7 +2571,7 @@ public final class BeyondLocalChatChannelConfigDataOuterClass extends com.google
        * @return This builder for chaining.
        */
       public Builder clearPGCDKPIJJDI() {
-        pGCDKPIJJDI_ = emptyIntList();
+        pGCDKPIJJDI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00010000);
         onChanged();
         return this;

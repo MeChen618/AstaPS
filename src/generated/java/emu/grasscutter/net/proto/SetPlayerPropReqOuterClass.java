@@ -80,7 +80,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private SetPlayerPropReq() {
-      propList_ = emptyList(emu.grasscutter.net.proto.PropValueOuterClass.PropValue.class);
+      propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PropValueOuterClass.PropValue.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
 
     private int bitField0_;
     public static final int PROP_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PropValueOuterClass.PropValue> propList_ =
-        emptyList(emu.grasscutter.net.proto.PropValueOuterClass.PropValue.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PropValueOuterClass.PropValue> propList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PropValueOuterClass.PropValue.class);
     /**
      * <code>repeated .PropValue prop_list = 3;</code>
      */
@@ -358,7 +358,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
         super.clear();
         bitField0_ = 0;
         if (propListBuilder_ == null) {
-          propList_ = emptyList(emu.grasscutter.net.proto.PropValueOuterClass.PropValue.class);
+          propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PropValueOuterClass.PropValue.class);
         } else {
           propList_ = null;
           propListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
           propList_.makeImmutable();
           result.propList_ = propList_;
         } else {
-          result.propList_ = propListBuilder_.buildProtobufList();
+          result.propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(propListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PropValueOuterClass.PropValue> propList_ =
-          emptyList(emu.grasscutter.net.proto.PropValueOuterClass.PropValue.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PropValueOuterClass.PropValue> propList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PropValueOuterClass.PropValue.class);
       private void ensurePropListIsMutable() {
         if (!propList_.isModifiable()) {
-          propList_ = makeMutableCopy(propList_);
+          propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(propList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
       public Builder addAllPropList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PropValueOuterClass.PropValue> values) {
         if (propListBuilder_ == null) {
-          propList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               propList_, values);
         } else {
           propListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearPropList() {
         if (propListBuilder_ == null) {
-          propList_ = emptyList(emu.grasscutter.net.proto.PropValueOuterClass.PropValue.class);
+          propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PropValueOuterClass.PropValue.class);
         } else {
           propListBuilder_.clear();
         }

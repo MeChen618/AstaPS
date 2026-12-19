@@ -226,7 +226,7 @@ public final class BeyondLocalEffectorConfigDataOuterClass extends com.google.pr
     }
     private BeyondLocalEffectorConfigData() {
       attachPoint_ = "";
-      fFLBFKCEKNC_ = emptyIntList();
+      fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       editorName_ = "";
     }
 
@@ -435,9 +435,8 @@ public final class BeyondLocalEffectorConfigDataOuterClass extends com.google.pr
     }
 
     public static final int FFLBFKCEKNC_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fFLBFKCEKNC_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fFLBFKCEKNC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 FFLBFKCEKNC = 9;</code>
      * @return A list containing the fFLBFKCEKNC.
@@ -1090,7 +1089,7 @@ public final class BeyondLocalEffectorConfigDataOuterClass extends com.google.pr
           clientFrogprintReferenceBuilder_.dispose();
           clientFrogprintReferenceBuilder_ = null;
         }
-        fFLBFKCEKNC_ = emptyIntList();
+        fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         jPPNLBNCKLK_ = null;
         if (jPPNLBNCKLKBuilder_ != null) {
           jPPNLBNCKLKBuilder_.dispose();
@@ -2035,10 +2034,10 @@ public final class BeyondLocalEffectorConfigDataOuterClass extends com.google.pr
         bitField0_ |= 0x00000004;
       }
 
-      private com.google.protobuf.Internal.IntList fFLBFKCEKNC_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFFLBFKCEKNCIsMutable(int capacity) {
         if (!fFLBFKCEKNC_.isModifiable()) {
-          fFLBFKCEKNC_ = makeMutableCopy(fFLBFKCEKNC_, capacity);
+          fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fFLBFKCEKNC_, capacity);
         }
         bitField0_ |= 0x00000200;
       }
@@ -2113,7 +2112,7 @@ public final class BeyondLocalEffectorConfigDataOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearFFLBFKCEKNC() {
-        fFLBFKCEKNC_ = emptyIntList();
+        fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;

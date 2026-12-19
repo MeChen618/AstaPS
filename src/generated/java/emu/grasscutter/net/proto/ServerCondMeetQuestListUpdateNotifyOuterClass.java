@@ -90,8 +90,8 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
       super(builder);
     }
     private ServerCondMeetQuestListUpdateNotify() {
-      delQuestIdList_ = emptyIntList();
-      addQuestIdList_ = emptyIntList();
+      delQuestIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      addQuestIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -114,9 +114,8 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
 
     private int bitField0_;
     public static final int DEL_QUEST_ID_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList delQuestIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList delQuestIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 del_quest_id_list = 1;</code>
      * @return A list containing the delQuestIdList.
@@ -144,9 +143,8 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
     private int delQuestIdListMemoizedSerializedSize = -1;
 
     public static final int ADD_QUEST_ID_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList addQuestIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList addQuestIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 add_quest_id_list = 5;</code>
      * @return A list containing the addQuestIdList.
@@ -416,8 +414,8 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        delQuestIdList_ = emptyIntList();
-        addQuestIdList_ = emptyIntList();
+        delQuestIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        addQuestIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -572,10 +570,10 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList delQuestIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList delQuestIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDelQuestIdListIsMutable(int capacity) {
         if (!delQuestIdList_.isModifiable()) {
-          delQuestIdList_ = makeMutableCopy(delQuestIdList_, capacity);
+          delQuestIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(delQuestIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -650,16 +648,16 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
        * @return This builder for chaining.
        */
       public Builder clearDelQuestIdList() {
-        delQuestIdList_ = emptyIntList();
+        delQuestIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList addQuestIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList addQuestIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAddQuestIdListIsMutable(int capacity) {
         if (!addQuestIdList_.isModifiable()) {
-          addQuestIdList_ = makeMutableCopy(addQuestIdList_, capacity);
+          addQuestIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(addQuestIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -734,7 +732,7 @@ public final class ServerCondMeetQuestListUpdateNotifyOuterClass extends com.goo
        * @return This builder for chaining.
        */
       public Builder clearAddQuestIdList() {
-        addQuestIdList_ = emptyIntList();
+        addQuestIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

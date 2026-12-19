@@ -219,8 +219,8 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
         super(builder);
       }
       private ResinCard() {
-        baseItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
-        perDayItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+        baseItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+        perDayItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -243,8 +243,8 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
 
       private int bitField0_;
       public static final int BASE_ITEM_LIST_FIELD_NUMBER = 1;
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> baseItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> baseItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       /**
        * <code>repeated .ItemParam base_item_list = 1;</code>
        */
@@ -294,8 +294,8 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
       }
 
       public static final int PER_DAY_ITEM_LIST_FIELD_NUMBER = 2;
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> perDayItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> perDayItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       /**
        * <code>repeated .ItemParam per_day_item_list = 2;</code>
        */
@@ -561,14 +561,14 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
           super.clear();
           bitField0_ = 0;
           if (baseItemListBuilder_ == null) {
-            baseItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+            baseItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
           } else {
             baseItemList_ = null;
             baseItemListBuilder_.clear();
           }
           bitField0_ = (bitField0_ & ~0x00000001);;
           if (perDayItemListBuilder_ == null) {
-            perDayItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+            perDayItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
           } else {
             perDayItemList_ = null;
             perDayItemListBuilder_.clear();
@@ -613,7 +613,7 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
             baseItemList_.makeImmutable();
             result.baseItemList_ = baseItemList_;
           } else {
-            result.baseItemList_ = baseItemListBuilder_.buildProtobufList();
+            result.baseItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(baseItemListBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -621,7 +621,7 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
             perDayItemList_.makeImmutable();
             result.perDayItemList_ = perDayItemList_;
           } else {
-            result.perDayItemList_ = perDayItemListBuilder_.buildProtobufList();
+            result.perDayItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(perDayItemListBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -764,11 +764,11 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
         }
         private int bitField0_;
 
-        private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> baseItemList_ =
-            emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+        private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> baseItemList_ =
+            emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         private void ensureBaseItemListIsMutable() {
           if (!baseItemList_.isModifiable()) {
-            baseItemList_ = makeMutableCopy(baseItemList_);
+            baseItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(baseItemList_);
           }
           bitField0_ |= 0x00000001;
         }
@@ -886,7 +886,7 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
         public Builder addAllBaseItemList(
             java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
           if (baseItemListBuilder_ == null) {
-            baseItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+            baseItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
                 baseItemList_, values);
           } else {
             baseItemListBuilder_.addAllMessages(values);
@@ -902,7 +902,7 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
          */
         public Builder clearBaseItemList() {
           if (baseItemListBuilder_ == null) {
-            baseItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+            baseItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
           } else {
             baseItemListBuilder_.clear();
           }
@@ -998,11 +998,11 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
           return baseItemListBuilder_;
         }
 
-        private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> perDayItemList_ =
-            emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+        private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> perDayItemList_ =
+            emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         private void ensurePerDayItemListIsMutable() {
           if (!perDayItemList_.isModifiable()) {
-            perDayItemList_ = makeMutableCopy(perDayItemList_);
+            perDayItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(perDayItemList_);
           }
           bitField0_ |= 0x00000002;
         }
@@ -1120,7 +1120,7 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
         public Builder addAllPerDayItemList(
             java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
           if (perDayItemListBuilder_ == null) {
-            perDayItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+            perDayItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
                 perDayItemList_, values);
           } else {
             perDayItemListBuilder_.addAllMessages(values);
@@ -1136,7 +1136,7 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
          */
         public Builder clearPerDayItemList() {
           if (perDayItemListBuilder_ == null) {
-            perDayItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+            perDayItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
           } else {
             perDayItemListBuilder_.clear();
           }

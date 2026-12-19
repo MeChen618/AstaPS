@@ -206,8 +206,8 @@ public final class BeyondLocalShieldConfigTemplateDataOuterClass extends com.goo
     }
     private BeyondLocalShieldConfigTemplateData() {
       effectAttackTagList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      iFCGGAFIHDJ_ = emptyIntList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+      iFCGGAFIHDJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -389,7 +389,7 @@ public final class BeyondLocalShieldConfigTemplateDataOuterClass extends com.goo
     public static final int EFFECT_ATTACK_TAG_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList effectAttackTagList_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
     /**
      * <code>repeated string effect_attack_tag_list = 9;</code>
      * @return A list containing the effectAttackTagList.
@@ -424,9 +424,8 @@ public final class BeyondLocalShieldConfigTemplateDataOuterClass extends com.goo
     }
 
     public static final int IFCGGAFIHDJ_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList iFCGGAFIHDJ_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList iFCGGAFIHDJ_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
         emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType> iFCGGAFIHDJ_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -936,8 +935,8 @@ public final class BeyondLocalShieldConfigTemplateDataOuterClass extends com.goo
         bONGFMCFACA_ = false;
         cLIMPIEGPNH_ = false;
         effectAttackTagList_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
-        iFCGGAFIHDJ_ = emptyIntList();
+            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        iFCGGAFIHDJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         oBBIEOEFMGF_ = false;
         cMKAMLEEGOM_ = 0;
         jHPGBBDFMDP_ = false;
@@ -1775,7 +1774,7 @@ public final class BeyondLocalShieldConfigTemplateDataOuterClass extends com.goo
       }
 
       private com.google.protobuf.LazyStringArrayList effectAttackTagList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
       private void ensureEffectAttackTagListIsMutable() {
         if (!effectAttackTagList_.isModifiable()) {
           effectAttackTagList_ = new com.google.protobuf.LazyStringArrayList(effectAttackTagList_);
@@ -1864,7 +1863,7 @@ public final class BeyondLocalShieldConfigTemplateDataOuterClass extends com.goo
        */
       public Builder clearEffectAttackTagList() {
         effectAttackTagList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000100);;
         onChanged();
         return this;
@@ -1885,10 +1884,10 @@ public final class BeyondLocalShieldConfigTemplateDataOuterClass extends com.goo
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList iFCGGAFIHDJ_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList iFCGGAFIHDJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureIFCGGAFIHDJIsMutable(int capacity) {
         if (!iFCGGAFIHDJ_.isModifiable()) {
-          iFCGGAFIHDJ_ = makeMutableCopy(iFCGGAFIHDJ_, capacity);
+          iFCGGAFIHDJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(iFCGGAFIHDJ_, capacity);
         }
         bitField0_ |= 0x00000200;
       }
@@ -1962,7 +1961,7 @@ public final class BeyondLocalShieldConfigTemplateDataOuterClass extends com.goo
        * @return This builder for chaining.
        */
       public Builder clearIFCGGAFIHDJ() {
-        iFCGGAFIHDJ_ = emptyIntList();
+        iFCGGAFIHDJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;

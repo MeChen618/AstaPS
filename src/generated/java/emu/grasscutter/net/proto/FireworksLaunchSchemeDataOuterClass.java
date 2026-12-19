@@ -99,8 +99,8 @@ public final class FireworksLaunchSchemeDataOuterClass extends com.google.protob
       super(builder);
     }
     private FireworksLaunchSchemeData() {
-      fireworksIdList_ = emptyIntList();
-      launchParamList_ = emptyList(emu.grasscutter.net.proto.FireworksLaunchParamOuterClass.FireworksLaunchParam.class);
+      fireworksIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      launchParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FireworksLaunchParamOuterClass.FireworksLaunchParam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -134,9 +134,8 @@ public final class FireworksLaunchSchemeDataOuterClass extends com.google.protob
     }
 
     public static final int FIREWORKS_ID_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fireworksIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fireworksIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 fireworks_id_list = 4;</code>
      * @return A list containing the fireworksIdList.
@@ -164,8 +163,8 @@ public final class FireworksLaunchSchemeDataOuterClass extends com.google.protob
     private int fireworksIdListMemoizedSerializedSize = -1;
 
     public static final int LAUNCH_PARAM_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FireworksLaunchParamOuterClass.FireworksLaunchParam> launchParamList_ =
-        emptyList(emu.grasscutter.net.proto.FireworksLaunchParamOuterClass.FireworksLaunchParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FireworksLaunchParamOuterClass.FireworksLaunchParam> launchParamList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FireworksLaunchParamOuterClass.FireworksLaunchParam.class);
     /**
      * <code>repeated .FireworksLaunchParam launch_param_list = 10;</code>
      */
@@ -454,9 +453,9 @@ public final class FireworksLaunchSchemeDataOuterClass extends com.google.protob
         super.clear();
         bitField0_ = 0;
         schemeId_ = 0;
-        fireworksIdList_ = emptyIntList();
+        fireworksIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (launchParamListBuilder_ == null) {
-          launchParamList_ = emptyList(emu.grasscutter.net.proto.FireworksLaunchParamOuterClass.FireworksLaunchParam.class);
+          launchParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FireworksLaunchParamOuterClass.FireworksLaunchParam.class);
         } else {
           launchParamList_ = null;
           launchParamListBuilder_.clear();
@@ -509,7 +508,7 @@ public final class FireworksLaunchSchemeDataOuterClass extends com.google.protob
           launchParamList_.makeImmutable();
           result.launchParamList_ = launchParamList_;
         } else {
-          result.launchParamList_ = launchParamListBuilder_.buildProtobufList();
+          result.launchParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(launchParamListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -678,10 +677,10 @@ public final class FireworksLaunchSchemeDataOuterClass extends com.google.protob
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList fireworksIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fireworksIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFireworksIdListIsMutable(int capacity) {
         if (!fireworksIdList_.isModifiable()) {
-          fireworksIdList_ = makeMutableCopy(fireworksIdList_, capacity);
+          fireworksIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fireworksIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -756,17 +755,17 @@ public final class FireworksLaunchSchemeDataOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearFireworksIdList() {
-        fireworksIdList_ = emptyIntList();
+        fireworksIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FireworksLaunchParamOuterClass.FireworksLaunchParam> launchParamList_ =
-          emptyList(emu.grasscutter.net.proto.FireworksLaunchParamOuterClass.FireworksLaunchParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FireworksLaunchParamOuterClass.FireworksLaunchParam> launchParamList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FireworksLaunchParamOuterClass.FireworksLaunchParam.class);
       private void ensureLaunchParamListIsMutable() {
         if (!launchParamList_.isModifiable()) {
-          launchParamList_ = makeMutableCopy(launchParamList_);
+          launchParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(launchParamList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -884,7 +883,7 @@ public final class FireworksLaunchSchemeDataOuterClass extends com.google.protob
       public Builder addAllLaunchParamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FireworksLaunchParamOuterClass.FireworksLaunchParam> values) {
         if (launchParamListBuilder_ == null) {
-          launchParamList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          launchParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               launchParamList_, values);
         } else {
           launchParamListBuilder_.addAllMessages(values);
@@ -900,7 +899,7 @@ public final class FireworksLaunchSchemeDataOuterClass extends com.google.protob
        */
       public Builder clearLaunchParamList() {
         if (launchParamListBuilder_ == null) {
-          launchParamList_ = emptyList(emu.grasscutter.net.proto.FireworksLaunchParamOuterClass.FireworksLaunchParam.class);
+          launchParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FireworksLaunchParamOuterClass.FireworksLaunchParam.class);
         } else {
           launchParamListBuilder_.clear();
         }

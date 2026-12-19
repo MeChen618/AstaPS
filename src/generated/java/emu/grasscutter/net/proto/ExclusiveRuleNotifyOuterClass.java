@@ -80,7 +80,7 @@ public final class ExclusiveRuleNotifyOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private ExclusiveRuleNotify() {
-      oNGKAMKBOPK_ = emptyList(emu.grasscutter.net.proto.JBMBFANKJBBOuterClass.JBMBFANKJBB.class);
+      oNGKAMKBOPK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.JBMBFANKJBBOuterClass.JBMBFANKJBB.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class ExclusiveRuleNotifyOuterClass extends com.google.protobuf.Gen
 
     private int bitField0_;
     public static final int ONGKAMKBOPK_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.JBMBFANKJBBOuterClass.JBMBFANKJBB> oNGKAMKBOPK_ =
-        emptyList(emu.grasscutter.net.proto.JBMBFANKJBBOuterClass.JBMBFANKJBB.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.JBMBFANKJBBOuterClass.JBMBFANKJBB> oNGKAMKBOPK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.JBMBFANKJBBOuterClass.JBMBFANKJBB.class);
     /**
      * <code>repeated .JBMBFANKJBB ONGKAMKBOPK = 11;</code>
      */
@@ -358,7 +358,7 @@ public final class ExclusiveRuleNotifyOuterClass extends com.google.protobuf.Gen
         super.clear();
         bitField0_ = 0;
         if (oNGKAMKBOPKBuilder_ == null) {
-          oNGKAMKBOPK_ = emptyList(emu.grasscutter.net.proto.JBMBFANKJBBOuterClass.JBMBFANKJBB.class);
+          oNGKAMKBOPK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.JBMBFANKJBBOuterClass.JBMBFANKJBB.class);
         } else {
           oNGKAMKBOPK_ = null;
           oNGKAMKBOPKBuilder_.clear();
@@ -403,7 +403,7 @@ public final class ExclusiveRuleNotifyOuterClass extends com.google.protobuf.Gen
           oNGKAMKBOPK_.makeImmutable();
           result.oNGKAMKBOPK_ = oNGKAMKBOPK_;
         } else {
-          result.oNGKAMKBOPK_ = oNGKAMKBOPKBuilder_.buildProtobufList();
+          result.oNGKAMKBOPK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oNGKAMKBOPKBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class ExclusiveRuleNotifyOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.JBMBFANKJBBOuterClass.JBMBFANKJBB> oNGKAMKBOPK_ =
-          emptyList(emu.grasscutter.net.proto.JBMBFANKJBBOuterClass.JBMBFANKJBB.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.JBMBFANKJBBOuterClass.JBMBFANKJBB> oNGKAMKBOPK_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.JBMBFANKJBBOuterClass.JBMBFANKJBB.class);
       private void ensureONGKAMKBOPKIsMutable() {
         if (!oNGKAMKBOPK_.isModifiable()) {
-          oNGKAMKBOPK_ = makeMutableCopy(oNGKAMKBOPK_);
+          oNGKAMKBOPK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oNGKAMKBOPK_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class ExclusiveRuleNotifyOuterClass extends com.google.protobuf.Gen
       public Builder addAllONGKAMKBOPK(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.JBMBFANKJBBOuterClass.JBMBFANKJBB> values) {
         if (oNGKAMKBOPKBuilder_ == null) {
-          oNGKAMKBOPK_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          oNGKAMKBOPK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               oNGKAMKBOPK_, values);
         } else {
           oNGKAMKBOPKBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class ExclusiveRuleNotifyOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearONGKAMKBOPK() {
         if (oNGKAMKBOPKBuilder_ == null) {
-          oNGKAMKBOPK_ = emptyList(emu.grasscutter.net.proto.JBMBFANKJBBOuterClass.JBMBFANKJBB.class);
+          oNGKAMKBOPK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.JBMBFANKJBBOuterClass.JBMBFANKJBB.class);
         } else {
           oNGKAMKBOPKBuilder_.clear();
         }

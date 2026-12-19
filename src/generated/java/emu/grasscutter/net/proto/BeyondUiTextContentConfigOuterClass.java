@@ -89,7 +89,7 @@ public final class BeyondUiTextContentConfigOuterClass extends com.google.protob
     }
     private BeyondUiTextContentConfig() {
       text_ = "";
-      fGDKHGEHOBC_ = emptyList(emu.grasscutter.net.proto.BeyondUiTextContentSegmentConfigOuterClass.BeyondUiTextContentSegmentConfig.class);
+      fGDKHGEHOBC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondUiTextContentSegmentConfigOuterClass.BeyondUiTextContentSegmentConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -151,8 +151,8 @@ public final class BeyondUiTextContentConfigOuterClass extends com.google.protob
     }
 
     public static final int FGDKHGEHOBC_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondUiTextContentSegmentConfigOuterClass.BeyondUiTextContentSegmentConfig> fGDKHGEHOBC_ =
-        emptyList(emu.grasscutter.net.proto.BeyondUiTextContentSegmentConfigOuterClass.BeyondUiTextContentSegmentConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondUiTextContentSegmentConfigOuterClass.BeyondUiTextContentSegmentConfig> fGDKHGEHOBC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondUiTextContentSegmentConfigOuterClass.BeyondUiTextContentSegmentConfig.class);
     /**
      * <code>repeated .BeyondUiTextContentSegmentConfig FGDKHGEHOBC = 2;</code>
      */
@@ -413,7 +413,7 @@ public final class BeyondUiTextContentConfigOuterClass extends com.google.protob
         bitField0_ = 0;
         text_ = "";
         if (fGDKHGEHOBCBuilder_ == null) {
-          fGDKHGEHOBC_ = emptyList(emu.grasscutter.net.proto.BeyondUiTextContentSegmentConfigOuterClass.BeyondUiTextContentSegmentConfig.class);
+          fGDKHGEHOBC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondUiTextContentSegmentConfigOuterClass.BeyondUiTextContentSegmentConfig.class);
         } else {
           fGDKHGEHOBC_ = null;
           fGDKHGEHOBCBuilder_.clear();
@@ -462,7 +462,7 @@ public final class BeyondUiTextContentConfigOuterClass extends com.google.protob
           fGDKHGEHOBC_.makeImmutable();
           result.fGDKHGEHOBC_ = fGDKHGEHOBC_;
         } else {
-          result.fGDKHGEHOBC_ = fGDKHGEHOBCBuilder_.buildProtobufList();
+          result.fGDKHGEHOBC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fGDKHGEHOBCBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -645,11 +645,11 @@ public final class BeyondUiTextContentConfigOuterClass extends com.google.protob
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondUiTextContentSegmentConfigOuterClass.BeyondUiTextContentSegmentConfig> fGDKHGEHOBC_ =
-          emptyList(emu.grasscutter.net.proto.BeyondUiTextContentSegmentConfigOuterClass.BeyondUiTextContentSegmentConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondUiTextContentSegmentConfigOuterClass.BeyondUiTextContentSegmentConfig> fGDKHGEHOBC_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondUiTextContentSegmentConfigOuterClass.BeyondUiTextContentSegmentConfig.class);
       private void ensureFGDKHGEHOBCIsMutable() {
         if (!fGDKHGEHOBC_.isModifiable()) {
-          fGDKHGEHOBC_ = makeMutableCopy(fGDKHGEHOBC_);
+          fGDKHGEHOBC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fGDKHGEHOBC_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -767,7 +767,7 @@ public final class BeyondUiTextContentConfigOuterClass extends com.google.protob
       public Builder addAllFGDKHGEHOBC(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondUiTextContentSegmentConfigOuterClass.BeyondUiTextContentSegmentConfig> values) {
         if (fGDKHGEHOBCBuilder_ == null) {
-          fGDKHGEHOBC_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          fGDKHGEHOBC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               fGDKHGEHOBC_, values);
         } else {
           fGDKHGEHOBCBuilder_.addAllMessages(values);
@@ -783,7 +783,7 @@ public final class BeyondUiTextContentConfigOuterClass extends com.google.protob
        */
       public Builder clearFGDKHGEHOBC() {
         if (fGDKHGEHOBCBuilder_ == null) {
-          fGDKHGEHOBC_ = emptyList(emu.grasscutter.net.proto.BeyondUiTextContentSegmentConfigOuterClass.BeyondUiTextContentSegmentConfig.class);
+          fGDKHGEHOBC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondUiTextContentSegmentConfigOuterClass.BeyondUiTextContentSegmentConfig.class);
         } else {
           fGDKHGEHOBCBuilder_.clear();
         }

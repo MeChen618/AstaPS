@@ -114,8 +114,8 @@ public final class CheckAddItemExceedLimitNotifyOuterClass extends com.google.pr
     }
     private CheckAddItemExceedLimitNotify() {
       msgType_ = 0;
-      fBNGBNEGKDL_ = emptyIntList();
-      bMOJCJKAAFE_ = emptyIntList();
+      fBNGBNEGKDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      bMOJCJKAAFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -156,9 +156,8 @@ public final class CheckAddItemExceedLimitNotifyOuterClass extends com.google.pr
     }
 
     public static final int FBNGBNEGKDL_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fBNGBNEGKDL_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fBNGBNEGKDL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 FBNGBNEGKDL = 8;</code>
      * @return A list containing the fBNGBNEGKDL.
@@ -208,9 +207,8 @@ public final class CheckAddItemExceedLimitNotifyOuterClass extends com.google.pr
     }
 
     public static final int BMOJCJKAAFE_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList bMOJCJKAAFE_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList bMOJCJKAAFE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 BMOJCJKAAFE = 15;</code>
      * @return A list containing the bMOJCJKAAFE.
@@ -514,10 +512,10 @@ public final class CheckAddItemExceedLimitNotifyOuterClass extends com.google.pr
         super.clear();
         bitField0_ = 0;
         msgType_ = 0;
-        fBNGBNEGKDL_ = emptyIntList();
+        fBNGBNEGKDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         reason_ = 0;
         isDrop_ = false;
-        bMOJCJKAAFE_ = emptyIntList();
+        bMOJCJKAAFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -760,10 +758,10 @@ public final class CheckAddItemExceedLimitNotifyOuterClass extends com.google.pr
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList fBNGBNEGKDL_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fBNGBNEGKDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFBNGBNEGKDLIsMutable(int capacity) {
         if (!fBNGBNEGKDL_.isModifiable()) {
-          fBNGBNEGKDL_ = makeMutableCopy(fBNGBNEGKDL_, capacity);
+          fBNGBNEGKDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fBNGBNEGKDL_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -838,7 +836,7 @@ public final class CheckAddItemExceedLimitNotifyOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearFBNGBNEGKDL() {
-        fBNGBNEGKDL_ = emptyIntList();
+        fBNGBNEGKDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -908,10 +906,10 @@ public final class CheckAddItemExceedLimitNotifyOuterClass extends com.google.pr
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList bMOJCJKAAFE_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList bMOJCJKAAFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureBMOJCJKAAFEIsMutable(int capacity) {
         if (!bMOJCJKAAFE_.isModifiable()) {
-          bMOJCJKAAFE_ = makeMutableCopy(bMOJCJKAAFE_, capacity);
+          bMOJCJKAAFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bMOJCJKAAFE_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -986,7 +984,7 @@ public final class CheckAddItemExceedLimitNotifyOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearBMOJCJKAAFE() {
-        bMOJCJKAAFE_ = emptyIntList();
+        bMOJCJKAAFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;

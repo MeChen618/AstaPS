@@ -151,10 +151,10 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private LanternProjectionInfo() {
-      openStageList_ = emptyIntList();
-      levelList_ = emptyList(emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo.class);
-      jEAHLKDBNNJ_ = emptyIntList();
-      bDBEGBMLCMA_ = emptyIntList();
+      openStageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo.class);
+      jEAHLKDBNNJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      bDBEGBMLCMA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -177,9 +177,8 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int OPEN_STAGE_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList openStageList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList openStageList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 open_stage_list = 1;</code>
      * @return A list containing the openStageList.
@@ -207,8 +206,8 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
     private int openStageListMemoizedSerializedSize = -1;
 
     public static final int LEVEL_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo> levelList_ =
-        emptyList(emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo> levelList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo.class);
     /**
      * <code>repeated .LanternProjectionLevelInfo level_list = 2;</code>
      */
@@ -258,9 +257,8 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
     }
 
     public static final int JEAHLKDBNNJ_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList jEAHLKDBNNJ_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList jEAHLKDBNNJ_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
         emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> jEAHLKDBNNJ_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -317,9 +315,8 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
     private int jEAHLKDBNNJMemoizedSerializedSize;
 
     public static final int BDBEGBMLCMA_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList bDBEGBMLCMA_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList bDBEGBMLCMA_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
         emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> bDBEGBMLCMA_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -655,16 +652,16 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        openStageList_ = emptyIntList();
+        openStageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (levelListBuilder_ == null) {
-          levelList_ = emptyList(emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo.class);
+          levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo.class);
         } else {
           levelList_ = null;
           levelListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
-        jEAHLKDBNNJ_ = emptyIntList();
-        bDBEGBMLCMA_ = emptyIntList();
+        jEAHLKDBNNJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        bDBEGBMLCMA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -708,7 +705,7 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
           levelList_.makeImmutable();
           result.levelList_ = levelList_;
         } else {
-          result.levelList_ = levelListBuilder_.buildProtobufList();
+          result.levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -901,10 +898,10 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList openStageList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList openStageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureOpenStageListIsMutable(int capacity) {
         if (!openStageList_.isModifiable()) {
-          openStageList_ = makeMutableCopy(openStageList_, capacity);
+          openStageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(openStageList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -979,17 +976,17 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearOpenStageList() {
-        openStageList_ = emptyIntList();
+        openStageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo> levelList_ =
-          emptyList(emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo> levelList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo.class);
       private void ensureLevelListIsMutable() {
         if (!levelList_.isModifiable()) {
-          levelList_ = makeMutableCopy(levelList_);
+          levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(levelList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1107,7 +1104,7 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
       public Builder addAllLevelList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo> values) {
         if (levelListBuilder_ == null) {
-          levelList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               levelList_, values);
         } else {
           levelListBuilder_.addAllMessages(values);
@@ -1123,7 +1120,7 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
        */
       public Builder clearLevelList() {
         if (levelListBuilder_ == null) {
-          levelList_ = emptyList(emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo.class);
+          levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo.class);
         } else {
           levelListBuilder_.clear();
         }
@@ -1219,10 +1216,10 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
         return levelListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList jEAHLKDBNNJ_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList jEAHLKDBNNJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureJEAHLKDBNNJIsMutable(int capacity) {
         if (!jEAHLKDBNNJ_.isModifiable()) {
-          jEAHLKDBNNJ_ = makeMutableCopy(jEAHLKDBNNJ_, capacity);
+          jEAHLKDBNNJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(jEAHLKDBNNJ_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1296,7 +1293,7 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearJEAHLKDBNNJ() {
-        jEAHLKDBNNJ_ = emptyIntList();
+        jEAHLKDBNNJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
@@ -1357,10 +1354,10 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList bDBEGBMLCMA_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList bDBEGBMLCMA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureBDBEGBMLCMAIsMutable(int capacity) {
         if (!bDBEGBMLCMA_.isModifiable()) {
-          bDBEGBMLCMA_ = makeMutableCopy(bDBEGBMLCMA_, capacity);
+          bDBEGBMLCMA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bDBEGBMLCMA_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1434,7 +1431,7 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearBDBEGBMLCMA() {
-        bDBEGBMLCMA_ = emptyIntList();
+        bDBEGBMLCMA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

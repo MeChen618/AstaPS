@@ -75,7 +75,7 @@ public final class AbilityMixinBrickMatrixOuterClass extends com.google.protobuf
       super(builder);
     }
     private AbilityMixinBrickMatrix() {
-      dataList_ = emptyIntList();
+      dataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -98,9 +98,8 @@ public final class AbilityMixinBrickMatrixOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int DATA_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList dataList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList dataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 data_list = 7;</code>
      * @return A list containing the dataList.
@@ -361,7 +360,7 @@ public final class AbilityMixinBrickMatrixOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        dataList_ = emptyIntList();
+        dataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         syncType_ = 0;
         return this;
       }
@@ -497,10 +496,10 @@ public final class AbilityMixinBrickMatrixOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList dataList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList dataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDataListIsMutable(int capacity) {
         if (!dataList_.isModifiable()) {
-          dataList_ = makeMutableCopy(dataList_, capacity);
+          dataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dataList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -575,7 +574,7 @@ public final class AbilityMixinBrickMatrixOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearDataList() {
-        dataList_ = emptyIntList();
+        dataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

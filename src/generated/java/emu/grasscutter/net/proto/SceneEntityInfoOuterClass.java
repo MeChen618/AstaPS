@@ -404,13 +404,13 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
     private SceneEntityInfo() {
       entityType_ = 0;
       name_ = "";
-      propList_ = emptyList(emu.grasscutter.net.proto.PropPairOuterClass.PropPair.class);
-      fightPropList_ = emptyList(emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair.class);
-      animatorParaList_ = emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
-      entityEnvironmentInfoList_ = emptyList(emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo.class);
+      propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PropPairOuterClass.PropPair.class);
+      fightPropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair.class);
+      animatorParaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
+      entityEnvironmentInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo.class);
       tagList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      serverBuffList_ = emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+      serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -581,8 +581,8 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int PROP_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PropPairOuterClass.PropPair> propList_ =
-        emptyList(emu.grasscutter.net.proto.PropPairOuterClass.PropPair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PropPairOuterClass.PropPair> propList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PropPairOuterClass.PropPair.class);
     /**
      * <code>repeated .PropPair prop_list = 5;</code>
      */
@@ -632,8 +632,8 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int FIGHT_PROP_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair> fightPropList_ =
-        emptyList(emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair> fightPropList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair.class);
     /**
      * <code>repeated .FightPropPair fight_prop_list = 6;</code>
      */
@@ -694,8 +694,8 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int ANIMATOR_PARA_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair> animatorParaList_ =
-        emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair> animatorParaList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
     /**
      * <code>repeated .AnimatorParameterValueInfoPair animator_para_list = 9;</code>
      */
@@ -801,8 +801,8 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int ENTITY_ENVIRONMENT_INFO_LIST_FIELD_NUMBER = 20;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo> entityEnvironmentInfoList_ =
-        emptyList(emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo> entityEnvironmentInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo.class);
     /**
      * <code>repeated .EntityEnvironmentInfo entity_environment_info_list = 20;</code>
      */
@@ -888,7 +888,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
     public static final int TAG_LIST_FIELD_NUMBER = 22;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList tagList_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
     /**
      * <code>repeated string tag_list = 22;</code>
      * @return A list containing the tagList.
@@ -923,8 +923,8 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int SERVER_BUFF_LIST_FIELD_NUMBER = 23;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> serverBuffList_ =
-        emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> serverBuffList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
     /**
      * <code>repeated .ServerBuff server_buff_list = 23;</code>
      */
@@ -1788,14 +1788,14 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
           motionInfoBuilder_ = null;
         }
         if (propListBuilder_ == null) {
-          propList_ = emptyList(emu.grasscutter.net.proto.PropPairOuterClass.PropPair.class);
+          propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PropPairOuterClass.PropPair.class);
         } else {
           propList_ = null;
           propListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000200);;
         if (fightPropListBuilder_ == null) {
-          fightPropList_ = emptyList(emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair.class);
+          fightPropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair.class);
         } else {
           fightPropList_ = null;
           fightPropListBuilder_.clear();
@@ -1803,7 +1803,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         bitField0_ = (bitField0_ & ~0x00000400);;
         lifeState_ = 0;
         if (animatorParaListBuilder_ == null) {
-          animatorParaList_ = emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
+          animatorParaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
         } else {
           animatorParaList_ = null;
           animatorParaListBuilder_.clear();
@@ -1817,7 +1817,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
           entityClientDataBuilder_ = null;
         }
         if (entityEnvironmentInfoListBuilder_ == null) {
-          entityEnvironmentInfoList_ = emptyList(emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo.class);
+          entityEnvironmentInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo.class);
         } else {
           entityEnvironmentInfoList_ = null;
           entityEnvironmentInfoListBuilder_.clear();
@@ -1829,9 +1829,9 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
           entityAuthorityInfoBuilder_ = null;
         }
         tagList_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         if (serverBuffListBuilder_ == null) {
-          serverBuffList_ = emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
+          serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
         } else {
           serverBuffList_ = null;
           serverBuffListBuilder_.clear();
@@ -1955,7 +1955,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
           propList_.makeImmutable();
           result.propList_ = propList_;
         } else {
-          result.propList_ = propListBuilder_.buildProtobufList();
+          result.propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(propListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
@@ -1963,7 +1963,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
           fightPropList_.makeImmutable();
           result.fightPropList_ = fightPropList_;
         } else {
-          result.fightPropList_ = fightPropListBuilder_.buildProtobufList();
+          result.fightPropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fightPropListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
@@ -1975,7 +1975,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
           animatorParaList_.makeImmutable();
           result.animatorParaList_ = animatorParaList_;
         } else {
-          result.animatorParaList_ = animatorParaListBuilder_.buildProtobufList();
+          result.animatorParaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(animatorParaListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
@@ -1991,7 +1991,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
           entityEnvironmentInfoList_.makeImmutable();
           result.entityEnvironmentInfoList_ = entityEnvironmentInfoList_;
         } else {
-          result.entityEnvironmentInfoList_ = entityEnvironmentInfoListBuilder_.buildProtobufList();
+          result.entityEnvironmentInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(entityEnvironmentInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00010000) != 0)) {
@@ -2003,7 +2003,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
           serverBuffList_.makeImmutable();
           result.serverBuffList_ = serverBuffList_;
         } else {
-          result.serverBuffList_ = serverBuffListBuilder_.buildProtobufList();
+          result.serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(serverBuffListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00040000) != 0)) {
@@ -2761,11 +2761,11 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PropPairOuterClass.PropPair> propList_ =
-          emptyList(emu.grasscutter.net.proto.PropPairOuterClass.PropPair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PropPairOuterClass.PropPair> propList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PropPairOuterClass.PropPair.class);
       private void ensurePropListIsMutable() {
         if (!propList_.isModifiable()) {
-          propList_ = makeMutableCopy(propList_);
+          propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(propList_);
         }
         bitField0_ |= 0x00000200;
       }
@@ -2883,7 +2883,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       public Builder addAllPropList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PropPairOuterClass.PropPair> values) {
         if (propListBuilder_ == null) {
-          propList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               propList_, values);
         } else {
           propListBuilder_.addAllMessages(values);
@@ -2899,7 +2899,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearPropList() {
         if (propListBuilder_ == null) {
-          propList_ = emptyList(emu.grasscutter.net.proto.PropPairOuterClass.PropPair.class);
+          propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PropPairOuterClass.PropPair.class);
         } else {
           propListBuilder_.clear();
         }
@@ -2995,11 +2995,11 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         return propListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair> fightPropList_ =
-          emptyList(emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair> fightPropList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair.class);
       private void ensureFightPropListIsMutable() {
         if (!fightPropList_.isModifiable()) {
-          fightPropList_ = makeMutableCopy(fightPropList_);
+          fightPropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fightPropList_);
         }
         bitField0_ |= 0x00000400;
       }
@@ -3117,7 +3117,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       public Builder addAllFightPropList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair> values) {
         if (fightPropListBuilder_ == null) {
-          fightPropList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          fightPropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               fightPropList_, values);
         } else {
           fightPropListBuilder_.addAllMessages(values);
@@ -3133,7 +3133,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearFightPropList() {
         if (fightPropListBuilder_ == null) {
-          fightPropList_ = emptyList(emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair.class);
+          fightPropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FightPropPairOuterClass.FightPropPair.class);
         } else {
           fightPropListBuilder_.clear();
         }
@@ -3261,11 +3261,11 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair> animatorParaList_ =
-          emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair> animatorParaList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
       private void ensureAnimatorParaListIsMutable() {
         if (!animatorParaList_.isModifiable()) {
-          animatorParaList_ = makeMutableCopy(animatorParaList_);
+          animatorParaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(animatorParaList_);
         }
         bitField0_ |= 0x00001000;
       }
@@ -3383,7 +3383,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       public Builder addAllAnimatorParaList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair> values) {
         if (animatorParaListBuilder_ == null) {
-          animatorParaList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          animatorParaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               animatorParaList_, values);
         } else {
           animatorParaListBuilder_.addAllMessages(values);
@@ -3399,7 +3399,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearAnimatorParaList() {
         if (animatorParaListBuilder_ == null) {
-          animatorParaList_ = emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
+          animatorParaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
         } else {
           animatorParaListBuilder_.clear();
         }
@@ -3687,11 +3687,11 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         bitField0_ |= 0x00000002;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo> entityEnvironmentInfoList_ =
-          emptyList(emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo> entityEnvironmentInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo.class);
       private void ensureEntityEnvironmentInfoListIsMutable() {
         if (!entityEnvironmentInfoList_.isModifiable()) {
-          entityEnvironmentInfoList_ = makeMutableCopy(entityEnvironmentInfoList_);
+          entityEnvironmentInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(entityEnvironmentInfoList_);
         }
         bitField0_ |= 0x00008000;
       }
@@ -3809,7 +3809,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       public Builder addAllEntityEnvironmentInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo> values) {
         if (entityEnvironmentInfoListBuilder_ == null) {
-          entityEnvironmentInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          entityEnvironmentInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               entityEnvironmentInfoList_, values);
         } else {
           entityEnvironmentInfoListBuilder_.addAllMessages(values);
@@ -3825,7 +3825,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearEntityEnvironmentInfoList() {
         if (entityEnvironmentInfoListBuilder_ == null) {
-          entityEnvironmentInfoList_ = emptyList(emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo.class);
+          entityEnvironmentInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo.class);
         } else {
           entityEnvironmentInfoListBuilder_.clear();
         }
@@ -4050,7 +4050,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       }
 
       private com.google.protobuf.LazyStringArrayList tagList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
       private void ensureTagListIsMutable() {
         if (!tagList_.isModifiable()) {
           tagList_ = new com.google.protobuf.LazyStringArrayList(tagList_);
@@ -4139,7 +4139,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearTagList() {
         tagList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         bitField0_ = (bitField0_ & ~0x00010000);;
         onChanged();
         return this;
@@ -4160,11 +4160,11 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> serverBuffList_ =
-          emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> serverBuffList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
       private void ensureServerBuffListIsMutable() {
         if (!serverBuffList_.isModifiable()) {
-          serverBuffList_ = makeMutableCopy(serverBuffList_);
+          serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(serverBuffList_);
         }
         bitField0_ |= 0x00020000;
       }
@@ -4282,7 +4282,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       public Builder addAllServerBuffList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> values) {
         if (serverBuffListBuilder_ == null) {
-          serverBuffList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               serverBuffList_, values);
         } else {
           serverBuffListBuilder_.addAllMessages(values);
@@ -4298,7 +4298,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearServerBuffList() {
         if (serverBuffListBuilder_ == null) {
-          serverBuffList_ = emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
+          serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
         } else {
           serverBuffListBuilder_.clear();
         }

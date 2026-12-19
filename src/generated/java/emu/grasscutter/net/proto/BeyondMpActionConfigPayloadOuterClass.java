@@ -989,7 +989,7 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
     }
     private BeyondMpActionConfigPayload() {
       actionType_ = 0;
-      hGFMHPOEPGL_ = emptyIntList();
+      hGFMHPOEPGL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -1200,9 +1200,8 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
     }
 
     public static final int HGFMHPOEPGL_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList hGFMHPOEPGL_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList hGFMHPOEPGL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 HGFMHPOEPGL = 3;</code>
      * @return A list containing the hGFMHPOEPGL.
@@ -4719,7 +4718,7 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         bitField1_ = 0;
         id_ = 0;
         actionType_ = 0;
-        hGFMHPOEPGL_ = emptyIntList();
+        hGFMHPOEPGL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (beyondTriggerAttackEventMpActionConfigBuilder_ != null) {
           beyondTriggerAttackEventMpActionConfigBuilder_.clear();
         }
@@ -6070,10 +6069,10 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList hGFMHPOEPGL_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList hGFMHPOEPGL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureHGFMHPOEPGLIsMutable(int capacity) {
         if (!hGFMHPOEPGL_.isModifiable()) {
-          hGFMHPOEPGL_ = makeMutableCopy(hGFMHPOEPGL_, capacity);
+          hGFMHPOEPGL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hGFMHPOEPGL_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -6148,7 +6147,7 @@ public final class BeyondMpActionConfigPayloadOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearHGFMHPOEPGL() {
-        hGFMHPOEPGL_ = emptyIntList();
+        hGFMHPOEPGL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

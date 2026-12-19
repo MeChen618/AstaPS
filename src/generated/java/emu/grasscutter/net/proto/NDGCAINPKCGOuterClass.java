@@ -87,7 +87,7 @@ public final class NDGCAINPKCGOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private NDGCAINPKCG() {
-      bHFJNNDMHOO_ = emptyIntList();
+      bHFJNNDMHOO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -132,9 +132,8 @@ public final class NDGCAINPKCGOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int BHFJNNDMHOO_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList bHFJNNDMHOO_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList bHFJNNDMHOO_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 BHFJNNDMHOO = 3;</code>
      * @return A list containing the bHFJNNDMHOO.
@@ -421,7 +420,7 @@ public final class NDGCAINPKCGOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ = 0;
         hGLHDEAGHGB_ = 0L;
         cIJMHIKBPOD_ = 0;
-        bHFJNNDMHOO_ = emptyIntList();
+        bHFJNNDMHOO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         iFGJCDGIBIF_ = false;
         return this;
       }
@@ -645,10 +644,10 @@ public final class NDGCAINPKCGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList bHFJNNDMHOO_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList bHFJNNDMHOO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureBHFJNNDMHOOIsMutable(int capacity) {
         if (!bHFJNNDMHOO_.isModifiable()) {
-          bHFJNNDMHOO_ = makeMutableCopy(bHFJNNDMHOO_, capacity);
+          bHFJNNDMHOO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bHFJNNDMHOO_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -723,7 +722,7 @@ public final class NDGCAINPKCGOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearBHFJNNDMHOO() {
-        bHFJNNDMHOO_ = emptyIntList();
+        bHFJNNDMHOO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

@@ -109,8 +109,8 @@ public final class SnezhnayaTrainSetDestReqOuterClass extends com.google.protobu
       super(builder);
     }
     private SnezhnayaTrainSetDestReq() {
-      curveGroupList_ = emptyList(emu.grasscutter.net.proto.VineManRunPlatformCurveGroupOuterClass.VineManRunPlatformCurveGroup.class);
-      stationIdList_ = emptyIntList();
+      curveGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VineManRunPlatformCurveGroupOuterClass.VineManRunPlatformCurveGroup.class);
+      stationIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,8 +133,8 @@ public final class SnezhnayaTrainSetDestReqOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int CURVE_GROUP_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.VineManRunPlatformCurveGroupOuterClass.VineManRunPlatformCurveGroup> curveGroupList_ =
-        emptyList(emu.grasscutter.net.proto.VineManRunPlatformCurveGroupOuterClass.VineManRunPlatformCurveGroup.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.VineManRunPlatformCurveGroupOuterClass.VineManRunPlatformCurveGroup> curveGroupList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VineManRunPlatformCurveGroupOuterClass.VineManRunPlatformCurveGroup.class);
     /**
      * <code>repeated .VineManRunPlatformCurveGroup curve_group_list = 5;</code>
      */
@@ -184,9 +184,8 @@ public final class SnezhnayaTrainSetDestReqOuterClass extends com.google.protobu
     }
 
     public static final int STATION_ID_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList stationIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList stationIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 station_id_list = 7;</code>
      * @return A list containing the stationIdList.
@@ -490,13 +489,13 @@ public final class SnezhnayaTrainSetDestReqOuterClass extends com.google.protobu
         super.clear();
         bitField0_ = 0;
         if (curveGroupListBuilder_ == null) {
-          curveGroupList_ = emptyList(emu.grasscutter.net.proto.VineManRunPlatformCurveGroupOuterClass.VineManRunPlatformCurveGroup.class);
+          curveGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VineManRunPlatformCurveGroupOuterClass.VineManRunPlatformCurveGroup.class);
         } else {
           curveGroupList_ = null;
           curveGroupListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
-        stationIdList_ = emptyIntList();
+        stationIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         destId_ = 0;
         sourceId_ = 0;
         return this;
@@ -538,7 +537,7 @@ public final class SnezhnayaTrainSetDestReqOuterClass extends com.google.protobu
           curveGroupList_.makeImmutable();
           result.curveGroupList_ = curveGroupList_;
         } else {
-          result.curveGroupList_ = curveGroupListBuilder_.buildProtobufList();
+          result.curveGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(curveGroupListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -695,11 +694,11 @@ public final class SnezhnayaTrainSetDestReqOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.VineManRunPlatformCurveGroupOuterClass.VineManRunPlatformCurveGroup> curveGroupList_ =
-          emptyList(emu.grasscutter.net.proto.VineManRunPlatformCurveGroupOuterClass.VineManRunPlatformCurveGroup.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.VineManRunPlatformCurveGroupOuterClass.VineManRunPlatformCurveGroup> curveGroupList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VineManRunPlatformCurveGroupOuterClass.VineManRunPlatformCurveGroup.class);
       private void ensureCurveGroupListIsMutable() {
         if (!curveGroupList_.isModifiable()) {
-          curveGroupList_ = makeMutableCopy(curveGroupList_);
+          curveGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(curveGroupList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -817,7 +816,7 @@ public final class SnezhnayaTrainSetDestReqOuterClass extends com.google.protobu
       public Builder addAllCurveGroupList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.VineManRunPlatformCurveGroupOuterClass.VineManRunPlatformCurveGroup> values) {
         if (curveGroupListBuilder_ == null) {
-          curveGroupList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          curveGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               curveGroupList_, values);
         } else {
           curveGroupListBuilder_.addAllMessages(values);
@@ -833,7 +832,7 @@ public final class SnezhnayaTrainSetDestReqOuterClass extends com.google.protobu
        */
       public Builder clearCurveGroupList() {
         if (curveGroupListBuilder_ == null) {
-          curveGroupList_ = emptyList(emu.grasscutter.net.proto.VineManRunPlatformCurveGroupOuterClass.VineManRunPlatformCurveGroup.class);
+          curveGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VineManRunPlatformCurveGroupOuterClass.VineManRunPlatformCurveGroup.class);
         } else {
           curveGroupListBuilder_.clear();
         }
@@ -929,10 +928,10 @@ public final class SnezhnayaTrainSetDestReqOuterClass extends com.google.protobu
         return curveGroupListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList stationIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList stationIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureStationIdListIsMutable(int capacity) {
         if (!stationIdList_.isModifiable()) {
-          stationIdList_ = makeMutableCopy(stationIdList_, capacity);
+          stationIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(stationIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1007,7 +1006,7 @@ public final class SnezhnayaTrainSetDestReqOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearStationIdList() {
-        stationIdList_ = emptyIntList();
+        stationIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

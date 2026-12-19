@@ -94,7 +94,7 @@ public final class SceneRouteChangeInfoOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private SceneRouteChangeInfo() {
-      pointList_ = emptyList(emu.grasscutter.net.proto.RoutePointChangeInfoOuterClass.RoutePointChangeInfo.class);
+      pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoutePointChangeInfoOuterClass.RoutePointChangeInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -128,8 +128,8 @@ public final class SceneRouteChangeInfoOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int POINT_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoutePointChangeInfoOuterClass.RoutePointChangeInfo> pointList_ =
-        emptyList(emu.grasscutter.net.proto.RoutePointChangeInfoOuterClass.RoutePointChangeInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoutePointChangeInfoOuterClass.RoutePointChangeInfo> pointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoutePointChangeInfoOuterClass.RoutePointChangeInfo.class);
     /**
      * <code>repeated .RoutePointChangeInfo point_list = 5;</code>
      */
@@ -436,7 +436,7 @@ public final class SceneRouteChangeInfoOuterClass extends com.google.protobuf.Ge
         bitField0_ = 0;
         isForward_ = false;
         if (pointListBuilder_ == null) {
-          pointList_ = emptyList(emu.grasscutter.net.proto.RoutePointChangeInfoOuterClass.RoutePointChangeInfo.class);
+          pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoutePointChangeInfoOuterClass.RoutePointChangeInfo.class);
         } else {
           pointList_ = null;
           pointListBuilder_.clear();
@@ -487,7 +487,7 @@ public final class SceneRouteChangeInfoOuterClass extends com.google.protobuf.Ge
           pointList_.makeImmutable();
           result.pointList_ = pointList_;
         } else {
-          result.pointList_ = pointListBuilder_.buildProtobufList();
+          result.pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pointListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -652,11 +652,11 @@ public final class SceneRouteChangeInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoutePointChangeInfoOuterClass.RoutePointChangeInfo> pointList_ =
-          emptyList(emu.grasscutter.net.proto.RoutePointChangeInfoOuterClass.RoutePointChangeInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoutePointChangeInfoOuterClass.RoutePointChangeInfo> pointList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoutePointChangeInfoOuterClass.RoutePointChangeInfo.class);
       private void ensurePointListIsMutable() {
         if (!pointList_.isModifiable()) {
-          pointList_ = makeMutableCopy(pointList_);
+          pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pointList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -774,7 +774,7 @@ public final class SceneRouteChangeInfoOuterClass extends com.google.protobuf.Ge
       public Builder addAllPointList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RoutePointChangeInfoOuterClass.RoutePointChangeInfo> values) {
         if (pointListBuilder_ == null) {
-          pointList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               pointList_, values);
         } else {
           pointListBuilder_.addAllMessages(values);
@@ -790,7 +790,7 @@ public final class SceneRouteChangeInfoOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearPointList() {
         if (pointListBuilder_ == null) {
-          pointList_ = emptyList(emu.grasscutter.net.proto.RoutePointChangeInfoOuterClass.RoutePointChangeInfo.class);
+          pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoutePointChangeInfoOuterClass.RoutePointChangeInfo.class);
         } else {
           pointListBuilder_.clear();
         }

@@ -116,8 +116,8 @@ public final class GetBeyondGiftBriefHistoryListRspOuterClass extends com.google
       super(builder);
     }
     private GetBeyondGiftBriefHistoryListRsp() {
-      giftHistoryList_ = emptyList(emu.grasscutter.net.proto.BeyondGiftHistoryBriefOuterClass.BeyondGiftHistoryBrief.class);
-      friendBriefList_ = emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+      giftHistoryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondGiftHistoryBriefOuterClass.BeyondGiftHistoryBrief.class);
+      friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -151,8 +151,8 @@ public final class GetBeyondGiftBriefHistoryListRspOuterClass extends com.google
     }
 
     public static final int GIFT_HISTORY_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondGiftHistoryBriefOuterClass.BeyondGiftHistoryBrief> giftHistoryList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondGiftHistoryBriefOuterClass.BeyondGiftHistoryBrief.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondGiftHistoryBriefOuterClass.BeyondGiftHistoryBrief> giftHistoryList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondGiftHistoryBriefOuterClass.BeyondGiftHistoryBrief.class);
     /**
      * <code>repeated .BeyondGiftHistoryBrief gift_history_list = 10;</code>
      */
@@ -213,8 +213,8 @@ public final class GetBeyondGiftBriefHistoryListRspOuterClass extends com.google
     }
 
     public static final int FRIEND_BRIEF_LIST_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> friendBriefList_ =
-        emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> friendBriefList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
     /**
      * <code>repeated .FriendBrief friend_brief_list = 15;</code>
      */
@@ -508,7 +508,7 @@ public final class GetBeyondGiftBriefHistoryListRspOuterClass extends com.google
         bitField0_ = 0;
         retcode_ = 0;
         if (giftHistoryListBuilder_ == null) {
-          giftHistoryList_ = emptyList(emu.grasscutter.net.proto.BeyondGiftHistoryBriefOuterClass.BeyondGiftHistoryBrief.class);
+          giftHistoryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondGiftHistoryBriefOuterClass.BeyondGiftHistoryBrief.class);
         } else {
           giftHistoryList_ = null;
           giftHistoryListBuilder_.clear();
@@ -516,7 +516,7 @@ public final class GetBeyondGiftBriefHistoryListRspOuterClass extends com.google
         bitField0_ = (bitField0_ & ~0x00000002);;
         eLOFKAPOECC_ = false;
         if (friendBriefListBuilder_ == null) {
-          friendBriefList_ = emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+          friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
         } else {
           friendBriefList_ = null;
           friendBriefListBuilder_.clear();
@@ -565,7 +565,7 @@ public final class GetBeyondGiftBriefHistoryListRspOuterClass extends com.google
           giftHistoryList_.makeImmutable();
           result.giftHistoryList_ = giftHistoryList_;
         } else {
-          result.giftHistoryList_ = giftHistoryListBuilder_.buildProtobufList();
+          result.giftHistoryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(giftHistoryListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -577,7 +577,7 @@ public final class GetBeyondGiftBriefHistoryListRspOuterClass extends com.google
           friendBriefList_.makeImmutable();
           result.friendBriefList_ = friendBriefList_;
         } else {
-          result.friendBriefList_ = friendBriefListBuilder_.buildProtobufList();
+          result.friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(friendBriefListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -768,11 +768,11 @@ public final class GetBeyondGiftBriefHistoryListRspOuterClass extends com.google
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondGiftHistoryBriefOuterClass.BeyondGiftHistoryBrief> giftHistoryList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondGiftHistoryBriefOuterClass.BeyondGiftHistoryBrief.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondGiftHistoryBriefOuterClass.BeyondGiftHistoryBrief> giftHistoryList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondGiftHistoryBriefOuterClass.BeyondGiftHistoryBrief.class);
       private void ensureGiftHistoryListIsMutable() {
         if (!giftHistoryList_.isModifiable()) {
-          giftHistoryList_ = makeMutableCopy(giftHistoryList_);
+          giftHistoryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(giftHistoryList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -890,7 +890,7 @@ public final class GetBeyondGiftBriefHistoryListRspOuterClass extends com.google
       public Builder addAllGiftHistoryList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondGiftHistoryBriefOuterClass.BeyondGiftHistoryBrief> values) {
         if (giftHistoryListBuilder_ == null) {
-          giftHistoryList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          giftHistoryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               giftHistoryList_, values);
         } else {
           giftHistoryListBuilder_.addAllMessages(values);
@@ -906,7 +906,7 @@ public final class GetBeyondGiftBriefHistoryListRspOuterClass extends com.google
        */
       public Builder clearGiftHistoryList() {
         if (giftHistoryListBuilder_ == null) {
-          giftHistoryList_ = emptyList(emu.grasscutter.net.proto.BeyondGiftHistoryBriefOuterClass.BeyondGiftHistoryBrief.class);
+          giftHistoryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondGiftHistoryBriefOuterClass.BeyondGiftHistoryBrief.class);
         } else {
           giftHistoryListBuilder_.clear();
         }
@@ -1034,11 +1034,11 @@ public final class GetBeyondGiftBriefHistoryListRspOuterClass extends com.google
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> friendBriefList_ =
-          emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> friendBriefList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
       private void ensureFriendBriefListIsMutable() {
         if (!friendBriefList_.isModifiable()) {
-          friendBriefList_ = makeMutableCopy(friendBriefList_);
+          friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(friendBriefList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1156,7 +1156,7 @@ public final class GetBeyondGiftBriefHistoryListRspOuterClass extends com.google
       public Builder addAllFriendBriefList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> values) {
         if (friendBriefListBuilder_ == null) {
-          friendBriefList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               friendBriefList_, values);
         } else {
           friendBriefListBuilder_.addAllMessages(values);
@@ -1172,7 +1172,7 @@ public final class GetBeyondGiftBriefHistoryListRspOuterClass extends com.google
        */
       public Builder clearFriendBriefList() {
         if (friendBriefListBuilder_ == null) {
-          friendBriefList_ = emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+          friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
         } else {
           friendBriefListBuilder_.clear();
         }

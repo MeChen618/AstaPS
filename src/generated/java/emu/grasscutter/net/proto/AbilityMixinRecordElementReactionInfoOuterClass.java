@@ -80,7 +80,7 @@ public final class AbilityMixinRecordElementReactionInfoOuterClass extends com.g
       super(builder);
     }
     private AbilityMixinRecordElementReactionInfo() {
-      entityIdList_ = emptyIntList();
+      entityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       updateType_ = 0;
     }
 
@@ -230,9 +230,8 @@ public final class AbilityMixinRecordElementReactionInfoOuterClass extends com.g
 
     private int bitField0_;
     public static final int ENTITY_ID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList entityIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList entityIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 entity_id_list = 3;</code>
      * @return A list containing the entityIdList.
@@ -499,7 +498,7 @@ public final class AbilityMixinRecordElementReactionInfoOuterClass extends com.g
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        entityIdList_ = emptyIntList();
+        entityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         updateType_ = 0;
         return this;
       }
@@ -635,10 +634,10 @@ public final class AbilityMixinRecordElementReactionInfoOuterClass extends com.g
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList entityIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList entityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEntityIdListIsMutable(int capacity) {
         if (!entityIdList_.isModifiable()) {
-          entityIdList_ = makeMutableCopy(entityIdList_, capacity);
+          entityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(entityIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -713,7 +712,7 @@ public final class AbilityMixinRecordElementReactionInfoOuterClass extends com.g
        * @return This builder for chaining.
        */
       public Builder clearEntityIdList() {
-        entityIdList_ = emptyIntList();
+        entityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

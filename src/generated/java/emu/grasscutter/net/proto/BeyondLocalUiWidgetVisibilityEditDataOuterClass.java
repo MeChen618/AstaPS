@@ -82,7 +82,7 @@ public final class BeyondLocalUiWidgetVisibilityEditDataOuterClass extends com.g
       super(builder);
     }
     private BeyondLocalUiWidgetVisibilityEditData() {
-      cOLEODKDAKL_ = emptyList(emu.grasscutter.net.proto.EBBPMMCDDFFOuterClass.EBBPMMCDDFF.class);
+      cOLEODKDAKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EBBPMMCDDFFOuterClass.EBBPMMCDDFF.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -105,8 +105,8 @@ public final class BeyondLocalUiWidgetVisibilityEditDataOuterClass extends com.g
 
     private int bitField0_;
     public static final int COLEODKDAKL_FIELD_NUMBER = 501;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EBBPMMCDDFFOuterClass.EBBPMMCDDFF> cOLEODKDAKL_ =
-        emptyList(emu.grasscutter.net.proto.EBBPMMCDDFFOuterClass.EBBPMMCDDFF.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EBBPMMCDDFFOuterClass.EBBPMMCDDFF> cOLEODKDAKL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EBBPMMCDDFFOuterClass.EBBPMMCDDFF.class);
     /**
      * <code>repeated .EBBPMMCDDFF COLEODKDAKL = 501;</code>
      */
@@ -379,7 +379,7 @@ public final class BeyondLocalUiWidgetVisibilityEditDataOuterClass extends com.g
         super.clear();
         bitField0_ = 0;
         if (cOLEODKDAKLBuilder_ == null) {
-          cOLEODKDAKL_ = emptyList(emu.grasscutter.net.proto.EBBPMMCDDFFOuterClass.EBBPMMCDDFF.class);
+          cOLEODKDAKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EBBPMMCDDFFOuterClass.EBBPMMCDDFF.class);
         } else {
           cOLEODKDAKL_ = null;
           cOLEODKDAKLBuilder_.clear();
@@ -425,7 +425,7 @@ public final class BeyondLocalUiWidgetVisibilityEditDataOuterClass extends com.g
           cOLEODKDAKL_.makeImmutable();
           result.cOLEODKDAKL_ = cOLEODKDAKL_;
         } else {
-          result.cOLEODKDAKL_ = cOLEODKDAKLBuilder_.buildProtobufList();
+          result.cOLEODKDAKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cOLEODKDAKLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -538,11 +538,11 @@ public final class BeyondLocalUiWidgetVisibilityEditDataOuterClass extends com.g
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EBBPMMCDDFFOuterClass.EBBPMMCDDFF> cOLEODKDAKL_ =
-          emptyList(emu.grasscutter.net.proto.EBBPMMCDDFFOuterClass.EBBPMMCDDFF.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EBBPMMCDDFFOuterClass.EBBPMMCDDFF> cOLEODKDAKL_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EBBPMMCDDFFOuterClass.EBBPMMCDDFF.class);
       private void ensureCOLEODKDAKLIsMutable() {
         if (!cOLEODKDAKL_.isModifiable()) {
-          cOLEODKDAKL_ = makeMutableCopy(cOLEODKDAKL_);
+          cOLEODKDAKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cOLEODKDAKL_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -660,7 +660,7 @@ public final class BeyondLocalUiWidgetVisibilityEditDataOuterClass extends com.g
       public Builder addAllCOLEODKDAKL(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EBBPMMCDDFFOuterClass.EBBPMMCDDFF> values) {
         if (cOLEODKDAKLBuilder_ == null) {
-          cOLEODKDAKL_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          cOLEODKDAKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               cOLEODKDAKL_, values);
         } else {
           cOLEODKDAKLBuilder_.addAllMessages(values);
@@ -676,7 +676,7 @@ public final class BeyondLocalUiWidgetVisibilityEditDataOuterClass extends com.g
        */
       public Builder clearCOLEODKDAKL() {
         if (cOLEODKDAKLBuilder_ == null) {
-          cOLEODKDAKL_ = emptyList(emu.grasscutter.net.proto.EBBPMMCDDFFOuterClass.EBBPMMCDDFF.class);
+          cOLEODKDAKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EBBPMMCDDFFOuterClass.EBBPMMCDDFF.class);
         } else {
           cOLEODKDAKLBuilder_.clear();
         }

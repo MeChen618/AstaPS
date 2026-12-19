@@ -76,7 +76,7 @@ public final class BeyondLocalLevelConfigFactionDataOuterClass extends com.googl
       super(builder);
     }
     private BeyondLocalLevelConfigFactionData() {
-      factionList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalLevelConfigFactionItemDataOuterClass.BeyondLocalLevelConfigFactionItemData.class);
+      factionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalLevelConfigFactionItemDataOuterClass.BeyondLocalLevelConfigFactionItemData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalLevelConfigFactionDataOuterClass extends com.googl
 
     private int bitField0_;
     public static final int FACTION_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalLevelConfigFactionItemDataOuterClass.BeyondLocalLevelConfigFactionItemData> factionList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalLevelConfigFactionItemDataOuterClass.BeyondLocalLevelConfigFactionItemData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalLevelConfigFactionItemDataOuterClass.BeyondLocalLevelConfigFactionItemData> factionList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalLevelConfigFactionItemDataOuterClass.BeyondLocalLevelConfigFactionItemData.class);
     /**
      * <code>repeated .BeyondLocalLevelConfigFactionItemData faction_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalLevelConfigFactionDataOuterClass extends com.googl
         super.clear();
         bitField0_ = 0;
         if (factionListBuilder_ == null) {
-          factionList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalLevelConfigFactionItemDataOuterClass.BeyondLocalLevelConfigFactionItemData.class);
+          factionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalLevelConfigFactionItemDataOuterClass.BeyondLocalLevelConfigFactionItemData.class);
         } else {
           factionList_ = null;
           factionListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalLevelConfigFactionDataOuterClass extends com.googl
           factionList_.makeImmutable();
           result.factionList_ = factionList_;
         } else {
-          result.factionList_ = factionListBuilder_.buildProtobufList();
+          result.factionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(factionListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalLevelConfigFactionDataOuterClass extends com.googl
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalLevelConfigFactionItemDataOuterClass.BeyondLocalLevelConfigFactionItemData> factionList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalLevelConfigFactionItemDataOuterClass.BeyondLocalLevelConfigFactionItemData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalLevelConfigFactionItemDataOuterClass.BeyondLocalLevelConfigFactionItemData> factionList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalLevelConfigFactionItemDataOuterClass.BeyondLocalLevelConfigFactionItemData.class);
       private void ensureFactionListIsMutable() {
         if (!factionList_.isModifiable()) {
-          factionList_ = makeMutableCopy(factionList_);
+          factionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(factionList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalLevelConfigFactionDataOuterClass extends com.googl
       public Builder addAllFactionList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalLevelConfigFactionItemDataOuterClass.BeyondLocalLevelConfigFactionItemData> values) {
         if (factionListBuilder_ == null) {
-          factionList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          factionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               factionList_, values);
         } else {
           factionListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalLevelConfigFactionDataOuterClass extends com.googl
        */
       public Builder clearFactionList() {
         if (factionListBuilder_ == null) {
-          factionList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalLevelConfigFactionItemDataOuterClass.BeyondLocalLevelConfigFactionItemData.class);
+          factionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalLevelConfigFactionItemDataOuterClass.BeyondLocalLevelConfigFactionItemData.class);
         } else {
           factionListBuilder_.clear();
         }

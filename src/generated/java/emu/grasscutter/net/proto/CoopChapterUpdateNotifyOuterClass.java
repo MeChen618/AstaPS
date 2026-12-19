@@ -80,7 +80,7 @@ public final class CoopChapterUpdateNotifyOuterClass extends com.google.protobuf
       super(builder);
     }
     private CoopChapterUpdateNotify() {
-      chapterList_ = emptyList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.class);
+      chapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class CoopChapterUpdateNotifyOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int CHAPTER_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter> chapterList_ =
-        emptyList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter> chapterList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.class);
     /**
      * <code>repeated .CoopChapter chapter_list = 11;</code>
      */
@@ -358,7 +358,7 @@ public final class CoopChapterUpdateNotifyOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         if (chapterListBuilder_ == null) {
-          chapterList_ = emptyList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.class);
+          chapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.class);
         } else {
           chapterList_ = null;
           chapterListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class CoopChapterUpdateNotifyOuterClass extends com.google.protobuf
           chapterList_.makeImmutable();
           result.chapterList_ = chapterList_;
         } else {
-          result.chapterList_ = chapterListBuilder_.buildProtobufList();
+          result.chapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(chapterListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class CoopChapterUpdateNotifyOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter> chapterList_ =
-          emptyList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter> chapterList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.class);
       private void ensureChapterListIsMutable() {
         if (!chapterList_.isModifiable()) {
-          chapterList_ = makeMutableCopy(chapterList_);
+          chapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(chapterList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class CoopChapterUpdateNotifyOuterClass extends com.google.protobuf
       public Builder addAllChapterList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter> values) {
         if (chapterListBuilder_ == null) {
-          chapterList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          chapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               chapterList_, values);
         } else {
           chapterListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class CoopChapterUpdateNotifyOuterClass extends com.google.protobuf
        */
       public Builder clearChapterList() {
         if (chapterListBuilder_ == null) {
-          chapterList_ = emptyList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.class);
+          chapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.class);
         } else {
           chapterListBuilder_.clear();
         }

@@ -92,7 +92,7 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
       super(builder);
     }
     private GetInvestigationMonsterRsp() {
-      monsterList_ = emptyList(emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.class);
+      monsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -137,8 +137,8 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
     }
 
     public static final int MONSTER_LIST_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster> monsterList_ =
-        emptyList(emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster> monsterList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.class);
     /**
      * <code>repeated .InvestigationMonster monster_list = 12;</code>
      */
@@ -417,7 +417,7 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
         retcode_ = 0;
         isForMark_ = false;
         if (monsterListBuilder_ == null) {
-          monsterList_ = emptyList(emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.class);
+          monsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.class);
         } else {
           monsterList_ = null;
           monsterListBuilder_.clear();
@@ -470,7 +470,7 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
           monsterList_.makeImmutable();
           result.monsterList_ = monsterList_;
         } else {
-          result.monsterList_ = monsterListBuilder_.buildProtobufList();
+          result.monsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(monsterListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -651,11 +651,11 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster> monsterList_ =
-          emptyList(emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster> monsterList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.class);
       private void ensureMonsterListIsMutable() {
         if (!monsterList_.isModifiable()) {
-          monsterList_ = makeMutableCopy(monsterList_);
+          monsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(monsterList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -773,7 +773,7 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
       public Builder addAllMonsterList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster> values) {
         if (monsterListBuilder_ == null) {
-          monsterList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          monsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               monsterList_, values);
         } else {
           monsterListBuilder_.addAllMessages(values);
@@ -789,7 +789,7 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
        */
       public Builder clearMonsterList() {
         if (monsterListBuilder_ == null) {
-          monsterList_ = emptyList(emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.class);
+          monsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.class);
         } else {
           monsterListBuilder_.clear();
         }

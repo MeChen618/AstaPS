@@ -75,7 +75,7 @@ public final class JDPNNDDHGOKOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private JDPNNDDHGOK() {
-      oCLLHABDIJM_ = emptyFloatList();
+      oCLLHABDIJM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,9 +109,8 @@ public final class JDPNNDDHGOKOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int OCLLHABDIJM_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.FloatList oCLLHABDIJM_ =
-        emptyFloatList();
+    private emu.grasscutter.tools.protocol.SerializableFloatList oCLLHABDIJM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
     /**
      * <code>repeated float OCLLHABDIJM = 2;</code>
      * @return A list containing the oCLLHABDIJM.
@@ -359,7 +358,7 @@ public final class JDPNNDDHGOKOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         keyHash_ = 0;
-        oCLLHABDIJM_ = emptyFloatList();
+        oCLLHABDIJM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
         return this;
       }
 
@@ -526,10 +525,10 @@ public final class JDPNNDDHGOKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.FloatList oCLLHABDIJM_ = emptyFloatList();
+      private emu.grasscutter.tools.protocol.SerializableFloatList oCLLHABDIJM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
       private void ensureOCLLHABDIJMIsMutable(int capacity) {
         if (!oCLLHABDIJM_.isModifiable()) {
-          oCLLHABDIJM_ = makeMutableCopy(oCLLHABDIJM_, capacity);
+          oCLLHABDIJM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oCLLHABDIJM_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -604,7 +603,7 @@ public final class JDPNNDDHGOKOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearOCLLHABDIJM() {
-        oCLLHABDIJM_ = emptyFloatList();
+        oCLLHABDIJM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

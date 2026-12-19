@@ -80,7 +80,7 @@ public final class CoopRewardUpdateNotifyOuterClass extends com.google.protobuf.
       super(builder);
     }
     private CoopRewardUpdateNotify() {
-      rewardList_ = emptyList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.class);
+      rewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class CoopRewardUpdateNotifyOuterClass extends com.google.protobuf.
 
     private int bitField0_;
     public static final int REWARD_LIST_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward> rewardList_ =
-        emptyList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward> rewardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.class);
     /**
      * <code>repeated .CoopReward reward_list = 15;</code>
      */
@@ -358,7 +358,7 @@ public final class CoopRewardUpdateNotifyOuterClass extends com.google.protobuf.
         super.clear();
         bitField0_ = 0;
         if (rewardListBuilder_ == null) {
-          rewardList_ = emptyList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.class);
+          rewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.class);
         } else {
           rewardList_ = null;
           rewardListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class CoopRewardUpdateNotifyOuterClass extends com.google.protobuf.
           rewardList_.makeImmutable();
           result.rewardList_ = rewardList_;
         } else {
-          result.rewardList_ = rewardListBuilder_.buildProtobufList();
+          result.rewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rewardListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class CoopRewardUpdateNotifyOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward> rewardList_ =
-          emptyList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward> rewardList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.class);
       private void ensureRewardListIsMutable() {
         if (!rewardList_.isModifiable()) {
-          rewardList_ = makeMutableCopy(rewardList_);
+          rewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(rewardList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class CoopRewardUpdateNotifyOuterClass extends com.google.protobuf.
       public Builder addAllRewardList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward> values) {
         if (rewardListBuilder_ == null) {
-          rewardList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          rewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               rewardList_, values);
         } else {
           rewardListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class CoopRewardUpdateNotifyOuterClass extends com.google.protobuf.
        */
       public Builder clearRewardList() {
         if (rewardListBuilder_ == null) {
-          rewardList_ = emptyList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.class);
+          rewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.class);
         } else {
           rewardListBuilder_.clear();
         }

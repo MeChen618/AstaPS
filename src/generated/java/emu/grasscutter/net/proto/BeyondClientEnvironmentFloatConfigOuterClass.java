@@ -88,7 +88,7 @@ public final class BeyondClientEnvironmentFloatConfigOuterClass extends com.goog
       super(builder);
     }
     private BeyondClientEnvironmentFloatConfig() {
-      timePointList_ = emptyList(emu.grasscutter.net.proto.BeyondTimePointInfoFloatConfigOuterClass.BeyondTimePointInfoFloatConfig.class);
+      timePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondTimePointInfoFloatConfigOuterClass.BeyondTimePointInfoFloatConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,8 +133,8 @@ public final class BeyondClientEnvironmentFloatConfigOuterClass extends com.goog
     }
 
     public static final int TIME_POINT_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondTimePointInfoFloatConfigOuterClass.BeyondTimePointInfoFloatConfig> timePointList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondTimePointInfoFloatConfigOuterClass.BeyondTimePointInfoFloatConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondTimePointInfoFloatConfigOuterClass.BeyondTimePointInfoFloatConfig> timePointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondTimePointInfoFloatConfigOuterClass.BeyondTimePointInfoFloatConfig.class);
     /**
      * <code>repeated .BeyondTimePointInfoFloatConfig time_point_list = 3;</code>
      */
@@ -410,7 +410,7 @@ public final class BeyondClientEnvironmentFloatConfigOuterClass extends com.goog
         valueType_ = 0;
         inputValue_ = 0F;
         if (timePointListBuilder_ == null) {
-          timePointList_ = emptyList(emu.grasscutter.net.proto.BeyondTimePointInfoFloatConfigOuterClass.BeyondTimePointInfoFloatConfig.class);
+          timePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondTimePointInfoFloatConfigOuterClass.BeyondTimePointInfoFloatConfig.class);
         } else {
           timePointList_ = null;
           timePointListBuilder_.clear();
@@ -463,7 +463,7 @@ public final class BeyondClientEnvironmentFloatConfigOuterClass extends com.goog
           timePointList_.makeImmutable();
           result.timePointList_ = timePointList_;
         } else {
-          result.timePointList_ = timePointListBuilder_.buildProtobufList();
+          result.timePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(timePointListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -644,11 +644,11 @@ public final class BeyondClientEnvironmentFloatConfigOuterClass extends com.goog
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondTimePointInfoFloatConfigOuterClass.BeyondTimePointInfoFloatConfig> timePointList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondTimePointInfoFloatConfigOuterClass.BeyondTimePointInfoFloatConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondTimePointInfoFloatConfigOuterClass.BeyondTimePointInfoFloatConfig> timePointList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondTimePointInfoFloatConfigOuterClass.BeyondTimePointInfoFloatConfig.class);
       private void ensureTimePointListIsMutable() {
         if (!timePointList_.isModifiable()) {
-          timePointList_ = makeMutableCopy(timePointList_);
+          timePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(timePointList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -766,7 +766,7 @@ public final class BeyondClientEnvironmentFloatConfigOuterClass extends com.goog
       public Builder addAllTimePointList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondTimePointInfoFloatConfigOuterClass.BeyondTimePointInfoFloatConfig> values) {
         if (timePointListBuilder_ == null) {
-          timePointList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          timePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               timePointList_, values);
         } else {
           timePointListBuilder_.addAllMessages(values);
@@ -782,7 +782,7 @@ public final class BeyondClientEnvironmentFloatConfigOuterClass extends com.goog
        */
       public Builder clearTimePointList() {
         if (timePointListBuilder_ == null) {
-          timePointList_ = emptyList(emu.grasscutter.net.proto.BeyondTimePointInfoFloatConfigOuterClass.BeyondTimePointInfoFloatConfig.class);
+          timePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondTimePointInfoFloatConfigOuterClass.BeyondTimePointInfoFloatConfig.class);
         } else {
           timePointListBuilder_.clear();
         }

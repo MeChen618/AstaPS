@@ -147,9 +147,9 @@ public final class ReunionMissionInfoOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private ReunionMissionInfo() {
-      curDayWatcherList_ = emptyList(emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo.class);
-      isTakenRewardList_ = emptyBooleanList();
-      watcherList_ = emptyList(emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo.class);
+      curDayWatcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo.class);
+      isTakenRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
+      watcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -172,8 +172,8 @@ public final class ReunionMissionInfoOuterClass extends com.google.protobuf.Gene
 
     private int bitField0_;
     public static final int CUR_DAY_WATCHER_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo> curDayWatcherList_ =
-        emptyList(emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo> curDayWatcherList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo.class);
     /**
      * <code>repeated .ReunionWatcherInfo cur_day_watcher_list = 1;</code>
      */
@@ -256,9 +256,8 @@ public final class ReunionMissionInfoOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int IS_TAKEN_REWARD_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.BooleanList isTakenRewardList_ =
-        emptyBooleanList();
+    private emu.grasscutter.tools.protocol.SerializableBooleanList isTakenRewardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
     /**
      * <code>repeated bool is_taken_reward_list = 5;</code>
      * @return A list containing the isTakenRewardList.
@@ -297,8 +296,8 @@ public final class ReunionMissionInfoOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int WATCHER_LIST_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo> watcherList_ =
-        emptyList(emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo> watcherList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo.class);
     /**
      * <code>repeated .ReunionWatcherInfo watcher_list = 13;</code>
      */
@@ -657,7 +656,7 @@ public final class ReunionMissionInfoOuterClass extends com.google.protobuf.Gene
         super.clear();
         bitField0_ = 0;
         if (curDayWatcherListBuilder_ == null) {
-          curDayWatcherList_ = emptyList(emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo.class);
+          curDayWatcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo.class);
         } else {
           curDayWatcherList_ = null;
           curDayWatcherListBuilder_.clear();
@@ -666,10 +665,10 @@ public final class ReunionMissionInfoOuterClass extends com.google.protobuf.Gene
         isFinished_ = false;
         curScore_ = 0;
         isTakenReward_ = false;
-        isTakenRewardList_ = emptyBooleanList();
+        isTakenRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
         missionId_ = 0;
         if (watcherListBuilder_ == null) {
-          watcherList_ = emptyList(emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo.class);
+          watcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo.class);
         } else {
           watcherList_ = null;
           watcherListBuilder_.clear();
@@ -715,7 +714,7 @@ public final class ReunionMissionInfoOuterClass extends com.google.protobuf.Gene
           curDayWatcherList_.makeImmutable();
           result.curDayWatcherList_ = curDayWatcherList_;
         } else {
-          result.curDayWatcherList_ = curDayWatcherListBuilder_.buildProtobufList();
+          result.curDayWatcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(curDayWatcherListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -743,7 +742,7 @@ public final class ReunionMissionInfoOuterClass extends com.google.protobuf.Gene
           watcherList_.makeImmutable();
           result.watcherList_ = watcherList_;
         } else {
-          result.watcherList_ = watcherListBuilder_.buildProtobufList();
+          result.watcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(watcherListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -958,11 +957,11 @@ public final class ReunionMissionInfoOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo> curDayWatcherList_ =
-          emptyList(emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo> curDayWatcherList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo.class);
       private void ensureCurDayWatcherListIsMutable() {
         if (!curDayWatcherList_.isModifiable()) {
-          curDayWatcherList_ = makeMutableCopy(curDayWatcherList_);
+          curDayWatcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(curDayWatcherList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -1080,7 +1079,7 @@ public final class ReunionMissionInfoOuterClass extends com.google.protobuf.Gene
       public Builder addAllCurDayWatcherList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo> values) {
         if (curDayWatcherListBuilder_ == null) {
-          curDayWatcherList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          curDayWatcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               curDayWatcherList_, values);
         } else {
           curDayWatcherListBuilder_.addAllMessages(values);
@@ -1096,7 +1095,7 @@ public final class ReunionMissionInfoOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearCurDayWatcherList() {
         if (curDayWatcherListBuilder_ == null) {
-          curDayWatcherList_ = emptyList(emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo.class);
+          curDayWatcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo.class);
         } else {
           curDayWatcherListBuilder_.clear();
         }
@@ -1288,10 +1287,10 @@ public final class ReunionMissionInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.BooleanList isTakenRewardList_ = emptyBooleanList();
+      private emu.grasscutter.tools.protocol.SerializableBooleanList isTakenRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
       private void ensureIsTakenRewardListIsMutable(int capacity) {
         if (!isTakenRewardList_.isModifiable()) {
-          isTakenRewardList_ = makeMutableCopy(isTakenRewardList_, capacity);
+          isTakenRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(isTakenRewardList_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1366,7 +1365,7 @@ public final class ReunionMissionInfoOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearIsTakenRewardList() {
-        isTakenRewardList_ = emptyBooleanList();
+        isTakenRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
@@ -1404,11 +1403,11 @@ public final class ReunionMissionInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo> watcherList_ =
-          emptyList(emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo> watcherList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo.class);
       private void ensureWatcherListIsMutable() {
         if (!watcherList_.isModifiable()) {
-          watcherList_ = makeMutableCopy(watcherList_);
+          watcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(watcherList_);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1526,7 +1525,7 @@ public final class ReunionMissionInfoOuterClass extends com.google.protobuf.Gene
       public Builder addAllWatcherList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo> values) {
         if (watcherListBuilder_ == null) {
-          watcherList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          watcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               watcherList_, values);
         } else {
           watcherListBuilder_.addAllMessages(values);
@@ -1542,7 +1541,7 @@ public final class ReunionMissionInfoOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearWatcherList() {
         if (watcherListBuilder_ == null) {
-          watcherList_ = emptyList(emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo.class);
+          watcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReunionWatcherInfoOuterClass.ReunionWatcherInfo.class);
         } else {
           watcherListBuilder_.clear();
         }

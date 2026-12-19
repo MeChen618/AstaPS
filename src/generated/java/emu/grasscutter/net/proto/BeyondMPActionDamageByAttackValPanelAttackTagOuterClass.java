@@ -76,7 +76,7 @@ public final class BeyondMPActionDamageByAttackValPanelAttackTagOuterClass exten
       super(builder);
     }
     private BeyondMPActionDamageByAttackValPanelAttackTag() {
-      iDPMHGPFMIG_ = emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
+      iDPMHGPFMIG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondMPActionDamageByAttackValPanelAttackTagOuterClass exten
 
     private int bitField0_;
     public static final int IDPMHGPFMIG_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag> iDPMHGPFMIG_ =
-        emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag> iDPMHGPFMIG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
     /**
      * <code>repeated .BeyondMpActionAttackTag IDPMHGPFMIG = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondMPActionDamageByAttackValPanelAttackTagOuterClass exten
         super.clear();
         bitField0_ = 0;
         if (iDPMHGPFMIGBuilder_ == null) {
-          iDPMHGPFMIG_ = emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
+          iDPMHGPFMIG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
         } else {
           iDPMHGPFMIG_ = null;
           iDPMHGPFMIGBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondMPActionDamageByAttackValPanelAttackTagOuterClass exten
           iDPMHGPFMIG_.makeImmutable();
           result.iDPMHGPFMIG_ = iDPMHGPFMIG_;
         } else {
-          result.iDPMHGPFMIG_ = iDPMHGPFMIGBuilder_.buildProtobufList();
+          result.iDPMHGPFMIG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iDPMHGPFMIGBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondMPActionDamageByAttackValPanelAttackTagOuterClass exten
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag> iDPMHGPFMIG_ =
-          emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag> iDPMHGPFMIG_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
       private void ensureIDPMHGPFMIGIsMutable() {
         if (!iDPMHGPFMIG_.isModifiable()) {
-          iDPMHGPFMIG_ = makeMutableCopy(iDPMHGPFMIG_);
+          iDPMHGPFMIG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(iDPMHGPFMIG_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondMPActionDamageByAttackValPanelAttackTagOuterClass exten
       public Builder addAllIDPMHGPFMIG(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag> values) {
         if (iDPMHGPFMIGBuilder_ == null) {
-          iDPMHGPFMIG_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          iDPMHGPFMIG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               iDPMHGPFMIG_, values);
         } else {
           iDPMHGPFMIGBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondMPActionDamageByAttackValPanelAttackTagOuterClass exten
        */
       public Builder clearIDPMHGPFMIG() {
         if (iDPMHGPFMIGBuilder_ == null) {
-          iDPMHGPFMIG_ = emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
+          iDPMHGPFMIG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
         } else {
           iDPMHGPFMIGBuilder_.clear();
         }

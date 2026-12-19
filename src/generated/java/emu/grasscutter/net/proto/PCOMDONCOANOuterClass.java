@@ -76,7 +76,7 @@ public final class PCOMDONCOANOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private PCOMDONCOAN() {
-      mLGMLJKDNIC_ = emptyList(emu.grasscutter.net.proto.JKBMCIBFDGBOuterClass.JKBMCIBFDGB.class);
+      mLGMLJKDNIC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.JKBMCIBFDGBOuterClass.JKBMCIBFDGB.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class PCOMDONCOANOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int MLGMLJKDNIC_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.JKBMCIBFDGBOuterClass.JKBMCIBFDGB> mLGMLJKDNIC_ =
-        emptyList(emu.grasscutter.net.proto.JKBMCIBFDGBOuterClass.JKBMCIBFDGB.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.JKBMCIBFDGBOuterClass.JKBMCIBFDGB> mLGMLJKDNIC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.JKBMCIBFDGBOuterClass.JKBMCIBFDGB.class);
     /**
      * <code>repeated .JKBMCIBFDGB MLGMLJKDNIC = 10;</code>
      */
@@ -350,7 +350,7 @@ public final class PCOMDONCOANOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         if (mLGMLJKDNICBuilder_ == null) {
-          mLGMLJKDNIC_ = emptyList(emu.grasscutter.net.proto.JKBMCIBFDGBOuterClass.JKBMCIBFDGB.class);
+          mLGMLJKDNIC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.JKBMCIBFDGBOuterClass.JKBMCIBFDGB.class);
         } else {
           mLGMLJKDNIC_ = null;
           mLGMLJKDNICBuilder_.clear();
@@ -395,7 +395,7 @@ public final class PCOMDONCOANOuterClass extends com.google.protobuf.GeneratedFi
           mLGMLJKDNIC_.makeImmutable();
           result.mLGMLJKDNIC_ = mLGMLJKDNIC_;
         } else {
-          result.mLGMLJKDNIC_ = mLGMLJKDNICBuilder_.buildProtobufList();
+          result.mLGMLJKDNIC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mLGMLJKDNICBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class PCOMDONCOANOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.JKBMCIBFDGBOuterClass.JKBMCIBFDGB> mLGMLJKDNIC_ =
-          emptyList(emu.grasscutter.net.proto.JKBMCIBFDGBOuterClass.JKBMCIBFDGB.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.JKBMCIBFDGBOuterClass.JKBMCIBFDGB> mLGMLJKDNIC_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.JKBMCIBFDGBOuterClass.JKBMCIBFDGB.class);
       private void ensureMLGMLJKDNICIsMutable() {
         if (!mLGMLJKDNIC_.isModifiable()) {
-          mLGMLJKDNIC_ = makeMutableCopy(mLGMLJKDNIC_);
+          mLGMLJKDNIC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mLGMLJKDNIC_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class PCOMDONCOANOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllMLGMLJKDNIC(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.JKBMCIBFDGBOuterClass.JKBMCIBFDGB> values) {
         if (mLGMLJKDNICBuilder_ == null) {
-          mLGMLJKDNIC_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          mLGMLJKDNIC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               mLGMLJKDNIC_, values);
         } else {
           mLGMLJKDNICBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class PCOMDONCOANOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearMLGMLJKDNIC() {
         if (mLGMLJKDNICBuilder_ == null) {
-          mLGMLJKDNIC_ = emptyList(emu.grasscutter.net.proto.JKBMCIBFDGBOuterClass.JKBMCIBFDGB.class);
+          mLGMLJKDNIC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.JKBMCIBFDGBOuterClass.JKBMCIBFDGB.class);
         } else {
           mLGMLJKDNICBuilder_.clear();
         }

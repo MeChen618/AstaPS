@@ -95,8 +95,8 @@ public final class BeyondLocalArchiveAttributeCardCollectionOuterClass extends c
     }
     private BeyondLocalArchiveAttributeCardCollection() {
       eFNINDELMLL_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      pJLFDJKFGBF_ = emptyBooleanList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+      pJLFDJKFGBF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -121,7 +121,7 @@ public final class BeyondLocalArchiveAttributeCardCollectionOuterClass extends c
     public static final int EFNINDELMLL_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList eFNINDELMLL_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
     /**
      * <code>repeated string EFNINDELMLL = 1;</code>
      * @return A list containing the eFNINDELMLL.
@@ -156,9 +156,8 @@ public final class BeyondLocalArchiveAttributeCardCollectionOuterClass extends c
     }
 
     public static final int PJLFDJKFGBF_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.BooleanList pJLFDJKFGBF_ =
-        emptyBooleanList();
+    private emu.grasscutter.tools.protocol.SerializableBooleanList pJLFDJKFGBF_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
     /**
      * <code>repeated bool PJLFDJKFGBF = 2;</code>
      * @return A list containing the pJLFDJKFGBF.
@@ -412,8 +411,8 @@ public final class BeyondLocalArchiveAttributeCardCollectionOuterClass extends c
         super.clear();
         bitField0_ = 0;
         eFNINDELMLL_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
-        pJLFDJKFGBF_ = emptyBooleanList();
+            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        pJLFDJKFGBF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
         return this;
       }
 
@@ -556,7 +555,7 @@ public final class BeyondLocalArchiveAttributeCardCollectionOuterClass extends c
       private int bitField0_;
 
       private com.google.protobuf.LazyStringArrayList eFNINDELMLL_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
       private void ensureEFNINDELMLLIsMutable() {
         if (!eFNINDELMLL_.isModifiable()) {
           eFNINDELMLL_ = new com.google.protobuf.LazyStringArrayList(eFNINDELMLL_);
@@ -645,7 +644,7 @@ public final class BeyondLocalArchiveAttributeCardCollectionOuterClass extends c
        */
       public Builder clearEFNINDELMLL() {
         eFNINDELMLL_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000001);;
         onChanged();
         return this;
@@ -666,10 +665,10 @@ public final class BeyondLocalArchiveAttributeCardCollectionOuterClass extends c
         return this;
       }
 
-      private com.google.protobuf.Internal.BooleanList pJLFDJKFGBF_ = emptyBooleanList();
+      private emu.grasscutter.tools.protocol.SerializableBooleanList pJLFDJKFGBF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
       private void ensurePJLFDJKFGBFIsMutable(int capacity) {
         if (!pJLFDJKFGBF_.isModifiable()) {
-          pJLFDJKFGBF_ = makeMutableCopy(pJLFDJKFGBF_, capacity);
+          pJLFDJKFGBF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pJLFDJKFGBF_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -744,7 +743,7 @@ public final class BeyondLocalArchiveAttributeCardCollectionOuterClass extends c
        * @return This builder for chaining.
        */
       public Builder clearPJLFDJKFGBF() {
-        pJLFDJKFGBF_ = emptyBooleanList();
+        pJLFDJKFGBF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

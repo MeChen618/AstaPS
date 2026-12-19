@@ -80,7 +80,7 @@ public final class CraftingInitDataNotifyOuterClass extends com.google.protobuf.
       super(builder);
     }
     private CraftingInitDataNotify() {
-      mPLHBCPLPHJ_ = emptyList(emu.grasscutter.net.proto.BeyondArchiveInfoOuterClass.BeyondArchiveInfo.class);
+      mPLHBCPLPHJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondArchiveInfoOuterClass.BeyondArchiveInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class CraftingInitDataNotifyOuterClass extends com.google.protobuf.
 
     private int bitField0_;
     public static final int MPLHBCPLPHJ_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondArchiveInfoOuterClass.BeyondArchiveInfo> mPLHBCPLPHJ_ =
-        emptyList(emu.grasscutter.net.proto.BeyondArchiveInfoOuterClass.BeyondArchiveInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondArchiveInfoOuterClass.BeyondArchiveInfo> mPLHBCPLPHJ_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondArchiveInfoOuterClass.BeyondArchiveInfo.class);
     /**
      * <code>repeated .BeyondArchiveInfo MPLHBCPLPHJ = 7;</code>
      */
@@ -358,7 +358,7 @@ public final class CraftingInitDataNotifyOuterClass extends com.google.protobuf.
         super.clear();
         bitField0_ = 0;
         if (mPLHBCPLPHJBuilder_ == null) {
-          mPLHBCPLPHJ_ = emptyList(emu.grasscutter.net.proto.BeyondArchiveInfoOuterClass.BeyondArchiveInfo.class);
+          mPLHBCPLPHJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondArchiveInfoOuterClass.BeyondArchiveInfo.class);
         } else {
           mPLHBCPLPHJ_ = null;
           mPLHBCPLPHJBuilder_.clear();
@@ -403,7 +403,7 @@ public final class CraftingInitDataNotifyOuterClass extends com.google.protobuf.
           mPLHBCPLPHJ_.makeImmutable();
           result.mPLHBCPLPHJ_ = mPLHBCPLPHJ_;
         } else {
-          result.mPLHBCPLPHJ_ = mPLHBCPLPHJBuilder_.buildProtobufList();
+          result.mPLHBCPLPHJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mPLHBCPLPHJBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class CraftingInitDataNotifyOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondArchiveInfoOuterClass.BeyondArchiveInfo> mPLHBCPLPHJ_ =
-          emptyList(emu.grasscutter.net.proto.BeyondArchiveInfoOuterClass.BeyondArchiveInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondArchiveInfoOuterClass.BeyondArchiveInfo> mPLHBCPLPHJ_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondArchiveInfoOuterClass.BeyondArchiveInfo.class);
       private void ensureMPLHBCPLPHJIsMutable() {
         if (!mPLHBCPLPHJ_.isModifiable()) {
-          mPLHBCPLPHJ_ = makeMutableCopy(mPLHBCPLPHJ_);
+          mPLHBCPLPHJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mPLHBCPLPHJ_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class CraftingInitDataNotifyOuterClass extends com.google.protobuf.
       public Builder addAllMPLHBCPLPHJ(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondArchiveInfoOuterClass.BeyondArchiveInfo> values) {
         if (mPLHBCPLPHJBuilder_ == null) {
-          mPLHBCPLPHJ_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          mPLHBCPLPHJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               mPLHBCPLPHJ_, values);
         } else {
           mPLHBCPLPHJBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class CraftingInitDataNotifyOuterClass extends com.google.protobuf.
        */
       public Builder clearMPLHBCPLPHJ() {
         if (mPLHBCPLPHJBuilder_ == null) {
-          mPLHBCPLPHJ_ = emptyList(emu.grasscutter.net.proto.BeyondArchiveInfoOuterClass.BeyondArchiveInfo.class);
+          mPLHBCPLPHJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondArchiveInfoOuterClass.BeyondArchiveInfo.class);
         } else {
           mPLHBCPLPHJBuilder_.clear();
         }

@@ -86,7 +86,7 @@ public final class SignInInfoRspOuterClass extends com.google.protobuf.Generated
       super(builder);
     }
     private SignInInfoRsp() {
-      signInInfoList_ = emptyList(emu.grasscutter.net.proto.SignInInfoOuterClass.SignInInfo.class);
+      signInInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SignInInfoOuterClass.SignInInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,8 +109,8 @@ public final class SignInInfoRspOuterClass extends com.google.protobuf.Generated
 
     private int bitField0_;
     public static final int SIGN_IN_INFO_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SignInInfoOuterClass.SignInInfo> signInInfoList_ =
-        emptyList(emu.grasscutter.net.proto.SignInInfoOuterClass.SignInInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SignInInfoOuterClass.SignInInfo> signInInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SignInInfoOuterClass.SignInInfo.class);
     /**
      * <code>repeated .SignInInfo sign_in_info_list = 11;</code>
      */
@@ -386,7 +386,7 @@ public final class SignInInfoRspOuterClass extends com.google.protobuf.Generated
         super.clear();
         bitField0_ = 0;
         if (signInInfoListBuilder_ == null) {
-          signInInfoList_ = emptyList(emu.grasscutter.net.proto.SignInInfoOuterClass.SignInInfo.class);
+          signInInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SignInInfoOuterClass.SignInInfo.class);
         } else {
           signInInfoList_ = null;
           signInInfoListBuilder_.clear();
@@ -432,7 +432,7 @@ public final class SignInInfoRspOuterClass extends com.google.protobuf.Generated
           signInInfoList_.makeImmutable();
           result.signInInfoList_ = signInInfoList_;
         } else {
-          result.signInInfoList_ = signInInfoListBuilder_.buildProtobufList();
+          result.signInInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(signInInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -545,11 +545,11 @@ public final class SignInInfoRspOuterClass extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SignInInfoOuterClass.SignInInfo> signInInfoList_ =
-          emptyList(emu.grasscutter.net.proto.SignInInfoOuterClass.SignInInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SignInInfoOuterClass.SignInInfo> signInInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SignInInfoOuterClass.SignInInfo.class);
       private void ensureSignInInfoListIsMutable() {
         if (!signInInfoList_.isModifiable()) {
-          signInInfoList_ = makeMutableCopy(signInInfoList_);
+          signInInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(signInInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -667,7 +667,7 @@ public final class SignInInfoRspOuterClass extends com.google.protobuf.Generated
       public Builder addAllSignInInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SignInInfoOuterClass.SignInInfo> values) {
         if (signInInfoListBuilder_ == null) {
-          signInInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          signInInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               signInInfoList_, values);
         } else {
           signInInfoListBuilder_.addAllMessages(values);
@@ -683,7 +683,7 @@ public final class SignInInfoRspOuterClass extends com.google.protobuf.Generated
        */
       public Builder clearSignInInfoList() {
         if (signInInfoListBuilder_ == null) {
-          signInInfoList_ = emptyList(emu.grasscutter.net.proto.SignInInfoOuterClass.SignInInfo.class);
+          signInInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SignInInfoOuterClass.SignInInfo.class);
         } else {
           signInInfoListBuilder_.clear();
         }

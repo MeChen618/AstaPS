@@ -87,7 +87,7 @@ public final class SpiceActivityFinishMakeSpiceReqOuterClass extends com.google.
       super(builder);
     }
     private SpiceActivityFinishMakeSpiceReq() {
-      leftMaterialIdList_ = emptyIntList();
+      leftMaterialIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -143,9 +143,8 @@ public final class SpiceActivityFinishMakeSpiceReqOuterClass extends com.google.
     }
 
     public static final int LEFT_MATERIAL_ID_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList leftMaterialIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList leftMaterialIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 left_material_id_list = 4;</code>
      * @return A list containing the leftMaterialIdList.
@@ -421,7 +420,7 @@ public final class SpiceActivityFinishMakeSpiceReqOuterClass extends com.google.
         stageId_ = 0;
         isSuccess_ = false;
         leftTurns_ = 0;
-        leftMaterialIdList_ = emptyIntList();
+        leftMaterialIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -676,10 +675,10 @@ public final class SpiceActivityFinishMakeSpiceReqOuterClass extends com.google.
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList leftMaterialIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList leftMaterialIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLeftMaterialIdListIsMutable(int capacity) {
         if (!leftMaterialIdList_.isModifiable()) {
-          leftMaterialIdList_ = makeMutableCopy(leftMaterialIdList_, capacity);
+          leftMaterialIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(leftMaterialIdList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -754,7 +753,7 @@ public final class SpiceActivityFinishMakeSpiceReqOuterClass extends com.google.
        * @return This builder for chaining.
        */
       public Builder clearLeftMaterialIdList() {
-        leftMaterialIdList_ = emptyIntList();
+        leftMaterialIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

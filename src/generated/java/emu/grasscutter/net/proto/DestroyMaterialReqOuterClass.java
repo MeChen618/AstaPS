@@ -80,7 +80,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private DestroyMaterialReq() {
-      materialList_ = emptyList(emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.class);
+      materialList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
 
     private int bitField0_;
     public static final int MATERIAL_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo> materialList_ =
-        emptyList(emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo> materialList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.class);
     /**
      * <code>repeated .MaterilaInfo material_list = 10;</code>
      */
@@ -358,7 +358,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
         super.clear();
         bitField0_ = 0;
         if (materialListBuilder_ == null) {
-          materialList_ = emptyList(emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.class);
+          materialList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.class);
         } else {
           materialList_ = null;
           materialListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
           materialList_.makeImmutable();
           result.materialList_ = materialList_;
         } else {
-          result.materialList_ = materialListBuilder_.buildProtobufList();
+          result.materialList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(materialListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo> materialList_ =
-          emptyList(emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo> materialList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.class);
       private void ensureMaterialListIsMutable() {
         if (!materialList_.isModifiable()) {
-          materialList_ = makeMutableCopy(materialList_);
+          materialList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(materialList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
       public Builder addAllMaterialList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo> values) {
         if (materialListBuilder_ == null) {
-          materialList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          materialList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               materialList_, values);
         } else {
           materialListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class DestroyMaterialReqOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearMaterialList() {
         if (materialListBuilder_ == null) {
-          materialList_ = emptyList(emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.class);
+          materialList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.class);
         } else {
           materialListBuilder_.clear();
         }

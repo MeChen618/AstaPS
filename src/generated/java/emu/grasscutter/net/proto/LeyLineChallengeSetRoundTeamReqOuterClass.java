@@ -100,7 +100,7 @@ public final class LeyLineChallengeSetRoundTeamReqOuterClass extends com.google.
       super(builder);
     }
     private LeyLineChallengeSetRoundTeamReq() {
-      avatarIdList_ = emptyIntList();
+      avatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -145,9 +145,8 @@ public final class LeyLineChallengeSetRoundTeamReqOuterClass extends com.google.
     }
 
     public static final int AVATAR_ID_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList avatarIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList avatarIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 avatar_id_list = 8;</code>
      * @return A list containing the avatarIdList.
@@ -471,7 +470,7 @@ public final class LeyLineChallengeSetRoundTeamReqOuterClass extends com.google.
         bitField0_ = 0;
         roundId_ = 0;
         kKKPLECMDAA_ = false;
-        avatarIdList_ = emptyIntList();
+        avatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         team_ = null;
         if (teamBuilder_ != null) {
           teamBuilder_.dispose();
@@ -700,10 +699,10 @@ public final class LeyLineChallengeSetRoundTeamReqOuterClass extends com.google.
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList avatarIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList avatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAvatarIdListIsMutable(int capacity) {
         if (!avatarIdList_.isModifiable()) {
-          avatarIdList_ = makeMutableCopy(avatarIdList_, capacity);
+          avatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarIdList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -778,7 +777,7 @@ public final class LeyLineChallengeSetRoundTeamReqOuterClass extends com.google.
        * @return This builder for chaining.
        */
       public Builder clearAvatarIdList() {
-        avatarIdList_ = emptyIntList();
+        avatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

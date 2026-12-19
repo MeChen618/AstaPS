@@ -82,7 +82,7 @@ public final class EBLHAAEIOAJOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private EBLHAAEIOAJ() {
-      avatarInfoList_ = emptyList(emu.grasscutter.net.proto.HDCCMKJFMCGOuterClass.HDCCMKJFMCG.class);
+      avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HDCCMKJFMCGOuterClass.HDCCMKJFMCG.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class EBLHAAEIOAJOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int AVATAR_INFO_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HDCCMKJFMCGOuterClass.HDCCMKJFMCG> avatarInfoList_ =
-        emptyList(emu.grasscutter.net.proto.HDCCMKJFMCGOuterClass.HDCCMKJFMCG.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HDCCMKJFMCGOuterClass.HDCCMKJFMCG> avatarInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HDCCMKJFMCGOuterClass.HDCCMKJFMCG.class);
     /**
      * <code>repeated .HDCCMKJFMCG avatar_info_list = 2;</code>
      */
@@ -379,7 +379,7 @@ public final class EBLHAAEIOAJOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ = 0;
         uid_ = 0;
         if (avatarInfoListBuilder_ == null) {
-          avatarInfoList_ = emptyList(emu.grasscutter.net.proto.HDCCMKJFMCGOuterClass.HDCCMKJFMCG.class);
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HDCCMKJFMCGOuterClass.HDCCMKJFMCG.class);
         } else {
           avatarInfoList_ = null;
           avatarInfoListBuilder_.clear();
@@ -428,7 +428,7 @@ public final class EBLHAAEIOAJOuterClass extends com.google.protobuf.GeneratedFi
           avatarInfoList_.makeImmutable();
           result.avatarInfoList_ = avatarInfoList_;
         } else {
-          result.avatarInfoList_ = avatarInfoListBuilder_.buildProtobufList();
+          result.avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -569,11 +569,11 @@ public final class EBLHAAEIOAJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HDCCMKJFMCGOuterClass.HDCCMKJFMCG> avatarInfoList_ =
-          emptyList(emu.grasscutter.net.proto.HDCCMKJFMCGOuterClass.HDCCMKJFMCG.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HDCCMKJFMCGOuterClass.HDCCMKJFMCG> avatarInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HDCCMKJFMCGOuterClass.HDCCMKJFMCG.class);
       private void ensureAvatarInfoListIsMutable() {
         if (!avatarInfoList_.isModifiable()) {
-          avatarInfoList_ = makeMutableCopy(avatarInfoList_);
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -691,7 +691,7 @@ public final class EBLHAAEIOAJOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllAvatarInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HDCCMKJFMCGOuterClass.HDCCMKJFMCG> values) {
         if (avatarInfoListBuilder_ == null) {
-          avatarInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               avatarInfoList_, values);
         } else {
           avatarInfoListBuilder_.addAllMessages(values);
@@ -707,7 +707,7 @@ public final class EBLHAAEIOAJOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearAvatarInfoList() {
         if (avatarInfoListBuilder_ == null) {
-          avatarInfoList_ = emptyList(emu.grasscutter.net.proto.HDCCMKJFMCGOuterClass.HDCCMKJFMCG.class);
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HDCCMKJFMCGOuterClass.HDCCMKJFMCG.class);
         } else {
           avatarInfoListBuilder_.clear();
         }

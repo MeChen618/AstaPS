@@ -87,7 +87,7 @@ public final class GCGMsgCostDiceOuterClass extends com.google.protobuf.Generate
     }
     private GCGMsgCostDice() {
       reason_ = 0;
-      selectDiceIndexList_ = emptyIntList();
+      selectDiceIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -139,9 +139,8 @@ public final class GCGMsgCostDiceOuterClass extends com.google.protobuf.Generate
     }
 
     public static final int SELECT_DICE_INDEX_LIST_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList selectDiceIndexList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList selectDiceIndexList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 select_dice_index_list = 9;</code>
      * @return A list containing the selectDiceIndexList.
@@ -403,7 +402,7 @@ public final class GCGMsgCostDiceOuterClass extends com.google.protobuf.Generate
         bitField0_ = 0;
         controllerId_ = 0;
         reason_ = 0;
-        selectDiceIndexList_ = emptyIntList();
+        selectDiceIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -634,10 +633,10 @@ public final class GCGMsgCostDiceOuterClass extends com.google.protobuf.Generate
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList selectDiceIndexList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList selectDiceIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSelectDiceIndexListIsMutable(int capacity) {
         if (!selectDiceIndexList_.isModifiable()) {
-          selectDiceIndexList_ = makeMutableCopy(selectDiceIndexList_, capacity);
+          selectDiceIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(selectDiceIndexList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -712,7 +711,7 @@ public final class GCGMsgCostDiceOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearSelectDiceIndexList() {
-        selectDiceIndexList_ = emptyIntList();
+        selectDiceIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

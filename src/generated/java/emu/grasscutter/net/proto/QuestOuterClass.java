@@ -172,9 +172,9 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
       super(builder);
     }
     private Quest() {
-      finishProgressList_ = emptyIntList();
-      failProgressList_ = emptyIntList();
-      MutualPlaceList_ = emptyIntList();
+      finishProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      failProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      MutualPlaceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -285,9 +285,8 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
     }
 
     public static final int FINISH_PROGRESS_LIST_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList finishProgressList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList finishProgressList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 finish_progress_list = 10;</code>
      * @return A list containing the finishProgressList.
@@ -315,9 +314,8 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
     private int finishProgressListMemoizedSerializedSize = -1;
 
     public static final int FAIL_PROGRESS_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList failProgressList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList failProgressList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 fail_progress_list = 11;</code>
      * @return A list containing the failProgressList.
@@ -345,9 +343,8 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
     private int failProgressListMemoizedSerializedSize = -1;
 
     public static final int _MUTUAL_PLACE_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList MutualPlaceList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList MutualPlaceList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 _mutual_place_list = 12;</code>
      * @return A list containing the mutualPlaceList.
@@ -815,9 +812,9 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
         questConfigId_ = 0;
         startGameTime_ = 0;
         acceptTime_ = 0;
-        finishProgressList_ = emptyIntList();
-        failProgressList_ = emptyIntList();
-        MutualPlaceList_ = emptyIntList();
+        finishProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        failProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        MutualPlaceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         LackingResourceInfo_ = null;
         if (LackingResourceInfoBuilder_ != null) {
           LackingResourceInfoBuilder_.dispose();
@@ -1387,10 +1384,10 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList finishProgressList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList finishProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFinishProgressListIsMutable(int capacity) {
         if (!finishProgressList_.isModifiable()) {
-          finishProgressList_ = makeMutableCopy(finishProgressList_, capacity);
+          finishProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(finishProgressList_, capacity);
         }
         bitField0_ |= 0x00000200;
       }
@@ -1465,16 +1462,16 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
        * @return This builder for chaining.
        */
       public Builder clearFinishProgressList() {
-        finishProgressList_ = emptyIntList();
+        finishProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList failProgressList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList failProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFailProgressListIsMutable(int capacity) {
         if (!failProgressList_.isModifiable()) {
-          failProgressList_ = makeMutableCopy(failProgressList_, capacity);
+          failProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(failProgressList_, capacity);
         }
         bitField0_ |= 0x00000400;
       }
@@ -1549,16 +1546,16 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
        * @return This builder for chaining.
        */
       public Builder clearFailProgressList() {
-        failProgressList_ = emptyIntList();
+        failProgressList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList MutualPlaceList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList MutualPlaceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMutualPlaceListIsMutable(int capacity) {
         if (!MutualPlaceList_.isModifiable()) {
-          MutualPlaceList_ = makeMutableCopy(MutualPlaceList_, capacity);
+          MutualPlaceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(MutualPlaceList_, capacity);
         }
         bitField0_ |= 0x00000800;
       }
@@ -1633,7 +1630,7 @@ public final class QuestOuterClass extends com.google.protobuf.GeneratedFile {
        * @return This builder for chaining.
        */
       public Builder clearMutualPlaceList() {
-        MutualPlaceList_ = emptyIntList();
+        MutualPlaceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000800);
         onChanged();
         return this;

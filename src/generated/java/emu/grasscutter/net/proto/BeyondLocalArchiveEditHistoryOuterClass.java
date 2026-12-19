@@ -76,7 +76,7 @@ public final class BeyondLocalArchiveEditHistoryOuterClass extends com.google.pr
       super(builder);
     }
     private BeyondLocalArchiveEditHistory() {
-      lKBBFMIALCB_ = emptyList(emu.grasscutter.net.proto.MDFAGGLLHFMOuterClass.MDFAGGLLHFM.class);
+      lKBBFMIALCB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MDFAGGLLHFMOuterClass.MDFAGGLLHFM.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalArchiveEditHistoryOuterClass extends com.google.pr
 
     private int bitField0_;
     public static final int LKBBFMIALCB_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MDFAGGLLHFMOuterClass.MDFAGGLLHFM> lKBBFMIALCB_ =
-        emptyList(emu.grasscutter.net.proto.MDFAGGLLHFMOuterClass.MDFAGGLLHFM.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MDFAGGLLHFMOuterClass.MDFAGGLLHFM> lKBBFMIALCB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MDFAGGLLHFMOuterClass.MDFAGGLLHFM.class);
     /**
      * <code>repeated .MDFAGGLLHFM LKBBFMIALCB = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalArchiveEditHistoryOuterClass extends com.google.pr
         super.clear();
         bitField0_ = 0;
         if (lKBBFMIALCBBuilder_ == null) {
-          lKBBFMIALCB_ = emptyList(emu.grasscutter.net.proto.MDFAGGLLHFMOuterClass.MDFAGGLLHFM.class);
+          lKBBFMIALCB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MDFAGGLLHFMOuterClass.MDFAGGLLHFM.class);
         } else {
           lKBBFMIALCB_ = null;
           lKBBFMIALCBBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveEditHistoryOuterClass extends com.google.pr
           lKBBFMIALCB_.makeImmutable();
           result.lKBBFMIALCB_ = lKBBFMIALCB_;
         } else {
-          result.lKBBFMIALCB_ = lKBBFMIALCBBuilder_.buildProtobufList();
+          result.lKBBFMIALCB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lKBBFMIALCBBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalArchiveEditHistoryOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MDFAGGLLHFMOuterClass.MDFAGGLLHFM> lKBBFMIALCB_ =
-          emptyList(emu.grasscutter.net.proto.MDFAGGLLHFMOuterClass.MDFAGGLLHFM.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MDFAGGLLHFMOuterClass.MDFAGGLLHFM> lKBBFMIALCB_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MDFAGGLLHFMOuterClass.MDFAGGLLHFM.class);
       private void ensureLKBBFMIALCBIsMutable() {
         if (!lKBBFMIALCB_.isModifiable()) {
-          lKBBFMIALCB_ = makeMutableCopy(lKBBFMIALCB_);
+          lKBBFMIALCB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lKBBFMIALCB_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalArchiveEditHistoryOuterClass extends com.google.pr
       public Builder addAllLKBBFMIALCB(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MDFAGGLLHFMOuterClass.MDFAGGLLHFM> values) {
         if (lKBBFMIALCBBuilder_ == null) {
-          lKBBFMIALCB_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          lKBBFMIALCB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               lKBBFMIALCB_, values);
         } else {
           lKBBFMIALCBBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalArchiveEditHistoryOuterClass extends com.google.pr
        */
       public Builder clearLKBBFMIALCB() {
         if (lKBBFMIALCBBuilder_ == null) {
-          lKBBFMIALCB_ = emptyList(emu.grasscutter.net.proto.MDFAGGLLHFMOuterClass.MDFAGGLLHFM.class);
+          lKBBFMIALCB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MDFAGGLLHFMOuterClass.MDFAGGLLHFM.class);
         } else {
           lKBBFMIALCBBuilder_.clear();
         }

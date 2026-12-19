@@ -92,7 +92,7 @@ public final class BatchBuyGoodsReqOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private BatchBuyGoodsReq() {
-      buyGoodsList_ = emptyList(emu.grasscutter.net.proto.BuyGoodsParamOuterClass.BuyGoodsParam.class);
+      buyGoodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BuyGoodsParamOuterClass.BuyGoodsParam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -115,8 +115,8 @@ public final class BatchBuyGoodsReqOuterClass extends com.google.protobuf.Genera
 
     private int bitField0_;
     public static final int BUY_GOODS_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BuyGoodsParamOuterClass.BuyGoodsParam> buyGoodsList_ =
-        emptyList(emu.grasscutter.net.proto.BuyGoodsParamOuterClass.BuyGoodsParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BuyGoodsParamOuterClass.BuyGoodsParam> buyGoodsList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BuyGoodsParamOuterClass.BuyGoodsParam.class);
     /**
      * <code>repeated .BuyGoodsParam buy_goods_list = 6;</code>
      */
@@ -414,7 +414,7 @@ public final class BatchBuyGoodsReqOuterClass extends com.google.protobuf.Genera
         super.clear();
         bitField0_ = 0;
         if (buyGoodsListBuilder_ == null) {
-          buyGoodsList_ = emptyList(emu.grasscutter.net.proto.BuyGoodsParamOuterClass.BuyGoodsParam.class);
+          buyGoodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BuyGoodsParamOuterClass.BuyGoodsParam.class);
         } else {
           buyGoodsList_ = null;
           buyGoodsListBuilder_.clear();
@@ -461,7 +461,7 @@ public final class BatchBuyGoodsReqOuterClass extends com.google.protobuf.Genera
           buyGoodsList_.makeImmutable();
           result.buyGoodsList_ = buyGoodsList_;
         } else {
-          result.buyGoodsList_ = buyGoodsListBuilder_.buildProtobufList();
+          result.buyGoodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(buyGoodsListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -586,11 +586,11 @@ public final class BatchBuyGoodsReqOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BuyGoodsParamOuterClass.BuyGoodsParam> buyGoodsList_ =
-          emptyList(emu.grasscutter.net.proto.BuyGoodsParamOuterClass.BuyGoodsParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BuyGoodsParamOuterClass.BuyGoodsParam> buyGoodsList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BuyGoodsParamOuterClass.BuyGoodsParam.class);
       private void ensureBuyGoodsListIsMutable() {
         if (!buyGoodsList_.isModifiable()) {
-          buyGoodsList_ = makeMutableCopy(buyGoodsList_);
+          buyGoodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(buyGoodsList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -708,7 +708,7 @@ public final class BatchBuyGoodsReqOuterClass extends com.google.protobuf.Genera
       public Builder addAllBuyGoodsList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BuyGoodsParamOuterClass.BuyGoodsParam> values) {
         if (buyGoodsListBuilder_ == null) {
-          buyGoodsList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          buyGoodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               buyGoodsList_, values);
         } else {
           buyGoodsListBuilder_.addAllMessages(values);
@@ -724,7 +724,7 @@ public final class BatchBuyGoodsReqOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearBuyGoodsList() {
         if (buyGoodsListBuilder_ == null) {
-          buyGoodsList_ = emptyList(emu.grasscutter.net.proto.BuyGoodsParamOuterClass.BuyGoodsParam.class);
+          buyGoodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BuyGoodsParamOuterClass.BuyGoodsParam.class);
         } else {
           buyGoodsListBuilder_.clear();
         }

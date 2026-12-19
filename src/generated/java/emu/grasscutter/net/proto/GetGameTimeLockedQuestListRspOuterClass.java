@@ -79,7 +79,7 @@ public final class GetGameTimeLockedQuestListRspOuterClass extends com.google.pr
       super(builder);
     }
     private GetGameTimeLockedQuestListRsp() {
-      gameTimeLockedQuestList_ = emptyIntList();
+      gameTimeLockedQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -102,9 +102,8 @@ public final class GetGameTimeLockedQuestListRspOuterClass extends com.google.pr
 
     private int bitField0_;
     public static final int GAME_TIME_LOCKED_QUEST_LIST_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gameTimeLockedQuestList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gameTimeLockedQuestList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 game_time_locked_quest_list = 10;</code>
      * @return A list containing the gameTimeLockedQuestList.
@@ -369,7 +368,7 @@ public final class GetGameTimeLockedQuestListRspOuterClass extends com.google.pr
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        gameTimeLockedQuestList_ = emptyIntList();
+        gameTimeLockedQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         retcode_ = 0;
         return this;
       }
@@ -505,10 +504,10 @@ public final class GetGameTimeLockedQuestListRspOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList gameTimeLockedQuestList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gameTimeLockedQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGameTimeLockedQuestListIsMutable(int capacity) {
         if (!gameTimeLockedQuestList_.isModifiable()) {
-          gameTimeLockedQuestList_ = makeMutableCopy(gameTimeLockedQuestList_, capacity);
+          gameTimeLockedQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gameTimeLockedQuestList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -583,7 +582,7 @@ public final class GetGameTimeLockedQuestListRspOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearGameTimeLockedQuestList() {
-        gameTimeLockedQuestList_ = emptyIntList();
+        gameTimeLockedQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

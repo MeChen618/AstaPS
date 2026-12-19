@@ -147,10 +147,10 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
       super(builder);
     }
     private MichiaeMatsuriActivityDetailInfo() {
-      stageList_ = emptyList(emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage.class);
-      unlockedCrystalSkillList_ = emptyIntList();
-      chestPosList_ = emptyList(emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.class);
-      challengePosList_ = emptyList(emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo.class);
+      stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage.class);
+      unlockedCrystalSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      chestPosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.class);
+      challengePosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -173,8 +173,8 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
 
     private int bitField0_;
     public static final int STAGE_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage> stageList_ =
-        emptyList(emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage> stageList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage.class);
     /**
      * <code>repeated .MichiaeMatsuriStage stage_list = 1;</code>
      */
@@ -224,9 +224,8 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
     }
 
     public static final int UNLOCKED_CRYSTAL_SKILL_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList unlockedCrystalSkillList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList unlockedCrystalSkillList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
      * @return A list containing the unlockedCrystalSkillList.
@@ -265,8 +264,8 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
     }
 
     public static final int CHEST_POS_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo> chestPosList_ =
-        emptyList(emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo> chestPosList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.class);
     /**
      * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
      */
@@ -316,8 +315,8 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
     }
 
     public static final int CHALLENGE_POS_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo> challengePosList_ =
-        emptyList(emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo> challengePosList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo.class);
     /**
      * <code>repeated .MichiaeMatsuriChallengePositionInfo challenge_pos_list = 5;</code>
      */
@@ -638,23 +637,23 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
         super.clear();
         bitField0_ = 0;
         if (stageListBuilder_ == null) {
-          stageList_ = emptyList(emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage.class);
+          stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage.class);
         } else {
           stageList_ = null;
           stageListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
-        unlockedCrystalSkillList_ = emptyIntList();
+        unlockedCrystalSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         gainCrystalExp_ = 0;
         if (chestPosListBuilder_ == null) {
-          chestPosList_ = emptyList(emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.class);
+          chestPosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.class);
         } else {
           chestPosList_ = null;
           chestPosListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000008);;
         if (challengePosListBuilder_ == null) {
-          challengePosList_ = emptyList(emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo.class);
+          challengePosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo.class);
         } else {
           challengePosList_ = null;
           challengePosListBuilder_.clear();
@@ -699,7 +698,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
           stageList_.makeImmutable();
           result.stageList_ = stageList_;
         } else {
-          result.stageList_ = stageListBuilder_.buildProtobufList();
+          result.stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -715,7 +714,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
           chestPosList_.makeImmutable();
           result.chestPosList_ = chestPosList_;
         } else {
-          result.chestPosList_ = chestPosListBuilder_.buildProtobufList();
+          result.chestPosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(chestPosListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -723,7 +722,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
           challengePosList_.makeImmutable();
           result.challengePosList_ = challengePosList_;
         } else {
-          result.challengePosList_ = challengePosListBuilder_.buildProtobufList();
+          result.challengePosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(challengePosListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -944,11 +943,11 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage> stageList_ =
-          emptyList(emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage> stageList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage.class);
       private void ensureStageListIsMutable() {
         if (!stageList_.isModifiable()) {
-          stageList_ = makeMutableCopy(stageList_);
+          stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(stageList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -1066,7 +1065,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
       public Builder addAllStageList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage> values) {
         if (stageListBuilder_ == null) {
-          stageList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               stageList_, values);
         } else {
           stageListBuilder_.addAllMessages(values);
@@ -1082,7 +1081,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
        */
       public Builder clearStageList() {
         if (stageListBuilder_ == null) {
-          stageList_ = emptyList(emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage.class);
+          stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage.class);
         } else {
           stageListBuilder_.clear();
         }
@@ -1178,10 +1177,10 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
         return stageListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList unlockedCrystalSkillList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList unlockedCrystalSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUnlockedCrystalSkillListIsMutable(int capacity) {
         if (!unlockedCrystalSkillList_.isModifiable()) {
-          unlockedCrystalSkillList_ = makeMutableCopy(unlockedCrystalSkillList_, capacity);
+          unlockedCrystalSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(unlockedCrystalSkillList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1256,7 +1255,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
        * @return This builder for chaining.
        */
       public Builder clearUnlockedCrystalSkillList() {
-        unlockedCrystalSkillList_ = emptyIntList();
+        unlockedCrystalSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -1294,11 +1293,11 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo> chestPosList_ =
-          emptyList(emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo> chestPosList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.class);
       private void ensureChestPosListIsMutable() {
         if (!chestPosList_.isModifiable()) {
-          chestPosList_ = makeMutableCopy(chestPosList_);
+          chestPosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(chestPosList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1416,7 +1415,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
       public Builder addAllChestPosList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo> values) {
         if (chestPosListBuilder_ == null) {
-          chestPosList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          chestPosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               chestPosList_, values);
         } else {
           chestPosListBuilder_.addAllMessages(values);
@@ -1432,7 +1431,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
        */
       public Builder clearChestPosList() {
         if (chestPosListBuilder_ == null) {
-          chestPosList_ = emptyList(emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.class);
+          chestPosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.class);
         } else {
           chestPosListBuilder_.clear();
         }
@@ -1528,11 +1527,11 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
         return chestPosListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo> challengePosList_ =
-          emptyList(emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo> challengePosList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo.class);
       private void ensureChallengePosListIsMutable() {
         if (!challengePosList_.isModifiable()) {
-          challengePosList_ = makeMutableCopy(challengePosList_);
+          challengePosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(challengePosList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1650,7 +1649,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
       public Builder addAllChallengePosList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo> values) {
         if (challengePosListBuilder_ == null) {
-          challengePosList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          challengePosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               challengePosList_, values);
         } else {
           challengePosListBuilder_.addAllMessages(values);
@@ -1666,7 +1665,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
        */
       public Builder clearChallengePosList() {
         if (challengePosListBuilder_ == null) {
-          challengePosList_ = emptyList(emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo.class);
+          challengePosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo.class);
         } else {
           challengePosListBuilder_.clear();
         }

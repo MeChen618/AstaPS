@@ -82,7 +82,7 @@ public final class MLBMOPIAIGMOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private MLBMOPIAIGM() {
-      jBOPPCGAGML_ = emptyList(emu.grasscutter.net.proto.LOIPDELPJDJOuterClass.LOIPDELPJDJ.class);
+      jBOPPCGAGML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LOIPDELPJDJOuterClass.LOIPDELPJDJ.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -105,8 +105,8 @@ public final class MLBMOPIAIGMOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int JBOPPCGAGML_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LOIPDELPJDJOuterClass.LOIPDELPJDJ> jBOPPCGAGML_ =
-        emptyList(emu.grasscutter.net.proto.LOIPDELPJDJOuterClass.LOIPDELPJDJ.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LOIPDELPJDJOuterClass.LOIPDELPJDJ> jBOPPCGAGML_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LOIPDELPJDJOuterClass.LOIPDELPJDJ.class);
     /**
      * <code>repeated .LOIPDELPJDJ JBOPPCGAGML = 1;</code>
      */
@@ -378,7 +378,7 @@ public final class MLBMOPIAIGMOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         if (jBOPPCGAGMLBuilder_ == null) {
-          jBOPPCGAGML_ = emptyList(emu.grasscutter.net.proto.LOIPDELPJDJOuterClass.LOIPDELPJDJ.class);
+          jBOPPCGAGML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LOIPDELPJDJOuterClass.LOIPDELPJDJ.class);
         } else {
           jBOPPCGAGML_ = null;
           jBOPPCGAGMLBuilder_.clear();
@@ -424,7 +424,7 @@ public final class MLBMOPIAIGMOuterClass extends com.google.protobuf.GeneratedFi
           jBOPPCGAGML_.makeImmutable();
           result.jBOPPCGAGML_ = jBOPPCGAGML_;
         } else {
-          result.jBOPPCGAGML_ = jBOPPCGAGMLBuilder_.buildProtobufList();
+          result.jBOPPCGAGML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jBOPPCGAGMLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -537,11 +537,11 @@ public final class MLBMOPIAIGMOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LOIPDELPJDJOuterClass.LOIPDELPJDJ> jBOPPCGAGML_ =
-          emptyList(emu.grasscutter.net.proto.LOIPDELPJDJOuterClass.LOIPDELPJDJ.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LOIPDELPJDJOuterClass.LOIPDELPJDJ> jBOPPCGAGML_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LOIPDELPJDJOuterClass.LOIPDELPJDJ.class);
       private void ensureJBOPPCGAGMLIsMutable() {
         if (!jBOPPCGAGML_.isModifiable()) {
-          jBOPPCGAGML_ = makeMutableCopy(jBOPPCGAGML_);
+          jBOPPCGAGML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(jBOPPCGAGML_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -659,7 +659,7 @@ public final class MLBMOPIAIGMOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllJBOPPCGAGML(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LOIPDELPJDJOuterClass.LOIPDELPJDJ> values) {
         if (jBOPPCGAGMLBuilder_ == null) {
-          jBOPPCGAGML_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          jBOPPCGAGML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               jBOPPCGAGML_, values);
         } else {
           jBOPPCGAGMLBuilder_.addAllMessages(values);
@@ -675,7 +675,7 @@ public final class MLBMOPIAIGMOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearJBOPPCGAGML() {
         if (jBOPPCGAGMLBuilder_ == null) {
-          jBOPPCGAGML_ = emptyList(emu.grasscutter.net.proto.LOIPDELPJDJOuterClass.LOIPDELPJDJ.class);
+          jBOPPCGAGML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LOIPDELPJDJOuterClass.LOIPDELPJDJ.class);
         } else {
           jBOPPCGAGMLBuilder_.clear();
         }

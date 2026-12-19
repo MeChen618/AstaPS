@@ -76,7 +76,7 @@ public final class BeyondChipLevelObjectiveTrialConfigOuterClass extends com.goo
       super(builder);
     }
     private BeyondChipLevelObjectiveTrialConfig() {
-      oLOMMJDKHKP_ = emptyList(emu.grasscutter.net.proto.BeyondOneLevelObjectiveTrialConfigOuterClass.BeyondOneLevelObjectiveTrialConfig.class);
+      oLOMMJDKHKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOneLevelObjectiveTrialConfigOuterClass.BeyondOneLevelObjectiveTrialConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondChipLevelObjectiveTrialConfigOuterClass extends com.goo
 
     private int bitField0_;
     public static final int OLOMMJDKHKP_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondOneLevelObjectiveTrialConfigOuterClass.BeyondOneLevelObjectiveTrialConfig> oLOMMJDKHKP_ =
-        emptyList(emu.grasscutter.net.proto.BeyondOneLevelObjectiveTrialConfigOuterClass.BeyondOneLevelObjectiveTrialConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondOneLevelObjectiveTrialConfigOuterClass.BeyondOneLevelObjectiveTrialConfig> oLOMMJDKHKP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOneLevelObjectiveTrialConfigOuterClass.BeyondOneLevelObjectiveTrialConfig.class);
     /**
      * <code>repeated .BeyondOneLevelObjectiveTrialConfig OLOMMJDKHKP = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondChipLevelObjectiveTrialConfigOuterClass extends com.goo
         super.clear();
         bitField0_ = 0;
         if (oLOMMJDKHKPBuilder_ == null) {
-          oLOMMJDKHKP_ = emptyList(emu.grasscutter.net.proto.BeyondOneLevelObjectiveTrialConfigOuterClass.BeyondOneLevelObjectiveTrialConfig.class);
+          oLOMMJDKHKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOneLevelObjectiveTrialConfigOuterClass.BeyondOneLevelObjectiveTrialConfig.class);
         } else {
           oLOMMJDKHKP_ = null;
           oLOMMJDKHKPBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondChipLevelObjectiveTrialConfigOuterClass extends com.goo
           oLOMMJDKHKP_.makeImmutable();
           result.oLOMMJDKHKP_ = oLOMMJDKHKP_;
         } else {
-          result.oLOMMJDKHKP_ = oLOMMJDKHKPBuilder_.buildProtobufList();
+          result.oLOMMJDKHKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oLOMMJDKHKPBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondChipLevelObjectiveTrialConfigOuterClass extends com.goo
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondOneLevelObjectiveTrialConfigOuterClass.BeyondOneLevelObjectiveTrialConfig> oLOMMJDKHKP_ =
-          emptyList(emu.grasscutter.net.proto.BeyondOneLevelObjectiveTrialConfigOuterClass.BeyondOneLevelObjectiveTrialConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondOneLevelObjectiveTrialConfigOuterClass.BeyondOneLevelObjectiveTrialConfig> oLOMMJDKHKP_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOneLevelObjectiveTrialConfigOuterClass.BeyondOneLevelObjectiveTrialConfig.class);
       private void ensureOLOMMJDKHKPIsMutable() {
         if (!oLOMMJDKHKP_.isModifiable()) {
-          oLOMMJDKHKP_ = makeMutableCopy(oLOMMJDKHKP_);
+          oLOMMJDKHKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oLOMMJDKHKP_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondChipLevelObjectiveTrialConfigOuterClass extends com.goo
       public Builder addAllOLOMMJDKHKP(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondOneLevelObjectiveTrialConfigOuterClass.BeyondOneLevelObjectiveTrialConfig> values) {
         if (oLOMMJDKHKPBuilder_ == null) {
-          oLOMMJDKHKP_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          oLOMMJDKHKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               oLOMMJDKHKP_, values);
         } else {
           oLOMMJDKHKPBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondChipLevelObjectiveTrialConfigOuterClass extends com.goo
        */
       public Builder clearOLOMMJDKHKP() {
         if (oLOMMJDKHKPBuilder_ == null) {
-          oLOMMJDKHKP_ = emptyList(emu.grasscutter.net.proto.BeyondOneLevelObjectiveTrialConfigOuterClass.BeyondOneLevelObjectiveTrialConfig.class);
+          oLOMMJDKHKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOneLevelObjectiveTrialConfigOuterClass.BeyondOneLevelObjectiveTrialConfig.class);
         } else {
           oLOMMJDKHKPBuilder_.clear();
         }

@@ -182,10 +182,10 @@ public final class EffigyChallengeV5LevelInfoOuterClass extends com.google.proto
       super(builder);
     }
     private EffigyChallengeV5LevelInfo() {
-      dEAJFBAAHNB_ = emptyIntList();
-      showAvatarInfoList_ = emptyList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.class);
-      mALMHGCCJLL_ = emptyIntList();
-      ePJPNPAEBDH_ = emptyList(emu.grasscutter.net.proto.PCFCEPCDAFKOuterClass.PCFCEPCDAFK.class);
+      dEAJFBAAHNB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.class);
+      mALMHGCCJLL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      ePJPNPAEBDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PCFCEPCDAFKOuterClass.PCFCEPCDAFK.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -230,9 +230,8 @@ public final class EffigyChallengeV5LevelInfoOuterClass extends com.google.proto
     }
 
     public static final int DEAJFBAAHNB_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList dEAJFBAAHNB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList dEAJFBAAHNB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 DEAJFBAAHNB = 4;</code>
      * @return A list containing the dEAJFBAAHNB.
@@ -260,8 +259,8 @@ public final class EffigyChallengeV5LevelInfoOuterClass extends com.google.proto
     private int dEAJFBAAHNBMemoizedSerializedSize = -1;
 
     public static final int SHOW_AVATAR_INFO_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> showAvatarInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> showAvatarInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.class);
     /**
      * <code>repeated .ShowAvatarInfo show_avatar_info_list = 5;</code>
      */
@@ -344,9 +343,8 @@ public final class EffigyChallengeV5LevelInfoOuterClass extends com.google.proto
     }
 
     public static final int MALMHGCCJLL_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mALMHGCCJLL_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mALMHGCCJLL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 MALMHGCCJLL = 11;</code>
      * @return A list containing the mALMHGCCJLL.
@@ -385,8 +383,8 @@ public final class EffigyChallengeV5LevelInfoOuterClass extends com.google.proto
     }
 
     public static final int EPJPNPAEBDH_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PCFCEPCDAFKOuterClass.PCFCEPCDAFK> ePJPNPAEBDH_ =
-        emptyList(emu.grasscutter.net.proto.PCFCEPCDAFKOuterClass.PCFCEPCDAFK.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PCFCEPCDAFKOuterClass.PCFCEPCDAFK> ePJPNPAEBDH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PCFCEPCDAFKOuterClass.PCFCEPCDAFK.class);
     /**
      * <code>repeated .PCFCEPCDAFK EPJPNPAEBDH = 13;</code>
      */
@@ -821,9 +819,9 @@ public final class EffigyChallengeV5LevelInfoOuterClass extends com.google.proto
         bitField0_ = 0;
         pLJIFLAGHDL_ = false;
         levelId_ = 0;
-        dEAJFBAAHNB_ = emptyIntList();
+        dEAJFBAAHNB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (showAvatarInfoListBuilder_ == null) {
-          showAvatarInfoList_ = emptyList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.class);
+          showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.class);
         } else {
           showAvatarInfoList_ = null;
           showAvatarInfoListBuilder_.clear();
@@ -832,10 +830,10 @@ public final class EffigyChallengeV5LevelInfoOuterClass extends com.google.proto
         isOpen_ = false;
         jGBMKCPLMBK_ = 0;
         costTime_ = 0;
-        mALMHGCCJLL_ = emptyIntList();
+        mALMHGCCJLL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         isFinish_ = false;
         if (ePJPNPAEBDHBuilder_ == null) {
-          ePJPNPAEBDH_ = emptyList(emu.grasscutter.net.proto.PCFCEPCDAFKOuterClass.PCFCEPCDAFK.class);
+          ePJPNPAEBDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PCFCEPCDAFKOuterClass.PCFCEPCDAFK.class);
         } else {
           ePJPNPAEBDH_ = null;
           ePJPNPAEBDHBuilder_.clear();
@@ -894,7 +892,7 @@ public final class EffigyChallengeV5LevelInfoOuterClass extends com.google.proto
           showAvatarInfoList_.makeImmutable();
           result.showAvatarInfoList_ = showAvatarInfoList_;
         } else {
-          result.showAvatarInfoList_ = showAvatarInfoListBuilder_.buildProtobufList();
+          result.showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(showAvatarInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -922,7 +920,7 @@ public final class EffigyChallengeV5LevelInfoOuterClass extends com.google.proto
           ePJPNPAEBDH_.makeImmutable();
           result.ePJPNPAEBDH_ = ePJPNPAEBDH_;
         } else {
-          result.ePJPNPAEBDH_ = ePJPNPAEBDHBuilder_.buildProtobufList();
+          result.ePJPNPAEBDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ePJPNPAEBDHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
@@ -1257,10 +1255,10 @@ public final class EffigyChallengeV5LevelInfoOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList dEAJFBAAHNB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList dEAJFBAAHNB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDEAJFBAAHNBIsMutable(int capacity) {
         if (!dEAJFBAAHNB_.isModifiable()) {
-          dEAJFBAAHNB_ = makeMutableCopy(dEAJFBAAHNB_, capacity);
+          dEAJFBAAHNB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dEAJFBAAHNB_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1335,17 +1333,17 @@ public final class EffigyChallengeV5LevelInfoOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearDEAJFBAAHNB() {
-        dEAJFBAAHNB_ = emptyIntList();
+        dEAJFBAAHNB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> showAvatarInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> showAvatarInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.class);
       private void ensureShowAvatarInfoListIsMutable() {
         if (!showAvatarInfoList_.isModifiable()) {
-          showAvatarInfoList_ = makeMutableCopy(showAvatarInfoList_);
+          showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(showAvatarInfoList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1463,7 +1461,7 @@ public final class EffigyChallengeV5LevelInfoOuterClass extends com.google.proto
       public Builder addAllShowAvatarInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> values) {
         if (showAvatarInfoListBuilder_ == null) {
-          showAvatarInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               showAvatarInfoList_, values);
         } else {
           showAvatarInfoListBuilder_.addAllMessages(values);
@@ -1479,7 +1477,7 @@ public final class EffigyChallengeV5LevelInfoOuterClass extends com.google.proto
        */
       public Builder clearShowAvatarInfoList() {
         if (showAvatarInfoListBuilder_ == null) {
-          showAvatarInfoList_ = emptyList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.class);
+          showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.class);
         } else {
           showAvatarInfoListBuilder_.clear();
         }
@@ -1671,10 +1669,10 @@ public final class EffigyChallengeV5LevelInfoOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList mALMHGCCJLL_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mALMHGCCJLL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMALMHGCCJLLIsMutable(int capacity) {
         if (!mALMHGCCJLL_.isModifiable()) {
-          mALMHGCCJLL_ = makeMutableCopy(mALMHGCCJLL_, capacity);
+          mALMHGCCJLL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mALMHGCCJLL_, capacity);
         }
         bitField0_ |= 0x00000080;
       }
@@ -1749,7 +1747,7 @@ public final class EffigyChallengeV5LevelInfoOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearMALMHGCCJLL() {
-        mALMHGCCJLL_ = emptyIntList();
+        mALMHGCCJLL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
@@ -1787,11 +1785,11 @@ public final class EffigyChallengeV5LevelInfoOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PCFCEPCDAFKOuterClass.PCFCEPCDAFK> ePJPNPAEBDH_ =
-          emptyList(emu.grasscutter.net.proto.PCFCEPCDAFKOuterClass.PCFCEPCDAFK.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PCFCEPCDAFKOuterClass.PCFCEPCDAFK> ePJPNPAEBDH_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PCFCEPCDAFKOuterClass.PCFCEPCDAFK.class);
       private void ensureEPJPNPAEBDHIsMutable() {
         if (!ePJPNPAEBDH_.isModifiable()) {
-          ePJPNPAEBDH_ = makeMutableCopy(ePJPNPAEBDH_);
+          ePJPNPAEBDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(ePJPNPAEBDH_);
         }
         bitField0_ |= 0x00000200;
       }
@@ -1909,7 +1907,7 @@ public final class EffigyChallengeV5LevelInfoOuterClass extends com.google.proto
       public Builder addAllEPJPNPAEBDH(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PCFCEPCDAFKOuterClass.PCFCEPCDAFK> values) {
         if (ePJPNPAEBDHBuilder_ == null) {
-          ePJPNPAEBDH_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          ePJPNPAEBDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               ePJPNPAEBDH_, values);
         } else {
           ePJPNPAEBDHBuilder_.addAllMessages(values);
@@ -1925,7 +1923,7 @@ public final class EffigyChallengeV5LevelInfoOuterClass extends com.google.proto
        */
       public Builder clearEPJPNPAEBDH() {
         if (ePJPNPAEBDHBuilder_ == null) {
-          ePJPNPAEBDH_ = emptyList(emu.grasscutter.net.proto.PCFCEPCDAFKOuterClass.PCFCEPCDAFK.class);
+          ePJPNPAEBDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PCFCEPCDAFKOuterClass.PCFCEPCDAFK.class);
         } else {
           ePJPNPAEBDHBuilder_.clear();
         }

@@ -105,8 +105,8 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private BeyondGachaTypeState() {
-      aMKPJNAIDHP_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
-      fFOOLHHCBFC_ = emptyIntList();
+      aMKPJNAIDHP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      fFOOLHHCBFC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -140,8 +140,8 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int AMKPJNAIDHP_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> aMKPJNAIDHP_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> aMKPJNAIDHP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
      */
@@ -202,9 +202,8 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int FFOOLHHCBFC_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fFOOLHHCBFC_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fFOOLHHCBFC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 FFOOLHHCBFC = 15;</code>
      * @return A list containing the fFOOLHHCBFC.
@@ -483,14 +482,14 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         bitField0_ = 0;
         BeyondGachaType_ = 0;
         if (aMKPJNAIDHPBuilder_ == null) {
-          aMKPJNAIDHP_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          aMKPJNAIDHP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           aMKPJNAIDHP_ = null;
           aMKPJNAIDHPBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
         kLBNKBHCGFG_ = 0;
-        fFOOLHHCBFC_ = emptyIntList();
+        fFOOLHHCBFC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -534,7 +533,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
           aMKPJNAIDHP_.makeImmutable();
           result.aMKPJNAIDHP_ = aMKPJNAIDHP_;
         } else {
-          result.aMKPJNAIDHP_ = aMKPJNAIDHPBuilder_.buildProtobufList();
+          result.aMKPJNAIDHP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aMKPJNAIDHPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -719,11 +718,11 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> aMKPJNAIDHP_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> aMKPJNAIDHP_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureAMKPJNAIDHPIsMutable() {
         if (!aMKPJNAIDHP_.isModifiable()) {
-          aMKPJNAIDHP_ = makeMutableCopy(aMKPJNAIDHP_);
+          aMKPJNAIDHP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aMKPJNAIDHP_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -841,7 +840,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
       public Builder addAllAMKPJNAIDHP(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (aMKPJNAIDHPBuilder_ == null) {
-          aMKPJNAIDHP_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          aMKPJNAIDHP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               aMKPJNAIDHP_, values);
         } else {
           aMKPJNAIDHPBuilder_.addAllMessages(values);
@@ -857,7 +856,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearAMKPJNAIDHP() {
         if (aMKPJNAIDHPBuilder_ == null) {
-          aMKPJNAIDHP_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          aMKPJNAIDHP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           aMKPJNAIDHPBuilder_.clear();
         }
@@ -985,10 +984,10 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList fFOOLHHCBFC_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fFOOLHHCBFC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFFOOLHHCBFCIsMutable(int capacity) {
         if (!fFOOLHHCBFC_.isModifiable()) {
-          fFOOLHHCBFC_ = makeMutableCopy(fFOOLHHCBFC_, capacity);
+          fFOOLHHCBFC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fFOOLHHCBFC_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1063,7 +1062,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearFFOOLHHCBFC() {
-        fFOOLHHCBFC_ = emptyIntList();
+        fFOOLHHCBFC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

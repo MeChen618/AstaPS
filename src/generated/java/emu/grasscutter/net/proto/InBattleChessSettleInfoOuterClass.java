@@ -112,7 +112,7 @@ public final class InBattleChessSettleInfoOuterClass extends com.google.protobuf
       super(builder);
     }
     private InBattleChessSettleInfo() {
-      scoreList_ = emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
+      scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -146,8 +146,8 @@ public final class InBattleChessSettleInfoOuterClass extends com.google.protobuf
     }
 
     public static final int SCORE_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> scoreList_ =
-        emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> scoreList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
     /**
      * <code>repeated .ExhibitionDisplayInfo score_list = 2;</code>
      */
@@ -521,7 +521,7 @@ public final class InBattleChessSettleInfoOuterClass extends com.google.protobuf
         bitField0_ = 0;
         isSuccess_ = false;
         if (scoreListBuilder_ == null) {
-          scoreList_ = emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
+          scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
         } else {
           scoreList_ = null;
           scoreListBuilder_.clear();
@@ -575,7 +575,7 @@ public final class InBattleChessSettleInfoOuterClass extends com.google.protobuf
           scoreList_.makeImmutable();
           result.scoreList_ = scoreList_;
         } else {
-          result.scoreList_ = scoreListBuilder_.buildProtobufList();
+          result.scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(scoreListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -776,11 +776,11 @@ public final class InBattleChessSettleInfoOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> scoreList_ =
-          emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> scoreList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
       private void ensureScoreListIsMutable() {
         if (!scoreList_.isModifiable()) {
-          scoreList_ = makeMutableCopy(scoreList_);
+          scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(scoreList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -898,7 +898,7 @@ public final class InBattleChessSettleInfoOuterClass extends com.google.protobuf
       public Builder addAllScoreList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> values) {
         if (scoreListBuilder_ == null) {
-          scoreList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               scoreList_, values);
         } else {
           scoreListBuilder_.addAllMessages(values);
@@ -914,7 +914,7 @@ public final class InBattleChessSettleInfoOuterClass extends com.google.protobuf
        */
       public Builder clearScoreList() {
         if (scoreListBuilder_ == null) {
-          scoreList_ = emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
+          scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
         } else {
           scoreListBuilder_.clear();
         }

@@ -317,13 +317,13 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       gachaProbUrl_ = "";
       gachaPrefabPath_ = "";
       gachaPreviewPrefabPath_ = "";
-      displayUp4ItemList_ = emptyIntList();
+      displayUp4ItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       gachaRecordUrlOversea_ = "";
-      wishItemIdList_ = emptyIntList();
-      displayUp5ItemList_ = emptyIntList();
+      wishItemIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      displayUp5ItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       gachaProbUrlOversea_ = "";
       titleTextmap_ = "";
-      gachaUpInfoList_ = emptyList(emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.class);
+      gachaUpInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -634,9 +634,8 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
     }
 
     public static final int DISPLAY_UP4_ITEM_LIST_FIELD_NUMBER = 472;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList displayUp4ItemList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList displayUp4ItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 display_up4_item_list = 472;</code>
      * @return A list containing the displayUp4ItemList.
@@ -725,9 +724,8 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
     }
 
     public static final int WISH_ITEM_ID_LIST_FIELD_NUMBER = 829;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList wishItemIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList wishItemIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 wish_item_id_list = 829;</code>
      * @return A list containing the wishItemIdList.
@@ -755,9 +753,8 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
     private int wishItemIdListMemoizedSerializedSize = -1;
 
     public static final int DISPLAY_UP5_ITEM_LIST_FIELD_NUMBER = 981;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList displayUp5ItemList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList displayUp5ItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 display_up5_item_list = 981;</code>
      * @return A list containing the displayUp5ItemList.
@@ -885,8 +882,8 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
     }
 
     public static final int GACHA_UP_INFO_LIST_FIELD_NUMBER = 1726;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo> gachaUpInfoList_ =
-        emptyList(emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo> gachaUpInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.class);
     /**
      * <code>repeated .GachaUpInfo gacha_up_info_list = 1726;</code>
      */
@@ -1503,18 +1500,18 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         tenCostItemNum_ = 0;
         scheduleId_ = 0;
         wishMaxProgress_ = 0;
-        displayUp4ItemList_ = emptyIntList();
+        displayUp4ItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         gachaRecordUrlOversea_ = "";
         curScheduleDailyGachaTimes_ = 0;
         isNewWish_ = false;
-        wishItemIdList_ = emptyIntList();
-        displayUp5ItemList_ = emptyIntList();
+        wishItemIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        displayUp5ItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         gachaProbUrlOversea_ = "";
         wishItemId_ = 0;
         wishProgress_ = 0;
         titleTextmap_ = "";
         if (gachaUpInfoListBuilder_ == null) {
-          gachaUpInfoList_ = emptyList(emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.class);
+          gachaUpInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.class);
         } else {
           gachaUpInfoList_ = null;
           gachaUpInfoListBuilder_.clear();
@@ -1664,7 +1661,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
           gachaUpInfoList_.makeImmutable();
           result.gachaUpInfoList_ = gachaUpInfoList_;
         } else {
-          result.gachaUpInfoList_ = gachaUpInfoListBuilder_.buildProtobufList();
+          result.gachaUpInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gachaUpInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x08000000) != 0)) {
@@ -2731,10 +2728,10 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList displayUp4ItemList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList displayUp4ItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDisplayUp4ItemListIsMutable(int capacity) {
         if (!displayUp4ItemList_.isModifiable()) {
-          displayUp4ItemList_ = makeMutableCopy(displayUp4ItemList_, capacity);
+          displayUp4ItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(displayUp4ItemList_, capacity);
         }
         bitField0_ |= 0x00010000;
       }
@@ -2809,7 +2806,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
        * @return This builder for chaining.
        */
       public Builder clearDisplayUp4ItemList() {
-        displayUp4ItemList_ = emptyIntList();
+        displayUp4ItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00010000);
         onChanged();
         return this;
@@ -2951,10 +2948,10 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList wishItemIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList wishItemIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureWishItemIdListIsMutable(int capacity) {
         if (!wishItemIdList_.isModifiable()) {
-          wishItemIdList_ = makeMutableCopy(wishItemIdList_, capacity);
+          wishItemIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(wishItemIdList_, capacity);
         }
         bitField0_ |= 0x00100000;
       }
@@ -3029,16 +3026,16 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
        * @return This builder for chaining.
        */
       public Builder clearWishItemIdList() {
-        wishItemIdList_ = emptyIntList();
+        wishItemIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00100000);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList displayUp5ItemList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList displayUp5ItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDisplayUp5ItemListIsMutable(int capacity) {
         if (!displayUp5ItemList_.isModifiable()) {
-          displayUp5ItemList_ = makeMutableCopy(displayUp5ItemList_, capacity);
+          displayUp5ItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(displayUp5ItemList_, capacity);
         }
         bitField0_ |= 0x00200000;
       }
@@ -3113,7 +3110,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
        * @return This builder for chaining.
        */
       public Builder clearDisplayUp5ItemList() {
-        displayUp5ItemList_ = emptyIntList();
+        displayUp5ItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00200000);
         onChanged();
         return this;
@@ -3327,11 +3324,11 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo> gachaUpInfoList_ =
-          emptyList(emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo> gachaUpInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.class);
       private void ensureGachaUpInfoListIsMutable() {
         if (!gachaUpInfoList_.isModifiable()) {
-          gachaUpInfoList_ = makeMutableCopy(gachaUpInfoList_);
+          gachaUpInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gachaUpInfoList_);
         }
         bitField0_ |= 0x04000000;
       }
@@ -3449,7 +3446,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
       public Builder addAllGachaUpInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo> values) {
         if (gachaUpInfoListBuilder_ == null) {
-          gachaUpInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          gachaUpInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               gachaUpInfoList_, values);
         } else {
           gachaUpInfoListBuilder_.addAllMessages(values);
@@ -3465,7 +3462,7 @@ public final class GachaInfoOuterClass extends com.google.protobuf.GeneratedFile
        */
       public Builder clearGachaUpInfoList() {
         if (gachaUpInfoListBuilder_ == null) {
-          gachaUpInfoList_ = emptyList(emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.class);
+          gachaUpInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.class);
         } else {
           gachaUpInfoListBuilder_.clear();
         }

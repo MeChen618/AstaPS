@@ -76,7 +76,7 @@ public final class EffigyChallengeV2DetailInfoOuterClass extends com.google.prot
       super(builder);
     }
     private EffigyChallengeV2DetailInfo() {
-      levelDataList_ = emptyList(emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData.class);
+      levelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class EffigyChallengeV2DetailInfoOuterClass extends com.google.prot
 
     private int bitField0_;
     public static final int LEVEL_DATA_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData> levelDataList_ =
-        emptyList(emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData> levelDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData.class);
     /**
      * <code>repeated .EffigyChallengeV2LevelData level_data_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class EffigyChallengeV2DetailInfoOuterClass extends com.google.prot
         super.clear();
         bitField0_ = 0;
         if (levelDataListBuilder_ == null) {
-          levelDataList_ = emptyList(emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData.class);
+          levelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData.class);
         } else {
           levelDataList_ = null;
           levelDataListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class EffigyChallengeV2DetailInfoOuterClass extends com.google.prot
           levelDataList_.makeImmutable();
           result.levelDataList_ = levelDataList_;
         } else {
-          result.levelDataList_ = levelDataListBuilder_.buildProtobufList();
+          result.levelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class EffigyChallengeV2DetailInfoOuterClass extends com.google.prot
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData> levelDataList_ =
-          emptyList(emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData> levelDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData.class);
       private void ensureLevelDataListIsMutable() {
         if (!levelDataList_.isModifiable()) {
-          levelDataList_ = makeMutableCopy(levelDataList_);
+          levelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(levelDataList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class EffigyChallengeV2DetailInfoOuterClass extends com.google.prot
       public Builder addAllLevelDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData> values) {
         if (levelDataListBuilder_ == null) {
-          levelDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          levelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               levelDataList_, values);
         } else {
           levelDataListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class EffigyChallengeV2DetailInfoOuterClass extends com.google.prot
        */
       public Builder clearLevelDataList() {
         if (levelDataListBuilder_ == null) {
-          levelDataList_ = emptyList(emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData.class);
+          levelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData.class);
         } else {
           levelDataListBuilder_.clear();
         }

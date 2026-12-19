@@ -99,7 +99,7 @@ public final class GCGMessagePackOuterClass extends com.google.protobuf.Generate
       super(builder);
     }
     private GCGMessagePack() {
-      msgList_ = emptyList(emu.grasscutter.net.proto.GCGMessageOuterClass.GCGMessage.class);
+      msgList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGMessageOuterClass.GCGMessage.class);
       actionType_ = 0;
     }
 
@@ -123,8 +123,8 @@ public final class GCGMessagePackOuterClass extends com.google.protobuf.Generate
 
     private int bitField0_;
     public static final int MSG_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGMessageOuterClass.GCGMessage> msgList_ =
-        emptyList(emu.grasscutter.net.proto.GCGMessageOuterClass.GCGMessage.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGMessageOuterClass.GCGMessage> msgList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGMessageOuterClass.GCGMessage.class);
     /**
      * <code>repeated .GCGMessage msg_list = 2;</code>
      */
@@ -446,7 +446,7 @@ public final class GCGMessagePackOuterClass extends com.google.protobuf.Generate
         super.clear();
         bitField0_ = 0;
         if (msgListBuilder_ == null) {
-          msgList_ = emptyList(emu.grasscutter.net.proto.GCGMessageOuterClass.GCGMessage.class);
+          msgList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGMessageOuterClass.GCGMessage.class);
         } else {
           msgList_ = null;
           msgListBuilder_.clear();
@@ -494,7 +494,7 @@ public final class GCGMessagePackOuterClass extends com.google.protobuf.Generate
           msgList_.makeImmutable();
           result.msgList_ = msgList_;
         } else {
-          result.msgList_ = msgListBuilder_.buildProtobufList();
+          result.msgList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(msgListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -631,11 +631,11 @@ public final class GCGMessagePackOuterClass extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGMessageOuterClass.GCGMessage> msgList_ =
-          emptyList(emu.grasscutter.net.proto.GCGMessageOuterClass.GCGMessage.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGMessageOuterClass.GCGMessage> msgList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGMessageOuterClass.GCGMessage.class);
       private void ensureMsgListIsMutable() {
         if (!msgList_.isModifiable()) {
-          msgList_ = makeMutableCopy(msgList_);
+          msgList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(msgList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -753,7 +753,7 @@ public final class GCGMessagePackOuterClass extends com.google.protobuf.Generate
       public Builder addAllMsgList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGMessageOuterClass.GCGMessage> values) {
         if (msgListBuilder_ == null) {
-          msgList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          msgList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               msgList_, values);
         } else {
           msgListBuilder_.addAllMessages(values);
@@ -769,7 +769,7 @@ public final class GCGMessagePackOuterClass extends com.google.protobuf.Generate
        */
       public Builder clearMsgList() {
         if (msgListBuilder_ == null) {
-          msgList_ = emptyList(emu.grasscutter.net.proto.GCGMessageOuterClass.GCGMessage.class);
+          msgList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGMessageOuterClass.GCGMessage.class);
         } else {
           msgListBuilder_.clear();
         }

@@ -111,7 +111,7 @@ public final class GCGGameBriefDataOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private GCGGameBriefData() {
-      playerBriefList_ = emptyList(emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData.class);
+      playerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData.class);
       businessType_ = 0;
     }
 
@@ -146,8 +146,8 @@ public final class GCGGameBriefDataOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int PLAYER_BRIEF_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData> playerBriefList_ =
-        emptyList(emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData> playerBriefList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData.class);
     /**
      * <code>repeated .GCGPlayerBriefData player_brief_list = 5;</code>
      */
@@ -503,7 +503,7 @@ public final class GCGGameBriefDataOuterClass extends com.google.protobuf.Genera
         bitField0_ = 0;
         verifyCode_ = 0;
         if (playerBriefListBuilder_ == null) {
-          playerBriefList_ = emptyList(emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData.class);
+          playerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData.class);
         } else {
           playerBriefList_ = null;
           playerBriefListBuilder_.clear();
@@ -556,7 +556,7 @@ public final class GCGGameBriefDataOuterClass extends com.google.protobuf.Genera
           playerBriefList_.makeImmutable();
           result.playerBriefList_ = playerBriefList_;
         } else {
-          result.playerBriefList_ = playerBriefListBuilder_.buildProtobufList();
+          result.playerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerBriefListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -745,11 +745,11 @@ public final class GCGGameBriefDataOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData> playerBriefList_ =
-          emptyList(emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData> playerBriefList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData.class);
       private void ensurePlayerBriefListIsMutable() {
         if (!playerBriefList_.isModifiable()) {
-          playerBriefList_ = makeMutableCopy(playerBriefList_);
+          playerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(playerBriefList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -867,7 +867,7 @@ public final class GCGGameBriefDataOuterClass extends com.google.protobuf.Genera
       public Builder addAllPlayerBriefList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData> values) {
         if (playerBriefListBuilder_ == null) {
-          playerBriefList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          playerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               playerBriefList_, values);
         } else {
           playerBriefListBuilder_.addAllMessages(values);
@@ -883,7 +883,7 @@ public final class GCGGameBriefDataOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearPlayerBriefList() {
         if (playerBriefListBuilder_ == null) {
-          playerBriefList_ = emptyList(emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData.class);
+          playerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData.class);
         } else {
           playerBriefListBuilder_.clear();
         }

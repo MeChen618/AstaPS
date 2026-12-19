@@ -110,8 +110,8 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private BlossomChestInfo() {
-      qualifyUidList_ = emptyIntList();
-      remainUidList_ = emptyIntList();
+      qualifyUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      remainUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -145,9 +145,8 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int QUALIFY_UID_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList qualifyUidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList qualifyUidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 qualify_uid_list = 2;</code>
      * @return A list containing the qualifyUidList.
@@ -175,9 +174,8 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
     private int qualifyUidListMemoizedSerializedSize = -1;
 
     public static final int REMAIN_UID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList remainUidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList remainUidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 remain_uid_list = 3;</code>
      * @return A list containing the remainUidList.
@@ -521,8 +519,8 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
         super.clear();
         bitField0_ = 0;
         resin_ = 0;
-        qualifyUidList_ = emptyIntList();
-        remainUidList_ = emptyIntList();
+        qualifyUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        remainUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         deadTime_ = 0;
         blossomRefreshType_ = 0;
         refreshId_ = 0;
@@ -760,10 +758,10 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList qualifyUidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList qualifyUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureQualifyUidListIsMutable(int capacity) {
         if (!qualifyUidList_.isModifiable()) {
-          qualifyUidList_ = makeMutableCopy(qualifyUidList_, capacity);
+          qualifyUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(qualifyUidList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -838,16 +836,16 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearQualifyUidList() {
-        qualifyUidList_ = emptyIntList();
+        qualifyUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList remainUidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList remainUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureRemainUidListIsMutable(int capacity) {
         if (!remainUidList_.isModifiable()) {
-          remainUidList_ = makeMutableCopy(remainUidList_, capacity);
+          remainUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(remainUidList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -922,7 +920,7 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearRemainUidList() {
-        remainUidList_ = emptyIntList();
+        remainUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

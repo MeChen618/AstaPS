@@ -106,8 +106,8 @@ public final class BeyondLocalAbsoluteRouteDataOuterClass extends com.google.pro
       super(builder);
     }
     private BeyondLocalAbsoluteRouteData() {
-      fBICDANDIHH_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientPropertyConfigOuterClass.BeyondLocalClientPropertyConfig.class);
-      gBILBOGEJJD_ = emptyList(emu.grasscutter.net.proto.BeyondLocalPropertyConfigOuterClass.BeyondLocalPropertyConfig.class);
+      fBICDANDIHH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientPropertyConfigOuterClass.BeyondLocalClientPropertyConfig.class);
+      gBILBOGEJJD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPropertyConfigOuterClass.BeyondLocalPropertyConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -141,8 +141,8 @@ public final class BeyondLocalAbsoluteRouteDataOuterClass extends com.google.pro
     }
 
     public static final int FBICDANDIHH_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalClientPropertyConfigOuterClass.BeyondLocalClientPropertyConfig> fBICDANDIHH_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalClientPropertyConfigOuterClass.BeyondLocalClientPropertyConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalClientPropertyConfigOuterClass.BeyondLocalClientPropertyConfig> fBICDANDIHH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientPropertyConfigOuterClass.BeyondLocalClientPropertyConfig.class);
     /**
      * <code>repeated .BeyondLocalClientPropertyConfig FBICDANDIHH = 4;</code>
      */
@@ -192,8 +192,8 @@ public final class BeyondLocalAbsoluteRouteDataOuterClass extends com.google.pro
     }
 
     public static final int GBILBOGEJJD_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalPropertyConfigOuterClass.BeyondLocalPropertyConfig> gBILBOGEJJD_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalPropertyConfigOuterClass.BeyondLocalPropertyConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalPropertyConfigOuterClass.BeyondLocalPropertyConfig> gBILBOGEJJD_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPropertyConfigOuterClass.BeyondLocalPropertyConfig.class);
     /**
      * <code>repeated .BeyondLocalPropertyConfig GBILBOGEJJD = 5;</code>
      */
@@ -471,14 +471,14 @@ public final class BeyondLocalAbsoluteRouteDataOuterClass extends com.google.pro
         bitField0_ = 0;
         guid_ = 0;
         if (fBICDANDIHHBuilder_ == null) {
-          fBICDANDIHH_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientPropertyConfigOuterClass.BeyondLocalClientPropertyConfig.class);
+          fBICDANDIHH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientPropertyConfigOuterClass.BeyondLocalClientPropertyConfig.class);
         } else {
           fBICDANDIHH_ = null;
           fBICDANDIHHBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
         if (gBILBOGEJJDBuilder_ == null) {
-          gBILBOGEJJD_ = emptyList(emu.grasscutter.net.proto.BeyondLocalPropertyConfigOuterClass.BeyondLocalPropertyConfig.class);
+          gBILBOGEJJD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPropertyConfigOuterClass.BeyondLocalPropertyConfig.class);
         } else {
           gBILBOGEJJD_ = null;
           gBILBOGEJJDBuilder_.clear();
@@ -527,7 +527,7 @@ public final class BeyondLocalAbsoluteRouteDataOuterClass extends com.google.pro
           fBICDANDIHH_.makeImmutable();
           result.fBICDANDIHH_ = fBICDANDIHH_;
         } else {
-          result.fBICDANDIHH_ = fBICDANDIHHBuilder_.buildProtobufList();
+          result.fBICDANDIHH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fBICDANDIHHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -535,7 +535,7 @@ public final class BeyondLocalAbsoluteRouteDataOuterClass extends com.google.pro
           gBILBOGEJJD_.makeImmutable();
           result.gBILBOGEJJD_ = gBILBOGEJJD_;
         } else {
-          result.gBILBOGEJJD_ = gBILBOGEJJDBuilder_.buildProtobufList();
+          result.gBILBOGEJJD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gBILBOGEJJDBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -718,11 +718,11 @@ public final class BeyondLocalAbsoluteRouteDataOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalClientPropertyConfigOuterClass.BeyondLocalClientPropertyConfig> fBICDANDIHH_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalClientPropertyConfigOuterClass.BeyondLocalClientPropertyConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalClientPropertyConfigOuterClass.BeyondLocalClientPropertyConfig> fBICDANDIHH_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientPropertyConfigOuterClass.BeyondLocalClientPropertyConfig.class);
       private void ensureFBICDANDIHHIsMutable() {
         if (!fBICDANDIHH_.isModifiable()) {
-          fBICDANDIHH_ = makeMutableCopy(fBICDANDIHH_);
+          fBICDANDIHH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fBICDANDIHH_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -840,7 +840,7 @@ public final class BeyondLocalAbsoluteRouteDataOuterClass extends com.google.pro
       public Builder addAllFBICDANDIHH(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalClientPropertyConfigOuterClass.BeyondLocalClientPropertyConfig> values) {
         if (fBICDANDIHHBuilder_ == null) {
-          fBICDANDIHH_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          fBICDANDIHH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               fBICDANDIHH_, values);
         } else {
           fBICDANDIHHBuilder_.addAllMessages(values);
@@ -856,7 +856,7 @@ public final class BeyondLocalAbsoluteRouteDataOuterClass extends com.google.pro
        */
       public Builder clearFBICDANDIHH() {
         if (fBICDANDIHHBuilder_ == null) {
-          fBICDANDIHH_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientPropertyConfigOuterClass.BeyondLocalClientPropertyConfig.class);
+          fBICDANDIHH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientPropertyConfigOuterClass.BeyondLocalClientPropertyConfig.class);
         } else {
           fBICDANDIHHBuilder_.clear();
         }
@@ -952,11 +952,11 @@ public final class BeyondLocalAbsoluteRouteDataOuterClass extends com.google.pro
         return fBICDANDIHHBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalPropertyConfigOuterClass.BeyondLocalPropertyConfig> gBILBOGEJJD_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalPropertyConfigOuterClass.BeyondLocalPropertyConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalPropertyConfigOuterClass.BeyondLocalPropertyConfig> gBILBOGEJJD_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPropertyConfigOuterClass.BeyondLocalPropertyConfig.class);
       private void ensureGBILBOGEJJDIsMutable() {
         if (!gBILBOGEJJD_.isModifiable()) {
-          gBILBOGEJJD_ = makeMutableCopy(gBILBOGEJJD_);
+          gBILBOGEJJD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gBILBOGEJJD_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1074,7 +1074,7 @@ public final class BeyondLocalAbsoluteRouteDataOuterClass extends com.google.pro
       public Builder addAllGBILBOGEJJD(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalPropertyConfigOuterClass.BeyondLocalPropertyConfig> values) {
         if (gBILBOGEJJDBuilder_ == null) {
-          gBILBOGEJJD_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          gBILBOGEJJD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               gBILBOGEJJD_, values);
         } else {
           gBILBOGEJJDBuilder_.addAllMessages(values);
@@ -1090,7 +1090,7 @@ public final class BeyondLocalAbsoluteRouteDataOuterClass extends com.google.pro
        */
       public Builder clearGBILBOGEJJD() {
         if (gBILBOGEJJDBuilder_ == null) {
-          gBILBOGEJJD_ = emptyList(emu.grasscutter.net.proto.BeyondLocalPropertyConfigOuterClass.BeyondLocalPropertyConfig.class);
+          gBILBOGEJJD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPropertyConfigOuterClass.BeyondLocalPropertyConfig.class);
         } else {
           gBILBOGEJJDBuilder_.clear();
         }

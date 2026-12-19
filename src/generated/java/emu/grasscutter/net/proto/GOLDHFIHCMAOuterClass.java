@@ -76,7 +76,7 @@ public final class GOLDHFIHCMAOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private GOLDHFIHCMA() {
-      avatarInfoList_ = emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
+      avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class GOLDHFIHCMAOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int AVATAR_INFO_LIST_FIELD_NUMBER = 14;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> avatarInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> avatarInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
     /**
      * <code>repeated ._ActivityAvatarInfo avatar_info_list = 14;</code>
      */
@@ -350,7 +350,7 @@ public final class GOLDHFIHCMAOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         if (avatarInfoListBuilder_ == null) {
-          avatarInfoList_ = emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
         } else {
           avatarInfoList_ = null;
           avatarInfoListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class GOLDHFIHCMAOuterClass extends com.google.protobuf.GeneratedFi
           avatarInfoList_.makeImmutable();
           result.avatarInfoList_ = avatarInfoList_;
         } else {
-          result.avatarInfoList_ = avatarInfoListBuilder_.buildProtobufList();
+          result.avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class GOLDHFIHCMAOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> avatarInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> avatarInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
       private void ensureAvatarInfoListIsMutable() {
         if (!avatarInfoList_.isModifiable()) {
-          avatarInfoList_ = makeMutableCopy(avatarInfoList_);
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class GOLDHFIHCMAOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllAvatarInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> values) {
         if (avatarInfoListBuilder_ == null) {
-          avatarInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               avatarInfoList_, values);
         } else {
           avatarInfoListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class GOLDHFIHCMAOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearAvatarInfoList() {
         if (avatarInfoListBuilder_ == null) {
-          avatarInfoList_ = emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
         } else {
           avatarInfoListBuilder_.clear();
         }

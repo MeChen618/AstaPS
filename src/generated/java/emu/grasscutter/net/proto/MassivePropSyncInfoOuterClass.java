@@ -82,7 +82,7 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private MassivePropSyncInfo() {
-      propList_ = emptyList(emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam.class);
+      propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int PROP_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam> propList_ =
-        emptyList(emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam> propList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam.class);
     /**
      * <code>repeated .MassivePropParam prop_list = 2;</code>
      */
@@ -380,7 +380,7 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
         bitField0_ = 0;
         id_ = 0L;
         if (propListBuilder_ == null) {
-          propList_ = emptyList(emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam.class);
+          propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam.class);
         } else {
           propList_ = null;
           propListBuilder_.clear();
@@ -429,7 +429,7 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
           propList_.makeImmutable();
           result.propList_ = propList_;
         } else {
-          result.propList_ = propListBuilder_.buildProtobufList();
+          result.propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(propListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -570,11 +570,11 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam> propList_ =
-          emptyList(emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam> propList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam.class);
       private void ensurePropListIsMutable() {
         if (!propList_.isModifiable()) {
-          propList_ = makeMutableCopy(propList_);
+          propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(propList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -692,7 +692,7 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
       public Builder addAllPropList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam> values) {
         if (propListBuilder_ == null) {
-          propList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               propList_, values);
         } else {
           propListBuilder_.addAllMessages(values);
@@ -708,7 +708,7 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearPropList() {
         if (propListBuilder_ == null) {
-          propList_ = emptyList(emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam.class);
+          propList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam.class);
         } else {
           propListBuilder_.clear();
         }

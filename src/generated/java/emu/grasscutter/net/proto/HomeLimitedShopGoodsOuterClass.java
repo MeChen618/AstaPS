@@ -115,7 +115,7 @@ public final class HomeLimitedShopGoodsOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private HomeLimitedShopGoods() {
-      costItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      costItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -182,8 +182,8 @@ public final class HomeLimitedShopGoodsOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int COST_ITEM_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> costItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> costItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam cost_item_list = 11;</code>
      */
@@ -538,7 +538,7 @@ public final class HomeLimitedShopGoodsOuterClass extends com.google.protobuf.Ge
         boughtNum_ = 0;
         goodsId_ = 0;
         if (costItemListBuilder_ == null) {
-          costItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          costItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           costItemList_ = null;
           costItemListBuilder_.clear();
@@ -610,7 +610,7 @@ public final class HomeLimitedShopGoodsOuterClass extends com.google.protobuf.Ge
           costItemList_.makeImmutable();
           result.costItemList_ = costItemList_;
         } else {
-          result.costItemList_ = costItemListBuilder_.buildProtobufList();
+          result.costItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(costItemListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -878,11 +878,11 @@ public final class HomeLimitedShopGoodsOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> costItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> costItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureCostItemListIsMutable() {
         if (!costItemList_.isModifiable()) {
-          costItemList_ = makeMutableCopy(costItemList_);
+          costItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(costItemList_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1000,7 +1000,7 @@ public final class HomeLimitedShopGoodsOuterClass extends com.google.protobuf.Ge
       public Builder addAllCostItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (costItemListBuilder_ == null) {
-          costItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          costItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               costItemList_, values);
         } else {
           costItemListBuilder_.addAllMessages(values);
@@ -1016,7 +1016,7 @@ public final class HomeLimitedShopGoodsOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearCostItemList() {
         if (costItemListBuilder_ == null) {
-          costItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          costItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           costItemListBuilder_.clear();
         }

@@ -127,9 +127,9 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
       super(builder);
     }
     private GetMailItemRsp() {
-      itemList_ = emptyList(emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.class);
-      mailIdList_ = emptyIntList();
-      BeyondItemHint_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+      itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.class);
+      mailIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      BeyondItemHint_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -152,8 +152,8 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
 
     private int bitField0_;
     public static final int ITEM_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam> itemList_ =
-        emptyList(emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam> itemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.class);
     /**
      * <code>repeated .EquipParam item_list = 2;</code>
      */
@@ -203,9 +203,8 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
     }
 
     public static final int MAIL_ID_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mailIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mailIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 mail_id_list = 4;</code>
      * @return A list containing the mailIdList.
@@ -233,8 +232,8 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
     private int mailIdListMemoizedSerializedSize = -1;
 
     public static final int _BEYOND_ITEM_HINT_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> BeyondItemHint_ =
-        emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> BeyondItemHint_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
     /**
      * <code>repeated .ItemHint _beyond_item_hint = 12;</code>
      */
@@ -554,15 +553,15 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         super.clear();
         bitField0_ = 0;
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.class);
         } else {
           itemList_ = null;
           itemListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
-        mailIdList_ = emptyIntList();
+        mailIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (BeyondItemHintBuilder_ == null) {
-          BeyondItemHint_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+          BeyondItemHint_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
         } else {
           BeyondItemHint_ = null;
           BeyondItemHintBuilder_.clear();
@@ -608,7 +607,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
           itemList_.makeImmutable();
           result.itemList_ = itemList_;
         } else {
-          result.itemList_ = itemListBuilder_.buildProtobufList();
+          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -620,7 +619,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
           BeyondItemHint_.makeImmutable();
           result.BeyondItemHint_ = BeyondItemHint_;
         } else {
-          result.BeyondItemHint_ = BeyondItemHintBuilder_.buildProtobufList();
+          result.BeyondItemHint_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(BeyondItemHintBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -803,11 +802,11 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam> itemList_ =
-          emptyList(emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam> itemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.class);
       private void ensureItemListIsMutable() {
         if (!itemList_.isModifiable()) {
-          itemList_ = makeMutableCopy(itemList_);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(itemList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -925,7 +924,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam> values) {
         if (itemListBuilder_ == null) {
-          itemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               itemList_, values);
         } else {
           itemListBuilder_.addAllMessages(values);
@@ -941,7 +940,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EquipParamOuterClass.EquipParam.class);
         } else {
           itemListBuilder_.clear();
         }
@@ -1037,10 +1036,10 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
         return itemListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList mailIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mailIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMailIdListIsMutable(int capacity) {
         if (!mailIdList_.isModifiable()) {
-          mailIdList_ = makeMutableCopy(mailIdList_, capacity);
+          mailIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mailIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1115,17 +1114,17 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearMailIdList() {
-        mailIdList_ = emptyIntList();
+        mailIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> BeyondItemHint_ =
-          emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> BeyondItemHint_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
       private void ensureBeyondItemHintIsMutable() {
         if (!BeyondItemHint_.isModifiable()) {
-          BeyondItemHint_ = makeMutableCopy(BeyondItemHint_);
+          BeyondItemHint_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(BeyondItemHint_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1243,7 +1242,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
       public Builder addAllBeyondItemHint(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> values) {
         if (BeyondItemHintBuilder_ == null) {
-          BeyondItemHint_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          BeyondItemHint_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               BeyondItemHint_, values);
         } else {
           BeyondItemHintBuilder_.addAllMessages(values);
@@ -1259,7 +1258,7 @@ public final class GetMailItemRspOuterClass extends com.google.protobuf.Generate
        */
       public Builder clearBeyondItemHint() {
         if (BeyondItemHintBuilder_ == null) {
-          BeyondItemHint_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+          BeyondItemHint_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
         } else {
           BeyondItemHintBuilder_.clear();
         }

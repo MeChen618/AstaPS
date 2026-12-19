@@ -79,7 +79,7 @@ public final class BossChestActivateNotifyOuterClass extends com.google.protobuf
       super(builder);
     }
     private BossChestActivateNotify() {
-      qualifyUidList_ = emptyIntList();
+      qualifyUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -102,9 +102,8 @@ public final class BossChestActivateNotifyOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int QUALIFY_UID_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList qualifyUidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList qualifyUidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 qualify_uid_list = 1;</code>
      * @return A list containing the qualifyUidList.
@@ -369,7 +368,7 @@ public final class BossChestActivateNotifyOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        qualifyUidList_ = emptyIntList();
+        qualifyUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         entityId_ = 0;
         return this;
       }
@@ -505,10 +504,10 @@ public final class BossChestActivateNotifyOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList qualifyUidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList qualifyUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureQualifyUidListIsMutable(int capacity) {
         if (!qualifyUidList_.isModifiable()) {
-          qualifyUidList_ = makeMutableCopy(qualifyUidList_, capacity);
+          qualifyUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(qualifyUidList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -583,7 +582,7 @@ public final class BossChestActivateNotifyOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearQualifyUidList() {
-        qualifyUidList_ = emptyIntList();
+        qualifyUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

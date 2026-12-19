@@ -126,7 +126,7 @@ public final class BeyondLevelObjectiveConfigOuterClass extends com.google.proto
       super(builder);
     }
     private BeyondLevelObjectiveConfig() {
-      rewardDlcMapDataList_ = emptyList(emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry.class);
+      rewardDlcMapDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry.class);
       refreshType_ = 0;
     }
 
@@ -183,8 +183,8 @@ public final class BeyondLevelObjectiveConfigOuterClass extends com.google.proto
     }
 
     public static final int REWARD_DLC_MAP_DATA_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry> rewardDlcMapDataList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry> rewardDlcMapDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry.class);
     /**
      * <code>repeated .BeyondLevelObjectiveRewardDlcEntry reward_dlc_map_data_list = 4;</code>
      */
@@ -577,7 +577,7 @@ public final class BeyondLevelObjectiveConfigOuterClass extends com.google.proto
         nFOFNIPCANM_ = 0;
         totalProgress_ = 0;
         if (rewardDlcMapDataListBuilder_ == null) {
-          rewardDlcMapDataList_ = emptyList(emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry.class);
+          rewardDlcMapDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry.class);
         } else {
           rewardDlcMapDataList_ = null;
           rewardDlcMapDataListBuilder_.clear();
@@ -647,7 +647,7 @@ public final class BeyondLevelObjectiveConfigOuterClass extends com.google.proto
           rewardDlcMapDataList_.makeImmutable();
           result.rewardDlcMapDataList_ = rewardDlcMapDataList_;
         } else {
-          result.rewardDlcMapDataList_ = rewardDlcMapDataListBuilder_.buildProtobufList();
+          result.rewardDlcMapDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rewardDlcMapDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -899,11 +899,11 @@ public final class BeyondLevelObjectiveConfigOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry> rewardDlcMapDataList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry> rewardDlcMapDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry.class);
       private void ensureRewardDlcMapDataListIsMutable() {
         if (!rewardDlcMapDataList_.isModifiable()) {
-          rewardDlcMapDataList_ = makeMutableCopy(rewardDlcMapDataList_);
+          rewardDlcMapDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(rewardDlcMapDataList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1021,7 +1021,7 @@ public final class BeyondLevelObjectiveConfigOuterClass extends com.google.proto
       public Builder addAllRewardDlcMapDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry> values) {
         if (rewardDlcMapDataListBuilder_ == null) {
-          rewardDlcMapDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          rewardDlcMapDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               rewardDlcMapDataList_, values);
         } else {
           rewardDlcMapDataListBuilder_.addAllMessages(values);
@@ -1037,7 +1037,7 @@ public final class BeyondLevelObjectiveConfigOuterClass extends com.google.proto
        */
       public Builder clearRewardDlcMapDataList() {
         if (rewardDlcMapDataListBuilder_ == null) {
-          rewardDlcMapDataList_ = emptyList(emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry.class);
+          rewardDlcMapDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry.class);
         } else {
           rewardDlcMapDataListBuilder_.clear();
         }

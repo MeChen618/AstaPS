@@ -82,7 +82,7 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private IrodoriChessData() {
-      levelDataList_ = emptyList(emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData.class);
+      levelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int LEVEL_DATA_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData> levelDataList_ =
-        emptyList(emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData> levelDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData.class);
     /**
      * <code>repeated .IrodoriChessLevelData level_data_list = 2;</code>
      */
@@ -380,7 +380,7 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
         bitField0_ = 0;
         isOpen_ = false;
         if (levelDataListBuilder_ == null) {
-          levelDataList_ = emptyList(emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData.class);
+          levelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData.class);
         } else {
           levelDataList_ = null;
           levelDataListBuilder_.clear();
@@ -429,7 +429,7 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
           levelDataList_.makeImmutable();
           result.levelDataList_ = levelDataList_;
         } else {
-          result.levelDataList_ = levelDataListBuilder_.buildProtobufList();
+          result.levelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -570,11 +570,11 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData> levelDataList_ =
-          emptyList(emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData> levelDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData.class);
       private void ensureLevelDataListIsMutable() {
         if (!levelDataList_.isModifiable()) {
-          levelDataList_ = makeMutableCopy(levelDataList_);
+          levelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(levelDataList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -692,7 +692,7 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
       public Builder addAllLevelDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData> values) {
         if (levelDataListBuilder_ == null) {
-          levelDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          levelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               levelDataList_, values);
         } else {
           levelDataListBuilder_.addAllMessages(values);
@@ -708,7 +708,7 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearLevelDataList() {
         if (levelDataListBuilder_ == null) {
-          levelDataList_ = emptyList(emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData.class);
+          levelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData.class);
         } else {
           levelDataListBuilder_.clear();
         }

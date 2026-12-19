@@ -109,7 +109,7 @@ public final class HomePlantFieldDataOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private HomePlantFieldData() {
-      subFieldList_ = emptyList(emu.grasscutter.net.proto.HomePlantSubFieldDataOuterClass.HomePlantSubFieldData.class);
+      subFieldList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomePlantSubFieldDataOuterClass.HomePlantSubFieldData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -154,8 +154,8 @@ public final class HomePlantFieldDataOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int SUB_FIELD_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomePlantSubFieldDataOuterClass.HomePlantSubFieldData> subFieldList_ =
-        emptyList(emu.grasscutter.net.proto.HomePlantSubFieldDataOuterClass.HomePlantSubFieldData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomePlantSubFieldDataOuterClass.HomePlantSubFieldData> subFieldList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomePlantSubFieldDataOuterClass.HomePlantSubFieldData.class);
     /**
      * <code>repeated .HomePlantSubFieldData sub_field_list = 10;</code>
      */
@@ -508,7 +508,7 @@ public final class HomePlantFieldDataOuterClass extends com.google.protobuf.Gene
         fieldGuid_ = 0;
         sceneId_ = 0;
         if (subFieldListBuilder_ == null) {
-          subFieldList_ = emptyList(emu.grasscutter.net.proto.HomePlantSubFieldDataOuterClass.HomePlantSubFieldData.class);
+          subFieldList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomePlantSubFieldDataOuterClass.HomePlantSubFieldData.class);
         } else {
           subFieldList_ = null;
           subFieldListBuilder_.clear();
@@ -573,7 +573,7 @@ public final class HomePlantFieldDataOuterClass extends com.google.protobuf.Gene
           subFieldList_.makeImmutable();
           result.subFieldList_ = subFieldList_;
         } else {
-          result.subFieldList_ = subFieldListBuilder_.buildProtobufList();
+          result.subFieldList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(subFieldListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -773,11 +773,11 @@ public final class HomePlantFieldDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomePlantSubFieldDataOuterClass.HomePlantSubFieldData> subFieldList_ =
-          emptyList(emu.grasscutter.net.proto.HomePlantSubFieldDataOuterClass.HomePlantSubFieldData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomePlantSubFieldDataOuterClass.HomePlantSubFieldData> subFieldList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomePlantSubFieldDataOuterClass.HomePlantSubFieldData.class);
       private void ensureSubFieldListIsMutable() {
         if (!subFieldList_.isModifiable()) {
-          subFieldList_ = makeMutableCopy(subFieldList_);
+          subFieldList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(subFieldList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -895,7 +895,7 @@ public final class HomePlantFieldDataOuterClass extends com.google.protobuf.Gene
       public Builder addAllSubFieldList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomePlantSubFieldDataOuterClass.HomePlantSubFieldData> values) {
         if (subFieldListBuilder_ == null) {
-          subFieldList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          subFieldList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               subFieldList_, values);
         } else {
           subFieldListBuilder_.addAllMessages(values);
@@ -911,7 +911,7 @@ public final class HomePlantFieldDataOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearSubFieldList() {
         if (subFieldListBuilder_ == null) {
-          subFieldList_ = emptyList(emu.grasscutter.net.proto.HomePlantSubFieldDataOuterClass.HomePlantSubFieldData.class);
+          subFieldList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomePlantSubFieldDataOuterClass.HomePlantSubFieldData.class);
         } else {
           subFieldListBuilder_.clear();
         }

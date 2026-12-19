@@ -133,9 +133,9 @@ public final class NEBMFLMNEIHOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private NEBMFLMNEIH() {
-      monsterIdList_ = emptyIntList();
-      avatarGuidList_ = emptyLongList();
-      EliteMonsterIdList_ = emptyIntList();
+      monsterIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      avatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
+      EliteMonsterIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -213,9 +213,8 @@ public final class NEBMFLMNEIHOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int MONSTER_ID_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList monsterIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList monsterIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 monster_id_list = 6;</code>
      * @return A list containing the monsterIdList.
@@ -243,9 +242,8 @@ public final class NEBMFLMNEIHOuterClass extends com.google.protobuf.GeneratedFi
     private int monsterIdListMemoizedSerializedSize = -1;
 
     public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList avatarGuidList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList avatarGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 avatar_guid_list = 7;</code>
      * @return A list containing the avatarGuidList.
@@ -273,9 +271,8 @@ public final class NEBMFLMNEIHOuterClass extends com.google.protobuf.GeneratedFi
     private int avatarGuidListMemoizedSerializedSize = -1;
 
     public static final int _ELITE_MONSTER_ID_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList EliteMonsterIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList EliteMonsterIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 _elite_monster_id_list = 8;</code>
      * @return A list containing the eliteMonsterIdList.
@@ -630,9 +627,9 @@ public final class NEBMFLMNEIHOuterClass extends com.google.protobuf.GeneratedFi
         isFinish_ = false;
         maxScore_ = 0;
         useTime_ = 0;
-        monsterIdList_ = emptyIntList();
-        avatarGuidList_ = emptyLongList();
-        EliteMonsterIdList_ = emptyIntList();
+        monsterIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        avatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
+        EliteMonsterIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -1039,10 +1036,10 @@ public final class NEBMFLMNEIHOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList monsterIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList monsterIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMonsterIdListIsMutable(int capacity) {
         if (!monsterIdList_.isModifiable()) {
-          monsterIdList_ = makeMutableCopy(monsterIdList_, capacity);
+          monsterIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(monsterIdList_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1117,16 +1114,16 @@ public final class NEBMFLMNEIHOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearMonsterIdList() {
-        monsterIdList_ = emptyIntList();
+        monsterIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList avatarGuidList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList avatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureAvatarGuidListIsMutable(int capacity) {
         if (!avatarGuidList_.isModifiable()) {
-          avatarGuidList_ = makeMutableCopy(avatarGuidList_, capacity);
+          avatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarGuidList_, capacity);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1201,16 +1198,16 @@ public final class NEBMFLMNEIHOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuidList() {
-        avatarGuidList_ = emptyLongList();
+        avatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList EliteMonsterIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList EliteMonsterIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEliteMonsterIdListIsMutable(int capacity) {
         if (!EliteMonsterIdList_.isModifiable()) {
-          EliteMonsterIdList_ = makeMutableCopy(EliteMonsterIdList_, capacity);
+          EliteMonsterIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(EliteMonsterIdList_, capacity);
         }
         bitField0_ |= 0x00000080;
       }
@@ -1285,7 +1282,7 @@ public final class NEBMFLMNEIHOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearEliteMonsterIdList() {
-        EliteMonsterIdList_ = emptyIntList();
+        EliteMonsterIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;

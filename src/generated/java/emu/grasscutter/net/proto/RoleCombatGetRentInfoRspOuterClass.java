@@ -86,7 +86,7 @@ public final class RoleCombatGetRentInfoRspOuterClass extends com.google.protobu
       super(builder);
     }
     private RoleCombatGetRentInfoRsp() {
-      rentRecordList_ = emptyList(emu.grasscutter.net.proto.RoleCombatSupportAvatarRentRecordOuterClass.RoleCombatSupportAvatarRentRecord.class);
+      rentRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatSupportAvatarRentRecordOuterClass.RoleCombatSupportAvatarRentRecord.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,8 +120,8 @@ public final class RoleCombatGetRentInfoRspOuterClass extends com.google.protobu
     }
 
     public static final int RENT_RECORD_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatSupportAvatarRentRecordOuterClass.RoleCombatSupportAvatarRentRecord> rentRecordList_ =
-        emptyList(emu.grasscutter.net.proto.RoleCombatSupportAvatarRentRecordOuterClass.RoleCombatSupportAvatarRentRecord.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatSupportAvatarRentRecordOuterClass.RoleCombatSupportAvatarRentRecord> rentRecordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatSupportAvatarRentRecordOuterClass.RoleCombatSupportAvatarRentRecord.class);
     /**
      * <code>repeated .RoleCombatSupportAvatarRentRecord rent_record_list = 6;</code>
      */
@@ -387,7 +387,7 @@ public final class RoleCombatGetRentInfoRspOuterClass extends com.google.protobu
         bitField0_ = 0;
         retcode_ = 0;
         if (rentRecordListBuilder_ == null) {
-          rentRecordList_ = emptyList(emu.grasscutter.net.proto.RoleCombatSupportAvatarRentRecordOuterClass.RoleCombatSupportAvatarRentRecord.class);
+          rentRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatSupportAvatarRentRecordOuterClass.RoleCombatSupportAvatarRentRecord.class);
         } else {
           rentRecordList_ = null;
           rentRecordListBuilder_.clear();
@@ -436,7 +436,7 @@ public final class RoleCombatGetRentInfoRspOuterClass extends com.google.protobu
           rentRecordList_.makeImmutable();
           result.rentRecordList_ = rentRecordList_;
         } else {
-          result.rentRecordList_ = rentRecordListBuilder_.buildProtobufList();
+          result.rentRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rentRecordListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -577,11 +577,11 @@ public final class RoleCombatGetRentInfoRspOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatSupportAvatarRentRecordOuterClass.RoleCombatSupportAvatarRentRecord> rentRecordList_ =
-          emptyList(emu.grasscutter.net.proto.RoleCombatSupportAvatarRentRecordOuterClass.RoleCombatSupportAvatarRentRecord.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatSupportAvatarRentRecordOuterClass.RoleCombatSupportAvatarRentRecord> rentRecordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatSupportAvatarRentRecordOuterClass.RoleCombatSupportAvatarRentRecord.class);
       private void ensureRentRecordListIsMutable() {
         if (!rentRecordList_.isModifiable()) {
-          rentRecordList_ = makeMutableCopy(rentRecordList_);
+          rentRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(rentRecordList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -699,7 +699,7 @@ public final class RoleCombatGetRentInfoRspOuterClass extends com.google.protobu
       public Builder addAllRentRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RoleCombatSupportAvatarRentRecordOuterClass.RoleCombatSupportAvatarRentRecord> values) {
         if (rentRecordListBuilder_ == null) {
-          rentRecordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          rentRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               rentRecordList_, values);
         } else {
           rentRecordListBuilder_.addAllMessages(values);
@@ -715,7 +715,7 @@ public final class RoleCombatGetRentInfoRspOuterClass extends com.google.protobu
        */
       public Builder clearRentRecordList() {
         if (rentRecordListBuilder_ == null) {
-          rentRecordList_ = emptyList(emu.grasscutter.net.proto.RoleCombatSupportAvatarRentRecordOuterClass.RoleCombatSupportAvatarRentRecord.class);
+          rentRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatSupportAvatarRentRecordOuterClass.RoleCombatSupportAvatarRentRecord.class);
         } else {
           rentRecordListBuilder_.clear();
         }

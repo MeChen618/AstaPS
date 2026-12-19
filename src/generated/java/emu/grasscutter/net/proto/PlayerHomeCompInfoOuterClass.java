@@ -115,9 +115,9 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
     }
     private PlayerHomeCompInfo() {
       friendEnterHomeOption_ = 0;
-      levelupRewardGotLevelList_ = emptyIntList();
-      seenModuleIdList_ = emptyIntList();
-      unlockedModuleIdList_ = emptyIntList();
+      levelupRewardGotLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      seenModuleIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      unlockedModuleIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -158,9 +158,8 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int LEVELUP_REWARD_GOT_LEVEL_LIST_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList levelupRewardGotLevelList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList levelupRewardGotLevelList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 levelup_reward_got_level_list = 10;</code>
      * @return A list containing the levelupRewardGotLevelList.
@@ -188,9 +187,8 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
     private int levelupRewardGotLevelListMemoizedSerializedSize = -1;
 
     public static final int SEEN_MODULE_ID_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList seenModuleIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList seenModuleIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 seen_module_id_list = 13;</code>
      * @return A list containing the seenModuleIdList.
@@ -218,9 +216,8 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
     private int seenModuleIdListMemoizedSerializedSize = -1;
 
     public static final int UNLOCKED_MODULE_ID_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList unlockedModuleIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList unlockedModuleIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 unlocked_module_id_list = 15;</code>
      * @return A list containing the unlockedModuleIdList.
@@ -524,9 +521,9 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
         super.clear();
         bitField0_ = 0;
         friendEnterHomeOption_ = 0;
-        levelupRewardGotLevelList_ = emptyIntList();
-        seenModuleIdList_ = emptyIntList();
-        unlockedModuleIdList_ = emptyIntList();
+        levelupRewardGotLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        seenModuleIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        unlockedModuleIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -777,10 +774,10 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList levelupRewardGotLevelList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList levelupRewardGotLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLevelupRewardGotLevelListIsMutable(int capacity) {
         if (!levelupRewardGotLevelList_.isModifiable()) {
-          levelupRewardGotLevelList_ = makeMutableCopy(levelupRewardGotLevelList_, capacity);
+          levelupRewardGotLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(levelupRewardGotLevelList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -855,16 +852,16 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearLevelupRewardGotLevelList() {
-        levelupRewardGotLevelList_ = emptyIntList();
+        levelupRewardGotLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList seenModuleIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList seenModuleIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSeenModuleIdListIsMutable(int capacity) {
         if (!seenModuleIdList_.isModifiable()) {
-          seenModuleIdList_ = makeMutableCopy(seenModuleIdList_, capacity);
+          seenModuleIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(seenModuleIdList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -939,16 +936,16 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearSeenModuleIdList() {
-        seenModuleIdList_ = emptyIntList();
+        seenModuleIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList unlockedModuleIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList unlockedModuleIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUnlockedModuleIdListIsMutable(int capacity) {
         if (!unlockedModuleIdList_.isModifiable()) {
-          unlockedModuleIdList_ = makeMutableCopy(unlockedModuleIdList_, capacity);
+          unlockedModuleIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(unlockedModuleIdList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1023,7 +1020,7 @@ public final class PlayerHomeCompInfoOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearUnlockedModuleIdList() {
-        unlockedModuleIdList_ = emptyIntList();
+        unlockedModuleIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

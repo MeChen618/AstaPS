@@ -80,7 +80,7 @@ public final class HomePictureFrameInfoNotifyOuterClass extends com.google.proto
       super(builder);
     }
     private HomePictureFrameInfoNotify() {
-      pictureFrameInfoList_ = emptyList(emu.grasscutter.net.proto.HomePictureFrameInfoOuterClass.HomePictureFrameInfo.class);
+      pictureFrameInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomePictureFrameInfoOuterClass.HomePictureFrameInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class HomePictureFrameInfoNotifyOuterClass extends com.google.proto
 
     private int bitField0_;
     public static final int PICTURE_FRAME_INFO_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomePictureFrameInfoOuterClass.HomePictureFrameInfo> pictureFrameInfoList_ =
-        emptyList(emu.grasscutter.net.proto.HomePictureFrameInfoOuterClass.HomePictureFrameInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomePictureFrameInfoOuterClass.HomePictureFrameInfo> pictureFrameInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomePictureFrameInfoOuterClass.HomePictureFrameInfo.class);
     /**
      * <code>repeated .HomePictureFrameInfo picture_frame_info_list = 3;</code>
      */
@@ -358,7 +358,7 @@ public final class HomePictureFrameInfoNotifyOuterClass extends com.google.proto
         super.clear();
         bitField0_ = 0;
         if (pictureFrameInfoListBuilder_ == null) {
-          pictureFrameInfoList_ = emptyList(emu.grasscutter.net.proto.HomePictureFrameInfoOuterClass.HomePictureFrameInfo.class);
+          pictureFrameInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomePictureFrameInfoOuterClass.HomePictureFrameInfo.class);
         } else {
           pictureFrameInfoList_ = null;
           pictureFrameInfoListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class HomePictureFrameInfoNotifyOuterClass extends com.google.proto
           pictureFrameInfoList_.makeImmutable();
           result.pictureFrameInfoList_ = pictureFrameInfoList_;
         } else {
-          result.pictureFrameInfoList_ = pictureFrameInfoListBuilder_.buildProtobufList();
+          result.pictureFrameInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pictureFrameInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class HomePictureFrameInfoNotifyOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomePictureFrameInfoOuterClass.HomePictureFrameInfo> pictureFrameInfoList_ =
-          emptyList(emu.grasscutter.net.proto.HomePictureFrameInfoOuterClass.HomePictureFrameInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomePictureFrameInfoOuterClass.HomePictureFrameInfo> pictureFrameInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomePictureFrameInfoOuterClass.HomePictureFrameInfo.class);
       private void ensurePictureFrameInfoListIsMutable() {
         if (!pictureFrameInfoList_.isModifiable()) {
-          pictureFrameInfoList_ = makeMutableCopy(pictureFrameInfoList_);
+          pictureFrameInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pictureFrameInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class HomePictureFrameInfoNotifyOuterClass extends com.google.proto
       public Builder addAllPictureFrameInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomePictureFrameInfoOuterClass.HomePictureFrameInfo> values) {
         if (pictureFrameInfoListBuilder_ == null) {
-          pictureFrameInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          pictureFrameInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               pictureFrameInfoList_, values);
         } else {
           pictureFrameInfoListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class HomePictureFrameInfoNotifyOuterClass extends com.google.proto
        */
       public Builder clearPictureFrameInfoList() {
         if (pictureFrameInfoListBuilder_ == null) {
-          pictureFrameInfoList_ = emptyList(emu.grasscutter.net.proto.HomePictureFrameInfoOuterClass.HomePictureFrameInfo.class);
+          pictureFrameInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomePictureFrameInfoOuterClass.HomePictureFrameInfo.class);
         } else {
           pictureFrameInfoListBuilder_.clear();
         }

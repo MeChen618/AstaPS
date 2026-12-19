@@ -247,10 +247,10 @@ public final class ReunionBriefInfoOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private ReunionBriefInfo() {
-      iAKAMAPPKGG_ = emptyIntList();
+      iAKAMAPPKGG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       version_ = "";
-      mCEJLFDDPNN_ = emptyIntList();
-      cKLGEGCHLBG_ = emptyIntList();
+      mCEJLFDDPNN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      cKLGEGCHLBG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -284,9 +284,8 @@ public final class ReunionBriefInfoOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int IAKAMAPPKGG_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList iAKAMAPPKGG_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList iAKAMAPPKGG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 IAKAMAPPKGG = 2;</code>
      * @return A list containing the iAKAMAPPKGG.
@@ -520,9 +519,8 @@ public final class ReunionBriefInfoOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int MCEJLFDDPNN_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mCEJLFDDPNN_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mCEJLFDDPNN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
         emu.grasscutter.net.proto.ReunionReportType._ReunionReportType> mCEJLFDDPNN_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -579,9 +577,8 @@ public final class ReunionBriefInfoOuterClass extends com.google.protobuf.Genera
     private int mCEJLFDDPNNMemoizedSerializedSize;
 
     public static final int CKLGEGCHLBG_FIELD_NUMBER = 1494;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cKLGEGCHLBG_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList cKLGEGCHLBG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 CKLGEGCHLBG = 1494;</code>
      * @return A list containing the cKLGEGCHLBG.
@@ -1138,7 +1135,7 @@ public final class ReunionBriefInfoOuterClass extends com.google.protobuf.Genera
         super.clear();
         bitField0_ = 0;
         bDMLKPDFNMM_ = false;
-        iAKAMAPPKGG_ = emptyIntList();
+        iAKAMAPPKGG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         gHNKLHAABAE_ = null;
         if (gHNKLHAABAEBuilder_ != null) {
           gHNKLHAABAEBuilder_.dispose();
@@ -1159,8 +1156,8 @@ public final class ReunionBriefInfoOuterClass extends com.google.protobuf.Genera
           privilegeInfoBuilder_.dispose();
           privilegeInfoBuilder_ = null;
         }
-        mCEJLFDDPNN_ = emptyIntList();
-        cKLGEGCHLBG_ = emptyIntList();
+        mCEJLFDDPNN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        cKLGEGCHLBG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         VideoInfo_ = null;
         if (VideoInfoBuilder_ != null) {
           VideoInfoBuilder_.dispose();
@@ -1575,10 +1572,10 @@ public final class ReunionBriefInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList iAKAMAPPKGG_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList iAKAMAPPKGG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureIAKAMAPPKGGIsMutable(int capacity) {
         if (!iAKAMAPPKGG_.isModifiable()) {
-          iAKAMAPPKGG_ = makeMutableCopy(iAKAMAPPKGG_, capacity);
+          iAKAMAPPKGG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(iAKAMAPPKGG_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1653,7 +1650,7 @@ public final class ReunionBriefInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearIAKAMAPPKGG() {
-        iAKAMAPPKGG_ = emptyIntList();
+        iAKAMAPPKGG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
@@ -2275,10 +2272,10 @@ public final class ReunionBriefInfoOuterClass extends com.google.protobuf.Genera
         bitField0_ |= 0x00000002;
       }
 
-      private com.google.protobuf.Internal.IntList mCEJLFDDPNN_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mCEJLFDDPNN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMCEJLFDDPNNIsMutable(int capacity) {
         if (!mCEJLFDDPNN_.isModifiable()) {
-          mCEJLFDDPNN_ = makeMutableCopy(mCEJLFDDPNN_, capacity);
+          mCEJLFDDPNN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mCEJLFDDPNN_, capacity);
         }
         bitField0_ |= 0x00010000;
       }
@@ -2352,7 +2349,7 @@ public final class ReunionBriefInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearMCEJLFDDPNN() {
-        mCEJLFDDPNN_ = emptyIntList();
+        mCEJLFDDPNN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00010000);
         onChanged();
         return this;
@@ -2413,10 +2410,10 @@ public final class ReunionBriefInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList cKLGEGCHLBG_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList cKLGEGCHLBG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCKLGEGCHLBGIsMutable(int capacity) {
         if (!cKLGEGCHLBG_.isModifiable()) {
-          cKLGEGCHLBG_ = makeMutableCopy(cKLGEGCHLBG_, capacity);
+          cKLGEGCHLBG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cKLGEGCHLBG_, capacity);
         }
         bitField0_ |= 0x00020000;
       }
@@ -2491,7 +2488,7 @@ public final class ReunionBriefInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearCKLGEGCHLBG() {
-        cKLGEGCHLBG_ = emptyIntList();
+        cKLGEGCHLBG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00020000);
         onChanged();
         return this;

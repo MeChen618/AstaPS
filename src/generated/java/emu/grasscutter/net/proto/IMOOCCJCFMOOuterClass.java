@@ -105,8 +105,8 @@ public final class IMOOCCJCFMOOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private IMOOCCJCFMO() {
-      markList_ = emptyList(emu.grasscutter.net.proto.MichiaeMatsuriRemoveChallengeMarkNotifyOuterClass.MichiaeMatsuriRemoveChallengeMarkNotify.class);
-      lGAKMFFLJNK_ = emptyIntList();
+      markList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MichiaeMatsuriRemoveChallengeMarkNotifyOuterClass.MichiaeMatsuriRemoveChallengeMarkNotify.class);
+      lGAKMFFLJNK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -129,8 +129,8 @@ public final class IMOOCCJCFMOOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int MARK_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MichiaeMatsuriRemoveChallengeMarkNotifyOuterClass.MichiaeMatsuriRemoveChallengeMarkNotify> markList_ =
-        emptyList(emu.grasscutter.net.proto.MichiaeMatsuriRemoveChallengeMarkNotifyOuterClass.MichiaeMatsuriRemoveChallengeMarkNotify.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MichiaeMatsuriRemoveChallengeMarkNotifyOuterClass.MichiaeMatsuriRemoveChallengeMarkNotify> markList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MichiaeMatsuriRemoveChallengeMarkNotifyOuterClass.MichiaeMatsuriRemoveChallengeMarkNotify.class);
     /**
      * <code>repeated .MichiaeMatsuriRemoveChallengeMarkNotify mark_list = 1;</code>
      */
@@ -180,9 +180,8 @@ public final class IMOOCCJCFMOOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int LGAKMFFLJNK_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lGAKMFFLJNK_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList lGAKMFFLJNK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 LGAKMFFLJNK = 2;</code>
      * @return A list containing the lGAKMFFLJNK.
@@ -484,13 +483,13 @@ public final class IMOOCCJCFMOOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         if (markListBuilder_ == null) {
-          markList_ = emptyList(emu.grasscutter.net.proto.MichiaeMatsuriRemoveChallengeMarkNotifyOuterClass.MichiaeMatsuriRemoveChallengeMarkNotify.class);
+          markList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MichiaeMatsuriRemoveChallengeMarkNotifyOuterClass.MichiaeMatsuriRemoveChallengeMarkNotify.class);
         } else {
           markList_ = null;
           markListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
-        lGAKMFFLJNK_ = emptyIntList();
+        lGAKMFFLJNK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         mKNBOPOEDAJ_ = false;
         lOBLADCGKHA_ = false;
         return this;
@@ -532,7 +531,7 @@ public final class IMOOCCJCFMOOuterClass extends com.google.protobuf.GeneratedFi
           markList_.makeImmutable();
           result.markList_ = markList_;
         } else {
-          result.markList_ = markListBuilder_.buildProtobufList();
+          result.markList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(markListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -689,11 +688,11 @@ public final class IMOOCCJCFMOOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MichiaeMatsuriRemoveChallengeMarkNotifyOuterClass.MichiaeMatsuriRemoveChallengeMarkNotify> markList_ =
-          emptyList(emu.grasscutter.net.proto.MichiaeMatsuriRemoveChallengeMarkNotifyOuterClass.MichiaeMatsuriRemoveChallengeMarkNotify.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MichiaeMatsuriRemoveChallengeMarkNotifyOuterClass.MichiaeMatsuriRemoveChallengeMarkNotify> markList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MichiaeMatsuriRemoveChallengeMarkNotifyOuterClass.MichiaeMatsuriRemoveChallengeMarkNotify.class);
       private void ensureMarkListIsMutable() {
         if (!markList_.isModifiable()) {
-          markList_ = makeMutableCopy(markList_);
+          markList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(markList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -811,7 +810,7 @@ public final class IMOOCCJCFMOOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllMarkList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MichiaeMatsuriRemoveChallengeMarkNotifyOuterClass.MichiaeMatsuriRemoveChallengeMarkNotify> values) {
         if (markListBuilder_ == null) {
-          markList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          markList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               markList_, values);
         } else {
           markListBuilder_.addAllMessages(values);
@@ -827,7 +826,7 @@ public final class IMOOCCJCFMOOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearMarkList() {
         if (markListBuilder_ == null) {
-          markList_ = emptyList(emu.grasscutter.net.proto.MichiaeMatsuriRemoveChallengeMarkNotifyOuterClass.MichiaeMatsuriRemoveChallengeMarkNotify.class);
+          markList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MichiaeMatsuriRemoveChallengeMarkNotifyOuterClass.MichiaeMatsuriRemoveChallengeMarkNotify.class);
         } else {
           markListBuilder_.clear();
         }
@@ -923,10 +922,10 @@ public final class IMOOCCJCFMOOuterClass extends com.google.protobuf.GeneratedFi
         return markListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList lGAKMFFLJNK_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList lGAKMFFLJNK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLGAKMFFLJNKIsMutable(int capacity) {
         if (!lGAKMFFLJNK_.isModifiable()) {
-          lGAKMFFLJNK_ = makeMutableCopy(lGAKMFFLJNK_, capacity);
+          lGAKMFFLJNK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lGAKMFFLJNK_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1001,7 +1000,7 @@ public final class IMOOCCJCFMOOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearLGAKMFFLJNK() {
-        lGAKMFFLJNK_ = emptyIntList();
+        lGAKMFFLJNK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

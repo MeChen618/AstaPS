@@ -109,7 +109,7 @@ public final class ChannelerSlabChallengeStageOuterClass extends com.google.prot
       super(builder);
     }
     private ChannelerSlabChallengeStage() {
-      challengeList_ = emptyList(emu.grasscutter.net.proto.ChannelerSlabChallengeOuterClass.ChannelerSlabChallenge.class);
+      challengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChannelerSlabChallengeOuterClass.ChannelerSlabChallenge.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -154,8 +154,8 @@ public final class ChannelerSlabChallengeStageOuterClass extends com.google.prot
     }
 
     public static final int CHALLENGE_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChannelerSlabChallengeOuterClass.ChannelerSlabChallenge> challengeList_ =
-        emptyList(emu.grasscutter.net.proto.ChannelerSlabChallengeOuterClass.ChannelerSlabChallenge.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChannelerSlabChallengeOuterClass.ChannelerSlabChallenge> challengeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChannelerSlabChallengeOuterClass.ChannelerSlabChallenge.class);
     /**
      * <code>repeated .ChannelerSlabChallenge challenge_list = 3;</code>
      */
@@ -509,7 +509,7 @@ public final class ChannelerSlabChallengeStageOuterClass extends com.google.prot
         stageId_ = 0;
         openTime_ = 0;
         if (challengeListBuilder_ == null) {
-          challengeList_ = emptyList(emu.grasscutter.net.proto.ChannelerSlabChallengeOuterClass.ChannelerSlabChallenge.class);
+          challengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChannelerSlabChallengeOuterClass.ChannelerSlabChallenge.class);
         } else {
           challengeList_ = null;
           challengeListBuilder_.clear();
@@ -574,7 +574,7 @@ public final class ChannelerSlabChallengeStageOuterClass extends com.google.prot
           challengeList_.makeImmutable();
           result.challengeList_ = challengeList_;
         } else {
-          result.challengeList_ = challengeListBuilder_.buildProtobufList();
+          result.challengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(challengeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -774,11 +774,11 @@ public final class ChannelerSlabChallengeStageOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChannelerSlabChallengeOuterClass.ChannelerSlabChallenge> challengeList_ =
-          emptyList(emu.grasscutter.net.proto.ChannelerSlabChallengeOuterClass.ChannelerSlabChallenge.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChannelerSlabChallengeOuterClass.ChannelerSlabChallenge> challengeList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChannelerSlabChallengeOuterClass.ChannelerSlabChallenge.class);
       private void ensureChallengeListIsMutable() {
         if (!challengeList_.isModifiable()) {
-          challengeList_ = makeMutableCopy(challengeList_);
+          challengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(challengeList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -896,7 +896,7 @@ public final class ChannelerSlabChallengeStageOuterClass extends com.google.prot
       public Builder addAllChallengeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ChannelerSlabChallengeOuterClass.ChannelerSlabChallenge> values) {
         if (challengeListBuilder_ == null) {
-          challengeList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          challengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               challengeList_, values);
         } else {
           challengeListBuilder_.addAllMessages(values);
@@ -912,7 +912,7 @@ public final class ChannelerSlabChallengeStageOuterClass extends com.google.prot
        */
       public Builder clearChallengeList() {
         if (challengeListBuilder_ == null) {
-          challengeList_ = emptyList(emu.grasscutter.net.proto.ChannelerSlabChallengeOuterClass.ChannelerSlabChallenge.class);
+          challengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChannelerSlabChallengeOuterClass.ChannelerSlabChallenge.class);
         } else {
           challengeListBuilder_.clear();
         }

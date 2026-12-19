@@ -92,7 +92,7 @@ public final class ActivityAcceptAllGiveGiftRspOuterClass extends com.google.pro
       super(builder);
     }
     private ActivityAcceptAllGiveGiftRsp() {
-      acceptGiftResultInfoList_ = emptyList(emu.grasscutter.net.proto.ActivityAcceptGiftResultInfoOuterClass.ActivityAcceptGiftResultInfo.class);
+      acceptGiftResultInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityAcceptGiftResultInfoOuterClass.ActivityAcceptGiftResultInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -126,8 +126,8 @@ public final class ActivityAcceptAllGiveGiftRspOuterClass extends com.google.pro
     }
 
     public static final int ACCEPT_GIFT_RESULT_INFO_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ActivityAcceptGiftResultInfoOuterClass.ActivityAcceptGiftResultInfo> acceptGiftResultInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ActivityAcceptGiftResultInfoOuterClass.ActivityAcceptGiftResultInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ActivityAcceptGiftResultInfoOuterClass.ActivityAcceptGiftResultInfo> acceptGiftResultInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityAcceptGiftResultInfoOuterClass.ActivityAcceptGiftResultInfo.class);
     /**
      * <code>repeated .ActivityAcceptGiftResultInfo accept_gift_result_info_list = 10;</code>
      */
@@ -415,7 +415,7 @@ public final class ActivityAcceptAllGiveGiftRspOuterClass extends com.google.pro
         bitField0_ = 0;
         retcode_ = 0;
         if (acceptGiftResultInfoListBuilder_ == null) {
-          acceptGiftResultInfoList_ = emptyList(emu.grasscutter.net.proto.ActivityAcceptGiftResultInfoOuterClass.ActivityAcceptGiftResultInfo.class);
+          acceptGiftResultInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityAcceptGiftResultInfoOuterClass.ActivityAcceptGiftResultInfo.class);
         } else {
           acceptGiftResultInfoList_ = null;
           acceptGiftResultInfoListBuilder_.clear();
@@ -465,7 +465,7 @@ public final class ActivityAcceptAllGiveGiftRspOuterClass extends com.google.pro
           acceptGiftResultInfoList_.makeImmutable();
           result.acceptGiftResultInfoList_ = acceptGiftResultInfoList_;
         } else {
-          result.acceptGiftResultInfoList_ = acceptGiftResultInfoListBuilder_.buildProtobufList();
+          result.acceptGiftResultInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(acceptGiftResultInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -618,11 +618,11 @@ public final class ActivityAcceptAllGiveGiftRspOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ActivityAcceptGiftResultInfoOuterClass.ActivityAcceptGiftResultInfo> acceptGiftResultInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ActivityAcceptGiftResultInfoOuterClass.ActivityAcceptGiftResultInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ActivityAcceptGiftResultInfoOuterClass.ActivityAcceptGiftResultInfo> acceptGiftResultInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityAcceptGiftResultInfoOuterClass.ActivityAcceptGiftResultInfo.class);
       private void ensureAcceptGiftResultInfoListIsMutable() {
         if (!acceptGiftResultInfoList_.isModifiable()) {
-          acceptGiftResultInfoList_ = makeMutableCopy(acceptGiftResultInfoList_);
+          acceptGiftResultInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(acceptGiftResultInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -740,7 +740,7 @@ public final class ActivityAcceptAllGiveGiftRspOuterClass extends com.google.pro
       public Builder addAllAcceptGiftResultInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ActivityAcceptGiftResultInfoOuterClass.ActivityAcceptGiftResultInfo> values) {
         if (acceptGiftResultInfoListBuilder_ == null) {
-          acceptGiftResultInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          acceptGiftResultInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               acceptGiftResultInfoList_, values);
         } else {
           acceptGiftResultInfoListBuilder_.addAllMessages(values);
@@ -756,7 +756,7 @@ public final class ActivityAcceptAllGiveGiftRspOuterClass extends com.google.pro
        */
       public Builder clearAcceptGiftResultInfoList() {
         if (acceptGiftResultInfoListBuilder_ == null) {
-          acceptGiftResultInfoList_ = emptyList(emu.grasscutter.net.proto.ActivityAcceptGiftResultInfoOuterClass.ActivityAcceptGiftResultInfo.class);
+          acceptGiftResultInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityAcceptGiftResultInfoOuterClass.ActivityAcceptGiftResultInfo.class);
         } else {
           acceptGiftResultInfoListBuilder_.clear();
         }

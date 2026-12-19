@@ -416,7 +416,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         super(builder);
       }
       private SystemHint() {
-        uidList_ = emptyIntList();
+        uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -439,9 +439,8 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
       private int bitField0_;
       public static final int UID_LIST_FIELD_NUMBER = 10;
-      @SuppressWarnings("serial")
-      private com.google.protobuf.Internal.IntList uidList_ =
-          emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList uidList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       /**
        * <code>repeated uint32 uid_list = 10;</code>
        * @return A list containing the uidList.
@@ -702,7 +701,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         public Builder clear() {
           super.clear();
           bitField0_ = 0;
-          uidList_ = emptyIntList();
+          uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
           type_ = 0;
           return this;
         }
@@ -838,10 +837,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         private int bitField0_;
 
-        private com.google.protobuf.Internal.IntList uidList_ = emptyIntList();
+        private emu.grasscutter.tools.protocol.SerializableIntList uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         private void ensureUidListIsMutable(int capacity) {
           if (!uidList_.isModifiable()) {
-            uidList_ = makeMutableCopy(uidList_, capacity);
+            uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(uidList_, capacity);
           }
           bitField0_ |= 0x00000001;
         }
@@ -916,7 +915,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
          * @return This builder for chaining.
          */
         public Builder clearUidList() {
-          uidList_ = emptyIntList();
+          uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
           bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
           return this;
@@ -7473,7 +7472,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         super(builder);
       }
       private _HallInvitation() {
-        eNPMACAGCAJ_ = emptyIntList();
+        eNPMACAGCAJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -7496,9 +7495,8 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
       private int bitField0_;
       public static final int ENPMACAGCAJ_FIELD_NUMBER = 1;
-      @SuppressWarnings("serial")
-      private com.google.protobuf.Internal.IntList eNPMACAGCAJ_ =
-          emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList eNPMACAGCAJ_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       /**
        * <code>repeated uint32 ENPMACAGCAJ = 1;</code>
        * @return A list containing the eNPMACAGCAJ.
@@ -7871,7 +7869,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         public Builder clear() {
           super.clear();
           bitField0_ = 0;
-          eNPMACAGCAJ_ = emptyIntList();
+          eNPMACAGCAJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
           dALJCGHNCCC_ = 0L;
           musicBasicId_ = 0;
           lGOFMKEPANA_ = 0L;
@@ -8072,10 +8070,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         private int bitField0_;
 
-        private com.google.protobuf.Internal.IntList eNPMACAGCAJ_ = emptyIntList();
+        private emu.grasscutter.tools.protocol.SerializableIntList eNPMACAGCAJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         private void ensureENPMACAGCAJIsMutable(int capacity) {
           if (!eNPMACAGCAJ_.isModifiable()) {
-            eNPMACAGCAJ_ = makeMutableCopy(eNPMACAGCAJ_, capacity);
+            eNPMACAGCAJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eNPMACAGCAJ_, capacity);
           }
           bitField0_ |= 0x00000001;
         }
@@ -8150,7 +8148,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
          * @return This builder for chaining.
          */
         public Builder clearENPMACAGCAJ() {
-          eNPMACAGCAJ_ = emptyIntList();
+          eNPMACAGCAJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
           bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
           return this;
@@ -8467,7 +8465,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         super(builder);
       }
       private _HallRecruitingInvitation() {
-        mAJMHCMFJLO_ = emptyIntList();
+        mAJMHCMFJLO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -8512,9 +8510,8 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
       }
 
       public static final int MAJMHCMFJLO_FIELD_NUMBER = 8;
-      @SuppressWarnings("serial")
-      private com.google.protobuf.Internal.IntList mAJMHCMFJLO_ =
-          emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mAJMHCMFJLO_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       /**
        * <code>repeated uint32 MAJMHCMFJLO = 8;</code>
        * @return A list containing the mAJMHCMFJLO.
@@ -8845,7 +8842,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           bitField0_ = 0;
           lFBDGLGBCDL_ = 0L;
           recruitmentTime_ = 0;
-          mAJMHCMFJLO_ = emptyIntList();
+          mAJMHCMFJLO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
           kJOFGGHELPM_ = 0;
           hOKNGPGNBGN_ = 0;
           oOPDKCGMKCA_ = 0L;
@@ -9095,10 +9092,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           return this;
         }
 
-        private com.google.protobuf.Internal.IntList mAJMHCMFJLO_ = emptyIntList();
+        private emu.grasscutter.tools.protocol.SerializableIntList mAJMHCMFJLO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         private void ensureMAJMHCMFJLOIsMutable(int capacity) {
           if (!mAJMHCMFJLO_.isModifiable()) {
-            mAJMHCMFJLO_ = makeMutableCopy(mAJMHCMFJLO_, capacity);
+            mAJMHCMFJLO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mAJMHCMFJLO_, capacity);
           }
           bitField0_ |= 0x00000004;
         }
@@ -9173,7 +9170,7 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
          * @return This builder for chaining.
          */
         public Builder clearMAJMHCMFJLO() {
-          mAJMHCMFJLO_ = emptyIntList();
+          mAJMHCMFJLO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
           bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
           return this;

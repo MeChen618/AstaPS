@@ -118,7 +118,7 @@ public final class BeyondLocalStructConfigDataOuterClass extends com.google.prot
     }
     private BeyondLocalStructConfigData() {
       oGJOPPGNLNL_ = 0;
-      aCKDBOMCOMP_ = emptyList(emu.grasscutter.net.proto.BeyondLocalStructMemberConfigDataOuterClass.BeyondLocalStructMemberConfigData.class);
+      aCKDBOMCOMP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalStructMemberConfigDataOuterClass.BeyondLocalStructMemberConfigData.class);
       structName_ = "";
     }
 
@@ -171,8 +171,8 @@ public final class BeyondLocalStructConfigDataOuterClass extends com.google.prot
     }
 
     public static final int ACKDBOMCOMP_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalStructMemberConfigDataOuterClass.BeyondLocalStructMemberConfigData> aCKDBOMCOMP_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalStructMemberConfigDataOuterClass.BeyondLocalStructMemberConfigData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalStructMemberConfigDataOuterClass.BeyondLocalStructMemberConfigData> aCKDBOMCOMP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalStructMemberConfigDataOuterClass.BeyondLocalStructMemberConfigData.class);
     /**
      * <code>repeated .BeyondLocalStructMemberConfigData ACKDBOMCOMP = 3;</code>
      */
@@ -538,7 +538,7 @@ public final class BeyondLocalStructConfigDataOuterClass extends com.google.prot
         structId_ = 0;
         oGJOPPGNLNL_ = 0;
         if (aCKDBOMCOMPBuilder_ == null) {
-          aCKDBOMCOMP_ = emptyList(emu.grasscutter.net.proto.BeyondLocalStructMemberConfigDataOuterClass.BeyondLocalStructMemberConfigData.class);
+          aCKDBOMCOMP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalStructMemberConfigDataOuterClass.BeyondLocalStructMemberConfigData.class);
         } else {
           aCKDBOMCOMP_ = null;
           aCKDBOMCOMPBuilder_.clear();
@@ -594,7 +594,7 @@ public final class BeyondLocalStructConfigDataOuterClass extends com.google.prot
           aCKDBOMCOMP_.makeImmutable();
           result.aCKDBOMCOMP_ = aCKDBOMCOMP_;
         } else {
-          result.aCKDBOMCOMP_ = aCKDBOMCOMPBuilder_.buildProtobufList();
+          result.aCKDBOMCOMP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aCKDBOMCOMPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -833,11 +833,11 @@ public final class BeyondLocalStructConfigDataOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalStructMemberConfigDataOuterClass.BeyondLocalStructMemberConfigData> aCKDBOMCOMP_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalStructMemberConfigDataOuterClass.BeyondLocalStructMemberConfigData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalStructMemberConfigDataOuterClass.BeyondLocalStructMemberConfigData> aCKDBOMCOMP_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalStructMemberConfigDataOuterClass.BeyondLocalStructMemberConfigData.class);
       private void ensureACKDBOMCOMPIsMutable() {
         if (!aCKDBOMCOMP_.isModifiable()) {
-          aCKDBOMCOMP_ = makeMutableCopy(aCKDBOMCOMP_);
+          aCKDBOMCOMP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aCKDBOMCOMP_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -955,7 +955,7 @@ public final class BeyondLocalStructConfigDataOuterClass extends com.google.prot
       public Builder addAllACKDBOMCOMP(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalStructMemberConfigDataOuterClass.BeyondLocalStructMemberConfigData> values) {
         if (aCKDBOMCOMPBuilder_ == null) {
-          aCKDBOMCOMP_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          aCKDBOMCOMP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               aCKDBOMCOMP_, values);
         } else {
           aCKDBOMCOMPBuilder_.addAllMessages(values);
@@ -971,7 +971,7 @@ public final class BeyondLocalStructConfigDataOuterClass extends com.google.prot
        */
       public Builder clearACKDBOMCOMP() {
         if (aCKDBOMCOMPBuilder_ == null) {
-          aCKDBOMCOMP_ = emptyList(emu.grasscutter.net.proto.BeyondLocalStructMemberConfigDataOuterClass.BeyondLocalStructMemberConfigData.class);
+          aCKDBOMCOMP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalStructMemberConfigDataOuterClass.BeyondLocalStructMemberConfigData.class);
         } else {
           aCKDBOMCOMPBuilder_.clear();
         }

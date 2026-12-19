@@ -114,7 +114,7 @@ public final class DLIKOBHDLMFOuterClass extends com.google.protobuf.GeneratedFi
       cNIIHIHBPPE_ = 0;
       status_ = 0;
       mCDDHOOHFGL_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -197,7 +197,7 @@ public final class DLIKOBHDLMFOuterClass extends com.google.protobuf.GeneratedFi
     public static final int MCDDHOOHFGL_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList mCDDHOOHFGL_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
     /**
      * <code>repeated string MCDDHOOHFGL = 5;</code>
      * @return A list containing the mCDDHOOHFGL.
@@ -481,7 +481,7 @@ public final class DLIKOBHDLMFOuterClass extends com.google.protobuf.GeneratedFi
         status_ = 0;
         mIAPLCNKADJ_ = 0L;
         mCDDHOOHFGL_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         return this;
       }
 
@@ -808,7 +808,7 @@ public final class DLIKOBHDLMFOuterClass extends com.google.protobuf.GeneratedFi
       }
 
       private com.google.protobuf.LazyStringArrayList mCDDHOOHFGL_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
       private void ensureMCDDHOOHFGLIsMutable() {
         if (!mCDDHOOHFGL_.isModifiable()) {
           mCDDHOOHFGL_ = new com.google.protobuf.LazyStringArrayList(mCDDHOOHFGL_);
@@ -897,7 +897,7 @@ public final class DLIKOBHDLMFOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearMCDDHOOHFGL() {
         mCDDHOOHFGL_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000010);;
         onChanged();
         return this;

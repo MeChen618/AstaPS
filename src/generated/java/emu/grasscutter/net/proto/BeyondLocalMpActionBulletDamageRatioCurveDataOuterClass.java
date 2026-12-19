@@ -76,7 +76,7 @@ public final class BeyondLocalMpActionBulletDamageRatioCurveDataOuterClass exten
       super(builder);
     }
     private BeyondLocalMpActionBulletDamageRatioCurveData() {
-      lODOIBJKJCH_ = emptyList(emu.grasscutter.net.proto.BeyondLocalMpActionBulletDamageRatioNodeDataOuterClass.BeyondLocalMpActionBulletDamageRatioNodeData.class);
+      lODOIBJKJCH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMpActionBulletDamageRatioNodeDataOuterClass.BeyondLocalMpActionBulletDamageRatioNodeData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalMpActionBulletDamageRatioCurveDataOuterClass exten
 
     private int bitField0_;
     public static final int LODOIBJKJCH_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalMpActionBulletDamageRatioNodeDataOuterClass.BeyondLocalMpActionBulletDamageRatioNodeData> lODOIBJKJCH_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalMpActionBulletDamageRatioNodeDataOuterClass.BeyondLocalMpActionBulletDamageRatioNodeData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalMpActionBulletDamageRatioNodeDataOuterClass.BeyondLocalMpActionBulletDamageRatioNodeData> lODOIBJKJCH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMpActionBulletDamageRatioNodeDataOuterClass.BeyondLocalMpActionBulletDamageRatioNodeData.class);
     /**
      * <code>repeated .BeyondLocalMpActionBulletDamageRatioNodeData LODOIBJKJCH = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalMpActionBulletDamageRatioCurveDataOuterClass exten
         super.clear();
         bitField0_ = 0;
         if (lODOIBJKJCHBuilder_ == null) {
-          lODOIBJKJCH_ = emptyList(emu.grasscutter.net.proto.BeyondLocalMpActionBulletDamageRatioNodeDataOuterClass.BeyondLocalMpActionBulletDamageRatioNodeData.class);
+          lODOIBJKJCH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMpActionBulletDamageRatioNodeDataOuterClass.BeyondLocalMpActionBulletDamageRatioNodeData.class);
         } else {
           lODOIBJKJCH_ = null;
           lODOIBJKJCHBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalMpActionBulletDamageRatioCurveDataOuterClass exten
           lODOIBJKJCH_.makeImmutable();
           result.lODOIBJKJCH_ = lODOIBJKJCH_;
         } else {
-          result.lODOIBJKJCH_ = lODOIBJKJCHBuilder_.buildProtobufList();
+          result.lODOIBJKJCH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lODOIBJKJCHBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalMpActionBulletDamageRatioCurveDataOuterClass exten
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalMpActionBulletDamageRatioNodeDataOuterClass.BeyondLocalMpActionBulletDamageRatioNodeData> lODOIBJKJCH_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalMpActionBulletDamageRatioNodeDataOuterClass.BeyondLocalMpActionBulletDamageRatioNodeData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalMpActionBulletDamageRatioNodeDataOuterClass.BeyondLocalMpActionBulletDamageRatioNodeData> lODOIBJKJCH_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMpActionBulletDamageRatioNodeDataOuterClass.BeyondLocalMpActionBulletDamageRatioNodeData.class);
       private void ensureLODOIBJKJCHIsMutable() {
         if (!lODOIBJKJCH_.isModifiable()) {
-          lODOIBJKJCH_ = makeMutableCopy(lODOIBJKJCH_);
+          lODOIBJKJCH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lODOIBJKJCH_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalMpActionBulletDamageRatioCurveDataOuterClass exten
       public Builder addAllLODOIBJKJCH(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalMpActionBulletDamageRatioNodeDataOuterClass.BeyondLocalMpActionBulletDamageRatioNodeData> values) {
         if (lODOIBJKJCHBuilder_ == null) {
-          lODOIBJKJCH_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          lODOIBJKJCH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               lODOIBJKJCH_, values);
         } else {
           lODOIBJKJCHBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalMpActionBulletDamageRatioCurveDataOuterClass exten
        */
       public Builder clearLODOIBJKJCH() {
         if (lODOIBJKJCHBuilder_ == null) {
-          lODOIBJKJCH_ = emptyList(emu.grasscutter.net.proto.BeyondLocalMpActionBulletDamageRatioNodeDataOuterClass.BeyondLocalMpActionBulletDamageRatioNodeData.class);
+          lODOIBJKJCH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMpActionBulletDamageRatioNodeDataOuterClass.BeyondLocalMpActionBulletDamageRatioNodeData.class);
         } else {
           lODOIBJKJCHBuilder_.clear();
         }

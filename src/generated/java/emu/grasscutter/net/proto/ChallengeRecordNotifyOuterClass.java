@@ -86,7 +86,7 @@ public final class ChallengeRecordNotifyOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private ChallengeRecordNotify() {
-      challengeRecordList_ = emptyList(emu.grasscutter.net.proto.ChallengeRecordOuterClass.ChallengeRecord.class);
+      challengeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChallengeRecordOuterClass.ChallengeRecord.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,8 +109,8 @@ public final class ChallengeRecordNotifyOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int CHALLENGE_RECORD_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChallengeRecordOuterClass.ChallengeRecord> challengeRecordList_ =
-        emptyList(emu.grasscutter.net.proto.ChallengeRecordOuterClass.ChallengeRecord.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChallengeRecordOuterClass.ChallengeRecord> challengeRecordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChallengeRecordOuterClass.ChallengeRecord.class);
     /**
      * <code>repeated .ChallengeRecord challenge_record_list = 7;</code>
      */
@@ -386,7 +386,7 @@ public final class ChallengeRecordNotifyOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         if (challengeRecordListBuilder_ == null) {
-          challengeRecordList_ = emptyList(emu.grasscutter.net.proto.ChallengeRecordOuterClass.ChallengeRecord.class);
+          challengeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChallengeRecordOuterClass.ChallengeRecord.class);
         } else {
           challengeRecordList_ = null;
           challengeRecordListBuilder_.clear();
@@ -432,7 +432,7 @@ public final class ChallengeRecordNotifyOuterClass extends com.google.protobuf.G
           challengeRecordList_.makeImmutable();
           result.challengeRecordList_ = challengeRecordList_;
         } else {
-          result.challengeRecordList_ = challengeRecordListBuilder_.buildProtobufList();
+          result.challengeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(challengeRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -545,11 +545,11 @@ public final class ChallengeRecordNotifyOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChallengeRecordOuterClass.ChallengeRecord> challengeRecordList_ =
-          emptyList(emu.grasscutter.net.proto.ChallengeRecordOuterClass.ChallengeRecord.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChallengeRecordOuterClass.ChallengeRecord> challengeRecordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChallengeRecordOuterClass.ChallengeRecord.class);
       private void ensureChallengeRecordListIsMutable() {
         if (!challengeRecordList_.isModifiable()) {
-          challengeRecordList_ = makeMutableCopy(challengeRecordList_);
+          challengeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(challengeRecordList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -667,7 +667,7 @@ public final class ChallengeRecordNotifyOuterClass extends com.google.protobuf.G
       public Builder addAllChallengeRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ChallengeRecordOuterClass.ChallengeRecord> values) {
         if (challengeRecordListBuilder_ == null) {
-          challengeRecordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          challengeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               challengeRecordList_, values);
         } else {
           challengeRecordListBuilder_.addAllMessages(values);
@@ -683,7 +683,7 @@ public final class ChallengeRecordNotifyOuterClass extends com.google.protobuf.G
        */
       public Builder clearChallengeRecordList() {
         if (challengeRecordListBuilder_ == null) {
-          challengeRecordList_ = emptyList(emu.grasscutter.net.proto.ChallengeRecordOuterClass.ChallengeRecord.class);
+          challengeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChallengeRecordOuterClass.ChallengeRecord.class);
         } else {
           challengeRecordListBuilder_.clear();
         }

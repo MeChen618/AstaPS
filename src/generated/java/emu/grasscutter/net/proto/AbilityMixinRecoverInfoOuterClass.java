@@ -213,10 +213,10 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
       super(builder);
     }
     private AbilityMixinRecoverInfo() {
-      dataList_ = emptyIntList();
-      massivePropList_ = emptyList(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class);
+      dataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      massivePropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class);
       gFLEBPMKNPO_ = 0;
-      lONCAPACFOO_ = emptyFloatList();
+      lONCAPACFOO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -332,9 +332,8 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
     }
 
     public static final int DATA_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList dataList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList dataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 data_list = 4;</code>
      * @return A list containing the dataList.
@@ -362,8 +361,8 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
     private int dataListMemoizedSerializedSize = -1;
 
     public static final int MASSIVE_PROP_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo> massivePropList_ =
-        emptyList(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo> massivePropList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class);
     /**
      * <code>repeated .MassivePropSyncInfo massive_prop_list = 6;</code>
      */
@@ -533,9 +532,8 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
     }
 
     public static final int LONCAPACFOO_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.FloatList lONCAPACFOO_ =
-        emptyFloatList();
+    private emu.grasscutter.tools.protocol.SerializableFloatList lONCAPACFOO_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
     /**
      * <code>repeated float LONCAPACFOO = 11;</code>
      * @return A list containing the lONCAPACFOO.
@@ -1041,9 +1039,9 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         localId_ = 0;
-        dataList_ = emptyIntList();
+        dataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (massivePropListBuilder_ == null) {
-          massivePropList_ = emptyList(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class);
+          massivePropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class);
         } else {
           massivePropList_ = null;
           massivePropListBuilder_.clear();
@@ -1065,7 +1063,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
           aDJJFCGAMPOBuilder_ = null;
         }
         gFLEBPMKNPO_ = 0;
-        lONCAPACFOO_ = emptyFloatList();
+        lONCAPACFOO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
         if (drawPlayInfoBuilder_ != null) {
           drawPlayInfoBuilder_.clear();
         }
@@ -1140,7 +1138,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
           massivePropList_.makeImmutable();
           result.massivePropList_ = massivePropList_;
         } else {
-          result.massivePropList_ = massivePropListBuilder_.buildProtobufList();
+          result.massivePropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(massivePropListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -1462,10 +1460,10 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList dataList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList dataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDataListIsMutable(int capacity) {
         if (!dataList_.isModifiable()) {
-          dataList_ = makeMutableCopy(dataList_, capacity);
+          dataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dataList_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1540,17 +1538,17 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearDataList() {
-        dataList_ = emptyIntList();
+        dataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo> massivePropList_ =
-          emptyList(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo> massivePropList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class);
       private void ensureMassivePropListIsMutable() {
         if (!massivePropList_.isModifiable()) {
-          massivePropList_ = makeMutableCopy(massivePropList_);
+          massivePropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(massivePropList_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1668,7 +1666,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
       public Builder addAllMassivePropList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo> values) {
         if (massivePropListBuilder_ == null) {
-          massivePropList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          massivePropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               massivePropList_, values);
         } else {
           massivePropListBuilder_.addAllMessages(values);
@@ -1684,7 +1682,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
        */
       public Builder clearMassivePropList() {
         if (massivePropListBuilder_ == null) {
-          massivePropList_ = emptyList(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class);
+          massivePropList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class);
         } else {
           massivePropListBuilder_.clear();
         }
@@ -2216,10 +2214,10 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.FloatList lONCAPACFOO_ = emptyFloatList();
+      private emu.grasscutter.tools.protocol.SerializableFloatList lONCAPACFOO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
       private void ensureLONCAPACFOOIsMutable(int capacity) {
         if (!lONCAPACFOO_.isModifiable()) {
-          lONCAPACFOO_ = makeMutableCopy(lONCAPACFOO_, capacity);
+          lONCAPACFOO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lONCAPACFOO_, capacity);
         }
         bitField0_ |= 0x00000080;
       }
@@ -2294,7 +2292,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearLONCAPACFOO() {
-        lONCAPACFOO_ = emptyFloatList();
+        lONCAPACFOO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
         bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;

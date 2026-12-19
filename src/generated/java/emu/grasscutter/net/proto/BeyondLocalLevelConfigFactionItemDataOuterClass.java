@@ -152,10 +152,10 @@ public final class BeyondLocalLevelConfigFactionItemDataOuterClass extends com.g
     private BeyondLocalLevelConfigFactionItemData() {
       factionName_ = "";
       iconName_ = "";
-      pBOEJIGGPOM_ = emptyIntList();
-      fOPMHILINBP_ = emptyIntList();
-      friendList_ = emptyIntList();
-      mCKHFLCBIPA_ = emptyIntList();
+      pBOEJIGGPOM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      fOPMHILINBP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      friendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      mCKHFLCBIPA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -267,9 +267,8 @@ public final class BeyondLocalLevelConfigFactionItemDataOuterClass extends com.g
     }
 
     public static final int PBOEJIGGPOM_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pBOEJIGGPOM_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList pBOEJIGGPOM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 PBOEJIGGPOM = 4;</code>
      * @return A list containing the pBOEJIGGPOM.
@@ -297,9 +296,8 @@ public final class BeyondLocalLevelConfigFactionItemDataOuterClass extends com.g
     private int pBOEJIGGPOMMemoizedSerializedSize = -1;
 
     public static final int FOPMHILINBP_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fOPMHILINBP_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fOPMHILINBP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 FOPMHILINBP = 11;</code>
      * @return A list containing the fOPMHILINBP.
@@ -327,9 +325,8 @@ public final class BeyondLocalLevelConfigFactionItemDataOuterClass extends com.g
     private int fOPMHILINBPMemoizedSerializedSize = -1;
 
     public static final int FRIEND_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList friendList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList friendList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 friend_list = 12;</code>
      * @return A list containing the friendList.
@@ -357,9 +354,8 @@ public final class BeyondLocalLevelConfigFactionItemDataOuterClass extends com.g
     private int friendListMemoizedSerializedSize = -1;
 
     public static final int MCKHFLCBIPA_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mCKHFLCBIPA_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mCKHFLCBIPA_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 MCKHFLCBIPA = 13;</code>
      * @return A list containing the mCKHFLCBIPA.
@@ -713,10 +709,10 @@ public final class BeyondLocalLevelConfigFactionItemDataOuterClass extends com.g
         factionName_ = "";
         factionId_ = 0;
         iconName_ = "";
-        pBOEJIGGPOM_ = emptyIntList();
-        fOPMHILINBP_ = emptyIntList();
-        friendList_ = emptyIntList();
-        mCKHFLCBIPA_ = emptyIntList();
+        pBOEJIGGPOM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        fOPMHILINBP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        friendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        mCKHFLCBIPA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -1151,10 +1147,10 @@ public final class BeyondLocalLevelConfigFactionItemDataOuterClass extends com.g
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList pBOEJIGGPOM_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList pBOEJIGGPOM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePBOEJIGGPOMIsMutable(int capacity) {
         if (!pBOEJIGGPOM_.isModifiable()) {
-          pBOEJIGGPOM_ = makeMutableCopy(pBOEJIGGPOM_, capacity);
+          pBOEJIGGPOM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pBOEJIGGPOM_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1229,16 +1225,16 @@ public final class BeyondLocalLevelConfigFactionItemDataOuterClass extends com.g
        * @return This builder for chaining.
        */
       public Builder clearPBOEJIGGPOM() {
-        pBOEJIGGPOM_ = emptyIntList();
+        pBOEJIGGPOM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList fOPMHILINBP_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fOPMHILINBP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFOPMHILINBPIsMutable(int capacity) {
         if (!fOPMHILINBP_.isModifiable()) {
-          fOPMHILINBP_ = makeMutableCopy(fOPMHILINBP_, capacity);
+          fOPMHILINBP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fOPMHILINBP_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1313,16 +1309,16 @@ public final class BeyondLocalLevelConfigFactionItemDataOuterClass extends com.g
        * @return This builder for chaining.
        */
       public Builder clearFOPMHILINBP() {
-        fOPMHILINBP_ = emptyIntList();
+        fOPMHILINBP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList friendList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList friendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFriendListIsMutable(int capacity) {
         if (!friendList_.isModifiable()) {
-          friendList_ = makeMutableCopy(friendList_, capacity);
+          friendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(friendList_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1397,16 +1393,16 @@ public final class BeyondLocalLevelConfigFactionItemDataOuterClass extends com.g
        * @return This builder for chaining.
        */
       public Builder clearFriendList() {
-        friendList_ = emptyIntList();
+        friendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList mCKHFLCBIPA_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mCKHFLCBIPA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMCKHFLCBIPAIsMutable(int capacity) {
         if (!mCKHFLCBIPA_.isModifiable()) {
-          mCKHFLCBIPA_ = makeMutableCopy(mCKHFLCBIPA_, capacity);
+          mCKHFLCBIPA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mCKHFLCBIPA_, capacity);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1481,7 +1477,7 @@ public final class BeyondLocalLevelConfigFactionItemDataOuterClass extends com.g
        * @return This builder for chaining.
        */
       public Builder clearMCKHFLCBIPA() {
-        mCKHFLCBIPA_ = emptyIntList();
+        mCKHFLCBIPA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;

@@ -85,7 +85,7 @@ public final class SetUpAvatarTeamReqOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private SetUpAvatarTeamReq() {
-      avatarTeamGuidList_ = emptyLongList();
+      avatarTeamGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -119,9 +119,8 @@ public final class SetUpAvatarTeamReqOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int AVATAR_TEAM_GUID_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList avatarTeamGuidList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList avatarTeamGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 avatar_team_guid_list = 8;</code>
      * @return A list containing the avatarTeamGuidList.
@@ -399,7 +398,7 @@ public final class SetUpAvatarTeamReqOuterClass extends com.google.protobuf.Gene
         super.clear();
         bitField0_ = 0;
         curAvatarGuid_ = 0L;
-        avatarTeamGuidList_ = emptyLongList();
+        avatarTeamGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         teamId_ = 0;
         return this;
       }
@@ -579,10 +578,10 @@ public final class SetUpAvatarTeamReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList avatarTeamGuidList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList avatarTeamGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureAvatarTeamGuidListIsMutable(int capacity) {
         if (!avatarTeamGuidList_.isModifiable()) {
-          avatarTeamGuidList_ = makeMutableCopy(avatarTeamGuidList_, capacity);
+          avatarTeamGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarTeamGuidList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -657,7 +656,7 @@ public final class SetUpAvatarTeamReqOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearAvatarTeamGuidList() {
-        avatarTeamGuidList_ = emptyLongList();
+        avatarTeamGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

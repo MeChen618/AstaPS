@@ -80,7 +80,7 @@ public final class CityReputationDataNotifyOuterClass extends com.google.protobu
       super(builder);
     }
     private CityReputationDataNotify() {
-      simpleInfoList_ = emptyList(emu.grasscutter.net.proto.CityReputationSimpleInfoOuterClass.CityReputationSimpleInfo.class);
+      simpleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CityReputationSimpleInfoOuterClass.CityReputationSimpleInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class CityReputationDataNotifyOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int SIMPLE_INFO_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CityReputationSimpleInfoOuterClass.CityReputationSimpleInfo> simpleInfoList_ =
-        emptyList(emu.grasscutter.net.proto.CityReputationSimpleInfoOuterClass.CityReputationSimpleInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CityReputationSimpleInfoOuterClass.CityReputationSimpleInfo> simpleInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CityReputationSimpleInfoOuterClass.CityReputationSimpleInfo.class);
     /**
      * <code>repeated .CityReputationSimpleInfo simple_info_list = 3;</code>
      */
@@ -358,7 +358,7 @@ public final class CityReputationDataNotifyOuterClass extends com.google.protobu
         super.clear();
         bitField0_ = 0;
         if (simpleInfoListBuilder_ == null) {
-          simpleInfoList_ = emptyList(emu.grasscutter.net.proto.CityReputationSimpleInfoOuterClass.CityReputationSimpleInfo.class);
+          simpleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CityReputationSimpleInfoOuterClass.CityReputationSimpleInfo.class);
         } else {
           simpleInfoList_ = null;
           simpleInfoListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class CityReputationDataNotifyOuterClass extends com.google.protobu
           simpleInfoList_.makeImmutable();
           result.simpleInfoList_ = simpleInfoList_;
         } else {
-          result.simpleInfoList_ = simpleInfoListBuilder_.buildProtobufList();
+          result.simpleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(simpleInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class CityReputationDataNotifyOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CityReputationSimpleInfoOuterClass.CityReputationSimpleInfo> simpleInfoList_ =
-          emptyList(emu.grasscutter.net.proto.CityReputationSimpleInfoOuterClass.CityReputationSimpleInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CityReputationSimpleInfoOuterClass.CityReputationSimpleInfo> simpleInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CityReputationSimpleInfoOuterClass.CityReputationSimpleInfo.class);
       private void ensureSimpleInfoListIsMutable() {
         if (!simpleInfoList_.isModifiable()) {
-          simpleInfoList_ = makeMutableCopy(simpleInfoList_);
+          simpleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(simpleInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class CityReputationDataNotifyOuterClass extends com.google.protobu
       public Builder addAllSimpleInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CityReputationSimpleInfoOuterClass.CityReputationSimpleInfo> values) {
         if (simpleInfoListBuilder_ == null) {
-          simpleInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          simpleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               simpleInfoList_, values);
         } else {
           simpleInfoListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class CityReputationDataNotifyOuterClass extends com.google.protobu
        */
       public Builder clearSimpleInfoList() {
         if (simpleInfoListBuilder_ == null) {
-          simpleInfoList_ = emptyList(emu.grasscutter.net.proto.CityReputationSimpleInfoOuterClass.CityReputationSimpleInfo.class);
+          simpleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CityReputationSimpleInfoOuterClass.CityReputationSimpleInfo.class);
         } else {
           simpleInfoListBuilder_.clear();
         }

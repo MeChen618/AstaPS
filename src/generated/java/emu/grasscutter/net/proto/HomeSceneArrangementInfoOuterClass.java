@@ -274,10 +274,10 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       super(builder);
     }
     private HomeSceneArrangementInfo() {
-      mIACKHOKGAM_ = emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
-      kDJKDGOCICI_ = emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
-      blockArrangementInfoList_ = emptyList(emu.grasscutter.net.proto.HomeBlockArrangementInfoOuterClass.HomeBlockArrangementInfo.class);
-      blockPlacePosList_ = emptyList(emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.class);
+      mIACKHOKGAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
+      kDJKDGOCICI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
+      blockArrangementInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeBlockArrangementInfoOuterClass.HomeBlockArrangementInfo.class);
+      blockPlacePosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -367,8 +367,8 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
     }
 
     public static final int MIACKHOKGAM_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> mIACKHOKGAM_ =
-        emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> mIACKHOKGAM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
     /**
      * <code>repeated .HomeFurnitureData MIACKHOKGAM = 5;</code>
      */
@@ -463,8 +463,8 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
     }
 
     public static final int KDJKDGOCICI_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> kDJKDGOCICI_ =
-        emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> kDJKDGOCICI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
     /**
      * <code>repeated .HomeFurnitureData KDJKDGOCICI = 9;</code>
      */
@@ -638,8 +638,8 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
     }
 
     public static final int BLOCK_ARRANGEMENT_INFO_LIST_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeBlockArrangementInfoOuterClass.HomeBlockArrangementInfo> blockArrangementInfoList_ =
-        emptyList(emu.grasscutter.net.proto.HomeBlockArrangementInfoOuterClass.HomeBlockArrangementInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeBlockArrangementInfoOuterClass.HomeBlockArrangementInfo> blockArrangementInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeBlockArrangementInfoOuterClass.HomeBlockArrangementInfo.class);
     /**
      * <code>repeated .HomeBlockArrangementInfo block_arrangement_info_list = 15;</code>
      */
@@ -689,8 +689,8 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
     }
 
     public static final int BLOCK_PLACE_POS_LIST_FIELD_NUMBER = 624;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo> blockPlacePosList_ =
-        emptyList(emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo> blockPlacePosList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.class);
     /**
      * <code>repeated .HomeBlockPlaceInfo block_place_pos_list = 624;</code>
      */
@@ -1209,7 +1209,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
         sceneId_ = 0;
         if (mIACKHOKGAMBuilder_ == null) {
-          mIACKHOKGAM_ = emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
+          mIACKHOKGAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
         } else {
           mIACKHOKGAM_ = null;
           mIACKHOKGAMBuilder_.clear();
@@ -1222,7 +1222,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
           jLGFNAEABOABuilder_ = null;
         }
         if (kDJKDGOCICIBuilder_ == null) {
-          kDJKDGOCICI_ = emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
+          kDJKDGOCICI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
         } else {
           kDJKDGOCICI_ = null;
           kDJKDGOCICIBuilder_.clear();
@@ -1246,14 +1246,14 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         }
         bgmId_ = 0;
         if (blockArrangementInfoListBuilder_ == null) {
-          blockArrangementInfoList_ = emptyList(emu.grasscutter.net.proto.HomeBlockArrangementInfoOuterClass.HomeBlockArrangementInfo.class);
+          blockArrangementInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeBlockArrangementInfoOuterClass.HomeBlockArrangementInfo.class);
         } else {
           blockArrangementInfoList_ = null;
           blockArrangementInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00004000);;
         if (blockPlacePosListBuilder_ == null) {
-          blockPlacePosList_ = emptyList(emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.class);
+          blockPlacePosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.class);
         } else {
           blockPlacePosList_ = null;
           blockPlacePosListBuilder_.clear();
@@ -1351,7 +1351,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
           mIACKHOKGAM_.makeImmutable();
           result.mIACKHOKGAM_ = mIACKHOKGAM_;
         } else {
-          result.mIACKHOKGAM_ = mIACKHOKGAMBuilder_.buildProtobufList();
+          result.mIACKHOKGAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mIACKHOKGAMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
@@ -1363,7 +1363,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
           kDJKDGOCICI_.makeImmutable();
           result.kDJKDGOCICI_ = kDJKDGOCICI_;
         } else {
-          result.kDJKDGOCICI_ = kDJKDGOCICIBuilder_.buildProtobufList();
+          result.kDJKDGOCICI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kDJKDGOCICIBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
@@ -1379,7 +1379,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
           blockArrangementInfoList_.makeImmutable();
           result.blockArrangementInfoList_ = blockArrangementInfoList_;
         } else {
-          result.blockArrangementInfoList_ = blockArrangementInfoListBuilder_.buildProtobufList();
+          result.blockArrangementInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(blockArrangementInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00008000) != 0)) {
@@ -1387,7 +1387,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
           blockPlacePosList_.makeImmutable();
           result.blockPlacePosList_ = blockPlacePosList_;
         } else {
-          result.blockPlacePosList_ = blockPlacePosListBuilder_.buildProtobufList();
+          result.blockPlacePosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(blockPlacePosListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1928,11 +1928,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> mIACKHOKGAM_ =
-          emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> mIACKHOKGAM_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
       private void ensureMIACKHOKGAMIsMutable() {
         if (!mIACKHOKGAM_.isModifiable()) {
-          mIACKHOKGAM_ = makeMutableCopy(mIACKHOKGAM_);
+          mIACKHOKGAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mIACKHOKGAM_);
         }
         bitField0_ |= 0x00000200;
       }
@@ -2050,7 +2050,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       public Builder addAllMIACKHOKGAM(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> values) {
         if (mIACKHOKGAMBuilder_ == null) {
-          mIACKHOKGAM_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          mIACKHOKGAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               mIACKHOKGAM_, values);
         } else {
           mIACKHOKGAMBuilder_.addAllMessages(values);
@@ -2066,7 +2066,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
        */
       public Builder clearMIACKHOKGAM() {
         if (mIACKHOKGAMBuilder_ == null) {
-          mIACKHOKGAM_ = emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
+          mIACKHOKGAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
         } else {
           mIACKHOKGAMBuilder_.clear();
         }
@@ -2322,11 +2322,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         bitField0_ |= 0x00000002;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> kDJKDGOCICI_ =
-          emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> kDJKDGOCICI_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
       private void ensureKDJKDGOCICIIsMutable() {
         if (!kDJKDGOCICI_.isModifiable()) {
-          kDJKDGOCICI_ = makeMutableCopy(kDJKDGOCICI_);
+          kDJKDGOCICI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kDJKDGOCICI_);
         }
         bitField0_ |= 0x00000800;
       }
@@ -2444,7 +2444,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       public Builder addAllKDJKDGOCICI(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData> values) {
         if (kDJKDGOCICIBuilder_ == null) {
-          kDJKDGOCICI_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          kDJKDGOCICI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               kDJKDGOCICI_, values);
         } else {
           kDJKDGOCICIBuilder_.addAllMessages(values);
@@ -2460,7 +2460,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
        */
       public Builder clearKDJKDGOCICI() {
         if (kDJKDGOCICIBuilder_ == null) {
-          kDJKDGOCICI_ = emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
+          kDJKDGOCICI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeFurnitureDataOuterClass.HomeFurnitureData.class);
         } else {
           kDJKDGOCICIBuilder_.clear();
         }
@@ -3004,11 +3004,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeBlockArrangementInfoOuterClass.HomeBlockArrangementInfo> blockArrangementInfoList_ =
-          emptyList(emu.grasscutter.net.proto.HomeBlockArrangementInfoOuterClass.HomeBlockArrangementInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeBlockArrangementInfoOuterClass.HomeBlockArrangementInfo> blockArrangementInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeBlockArrangementInfoOuterClass.HomeBlockArrangementInfo.class);
       private void ensureBlockArrangementInfoListIsMutable() {
         if (!blockArrangementInfoList_.isModifiable()) {
-          blockArrangementInfoList_ = makeMutableCopy(blockArrangementInfoList_);
+          blockArrangementInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(blockArrangementInfoList_);
         }
         bitField0_ |= 0x00004000;
       }
@@ -3126,7 +3126,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       public Builder addAllBlockArrangementInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeBlockArrangementInfoOuterClass.HomeBlockArrangementInfo> values) {
         if (blockArrangementInfoListBuilder_ == null) {
-          blockArrangementInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          blockArrangementInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               blockArrangementInfoList_, values);
         } else {
           blockArrangementInfoListBuilder_.addAllMessages(values);
@@ -3142,7 +3142,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
        */
       public Builder clearBlockArrangementInfoList() {
         if (blockArrangementInfoListBuilder_ == null) {
-          blockArrangementInfoList_ = emptyList(emu.grasscutter.net.proto.HomeBlockArrangementInfoOuterClass.HomeBlockArrangementInfo.class);
+          blockArrangementInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeBlockArrangementInfoOuterClass.HomeBlockArrangementInfo.class);
         } else {
           blockArrangementInfoListBuilder_.clear();
         }
@@ -3238,11 +3238,11 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
         return blockArrangementInfoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo> blockPlacePosList_ =
-          emptyList(emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo> blockPlacePosList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.class);
       private void ensureBlockPlacePosListIsMutable() {
         if (!blockPlacePosList_.isModifiable()) {
-          blockPlacePosList_ = makeMutableCopy(blockPlacePosList_);
+          blockPlacePosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(blockPlacePosList_);
         }
         bitField0_ |= 0x00008000;
       }
@@ -3360,7 +3360,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
       public Builder addAllBlockPlacePosList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo> values) {
         if (blockPlacePosListBuilder_ == null) {
-          blockPlacePosList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          blockPlacePosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               blockPlacePosList_, values);
         } else {
           blockPlacePosListBuilder_.addAllMessages(values);
@@ -3376,7 +3376,7 @@ public final class HomeSceneArrangementInfoOuterClass extends com.google.protobu
        */
       public Builder clearBlockPlacePosList() {
         if (blockPlacePosListBuilder_ == null) {
-          blockPlacePosList_ = emptyList(emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.class);
+          blockPlacePosList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeBlockPlaceInfoOuterClass.HomeBlockPlaceInfo.class);
         } else {
           blockPlacePosListBuilder_.clear();
         }

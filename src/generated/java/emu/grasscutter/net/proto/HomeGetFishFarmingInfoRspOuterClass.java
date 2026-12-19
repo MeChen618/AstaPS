@@ -86,7 +86,7 @@ public final class HomeGetFishFarmingInfoRspOuterClass extends com.google.protob
       super(builder);
     }
     private HomeGetFishFarmingInfoRsp() {
-      fishFarmingInfoList_ = emptyList(emu.grasscutter.net.proto.HomeFishFarmingInfoOuterClass.HomeFishFarmingInfo.class);
+      fishFarmingInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeFishFarmingInfoOuterClass.HomeFishFarmingInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,8 +109,8 @@ public final class HomeGetFishFarmingInfoRspOuterClass extends com.google.protob
 
     private int bitField0_;
     public static final int FISH_FARMING_INFO_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeFishFarmingInfoOuterClass.HomeFishFarmingInfo> fishFarmingInfoList_ =
-        emptyList(emu.grasscutter.net.proto.HomeFishFarmingInfoOuterClass.HomeFishFarmingInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeFishFarmingInfoOuterClass.HomeFishFarmingInfo> fishFarmingInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeFishFarmingInfoOuterClass.HomeFishFarmingInfo.class);
     /**
      * <code>repeated .HomeFishFarmingInfo fish_farming_info_list = 8;</code>
      */
@@ -386,7 +386,7 @@ public final class HomeGetFishFarmingInfoRspOuterClass extends com.google.protob
         super.clear();
         bitField0_ = 0;
         if (fishFarmingInfoListBuilder_ == null) {
-          fishFarmingInfoList_ = emptyList(emu.grasscutter.net.proto.HomeFishFarmingInfoOuterClass.HomeFishFarmingInfo.class);
+          fishFarmingInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeFishFarmingInfoOuterClass.HomeFishFarmingInfo.class);
         } else {
           fishFarmingInfoList_ = null;
           fishFarmingInfoListBuilder_.clear();
@@ -432,7 +432,7 @@ public final class HomeGetFishFarmingInfoRspOuterClass extends com.google.protob
           fishFarmingInfoList_.makeImmutable();
           result.fishFarmingInfoList_ = fishFarmingInfoList_;
         } else {
-          result.fishFarmingInfoList_ = fishFarmingInfoListBuilder_.buildProtobufList();
+          result.fishFarmingInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fishFarmingInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -545,11 +545,11 @@ public final class HomeGetFishFarmingInfoRspOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeFishFarmingInfoOuterClass.HomeFishFarmingInfo> fishFarmingInfoList_ =
-          emptyList(emu.grasscutter.net.proto.HomeFishFarmingInfoOuterClass.HomeFishFarmingInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeFishFarmingInfoOuterClass.HomeFishFarmingInfo> fishFarmingInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeFishFarmingInfoOuterClass.HomeFishFarmingInfo.class);
       private void ensureFishFarmingInfoListIsMutable() {
         if (!fishFarmingInfoList_.isModifiable()) {
-          fishFarmingInfoList_ = makeMutableCopy(fishFarmingInfoList_);
+          fishFarmingInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fishFarmingInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -667,7 +667,7 @@ public final class HomeGetFishFarmingInfoRspOuterClass extends com.google.protob
       public Builder addAllFishFarmingInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeFishFarmingInfoOuterClass.HomeFishFarmingInfo> values) {
         if (fishFarmingInfoListBuilder_ == null) {
-          fishFarmingInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          fishFarmingInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               fishFarmingInfoList_, values);
         } else {
           fishFarmingInfoListBuilder_.addAllMessages(values);
@@ -683,7 +683,7 @@ public final class HomeGetFishFarmingInfoRspOuterClass extends com.google.protob
        */
       public Builder clearFishFarmingInfoList() {
         if (fishFarmingInfoListBuilder_ == null) {
-          fishFarmingInfoList_ = emptyList(emu.grasscutter.net.proto.HomeFishFarmingInfoOuterClass.HomeFishFarmingInfo.class);
+          fishFarmingInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeFishFarmingInfoOuterClass.HomeFishFarmingInfo.class);
         } else {
           fishFarmingInfoListBuilder_.clear();
         }

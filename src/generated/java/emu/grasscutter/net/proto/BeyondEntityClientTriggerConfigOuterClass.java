@@ -117,8 +117,8 @@ public final class BeyondEntityClientTriggerConfigOuterClass extends com.google.
       super(builder);
     }
     private BeyondEntityClientTriggerConfig() {
-      iKOIAPEDFHM_ = emptyIntList();
-      colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+      iKOIAPEDFHM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -163,9 +163,8 @@ public final class BeyondEntityClientTriggerConfigOuterClass extends com.google.
     }
 
     public static final int IKOIAPEDFHM_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList iKOIAPEDFHM_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList iKOIAPEDFHM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
         emu.grasscutter.net.proto.AMCAODIKJNGOuterClass.AMCAODIKJNG> iKOIAPEDFHM_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -222,8 +221,8 @@ public final class BeyondEntityClientTriggerConfigOuterClass extends com.google.
     private int iKOIAPEDFHMMemoizedSerializedSize;
 
     public static final int COLLIDER_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> colliderList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> colliderList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
     /**
      * <code>repeated .BeyondBaseColliderConfig collider_list = 4;</code>
      */
@@ -524,9 +523,9 @@ public final class BeyondEntityClientTriggerConfigOuterClass extends com.google.
         bitField0_ = 0;
         index_ = 0;
         isActive_ = false;
-        iKOIAPEDFHM_ = emptyIntList();
+        iKOIAPEDFHM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (colliderListBuilder_ == null) {
-          colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
         } else {
           colliderList_ = null;
           colliderListBuilder_.clear();
@@ -583,7 +582,7 @@ public final class BeyondEntityClientTriggerConfigOuterClass extends com.google.
           colliderList_.makeImmutable();
           result.colliderList_ = colliderList_;
         } else {
-          result.colliderList_ = colliderListBuilder_.buildProtobufList();
+          result.colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(colliderListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -792,10 +791,10 @@ public final class BeyondEntityClientTriggerConfigOuterClass extends com.google.
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList iKOIAPEDFHM_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList iKOIAPEDFHM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureIKOIAPEDFHMIsMutable(int capacity) {
         if (!iKOIAPEDFHM_.isModifiable()) {
-          iKOIAPEDFHM_ = makeMutableCopy(iKOIAPEDFHM_, capacity);
+          iKOIAPEDFHM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(iKOIAPEDFHM_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -869,7 +868,7 @@ public final class BeyondEntityClientTriggerConfigOuterClass extends com.google.
        * @return This builder for chaining.
        */
       public Builder clearIKOIAPEDFHM() {
-        iKOIAPEDFHM_ = emptyIntList();
+        iKOIAPEDFHM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
@@ -930,11 +929,11 @@ public final class BeyondEntityClientTriggerConfigOuterClass extends com.google.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> colliderList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> colliderList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
       private void ensureColliderListIsMutable() {
         if (!colliderList_.isModifiable()) {
-          colliderList_ = makeMutableCopy(colliderList_);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(colliderList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1052,7 +1051,7 @@ public final class BeyondEntityClientTriggerConfigOuterClass extends com.google.
       public Builder addAllColliderList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> values) {
         if (colliderListBuilder_ == null) {
-          colliderList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               colliderList_, values);
         } else {
           colliderListBuilder_.addAllMessages(values);
@@ -1068,7 +1067,7 @@ public final class BeyondEntityClientTriggerConfigOuterClass extends com.google.
        */
       public Builder clearColliderList() {
         if (colliderListBuilder_ == null) {
-          colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
         } else {
           colliderListBuilder_.clear();
         }

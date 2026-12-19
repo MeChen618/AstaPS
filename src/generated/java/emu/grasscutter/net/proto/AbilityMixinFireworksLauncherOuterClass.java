@@ -99,7 +99,7 @@ public final class AbilityMixinFireworksLauncherOuterClass extends com.google.pr
       super(builder);
     }
     private AbilityMixinFireworksLauncher() {
-      fireworksConfig_ = emptyIntList();
+      fireworksConfig_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,9 +133,8 @@ public final class AbilityMixinFireworksLauncherOuterClass extends com.google.pr
     }
 
     public static final int FIREWORKS_CONFIG_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fireworksConfig_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fireworksConfig_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 fireworks_config = 3;</code>
      * @return A list containing the fireworksConfig.
@@ -474,7 +473,7 @@ public final class AbilityMixinFireworksLauncherOuterClass extends com.google.pr
         super.clear();
         bitField0_ = 0;
         kNIKCJNCFFB_ = 0;
-        fireworksConfig_ = emptyIntList();
+        fireworksConfig_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         pAIJOMAKACP_ = 0;
         kNNAEDHEFKJ_ = 0;
         jBEPLKKFEGL_ = 0;
@@ -693,10 +692,10 @@ public final class AbilityMixinFireworksLauncherOuterClass extends com.google.pr
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList fireworksConfig_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fireworksConfig_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFireworksConfigIsMutable(int capacity) {
         if (!fireworksConfig_.isModifiable()) {
-          fireworksConfig_ = makeMutableCopy(fireworksConfig_, capacity);
+          fireworksConfig_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fireworksConfig_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -771,7 +770,7 @@ public final class AbilityMixinFireworksLauncherOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearFireworksConfig() {
-        fireworksConfig_ = emptyIntList();
+        fireworksConfig_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

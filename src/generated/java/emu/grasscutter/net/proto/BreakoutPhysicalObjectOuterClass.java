@@ -243,10 +243,10 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       super(builder);
     }
     private BreakoutPhysicalObject() {
-      modifierList_ = emptyList(emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier.class);
-      infoList_ = emptyList(emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.class);
-      pHNIPOOLLKH_ = emptyList(emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.class);
-      intParamList_ = emptyIntList();
+      modifierList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier.class);
+      infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.class);
+      pHNIPOOLLKH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.class);
+      intParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -425,8 +425,8 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
     }
 
     public static final int MODIFIER_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier> modifierList_ =
-        emptyList(emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier> modifierList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier.class);
     /**
      * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
      */
@@ -487,8 +487,8 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
     }
 
     public static final int INFO_LIST_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo> infoList_ =
-        emptyList(emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo> infoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.class);
     /**
      * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
      */
@@ -571,8 +571,8 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
     }
 
     public static final int PHNIPOOLLKH_FIELD_NUMBER = 17;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int> pHNIPOOLLKH_ =
-        emptyList(emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int> pHNIPOOLLKH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.class);
     /**
      * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
      */
@@ -622,9 +622,8 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
     }
 
     public static final int INT_PARAM_LIST_FIELD_NUMBER = 18;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList intParamList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList intParamList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 int_param_list = 18;</code>
      * @return A list containing the intParamList.
@@ -1105,7 +1104,7 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
         elementType_ = 0;
         elementReactionBuff_ = 0;
         if (modifierListBuilder_ == null) {
-          modifierList_ = emptyList(emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier.class);
+          modifierList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier.class);
         } else {
           modifierList_ = null;
           modifierListBuilder_.clear();
@@ -1113,7 +1112,7 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
         bitField0_ = (bitField0_ & ~0x00000400);;
         totalRotation_ = 0;
         if (infoListBuilder_ == null) {
-          infoList_ = emptyList(emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.class);
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.class);
         } else {
           infoList_ = null;
           infoListBuilder_.clear();
@@ -1123,13 +1122,13 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
         speedIncreaseCount_ = 0;
         offset_ = 0;
         if (pHNIPOOLLKHBuilder_ == null) {
-          pHNIPOOLLKH_ = emptyList(emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.class);
+          pHNIPOOLLKH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.class);
         } else {
           pHNIPOOLLKH_ = null;
           pHNIPOOLLKHBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00010000);;
-        intParamList_ = emptyIntList();
+        intParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -1213,7 +1212,7 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
           modifierList_.makeImmutable();
           result.modifierList_ = modifierList_;
         } else {
-          result.modifierList_ = modifierListBuilder_.buildProtobufList();
+          result.modifierList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(modifierListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
@@ -1225,7 +1224,7 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
           infoList_.makeImmutable();
           result.infoList_ = infoList_;
         } else {
-          result.infoList_ = infoListBuilder_.buildProtobufList();
+          result.infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(infoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
@@ -1245,7 +1244,7 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
           pHNIPOOLLKH_.makeImmutable();
           result.pHNIPOOLLKH_ = pHNIPOOLLKH_;
         } else {
-          result.pHNIPOOLLKH_ = pHNIPOOLLKHBuilder_.buildProtobufList();
+          result.pHNIPOOLLKH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pHNIPOOLLKHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00020000) != 0)) {
@@ -2084,11 +2083,11 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier> modifierList_ =
-          emptyList(emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier> modifierList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier.class);
       private void ensureModifierListIsMutable() {
         if (!modifierList_.isModifiable()) {
-          modifierList_ = makeMutableCopy(modifierList_);
+          modifierList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(modifierList_);
         }
         bitField0_ |= 0x00000400;
       }
@@ -2206,7 +2205,7 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       public Builder addAllModifierList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier> values) {
         if (modifierListBuilder_ == null) {
-          modifierList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          modifierList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               modifierList_, values);
         } else {
           modifierListBuilder_.addAllMessages(values);
@@ -2222,7 +2221,7 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
        */
       public Builder clearModifierList() {
         if (modifierListBuilder_ == null) {
-          modifierList_ = emptyList(emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier.class);
+          modifierList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier.class);
         } else {
           modifierListBuilder_.clear();
         }
@@ -2350,11 +2349,11 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo> infoList_ =
-          emptyList(emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo> infoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.class);
       private void ensureInfoListIsMutable() {
         if (!infoList_.isModifiable()) {
-          infoList_ = makeMutableCopy(infoList_);
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(infoList_);
         }
         bitField0_ |= 0x00001000;
       }
@@ -2472,7 +2471,7 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       public Builder addAllInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo> values) {
         if (infoListBuilder_ == null) {
-          infoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               infoList_, values);
         } else {
           infoListBuilder_.addAllMessages(values);
@@ -2488,7 +2487,7 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
        */
       public Builder clearInfoList() {
         if (infoListBuilder_ == null) {
-          infoList_ = emptyList(emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.class);
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.class);
         } else {
           infoListBuilder_.clear();
         }
@@ -2680,11 +2679,11 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int> pHNIPOOLLKH_ =
-          emptyList(emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int> pHNIPOOLLKH_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.class);
       private void ensurePHNIPOOLLKHIsMutable() {
         if (!pHNIPOOLLKH_.isModifiable()) {
-          pHNIPOOLLKH_ = makeMutableCopy(pHNIPOOLLKH_);
+          pHNIPOOLLKH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pHNIPOOLLKH_);
         }
         bitField0_ |= 0x00010000;
       }
@@ -2802,7 +2801,7 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       public Builder addAllPHNIPOOLLKH(
           java.lang.Iterable<? extends emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int> values) {
         if (pHNIPOOLLKHBuilder_ == null) {
-          pHNIPOOLLKH_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          pHNIPOOLLKH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               pHNIPOOLLKH_, values);
         } else {
           pHNIPOOLLKHBuilder_.addAllMessages(values);
@@ -2818,7 +2817,7 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
        */
       public Builder clearPHNIPOOLLKH() {
         if (pHNIPOOLLKHBuilder_ == null) {
-          pHNIPOOLLKH_ = emptyList(emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.class);
+          pHNIPOOLLKH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.class);
         } else {
           pHNIPOOLLKHBuilder_.clear();
         }
@@ -2914,10 +2913,10 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
         return pHNIPOOLLKHBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList intParamList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList intParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureIntParamListIsMutable(int capacity) {
         if (!intParamList_.isModifiable()) {
-          intParamList_ = makeMutableCopy(intParamList_, capacity);
+          intParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(intParamList_, capacity);
         }
         bitField0_ |= 0x00020000;
       }
@@ -2992,7 +2991,7 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearIntParamList() {
-        intParamList_ = emptyIntList();
+        intParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00020000);
         onChanged();
         return this;

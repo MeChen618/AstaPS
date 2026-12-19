@@ -73,7 +73,7 @@ public final class HideAndSeekSelectSkillReqOuterClass extends com.google.protob
       super(builder);
     }
     private HideAndSeekSelectSkillReq() {
-      skillList_ = emptyIntList();
+      skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class HideAndSeekSelectSkillReqOuterClass extends com.google.protob
 
     private int bitField0_;
     public static final int SKILL_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList skillList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList skillList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 skill_list = 15;</code>
      * @return A list containing the skillList.
@@ -341,7 +340,7 @@ public final class HideAndSeekSelectSkillReqOuterClass extends com.google.protob
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        skillList_ = emptyIntList();
+        skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class HideAndSeekSelectSkillReqOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList skillList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSkillListIsMutable(int capacity) {
         if (!skillList_.isModifiable()) {
-          skillList_ = makeMutableCopy(skillList_, capacity);
+          skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(skillList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class HideAndSeekSelectSkillReqOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearSkillList() {
-        skillList_ = emptyIntList();
+        skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

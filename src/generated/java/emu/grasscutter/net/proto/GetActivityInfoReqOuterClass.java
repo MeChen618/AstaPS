@@ -73,7 +73,7 @@ public final class GetActivityInfoReqOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private GetActivityInfoReq() {
-      activityIdList_ = emptyIntList();
+      activityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class GetActivityInfoReqOuterClass extends com.google.protobuf.Gene
 
     private int bitField0_;
     public static final int ACTIVITY_ID_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList activityIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList activityIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 activity_id_list = 8;</code>
      * @return A list containing the activityIdList.
@@ -341,7 +340,7 @@ public final class GetActivityInfoReqOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        activityIdList_ = emptyIntList();
+        activityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class GetActivityInfoReqOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList activityIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList activityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureActivityIdListIsMutable(int capacity) {
         if (!activityIdList_.isModifiable()) {
-          activityIdList_ = makeMutableCopy(activityIdList_, capacity);
+          activityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(activityIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class GetActivityInfoReqOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearActivityIdList() {
-        activityIdList_ = emptyIntList();
+        activityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

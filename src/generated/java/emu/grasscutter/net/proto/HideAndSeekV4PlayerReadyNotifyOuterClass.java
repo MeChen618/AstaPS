@@ -73,7 +73,7 @@ public final class HideAndSeekV4PlayerReadyNotifyOuterClass extends com.google.p
       super(builder);
     }
     private HideAndSeekV4PlayerReadyNotify() {
-      uidList_ = emptyIntList();
+      uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class HideAndSeekV4PlayerReadyNotifyOuterClass extends com.google.p
 
     private int bitField0_;
     public static final int UID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList uidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList uidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 uid_list = 3;</code>
      * @return A list containing the uidList.
@@ -341,7 +340,7 @@ public final class HideAndSeekV4PlayerReadyNotifyOuterClass extends com.google.p
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        uidList_ = emptyIntList();
+        uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class HideAndSeekV4PlayerReadyNotifyOuterClass extends com.google.p
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList uidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUidListIsMutable(int capacity) {
         if (!uidList_.isModifiable()) {
-          uidList_ = makeMutableCopy(uidList_, capacity);
+          uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(uidList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class HideAndSeekV4PlayerReadyNotifyOuterClass extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearUidList() {
-        uidList_ = emptyIntList();
+        uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

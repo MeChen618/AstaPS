@@ -186,7 +186,7 @@ public final class SceneWeaponInfoOuterClass extends com.google.protobuf.Generat
       super(builder);
     }
     private SceneWeaponInfo() {
-      ammunitionList_ = emptyList(emu.grasscutter.net.proto.TpsWeaponAmmunitionInfoOuterClass.TpsWeaponAmmunitionInfo.class);
+      ammunitionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TpsWeaponAmmunitionInfoOuterClass.TpsWeaponAmmunitionInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -455,8 +455,8 @@ public final class SceneWeaponInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int AMMUNITION_LIST_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.TpsWeaponAmmunitionInfoOuterClass.TpsWeaponAmmunitionInfo> ammunitionList_ =
-        emptyList(emu.grasscutter.net.proto.TpsWeaponAmmunitionInfoOuterClass.TpsWeaponAmmunitionInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.TpsWeaponAmmunitionInfoOuterClass.TpsWeaponAmmunitionInfo> ammunitionList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TpsWeaponAmmunitionInfoOuterClass.TpsWeaponAmmunitionInfo.class);
     /**
      * <code>repeated .TpsWeaponAmmunitionInfo ammunition_list = 12;</code>
      */
@@ -903,7 +903,7 @@ public final class SceneWeaponInfoOuterClass extends com.google.protobuf.Generat
         eLNPHNJMAGP_ = false;
         WeaponSkinId_ = 0;
         if (ammunitionListBuilder_ == null) {
-          ammunitionList_ = emptyList(emu.grasscutter.net.proto.TpsWeaponAmmunitionInfoOuterClass.TpsWeaponAmmunitionInfo.class);
+          ammunitionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TpsWeaponAmmunitionInfoOuterClass.TpsWeaponAmmunitionInfo.class);
         } else {
           ammunitionList_ = null;
           ammunitionListBuilder_.clear();
@@ -996,7 +996,7 @@ public final class SceneWeaponInfoOuterClass extends com.google.protobuf.Generat
           ammunitionList_.makeImmutable();
           result.ammunitionList_ = ammunitionList_;
         } else {
-          result.ammunitionList_ = ammunitionListBuilder_.buildProtobufList();
+          result.ammunitionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ammunitionListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1827,11 +1827,11 @@ public final class SceneWeaponInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.TpsWeaponAmmunitionInfoOuterClass.TpsWeaponAmmunitionInfo> ammunitionList_ =
-          emptyList(emu.grasscutter.net.proto.TpsWeaponAmmunitionInfoOuterClass.TpsWeaponAmmunitionInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.TpsWeaponAmmunitionInfoOuterClass.TpsWeaponAmmunitionInfo> ammunitionList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TpsWeaponAmmunitionInfoOuterClass.TpsWeaponAmmunitionInfo.class);
       private void ensureAmmunitionListIsMutable() {
         if (!ammunitionList_.isModifiable()) {
-          ammunitionList_ = makeMutableCopy(ammunitionList_);
+          ammunitionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(ammunitionList_);
         }
         bitField0_ |= 0x00000800;
       }
@@ -1949,7 +1949,7 @@ public final class SceneWeaponInfoOuterClass extends com.google.protobuf.Generat
       public Builder addAllAmmunitionList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.TpsWeaponAmmunitionInfoOuterClass.TpsWeaponAmmunitionInfo> values) {
         if (ammunitionListBuilder_ == null) {
-          ammunitionList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          ammunitionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               ammunitionList_, values);
         } else {
           ammunitionListBuilder_.addAllMessages(values);
@@ -1965,7 +1965,7 @@ public final class SceneWeaponInfoOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearAmmunitionList() {
         if (ammunitionListBuilder_ == null) {
-          ammunitionList_ = emptyList(emu.grasscutter.net.proto.TpsWeaponAmmunitionInfoOuterClass.TpsWeaponAmmunitionInfo.class);
+          ammunitionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TpsWeaponAmmunitionInfoOuterClass.TpsWeaponAmmunitionInfo.class);
         } else {
           ammunitionListBuilder_.clear();
         }

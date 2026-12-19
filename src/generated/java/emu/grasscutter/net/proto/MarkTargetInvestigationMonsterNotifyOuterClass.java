@@ -101,7 +101,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
       super(builder);
     }
     private MarkTargetInvestigationMonsterNotify() {
-      ConfigList_ = emptyList(emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.class);
+      ConfigList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -158,8 +158,8 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
     }
 
     public static final int _CONFIG_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig> ConfigList_ =
-        emptyList(emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig> ConfigList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.class);
     /**
      * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
      */
@@ -463,7 +463,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
           investigationMonsterConfigBuilder_ = null;
         }
         if (ConfigListBuilder_ == null) {
-          ConfigList_ = emptyList(emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.class);
+          ConfigList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.class);
         } else {
           ConfigList_ = null;
           ConfigListBuilder_.clear();
@@ -515,7 +515,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
           ConfigList_.makeImmutable();
           result.ConfigList_ = ConfigList_;
         } else {
-          result.ConfigList_ = ConfigListBuilder_.buildProtobufList();
+          result.ConfigList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ConfigListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -763,11 +763,11 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig> ConfigList_ =
-          emptyList(emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig> ConfigList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.class);
       private void ensureConfigListIsMutable() {
         if (!ConfigList_.isModifiable()) {
-          ConfigList_ = makeMutableCopy(ConfigList_);
+          ConfigList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(ConfigList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -885,7 +885,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
       public Builder addAllConfigList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig> values) {
         if (ConfigListBuilder_ == null) {
-          ConfigList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          ConfigList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               ConfigList_, values);
         } else {
           ConfigListBuilder_.addAllMessages(values);
@@ -901,7 +901,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
        */
       public Builder clearConfigList() {
         if (ConfigListBuilder_ == null) {
-          ConfigList_ = emptyList(emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.class);
+          ConfigList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.class);
         } else {
           ConfigListBuilder_.clear();
         }

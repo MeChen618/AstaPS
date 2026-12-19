@@ -98,7 +98,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private DailyTaskDataNotify() {
-      FinishedUidDailyTaskList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      FinishedUidDailyTaskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -154,8 +154,8 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int _FINISHED_UID_DAILY_TASK_LIST_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> FinishedUidDailyTaskList_ =
-        emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> FinishedUidDailyTaskList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     /**
      * <code>repeated .Uint32Pair _finished_uid_daily_task_list = 15;</code>
      */
@@ -446,7 +446,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         isTakenScoreReward_ = false;
         scoreRewardId_ = 0;
         if (FinishedUidDailyTaskListBuilder_ == null) {
-          FinishedUidDailyTaskList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          FinishedUidDailyTaskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           FinishedUidDailyTaskList_ = null;
           FinishedUidDailyTaskListBuilder_.clear();
@@ -503,7 +503,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
           FinishedUidDailyTaskList_.makeImmutable();
           result.FinishedUidDailyTaskList_ = FinishedUidDailyTaskList_;
         } else {
-          result.FinishedUidDailyTaskList_ = FinishedUidDailyTaskListBuilder_.buildProtobufList();
+          result.FinishedUidDailyTaskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(FinishedUidDailyTaskListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -724,11 +724,11 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> FinishedUidDailyTaskList_ =
-          emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> FinishedUidDailyTaskList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       private void ensureFinishedUidDailyTaskListIsMutable() {
         if (!FinishedUidDailyTaskList_.isModifiable()) {
-          FinishedUidDailyTaskList_ = makeMutableCopy(FinishedUidDailyTaskList_);
+          FinishedUidDailyTaskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(FinishedUidDailyTaskList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -846,7 +846,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
       public Builder addAllFinishedUidDailyTaskList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
         if (FinishedUidDailyTaskListBuilder_ == null) {
-          FinishedUidDailyTaskList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          FinishedUidDailyTaskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               FinishedUidDailyTaskList_, values);
         } else {
           FinishedUidDailyTaskListBuilder_.addAllMessages(values);
@@ -862,7 +862,7 @@ public final class DailyTaskDataNotifyOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearFinishedUidDailyTaskList() {
         if (FinishedUidDailyTaskListBuilder_ == null) {
-          FinishedUidDailyTaskList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          FinishedUidDailyTaskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           FinishedUidDailyTaskListBuilder_.clear();
         }

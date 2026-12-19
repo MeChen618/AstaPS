@@ -205,9 +205,9 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
       super(builder);
     }
     private BeyondLocalDutyCustomSkillConfigData() {
-      pIHGODIGABM_ = emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
-      iPHDALCCEEI_ = emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
-      dNLEPILCKCO_ = emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
+      pIHGODIGABM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
+      iPHDALCCEEI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
+      dNLEPILCKCO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -286,8 +286,8 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
     }
 
     public static final int PIHGODIGABM_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData> pIHGODIGABM_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData> pIHGODIGABM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
     /**
      * <code>repeated .BeyondLocalDutyCustomSkillItemData PIHGODIGABM = 4;</code>
      */
@@ -348,8 +348,8 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
     }
 
     public static final int IPHDALCCEEI_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData> iPHDALCCEEI_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData> iPHDALCCEEI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
     /**
      * <code>repeated .BeyondLocalDutyCustomSkillItemData IPHDALCCEEI = 6;</code>
      */
@@ -455,8 +455,8 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
     }
 
     public static final int DNLEPILCKCO_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData> dNLEPILCKCO_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData> dNLEPILCKCO_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
     /**
      * <code>repeated .BeyondLocalDutyCustomSkillItemData DNLEPILCKCO = 10;</code>
      */
@@ -918,7 +918,7 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
         }
         customSkillCount_ = 0;
         if (pIHGODIGABMBuilder_ == null) {
-          pIHGODIGABM_ = emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
+          pIHGODIGABM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
         } else {
           pIHGODIGABM_ = null;
           pIHGODIGABMBuilder_.clear();
@@ -926,7 +926,7 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
         bitField0_ = (bitField0_ & ~0x00000020);;
         cBBBJDMACKD_ = 0;
         if (iPHDALCCEEIBuilder_ == null) {
-          iPHDALCCEEI_ = emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
+          iPHDALCCEEI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
         } else {
           iPHDALCCEEI_ = null;
           iPHDALCCEEIBuilder_.clear();
@@ -940,7 +940,7 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
         }
         fEKHCDHJAHE_ = 0;
         if (dNLEPILCKCOBuilder_ == null) {
-          dNLEPILCKCO_ = emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
+          dNLEPILCKCO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
         } else {
           dNLEPILCKCO_ = null;
           dNLEPILCKCOBuilder_.clear();
@@ -1017,7 +1017,7 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
           pIHGODIGABM_.makeImmutable();
           result.pIHGODIGABM_ = pIHGODIGABM_;
         } else {
-          result.pIHGODIGABM_ = pIHGODIGABMBuilder_.buildProtobufList();
+          result.pIHGODIGABM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pIHGODIGABMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -1029,7 +1029,7 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
           iPHDALCCEEI_.makeImmutable();
           result.iPHDALCCEEI_ = iPHDALCCEEI_;
         } else {
-          result.iPHDALCCEEI_ = iPHDALCCEEIBuilder_.buildProtobufList();
+          result.iPHDALCCEEI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iPHDALCCEEIBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -1045,7 +1045,7 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
           dNLEPILCKCO_.makeImmutable();
           result.dNLEPILCKCO_ = dNLEPILCKCO_;
         } else {
-          result.dNLEPILCKCO_ = dNLEPILCKCOBuilder_.buildProtobufList();
+          result.dNLEPILCKCO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dNLEPILCKCOBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
@@ -1495,11 +1495,11 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData> pIHGODIGABM_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData> pIHGODIGABM_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
       private void ensurePIHGODIGABMIsMutable() {
         if (!pIHGODIGABM_.isModifiable()) {
-          pIHGODIGABM_ = makeMutableCopy(pIHGODIGABM_);
+          pIHGODIGABM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pIHGODIGABM_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1617,7 +1617,7 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
       public Builder addAllPIHGODIGABM(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData> values) {
         if (pIHGODIGABMBuilder_ == null) {
-          pIHGODIGABM_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          pIHGODIGABM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               pIHGODIGABM_, values);
         } else {
           pIHGODIGABMBuilder_.addAllMessages(values);
@@ -1633,7 +1633,7 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
        */
       public Builder clearPIHGODIGABM() {
         if (pIHGODIGABMBuilder_ == null) {
-          pIHGODIGABM_ = emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
+          pIHGODIGABM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
         } else {
           pIHGODIGABMBuilder_.clear();
         }
@@ -1761,11 +1761,11 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData> iPHDALCCEEI_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData> iPHDALCCEEI_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
       private void ensureIPHDALCCEEIIsMutable() {
         if (!iPHDALCCEEI_.isModifiable()) {
-          iPHDALCCEEI_ = makeMutableCopy(iPHDALCCEEI_);
+          iPHDALCCEEI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(iPHDALCCEEI_);
         }
         bitField0_ |= 0x00000080;
       }
@@ -1883,7 +1883,7 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
       public Builder addAllIPHDALCCEEI(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData> values) {
         if (iPHDALCCEEIBuilder_ == null) {
-          iPHDALCCEEI_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          iPHDALCCEEI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               iPHDALCCEEI_, values);
         } else {
           iPHDALCCEEIBuilder_.addAllMessages(values);
@@ -1899,7 +1899,7 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
        */
       public Builder clearIPHDALCCEEI() {
         if (iPHDALCCEEIBuilder_ == null) {
-          iPHDALCCEEI_ = emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
+          iPHDALCCEEI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
         } else {
           iPHDALCCEEIBuilder_.clear();
         }
@@ -2187,11 +2187,11 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData> dNLEPILCKCO_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData> dNLEPILCKCO_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
       private void ensureDNLEPILCKCOIsMutable() {
         if (!dNLEPILCKCO_.isModifiable()) {
-          dNLEPILCKCO_ = makeMutableCopy(dNLEPILCKCO_);
+          dNLEPILCKCO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dNLEPILCKCO_);
         }
         bitField0_ |= 0x00000400;
       }
@@ -2309,7 +2309,7 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
       public Builder addAllDNLEPILCKCO(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData> values) {
         if (dNLEPILCKCOBuilder_ == null) {
-          dNLEPILCKCO_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dNLEPILCKCO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dNLEPILCKCO_, values);
         } else {
           dNLEPILCKCOBuilder_.addAllMessages(values);
@@ -2325,7 +2325,7 @@ public final class BeyondLocalDutyCustomSkillConfigDataOuterClass extends com.go
        */
       public Builder clearDNLEPILCKCO() {
         if (dNLEPILCKCOBuilder_ == null) {
-          dNLEPILCKCO_ = emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
+          dNLEPILCKCO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDutyCustomSkillItemDataOuterClass.BeyondLocalDutyCustomSkillItemData.class);
         } else {
           dNLEPILCKCOBuilder_.clear();
         }

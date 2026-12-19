@@ -110,7 +110,7 @@ public final class GadgetPlayStopNotifyOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private GadgetPlayStopNotify() {
-      uidInfoList_ = emptyList(emu.grasscutter.net.proto.GadgetPlayUidInfoOuterClass.GadgetPlayUidInfo.class);
+      uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GadgetPlayUidInfoOuterClass.GadgetPlayUidInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -177,8 +177,8 @@ public final class GadgetPlayStopNotifyOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int UID_INFO_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GadgetPlayUidInfoOuterClass.GadgetPlayUidInfo> uidInfoList_ =
-        emptyList(emu.grasscutter.net.proto.GadgetPlayUidInfoOuterClass.GadgetPlayUidInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GadgetPlayUidInfoOuterClass.GadgetPlayUidInfo> uidInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GadgetPlayUidInfoOuterClass.GadgetPlayUidInfo.class);
     /**
      * <code>repeated .GadgetPlayUidInfo uid_info_list = 11;</code>
      */
@@ -503,7 +503,7 @@ public final class GadgetPlayStopNotifyOuterClass extends com.google.protobuf.Ge
         isWin_ = false;
         playType_ = 0;
         if (uidInfoListBuilder_ == null) {
-          uidInfoList_ = emptyList(emu.grasscutter.net.proto.GadgetPlayUidInfoOuterClass.GadgetPlayUidInfo.class);
+          uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GadgetPlayUidInfoOuterClass.GadgetPlayUidInfo.class);
         } else {
           uidInfoList_ = null;
           uidInfoListBuilder_.clear();
@@ -565,7 +565,7 @@ public final class GadgetPlayStopNotifyOuterClass extends com.google.protobuf.Ge
           uidInfoList_.makeImmutable();
           result.uidInfoList_ = uidInfoList_;
         } else {
-          result.uidInfoList_ = uidInfoListBuilder_.buildProtobufList();
+          result.uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(uidInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -838,11 +838,11 @@ public final class GadgetPlayStopNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GadgetPlayUidInfoOuterClass.GadgetPlayUidInfo> uidInfoList_ =
-          emptyList(emu.grasscutter.net.proto.GadgetPlayUidInfoOuterClass.GadgetPlayUidInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GadgetPlayUidInfoOuterClass.GadgetPlayUidInfo> uidInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GadgetPlayUidInfoOuterClass.GadgetPlayUidInfo.class);
       private void ensureUidInfoListIsMutable() {
         if (!uidInfoList_.isModifiable()) {
-          uidInfoList_ = makeMutableCopy(uidInfoList_);
+          uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(uidInfoList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -960,7 +960,7 @@ public final class GadgetPlayStopNotifyOuterClass extends com.google.protobuf.Ge
       public Builder addAllUidInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GadgetPlayUidInfoOuterClass.GadgetPlayUidInfo> values) {
         if (uidInfoListBuilder_ == null) {
-          uidInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               uidInfoList_, values);
         } else {
           uidInfoListBuilder_.addAllMessages(values);
@@ -976,7 +976,7 @@ public final class GadgetPlayStopNotifyOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearUidInfoList() {
         if (uidInfoListBuilder_ == null) {
-          uidInfoList_ = emptyList(emu.grasscutter.net.proto.GadgetPlayUidInfoOuterClass.GadgetPlayUidInfo.class);
+          uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GadgetPlayUidInfoOuterClass.GadgetPlayUidInfo.class);
         } else {
           uidInfoListBuilder_.clear();
         }

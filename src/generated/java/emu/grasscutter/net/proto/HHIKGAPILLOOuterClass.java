@@ -76,7 +76,7 @@ public final class HHIKGAPILLOOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private HHIKGAPILLO() {
-      mIIPICFLOJA_ = emptyList(emu.grasscutter.net.proto.EEOCKEBPBLMOuterClass.EEOCKEBPBLM.class);
+      mIIPICFLOJA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EEOCKEBPBLMOuterClass.EEOCKEBPBLM.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class HHIKGAPILLOOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int MIIPICFLOJA_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EEOCKEBPBLMOuterClass.EEOCKEBPBLM> mIIPICFLOJA_ =
-        emptyList(emu.grasscutter.net.proto.EEOCKEBPBLMOuterClass.EEOCKEBPBLM.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EEOCKEBPBLMOuterClass.EEOCKEBPBLM> mIIPICFLOJA_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EEOCKEBPBLMOuterClass.EEOCKEBPBLM.class);
     /**
      * <code>repeated .EEOCKEBPBLM MIIPICFLOJA = 8;</code>
      */
@@ -350,7 +350,7 @@ public final class HHIKGAPILLOOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         if (mIIPICFLOJABuilder_ == null) {
-          mIIPICFLOJA_ = emptyList(emu.grasscutter.net.proto.EEOCKEBPBLMOuterClass.EEOCKEBPBLM.class);
+          mIIPICFLOJA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EEOCKEBPBLMOuterClass.EEOCKEBPBLM.class);
         } else {
           mIIPICFLOJA_ = null;
           mIIPICFLOJABuilder_.clear();
@@ -395,7 +395,7 @@ public final class HHIKGAPILLOOuterClass extends com.google.protobuf.GeneratedFi
           mIIPICFLOJA_.makeImmutable();
           result.mIIPICFLOJA_ = mIIPICFLOJA_;
         } else {
-          result.mIIPICFLOJA_ = mIIPICFLOJABuilder_.buildProtobufList();
+          result.mIIPICFLOJA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mIIPICFLOJABuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class HHIKGAPILLOOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EEOCKEBPBLMOuterClass.EEOCKEBPBLM> mIIPICFLOJA_ =
-          emptyList(emu.grasscutter.net.proto.EEOCKEBPBLMOuterClass.EEOCKEBPBLM.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EEOCKEBPBLMOuterClass.EEOCKEBPBLM> mIIPICFLOJA_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EEOCKEBPBLMOuterClass.EEOCKEBPBLM.class);
       private void ensureMIIPICFLOJAIsMutable() {
         if (!mIIPICFLOJA_.isModifiable()) {
-          mIIPICFLOJA_ = makeMutableCopy(mIIPICFLOJA_);
+          mIIPICFLOJA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mIIPICFLOJA_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class HHIKGAPILLOOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllMIIPICFLOJA(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EEOCKEBPBLMOuterClass.EEOCKEBPBLM> values) {
         if (mIIPICFLOJABuilder_ == null) {
-          mIIPICFLOJA_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          mIIPICFLOJA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               mIIPICFLOJA_, values);
         } else {
           mIIPICFLOJABuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class HHIKGAPILLOOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearMIIPICFLOJA() {
         if (mIIPICFLOJABuilder_ == null) {
-          mIIPICFLOJA_ = emptyList(emu.grasscutter.net.proto.EEOCKEBPBLMOuterClass.EEOCKEBPBLM.class);
+          mIIPICFLOJA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EEOCKEBPBLMOuterClass.EEOCKEBPBLM.class);
         } else {
           mIIPICFLOJABuilder_.clear();
         }

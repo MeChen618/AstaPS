@@ -130,10 +130,10 @@ public final class ScenePointUnlockNotifyOuterClass extends com.google.protobuf.
       super(builder);
     }
     private ScenePointUnlockNotify() {
-      hidePointList_ = emptyIntList();
-      pointList_ = emptyIntList();
-      unhidePointList_ = emptyIntList();
-      lockedPointList_ = emptyIntList();
+      hidePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      unhidePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      lockedPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -156,9 +156,8 @@ public final class ScenePointUnlockNotifyOuterClass extends com.google.protobuf.
 
     private int bitField0_;
     public static final int HIDE_POINT_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList hidePointList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList hidePointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 hide_point_list = 1;</code>
      * @return A list containing the hidePointList.
@@ -186,9 +185,8 @@ public final class ScenePointUnlockNotifyOuterClass extends com.google.protobuf.
     private int hidePointListMemoizedSerializedSize = -1;
 
     public static final int POINT_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pointList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList pointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 point_list = 2;</code>
      * @return A list containing the pointList.
@@ -216,9 +214,8 @@ public final class ScenePointUnlockNotifyOuterClass extends com.google.protobuf.
     private int pointListMemoizedSerializedSize = -1;
 
     public static final int UNHIDE_POINT_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList unhidePointList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList unhidePointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 unhide_point_list = 4;</code>
      * @return A list containing the unhidePointList.
@@ -257,9 +254,8 @@ public final class ScenePointUnlockNotifyOuterClass extends com.google.protobuf.
     }
 
     public static final int LOCKED_POINT_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lockedPointList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList lockedPointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 locked_point_list = 15;</code>
      * @return A list containing the lockedPointList.
@@ -594,11 +590,11 @@ public final class ScenePointUnlockNotifyOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        hidePointList_ = emptyIntList();
-        pointList_ = emptyIntList();
-        unhidePointList_ = emptyIntList();
+        hidePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        unhidePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         sceneId_ = 0;
-        lockedPointList_ = emptyIntList();
+        lockedPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -829,10 +825,10 @@ public final class ScenePointUnlockNotifyOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList hidePointList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList hidePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureHidePointListIsMutable(int capacity) {
         if (!hidePointList_.isModifiable()) {
-          hidePointList_ = makeMutableCopy(hidePointList_, capacity);
+          hidePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hidePointList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -907,16 +903,16 @@ public final class ScenePointUnlockNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearHidePointList() {
-        hidePointList_ = emptyIntList();
+        hidePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList pointList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePointListIsMutable(int capacity) {
         if (!pointList_.isModifiable()) {
-          pointList_ = makeMutableCopy(pointList_, capacity);
+          pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pointList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -991,16 +987,16 @@ public final class ScenePointUnlockNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearPointList() {
-        pointList_ = emptyIntList();
+        pointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList unhidePointList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList unhidePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUnhidePointListIsMutable(int capacity) {
         if (!unhidePointList_.isModifiable()) {
-          unhidePointList_ = makeMutableCopy(unhidePointList_, capacity);
+          unhidePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(unhidePointList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1075,7 +1071,7 @@ public final class ScenePointUnlockNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearUnhidePointList() {
-        unhidePointList_ = emptyIntList();
+        unhidePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
@@ -1113,10 +1109,10 @@ public final class ScenePointUnlockNotifyOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList lockedPointList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList lockedPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLockedPointListIsMutable(int capacity) {
         if (!lockedPointList_.isModifiable()) {
-          lockedPointList_ = makeMutableCopy(lockedPointList_, capacity);
+          lockedPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lockedPointList_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1191,7 +1187,7 @@ public final class ScenePointUnlockNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearLockedPointList() {
-        lockedPointList_ = emptyIntList();
+        lockedPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;

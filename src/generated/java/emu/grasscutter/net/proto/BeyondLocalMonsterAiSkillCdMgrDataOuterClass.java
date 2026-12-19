@@ -82,7 +82,7 @@ public final class BeyondLocalMonsterAiSkillCdMgrDataOuterClass extends com.goog
       super(builder);
     }
     private BeyondLocalMonsterAiSkillCdMgrData() {
-      fAMMODBLBBC_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEntityAISkillGroupCDDataOuterClass.BeyondLocalEntityAISkillGroupCDData.class);
+      fAMMODBLBBC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityAISkillGroupCDDataOuterClass.BeyondLocalEntityAISkillGroupCDData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class BeyondLocalMonsterAiSkillCdMgrDataOuterClass extends com.goog
     }
 
     public static final int FAMMODBLBBC_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalEntityAISkillGroupCDDataOuterClass.BeyondLocalEntityAISkillGroupCDData> fAMMODBLBBC_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalEntityAISkillGroupCDDataOuterClass.BeyondLocalEntityAISkillGroupCDData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalEntityAISkillGroupCDDataOuterClass.BeyondLocalEntityAISkillGroupCDData> fAMMODBLBBC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityAISkillGroupCDDataOuterClass.BeyondLocalEntityAISkillGroupCDData.class);
     /**
      * <code>repeated .BeyondLocalEntityAISkillGroupCDData FAMMODBLBBC = 2;</code>
      */
@@ -381,7 +381,7 @@ public final class BeyondLocalMonsterAiSkillCdMgrDataOuterClass extends com.goog
         bitField0_ = 0;
         skillGcd_ = 0F;
         if (fAMMODBLBBCBuilder_ == null) {
-          fAMMODBLBBC_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEntityAISkillGroupCDDataOuterClass.BeyondLocalEntityAISkillGroupCDData.class);
+          fAMMODBLBBC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityAISkillGroupCDDataOuterClass.BeyondLocalEntityAISkillGroupCDData.class);
         } else {
           fAMMODBLBBC_ = null;
           fAMMODBLBBCBuilder_.clear();
@@ -430,7 +430,7 @@ public final class BeyondLocalMonsterAiSkillCdMgrDataOuterClass extends com.goog
           fAMMODBLBBC_.makeImmutable();
           result.fAMMODBLBBC_ = fAMMODBLBBC_;
         } else {
-          result.fAMMODBLBBC_ = fAMMODBLBBCBuilder_.buildProtobufList();
+          result.fAMMODBLBBC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fAMMODBLBBCBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -571,11 +571,11 @@ public final class BeyondLocalMonsterAiSkillCdMgrDataOuterClass extends com.goog
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalEntityAISkillGroupCDDataOuterClass.BeyondLocalEntityAISkillGroupCDData> fAMMODBLBBC_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalEntityAISkillGroupCDDataOuterClass.BeyondLocalEntityAISkillGroupCDData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalEntityAISkillGroupCDDataOuterClass.BeyondLocalEntityAISkillGroupCDData> fAMMODBLBBC_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityAISkillGroupCDDataOuterClass.BeyondLocalEntityAISkillGroupCDData.class);
       private void ensureFAMMODBLBBCIsMutable() {
         if (!fAMMODBLBBC_.isModifiable()) {
-          fAMMODBLBBC_ = makeMutableCopy(fAMMODBLBBC_);
+          fAMMODBLBBC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fAMMODBLBBC_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -693,7 +693,7 @@ public final class BeyondLocalMonsterAiSkillCdMgrDataOuterClass extends com.goog
       public Builder addAllFAMMODBLBBC(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalEntityAISkillGroupCDDataOuterClass.BeyondLocalEntityAISkillGroupCDData> values) {
         if (fAMMODBLBBCBuilder_ == null) {
-          fAMMODBLBBC_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          fAMMODBLBBC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               fAMMODBLBBC_, values);
         } else {
           fAMMODBLBBCBuilder_.addAllMessages(values);
@@ -709,7 +709,7 @@ public final class BeyondLocalMonsterAiSkillCdMgrDataOuterClass extends com.goog
        */
       public Builder clearFAMMODBLBBC() {
         if (fAMMODBLBBCBuilder_ == null) {
-          fAMMODBLBBC_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEntityAISkillGroupCDDataOuterClass.BeyondLocalEntityAISkillGroupCDData.class);
+          fAMMODBLBBC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityAISkillGroupCDDataOuterClass.BeyondLocalEntityAISkillGroupCDData.class);
         } else {
           fAMMODBLBBCBuilder_.clear();
         }

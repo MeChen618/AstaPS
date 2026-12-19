@@ -108,7 +108,7 @@ public final class SetWidgetSlotRspOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private SetWidgetSlotRsp() {
-      tagList_ = emptyIntList();
+      tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       op_ = 0;
     }
 
@@ -143,9 +143,8 @@ public final class SetWidgetSlotRspOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int TAG_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList tagList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList tagList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
         emu.grasscutter.net.proto.WidgetSlotTagOuterClass.WidgetSlotTag> tagList_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -478,7 +477,7 @@ public final class SetWidgetSlotRspOuterClass extends com.google.protobuf.Genera
         super.clear();
         bitField0_ = 0;
         materialId_ = 0;
-        tagList_ = emptyIntList();
+        tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         retcode_ = 0;
         op_ = 0;
         return this;
@@ -671,10 +670,10 @@ public final class SetWidgetSlotRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList tagList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTagListIsMutable(int capacity) {
         if (!tagList_.isModifiable()) {
-          tagList_ = makeMutableCopy(tagList_, capacity);
+          tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(tagList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -748,7 +747,7 @@ public final class SetWidgetSlotRspOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearTagList() {
-        tagList_ = emptyIntList();
+        tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

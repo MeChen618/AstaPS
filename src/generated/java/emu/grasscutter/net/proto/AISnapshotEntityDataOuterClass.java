@@ -168,7 +168,7 @@ public final class AISnapshotEntityDataOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private AISnapshotEntityData() {
-      finishedSkillCycles_ = emptyList(emu.grasscutter.net.proto.AISnapshotEntitySkillCycleOuterClass.AISnapshotEntitySkillCycle.class);
+      finishedSkillCycles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AISnapshotEntitySkillCycleOuterClass.AISnapshotEntitySkillCycle.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -291,8 +291,8 @@ public final class AISnapshotEntityDataOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int FINISHED_SKILL_CYCLES_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AISnapshotEntitySkillCycleOuterClass.AISnapshotEntitySkillCycle> finishedSkillCycles_ =
-        emptyList(emu.grasscutter.net.proto.AISnapshotEntitySkillCycleOuterClass.AISnapshotEntitySkillCycle.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AISnapshotEntitySkillCycleOuterClass.AISnapshotEntitySkillCycle> finishedSkillCycles_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AISnapshotEntitySkillCycleOuterClass.AISnapshotEntitySkillCycle.class);
     /**
      * <code>repeated .AISnapshotEntitySkillCycle finished_skill_cycles = 12;</code>
      */
@@ -816,7 +816,7 @@ public final class AISnapshotEntityDataOuterClass extends com.google.protobuf.Ge
         nOPLLLBAPGE_ = 0;
         kFOICBEDKOE_ = 0;
         if (finishedSkillCyclesBuilder_ == null) {
-          finishedSkillCycles_ = emptyList(emu.grasscutter.net.proto.AISnapshotEntitySkillCycleOuterClass.AISnapshotEntitySkillCycle.class);
+          finishedSkillCycles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AISnapshotEntitySkillCycleOuterClass.AISnapshotEntitySkillCycle.class);
         } else {
           finishedSkillCycles_ = null;
           finishedSkillCyclesBuilder_.clear();
@@ -896,7 +896,7 @@ public final class AISnapshotEntityDataOuterClass extends com.google.protobuf.Ge
           finishedSkillCycles_.makeImmutable();
           result.finishedSkillCycles_ = finishedSkillCycles_;
         } else {
-          result.finishedSkillCycles_ = finishedSkillCyclesBuilder_.buildProtobufList();
+          result.finishedSkillCycles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(finishedSkillCyclesBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
@@ -1359,11 +1359,11 @@ public final class AISnapshotEntityDataOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AISnapshotEntitySkillCycleOuterClass.AISnapshotEntitySkillCycle> finishedSkillCycles_ =
-          emptyList(emu.grasscutter.net.proto.AISnapshotEntitySkillCycleOuterClass.AISnapshotEntitySkillCycle.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AISnapshotEntitySkillCycleOuterClass.AISnapshotEntitySkillCycle> finishedSkillCycles_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AISnapshotEntitySkillCycleOuterClass.AISnapshotEntitySkillCycle.class);
       private void ensureFinishedSkillCyclesIsMutable() {
         if (!finishedSkillCycles_.isModifiable()) {
-          finishedSkillCycles_ = makeMutableCopy(finishedSkillCycles_);
+          finishedSkillCycles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(finishedSkillCycles_);
         }
         bitField0_ |= 0x00000100;
       }
@@ -1481,7 +1481,7 @@ public final class AISnapshotEntityDataOuterClass extends com.google.protobuf.Ge
       public Builder addAllFinishedSkillCycles(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AISnapshotEntitySkillCycleOuterClass.AISnapshotEntitySkillCycle> values) {
         if (finishedSkillCyclesBuilder_ == null) {
-          finishedSkillCycles_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          finishedSkillCycles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               finishedSkillCycles_, values);
         } else {
           finishedSkillCyclesBuilder_.addAllMessages(values);
@@ -1497,7 +1497,7 @@ public final class AISnapshotEntityDataOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearFinishedSkillCycles() {
         if (finishedSkillCyclesBuilder_ == null) {
-          finishedSkillCycles_ = emptyList(emu.grasscutter.net.proto.AISnapshotEntitySkillCycleOuterClass.AISnapshotEntitySkillCycle.class);
+          finishedSkillCycles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AISnapshotEntitySkillCycleOuterClass.AISnapshotEntitySkillCycle.class);
         } else {
           finishedSkillCyclesBuilder_.clear();
         }

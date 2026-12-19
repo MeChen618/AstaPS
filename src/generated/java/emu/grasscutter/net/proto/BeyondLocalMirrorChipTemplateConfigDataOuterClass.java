@@ -141,7 +141,7 @@ public final class BeyondLocalMirrorChipTemplateConfigDataOuterClass extends com
     private BeyondLocalMirrorChipTemplateConfigData() {
       dGDJFFBLMEK_ = "";
       jCEBAMBNIFG_ = "";
-      eILEICLDPJF_ = emptyList(emu.grasscutter.net.proto.BeyondLocalMirrorChipCustomEntryConfigDataOuterClass.BeyondLocalMirrorChipCustomEntryConfigData.class);
+      eILEICLDPJF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMirrorChipCustomEntryConfigDataOuterClass.BeyondLocalMirrorChipCustomEntryConfigData.class);
       primaryKeyName_ = "";
     }
 
@@ -288,8 +288,8 @@ public final class BeyondLocalMirrorChipTemplateConfigDataOuterClass extends com
     }
 
     public static final int EILEICLDPJF_FIELD_NUMBER = 502;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalMirrorChipCustomEntryConfigDataOuterClass.BeyondLocalMirrorChipCustomEntryConfigData> eILEICLDPJF_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalMirrorChipCustomEntryConfigDataOuterClass.BeyondLocalMirrorChipCustomEntryConfigData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalMirrorChipCustomEntryConfigDataOuterClass.BeyondLocalMirrorChipCustomEntryConfigData> eILEICLDPJF_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMirrorChipCustomEntryConfigDataOuterClass.BeyondLocalMirrorChipCustomEntryConfigData.class);
     /**
      * <code>repeated .BeyondLocalMirrorChipCustomEntryConfigData EILEICLDPJF = 502;</code>
      */
@@ -674,7 +674,7 @@ public final class BeyondLocalMirrorChipTemplateConfigDataOuterClass extends com
         dGDJFFBLMEK_ = "";
         jCEBAMBNIFG_ = "";
         if (eILEICLDPJFBuilder_ == null) {
-          eILEICLDPJF_ = emptyList(emu.grasscutter.net.proto.BeyondLocalMirrorChipCustomEntryConfigDataOuterClass.BeyondLocalMirrorChipCustomEntryConfigData.class);
+          eILEICLDPJF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMirrorChipCustomEntryConfigDataOuterClass.BeyondLocalMirrorChipCustomEntryConfigData.class);
         } else {
           eILEICLDPJF_ = null;
           eILEICLDPJFBuilder_.clear();
@@ -739,7 +739,7 @@ public final class BeyondLocalMirrorChipTemplateConfigDataOuterClass extends com
           eILEICLDPJF_.makeImmutable();
           result.eILEICLDPJF_ = eILEICLDPJF_;
         } else {
-          result.eILEICLDPJF_ = eILEICLDPJFBuilder_.buildProtobufList();
+          result.eILEICLDPJF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eILEICLDPJFBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -1205,11 +1205,11 @@ public final class BeyondLocalMirrorChipTemplateConfigDataOuterClass extends com
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalMirrorChipCustomEntryConfigDataOuterClass.BeyondLocalMirrorChipCustomEntryConfigData> eILEICLDPJF_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalMirrorChipCustomEntryConfigDataOuterClass.BeyondLocalMirrorChipCustomEntryConfigData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalMirrorChipCustomEntryConfigDataOuterClass.BeyondLocalMirrorChipCustomEntryConfigData> eILEICLDPJF_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMirrorChipCustomEntryConfigDataOuterClass.BeyondLocalMirrorChipCustomEntryConfigData.class);
       private void ensureEILEICLDPJFIsMutable() {
         if (!eILEICLDPJF_.isModifiable()) {
-          eILEICLDPJF_ = makeMutableCopy(eILEICLDPJF_);
+          eILEICLDPJF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eILEICLDPJF_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1327,7 +1327,7 @@ public final class BeyondLocalMirrorChipTemplateConfigDataOuterClass extends com
       public Builder addAllEILEICLDPJF(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalMirrorChipCustomEntryConfigDataOuterClass.BeyondLocalMirrorChipCustomEntryConfigData> values) {
         if (eILEICLDPJFBuilder_ == null) {
-          eILEICLDPJF_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          eILEICLDPJF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               eILEICLDPJF_, values);
         } else {
           eILEICLDPJFBuilder_.addAllMessages(values);
@@ -1343,7 +1343,7 @@ public final class BeyondLocalMirrorChipTemplateConfigDataOuterClass extends com
        */
       public Builder clearEILEICLDPJF() {
         if (eILEICLDPJFBuilder_ == null) {
-          eILEICLDPJF_ = emptyList(emu.grasscutter.net.proto.BeyondLocalMirrorChipCustomEntryConfigDataOuterClass.BeyondLocalMirrorChipCustomEntryConfigData.class);
+          eILEICLDPJF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMirrorChipCustomEntryConfigDataOuterClass.BeyondLocalMirrorChipCustomEntryConfigData.class);
         } else {
           eILEICLDPJFBuilder_.clear();
         }

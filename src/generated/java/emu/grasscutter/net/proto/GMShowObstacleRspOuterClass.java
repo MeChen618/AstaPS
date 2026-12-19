@@ -86,7 +86,7 @@ public final class GMShowObstacleRspOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private GMShowObstacleRsp() {
-      obstacles_ = emptyList(emu.grasscutter.net.proto.GMObstacleInfoOuterClass.GMObstacleInfo.class);
+      obstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GMObstacleInfoOuterClass.GMObstacleInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,8 +120,8 @@ public final class GMShowObstacleRspOuterClass extends com.google.protobuf.Gener
     }
 
     public static final int OBSTACLES_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GMObstacleInfoOuterClass.GMObstacleInfo> obstacles_ =
-        emptyList(emu.grasscutter.net.proto.GMObstacleInfoOuterClass.GMObstacleInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GMObstacleInfoOuterClass.GMObstacleInfo> obstacles_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GMObstacleInfoOuterClass.GMObstacleInfo.class);
     /**
      * <code>repeated .GMObstacleInfo obstacles = 11;</code>
      */
@@ -387,7 +387,7 @@ public final class GMShowObstacleRspOuterClass extends com.google.protobuf.Gener
         bitField0_ = 0;
         retcode_ = 0;
         if (obstaclesBuilder_ == null) {
-          obstacles_ = emptyList(emu.grasscutter.net.proto.GMObstacleInfoOuterClass.GMObstacleInfo.class);
+          obstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GMObstacleInfoOuterClass.GMObstacleInfo.class);
         } else {
           obstacles_ = null;
           obstaclesBuilder_.clear();
@@ -436,7 +436,7 @@ public final class GMShowObstacleRspOuterClass extends com.google.protobuf.Gener
           obstacles_.makeImmutable();
           result.obstacles_ = obstacles_;
         } else {
-          result.obstacles_ = obstaclesBuilder_.buildProtobufList();
+          result.obstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(obstaclesBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -577,11 +577,11 @@ public final class GMShowObstacleRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GMObstacleInfoOuterClass.GMObstacleInfo> obstacles_ =
-          emptyList(emu.grasscutter.net.proto.GMObstacleInfoOuterClass.GMObstacleInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GMObstacleInfoOuterClass.GMObstacleInfo> obstacles_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GMObstacleInfoOuterClass.GMObstacleInfo.class);
       private void ensureObstaclesIsMutable() {
         if (!obstacles_.isModifiable()) {
-          obstacles_ = makeMutableCopy(obstacles_);
+          obstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(obstacles_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -699,7 +699,7 @@ public final class GMShowObstacleRspOuterClass extends com.google.protobuf.Gener
       public Builder addAllObstacles(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GMObstacleInfoOuterClass.GMObstacleInfo> values) {
         if (obstaclesBuilder_ == null) {
-          obstacles_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          obstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               obstacles_, values);
         } else {
           obstaclesBuilder_.addAllMessages(values);
@@ -715,7 +715,7 @@ public final class GMShowObstacleRspOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearObstacles() {
         if (obstaclesBuilder_ == null) {
-          obstacles_ = emptyList(emu.grasscutter.net.proto.GMObstacleInfoOuterClass.GMObstacleInfo.class);
+          obstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GMObstacleInfoOuterClass.GMObstacleInfo.class);
         } else {
           obstaclesBuilder_.clear();
         }

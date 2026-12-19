@@ -76,7 +76,7 @@ public final class GCGSkillPreviewTokenChangeInfoOuterClass extends com.google.p
       super(builder);
     }
     private GCGSkillPreviewTokenChangeInfo() {
-      tokenChangeList_ = emptyList(emu.grasscutter.net.proto.GCGSkillPreviewTokenInfoOuterClass.GCGSkillPreviewTokenInfo.class);
+      tokenChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewTokenInfoOuterClass.GCGSkillPreviewTokenInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class GCGSkillPreviewTokenChangeInfoOuterClass extends com.google.p
 
     private int bitField0_;
     public static final int TOKEN_CHANGE_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGSkillPreviewTokenInfoOuterClass.GCGSkillPreviewTokenInfo> tokenChangeList_ =
-        emptyList(emu.grasscutter.net.proto.GCGSkillPreviewTokenInfoOuterClass.GCGSkillPreviewTokenInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGSkillPreviewTokenInfoOuterClass.GCGSkillPreviewTokenInfo> tokenChangeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewTokenInfoOuterClass.GCGSkillPreviewTokenInfo.class);
     /**
      * <code>repeated .GCGSkillPreviewTokenInfo token_change_list = 2;</code>
      */
@@ -350,7 +350,7 @@ public final class GCGSkillPreviewTokenChangeInfoOuterClass extends com.google.p
         super.clear();
         bitField0_ = 0;
         if (tokenChangeListBuilder_ == null) {
-          tokenChangeList_ = emptyList(emu.grasscutter.net.proto.GCGSkillPreviewTokenInfoOuterClass.GCGSkillPreviewTokenInfo.class);
+          tokenChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewTokenInfoOuterClass.GCGSkillPreviewTokenInfo.class);
         } else {
           tokenChangeList_ = null;
           tokenChangeListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class GCGSkillPreviewTokenChangeInfoOuterClass extends com.google.p
           tokenChangeList_.makeImmutable();
           result.tokenChangeList_ = tokenChangeList_;
         } else {
-          result.tokenChangeList_ = tokenChangeListBuilder_.buildProtobufList();
+          result.tokenChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tokenChangeListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class GCGSkillPreviewTokenChangeInfoOuterClass extends com.google.p
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGSkillPreviewTokenInfoOuterClass.GCGSkillPreviewTokenInfo> tokenChangeList_ =
-          emptyList(emu.grasscutter.net.proto.GCGSkillPreviewTokenInfoOuterClass.GCGSkillPreviewTokenInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGSkillPreviewTokenInfoOuterClass.GCGSkillPreviewTokenInfo> tokenChangeList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewTokenInfoOuterClass.GCGSkillPreviewTokenInfo.class);
       private void ensureTokenChangeListIsMutable() {
         if (!tokenChangeList_.isModifiable()) {
-          tokenChangeList_ = makeMutableCopy(tokenChangeList_);
+          tokenChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(tokenChangeList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class GCGSkillPreviewTokenChangeInfoOuterClass extends com.google.p
       public Builder addAllTokenChangeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGSkillPreviewTokenInfoOuterClass.GCGSkillPreviewTokenInfo> values) {
         if (tokenChangeListBuilder_ == null) {
-          tokenChangeList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          tokenChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               tokenChangeList_, values);
         } else {
           tokenChangeListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class GCGSkillPreviewTokenChangeInfoOuterClass extends com.google.p
        */
       public Builder clearTokenChangeList() {
         if (tokenChangeListBuilder_ == null) {
-          tokenChangeList_ = emptyList(emu.grasscutter.net.proto.GCGSkillPreviewTokenInfoOuterClass.GCGSkillPreviewTokenInfo.class);
+          tokenChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewTokenInfoOuterClass.GCGSkillPreviewTokenInfo.class);
         } else {
           tokenChangeListBuilder_.clear();
         }

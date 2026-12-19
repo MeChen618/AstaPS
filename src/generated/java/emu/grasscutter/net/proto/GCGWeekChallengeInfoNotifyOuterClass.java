@@ -122,8 +122,8 @@ public final class GCGWeekChallengeInfoNotifyOuterClass extends com.google.proto
       super(builder);
     }
     private GCGWeekChallengeInfoNotify() {
-      eAODHOFBLAI_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
-      challengeInfoList_ = emptyList(emu.grasscutter.net.proto.GCGWeekChallengeInfoOuterClass.GCGWeekChallengeInfo.class);
+      eAODHOFBLAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGWeekChallengeInfoOuterClass.GCGWeekChallengeInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -146,8 +146,8 @@ public final class GCGWeekChallengeInfoNotifyOuterClass extends com.google.proto
 
     private int bitField0_;
     public static final int EAODHOFBLAI_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> eAODHOFBLAI_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> eAODHOFBLAI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam EAODHOFBLAI = 3;</code>
      */
@@ -208,8 +208,8 @@ public final class GCGWeekChallengeInfoNotifyOuterClass extends com.google.proto
     }
 
     public static final int CHALLENGE_INFO_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGWeekChallengeInfoOuterClass.GCGWeekChallengeInfo> challengeInfoList_ =
-        emptyList(emu.grasscutter.net.proto.GCGWeekChallengeInfoOuterClass.GCGWeekChallengeInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGWeekChallengeInfoOuterClass.GCGWeekChallengeInfo> challengeInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGWeekChallengeInfoOuterClass.GCGWeekChallengeInfo.class);
     /**
      * <code>repeated .GCGWeekChallengeInfo challenge_info_list = 9;</code>
      */
@@ -535,7 +535,7 @@ public final class GCGWeekChallengeInfoNotifyOuterClass extends com.google.proto
         super.clear();
         bitField0_ = 0;
         if (eAODHOFBLAIBuilder_ == null) {
-          eAODHOFBLAI_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          eAODHOFBLAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           eAODHOFBLAI_ = null;
           eAODHOFBLAIBuilder_.clear();
@@ -543,7 +543,7 @@ public final class GCGWeekChallengeInfoNotifyOuterClass extends com.google.proto
         bitField0_ = (bitField0_ & ~0x00000001);;
         nextRefreshTime_ = 0;
         if (challengeInfoListBuilder_ == null) {
-          challengeInfoList_ = emptyList(emu.grasscutter.net.proto.GCGWeekChallengeInfoOuterClass.GCGWeekChallengeInfo.class);
+          challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGWeekChallengeInfoOuterClass.GCGWeekChallengeInfo.class);
         } else {
           challengeInfoList_ = null;
           challengeInfoListBuilder_.clear();
@@ -590,7 +590,7 @@ public final class GCGWeekChallengeInfoNotifyOuterClass extends com.google.proto
           eAODHOFBLAI_.makeImmutable();
           result.eAODHOFBLAI_ = eAODHOFBLAI_;
         } else {
-          result.eAODHOFBLAI_ = eAODHOFBLAIBuilder_.buildProtobufList();
+          result.eAODHOFBLAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eAODHOFBLAIBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -602,7 +602,7 @@ public final class GCGWeekChallengeInfoNotifyOuterClass extends com.google.proto
           challengeInfoList_.makeImmutable();
           result.challengeInfoList_ = challengeInfoList_;
         } else {
-          result.challengeInfoList_ = challengeInfoListBuilder_.buildProtobufList();
+          result.challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(challengeInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -777,11 +777,11 @@ public final class GCGWeekChallengeInfoNotifyOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> eAODHOFBLAI_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> eAODHOFBLAI_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureEAODHOFBLAIIsMutable() {
         if (!eAODHOFBLAI_.isModifiable()) {
-          eAODHOFBLAI_ = makeMutableCopy(eAODHOFBLAI_);
+          eAODHOFBLAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eAODHOFBLAI_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -899,7 +899,7 @@ public final class GCGWeekChallengeInfoNotifyOuterClass extends com.google.proto
       public Builder addAllEAODHOFBLAI(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (eAODHOFBLAIBuilder_ == null) {
-          eAODHOFBLAI_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          eAODHOFBLAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               eAODHOFBLAI_, values);
         } else {
           eAODHOFBLAIBuilder_.addAllMessages(values);
@@ -915,7 +915,7 @@ public final class GCGWeekChallengeInfoNotifyOuterClass extends com.google.proto
        */
       public Builder clearEAODHOFBLAI() {
         if (eAODHOFBLAIBuilder_ == null) {
-          eAODHOFBLAI_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          eAODHOFBLAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           eAODHOFBLAIBuilder_.clear();
         }
@@ -1043,11 +1043,11 @@ public final class GCGWeekChallengeInfoNotifyOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGWeekChallengeInfoOuterClass.GCGWeekChallengeInfo> challengeInfoList_ =
-          emptyList(emu.grasscutter.net.proto.GCGWeekChallengeInfoOuterClass.GCGWeekChallengeInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGWeekChallengeInfoOuterClass.GCGWeekChallengeInfo> challengeInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGWeekChallengeInfoOuterClass.GCGWeekChallengeInfo.class);
       private void ensureChallengeInfoListIsMutable() {
         if (!challengeInfoList_.isModifiable()) {
-          challengeInfoList_ = makeMutableCopy(challengeInfoList_);
+          challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(challengeInfoList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1165,7 +1165,7 @@ public final class GCGWeekChallengeInfoNotifyOuterClass extends com.google.proto
       public Builder addAllChallengeInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGWeekChallengeInfoOuterClass.GCGWeekChallengeInfo> values) {
         if (challengeInfoListBuilder_ == null) {
-          challengeInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               challengeInfoList_, values);
         } else {
           challengeInfoListBuilder_.addAllMessages(values);
@@ -1181,7 +1181,7 @@ public final class GCGWeekChallengeInfoNotifyOuterClass extends com.google.proto
        */
       public Builder clearChallengeInfoList() {
         if (challengeInfoListBuilder_ == null) {
-          challengeInfoList_ = emptyList(emu.grasscutter.net.proto.GCGWeekChallengeInfoOuterClass.GCGWeekChallengeInfo.class);
+          challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGWeekChallengeInfoOuterClass.GCGWeekChallengeInfo.class);
         } else {
           challengeInfoListBuilder_.clear();
         }

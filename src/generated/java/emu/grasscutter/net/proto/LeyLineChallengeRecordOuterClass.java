@@ -126,8 +126,8 @@ public final class LeyLineChallengeRecordOuterClass extends com.google.protobuf.
       super(builder);
     }
     private LeyLineChallengeRecord() {
-      equipGuidList_ = emptyLongList();
-      teamInfoList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeRecordTeamOuterClass.LeyLineChallengeRecordTeam.class);
+      equipGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
+      teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeRecordTeamOuterClass.LeyLineChallengeRecordTeam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -217,9 +217,8 @@ public final class LeyLineChallengeRecordOuterClass extends com.google.protobuf.
     }
 
     public static final int EQUIP_GUID_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList equipGuidList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList equipGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 equip_guid_list = 11;</code>
      * @return A list containing the equipGuidList.
@@ -247,8 +246,8 @@ public final class LeyLineChallengeRecordOuterClass extends com.google.protobuf.
     private int equipGuidListMemoizedSerializedSize = -1;
 
     public static final int TEAM_INFO_LIST_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LeyLineChallengeRecordTeamOuterClass.LeyLineChallengeRecordTeam> teamInfoList_ =
-        emptyList(emu.grasscutter.net.proto.LeyLineChallengeRecordTeamOuterClass.LeyLineChallengeRecordTeam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LeyLineChallengeRecordTeamOuterClass.LeyLineChallengeRecordTeam> teamInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeRecordTeamOuterClass.LeyLineChallengeRecordTeam.class);
     /**
      * <code>repeated .LeyLineChallengeRecordTeam team_info_list = 12;</code>
      */
@@ -590,9 +589,9 @@ public final class LeyLineChallengeRecordOuterClass extends com.google.protobuf.
         }
         costTime_ = 0;
         isFinished_ = false;
-        equipGuidList_ = emptyLongList();
+        equipGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         if (teamInfoListBuilder_ == null) {
-          teamInfoList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeRecordTeamOuterClass.LeyLineChallengeRecordTeam.class);
+          teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeRecordTeamOuterClass.LeyLineChallengeRecordTeam.class);
         } else {
           teamInfoList_ = null;
           teamInfoListBuilder_.clear();
@@ -659,7 +658,7 @@ public final class LeyLineChallengeRecordOuterClass extends com.google.protobuf.
           teamInfoList_.makeImmutable();
           result.teamInfoList_ = teamInfoList_;
         } else {
-          result.teamInfoList_ = teamInfoListBuilder_.buildProtobufList();
+          result.teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(teamInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1043,10 +1042,10 @@ public final class LeyLineChallengeRecordOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList equipGuidList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList equipGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureEquipGuidListIsMutable(int capacity) {
         if (!equipGuidList_.isModifiable()) {
-          equipGuidList_ = makeMutableCopy(equipGuidList_, capacity);
+          equipGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(equipGuidList_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1121,17 +1120,17 @@ public final class LeyLineChallengeRecordOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearEquipGuidList() {
-        equipGuidList_ = emptyLongList();
+        equipGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LeyLineChallengeRecordTeamOuterClass.LeyLineChallengeRecordTeam> teamInfoList_ =
-          emptyList(emu.grasscutter.net.proto.LeyLineChallengeRecordTeamOuterClass.LeyLineChallengeRecordTeam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LeyLineChallengeRecordTeamOuterClass.LeyLineChallengeRecordTeam> teamInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeRecordTeamOuterClass.LeyLineChallengeRecordTeam.class);
       private void ensureTeamInfoListIsMutable() {
         if (!teamInfoList_.isModifiable()) {
-          teamInfoList_ = makeMutableCopy(teamInfoList_);
+          teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(teamInfoList_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1249,7 +1248,7 @@ public final class LeyLineChallengeRecordOuterClass extends com.google.protobuf.
       public Builder addAllTeamInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LeyLineChallengeRecordTeamOuterClass.LeyLineChallengeRecordTeam> values) {
         if (teamInfoListBuilder_ == null) {
-          teamInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               teamInfoList_, values);
         } else {
           teamInfoListBuilder_.addAllMessages(values);
@@ -1265,7 +1264,7 @@ public final class LeyLineChallengeRecordOuterClass extends com.google.protobuf.
        */
       public Builder clearTeamInfoList() {
         if (teamInfoListBuilder_ == null) {
-          teamInfoList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeRecordTeamOuterClass.LeyLineChallengeRecordTeam.class);
+          teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeRecordTeamOuterClass.LeyLineChallengeRecordTeam.class);
         } else {
           teamInfoListBuilder_.clear();
         }

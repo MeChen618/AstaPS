@@ -88,7 +88,7 @@ public final class PlantFlowerGetFriendFlowerWishListRspOuterClass extends com.g
       super(builder);
     }
     private PlantFlowerGetFriendFlowerWishListRsp() {
-      friendFlowerWishList_ = emptyList(emu.grasscutter.net.proto.PlantFlowerFriendFlowerWishDataOuterClass.PlantFlowerFriendFlowerWishData.class);
+      friendFlowerWishList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlantFlowerFriendFlowerWishDataOuterClass.PlantFlowerFriendFlowerWishData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,8 +133,8 @@ public final class PlantFlowerGetFriendFlowerWishListRspOuterClass extends com.g
     }
 
     public static final int FRIEND_FLOWER_WISH_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PlantFlowerFriendFlowerWishDataOuterClass.PlantFlowerFriendFlowerWishData> friendFlowerWishList_ =
-        emptyList(emu.grasscutter.net.proto.PlantFlowerFriendFlowerWishDataOuterClass.PlantFlowerFriendFlowerWishData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PlantFlowerFriendFlowerWishDataOuterClass.PlantFlowerFriendFlowerWishData> friendFlowerWishList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlantFlowerFriendFlowerWishDataOuterClass.PlantFlowerFriendFlowerWishData.class);
     /**
      * <code>repeated .PlantFlowerFriendFlowerWishData friend_flower_wish_list = 3;</code>
      */
@@ -408,7 +408,7 @@ public final class PlantFlowerGetFriendFlowerWishListRspOuterClass extends com.g
         retcode_ = 0;
         scheduleId_ = 0;
         if (friendFlowerWishListBuilder_ == null) {
-          friendFlowerWishList_ = emptyList(emu.grasscutter.net.proto.PlantFlowerFriendFlowerWishDataOuterClass.PlantFlowerFriendFlowerWishData.class);
+          friendFlowerWishList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlantFlowerFriendFlowerWishDataOuterClass.PlantFlowerFriendFlowerWishData.class);
         } else {
           friendFlowerWishList_ = null;
           friendFlowerWishListBuilder_.clear();
@@ -461,7 +461,7 @@ public final class PlantFlowerGetFriendFlowerWishListRspOuterClass extends com.g
           friendFlowerWishList_.makeImmutable();
           result.friendFlowerWishList_ = friendFlowerWishList_;
         } else {
-          result.friendFlowerWishList_ = friendFlowerWishListBuilder_.buildProtobufList();
+          result.friendFlowerWishList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(friendFlowerWishListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -642,11 +642,11 @@ public final class PlantFlowerGetFriendFlowerWishListRspOuterClass extends com.g
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PlantFlowerFriendFlowerWishDataOuterClass.PlantFlowerFriendFlowerWishData> friendFlowerWishList_ =
-          emptyList(emu.grasscutter.net.proto.PlantFlowerFriendFlowerWishDataOuterClass.PlantFlowerFriendFlowerWishData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PlantFlowerFriendFlowerWishDataOuterClass.PlantFlowerFriendFlowerWishData> friendFlowerWishList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlantFlowerFriendFlowerWishDataOuterClass.PlantFlowerFriendFlowerWishData.class);
       private void ensureFriendFlowerWishListIsMutable() {
         if (!friendFlowerWishList_.isModifiable()) {
-          friendFlowerWishList_ = makeMutableCopy(friendFlowerWishList_);
+          friendFlowerWishList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(friendFlowerWishList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -764,7 +764,7 @@ public final class PlantFlowerGetFriendFlowerWishListRspOuterClass extends com.g
       public Builder addAllFriendFlowerWishList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PlantFlowerFriendFlowerWishDataOuterClass.PlantFlowerFriendFlowerWishData> values) {
         if (friendFlowerWishListBuilder_ == null) {
-          friendFlowerWishList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          friendFlowerWishList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               friendFlowerWishList_, values);
         } else {
           friendFlowerWishListBuilder_.addAllMessages(values);
@@ -780,7 +780,7 @@ public final class PlantFlowerGetFriendFlowerWishListRspOuterClass extends com.g
        */
       public Builder clearFriendFlowerWishList() {
         if (friendFlowerWishListBuilder_ == null) {
-          friendFlowerWishList_ = emptyList(emu.grasscutter.net.proto.PlantFlowerFriendFlowerWishDataOuterClass.PlantFlowerFriendFlowerWishData.class);
+          friendFlowerWishList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlantFlowerFriendFlowerWishDataOuterClass.PlantFlowerFriendFlowerWishData.class);
         } else {
           friendFlowerWishListBuilder_.clear();
         }

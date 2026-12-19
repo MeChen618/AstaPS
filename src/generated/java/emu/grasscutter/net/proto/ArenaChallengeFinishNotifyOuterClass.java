@@ -106,7 +106,7 @@ public final class ArenaChallengeFinishNotifyOuterClass extends com.google.proto
       super(builder);
     }
     private ArenaChallengeFinishNotify() {
-      childChallengeList_ = emptyList(emu.grasscutter.net.proto.ArenaChallengeChildChallengeInfoOuterClass.ArenaChallengeChildChallengeInfo.class);
+      childChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ArenaChallengeChildChallengeInfoOuterClass.ArenaChallengeChildChallengeInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -162,8 +162,8 @@ public final class ArenaChallengeFinishNotifyOuterClass extends com.google.proto
     }
 
     public static final int CHILD_CHALLENGE_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ArenaChallengeChildChallengeInfoOuterClass.ArenaChallengeChildChallengeInfo> childChallengeList_ =
-        emptyList(emu.grasscutter.net.proto.ArenaChallengeChildChallengeInfoOuterClass.ArenaChallengeChildChallengeInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ArenaChallengeChildChallengeInfoOuterClass.ArenaChallengeChildChallengeInfo> childChallengeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ArenaChallengeChildChallengeInfoOuterClass.ArenaChallengeChildChallengeInfo.class);
     /**
      * <code>repeated .ArenaChallengeChildChallengeInfo child_challenge_list = 4;</code>
      */
@@ -495,7 +495,7 @@ public final class ArenaChallengeFinishNotifyOuterClass extends com.google.proto
         difficult_ = 0;
         isSuccess_ = false;
         if (childChallengeListBuilder_ == null) {
-          childChallengeList_ = emptyList(emu.grasscutter.net.proto.ArenaChallengeChildChallengeInfoOuterClass.ArenaChallengeChildChallengeInfo.class);
+          childChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ArenaChallengeChildChallengeInfoOuterClass.ArenaChallengeChildChallengeInfo.class);
         } else {
           childChallengeList_ = null;
           childChallengeListBuilder_.clear();
@@ -554,7 +554,7 @@ public final class ArenaChallengeFinishNotifyOuterClass extends com.google.proto
           childChallengeList_.makeImmutable();
           result.childChallengeList_ = childChallengeList_;
         } else {
-          result.childChallengeList_ = childChallengeListBuilder_.buildProtobufList();
+          result.childChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(childChallengeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -799,11 +799,11 @@ public final class ArenaChallengeFinishNotifyOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ArenaChallengeChildChallengeInfoOuterClass.ArenaChallengeChildChallengeInfo> childChallengeList_ =
-          emptyList(emu.grasscutter.net.proto.ArenaChallengeChildChallengeInfoOuterClass.ArenaChallengeChildChallengeInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ArenaChallengeChildChallengeInfoOuterClass.ArenaChallengeChildChallengeInfo> childChallengeList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ArenaChallengeChildChallengeInfoOuterClass.ArenaChallengeChildChallengeInfo.class);
       private void ensureChildChallengeListIsMutable() {
         if (!childChallengeList_.isModifiable()) {
-          childChallengeList_ = makeMutableCopy(childChallengeList_);
+          childChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(childChallengeList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -921,7 +921,7 @@ public final class ArenaChallengeFinishNotifyOuterClass extends com.google.proto
       public Builder addAllChildChallengeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ArenaChallengeChildChallengeInfoOuterClass.ArenaChallengeChildChallengeInfo> values) {
         if (childChallengeListBuilder_ == null) {
-          childChallengeList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          childChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               childChallengeList_, values);
         } else {
           childChallengeListBuilder_.addAllMessages(values);
@@ -937,7 +937,7 @@ public final class ArenaChallengeFinishNotifyOuterClass extends com.google.proto
        */
       public Builder clearChildChallengeList() {
         if (childChallengeListBuilder_ == null) {
-          childChallengeList_ = emptyList(emu.grasscutter.net.proto.ArenaChallengeChildChallengeInfoOuterClass.ArenaChallengeChildChallengeInfo.class);
+          childChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ArenaChallengeChildChallengeInfoOuterClass.ArenaChallengeChildChallengeInfo.class);
         } else {
           childChallengeListBuilder_.clear();
         }

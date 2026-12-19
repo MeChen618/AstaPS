@@ -112,7 +112,7 @@ public final class BeyondLocalChipDlcTrialDataOuterClass extends com.google.prot
       super(builder);
     }
     private BeyondLocalChipDlcTrialData() {
-      mFMOOBKABEM_ = emptyList(emu.grasscutter.net.proto.BeyondLocalOneDlcTrialDataOuterClass.BeyondLocalOneDlcTrialData.class);
+      mFMOOBKABEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalOneDlcTrialDataOuterClass.BeyondLocalOneDlcTrialData.class);
       chipName_ = "";
     }
 
@@ -136,8 +136,8 @@ public final class BeyondLocalChipDlcTrialDataOuterClass extends com.google.prot
 
     private int bitField0_;
     public static final int MFMOOBKABEM_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalOneDlcTrialDataOuterClass.BeyondLocalOneDlcTrialData> mFMOOBKABEM_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalOneDlcTrialDataOuterClass.BeyondLocalOneDlcTrialData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalOneDlcTrialDataOuterClass.BeyondLocalOneDlcTrialData> mFMOOBKABEM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalOneDlcTrialDataOuterClass.BeyondLocalOneDlcTrialData.class);
     /**
      * <code>repeated .BeyondLocalOneDlcTrialData MFMOOBKABEM = 1;</code>
      */
@@ -526,7 +526,7 @@ public final class BeyondLocalChipDlcTrialDataOuterClass extends com.google.prot
         super.clear();
         bitField0_ = 0;
         if (mFMOOBKABEMBuilder_ == null) {
-          mFMOOBKABEM_ = emptyList(emu.grasscutter.net.proto.BeyondLocalOneDlcTrialDataOuterClass.BeyondLocalOneDlcTrialData.class);
+          mFMOOBKABEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalOneDlcTrialDataOuterClass.BeyondLocalOneDlcTrialData.class);
         } else {
           mFMOOBKABEM_ = null;
           mFMOOBKABEMBuilder_.clear();
@@ -576,7 +576,7 @@ public final class BeyondLocalChipDlcTrialDataOuterClass extends com.google.prot
           mFMOOBKABEM_.makeImmutable();
           result.mFMOOBKABEM_ = mFMOOBKABEM_;
         } else {
-          result.mFMOOBKABEM_ = mFMOOBKABEMBuilder_.buildProtobufList();
+          result.mFMOOBKABEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mFMOOBKABEMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -739,11 +739,11 @@ public final class BeyondLocalChipDlcTrialDataOuterClass extends com.google.prot
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalOneDlcTrialDataOuterClass.BeyondLocalOneDlcTrialData> mFMOOBKABEM_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalOneDlcTrialDataOuterClass.BeyondLocalOneDlcTrialData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalOneDlcTrialDataOuterClass.BeyondLocalOneDlcTrialData> mFMOOBKABEM_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalOneDlcTrialDataOuterClass.BeyondLocalOneDlcTrialData.class);
       private void ensureMFMOOBKABEMIsMutable() {
         if (!mFMOOBKABEM_.isModifiable()) {
-          mFMOOBKABEM_ = makeMutableCopy(mFMOOBKABEM_);
+          mFMOOBKABEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mFMOOBKABEM_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -861,7 +861,7 @@ public final class BeyondLocalChipDlcTrialDataOuterClass extends com.google.prot
       public Builder addAllMFMOOBKABEM(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalOneDlcTrialDataOuterClass.BeyondLocalOneDlcTrialData> values) {
         if (mFMOOBKABEMBuilder_ == null) {
-          mFMOOBKABEM_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          mFMOOBKABEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               mFMOOBKABEM_, values);
         } else {
           mFMOOBKABEMBuilder_.addAllMessages(values);
@@ -877,7 +877,7 @@ public final class BeyondLocalChipDlcTrialDataOuterClass extends com.google.prot
        */
       public Builder clearMFMOOBKABEM() {
         if (mFMOOBKABEMBuilder_ == null) {
-          mFMOOBKABEM_ = emptyList(emu.grasscutter.net.proto.BeyondLocalOneDlcTrialDataOuterClass.BeyondLocalOneDlcTrialData.class);
+          mFMOOBKABEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalOneDlcTrialDataOuterClass.BeyondLocalOneDlcTrialData.class);
         } else {
           mFMOOBKABEMBuilder_.clear();
         }

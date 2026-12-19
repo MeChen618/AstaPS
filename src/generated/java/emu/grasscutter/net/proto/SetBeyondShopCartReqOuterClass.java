@@ -80,7 +80,7 @@ public final class SetBeyondShopCartReqOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private SetBeyondShopCartReq() {
-      cartGoodsList_ = emptyList(emu.grasscutter.net.proto.BeyondShopCartGoodsOuterClass.BeyondShopCartGoods.class);
+      cartGoodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopCartGoodsOuterClass.BeyondShopCartGoods.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class SetBeyondShopCartReqOuterClass extends com.google.protobuf.Ge
 
     private int bitField0_;
     public static final int CART_GOODS_LIST_FIELD_NUMBER = 14;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondShopCartGoodsOuterClass.BeyondShopCartGoods> cartGoodsList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondShopCartGoodsOuterClass.BeyondShopCartGoods.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondShopCartGoodsOuterClass.BeyondShopCartGoods> cartGoodsList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopCartGoodsOuterClass.BeyondShopCartGoods.class);
     /**
      * <code>repeated .BeyondShopCartGoods cart_goods_list = 14;</code>
      */
@@ -358,7 +358,7 @@ public final class SetBeyondShopCartReqOuterClass extends com.google.protobuf.Ge
         super.clear();
         bitField0_ = 0;
         if (cartGoodsListBuilder_ == null) {
-          cartGoodsList_ = emptyList(emu.grasscutter.net.proto.BeyondShopCartGoodsOuterClass.BeyondShopCartGoods.class);
+          cartGoodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopCartGoodsOuterClass.BeyondShopCartGoods.class);
         } else {
           cartGoodsList_ = null;
           cartGoodsListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class SetBeyondShopCartReqOuterClass extends com.google.protobuf.Ge
           cartGoodsList_.makeImmutable();
           result.cartGoodsList_ = cartGoodsList_;
         } else {
-          result.cartGoodsList_ = cartGoodsListBuilder_.buildProtobufList();
+          result.cartGoodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cartGoodsListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class SetBeyondShopCartReqOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondShopCartGoodsOuterClass.BeyondShopCartGoods> cartGoodsList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondShopCartGoodsOuterClass.BeyondShopCartGoods.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondShopCartGoodsOuterClass.BeyondShopCartGoods> cartGoodsList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopCartGoodsOuterClass.BeyondShopCartGoods.class);
       private void ensureCartGoodsListIsMutable() {
         if (!cartGoodsList_.isModifiable()) {
-          cartGoodsList_ = makeMutableCopy(cartGoodsList_);
+          cartGoodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cartGoodsList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class SetBeyondShopCartReqOuterClass extends com.google.protobuf.Ge
       public Builder addAllCartGoodsList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondShopCartGoodsOuterClass.BeyondShopCartGoods> values) {
         if (cartGoodsListBuilder_ == null) {
-          cartGoodsList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          cartGoodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               cartGoodsList_, values);
         } else {
           cartGoodsListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class SetBeyondShopCartReqOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearCartGoodsList() {
         if (cartGoodsListBuilder_ == null) {
-          cartGoodsList_ = emptyList(emu.grasscutter.net.proto.BeyondShopCartGoodsOuterClass.BeyondShopCartGoods.class);
+          cartGoodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopCartGoodsOuterClass.BeyondShopCartGoods.class);
         } else {
           cartGoodsListBuilder_.clear();
         }

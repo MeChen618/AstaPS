@@ -92,8 +92,8 @@ public final class LeyLineChallengeDifficultyInfoOuterClass extends com.google.p
       super(builder);
     }
     private LeyLineChallengeDifficultyInfo() {
-      pOEAKOCJOEG_ = emptyIntList();
-      nPPIMFJJLJO_ = emptyIntList();
+      pOEAKOCJOEG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      nPPIMFJJLJO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -127,9 +127,8 @@ public final class LeyLineChallengeDifficultyInfoOuterClass extends com.google.p
     }
 
     public static final int POEAKOCJOEG_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pOEAKOCJOEG_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList pOEAKOCJOEG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 POEAKOCJOEG = 12;</code>
      * @return A list containing the pOEAKOCJOEG.
@@ -157,9 +156,8 @@ public final class LeyLineChallengeDifficultyInfoOuterClass extends com.google.p
     private int pOEAKOCJOEGMemoizedSerializedSize = -1;
 
     public static final int NPPIMFJJLJO_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList nPPIMFJJLJO_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList nPPIMFJJLJO_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 NPPIMFJJLJO = 15;</code>
      * @return A list containing the nPPIMFJJLJO.
@@ -437,8 +435,8 @@ public final class LeyLineChallengeDifficultyInfoOuterClass extends com.google.p
         super.clear();
         bitField0_ = 0;
         difficulty_ = 0;
-        pOEAKOCJOEG_ = emptyIntList();
-        nPPIMFJJLJO_ = emptyIntList();
+        pOEAKOCJOEG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        nPPIMFJJLJO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -637,10 +635,10 @@ public final class LeyLineChallengeDifficultyInfoOuterClass extends com.google.p
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList pOEAKOCJOEG_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList pOEAKOCJOEG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePOEAKOCJOEGIsMutable(int capacity) {
         if (!pOEAKOCJOEG_.isModifiable()) {
-          pOEAKOCJOEG_ = makeMutableCopy(pOEAKOCJOEG_, capacity);
+          pOEAKOCJOEG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pOEAKOCJOEG_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -715,16 +713,16 @@ public final class LeyLineChallengeDifficultyInfoOuterClass extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearPOEAKOCJOEG() {
-        pOEAKOCJOEG_ = emptyIntList();
+        pOEAKOCJOEG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList nPPIMFJJLJO_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList nPPIMFJJLJO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureNPPIMFJJLJOIsMutable(int capacity) {
         if (!nPPIMFJJLJO_.isModifiable()) {
-          nPPIMFJJLJO_ = makeMutableCopy(nPPIMFJJLJO_, capacity);
+          nPPIMFJJLJO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nPPIMFJJLJO_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -799,7 +797,7 @@ public final class LeyLineChallengeDifficultyInfoOuterClass extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearNPPIMFJJLJO() {
-        nPPIMFJJLJO_ = emptyIntList();
+        nPPIMFJJLJO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

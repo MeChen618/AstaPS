@@ -82,7 +82,7 @@ public final class BeyondBattlePassMissionExtraInfoOuterClass extends com.google
       super(builder);
     }
     private BeyondBattlePassMissionExtraInfo() {
-      varList_ = emptyList(emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.class);
+      varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -105,8 +105,8 @@ public final class BeyondBattlePassMissionExtraInfoOuterClass extends com.google
 
     private int bitField0_;
     public static final int VAR_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar> varList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar> varList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.class);
     /**
      * <code>repeated ._BeyondActivityWatcherVar var_list = 2;</code>
      */
@@ -378,7 +378,7 @@ public final class BeyondBattlePassMissionExtraInfoOuterClass extends com.google
         super.clear();
         bitField0_ = 0;
         if (varListBuilder_ == null) {
-          varList_ = emptyList(emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.class);
+          varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.class);
         } else {
           varList_ = null;
           varListBuilder_.clear();
@@ -424,7 +424,7 @@ public final class BeyondBattlePassMissionExtraInfoOuterClass extends com.google
           varList_.makeImmutable();
           result.varList_ = varList_;
         } else {
-          result.varList_ = varListBuilder_.buildProtobufList();
+          result.varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(varListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -537,11 +537,11 @@ public final class BeyondBattlePassMissionExtraInfoOuterClass extends com.google
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar> varList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar> varList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.class);
       private void ensureVarListIsMutable() {
         if (!varList_.isModifiable()) {
-          varList_ = makeMutableCopy(varList_);
+          varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(varList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -659,7 +659,7 @@ public final class BeyondBattlePassMissionExtraInfoOuterClass extends com.google
       public Builder addAllVarList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar> values) {
         if (varListBuilder_ == null) {
-          varList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               varList_, values);
         } else {
           varListBuilder_.addAllMessages(values);
@@ -675,7 +675,7 @@ public final class BeyondBattlePassMissionExtraInfoOuterClass extends com.google
        */
       public Builder clearVarList() {
         if (varListBuilder_ == null) {
-          varList_ = emptyList(emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.class);
+          varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.class);
         } else {
           varListBuilder_.clear();
         }

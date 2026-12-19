@@ -86,7 +86,7 @@ public final class PlayerRechargeDataNotifyOuterClass extends com.google.protobu
       super(builder);
     }
     private PlayerRechargeDataNotify() {
-      productPriceTierList_ = emptyList(emu.grasscutter.net.proto.ProductPriceTierOuterClass.ProductPriceTier.class);
+      productPriceTierList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ProductPriceTierOuterClass.ProductPriceTier.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,8 +120,8 @@ public final class PlayerRechargeDataNotifyOuterClass extends com.google.protobu
     }
 
     public static final int PRODUCT_PRICE_TIER_LIST_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ProductPriceTierOuterClass.ProductPriceTier> productPriceTierList_ =
-        emptyList(emu.grasscutter.net.proto.ProductPriceTierOuterClass.ProductPriceTier.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ProductPriceTierOuterClass.ProductPriceTier> productPriceTierList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ProductPriceTierOuterClass.ProductPriceTier.class);
     /**
      * <code>repeated .ProductPriceTier product_price_tier_list = 15;</code>
      */
@@ -387,7 +387,7 @@ public final class PlayerRechargeDataNotifyOuterClass extends com.google.protobu
         bitField0_ = 0;
         cardProductRemainDays_ = 0;
         if (productPriceTierListBuilder_ == null) {
-          productPriceTierList_ = emptyList(emu.grasscutter.net.proto.ProductPriceTierOuterClass.ProductPriceTier.class);
+          productPriceTierList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ProductPriceTierOuterClass.ProductPriceTier.class);
         } else {
           productPriceTierList_ = null;
           productPriceTierListBuilder_.clear();
@@ -436,7 +436,7 @@ public final class PlayerRechargeDataNotifyOuterClass extends com.google.protobu
           productPriceTierList_.makeImmutable();
           result.productPriceTierList_ = productPriceTierList_;
         } else {
-          result.productPriceTierList_ = productPriceTierListBuilder_.buildProtobufList();
+          result.productPriceTierList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(productPriceTierListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -577,11 +577,11 @@ public final class PlayerRechargeDataNotifyOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ProductPriceTierOuterClass.ProductPriceTier> productPriceTierList_ =
-          emptyList(emu.grasscutter.net.proto.ProductPriceTierOuterClass.ProductPriceTier.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ProductPriceTierOuterClass.ProductPriceTier> productPriceTierList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ProductPriceTierOuterClass.ProductPriceTier.class);
       private void ensureProductPriceTierListIsMutable() {
         if (!productPriceTierList_.isModifiable()) {
-          productPriceTierList_ = makeMutableCopy(productPriceTierList_);
+          productPriceTierList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(productPriceTierList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -699,7 +699,7 @@ public final class PlayerRechargeDataNotifyOuterClass extends com.google.protobu
       public Builder addAllProductPriceTierList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ProductPriceTierOuterClass.ProductPriceTier> values) {
         if (productPriceTierListBuilder_ == null) {
-          productPriceTierList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          productPriceTierList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               productPriceTierList_, values);
         } else {
           productPriceTierListBuilder_.addAllMessages(values);
@@ -715,7 +715,7 @@ public final class PlayerRechargeDataNotifyOuterClass extends com.google.protobu
        */
       public Builder clearProductPriceTierList() {
         if (productPriceTierListBuilder_ == null) {
-          productPriceTierList_ = emptyList(emu.grasscutter.net.proto.ProductPriceTierOuterClass.ProductPriceTier.class);
+          productPriceTierList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ProductPriceTierOuterClass.ProductPriceTier.class);
         } else {
           productPriceTierListBuilder_.clear();
         }

@@ -96,8 +96,8 @@ public final class RoleCombatTakeStarRewardRspOuterClass extends com.google.prot
       super(builder);
     }
     private RoleCombatTakeStarRewardRsp() {
-      mMCEHDFHFKL_ = emptyIntList();
-      starRewardLevelList_ = emptyIntList();
+      mMCEHDFHFKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      starRewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,9 +120,8 @@ public final class RoleCombatTakeStarRewardRspOuterClass extends com.google.prot
 
     private int bitField0_;
     public static final int MMCEHDFHFKL_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mMCEHDFHFKL_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mMCEHDFHFKL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 MMCEHDFHFKL = 5;</code>
      * @return A list containing the mMCEHDFHFKL.
@@ -150,9 +149,8 @@ public final class RoleCombatTakeStarRewardRspOuterClass extends com.google.prot
     private int mMCEHDFHFKLMemoizedSerializedSize = -1;
 
     public static final int STAR_REWARD_LEVEL_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList starRewardLevelList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList starRewardLevelList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 star_reward_level_list = 6;</code>
      * @return A list containing the starRewardLevelList.
@@ -444,8 +442,8 @@ public final class RoleCombatTakeStarRewardRspOuterClass extends com.google.prot
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        mMCEHDFHFKL_ = emptyIntList();
-        starRewardLevelList_ = emptyIntList();
+        mMCEHDFHFKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        starRewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         retcode_ = 0;
         return this;
       }
@@ -613,10 +611,10 @@ public final class RoleCombatTakeStarRewardRspOuterClass extends com.google.prot
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList mMCEHDFHFKL_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mMCEHDFHFKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMMCEHDFHFKLIsMutable(int capacity) {
         if (!mMCEHDFHFKL_.isModifiable()) {
-          mMCEHDFHFKL_ = makeMutableCopy(mMCEHDFHFKL_, capacity);
+          mMCEHDFHFKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mMCEHDFHFKL_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -691,16 +689,16 @@ public final class RoleCombatTakeStarRewardRspOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearMMCEHDFHFKL() {
-        mMCEHDFHFKL_ = emptyIntList();
+        mMCEHDFHFKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList starRewardLevelList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList starRewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureStarRewardLevelListIsMutable(int capacity) {
         if (!starRewardLevelList_.isModifiable()) {
-          starRewardLevelList_ = makeMutableCopy(starRewardLevelList_, capacity);
+          starRewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(starRewardLevelList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -775,7 +773,7 @@ public final class RoleCombatTakeStarRewardRspOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearStarRewardLevelList() {
-        starRewardLevelList_ = emptyIntList();
+        starRewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

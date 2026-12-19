@@ -116,8 +116,8 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
       super(builder);
     }
     private SeaLampActivityDetailInfo() {
-      dAGFBKENODE_ = emptyIntList();
-      ePJDKFLHMMH_ = emptyIntList();
+      dAGFBKENODE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      ePJDKFLHMMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -184,9 +184,8 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
     }
 
     public static final int DAGFBKENODE_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList dAGFBKENODE_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList dAGFBKENODE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 DAGFBKENODE = 5;</code>
      * @return A list containing the dAGFBKENODE.
@@ -214,9 +213,8 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
     private int dAGFBKENODEMemoizedSerializedSize = -1;
 
     public static final int EPJDKFLHMMH_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList ePJDKFLHMMH_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList ePJDKFLHMMH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 EPJDKFLHMMH = 6;</code>
      * @return A list containing the ePJDKFLHMMH.
@@ -552,8 +550,8 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
         progress_ = 0;
         days_ = 0;
         dKFEEMAGCJA_ = 0;
-        dAGFBKENODE_ = emptyIntList();
-        ePJDKFLHMMH_ = emptyIntList();
+        dAGFBKENODE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        ePJDKFLHMMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         cCMBEOFIILB_ = 0;
         return this;
       }
@@ -897,10 +895,10 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList dAGFBKENODE_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList dAGFBKENODE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDAGFBKENODEIsMutable(int capacity) {
         if (!dAGFBKENODE_.isModifiable()) {
-          dAGFBKENODE_ = makeMutableCopy(dAGFBKENODE_, capacity);
+          dAGFBKENODE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dAGFBKENODE_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -975,16 +973,16 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearDAGFBKENODE() {
-        dAGFBKENODE_ = emptyIntList();
+        dAGFBKENODE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList ePJDKFLHMMH_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList ePJDKFLHMMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEPJDKFLHMMHIsMutable(int capacity) {
         if (!ePJDKFLHMMH_.isModifiable()) {
-          ePJDKFLHMMH_ = makeMutableCopy(ePJDKFLHMMH_, capacity);
+          ePJDKFLHMMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(ePJDKFLHMMH_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1059,7 +1057,7 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearEPJDKFLHMMH() {
-        ePJDKFLHMMH_ = emptyIntList();
+        ePJDKFLHMMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;

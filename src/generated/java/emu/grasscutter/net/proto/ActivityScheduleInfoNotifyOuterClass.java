@@ -86,7 +86,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
       super(builder);
     }
     private ActivityScheduleInfoNotify() {
-      activityScheduleList_ = emptyList(emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.class);
+      activityScheduleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,8 +109,8 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
 
     private int bitField0_;
     public static final int ACTIVITY_SCHEDULE_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo> activityScheduleList_ =
-        emptyList(emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo> activityScheduleList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.class);
     /**
      * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
      */
@@ -386,7 +386,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
         super.clear();
         bitField0_ = 0;
         if (activityScheduleListBuilder_ == null) {
-          activityScheduleList_ = emptyList(emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.class);
+          activityScheduleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.class);
         } else {
           activityScheduleList_ = null;
           activityScheduleListBuilder_.clear();
@@ -432,7 +432,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
           activityScheduleList_.makeImmutable();
           result.activityScheduleList_ = activityScheduleList_;
         } else {
-          result.activityScheduleList_ = activityScheduleListBuilder_.buildProtobufList();
+          result.activityScheduleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(activityScheduleListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -545,11 +545,11 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo> activityScheduleList_ =
-          emptyList(emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo> activityScheduleList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.class);
       private void ensureActivityScheduleListIsMutable() {
         if (!activityScheduleList_.isModifiable()) {
-          activityScheduleList_ = makeMutableCopy(activityScheduleList_);
+          activityScheduleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(activityScheduleList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -667,7 +667,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
       public Builder addAllActivityScheduleList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo> values) {
         if (activityScheduleListBuilder_ == null) {
-          activityScheduleList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          activityScheduleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               activityScheduleList_, values);
         } else {
           activityScheduleListBuilder_.addAllMessages(values);
@@ -683,7 +683,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
        */
       public Builder clearActivityScheduleList() {
         if (activityScheduleListBuilder_ == null) {
-          activityScheduleList_ = emptyList(emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.class);
+          activityScheduleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.class);
         } else {
           activityScheduleListBuilder_.clear();
         }

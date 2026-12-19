@@ -110,7 +110,7 @@ emu.grasscutter.net.proto.FishInfoOuterClass.FishInfo defaultValue);
       super(builder);
     }
     private FishingGallerySettleInfo() {
-      fishingScoreList_ = emptyList(emu.grasscutter.net.proto.FishingScoreOuterClass.FishingScore.class);
+      fishingScoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FishingScoreOuterClass.FishingScore.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -225,8 +225,8 @@ emu.grasscutter.net.proto.FishInfoOuterClass.FishInfo defaultValue) {
     }
 
     public static final int FISHING_SCORE_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FishingScoreOuterClass.FishingScore> fishingScoreList_ =
-        emptyList(emu.grasscutter.net.proto.FishingScoreOuterClass.FishingScore.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FishingScoreOuterClass.FishingScore> fishingScoreList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FishingScoreOuterClass.FishingScore.class);
     /**
      * <code>repeated .FishingScore fishing_score_list = 2;</code>
      */
@@ -525,7 +525,7 @@ emu.grasscutter.net.proto.FishInfoOuterClass.FishInfo defaultValue) {
         bitField0_ = 0;
         internalGetMutableFishMap().clear();
         if (fishingScoreListBuilder_ == null) {
-          fishingScoreList_ = emptyList(emu.grasscutter.net.proto.FishingScoreOuterClass.FishingScore.class);
+          fishingScoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FishingScoreOuterClass.FishingScore.class);
         } else {
           fishingScoreList_ = null;
           fishingScoreListBuilder_.clear();
@@ -573,7 +573,7 @@ emu.grasscutter.net.proto.FishInfoOuterClass.FishInfo defaultValue) {
           fishingScoreList_.makeImmutable();
           result.fishingScoreList_ = fishingScoreList_;
         } else {
-          result.fishingScoreList_ = fishingScoreListBuilder_.buildProtobufList();
+          result.fishingScoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fishingScoreListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -843,11 +843,11 @@ emu.grasscutter.net.proto.FishInfoOuterClass.FishInfo defaultValue) {
         return (emu.grasscutter.net.proto.FishInfoOuterClass.FishInfo.Builder) entry;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FishingScoreOuterClass.FishingScore> fishingScoreList_ =
-          emptyList(emu.grasscutter.net.proto.FishingScoreOuterClass.FishingScore.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FishingScoreOuterClass.FishingScore> fishingScoreList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FishingScoreOuterClass.FishingScore.class);
       private void ensureFishingScoreListIsMutable() {
         if (!fishingScoreList_.isModifiable()) {
-          fishingScoreList_ = makeMutableCopy(fishingScoreList_);
+          fishingScoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fishingScoreList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -965,7 +965,7 @@ emu.grasscutter.net.proto.FishInfoOuterClass.FishInfo defaultValue) {
       public Builder addAllFishingScoreList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FishingScoreOuterClass.FishingScore> values) {
         if (fishingScoreListBuilder_ == null) {
-          fishingScoreList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          fishingScoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               fishingScoreList_, values);
         } else {
           fishingScoreListBuilder_.addAllMessages(values);
@@ -981,7 +981,7 @@ emu.grasscutter.net.proto.FishInfoOuterClass.FishInfo defaultValue) {
        */
       public Builder clearFishingScoreList() {
         if (fishingScoreListBuilder_ == null) {
-          fishingScoreList_ = emptyList(emu.grasscutter.net.proto.FishingScoreOuterClass.FishingScore.class);
+          fishingScoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FishingScoreOuterClass.FishingScore.class);
         } else {
           fishingScoreListBuilder_.clear();
         }

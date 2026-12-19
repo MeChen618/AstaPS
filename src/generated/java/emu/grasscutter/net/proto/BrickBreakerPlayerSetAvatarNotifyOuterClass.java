@@ -109,9 +109,9 @@ public final class BrickBreakerPlayerSetAvatarNotifyOuterClass extends com.googl
       super(builder);
     }
     private BrickBreakerPlayerSetAvatarNotify() {
-      avatarIdList_ = emptyIntList();
-      dDOABLKMEGM_ = emptyIntList();
-      dAOEBJPMJCK_ = emptyIntList();
+      avatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      dDOABLKMEGM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      dAOEBJPMJCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -145,9 +145,8 @@ public final class BrickBreakerPlayerSetAvatarNotifyOuterClass extends com.googl
     }
 
     public static final int AVATAR_ID_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList avatarIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList avatarIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 avatar_id_list = 2;</code>
      * @return A list containing the avatarIdList.
@@ -175,9 +174,8 @@ public final class BrickBreakerPlayerSetAvatarNotifyOuterClass extends com.googl
     private int avatarIdListMemoizedSerializedSize = -1;
 
     public static final int DDOABLKMEGM_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList dDOABLKMEGM_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList dDOABLKMEGM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 DDOABLKMEGM = 3;</code>
      * @return A list containing the dDOABLKMEGM.
@@ -205,9 +203,8 @@ public final class BrickBreakerPlayerSetAvatarNotifyOuterClass extends com.googl
     private int dDOABLKMEGMMemoizedSerializedSize = -1;
 
     public static final int DAOEBJPMJCK_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList dAOEBJPMJCK_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList dAOEBJPMJCK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 DAOEBJPMJCK = 4;</code>
      * @return A list containing the dAOEBJPMJCK.
@@ -512,9 +509,9 @@ public final class BrickBreakerPlayerSetAvatarNotifyOuterClass extends com.googl
         super.clear();
         bitField0_ = 0;
         uid_ = 0;
-        avatarIdList_ = emptyIntList();
-        dDOABLKMEGM_ = emptyIntList();
-        dAOEBJPMJCK_ = emptyIntList();
+        avatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        dDOABLKMEGM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        dAOEBJPMJCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -745,10 +742,10 @@ public final class BrickBreakerPlayerSetAvatarNotifyOuterClass extends com.googl
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList avatarIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList avatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAvatarIdListIsMutable(int capacity) {
         if (!avatarIdList_.isModifiable()) {
-          avatarIdList_ = makeMutableCopy(avatarIdList_, capacity);
+          avatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -823,16 +820,16 @@ public final class BrickBreakerPlayerSetAvatarNotifyOuterClass extends com.googl
        * @return This builder for chaining.
        */
       public Builder clearAvatarIdList() {
-        avatarIdList_ = emptyIntList();
+        avatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList dDOABLKMEGM_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList dDOABLKMEGM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDDOABLKMEGMIsMutable(int capacity) {
         if (!dDOABLKMEGM_.isModifiable()) {
-          dDOABLKMEGM_ = makeMutableCopy(dDOABLKMEGM_, capacity);
+          dDOABLKMEGM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dDOABLKMEGM_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -907,16 +904,16 @@ public final class BrickBreakerPlayerSetAvatarNotifyOuterClass extends com.googl
        * @return This builder for chaining.
        */
       public Builder clearDDOABLKMEGM() {
-        dDOABLKMEGM_ = emptyIntList();
+        dDOABLKMEGM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList dAOEBJPMJCK_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList dAOEBJPMJCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDAOEBJPMJCKIsMutable(int capacity) {
         if (!dAOEBJPMJCK_.isModifiable()) {
-          dAOEBJPMJCK_ = makeMutableCopy(dAOEBJPMJCK_, capacity);
+          dAOEBJPMJCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dAOEBJPMJCK_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -991,7 +988,7 @@ public final class BrickBreakerPlayerSetAvatarNotifyOuterClass extends com.googl
        * @return This builder for chaining.
        */
       public Builder clearDAOEBJPMJCK() {
-        dAOEBJPMJCK_ = emptyIntList();
+        dAOEBJPMJCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

@@ -69,7 +69,7 @@ public final class CutSceneExtraParamOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private CutSceneExtraParam() {
-      detailParamList_ = emptyDoubleList();
+      detailParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyDoubleList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -92,9 +92,8 @@ public final class CutSceneExtraParamOuterClass extends com.google.protobuf.Gene
 
     private int bitField0_;
     public static final int DETAIL_PARAM_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.DoubleList detailParamList_ =
-        emptyDoubleList();
+    private emu.grasscutter.tools.protocol.SerializableDoubleList detailParamList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyDoubleList();
     /**
      * <code>repeated double detail_param_list = 11;</code>
      * @return A list containing the detailParamList.
@@ -330,7 +329,7 @@ public final class CutSceneExtraParamOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        detailParamList_ = emptyDoubleList();
+        detailParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyDoubleList();
         return this;
       }
 
@@ -453,10 +452,10 @@ public final class CutSceneExtraParamOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.DoubleList detailParamList_ = emptyDoubleList();
+      private emu.grasscutter.tools.protocol.SerializableDoubleList detailParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyDoubleList();
       private void ensureDetailParamListIsMutable(int capacity) {
         if (!detailParamList_.isModifiable()) {
-          detailParamList_ = makeMutableCopy(detailParamList_, capacity);
+          detailParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(detailParamList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -531,7 +530,7 @@ public final class CutSceneExtraParamOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearDetailParamList() {
-        detailParamList_ = emptyDoubleList();
+        detailParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyDoubleList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

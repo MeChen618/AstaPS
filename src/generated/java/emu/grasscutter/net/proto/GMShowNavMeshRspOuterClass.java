@@ -92,7 +92,7 @@ public final class GMShowNavMeshRspOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private GMShowNavMeshRsp() {
-      tiles_ = emptyList(emu.grasscutter.net.proto.PBNavMeshTileOuterClass.PBNavMeshTile.class);
+      tiles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PBNavMeshTileOuterClass.PBNavMeshTile.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -115,8 +115,8 @@ public final class GMShowNavMeshRspOuterClass extends com.google.protobuf.Genera
 
     private int bitField0_;
     public static final int TILES_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PBNavMeshTileOuterClass.PBNavMeshTile> tiles_ =
-        emptyList(emu.grasscutter.net.proto.PBNavMeshTileOuterClass.PBNavMeshTile.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PBNavMeshTileOuterClass.PBNavMeshTile> tiles_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PBNavMeshTileOuterClass.PBNavMeshTile.class);
     /**
      * <code>repeated .PBNavMeshTile tiles = 2;</code>
      */
@@ -414,7 +414,7 @@ public final class GMShowNavMeshRspOuterClass extends com.google.protobuf.Genera
         super.clear();
         bitField0_ = 0;
         if (tilesBuilder_ == null) {
-          tiles_ = emptyList(emu.grasscutter.net.proto.PBNavMeshTileOuterClass.PBNavMeshTile.class);
+          tiles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PBNavMeshTileOuterClass.PBNavMeshTile.class);
         } else {
           tiles_ = null;
           tilesBuilder_.clear();
@@ -461,7 +461,7 @@ public final class GMShowNavMeshRspOuterClass extends com.google.protobuf.Genera
           tiles_.makeImmutable();
           result.tiles_ = tiles_;
         } else {
-          result.tiles_ = tilesBuilder_.buildProtobufList();
+          result.tiles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tilesBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -586,11 +586,11 @@ public final class GMShowNavMeshRspOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PBNavMeshTileOuterClass.PBNavMeshTile> tiles_ =
-          emptyList(emu.grasscutter.net.proto.PBNavMeshTileOuterClass.PBNavMeshTile.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PBNavMeshTileOuterClass.PBNavMeshTile> tiles_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PBNavMeshTileOuterClass.PBNavMeshTile.class);
       private void ensureTilesIsMutable() {
         if (!tiles_.isModifiable()) {
-          tiles_ = makeMutableCopy(tiles_);
+          tiles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(tiles_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -708,7 +708,7 @@ public final class GMShowNavMeshRspOuterClass extends com.google.protobuf.Genera
       public Builder addAllTiles(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PBNavMeshTileOuterClass.PBNavMeshTile> values) {
         if (tilesBuilder_ == null) {
-          tiles_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          tiles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               tiles_, values);
         } else {
           tilesBuilder_.addAllMessages(values);
@@ -724,7 +724,7 @@ public final class GMShowNavMeshRspOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearTiles() {
         if (tilesBuilder_ == null) {
-          tiles_ = emptyList(emu.grasscutter.net.proto.PBNavMeshTileOuterClass.PBNavMeshTile.class);
+          tiles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PBNavMeshTileOuterClass.PBNavMeshTile.class);
         } else {
           tilesBuilder_.clear();
         }

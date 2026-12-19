@@ -76,7 +76,7 @@ public final class BeyondLocalLevelMatchRuleDataOuterClass extends com.google.pr
       super(builder);
     }
     private BeyondLocalLevelMatchRuleData() {
-      teamList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalLevelConfigTeamDataOuterClass.BeyondLocalLevelConfigTeamData.class);
+      teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalLevelConfigTeamDataOuterClass.BeyondLocalLevelConfigTeamData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalLevelMatchRuleDataOuterClass extends com.google.pr
 
     private int bitField0_;
     public static final int TEAM_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalLevelConfigTeamDataOuterClass.BeyondLocalLevelConfigTeamData> teamList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalLevelConfigTeamDataOuterClass.BeyondLocalLevelConfigTeamData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalLevelConfigTeamDataOuterClass.BeyondLocalLevelConfigTeamData> teamList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalLevelConfigTeamDataOuterClass.BeyondLocalLevelConfigTeamData.class);
     /**
      * <code>repeated .BeyondLocalLevelConfigTeamData team_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalLevelMatchRuleDataOuterClass extends com.google.pr
         super.clear();
         bitField0_ = 0;
         if (teamListBuilder_ == null) {
-          teamList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalLevelConfigTeamDataOuterClass.BeyondLocalLevelConfigTeamData.class);
+          teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalLevelConfigTeamDataOuterClass.BeyondLocalLevelConfigTeamData.class);
         } else {
           teamList_ = null;
           teamListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalLevelMatchRuleDataOuterClass extends com.google.pr
           teamList_.makeImmutable();
           result.teamList_ = teamList_;
         } else {
-          result.teamList_ = teamListBuilder_.buildProtobufList();
+          result.teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(teamListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalLevelMatchRuleDataOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalLevelConfigTeamDataOuterClass.BeyondLocalLevelConfigTeamData> teamList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalLevelConfigTeamDataOuterClass.BeyondLocalLevelConfigTeamData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalLevelConfigTeamDataOuterClass.BeyondLocalLevelConfigTeamData> teamList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalLevelConfigTeamDataOuterClass.BeyondLocalLevelConfigTeamData.class);
       private void ensureTeamListIsMutable() {
         if (!teamList_.isModifiable()) {
-          teamList_ = makeMutableCopy(teamList_);
+          teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(teamList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalLevelMatchRuleDataOuterClass extends com.google.pr
       public Builder addAllTeamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalLevelConfigTeamDataOuterClass.BeyondLocalLevelConfigTeamData> values) {
         if (teamListBuilder_ == null) {
-          teamList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               teamList_, values);
         } else {
           teamListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalLevelMatchRuleDataOuterClass extends com.google.pr
        */
       public Builder clearTeamList() {
         if (teamListBuilder_ == null) {
-          teamList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalLevelConfigTeamDataOuterClass.BeyondLocalLevelConfigTeamData.class);
+          teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalLevelConfigTeamDataOuterClass.BeyondLocalLevelConfigTeamData.class);
         } else {
           teamListBuilder_.clear();
         }

@@ -75,7 +75,7 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private HideAndSeekMapInfo() {
-      matchLockReasonList_ = emptyIntList();
+      matchLockReasonList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,9 +109,8 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int MATCH_LOCK_REASON_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList matchLockReasonList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList matchLockReasonList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 match_lock_reason_list = 2;</code>
      * @return A list containing the matchLockReasonList.
@@ -362,7 +361,7 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
         super.clear();
         bitField0_ = 0;
         id_ = 0;
-        matchLockReasonList_ = emptyIntList();
+        matchLockReasonList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -529,10 +528,10 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList matchLockReasonList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList matchLockReasonList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMatchLockReasonListIsMutable(int capacity) {
         if (!matchLockReasonList_.isModifiable()) {
-          matchLockReasonList_ = makeMutableCopy(matchLockReasonList_, capacity);
+          matchLockReasonList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(matchLockReasonList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -607,7 +606,7 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearMatchLockReasonList() {
-        matchLockReasonList_ = emptyIntList();
+        matchLockReasonList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

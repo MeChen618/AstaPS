@@ -79,7 +79,7 @@ public final class TakeCityReputationParentQuestReqOuterClass extends com.google
       super(builder);
     }
     private TakeCityReputationParentQuestReq() {
-      parentQuestList_ = emptyIntList();
+      parentQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -113,9 +113,8 @@ public final class TakeCityReputationParentQuestReqOuterClass extends com.google
     }
 
     public static final int PARENT_QUEST_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList parentQuestList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList parentQuestList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 parent_quest_list = 5;</code>
      * @return A list containing the parentQuestList.
@@ -370,7 +369,7 @@ public final class TakeCityReputationParentQuestReqOuterClass extends com.google
         super.clear();
         bitField0_ = 0;
         cityId_ = 0;
-        parentQuestList_ = emptyIntList();
+        parentQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -537,10 +536,10 @@ public final class TakeCityReputationParentQuestReqOuterClass extends com.google
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList parentQuestList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList parentQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureParentQuestListIsMutable(int capacity) {
         if (!parentQuestList_.isModifiable()) {
-          parentQuestList_ = makeMutableCopy(parentQuestList_, capacity);
+          parentQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(parentQuestList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -615,7 +614,7 @@ public final class TakeCityReputationParentQuestReqOuterClass extends com.google
        * @return This builder for chaining.
        */
       public Builder clearParentQuestList() {
-        parentQuestList_ = emptyIntList();
+        parentQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

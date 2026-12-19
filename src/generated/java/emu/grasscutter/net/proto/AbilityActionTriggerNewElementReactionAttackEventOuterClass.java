@@ -75,7 +75,7 @@ public final class AbilityActionTriggerNewElementReactionAttackEventOuterClass e
       super(builder);
     }
     private AbilityActionTriggerNewElementReactionAttackEvent() {
-      mBEPNJJNNGK_ = emptyIntList();
+      mBEPNJJNNGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -98,9 +98,8 @@ public final class AbilityActionTriggerNewElementReactionAttackEventOuterClass e
 
     private int bitField0_;
     public static final int MBEPNJJNNGK_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mBEPNJJNNGK_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mBEPNJJNNGK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 MBEPNJJNNGK = 4;</code>
      * @return A list containing the mBEPNJJNNGK.
@@ -361,7 +360,7 @@ public final class AbilityActionTriggerNewElementReactionAttackEventOuterClass e
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        mBEPNJJNNGK_ = emptyIntList();
+        mBEPNJJNNGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bPDKEDAKAPJ_ = 0;
         return this;
       }
@@ -497,10 +496,10 @@ public final class AbilityActionTriggerNewElementReactionAttackEventOuterClass e
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList mBEPNJJNNGK_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mBEPNJJNNGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMBEPNJJNNGKIsMutable(int capacity) {
         if (!mBEPNJJNNGK_.isModifiable()) {
-          mBEPNJJNNGK_ = makeMutableCopy(mBEPNJJNNGK_, capacity);
+          mBEPNJJNNGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mBEPNJJNNGK_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -575,7 +574,7 @@ public final class AbilityActionTriggerNewElementReactionAttackEventOuterClass e
        * @return This builder for chaining.
        */
       public Builder clearMBEPNJJNNGK() {
-        mBEPNJJNNGK_ = emptyIntList();
+        mBEPNJJNNGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

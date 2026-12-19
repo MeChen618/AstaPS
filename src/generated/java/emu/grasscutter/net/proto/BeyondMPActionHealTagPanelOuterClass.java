@@ -76,7 +76,7 @@ public final class BeyondMPActionHealTagPanelOuterClass extends com.google.proto
       super(builder);
     }
     private BeyondMPActionHealTagPanel() {
-      fNJMKLLGHBL_ = emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
+      fNJMKLLGHBL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondMPActionHealTagPanelOuterClass extends com.google.proto
 
     private int bitField0_;
     public static final int FNJMKLLGHBL_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag> fNJMKLLGHBL_ =
-        emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag> fNJMKLLGHBL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
     /**
      * <code>repeated .BeyondMpActionAttackTag FNJMKLLGHBL = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondMPActionHealTagPanelOuterClass extends com.google.proto
         super.clear();
         bitField0_ = 0;
         if (fNJMKLLGHBLBuilder_ == null) {
-          fNJMKLLGHBL_ = emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
+          fNJMKLLGHBL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
         } else {
           fNJMKLLGHBL_ = null;
           fNJMKLLGHBLBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondMPActionHealTagPanelOuterClass extends com.google.proto
           fNJMKLLGHBL_.makeImmutable();
           result.fNJMKLLGHBL_ = fNJMKLLGHBL_;
         } else {
-          result.fNJMKLLGHBL_ = fNJMKLLGHBLBuilder_.buildProtobufList();
+          result.fNJMKLLGHBL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fNJMKLLGHBLBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondMPActionHealTagPanelOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag> fNJMKLLGHBL_ =
-          emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag> fNJMKLLGHBL_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
       private void ensureFNJMKLLGHBLIsMutable() {
         if (!fNJMKLLGHBL_.isModifiable()) {
-          fNJMKLLGHBL_ = makeMutableCopy(fNJMKLLGHBL_);
+          fNJMKLLGHBL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fNJMKLLGHBL_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondMPActionHealTagPanelOuterClass extends com.google.proto
       public Builder addAllFNJMKLLGHBL(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag> values) {
         if (fNJMKLLGHBLBuilder_ == null) {
-          fNJMKLLGHBL_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          fNJMKLLGHBL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               fNJMKLLGHBL_, values);
         } else {
           fNJMKLLGHBLBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondMPActionHealTagPanelOuterClass extends com.google.proto
        */
       public Builder clearFNJMKLLGHBL() {
         if (fNJMKLLGHBLBuilder_ == null) {
-          fNJMKLLGHBL_ = emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
+          fNJMKLLGHBL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
         } else {
           fNJMKLLGHBLBuilder_.clear();
         }

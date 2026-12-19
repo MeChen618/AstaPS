@@ -145,7 +145,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
       super(builder);
     }
     private MonsterRoute() {
-      routePoints_ = emptyList(emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.class);
+      routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -168,8 +168,8 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
 
     private int bitField0_;
     public static final int ROUTE_POINTS_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint> routePoints_ =
-        emptyList(emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint> routePoints_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.class);
     /**
      * <code>repeated .RoutePoint route_points = 1;</code>
      */
@@ -681,7 +681,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
         super.clear();
         bitField0_ = 0;
         if (routePointsBuilder_ == null) {
-          routePoints_ = emptyList(emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.class);
+          routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.class);
         } else {
           routePoints_ = null;
           routePointsBuilder_.clear();
@@ -746,7 +746,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
           routePoints_.makeImmutable();
           result.routePoints_ = routePoints_;
         } else {
-          result.routePoints_ = routePointsBuilder_.buildProtobufList();
+          result.routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(routePointsBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -962,11 +962,11 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint> routePoints_ =
-          emptyList(emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint> routePoints_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.class);
       private void ensureRoutePointsIsMutable() {
         if (!routePoints_.isModifiable()) {
-          routePoints_ = makeMutableCopy(routePoints_);
+          routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(routePoints_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1084,7 +1084,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
       public Builder addAllRoutePoints(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint> values) {
         if (routePointsBuilder_ == null) {
-          routePoints_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               routePoints_, values);
         } else {
           routePointsBuilder_.addAllMessages(values);
@@ -1100,7 +1100,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
        */
       public Builder clearRoutePoints() {
         if (routePointsBuilder_ == null) {
-          routePoints_ = emptyList(emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.class);
+          routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.class);
         } else {
           routePointsBuilder_.clear();
         }

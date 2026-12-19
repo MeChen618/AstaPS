@@ -93,7 +93,7 @@ public final class BeyondLocalUiWindowFrameOuterDataOuterClass extends com.googl
       super(builder);
     }
     private BeyondLocalUiWindowFrameOuterData() {
-      widgetList_ = emptyIntList();
+      widgetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -127,9 +127,8 @@ public final class BeyondLocalUiWindowFrameOuterDataOuterClass extends com.googl
     }
 
     public static final int WIDGET_LIST_FIELD_NUMBER = 502;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList widgetList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList widgetList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 widget_list = 502;</code>
      * @return A list containing the widgetList.
@@ -447,7 +446,7 @@ public final class BeyondLocalUiWindowFrameOuterDataOuterClass extends com.googl
         super.clear();
         bitField0_ = 0;
         nCAHOEIOHBG_ = false;
-        widgetList_ = emptyIntList();
+        widgetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         mFFBLGKKJJJ_ = 0;
         hHDCKGDNLNE_ = 0;
         closeAudio_ = 0;
@@ -653,10 +652,10 @@ public final class BeyondLocalUiWindowFrameOuterDataOuterClass extends com.googl
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList widgetList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList widgetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureWidgetListIsMutable(int capacity) {
         if (!widgetList_.isModifiable()) {
-          widgetList_ = makeMutableCopy(widgetList_, capacity);
+          widgetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(widgetList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -731,7 +730,7 @@ public final class BeyondLocalUiWindowFrameOuterDataOuterClass extends com.googl
        * @return This builder for chaining.
        */
       public Builder clearWidgetList() {
-        widgetList_ = emptyIntList();
+        widgetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

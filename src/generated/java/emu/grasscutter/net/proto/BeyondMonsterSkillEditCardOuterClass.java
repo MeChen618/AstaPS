@@ -121,7 +121,7 @@ public final class BeyondMonsterSkillEditCardOuterClass extends com.google.proto
       super(builder);
     }
     private BeyondMonsterSkillEditCard() {
-      events_ = emptyList(emu.grasscutter.net.proto.BeyondLocalSkillEventConfigDataOuterClass.BeyondLocalSkillEventConfigData.class);
+      events_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalSkillEventConfigDataOuterClass.BeyondLocalSkillEventConfigData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -246,8 +246,8 @@ public final class BeyondMonsterSkillEditCardOuterClass extends com.google.proto
     }
 
     public static final int EVENTS_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalSkillEventConfigDataOuterClass.BeyondLocalSkillEventConfigData> events_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalSkillEventConfigDataOuterClass.BeyondLocalSkillEventConfigData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalSkillEventConfigDataOuterClass.BeyondLocalSkillEventConfigData> events_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalSkillEventConfigDataOuterClass.BeyondLocalSkillEventConfigData.class);
     /**
      * <code>repeated .BeyondLocalSkillEventConfigData events = 4;</code>
      */
@@ -569,7 +569,7 @@ public final class BeyondMonsterSkillEditCardOuterClass extends com.google.proto
           dataConfigBuilder_ = null;
         }
         if (eventsBuilder_ == null) {
-          events_ = emptyList(emu.grasscutter.net.proto.BeyondLocalSkillEventConfigDataOuterClass.BeyondLocalSkillEventConfigData.class);
+          events_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalSkillEventConfigDataOuterClass.BeyondLocalSkillEventConfigData.class);
         } else {
           events_ = null;
           eventsBuilder_.clear();
@@ -632,7 +632,7 @@ public final class BeyondMonsterSkillEditCardOuterClass extends com.google.proto
           events_.makeImmutable();
           result.events_ = events_;
         } else {
-          result.events_ = eventsBuilder_.buildProtobufList();
+          result.events_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eventsBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1138,11 +1138,11 @@ public final class BeyondMonsterSkillEditCardOuterClass extends com.google.proto
         bitField0_ |= 0x00000004;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalSkillEventConfigDataOuterClass.BeyondLocalSkillEventConfigData> events_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalSkillEventConfigDataOuterClass.BeyondLocalSkillEventConfigData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalSkillEventConfigDataOuterClass.BeyondLocalSkillEventConfigData> events_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalSkillEventConfigDataOuterClass.BeyondLocalSkillEventConfigData.class);
       private void ensureEventsIsMutable() {
         if (!events_.isModifiable()) {
-          events_ = makeMutableCopy(events_);
+          events_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(events_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1260,7 +1260,7 @@ public final class BeyondMonsterSkillEditCardOuterClass extends com.google.proto
       public Builder addAllEvents(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalSkillEventConfigDataOuterClass.BeyondLocalSkillEventConfigData> values) {
         if (eventsBuilder_ == null) {
-          events_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          events_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               events_, values);
         } else {
           eventsBuilder_.addAllMessages(values);
@@ -1276,7 +1276,7 @@ public final class BeyondMonsterSkillEditCardOuterClass extends com.google.proto
        */
       public Builder clearEvents() {
         if (eventsBuilder_ == null) {
-          events_ = emptyList(emu.grasscutter.net.proto.BeyondLocalSkillEventConfigDataOuterClass.BeyondLocalSkillEventConfigData.class);
+          events_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalSkillEventConfigDataOuterClass.BeyondLocalSkillEventConfigData.class);
         } else {
           eventsBuilder_.clear();
         }

@@ -117,7 +117,7 @@ public final class RegionalPlayInfoNotifyOuterClass extends com.google.protobuf.
     }
     private RegionalPlayInfoNotify() {
       playName_ = "";
-      varList_ = emptyList(emu.grasscutter.net.proto.RegionalPlayVarOuterClass.RegionalPlayVar.class);
+      varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RegionalPlayVarOuterClass.RegionalPlayVar.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -212,8 +212,8 @@ public final class RegionalPlayInfoNotifyOuterClass extends com.google.protobuf.
     }
 
     public static final int VAR_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RegionalPlayVarOuterClass.RegionalPlayVar> varList_ =
-        emptyList(emu.grasscutter.net.proto.RegionalPlayVarOuterClass.RegionalPlayVar.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RegionalPlayVarOuterClass.RegionalPlayVar> varList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RegionalPlayVarOuterClass.RegionalPlayVar.class);
     /**
      * <code>repeated .RegionalPlayVar var_list = 8;</code>
      */
@@ -538,7 +538,7 @@ public final class RegionalPlayInfoNotifyOuterClass extends com.google.protobuf.
         playName_ = "";
         isInRegion_ = false;
         if (varListBuilder_ == null) {
-          varList_ = emptyList(emu.grasscutter.net.proto.RegionalPlayVarOuterClass.RegionalPlayVar.class);
+          varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RegionalPlayVarOuterClass.RegionalPlayVar.class);
         } else {
           varList_ = null;
           varListBuilder_.clear();
@@ -600,7 +600,7 @@ public final class RegionalPlayInfoNotifyOuterClass extends com.google.protobuf.
           varList_.makeImmutable();
           result.varList_ = varList_;
         } else {
-          result.varList_ = varListBuilder_.buildProtobufList();
+          result.varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(varListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -915,11 +915,11 @@ public final class RegionalPlayInfoNotifyOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RegionalPlayVarOuterClass.RegionalPlayVar> varList_ =
-          emptyList(emu.grasscutter.net.proto.RegionalPlayVarOuterClass.RegionalPlayVar.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RegionalPlayVarOuterClass.RegionalPlayVar> varList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RegionalPlayVarOuterClass.RegionalPlayVar.class);
       private void ensureVarListIsMutable() {
         if (!varList_.isModifiable()) {
-          varList_ = makeMutableCopy(varList_);
+          varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(varList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1037,7 +1037,7 @@ public final class RegionalPlayInfoNotifyOuterClass extends com.google.protobuf.
       public Builder addAllVarList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RegionalPlayVarOuterClass.RegionalPlayVar> values) {
         if (varListBuilder_ == null) {
-          varList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               varList_, values);
         } else {
           varListBuilder_.addAllMessages(values);
@@ -1053,7 +1053,7 @@ public final class RegionalPlayInfoNotifyOuterClass extends com.google.protobuf.
        */
       public Builder clearVarList() {
         if (varListBuilder_ == null) {
-          varList_ = emptyList(emu.grasscutter.net.proto.RegionalPlayVarOuterClass.RegionalPlayVar.class);
+          varList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RegionalPlayVarOuterClass.RegionalPlayVar.class);
         } else {
           varListBuilder_.clear();
         }

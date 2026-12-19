@@ -105,8 +105,8 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
       super(builder);
     }
     private EffigyActivityDetailInfo() {
-      dailyInfoList_ = emptyList(emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo.class);
-      takenRewardIndexList_ = emptyIntList();
+      dailyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo.class);
+      takenRewardIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -129,8 +129,8 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int DAILY_INFO_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo> dailyInfoList_ =
-        emptyList(emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo> dailyInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo.class);
     /**
      * <code>repeated .EffigyDailyInfo daily_info_list = 1;</code>
      */
@@ -202,9 +202,8 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
     }
 
     public static final int TAKEN_REWARD_INDEX_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList takenRewardIndexList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList takenRewardIndexList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 taken_reward_index_list = 4;</code>
      * @return A list containing the takenRewardIndexList.
@@ -482,7 +481,7 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
         super.clear();
         bitField0_ = 0;
         if (dailyInfoListBuilder_ == null) {
-          dailyInfoList_ = emptyList(emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo.class);
+          dailyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo.class);
         } else {
           dailyInfoList_ = null;
           dailyInfoListBuilder_.clear();
@@ -490,7 +489,7 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
         bitField0_ = (bitField0_ & ~0x00000001);;
         lastDifficultyId_ = 0;
         curScore_ = 0;
-        takenRewardIndexList_ = emptyIntList();
+        takenRewardIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -530,7 +529,7 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
           dailyInfoList_.makeImmutable();
           result.dailyInfoList_ = dailyInfoList_;
         } else {
-          result.dailyInfoList_ = dailyInfoListBuilder_.buildProtobufList();
+          result.dailyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dailyInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -687,11 +686,11 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo> dailyInfoList_ =
-          emptyList(emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo> dailyInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo.class);
       private void ensureDailyInfoListIsMutable() {
         if (!dailyInfoList_.isModifiable()) {
-          dailyInfoList_ = makeMutableCopy(dailyInfoList_);
+          dailyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dailyInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -809,7 +808,7 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
       public Builder addAllDailyInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo> values) {
         if (dailyInfoListBuilder_ == null) {
-          dailyInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dailyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dailyInfoList_, values);
         } else {
           dailyInfoListBuilder_.addAllMessages(values);
@@ -825,7 +824,7 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
        */
       public Builder clearDailyInfoList() {
         if (dailyInfoListBuilder_ == null) {
-          dailyInfoList_ = emptyList(emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo.class);
+          dailyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo.class);
         } else {
           dailyInfoListBuilder_.clear();
         }
@@ -985,10 +984,10 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList takenRewardIndexList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList takenRewardIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTakenRewardIndexListIsMutable(int capacity) {
         if (!takenRewardIndexList_.isModifiable()) {
-          takenRewardIndexList_ = makeMutableCopy(takenRewardIndexList_, capacity);
+          takenRewardIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(takenRewardIndexList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1063,7 +1062,7 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearTakenRewardIndexList() {
-        takenRewardIndexList_ = emptyIntList();
+        takenRewardIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

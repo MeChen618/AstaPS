@@ -138,7 +138,7 @@ public final class KHLMAJNAGMEOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private KHLMAJNAGME() {
-      ePPMABIGGDG_ = emptyIntList();
+      ePPMABIGGDG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -161,9 +161,8 @@ public final class KHLMAJNAGMEOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int EPPMABIGGDG_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList ePPMABIGGDG_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList ePPMABIGGDG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
         emu.grasscutter.net.proto.NMLDKBNFBMCOuterClass.NMLDKBNFBMC> ePPMABIGGDG_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -634,7 +633,7 @@ public final class KHLMAJNAGMEOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        ePPMABIGGDG_ = emptyIntList();
+        ePPMABIGGDG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         dNAEPFPJOPC_ = null;
         if (dNAEPFPJOPCBuilder_ != null) {
           dNAEPFPJOPCBuilder_.dispose();
@@ -837,10 +836,10 @@ public final class KHLMAJNAGMEOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList ePPMABIGGDG_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList ePPMABIGGDG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEPPMABIGGDGIsMutable(int capacity) {
         if (!ePPMABIGGDG_.isModifiable()) {
-          ePPMABIGGDG_ = makeMutableCopy(ePPMABIGGDG_, capacity);
+          ePPMABIGGDG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(ePPMABIGGDG_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -914,7 +913,7 @@ public final class KHLMAJNAGMEOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearEPPMABIGGDG() {
-        ePPMABIGGDG_ = emptyIntList();
+        ePPMABIGGDG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

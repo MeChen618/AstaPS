@@ -113,7 +113,7 @@ public final class GCGMsgPhaseChangeOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private GCGMsgPhaseChange() {
-      allowControllerList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      allowControllerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       cGEBJJHAOAH_ = 0;
       lKBODJOCPOO_ = 0;
     }
@@ -138,8 +138,8 @@ public final class GCGMsgPhaseChangeOuterClass extends com.google.protobuf.Gener
 
     private int bitField0_;
     public static final int ALLOW_CONTROLLER_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> allowControllerList_ =
-        emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> allowControllerList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     /**
      * <code>repeated .Uint32Pair allow_controller_list = 6;</code>
      */
@@ -502,7 +502,7 @@ public final class GCGMsgPhaseChangeOuterClass extends com.google.protobuf.Gener
         super.clear();
         bitField0_ = 0;
         if (allowControllerListBuilder_ == null) {
-          allowControllerList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          allowControllerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           allowControllerList_ = null;
           allowControllerListBuilder_.clear();
@@ -560,7 +560,7 @@ public final class GCGMsgPhaseChangeOuterClass extends com.google.protobuf.Gener
           allowControllerList_.makeImmutable();
           result.allowControllerList_ = allowControllerList_;
         } else {
-          result.allowControllerList_ = allowControllerListBuilder_.buildProtobufList();
+          result.allowControllerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(allowControllerListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -692,11 +692,11 @@ public final class GCGMsgPhaseChangeOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> allowControllerList_ =
-          emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> allowControllerList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       private void ensureAllowControllerListIsMutable() {
         if (!allowControllerList_.isModifiable()) {
-          allowControllerList_ = makeMutableCopy(allowControllerList_);
+          allowControllerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(allowControllerList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -814,7 +814,7 @@ public final class GCGMsgPhaseChangeOuterClass extends com.google.protobuf.Gener
       public Builder addAllAllowControllerList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
         if (allowControllerListBuilder_ == null) {
-          allowControllerList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          allowControllerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               allowControllerList_, values);
         } else {
           allowControllerListBuilder_.addAllMessages(values);
@@ -830,7 +830,7 @@ public final class GCGMsgPhaseChangeOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearAllowControllerList() {
         if (allowControllerListBuilder_ == null) {
-          allowControllerList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          allowControllerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           allowControllerListBuilder_.clear();
         }

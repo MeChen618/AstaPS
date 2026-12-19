@@ -80,7 +80,7 @@ public final class PlayerRoutineDataNotifyOuterClass extends com.google.protobuf
       super(builder);
     }
     private PlayerRoutineDataNotify() {
-      routineInfoList_ = emptyList(emu.grasscutter.net.proto.PlayerRoutineInfoOuterClass.PlayerRoutineInfo.class);
+      routineInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerRoutineInfoOuterClass.PlayerRoutineInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class PlayerRoutineDataNotifyOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int ROUTINE_INFO_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PlayerRoutineInfoOuterClass.PlayerRoutineInfo> routineInfoList_ =
-        emptyList(emu.grasscutter.net.proto.PlayerRoutineInfoOuterClass.PlayerRoutineInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PlayerRoutineInfoOuterClass.PlayerRoutineInfo> routineInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerRoutineInfoOuterClass.PlayerRoutineInfo.class);
     /**
      * <code>repeated .PlayerRoutineInfo routine_info_list = 9;</code>
      */
@@ -358,7 +358,7 @@ public final class PlayerRoutineDataNotifyOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         if (routineInfoListBuilder_ == null) {
-          routineInfoList_ = emptyList(emu.grasscutter.net.proto.PlayerRoutineInfoOuterClass.PlayerRoutineInfo.class);
+          routineInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerRoutineInfoOuterClass.PlayerRoutineInfo.class);
         } else {
           routineInfoList_ = null;
           routineInfoListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class PlayerRoutineDataNotifyOuterClass extends com.google.protobuf
           routineInfoList_.makeImmutable();
           result.routineInfoList_ = routineInfoList_;
         } else {
-          result.routineInfoList_ = routineInfoListBuilder_.buildProtobufList();
+          result.routineInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(routineInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class PlayerRoutineDataNotifyOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PlayerRoutineInfoOuterClass.PlayerRoutineInfo> routineInfoList_ =
-          emptyList(emu.grasscutter.net.proto.PlayerRoutineInfoOuterClass.PlayerRoutineInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PlayerRoutineInfoOuterClass.PlayerRoutineInfo> routineInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerRoutineInfoOuterClass.PlayerRoutineInfo.class);
       private void ensureRoutineInfoListIsMutable() {
         if (!routineInfoList_.isModifiable()) {
-          routineInfoList_ = makeMutableCopy(routineInfoList_);
+          routineInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(routineInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class PlayerRoutineDataNotifyOuterClass extends com.google.protobuf
       public Builder addAllRoutineInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PlayerRoutineInfoOuterClass.PlayerRoutineInfo> values) {
         if (routineInfoListBuilder_ == null) {
-          routineInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          routineInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               routineInfoList_, values);
         } else {
           routineInfoListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class PlayerRoutineDataNotifyOuterClass extends com.google.protobuf
        */
       public Builder clearRoutineInfoList() {
         if (routineInfoListBuilder_ == null) {
-          routineInfoList_ = emptyList(emu.grasscutter.net.proto.PlayerRoutineInfoOuterClass.PlayerRoutineInfo.class);
+          routineInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerRoutineInfoOuterClass.PlayerRoutineInfo.class);
         } else {
           routineInfoListBuilder_.clear();
         }

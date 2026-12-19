@@ -76,7 +76,7 @@ public final class BeyondSkillPreTargetingEffectContainerConfigOuterClass extend
       super(builder);
     }
     private BeyondSkillPreTargetingEffectContainerConfig() {
-      effectItems_ = emptyList(emu.grasscutter.net.proto.BeyondSkillPreTargetingEffectItemConfigOuterClass.BeyondSkillPreTargetingEffectItemConfig.class);
+      effectItems_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondSkillPreTargetingEffectItemConfigOuterClass.BeyondSkillPreTargetingEffectItemConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondSkillPreTargetingEffectContainerConfigOuterClass extend
 
     private int bitField0_;
     public static final int EFFECT_ITEMS_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondSkillPreTargetingEffectItemConfigOuterClass.BeyondSkillPreTargetingEffectItemConfig> effectItems_ =
-        emptyList(emu.grasscutter.net.proto.BeyondSkillPreTargetingEffectItemConfigOuterClass.BeyondSkillPreTargetingEffectItemConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondSkillPreTargetingEffectItemConfigOuterClass.BeyondSkillPreTargetingEffectItemConfig> effectItems_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondSkillPreTargetingEffectItemConfigOuterClass.BeyondSkillPreTargetingEffectItemConfig.class);
     /**
      * <code>repeated .BeyondSkillPreTargetingEffectItemConfig effect_items = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondSkillPreTargetingEffectContainerConfigOuterClass extend
         super.clear();
         bitField0_ = 0;
         if (effectItemsBuilder_ == null) {
-          effectItems_ = emptyList(emu.grasscutter.net.proto.BeyondSkillPreTargetingEffectItemConfigOuterClass.BeyondSkillPreTargetingEffectItemConfig.class);
+          effectItems_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondSkillPreTargetingEffectItemConfigOuterClass.BeyondSkillPreTargetingEffectItemConfig.class);
         } else {
           effectItems_ = null;
           effectItemsBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondSkillPreTargetingEffectContainerConfigOuterClass extend
           effectItems_.makeImmutable();
           result.effectItems_ = effectItems_;
         } else {
-          result.effectItems_ = effectItemsBuilder_.buildProtobufList();
+          result.effectItems_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(effectItemsBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondSkillPreTargetingEffectContainerConfigOuterClass extend
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondSkillPreTargetingEffectItemConfigOuterClass.BeyondSkillPreTargetingEffectItemConfig> effectItems_ =
-          emptyList(emu.grasscutter.net.proto.BeyondSkillPreTargetingEffectItemConfigOuterClass.BeyondSkillPreTargetingEffectItemConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondSkillPreTargetingEffectItemConfigOuterClass.BeyondSkillPreTargetingEffectItemConfig> effectItems_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondSkillPreTargetingEffectItemConfigOuterClass.BeyondSkillPreTargetingEffectItemConfig.class);
       private void ensureEffectItemsIsMutable() {
         if (!effectItems_.isModifiable()) {
-          effectItems_ = makeMutableCopy(effectItems_);
+          effectItems_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(effectItems_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondSkillPreTargetingEffectContainerConfigOuterClass extend
       public Builder addAllEffectItems(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondSkillPreTargetingEffectItemConfigOuterClass.BeyondSkillPreTargetingEffectItemConfig> values) {
         if (effectItemsBuilder_ == null) {
-          effectItems_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          effectItems_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               effectItems_, values);
         } else {
           effectItemsBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondSkillPreTargetingEffectContainerConfigOuterClass extend
        */
       public Builder clearEffectItems() {
         if (effectItemsBuilder_ == null) {
-          effectItems_ = emptyList(emu.grasscutter.net.proto.BeyondSkillPreTargetingEffectItemConfigOuterClass.BeyondSkillPreTargetingEffectItemConfig.class);
+          effectItems_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondSkillPreTargetingEffectItemConfigOuterClass.BeyondSkillPreTargetingEffectItemConfig.class);
         } else {
           effectItemsBuilder_.clear();
         }

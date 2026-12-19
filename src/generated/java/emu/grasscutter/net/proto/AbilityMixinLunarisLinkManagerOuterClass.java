@@ -88,7 +88,7 @@ public final class AbilityMixinLunarisLinkManagerOuterClass extends com.google.p
     }
     private AbilityMixinLunarisLinkManager() {
       type_ = 0;
-      gHHIEEAHNBA_ = emptyList(emu.grasscutter.net.proto.GPNDEDINCLPOuterClass.GPNDEDINCLP.class);
+      gHHIEEAHNBA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GPNDEDINCLPOuterClass.GPNDEDINCLP.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -129,8 +129,8 @@ public final class AbilityMixinLunarisLinkManagerOuterClass extends com.google.p
     }
 
     public static final int GHHIEEAHNBA_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GPNDEDINCLPOuterClass.GPNDEDINCLP> gHHIEEAHNBA_ =
-        emptyList(emu.grasscutter.net.proto.GPNDEDINCLPOuterClass.GPNDEDINCLP.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GPNDEDINCLPOuterClass.GPNDEDINCLP> gHHIEEAHNBA_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GPNDEDINCLPOuterClass.GPNDEDINCLP.class);
     /**
      * <code>repeated .GPNDEDINCLP GHHIEEAHNBA = 9;</code>
      */
@@ -391,7 +391,7 @@ public final class AbilityMixinLunarisLinkManagerOuterClass extends com.google.p
         bitField0_ = 0;
         type_ = 0;
         if (gHHIEEAHNBABuilder_ == null) {
-          gHHIEEAHNBA_ = emptyList(emu.grasscutter.net.proto.GPNDEDINCLPOuterClass.GPNDEDINCLP.class);
+          gHHIEEAHNBA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GPNDEDINCLPOuterClass.GPNDEDINCLP.class);
         } else {
           gHHIEEAHNBA_ = null;
           gHHIEEAHNBABuilder_.clear();
@@ -440,7 +440,7 @@ public final class AbilityMixinLunarisLinkManagerOuterClass extends com.google.p
           gHHIEEAHNBA_.makeImmutable();
           result.gHHIEEAHNBA_ = gHHIEEAHNBA_;
         } else {
-          result.gHHIEEAHNBA_ = gHHIEEAHNBABuilder_.buildProtobufList();
+          result.gHHIEEAHNBA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gHHIEEAHNBABuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -601,11 +601,11 @@ public final class AbilityMixinLunarisLinkManagerOuterClass extends com.google.p
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GPNDEDINCLPOuterClass.GPNDEDINCLP> gHHIEEAHNBA_ =
-          emptyList(emu.grasscutter.net.proto.GPNDEDINCLPOuterClass.GPNDEDINCLP.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GPNDEDINCLPOuterClass.GPNDEDINCLP> gHHIEEAHNBA_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GPNDEDINCLPOuterClass.GPNDEDINCLP.class);
       private void ensureGHHIEEAHNBAIsMutable() {
         if (!gHHIEEAHNBA_.isModifiable()) {
-          gHHIEEAHNBA_ = makeMutableCopy(gHHIEEAHNBA_);
+          gHHIEEAHNBA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gHHIEEAHNBA_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -723,7 +723,7 @@ public final class AbilityMixinLunarisLinkManagerOuterClass extends com.google.p
       public Builder addAllGHHIEEAHNBA(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GPNDEDINCLPOuterClass.GPNDEDINCLP> values) {
         if (gHHIEEAHNBABuilder_ == null) {
-          gHHIEEAHNBA_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          gHHIEEAHNBA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               gHHIEEAHNBA_, values);
         } else {
           gHHIEEAHNBABuilder_.addAllMessages(values);
@@ -739,7 +739,7 @@ public final class AbilityMixinLunarisLinkManagerOuterClass extends com.google.p
        */
       public Builder clearGHHIEEAHNBA() {
         if (gHHIEEAHNBABuilder_ == null) {
-          gHHIEEAHNBA_ = emptyList(emu.grasscutter.net.proto.GPNDEDINCLPOuterClass.GPNDEDINCLP.class);
+          gHHIEEAHNBA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GPNDEDINCLPOuterClass.GPNDEDINCLP.class);
         } else {
           gHHIEEAHNBABuilder_.clear();
         }

@@ -93,7 +93,7 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private RogueDiaryProgress() {
-      optionalCardList_ = emptyIntList();
+      optionalCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -149,9 +149,8 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int OPTIONAL_CARD_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList optionalCardList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList optionalCardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 optional_card_list = 4;</code>
      * @return A list containing the optionalCardList.
@@ -449,7 +448,7 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
         stageId_ = 0;
         difficulty_ = 0;
         isEnterDungeon_ = false;
-        optionalCardList_ = emptyIntList();
+        optionalCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         curRound_ = 0;
         return this;
       }
@@ -717,10 +716,10 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList optionalCardList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList optionalCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureOptionalCardListIsMutable(int capacity) {
         if (!optionalCardList_.isModifiable()) {
-          optionalCardList_ = makeMutableCopy(optionalCardList_, capacity);
+          optionalCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(optionalCardList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -795,7 +794,7 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearOptionalCardList() {
-        optionalCardList_ = emptyIntList();
+        optionalCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

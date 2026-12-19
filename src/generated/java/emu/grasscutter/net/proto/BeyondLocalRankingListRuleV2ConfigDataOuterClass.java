@@ -88,7 +88,7 @@ public final class BeyondLocalRankingListRuleV2ConfigDataOuterClass extends com.
       super(builder);
     }
     private BeyondLocalRankingListRuleV2ConfigData() {
-      eIMMIHMLEOJ_ = emptyList(emu.grasscutter.net.proto.BeyondLocalSubRankingListRuleConfigDataOuterClass.BeyondLocalSubRankingListRuleConfigData.class);
+      eIMMIHMLEOJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalSubRankingListRuleConfigDataOuterClass.BeyondLocalSubRankingListRuleConfigData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,8 +133,8 @@ public final class BeyondLocalRankingListRuleV2ConfigDataOuterClass extends com.
     }
 
     public static final int EIMMIHMLEOJ_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalSubRankingListRuleConfigDataOuterClass.BeyondLocalSubRankingListRuleConfigData> eIMMIHMLEOJ_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalSubRankingListRuleConfigDataOuterClass.BeyondLocalSubRankingListRuleConfigData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalSubRankingListRuleConfigDataOuterClass.BeyondLocalSubRankingListRuleConfigData> eIMMIHMLEOJ_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalSubRankingListRuleConfigDataOuterClass.BeyondLocalSubRankingListRuleConfigData.class);
     /**
      * <code>repeated .BeyondLocalSubRankingListRuleConfigData EIMMIHMLEOJ = 3;</code>
      */
@@ -410,7 +410,7 @@ public final class BeyondLocalRankingListRuleV2ConfigDataOuterClass extends com.
         isActive_ = false;
         isValidWhenEnterByRoom_ = false;
         if (eIMMIHMLEOJBuilder_ == null) {
-          eIMMIHMLEOJ_ = emptyList(emu.grasscutter.net.proto.BeyondLocalSubRankingListRuleConfigDataOuterClass.BeyondLocalSubRankingListRuleConfigData.class);
+          eIMMIHMLEOJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalSubRankingListRuleConfigDataOuterClass.BeyondLocalSubRankingListRuleConfigData.class);
         } else {
           eIMMIHMLEOJ_ = null;
           eIMMIHMLEOJBuilder_.clear();
@@ -463,7 +463,7 @@ public final class BeyondLocalRankingListRuleV2ConfigDataOuterClass extends com.
           eIMMIHMLEOJ_.makeImmutable();
           result.eIMMIHMLEOJ_ = eIMMIHMLEOJ_;
         } else {
-          result.eIMMIHMLEOJ_ = eIMMIHMLEOJBuilder_.buildProtobufList();
+          result.eIMMIHMLEOJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eIMMIHMLEOJBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -644,11 +644,11 @@ public final class BeyondLocalRankingListRuleV2ConfigDataOuterClass extends com.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalSubRankingListRuleConfigDataOuterClass.BeyondLocalSubRankingListRuleConfigData> eIMMIHMLEOJ_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalSubRankingListRuleConfigDataOuterClass.BeyondLocalSubRankingListRuleConfigData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalSubRankingListRuleConfigDataOuterClass.BeyondLocalSubRankingListRuleConfigData> eIMMIHMLEOJ_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalSubRankingListRuleConfigDataOuterClass.BeyondLocalSubRankingListRuleConfigData.class);
       private void ensureEIMMIHMLEOJIsMutable() {
         if (!eIMMIHMLEOJ_.isModifiable()) {
-          eIMMIHMLEOJ_ = makeMutableCopy(eIMMIHMLEOJ_);
+          eIMMIHMLEOJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eIMMIHMLEOJ_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -766,7 +766,7 @@ public final class BeyondLocalRankingListRuleV2ConfigDataOuterClass extends com.
       public Builder addAllEIMMIHMLEOJ(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalSubRankingListRuleConfigDataOuterClass.BeyondLocalSubRankingListRuleConfigData> values) {
         if (eIMMIHMLEOJBuilder_ == null) {
-          eIMMIHMLEOJ_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          eIMMIHMLEOJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               eIMMIHMLEOJ_, values);
         } else {
           eIMMIHMLEOJBuilder_.addAllMessages(values);
@@ -782,7 +782,7 @@ public final class BeyondLocalRankingListRuleV2ConfigDataOuterClass extends com.
        */
       public Builder clearEIMMIHMLEOJ() {
         if (eIMMIHMLEOJBuilder_ == null) {
-          eIMMIHMLEOJ_ = emptyList(emu.grasscutter.net.proto.BeyondLocalSubRankingListRuleConfigDataOuterClass.BeyondLocalSubRankingListRuleConfigData.class);
+          eIMMIHMLEOJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalSubRankingListRuleConfigDataOuterClass.BeyondLocalSubRankingListRuleConfigData.class);
         } else {
           eIMMIHMLEOJBuilder_.clear();
         }

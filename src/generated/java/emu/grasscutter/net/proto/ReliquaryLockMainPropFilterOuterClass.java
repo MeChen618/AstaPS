@@ -75,7 +75,7 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
       super(builder);
     }
     private ReliquaryLockMainPropFilter() {
-      mainPropTypeList_ = emptyIntList();
+      mainPropTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,9 +109,8 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
     }
 
     public static final int MAIN_PROP_TYPE_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mainPropTypeList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mainPropTypeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 main_prop_type_list = 15;</code>
      * @return A list containing the mainPropTypeList.
@@ -362,7 +361,7 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
         super.clear();
         bitField0_ = 0;
         equipType_ = 0;
-        mainPropTypeList_ = emptyIntList();
+        mainPropTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -529,10 +528,10 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList mainPropTypeList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mainPropTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMainPropTypeListIsMutable(int capacity) {
         if (!mainPropTypeList_.isModifiable()) {
-          mainPropTypeList_ = makeMutableCopy(mainPropTypeList_, capacity);
+          mainPropTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mainPropTypeList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -607,7 +606,7 @@ public final class ReliquaryLockMainPropFilterOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearMainPropTypeList() {
-        mainPropTypeList_ = emptyIntList();
+        mainPropTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

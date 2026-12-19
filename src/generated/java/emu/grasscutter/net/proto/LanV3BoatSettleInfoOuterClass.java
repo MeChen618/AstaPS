@@ -127,7 +127,7 @@ public final class LanV3BoatSettleInfoOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private LanV3BoatSettleInfo() {
-      cardList_ = emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
+      cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
       nickname_ = "";
       onlineId_ = "";
     }
@@ -163,8 +163,8 @@ public final class LanV3BoatSettleInfoOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int CARD_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> cardList_ =
-        emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> cardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
     /**
      * <code>repeated .ExhibitionDisplayInfo card_list = 2;</code>
      */
@@ -603,7 +603,7 @@ public final class LanV3BoatSettleInfoOuterClass extends com.google.protobuf.Gen
         bitField0_ = 0;
         uid_ = 0;
         if (cardListBuilder_ == null) {
-          cardList_ = emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
+          cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
         } else {
           cardList_ = null;
           cardListBuilder_.clear();
@@ -666,7 +666,7 @@ public final class LanV3BoatSettleInfoOuterClass extends com.google.protobuf.Gen
           cardList_.makeImmutable();
           result.cardList_ = cardList_;
         } else {
-          result.cardList_ = cardListBuilder_.buildProtobufList();
+          result.cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cardListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -854,11 +854,11 @@ public final class LanV3BoatSettleInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> cardList_ =
-          emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> cardList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
       private void ensureCardListIsMutable() {
         if (!cardList_.isModifiable()) {
-          cardList_ = makeMutableCopy(cardList_);
+          cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cardList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -976,7 +976,7 @@ public final class LanV3BoatSettleInfoOuterClass extends com.google.protobuf.Gen
       public Builder addAllCardList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> values) {
         if (cardListBuilder_ == null) {
-          cardList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               cardList_, values);
         } else {
           cardListBuilder_.addAllMessages(values);
@@ -992,7 +992,7 @@ public final class LanV3BoatSettleInfoOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearCardList() {
         if (cardListBuilder_ == null) {
-          cardList_ = emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
+          cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
         } else {
           cardListBuilder_.clear();
         }

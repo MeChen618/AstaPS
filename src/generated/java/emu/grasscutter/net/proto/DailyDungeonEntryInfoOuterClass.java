@@ -120,7 +120,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private DailyDungeonEntryInfo() {
-      dungeonIdList_ = emptyIntList();
+      dungeonIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -188,9 +188,8 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
     }
 
     public static final int DUNGEON_ID_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList dungeonIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList dungeonIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 dungeon_id_list = 4;</code>
      * @return A list containing the dungeonIdList.
@@ -581,7 +580,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
           recommendDungeonEntryInfoBuilder_ = null;
         }
         dungeonEntryId_ = 0;
-        dungeonIdList_ = emptyIntList();
+        dungeonIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         recommendDungeonId_ = 0;
         isQuickOpen_ = false;
         isOpen_ = false;
@@ -954,10 +953,10 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList dungeonIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList dungeonIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDungeonIdListIsMutable(int capacity) {
         if (!dungeonIdList_.isModifiable()) {
-          dungeonIdList_ = makeMutableCopy(dungeonIdList_, capacity);
+          dungeonIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dungeonIdList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1032,7 +1031,7 @@ public final class DailyDungeonEntryInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearDungeonIdList() {
-        dungeonIdList_ = emptyIntList();
+        dungeonIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

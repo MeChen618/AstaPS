@@ -69,7 +69,7 @@ public final class BeyondLocalClientFrogprintParamValueFloatListDataOuterClass e
       super(builder);
     }
     private BeyondLocalClientFrogprintParamValueFloatListData() {
-      valueList_ = emptyFloatList();
+      valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -92,9 +92,8 @@ public final class BeyondLocalClientFrogprintParamValueFloatListDataOuterClass e
 
     private int bitField0_;
     public static final int VALUE_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.FloatList valueList_ =
-        emptyFloatList();
+    private emu.grasscutter.tools.protocol.SerializableFloatList valueList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
     /**
      * <code>repeated float value_list = 1;</code>
      * @return A list containing the valueList.
@@ -330,7 +329,7 @@ public final class BeyondLocalClientFrogprintParamValueFloatListDataOuterClass e
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        valueList_ = emptyFloatList();
+        valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
         return this;
       }
 
@@ -453,10 +452,10 @@ public final class BeyondLocalClientFrogprintParamValueFloatListDataOuterClass e
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.FloatList valueList_ = emptyFloatList();
+      private emu.grasscutter.tools.protocol.SerializableFloatList valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
       private void ensureValueListIsMutable(int capacity) {
         if (!valueList_.isModifiable()) {
-          valueList_ = makeMutableCopy(valueList_, capacity);
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(valueList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -531,7 +530,7 @@ public final class BeyondLocalClientFrogprintParamValueFloatListDataOuterClass e
        * @return This builder for chaining.
        */
       public Builder clearValueList() {
-        valueList_ = emptyFloatList();
+        valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

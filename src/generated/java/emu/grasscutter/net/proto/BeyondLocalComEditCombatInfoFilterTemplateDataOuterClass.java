@@ -116,7 +116,7 @@ public final class BeyondLocalComEditCombatInfoFilterTemplateDataOuterClass exte
     }
     private BeyondLocalComEditCombatInfoFilterTemplateData() {
       name_ = "";
-      filters_ = emptyList(emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterDataOuterClass.BeyondLocalComEditCombatInfoFilterData.class);
+      filters_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterDataOuterClass.BeyondLocalComEditCombatInfoFilterData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -234,8 +234,8 @@ public final class BeyondLocalComEditCombatInfoFilterTemplateDataOuterClass exte
     }
 
     public static final int FILTERS_FIELD_NUMBER = 504;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterDataOuterClass.BeyondLocalComEditCombatInfoFilterData> filters_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterDataOuterClass.BeyondLocalComEditCombatInfoFilterData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterDataOuterClass.BeyondLocalComEditCombatInfoFilterData> filters_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterDataOuterClass.BeyondLocalComEditCombatInfoFilterData.class);
     /**
      * <code>repeated .BeyondLocalComEditCombatInfoFilterData filters = 504;</code>
      */
@@ -549,7 +549,7 @@ public final class BeyondLocalComEditCombatInfoFilterTemplateDataOuterClass exte
         name_ = "";
         isInitialActive_ = false;
         if (filtersBuilder_ == null) {
-          filters_ = emptyList(emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterDataOuterClass.BeyondLocalComEditCombatInfoFilterData.class);
+          filters_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterDataOuterClass.BeyondLocalComEditCombatInfoFilterData.class);
         } else {
           filters_ = null;
           filtersBuilder_.clear();
@@ -612,7 +612,7 @@ public final class BeyondLocalComEditCombatInfoFilterTemplateDataOuterClass exte
           filters_.makeImmutable();
           result.filters_ = filters_;
         } else {
-          result.filters_ = filtersBuilder_.buildProtobufList();
+          result.filters_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(filtersBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1010,11 +1010,11 @@ public final class BeyondLocalComEditCombatInfoFilterTemplateDataOuterClass exte
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterDataOuterClass.BeyondLocalComEditCombatInfoFilterData> filters_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterDataOuterClass.BeyondLocalComEditCombatInfoFilterData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterDataOuterClass.BeyondLocalComEditCombatInfoFilterData> filters_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterDataOuterClass.BeyondLocalComEditCombatInfoFilterData.class);
       private void ensureFiltersIsMutable() {
         if (!filters_.isModifiable()) {
-          filters_ = makeMutableCopy(filters_);
+          filters_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(filters_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1132,7 +1132,7 @@ public final class BeyondLocalComEditCombatInfoFilterTemplateDataOuterClass exte
       public Builder addAllFilters(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterDataOuterClass.BeyondLocalComEditCombatInfoFilterData> values) {
         if (filtersBuilder_ == null) {
-          filters_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          filters_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               filters_, values);
         } else {
           filtersBuilder_.addAllMessages(values);
@@ -1148,7 +1148,7 @@ public final class BeyondLocalComEditCombatInfoFilterTemplateDataOuterClass exte
        */
       public Builder clearFilters() {
         if (filtersBuilder_ == null) {
-          filters_ = emptyList(emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterDataOuterClass.BeyondLocalComEditCombatInfoFilterData.class);
+          filters_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterDataOuterClass.BeyondLocalComEditCombatInfoFilterData.class);
         } else {
           filtersBuilder_.clear();
         }

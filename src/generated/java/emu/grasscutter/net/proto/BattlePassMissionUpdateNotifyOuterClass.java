@@ -80,7 +80,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
       super(builder);
     }
     private BattlePassMissionUpdateNotify() {
-      missionList_ = emptyList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.class);
+      missionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
 
     private int bitField0_;
     public static final int MISSION_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission> missionList_ =
-        emptyList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission> missionList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.class);
     /**
      * <code>repeated .BattlePassMission mission_list = 10;</code>
      */
@@ -358,7 +358,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
         super.clear();
         bitField0_ = 0;
         if (missionListBuilder_ == null) {
-          missionList_ = emptyList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.class);
+          missionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.class);
         } else {
           missionList_ = null;
           missionListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
           missionList_.makeImmutable();
           result.missionList_ = missionList_;
         } else {
-          result.missionList_ = missionListBuilder_.buildProtobufList();
+          result.missionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(missionListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission> missionList_ =
-          emptyList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission> missionList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.class);
       private void ensureMissionListIsMutable() {
         if (!missionList_.isModifiable()) {
-          missionList_ = makeMutableCopy(missionList_);
+          missionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(missionList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
       public Builder addAllMissionList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission> values) {
         if (missionListBuilder_ == null) {
-          missionList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          missionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               missionList_, values);
         } else {
           missionListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
        */
       public Builder clearMissionList() {
         if (missionListBuilder_ == null) {
-          missionList_ = emptyList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.class);
+          missionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.class);
         } else {
           missionListBuilder_.clear();
         }

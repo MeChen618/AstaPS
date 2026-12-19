@@ -92,7 +92,7 @@ public final class MistTrialGetChallengeMissionRspOuterClass extends com.google.
       super(builder);
     }
     private MistTrialGetChallengeMissionRsp() {
-      missionInfoList_ = emptyList(emu.grasscutter.net.proto.MistTrialMissionInfoOuterClass.MistTrialMissionInfo.class);
+      missionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MistTrialMissionInfoOuterClass.MistTrialMissionInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -126,8 +126,8 @@ public final class MistTrialGetChallengeMissionRspOuterClass extends com.google.
     }
 
     public static final int MISSION_INFO_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MistTrialMissionInfoOuterClass.MistTrialMissionInfo> missionInfoList_ =
-        emptyList(emu.grasscutter.net.proto.MistTrialMissionInfoOuterClass.MistTrialMissionInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MistTrialMissionInfoOuterClass.MistTrialMissionInfo> missionInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MistTrialMissionInfoOuterClass.MistTrialMissionInfo.class);
     /**
      * <code>repeated .MistTrialMissionInfo mission_info_list = 7;</code>
      */
@@ -415,7 +415,7 @@ public final class MistTrialGetChallengeMissionRspOuterClass extends com.google.
         bitField0_ = 0;
         trialId_ = 0;
         if (missionInfoListBuilder_ == null) {
-          missionInfoList_ = emptyList(emu.grasscutter.net.proto.MistTrialMissionInfoOuterClass.MistTrialMissionInfo.class);
+          missionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MistTrialMissionInfoOuterClass.MistTrialMissionInfo.class);
         } else {
           missionInfoList_ = null;
           missionInfoListBuilder_.clear();
@@ -465,7 +465,7 @@ public final class MistTrialGetChallengeMissionRspOuterClass extends com.google.
           missionInfoList_.makeImmutable();
           result.missionInfoList_ = missionInfoList_;
         } else {
-          result.missionInfoList_ = missionInfoListBuilder_.buildProtobufList();
+          result.missionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(missionInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -618,11 +618,11 @@ public final class MistTrialGetChallengeMissionRspOuterClass extends com.google.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MistTrialMissionInfoOuterClass.MistTrialMissionInfo> missionInfoList_ =
-          emptyList(emu.grasscutter.net.proto.MistTrialMissionInfoOuterClass.MistTrialMissionInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MistTrialMissionInfoOuterClass.MistTrialMissionInfo> missionInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MistTrialMissionInfoOuterClass.MistTrialMissionInfo.class);
       private void ensureMissionInfoListIsMutable() {
         if (!missionInfoList_.isModifiable()) {
-          missionInfoList_ = makeMutableCopy(missionInfoList_);
+          missionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(missionInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -740,7 +740,7 @@ public final class MistTrialGetChallengeMissionRspOuterClass extends com.google.
       public Builder addAllMissionInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MistTrialMissionInfoOuterClass.MistTrialMissionInfo> values) {
         if (missionInfoListBuilder_ == null) {
-          missionInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          missionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               missionInfoList_, values);
         } else {
           missionInfoListBuilder_.addAllMessages(values);
@@ -756,7 +756,7 @@ public final class MistTrialGetChallengeMissionRspOuterClass extends com.google.
        */
       public Builder clearMissionInfoList() {
         if (missionInfoListBuilder_ == null) {
-          missionInfoList_ = emptyList(emu.grasscutter.net.proto.MistTrialMissionInfoOuterClass.MistTrialMissionInfo.class);
+          missionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MistTrialMissionInfoOuterClass.MistTrialMissionInfo.class);
         } else {
           missionInfoListBuilder_.clear();
         }

@@ -80,7 +80,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
       super(builder);
     }
     private PlayerInvestigationTargetNotify() {
-      investigationTargetList_ = emptyList(emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.class);
+      investigationTargetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
 
     private int bitField0_;
     public static final int INVESTIGATION_TARGET_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget> investigationTargetList_ =
-        emptyList(emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget> investigationTargetList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.class);
     /**
      * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
      */
@@ -358,7 +358,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
         super.clear();
         bitField0_ = 0;
         if (investigationTargetListBuilder_ == null) {
-          investigationTargetList_ = emptyList(emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.class);
+          investigationTargetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.class);
         } else {
           investigationTargetList_ = null;
           investigationTargetListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
           investigationTargetList_.makeImmutable();
           result.investigationTargetList_ = investigationTargetList_;
         } else {
-          result.investigationTargetList_ = investigationTargetListBuilder_.buildProtobufList();
+          result.investigationTargetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(investigationTargetListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget> investigationTargetList_ =
-          emptyList(emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget> investigationTargetList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.class);
       private void ensureInvestigationTargetListIsMutable() {
         if (!investigationTargetList_.isModifiable()) {
-          investigationTargetList_ = makeMutableCopy(investigationTargetList_);
+          investigationTargetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(investigationTargetList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
       public Builder addAllInvestigationTargetList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget> values) {
         if (investigationTargetListBuilder_ == null) {
-          investigationTargetList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          investigationTargetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               investigationTargetList_, values);
         } else {
           investigationTargetListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
        */
       public Builder clearInvestigationTargetList() {
         if (investigationTargetListBuilder_ == null) {
-          investigationTargetList_ = emptyList(emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.class);
+          investigationTargetList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.class);
         } else {
           investigationTargetListBuilder_.clear();
         }

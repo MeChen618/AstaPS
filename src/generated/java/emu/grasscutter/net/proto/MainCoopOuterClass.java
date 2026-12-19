@@ -189,7 +189,7 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
     }
     private MainCoop() {
       status_ = 0;
-      savePointIdList_ = emptyIntList();
+      savePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -550,9 +550,8 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
     }
 
     public static final int SAVE_POINT_ID_LIST_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList savePointIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList savePointIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 save_point_id_list = 14;</code>
      * @return A list containing the savePointIdList.
@@ -1014,7 +1013,7 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
         selfConfidence_ = 0;
         internalGetMutableMEOOHLFJNAA().clear();
         internalGetMutableSeenEndingMap().clear();
-        savePointIdList_ = emptyIntList();
+        savePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         internalGetMutableIBDNJDLLCKD().clear();
         return this;
       }
@@ -1596,10 +1595,10 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList savePointIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList savePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSavePointIdListIsMutable(int capacity) {
         if (!savePointIdList_.isModifiable()) {
-          savePointIdList_ = makeMutableCopy(savePointIdList_, capacity);
+          savePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(savePointIdList_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1674,7 +1673,7 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
        * @return This builder for chaining.
        */
       public Builder clearSavePointIdList() {
-        savePointIdList_ = emptyIntList();
+        savePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;

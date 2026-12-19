@@ -114,7 +114,7 @@ public final class BeyondScanEntityConditionViewConfigOuterClass extends com.goo
     }
     private BeyondScanEntityConditionViewConfig() {
       sightPointList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
       oNCOMPCGBEA_ = "";
     }
 
@@ -162,7 +162,7 @@ public final class BeyondScanEntityConditionViewConfigOuterClass extends com.goo
     public static final int SIGHT_POINT_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList sightPointList_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
     /**
      * <code>repeated string sight_point_list = 3;</code>
      * @return A list containing the sightPointList.
@@ -521,7 +521,7 @@ public final class BeyondScanEntityConditionViewConfigOuterClass extends com.goo
         oLOBLPBBPNN_ = false;
         mJBGNDKNCPI_ = false;
         sightPointList_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         oNCOMPCGBEA_ = "";
         pODFOHBNJGG_ = 0F;
         hLDLHMKHFLH_ = 0F;
@@ -761,7 +761,7 @@ public final class BeyondScanEntityConditionViewConfigOuterClass extends com.goo
       }
 
       private com.google.protobuf.LazyStringArrayList sightPointList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
       private void ensureSightPointListIsMutable() {
         if (!sightPointList_.isModifiable()) {
           sightPointList_ = new com.google.protobuf.LazyStringArrayList(sightPointList_);
@@ -850,7 +850,7 @@ public final class BeyondScanEntityConditionViewConfigOuterClass extends com.goo
        */
       public Builder clearSightPointList() {
         sightPointList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000004);;
         onChanged();
         return this;

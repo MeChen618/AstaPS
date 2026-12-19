@@ -87,7 +87,7 @@ public final class ChannellerSlabEnterLoopDungeonReqOuterClass extends com.googl
       super(builder);
     }
     private ChannellerSlabEnterLoopDungeonReq() {
-      conditionIdList_ = emptyIntList();
+      conditionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -132,9 +132,8 @@ public final class ChannellerSlabEnterLoopDungeonReqOuterClass extends com.googl
     }
 
     public static final int CONDITION_ID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList conditionIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList conditionIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 condition_id_list = 3;</code>
      * @return A list containing the conditionIdList.
@@ -419,7 +418,7 @@ public final class ChannellerSlabEnterLoopDungeonReqOuterClass extends com.googl
         bitField0_ = 0;
         dungeonIndex_ = 0;
         difficultyId_ = 0;
-        conditionIdList_ = emptyIntList();
+        conditionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         pointId_ = 0;
         return this;
       }
@@ -643,10 +642,10 @@ public final class ChannellerSlabEnterLoopDungeonReqOuterClass extends com.googl
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList conditionIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList conditionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureConditionIdListIsMutable(int capacity) {
         if (!conditionIdList_.isModifiable()) {
-          conditionIdList_ = makeMutableCopy(conditionIdList_, capacity);
+          conditionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(conditionIdList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -721,7 +720,7 @@ public final class ChannellerSlabEnterLoopDungeonReqOuterClass extends com.googl
        * @return This builder for chaining.
        */
       public Builder clearConditionIdList() {
-        conditionIdList_ = emptyIntList();
+        conditionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

@@ -86,7 +86,7 @@ public final class GetWidgetSlotRspOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private GetWidgetSlotRsp() {
-      slotList_ = emptyList(emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.class);
+      slotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,8 +120,8 @@ public final class GetWidgetSlotRspOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int SLOT_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData> slotList_ =
-        emptyList(emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData> slotList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.class);
     /**
      * <code>repeated .WidgetSlotData slot_list = 11;</code>
      */
@@ -387,7 +387,7 @@ public final class GetWidgetSlotRspOuterClass extends com.google.protobuf.Genera
         bitField0_ = 0;
         retcode_ = 0;
         if (slotListBuilder_ == null) {
-          slotList_ = emptyList(emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.class);
+          slotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.class);
         } else {
           slotList_ = null;
           slotListBuilder_.clear();
@@ -436,7 +436,7 @@ public final class GetWidgetSlotRspOuterClass extends com.google.protobuf.Genera
           slotList_.makeImmutable();
           result.slotList_ = slotList_;
         } else {
-          result.slotList_ = slotListBuilder_.buildProtobufList();
+          result.slotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(slotListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -577,11 +577,11 @@ public final class GetWidgetSlotRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData> slotList_ =
-          emptyList(emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData> slotList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.class);
       private void ensureSlotListIsMutable() {
         if (!slotList_.isModifiable()) {
-          slotList_ = makeMutableCopy(slotList_);
+          slotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(slotList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -699,7 +699,7 @@ public final class GetWidgetSlotRspOuterClass extends com.google.protobuf.Genera
       public Builder addAllSlotList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData> values) {
         if (slotListBuilder_ == null) {
-          slotList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          slotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               slotList_, values);
         } else {
           slotListBuilder_.addAllMessages(values);
@@ -715,7 +715,7 @@ public final class GetWidgetSlotRspOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearSlotList() {
         if (slotListBuilder_ == null) {
-          slotList_ = emptyList(emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.class);
+          slotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.class);
         } else {
           slotListBuilder_.clear();
         }

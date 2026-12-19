@@ -76,7 +76,7 @@ public final class BreakoutSyncCreateConnectOuterClass extends com.google.protob
       super(builder);
     }
     private BreakoutSyncCreateConnect() {
-      uidInfoList_ = emptyList(emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo.class);
+      uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BreakoutSyncCreateConnectOuterClass extends com.google.protob
 
     private int bitField0_;
     public static final int UID_INFO_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo> uidInfoList_ =
-        emptyList(emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo> uidInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo.class);
     /**
      * <code>repeated .BreakoutSyncConnectUidInfo uid_info_list = 8;</code>
      */
@@ -350,7 +350,7 @@ public final class BreakoutSyncCreateConnectOuterClass extends com.google.protob
         super.clear();
         bitField0_ = 0;
         if (uidInfoListBuilder_ == null) {
-          uidInfoList_ = emptyList(emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo.class);
+          uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo.class);
         } else {
           uidInfoList_ = null;
           uidInfoListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BreakoutSyncCreateConnectOuterClass extends com.google.protob
           uidInfoList_.makeImmutable();
           result.uidInfoList_ = uidInfoList_;
         } else {
-          result.uidInfoList_ = uidInfoListBuilder_.buildProtobufList();
+          result.uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(uidInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BreakoutSyncCreateConnectOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo> uidInfoList_ =
-          emptyList(emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo> uidInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo.class);
       private void ensureUidInfoListIsMutable() {
         if (!uidInfoList_.isModifiable()) {
-          uidInfoList_ = makeMutableCopy(uidInfoList_);
+          uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(uidInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BreakoutSyncCreateConnectOuterClass extends com.google.protob
       public Builder addAllUidInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo> values) {
         if (uidInfoListBuilder_ == null) {
-          uidInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               uidInfoList_, values);
         } else {
           uidInfoListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BreakoutSyncCreateConnectOuterClass extends com.google.protob
        */
       public Builder clearUidInfoList() {
         if (uidInfoListBuilder_ == null) {
-          uidInfoList_ = emptyList(emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo.class);
+          uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo.class);
         } else {
           uidInfoListBuilder_.clear();
         }

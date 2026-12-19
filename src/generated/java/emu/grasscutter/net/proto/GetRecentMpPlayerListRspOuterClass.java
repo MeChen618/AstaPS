@@ -103,8 +103,8 @@ public final class GetRecentMpPlayerListRspOuterClass extends com.google.protobu
       super(builder);
     }
     private GetRecentMpPlayerListRsp() {
-      RecentBeyondPlayerUidList_ = emptyIntList();
-      recentMpPlayerBriefList_ = emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+      RecentBeyondPlayerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      recentMpPlayerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -127,9 +127,8 @@ public final class GetRecentMpPlayerListRspOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int _RECENT_BEYOND_PLAYER_UID_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList RecentBeyondPlayerUidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList RecentBeyondPlayerUidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 _recent_beyond_player_uid_list = 6;</code>
      * @return A list containing the recentBeyondPlayerUidList.
@@ -168,8 +167,8 @@ public final class GetRecentMpPlayerListRspOuterClass extends com.google.protobu
     }
 
     public static final int RECENT_MP_PLAYER_BRIEF_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> recentMpPlayerBriefList_ =
-        emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> recentMpPlayerBriefList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
     /**
      * <code>repeated .FriendBrief recent_mp_player_brief_list = 11;</code>
      */
@@ -461,10 +460,10 @@ public final class GetRecentMpPlayerListRspOuterClass extends com.google.protobu
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        RecentBeyondPlayerUidList_ = emptyIntList();
+        RecentBeyondPlayerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         retcode_ = 0;
         if (recentMpPlayerBriefListBuilder_ == null) {
-          recentMpPlayerBriefList_ = emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+          recentMpPlayerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
         } else {
           recentMpPlayerBriefList_ = null;
           recentMpPlayerBriefListBuilder_.clear();
@@ -517,7 +516,7 @@ public final class GetRecentMpPlayerListRspOuterClass extends com.google.protobu
           recentMpPlayerBriefList_.makeImmutable();
           result.recentMpPlayerBriefList_ = recentMpPlayerBriefList_;
         } else {
-          result.recentMpPlayerBriefList_ = recentMpPlayerBriefListBuilder_.buildProtobufList();
+          result.recentMpPlayerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recentMpPlayerBriefListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -654,10 +653,10 @@ public final class GetRecentMpPlayerListRspOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList RecentBeyondPlayerUidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList RecentBeyondPlayerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureRecentBeyondPlayerUidListIsMutable(int capacity) {
         if (!RecentBeyondPlayerUidList_.isModifiable()) {
-          RecentBeyondPlayerUidList_ = makeMutableCopy(RecentBeyondPlayerUidList_, capacity);
+          RecentBeyondPlayerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(RecentBeyondPlayerUidList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -732,7 +731,7 @@ public final class GetRecentMpPlayerListRspOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearRecentBeyondPlayerUidList() {
-        RecentBeyondPlayerUidList_ = emptyIntList();
+        RecentBeyondPlayerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -770,11 +769,11 @@ public final class GetRecentMpPlayerListRspOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> recentMpPlayerBriefList_ =
-          emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> recentMpPlayerBriefList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
       private void ensureRecentMpPlayerBriefListIsMutable() {
         if (!recentMpPlayerBriefList_.isModifiable()) {
-          recentMpPlayerBriefList_ = makeMutableCopy(recentMpPlayerBriefList_);
+          recentMpPlayerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(recentMpPlayerBriefList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -892,7 +891,7 @@ public final class GetRecentMpPlayerListRspOuterClass extends com.google.protobu
       public Builder addAllRecentMpPlayerBriefList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> values) {
         if (recentMpPlayerBriefListBuilder_ == null) {
-          recentMpPlayerBriefList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          recentMpPlayerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               recentMpPlayerBriefList_, values);
         } else {
           recentMpPlayerBriefListBuilder_.addAllMessages(values);
@@ -908,7 +907,7 @@ public final class GetRecentMpPlayerListRspOuterClass extends com.google.protobu
        */
       public Builder clearRecentMpPlayerBriefList() {
         if (recentMpPlayerBriefListBuilder_ == null) {
-          recentMpPlayerBriefList_ = emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+          recentMpPlayerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
         } else {
           recentMpPlayerBriefListBuilder_.clear();
         }

@@ -103,7 +103,7 @@ public final class CustomDungeonOuterClass extends com.google.protobuf.Generated
       super(builder);
     }
     private CustomDungeon() {
-      roomList_ = emptyList(emu.grasscutter.net.proto.CustomDungeonRoomOuterClass.CustomDungeonRoom.class);
+      roomList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CustomDungeonRoomOuterClass.CustomDungeonRoom.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -182,8 +182,8 @@ public final class CustomDungeonOuterClass extends com.google.protobuf.Generated
     }
 
     public static final int ROOM_LIST_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CustomDungeonRoomOuterClass.CustomDungeonRoom> roomList_ =
-        emptyList(emu.grasscutter.net.proto.CustomDungeonRoomOuterClass.CustomDungeonRoom.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CustomDungeonRoomOuterClass.CustomDungeonRoom> roomList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CustomDungeonRoomOuterClass.CustomDungeonRoom.class);
     /**
      * <code>repeated .CustomDungeonRoom room_list = 12;</code>
      */
@@ -486,7 +486,7 @@ public final class CustomDungeonOuterClass extends com.google.protobuf.Generated
         }
         dungeonGuid_ = 0L;
         if (roomListBuilder_ == null) {
-          roomList_ = emptyList(emu.grasscutter.net.proto.CustomDungeonRoomOuterClass.CustomDungeonRoom.class);
+          roomList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CustomDungeonRoomOuterClass.CustomDungeonRoom.class);
         } else {
           roomList_ = null;
           roomListBuilder_.clear();
@@ -545,7 +545,7 @@ public final class CustomDungeonOuterClass extends com.google.protobuf.Generated
           roomList_.makeImmutable();
           result.roomList_ = roomList_;
         } else {
-          result.roomList_ = roomListBuilder_.buildProtobufList();
+          result.roomList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(roomListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -861,11 +861,11 @@ public final class CustomDungeonOuterClass extends com.google.protobuf.Generated
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CustomDungeonRoomOuterClass.CustomDungeonRoom> roomList_ =
-          emptyList(emu.grasscutter.net.proto.CustomDungeonRoomOuterClass.CustomDungeonRoom.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CustomDungeonRoomOuterClass.CustomDungeonRoom> roomList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CustomDungeonRoomOuterClass.CustomDungeonRoom.class);
       private void ensureRoomListIsMutable() {
         if (!roomList_.isModifiable()) {
-          roomList_ = makeMutableCopy(roomList_);
+          roomList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(roomList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -983,7 +983,7 @@ public final class CustomDungeonOuterClass extends com.google.protobuf.Generated
       public Builder addAllRoomList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CustomDungeonRoomOuterClass.CustomDungeonRoom> values) {
         if (roomListBuilder_ == null) {
-          roomList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          roomList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               roomList_, values);
         } else {
           roomListBuilder_.addAllMessages(values);
@@ -999,7 +999,7 @@ public final class CustomDungeonOuterClass extends com.google.protobuf.Generated
        */
       public Builder clearRoomList() {
         if (roomListBuilder_ == null) {
-          roomList_ = emptyList(emu.grasscutter.net.proto.CustomDungeonRoomOuterClass.CustomDungeonRoom.class);
+          roomList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CustomDungeonRoomOuterClass.CustomDungeonRoom.class);
         } else {
           roomListBuilder_.clear();
         }

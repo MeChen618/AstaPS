@@ -97,8 +97,8 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private CompoundDataNotify() {
-      unlockCompoundList_ = emptyIntList();
-      compoundQueDataList_ = emptyList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class);
+      unlockCompoundList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      compoundQueDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -121,9 +121,8 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
 
     private int bitField0_;
     public static final int UNLOCK_COMPOUND_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList unlockCompoundList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList unlockCompoundList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 unlock_compound_list = 3;</code>
      * @return A list containing the unlockCompoundList.
@@ -151,8 +150,8 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
     private int unlockCompoundListMemoizedSerializedSize = -1;
 
     public static final int COMPOUND_QUE_DATA_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData> compoundQueDataList_ =
-        emptyList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData> compoundQueDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class);
     /**
      * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
      */
@@ -433,9 +432,9 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        unlockCompoundList_ = emptyIntList();
+        unlockCompoundList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (compoundQueDataListBuilder_ == null) {
-          compoundQueDataList_ = emptyList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class);
+          compoundQueDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class);
         } else {
           compoundQueDataList_ = null;
           compoundQueDataListBuilder_.clear();
@@ -484,7 +483,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
           compoundQueDataList_.makeImmutable();
           result.compoundQueDataList_ = compoundQueDataList_;
         } else {
-          result.compoundQueDataList_ = compoundQueDataListBuilder_.buildProtobufList();
+          result.compoundQueDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(compoundQueDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -613,10 +612,10 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList unlockCompoundList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList unlockCompoundList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUnlockCompoundListIsMutable(int capacity) {
         if (!unlockCompoundList_.isModifiable()) {
-          unlockCompoundList_ = makeMutableCopy(unlockCompoundList_, capacity);
+          unlockCompoundList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(unlockCompoundList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -691,17 +690,17 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearUnlockCompoundList() {
-        unlockCompoundList_ = emptyIntList();
+        unlockCompoundList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData> compoundQueDataList_ =
-          emptyList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData> compoundQueDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class);
       private void ensureCompoundQueDataListIsMutable() {
         if (!compoundQueDataList_.isModifiable()) {
-          compoundQueDataList_ = makeMutableCopy(compoundQueDataList_);
+          compoundQueDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(compoundQueDataList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -819,7 +818,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
       public Builder addAllCompoundQueDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData> values) {
         if (compoundQueDataListBuilder_ == null) {
-          compoundQueDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          compoundQueDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               compoundQueDataList_, values);
         } else {
           compoundQueDataListBuilder_.addAllMessages(values);
@@ -835,7 +834,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearCompoundQueDataList() {
         if (compoundQueDataListBuilder_ == null) {
-          compoundQueDataList_ = emptyList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class);
+          compoundQueDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class);
         } else {
           compoundQueDataListBuilder_.clear();
         }

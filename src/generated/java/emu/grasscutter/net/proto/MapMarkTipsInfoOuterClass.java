@@ -81,7 +81,7 @@ public final class MapMarkTipsInfoOuterClass extends com.google.protobuf.Generat
     }
     private MapMarkTipsInfo() {
       tipsType_ = 0;
-      pointIdList_ = emptyIntList();
+      pointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -122,9 +122,8 @@ public final class MapMarkTipsInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int POINT_ID_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pointIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList pointIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 point_id_list = 2;</code>
      * @return A list containing the pointIdList.
@@ -374,7 +373,7 @@ public final class MapMarkTipsInfoOuterClass extends com.google.protobuf.Generat
         super.clear();
         bitField0_ = 0;
         tipsType_ = 0;
-        pointIdList_ = emptyIntList();
+        pointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -561,10 +560,10 @@ public final class MapMarkTipsInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList pointIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList pointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePointIdListIsMutable(int capacity) {
         if (!pointIdList_.isModifiable()) {
-          pointIdList_ = makeMutableCopy(pointIdList_, capacity);
+          pointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pointIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -639,7 +638,7 @@ public final class MapMarkTipsInfoOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearPointIdList() {
-        pointIdList_ = emptyIntList();
+        pointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

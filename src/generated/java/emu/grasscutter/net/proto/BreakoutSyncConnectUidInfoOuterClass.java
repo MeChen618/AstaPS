@@ -92,8 +92,8 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
       super(builder);
     }
     private BreakoutSyncConnectUidInfo() {
-      skillIdList_ = emptyIntList();
-      skillLevelList_ = emptyIntList();
+      skillIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      skillLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -127,9 +127,8 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
     }
 
     public static final int SKILL_ID_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList skillIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList skillIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 skill_id_list = 2;</code>
      * @return A list containing the skillIdList.
@@ -157,9 +156,8 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
     private int skillIdListMemoizedSerializedSize = -1;
 
     public static final int SKILL_LEVEL_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList skillLevelList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList skillLevelList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 skill_level_list = 3;</code>
      * @return A list containing the skillLevelList.
@@ -437,8 +435,8 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
         super.clear();
         bitField0_ = 0;
         uid_ = 0;
-        skillIdList_ = emptyIntList();
-        skillLevelList_ = emptyIntList();
+        skillIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        skillLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -637,10 +635,10 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList skillIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList skillIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSkillIdListIsMutable(int capacity) {
         if (!skillIdList_.isModifiable()) {
-          skillIdList_ = makeMutableCopy(skillIdList_, capacity);
+          skillIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(skillIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -715,16 +713,16 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearSkillIdList() {
-        skillIdList_ = emptyIntList();
+        skillIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList skillLevelList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList skillLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSkillLevelListIsMutable(int capacity) {
         if (!skillLevelList_.isModifiable()) {
-          skillLevelList_ = makeMutableCopy(skillLevelList_, capacity);
+          skillLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(skillLevelList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -799,7 +797,7 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearSkillLevelList() {
-        skillLevelList_ = emptyIntList();
+        skillLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

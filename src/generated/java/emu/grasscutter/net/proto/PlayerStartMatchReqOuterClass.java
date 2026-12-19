@@ -117,7 +117,7 @@ public final class PlayerStartMatchReqOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private PlayerStartMatchReq() {
-      matchParamList_ = emptyIntList();
+      matchParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       matchType_ = 0;
     }
 
@@ -163,9 +163,8 @@ public final class PlayerStartMatchReqOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int MATCH_PARAM_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList matchParamList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList matchParamList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 match_param_list = 3;</code>
      * @return A list containing the matchParamList.
@@ -538,7 +537,7 @@ public final class PlayerStartMatchReqOuterClass extends com.google.protobuf.Gen
         bitField0_ = 0;
         mpPlayId_ = 0;
         matchId_ = 0;
-        matchParamList_ = emptyIntList();
+        matchParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         dungeonId_ = 0;
         matchType_ = 0;
         bLGFLAHKLEC_ = null;
@@ -793,10 +792,10 @@ public final class PlayerStartMatchReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList matchParamList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList matchParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMatchParamListIsMutable(int capacity) {
         if (!matchParamList_.isModifiable()) {
-          matchParamList_ = makeMutableCopy(matchParamList_, capacity);
+          matchParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(matchParamList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -871,7 +870,7 @@ public final class PlayerStartMatchReqOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearMatchParamList() {
-        matchParamList_ = emptyIntList();
+        matchParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

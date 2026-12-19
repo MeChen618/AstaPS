@@ -98,8 +98,8 @@ public final class CAFINLMMDCIOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private CAFINLMMDCI() {
-      kKOKCEOEFIA_ = emptyIntList();
-      nEKOFKMMGMN_ = emptyIntList();
+      kKOKCEOEFIA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      nEKOFKMMGMN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,9 +133,8 @@ public final class CAFINLMMDCIOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int KKOKCEOEFIA_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList kKOKCEOEFIA_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList kKOKCEOEFIA_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 KKOKCEOEFIA = 8;</code>
      * @return A list containing the kKOKCEOEFIA.
@@ -174,9 +173,8 @@ public final class CAFINLMMDCIOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int NEKOFKMMGMN_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList nEKOFKMMGMN_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList nEKOFKMMGMN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 NEKOFKMMGMN = 14;</code>
      * @return A list containing the nEKOFKMMGMN.
@@ -465,9 +463,9 @@ public final class CAFINLMMDCIOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         eIMEILHEFKL_ = 0;
-        kKOKCEOEFIA_ = emptyIntList();
+        kKOKCEOEFIA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         MonsterChessTeamNum_ = 0;
-        nEKOFKMMGMN_ = emptyIntList();
+        nEKOFKMMGMN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -678,10 +676,10 @@ public final class CAFINLMMDCIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList kKOKCEOEFIA_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList kKOKCEOEFIA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureKKOKCEOEFIAIsMutable(int capacity) {
         if (!kKOKCEOEFIA_.isModifiable()) {
-          kKOKCEOEFIA_ = makeMutableCopy(kKOKCEOEFIA_, capacity);
+          kKOKCEOEFIA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kKOKCEOEFIA_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -756,7 +754,7 @@ public final class CAFINLMMDCIOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearKKOKCEOEFIA() {
-        kKOKCEOEFIA_ = emptyIntList();
+        kKOKCEOEFIA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -794,10 +792,10 @@ public final class CAFINLMMDCIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList nEKOFKMMGMN_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList nEKOFKMMGMN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureNEKOFKMMGMNIsMutable(int capacity) {
         if (!nEKOFKMMGMN_.isModifiable()) {
-          nEKOFKMMGMN_ = makeMutableCopy(nEKOFKMMGMN_, capacity);
+          nEKOFKMMGMN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nEKOFKMMGMN_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -872,7 +870,7 @@ public final class CAFINLMMDCIOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearNEKOFKMMGMN() {
-        nEKOFKMMGMN_ = emptyIntList();
+        nEKOFKMMGMN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

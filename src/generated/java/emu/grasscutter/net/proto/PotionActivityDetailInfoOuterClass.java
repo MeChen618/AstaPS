@@ -76,7 +76,7 @@ public final class PotionActivityDetailInfoOuterClass extends com.google.protobu
       super(builder);
     }
     private PotionActivityDetailInfo() {
-      stageList_ = emptyList(emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData.class);
+      stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class PotionActivityDetailInfoOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int STAGE_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData> stageList_ =
-        emptyList(emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData> stageList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData.class);
     /**
      * <code>repeated .PotionStageData stage_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class PotionActivityDetailInfoOuterClass extends com.google.protobu
         super.clear();
         bitField0_ = 0;
         if (stageListBuilder_ == null) {
-          stageList_ = emptyList(emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData.class);
+          stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData.class);
         } else {
           stageList_ = null;
           stageListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class PotionActivityDetailInfoOuterClass extends com.google.protobu
           stageList_.makeImmutable();
           result.stageList_ = stageList_;
         } else {
-          result.stageList_ = stageListBuilder_.buildProtobufList();
+          result.stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class PotionActivityDetailInfoOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData> stageList_ =
-          emptyList(emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData> stageList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData.class);
       private void ensureStageListIsMutable() {
         if (!stageList_.isModifiable()) {
-          stageList_ = makeMutableCopy(stageList_);
+          stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(stageList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class PotionActivityDetailInfoOuterClass extends com.google.protobu
       public Builder addAllStageList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData> values) {
         if (stageListBuilder_ == null) {
-          stageList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               stageList_, values);
         } else {
           stageListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class PotionActivityDetailInfoOuterClass extends com.google.protobu
        */
       public Builder clearStageList() {
         if (stageListBuilder_ == null) {
-          stageList_ = emptyList(emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData.class);
+          stageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData.class);
         } else {
           stageListBuilder_.clear();
         }

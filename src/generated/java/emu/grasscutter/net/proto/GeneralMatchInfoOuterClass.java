@@ -88,7 +88,7 @@ public final class GeneralMatchInfoOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private GeneralMatchInfo() {
-      playerList_ = emptyList(emu.grasscutter.net.proto.MatchPlayerInfoOuterClass.MatchPlayerInfo.class);
+      playerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MatchPlayerInfoOuterClass.MatchPlayerInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -111,8 +111,8 @@ public final class GeneralMatchInfoOuterClass extends com.google.protobuf.Genera
 
     private int bitField0_;
     public static final int PLAYER_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MatchPlayerInfoOuterClass.MatchPlayerInfo> playerList_ =
-        emptyList(emu.grasscutter.net.proto.MatchPlayerInfoOuterClass.MatchPlayerInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MatchPlayerInfoOuterClass.MatchPlayerInfo> playerList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MatchPlayerInfoOuterClass.MatchPlayerInfo.class);
     /**
      * <code>repeated .MatchPlayerInfo player_list = 7;</code>
      */
@@ -406,7 +406,7 @@ public final class GeneralMatchInfoOuterClass extends com.google.protobuf.Genera
         super.clear();
         bitField0_ = 0;
         if (playerListBuilder_ == null) {
-          playerList_ = emptyList(emu.grasscutter.net.proto.MatchPlayerInfoOuterClass.MatchPlayerInfo.class);
+          playerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MatchPlayerInfoOuterClass.MatchPlayerInfo.class);
         } else {
           playerList_ = null;
           playerListBuilder_.clear();
@@ -453,7 +453,7 @@ public final class GeneralMatchInfoOuterClass extends com.google.protobuf.Genera
           playerList_.makeImmutable();
           result.playerList_ = playerList_;
         } else {
-          result.playerList_ = playerListBuilder_.buildProtobufList();
+          result.playerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -578,11 +578,11 @@ public final class GeneralMatchInfoOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MatchPlayerInfoOuterClass.MatchPlayerInfo> playerList_ =
-          emptyList(emu.grasscutter.net.proto.MatchPlayerInfoOuterClass.MatchPlayerInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MatchPlayerInfoOuterClass.MatchPlayerInfo> playerList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MatchPlayerInfoOuterClass.MatchPlayerInfo.class);
       private void ensurePlayerListIsMutable() {
         if (!playerList_.isModifiable()) {
-          playerList_ = makeMutableCopy(playerList_);
+          playerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(playerList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -700,7 +700,7 @@ public final class GeneralMatchInfoOuterClass extends com.google.protobuf.Genera
       public Builder addAllPlayerList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MatchPlayerInfoOuterClass.MatchPlayerInfo> values) {
         if (playerListBuilder_ == null) {
-          playerList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          playerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               playerList_, values);
         } else {
           playerListBuilder_.addAllMessages(values);
@@ -716,7 +716,7 @@ public final class GeneralMatchInfoOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearPlayerList() {
         if (playerListBuilder_ == null) {
-          playerList_ = emptyList(emu.grasscutter.net.proto.MatchPlayerInfoOuterClass.MatchPlayerInfo.class);
+          playerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MatchPlayerInfoOuterClass.MatchPlayerInfo.class);
         } else {
           playerListBuilder_.clear();
         }

@@ -76,7 +76,7 @@ public final class BeyondLocalLevelMeasureLineListDataOuterClass extends com.goo
       super(builder);
     }
     private BeyondLocalLevelMeasureLineListData() {
-      measureLines_ = emptyList(emu.grasscutter.net.proto.BeyondLocalMeasureLineDataOuterClass.BeyondLocalMeasureLineData.class);
+      measureLines_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMeasureLineDataOuterClass.BeyondLocalMeasureLineData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalLevelMeasureLineListDataOuterClass extends com.goo
 
     private int bitField0_;
     public static final int MEASURE_LINES_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalMeasureLineDataOuterClass.BeyondLocalMeasureLineData> measureLines_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalMeasureLineDataOuterClass.BeyondLocalMeasureLineData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalMeasureLineDataOuterClass.BeyondLocalMeasureLineData> measureLines_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMeasureLineDataOuterClass.BeyondLocalMeasureLineData.class);
     /**
      * <code>repeated .BeyondLocalMeasureLineData measure_lines = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalLevelMeasureLineListDataOuterClass extends com.goo
         super.clear();
         bitField0_ = 0;
         if (measureLinesBuilder_ == null) {
-          measureLines_ = emptyList(emu.grasscutter.net.proto.BeyondLocalMeasureLineDataOuterClass.BeyondLocalMeasureLineData.class);
+          measureLines_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMeasureLineDataOuterClass.BeyondLocalMeasureLineData.class);
         } else {
           measureLines_ = null;
           measureLinesBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalLevelMeasureLineListDataOuterClass extends com.goo
           measureLines_.makeImmutable();
           result.measureLines_ = measureLines_;
         } else {
-          result.measureLines_ = measureLinesBuilder_.buildProtobufList();
+          result.measureLines_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(measureLinesBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalLevelMeasureLineListDataOuterClass extends com.goo
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalMeasureLineDataOuterClass.BeyondLocalMeasureLineData> measureLines_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalMeasureLineDataOuterClass.BeyondLocalMeasureLineData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalMeasureLineDataOuterClass.BeyondLocalMeasureLineData> measureLines_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMeasureLineDataOuterClass.BeyondLocalMeasureLineData.class);
       private void ensureMeasureLinesIsMutable() {
         if (!measureLines_.isModifiable()) {
-          measureLines_ = makeMutableCopy(measureLines_);
+          measureLines_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(measureLines_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalLevelMeasureLineListDataOuterClass extends com.goo
       public Builder addAllMeasureLines(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalMeasureLineDataOuterClass.BeyondLocalMeasureLineData> values) {
         if (measureLinesBuilder_ == null) {
-          measureLines_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          measureLines_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               measureLines_, values);
         } else {
           measureLinesBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalLevelMeasureLineListDataOuterClass extends com.goo
        */
       public Builder clearMeasureLines() {
         if (measureLinesBuilder_ == null) {
-          measureLines_ = emptyList(emu.grasscutter.net.proto.BeyondLocalMeasureLineDataOuterClass.BeyondLocalMeasureLineData.class);
+          measureLines_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMeasureLineDataOuterClass.BeyondLocalMeasureLineData.class);
         } else {
           measureLinesBuilder_.clear();
         }

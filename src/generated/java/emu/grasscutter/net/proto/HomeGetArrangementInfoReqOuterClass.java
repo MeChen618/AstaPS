@@ -73,7 +73,7 @@ public final class HomeGetArrangementInfoReqOuterClass extends com.google.protob
       super(builder);
     }
     private HomeGetArrangementInfoReq() {
-      sceneIdList_ = emptyIntList();
+      sceneIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class HomeGetArrangementInfoReqOuterClass extends com.google.protob
 
     private int bitField0_;
     public static final int SCENE_ID_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList sceneIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList sceneIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 scene_id_list = 11;</code>
      * @return A list containing the sceneIdList.
@@ -341,7 +340,7 @@ public final class HomeGetArrangementInfoReqOuterClass extends com.google.protob
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        sceneIdList_ = emptyIntList();
+        sceneIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class HomeGetArrangementInfoReqOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList sceneIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList sceneIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSceneIdListIsMutable(int capacity) {
         if (!sceneIdList_.isModifiable()) {
-          sceneIdList_ = makeMutableCopy(sceneIdList_, capacity);
+          sceneIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(sceneIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class HomeGetArrangementInfoReqOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearSceneIdList() {
-        sceneIdList_ = emptyIntList();
+        sceneIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

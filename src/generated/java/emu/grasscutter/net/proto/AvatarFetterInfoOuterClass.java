@@ -139,10 +139,10 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private AvatarFetterInfo() {
-      openIdList_ = emptyIntList();
-      finishIdList_ = emptyIntList();
-      rewardedFetterLevelList_ = emptyIntList();
-      fetterList_ = emptyList(emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.class);
+      openIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      finishIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      rewardedFetterLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      fetterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -187,9 +187,8 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int OPEN_ID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList openIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList openIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 open_id_list = 3;</code>
      * @return A list containing the openIdList.
@@ -217,9 +216,8 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
     private int openIdListMemoizedSerializedSize = -1;
 
     public static final int FINISH_ID_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList finishIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList finishIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 finish_id_list = 4;</code>
      * @return A list containing the finishIdList.
@@ -247,9 +245,8 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
     private int finishIdListMemoizedSerializedSize = -1;
 
     public static final int REWARDED_FETTER_LEVEL_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList rewardedFetterLevelList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList rewardedFetterLevelList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 rewarded_fetter_level_list = 5;</code>
      * @return A list containing the rewardedFetterLevelList.
@@ -277,8 +274,8 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
     private int rewardedFetterLevelListMemoizedSerializedSize = -1;
 
     public static final int FETTER_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FetterDataOuterClass.FetterData> fetterList_ =
-        emptyList(emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FetterDataOuterClass.FetterData> fetterList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.class);
     /**
      * <code>repeated .FetterData fetter_list = 6;</code>
      */
@@ -633,11 +630,11 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
         bitField0_ = 0;
         expNumber_ = 0;
         expLevel_ = 0;
-        openIdList_ = emptyIntList();
-        finishIdList_ = emptyIntList();
-        rewardedFetterLevelList_ = emptyIntList();
+        openIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        finishIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        rewardedFetterLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (fetterListBuilder_ == null) {
-          fetterList_ = emptyList(emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.class);
+          fetterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.class);
         } else {
           fetterList_ = null;
           fetterListBuilder_.clear();
@@ -702,7 +699,7 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
           fetterList_.makeImmutable();
           result.fetterList_ = fetterList_;
         } else {
-          result.fetterList_ = fetterListBuilder_.buildProtobufList();
+          result.fetterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fetterListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -967,10 +964,10 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList openIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList openIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureOpenIdListIsMutable(int capacity) {
         if (!openIdList_.isModifiable()) {
-          openIdList_ = makeMutableCopy(openIdList_, capacity);
+          openIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(openIdList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1045,16 +1042,16 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearOpenIdList() {
-        openIdList_ = emptyIntList();
+        openIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList finishIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList finishIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFinishIdListIsMutable(int capacity) {
         if (!finishIdList_.isModifiable()) {
-          finishIdList_ = makeMutableCopy(finishIdList_, capacity);
+          finishIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(finishIdList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1129,16 +1126,16 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearFinishIdList() {
-        finishIdList_ = emptyIntList();
+        finishIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList rewardedFetterLevelList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList rewardedFetterLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureRewardedFetterLevelListIsMutable(int capacity) {
         if (!rewardedFetterLevelList_.isModifiable()) {
-          rewardedFetterLevelList_ = makeMutableCopy(rewardedFetterLevelList_, capacity);
+          rewardedFetterLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(rewardedFetterLevelList_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1213,17 +1210,17 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearRewardedFetterLevelList() {
-        rewardedFetterLevelList_ = emptyIntList();
+        rewardedFetterLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FetterDataOuterClass.FetterData> fetterList_ =
-          emptyList(emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FetterDataOuterClass.FetterData> fetterList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.class);
       private void ensureFetterListIsMutable() {
         if (!fetterList_.isModifiable()) {
-          fetterList_ = makeMutableCopy(fetterList_);
+          fetterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fetterList_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1341,7 +1338,7 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
       public Builder addAllFetterList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FetterDataOuterClass.FetterData> values) {
         if (fetterListBuilder_ == null) {
-          fetterList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          fetterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               fetterList_, values);
         } else {
           fetterListBuilder_.addAllMessages(values);
@@ -1357,7 +1354,7 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearFetterList() {
         if (fetterListBuilder_ == null) {
-          fetterList_ = emptyList(emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.class);
+          fetterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.class);
         } else {
           fetterListBuilder_.clear();
         }

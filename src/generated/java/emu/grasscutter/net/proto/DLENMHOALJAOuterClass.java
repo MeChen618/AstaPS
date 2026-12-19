@@ -76,7 +76,7 @@ public final class DLENMHOALJAOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private DLENMHOALJA() {
-      stageInfoList_ = emptyList(emu.grasscutter.net.proto.BPLFKEJAFDLOuterClass.BPLFKEJAFDL.class);
+      stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BPLFKEJAFDLOuterClass.BPLFKEJAFDL.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class DLENMHOALJAOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int STAGE_INFO_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BPLFKEJAFDLOuterClass.BPLFKEJAFDL> stageInfoList_ =
-        emptyList(emu.grasscutter.net.proto.BPLFKEJAFDLOuterClass.BPLFKEJAFDL.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BPLFKEJAFDLOuterClass.BPLFKEJAFDL> stageInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BPLFKEJAFDLOuterClass.BPLFKEJAFDL.class);
     /**
      * <code>repeated .BPLFKEJAFDL stage_info_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class DLENMHOALJAOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         if (stageInfoListBuilder_ == null) {
-          stageInfoList_ = emptyList(emu.grasscutter.net.proto.BPLFKEJAFDLOuterClass.BPLFKEJAFDL.class);
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BPLFKEJAFDLOuterClass.BPLFKEJAFDL.class);
         } else {
           stageInfoList_ = null;
           stageInfoListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class DLENMHOALJAOuterClass extends com.google.protobuf.GeneratedFi
           stageInfoList_.makeImmutable();
           result.stageInfoList_ = stageInfoList_;
         } else {
-          result.stageInfoList_ = stageInfoListBuilder_.buildProtobufList();
+          result.stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class DLENMHOALJAOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BPLFKEJAFDLOuterClass.BPLFKEJAFDL> stageInfoList_ =
-          emptyList(emu.grasscutter.net.proto.BPLFKEJAFDLOuterClass.BPLFKEJAFDL.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BPLFKEJAFDLOuterClass.BPLFKEJAFDL> stageInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BPLFKEJAFDLOuterClass.BPLFKEJAFDL.class);
       private void ensureStageInfoListIsMutable() {
         if (!stageInfoList_.isModifiable()) {
-          stageInfoList_ = makeMutableCopy(stageInfoList_);
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(stageInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class DLENMHOALJAOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllStageInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BPLFKEJAFDLOuterClass.BPLFKEJAFDL> values) {
         if (stageInfoListBuilder_ == null) {
-          stageInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               stageInfoList_, values);
         } else {
           stageInfoListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class DLENMHOALJAOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearStageInfoList() {
         if (stageInfoListBuilder_ == null) {
-          stageInfoList_ = emptyList(emu.grasscutter.net.proto.BPLFKEJAFDLOuterClass.BPLFKEJAFDL.class);
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BPLFKEJAFDLOuterClass.BPLFKEJAFDL.class);
         } else {
           stageInfoListBuilder_.clear();
         }

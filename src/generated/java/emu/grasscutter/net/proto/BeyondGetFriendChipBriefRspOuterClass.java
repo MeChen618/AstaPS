@@ -98,7 +98,7 @@ public final class BeyondGetFriendChipBriefRspOuterClass extends com.google.prot
       super(builder);
     }
     private BeyondGetFriendChipBriefRsp() {
-      lIGGCLDBPDL_ = emptyList(emu.grasscutter.net.proto.DMPAECILEGJOuterClass.DMPAECILEGJ.class);
+      lIGGCLDBPDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DMPAECILEGJOuterClass.DMPAECILEGJ.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -121,8 +121,8 @@ public final class BeyondGetFriendChipBriefRspOuterClass extends com.google.prot
 
     private int bitField0_;
     public static final int LIGGCLDBPDL_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DMPAECILEGJOuterClass.DMPAECILEGJ> lIGGCLDBPDL_ =
-        emptyList(emu.grasscutter.net.proto.DMPAECILEGJOuterClass.DMPAECILEGJ.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DMPAECILEGJOuterClass.DMPAECILEGJ> lIGGCLDBPDL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DMPAECILEGJOuterClass.DMPAECILEGJ.class);
     /**
      * <code>repeated .DMPAECILEGJ LIGGCLDBPDL = 8;</code>
      */
@@ -443,7 +443,7 @@ public final class BeyondGetFriendChipBriefRspOuterClass extends com.google.prot
         super.clear();
         bitField0_ = 0;
         if (lIGGCLDBPDLBuilder_ == null) {
-          lIGGCLDBPDL_ = emptyList(emu.grasscutter.net.proto.DMPAECILEGJOuterClass.DMPAECILEGJ.class);
+          lIGGCLDBPDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DMPAECILEGJOuterClass.DMPAECILEGJ.class);
         } else {
           lIGGCLDBPDL_ = null;
           lIGGCLDBPDLBuilder_.clear();
@@ -491,7 +491,7 @@ public final class BeyondGetFriendChipBriefRspOuterClass extends com.google.prot
           lIGGCLDBPDL_.makeImmutable();
           result.lIGGCLDBPDL_ = lIGGCLDBPDL_;
         } else {
-          result.lIGGCLDBPDL_ = lIGGCLDBPDLBuilder_.buildProtobufList();
+          result.lIGGCLDBPDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lIGGCLDBPDLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -628,11 +628,11 @@ public final class BeyondGetFriendChipBriefRspOuterClass extends com.google.prot
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DMPAECILEGJOuterClass.DMPAECILEGJ> lIGGCLDBPDL_ =
-          emptyList(emu.grasscutter.net.proto.DMPAECILEGJOuterClass.DMPAECILEGJ.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DMPAECILEGJOuterClass.DMPAECILEGJ> lIGGCLDBPDL_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DMPAECILEGJOuterClass.DMPAECILEGJ.class);
       private void ensureLIGGCLDBPDLIsMutable() {
         if (!lIGGCLDBPDL_.isModifiable()) {
-          lIGGCLDBPDL_ = makeMutableCopy(lIGGCLDBPDL_);
+          lIGGCLDBPDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lIGGCLDBPDL_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -750,7 +750,7 @@ public final class BeyondGetFriendChipBriefRspOuterClass extends com.google.prot
       public Builder addAllLIGGCLDBPDL(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DMPAECILEGJOuterClass.DMPAECILEGJ> values) {
         if (lIGGCLDBPDLBuilder_ == null) {
-          lIGGCLDBPDL_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          lIGGCLDBPDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               lIGGCLDBPDL_, values);
         } else {
           lIGGCLDBPDLBuilder_.addAllMessages(values);
@@ -766,7 +766,7 @@ public final class BeyondGetFriendChipBriefRspOuterClass extends com.google.prot
        */
       public Builder clearLIGGCLDBPDL() {
         if (lIGGCLDBPDLBuilder_ == null) {
-          lIGGCLDBPDL_ = emptyList(emu.grasscutter.net.proto.DMPAECILEGJOuterClass.DMPAECILEGJ.class);
+          lIGGCLDBPDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DMPAECILEGJOuterClass.DMPAECILEGJ.class);
         } else {
           lIGGCLDBPDLBuilder_.clear();
         }

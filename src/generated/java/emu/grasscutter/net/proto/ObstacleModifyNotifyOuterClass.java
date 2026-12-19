@@ -137,10 +137,10 @@ public final class ObstacleModifyNotifyOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private ObstacleModifyNotify() {
-      nOOKEDFPNNF_ = emptyIntList();
-      removeObstacleIds_ = emptyIntList();
-      kHOKAAFAHPB_ = emptyIntList();
-      addObstacles_ = emptyList(emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo.class);
+      nOOKEDFPNNF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      removeObstacleIds_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      kHOKAAFAHPB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      addObstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -163,9 +163,8 @@ public final class ObstacleModifyNotifyOuterClass extends com.google.protobuf.Ge
 
     private int bitField0_;
     public static final int NOOKEDFPNNF_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList nOOKEDFPNNF_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList nOOKEDFPNNF_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 NOOKEDFPNNF = 3;</code>
      * @return A list containing the nOOKEDFPNNF.
@@ -193,9 +192,8 @@ public final class ObstacleModifyNotifyOuterClass extends com.google.protobuf.Ge
     private int nOOKEDFPNNFMemoizedSerializedSize = -1;
 
     public static final int REMOVE_OBSTACLE_IDS_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList removeObstacleIds_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList removeObstacleIds_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 remove_obstacle_ids = 4;</code>
      * @return A list containing the removeObstacleIds.
@@ -223,9 +221,8 @@ public final class ObstacleModifyNotifyOuterClass extends com.google.protobuf.Ge
     private int removeObstacleIdsMemoizedSerializedSize = -1;
 
     public static final int KHOKAAFAHPB_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList kHOKAAFAHPB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList kHOKAAFAHPB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 KHOKAAFAHPB = 6;</code>
      * @return A list containing the kHOKAAFAHPB.
@@ -264,8 +261,8 @@ public final class ObstacleModifyNotifyOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int ADD_OBSTACLES_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo> addObstacles_ =
-        emptyList(emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo> addObstacles_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo.class);
     /**
      * <code>repeated .ObstacleInfo add_obstacles = 13;</code>
      */
@@ -611,12 +608,12 @@ public final class ObstacleModifyNotifyOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        nOOKEDFPNNF_ = emptyIntList();
-        removeObstacleIds_ = emptyIntList();
-        kHOKAAFAHPB_ = emptyIntList();
+        nOOKEDFPNNF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        removeObstacleIds_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        kHOKAAFAHPB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         sceneId_ = 0;
         if (addObstaclesBuilder_ == null) {
-          addObstacles_ = emptyList(emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo.class);
+          addObstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo.class);
         } else {
           addObstacles_ = null;
           addObstaclesBuilder_.clear();
@@ -677,7 +674,7 @@ public final class ObstacleModifyNotifyOuterClass extends com.google.protobuf.Ge
           addObstacles_.makeImmutable();
           result.addObstacles_ = addObstacles_;
         } else {
-          result.addObstacles_ = addObstaclesBuilder_.buildProtobufList();
+          result.addObstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(addObstaclesBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -870,10 +867,10 @@ public final class ObstacleModifyNotifyOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList nOOKEDFPNNF_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList nOOKEDFPNNF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureNOOKEDFPNNFIsMutable(int capacity) {
         if (!nOOKEDFPNNF_.isModifiable()) {
-          nOOKEDFPNNF_ = makeMutableCopy(nOOKEDFPNNF_, capacity);
+          nOOKEDFPNNF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nOOKEDFPNNF_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -948,16 +945,16 @@ public final class ObstacleModifyNotifyOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearNOOKEDFPNNF() {
-        nOOKEDFPNNF_ = emptyIntList();
+        nOOKEDFPNNF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList removeObstacleIds_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList removeObstacleIds_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureRemoveObstacleIdsIsMutable(int capacity) {
         if (!removeObstacleIds_.isModifiable()) {
-          removeObstacleIds_ = makeMutableCopy(removeObstacleIds_, capacity);
+          removeObstacleIds_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(removeObstacleIds_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1032,16 +1029,16 @@ public final class ObstacleModifyNotifyOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearRemoveObstacleIds() {
-        removeObstacleIds_ = emptyIntList();
+        removeObstacleIds_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList kHOKAAFAHPB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList kHOKAAFAHPB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureKHOKAAFAHPBIsMutable(int capacity) {
         if (!kHOKAAFAHPB_.isModifiable()) {
-          kHOKAAFAHPB_ = makeMutableCopy(kHOKAAFAHPB_, capacity);
+          kHOKAAFAHPB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kHOKAAFAHPB_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1116,7 +1113,7 @@ public final class ObstacleModifyNotifyOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearKHOKAAFAHPB() {
-        kHOKAAFAHPB_ = emptyIntList();
+        kHOKAAFAHPB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
@@ -1154,11 +1151,11 @@ public final class ObstacleModifyNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo> addObstacles_ =
-          emptyList(emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo> addObstacles_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo.class);
       private void ensureAddObstaclesIsMutable() {
         if (!addObstacles_.isModifiable()) {
-          addObstacles_ = makeMutableCopy(addObstacles_);
+          addObstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(addObstacles_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1276,7 +1273,7 @@ public final class ObstacleModifyNotifyOuterClass extends com.google.protobuf.Ge
       public Builder addAllAddObstacles(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo> values) {
         if (addObstaclesBuilder_ == null) {
-          addObstacles_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          addObstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               addObstacles_, values);
         } else {
           addObstaclesBuilder_.addAllMessages(values);
@@ -1292,7 +1289,7 @@ public final class ObstacleModifyNotifyOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearAddObstacles() {
         if (addObstaclesBuilder_ == null) {
-          addObstacles_ = emptyList(emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo.class);
+          addObstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo.class);
         } else {
           addObstaclesBuilder_.clear();
         }

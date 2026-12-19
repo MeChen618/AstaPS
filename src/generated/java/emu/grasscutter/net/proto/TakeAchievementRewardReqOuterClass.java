@@ -73,7 +73,7 @@ public final class TakeAchievementRewardReqOuterClass extends com.google.protobu
       super(builder);
     }
     private TakeAchievementRewardReq() {
-      idList_ = emptyIntList();
+      idList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class TakeAchievementRewardReqOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int ID_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList idList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList idList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 id_list = 5;</code>
      * @return A list containing the idList.
@@ -341,7 +340,7 @@ public final class TakeAchievementRewardReqOuterClass extends com.google.protobu
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        idList_ = emptyIntList();
+        idList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class TakeAchievementRewardReqOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList idList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList idList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureIdListIsMutable(int capacity) {
         if (!idList_.isModifiable()) {
-          idList_ = makeMutableCopy(idList_, capacity);
+          idList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(idList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class TakeAchievementRewardReqOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearIdList() {
-        idList_ = emptyIntList();
+        idList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

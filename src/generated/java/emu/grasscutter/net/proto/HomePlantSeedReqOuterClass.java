@@ -85,7 +85,7 @@ public final class HomePlantSeedReqOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private HomePlantSeedReq() {
-      seedIdList_ = emptyIntList();
+      seedIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -130,9 +130,8 @@ public final class HomePlantSeedReqOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int SEED_ID_LIST_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList seedIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList seedIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 seed_id_list = 10;</code>
      * @return A list containing the seedIdList.
@@ -399,7 +398,7 @@ public final class HomePlantSeedReqOuterClass extends com.google.protobuf.Genera
         bitField0_ = 0;
         index_ = 0;
         fieldGuid_ = 0;
-        seedIdList_ = emptyIntList();
+        seedIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -610,10 +609,10 @@ public final class HomePlantSeedReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList seedIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList seedIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSeedIdListIsMutable(int capacity) {
         if (!seedIdList_.isModifiable()) {
-          seedIdList_ = makeMutableCopy(seedIdList_, capacity);
+          seedIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(seedIdList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -688,7 +687,7 @@ public final class HomePlantSeedReqOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearSeedIdList() {
-        seedIdList_ = emptyIntList();
+        seedIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

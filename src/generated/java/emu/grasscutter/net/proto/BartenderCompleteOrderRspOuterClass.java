@@ -99,7 +99,7 @@ public final class BartenderCompleteOrderRspOuterClass extends com.google.protob
       super(builder);
     }
     private BartenderCompleteOrderRsp() {
-      affixList_ = emptyIntList();
+      affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -155,9 +155,8 @@ public final class BartenderCompleteOrderRspOuterClass extends com.google.protob
     }
 
     public static final int AFFIX_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList affixList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList affixList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 affix_list = 4;</code>
      * @return A list containing the affixList.
@@ -477,7 +476,7 @@ public final class BartenderCompleteOrderRspOuterClass extends com.google.protob
         retcode_ = 0;
         questId_ = 0;
         formulaId_ = 0;
-        affixList_ = emptyIntList();
+        affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         finishOrderId_ = 0;
         isNew_ = false;
         return this;
@@ -758,10 +757,10 @@ public final class BartenderCompleteOrderRspOuterClass extends com.google.protob
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList affixList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAffixListIsMutable(int capacity) {
         if (!affixList_.isModifiable()) {
-          affixList_ = makeMutableCopy(affixList_, capacity);
+          affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(affixList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -836,7 +835,7 @@ public final class BartenderCompleteOrderRspOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearAffixList() {
-        affixList_ = emptyIntList();
+        affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

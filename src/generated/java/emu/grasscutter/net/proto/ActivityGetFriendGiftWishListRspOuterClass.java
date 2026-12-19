@@ -92,7 +92,7 @@ public final class ActivityGetFriendGiftWishListRspOuterClass extends com.google
       super(builder);
     }
     private ActivityGetFriendGiftWishListRsp() {
-      friendGiftWishList_ = emptyList(emu.grasscutter.net.proto.ActivityFriendGiftWishDataOuterClass.ActivityFriendGiftWishData.class);
+      friendGiftWishList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityFriendGiftWishDataOuterClass.ActivityFriendGiftWishData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -126,8 +126,8 @@ public final class ActivityGetFriendGiftWishListRspOuterClass extends com.google
     }
 
     public static final int FRIEND_GIFT_WISH_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ActivityFriendGiftWishDataOuterClass.ActivityFriendGiftWishData> friendGiftWishList_ =
-        emptyList(emu.grasscutter.net.proto.ActivityFriendGiftWishDataOuterClass.ActivityFriendGiftWishData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ActivityFriendGiftWishDataOuterClass.ActivityFriendGiftWishData> friendGiftWishList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityFriendGiftWishDataOuterClass.ActivityFriendGiftWishData.class);
     /**
      * <code>repeated .ActivityFriendGiftWishData friend_gift_wish_list = 9;</code>
      */
@@ -415,7 +415,7 @@ public final class ActivityGetFriendGiftWishListRspOuterClass extends com.google
         bitField0_ = 0;
         retcode_ = 0;
         if (friendGiftWishListBuilder_ == null) {
-          friendGiftWishList_ = emptyList(emu.grasscutter.net.proto.ActivityFriendGiftWishDataOuterClass.ActivityFriendGiftWishData.class);
+          friendGiftWishList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityFriendGiftWishDataOuterClass.ActivityFriendGiftWishData.class);
         } else {
           friendGiftWishList_ = null;
           friendGiftWishListBuilder_.clear();
@@ -465,7 +465,7 @@ public final class ActivityGetFriendGiftWishListRspOuterClass extends com.google
           friendGiftWishList_.makeImmutable();
           result.friendGiftWishList_ = friendGiftWishList_;
         } else {
-          result.friendGiftWishList_ = friendGiftWishListBuilder_.buildProtobufList();
+          result.friendGiftWishList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(friendGiftWishListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -618,11 +618,11 @@ public final class ActivityGetFriendGiftWishListRspOuterClass extends com.google
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ActivityFriendGiftWishDataOuterClass.ActivityFriendGiftWishData> friendGiftWishList_ =
-          emptyList(emu.grasscutter.net.proto.ActivityFriendGiftWishDataOuterClass.ActivityFriendGiftWishData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ActivityFriendGiftWishDataOuterClass.ActivityFriendGiftWishData> friendGiftWishList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityFriendGiftWishDataOuterClass.ActivityFriendGiftWishData.class);
       private void ensureFriendGiftWishListIsMutable() {
         if (!friendGiftWishList_.isModifiable()) {
-          friendGiftWishList_ = makeMutableCopy(friendGiftWishList_);
+          friendGiftWishList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(friendGiftWishList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -740,7 +740,7 @@ public final class ActivityGetFriendGiftWishListRspOuterClass extends com.google
       public Builder addAllFriendGiftWishList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ActivityFriendGiftWishDataOuterClass.ActivityFriendGiftWishData> values) {
         if (friendGiftWishListBuilder_ == null) {
-          friendGiftWishList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          friendGiftWishList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               friendGiftWishList_, values);
         } else {
           friendGiftWishListBuilder_.addAllMessages(values);
@@ -756,7 +756,7 @@ public final class ActivityGetFriendGiftWishListRspOuterClass extends com.google
        */
       public Builder clearFriendGiftWishList() {
         if (friendGiftWishListBuilder_ == null) {
-          friendGiftWishList_ = emptyList(emu.grasscutter.net.proto.ActivityFriendGiftWishDataOuterClass.ActivityFriendGiftWishData.class);
+          friendGiftWishList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityFriendGiftWishDataOuterClass.ActivityFriendGiftWishData.class);
         } else {
           friendGiftWishListBuilder_.clear();
         }

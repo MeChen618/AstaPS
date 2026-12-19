@@ -109,8 +109,8 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
       super(builder);
     }
     private CoopDataNotify() {
-      chapterList_ = emptyList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.class);
-      viewedChapterList_ = emptyIntList();
+      chapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.class);
+      viewedChapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -144,8 +144,8 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
     }
 
     public static final int CHAPTER_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter> chapterList_ =
-        emptyList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter> chapterList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.class);
     /**
      * <code>repeated .CoopChapter chapter_list = 5;</code>
      */
@@ -206,9 +206,8 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
     }
 
     public static final int VIEWED_CHAPTER_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList viewedChapterList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList viewedChapterList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 viewed_chapter_list = 15;</code>
      * @return A list containing the viewedChapterList.
@@ -492,14 +491,14 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         bitField0_ = 0;
         curCoopPoint_ = 0;
         if (chapterListBuilder_ == null) {
-          chapterList_ = emptyList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.class);
+          chapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.class);
         } else {
           chapterList_ = null;
           chapterListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
         isHaveProgress_ = false;
-        viewedChapterList_ = emptyIntList();
+        viewedChapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -543,7 +542,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
           chapterList_.makeImmutable();
           result.chapterList_ = chapterList_;
         } else {
-          result.chapterList_ = chapterListBuilder_.buildProtobufList();
+          result.chapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(chapterListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -728,11 +727,11 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter> chapterList_ =
-          emptyList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter> chapterList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.class);
       private void ensureChapterListIsMutable() {
         if (!chapterList_.isModifiable()) {
-          chapterList_ = makeMutableCopy(chapterList_);
+          chapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(chapterList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -850,7 +849,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
       public Builder addAllChapterList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter> values) {
         if (chapterListBuilder_ == null) {
-          chapterList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          chapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               chapterList_, values);
         } else {
           chapterListBuilder_.addAllMessages(values);
@@ -866,7 +865,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
        */
       public Builder clearChapterList() {
         if (chapterListBuilder_ == null) {
-          chapterList_ = emptyList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.class);
+          chapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.class);
         } else {
           chapterListBuilder_.clear();
         }
@@ -994,10 +993,10 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList viewedChapterList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList viewedChapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureViewedChapterListIsMutable(int capacity) {
         if (!viewedChapterList_.isModifiable()) {
-          viewedChapterList_ = makeMutableCopy(viewedChapterList_, capacity);
+          viewedChapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(viewedChapterList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1072,7 +1071,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearViewedChapterList() {
-        viewedChapterList_ = emptyIntList();
+        viewedChapterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

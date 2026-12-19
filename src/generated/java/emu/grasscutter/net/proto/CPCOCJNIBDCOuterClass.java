@@ -82,7 +82,7 @@ public final class CPCOCJNIBDCOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private CPCOCJNIBDC() {
-      oFBEGOICLJL_ = emptyList(emu.grasscutter.net.proto.NALCDMOJGLOOuterClass.NALCDMOJGLO.class);
+      oFBEGOICLJL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NALCDMOJGLOOuterClass.NALCDMOJGLO.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -105,8 +105,8 @@ public final class CPCOCJNIBDCOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int OFBEGOICLJL_FIELD_NUMBER = 14;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.NALCDMOJGLOOuterClass.NALCDMOJGLO> oFBEGOICLJL_ =
-        emptyList(emu.grasscutter.net.proto.NALCDMOJGLOOuterClass.NALCDMOJGLO.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.NALCDMOJGLOOuterClass.NALCDMOJGLO> oFBEGOICLJL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NALCDMOJGLOOuterClass.NALCDMOJGLO.class);
     /**
      * <code>repeated .NALCDMOJGLO OFBEGOICLJL = 14;</code>
      */
@@ -378,7 +378,7 @@ public final class CPCOCJNIBDCOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         if (oFBEGOICLJLBuilder_ == null) {
-          oFBEGOICLJL_ = emptyList(emu.grasscutter.net.proto.NALCDMOJGLOOuterClass.NALCDMOJGLO.class);
+          oFBEGOICLJL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NALCDMOJGLOOuterClass.NALCDMOJGLO.class);
         } else {
           oFBEGOICLJL_ = null;
           oFBEGOICLJLBuilder_.clear();
@@ -424,7 +424,7 @@ public final class CPCOCJNIBDCOuterClass extends com.google.protobuf.GeneratedFi
           oFBEGOICLJL_.makeImmutable();
           result.oFBEGOICLJL_ = oFBEGOICLJL_;
         } else {
-          result.oFBEGOICLJL_ = oFBEGOICLJLBuilder_.buildProtobufList();
+          result.oFBEGOICLJL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oFBEGOICLJLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -537,11 +537,11 @@ public final class CPCOCJNIBDCOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.NALCDMOJGLOOuterClass.NALCDMOJGLO> oFBEGOICLJL_ =
-          emptyList(emu.grasscutter.net.proto.NALCDMOJGLOOuterClass.NALCDMOJGLO.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.NALCDMOJGLOOuterClass.NALCDMOJGLO> oFBEGOICLJL_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NALCDMOJGLOOuterClass.NALCDMOJGLO.class);
       private void ensureOFBEGOICLJLIsMutable() {
         if (!oFBEGOICLJL_.isModifiable()) {
-          oFBEGOICLJL_ = makeMutableCopy(oFBEGOICLJL_);
+          oFBEGOICLJL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oFBEGOICLJL_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -659,7 +659,7 @@ public final class CPCOCJNIBDCOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllOFBEGOICLJL(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.NALCDMOJGLOOuterClass.NALCDMOJGLO> values) {
         if (oFBEGOICLJLBuilder_ == null) {
-          oFBEGOICLJL_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          oFBEGOICLJL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               oFBEGOICLJL_, values);
         } else {
           oFBEGOICLJLBuilder_.addAllMessages(values);
@@ -675,7 +675,7 @@ public final class CPCOCJNIBDCOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearOFBEGOICLJL() {
         if (oFBEGOICLJLBuilder_ == null) {
-          oFBEGOICLJL_ = emptyList(emu.grasscutter.net.proto.NALCDMOJGLOOuterClass.NALCDMOJGLO.class);
+          oFBEGOICLJL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NALCDMOJGLOOuterClass.NALCDMOJGLO.class);
         } else {
           oFBEGOICLJLBuilder_.clear();
         }

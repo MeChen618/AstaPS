@@ -99,8 +99,8 @@ public final class DMPAECILEGJOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private DMPAECILEGJ() {
-      gKKMCLMBGPH_ = emptyList(emu.grasscutter.net.proto.LJDHBFNPBBKOuterClass.LJDHBFNPBBK.class);
-      cNEDJCMCBEA_ = emptyLongList();
+      gKKMCLMBGPH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LJDHBFNPBBKOuterClass.LJDHBFNPBBK.class);
+      cNEDJCMCBEA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -134,8 +134,8 @@ public final class DMPAECILEGJOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int GKKMCLMBGPH_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LJDHBFNPBBKOuterClass.LJDHBFNPBBK> gKKMCLMBGPH_ =
-        emptyList(emu.grasscutter.net.proto.LJDHBFNPBBKOuterClass.LJDHBFNPBBK.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LJDHBFNPBBKOuterClass.LJDHBFNPBBK> gKKMCLMBGPH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LJDHBFNPBBKOuterClass.LJDHBFNPBBK.class);
     /**
      * <code>repeated .LJDHBFNPBBK GKKMCLMBGPH = 2;</code>
      */
@@ -185,9 +185,8 @@ public final class DMPAECILEGJOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int CNEDJCMCBEA_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList cNEDJCMCBEA_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList cNEDJCMCBEA_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 CNEDJCMCBEA = 3;</code>
      * @return A list containing the cNEDJCMCBEA.
@@ -455,13 +454,13 @@ public final class DMPAECILEGJOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ = 0;
         playerUid_ = 0;
         if (gKKMCLMBGPHBuilder_ == null) {
-          gKKMCLMBGPH_ = emptyList(emu.grasscutter.net.proto.LJDHBFNPBBKOuterClass.LJDHBFNPBBK.class);
+          gKKMCLMBGPH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LJDHBFNPBBKOuterClass.LJDHBFNPBBK.class);
         } else {
           gKKMCLMBGPH_ = null;
           gKKMCLMBGPHBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
-        cNEDJCMCBEA_ = emptyLongList();
+        cNEDJCMCBEA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         return this;
       }
 
@@ -505,7 +504,7 @@ public final class DMPAECILEGJOuterClass extends com.google.protobuf.GeneratedFi
           gKKMCLMBGPH_.makeImmutable();
           result.gKKMCLMBGPH_ = gKKMCLMBGPH_;
         } else {
-          result.gKKMCLMBGPH_ = gKKMCLMBGPHBuilder_.buildProtobufList();
+          result.gKKMCLMBGPH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gKKMCLMBGPHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -678,11 +677,11 @@ public final class DMPAECILEGJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LJDHBFNPBBKOuterClass.LJDHBFNPBBK> gKKMCLMBGPH_ =
-          emptyList(emu.grasscutter.net.proto.LJDHBFNPBBKOuterClass.LJDHBFNPBBK.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LJDHBFNPBBKOuterClass.LJDHBFNPBBK> gKKMCLMBGPH_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LJDHBFNPBBKOuterClass.LJDHBFNPBBK.class);
       private void ensureGKKMCLMBGPHIsMutable() {
         if (!gKKMCLMBGPH_.isModifiable()) {
-          gKKMCLMBGPH_ = makeMutableCopy(gKKMCLMBGPH_);
+          gKKMCLMBGPH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gKKMCLMBGPH_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -800,7 +799,7 @@ public final class DMPAECILEGJOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllGKKMCLMBGPH(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LJDHBFNPBBKOuterClass.LJDHBFNPBBK> values) {
         if (gKKMCLMBGPHBuilder_ == null) {
-          gKKMCLMBGPH_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          gKKMCLMBGPH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               gKKMCLMBGPH_, values);
         } else {
           gKKMCLMBGPHBuilder_.addAllMessages(values);
@@ -816,7 +815,7 @@ public final class DMPAECILEGJOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearGKKMCLMBGPH() {
         if (gKKMCLMBGPHBuilder_ == null) {
-          gKKMCLMBGPH_ = emptyList(emu.grasscutter.net.proto.LJDHBFNPBBKOuterClass.LJDHBFNPBBK.class);
+          gKKMCLMBGPH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LJDHBFNPBBKOuterClass.LJDHBFNPBBK.class);
         } else {
           gKKMCLMBGPHBuilder_.clear();
         }
@@ -912,10 +911,10 @@ public final class DMPAECILEGJOuterClass extends com.google.protobuf.GeneratedFi
         return gKKMCLMBGPHBuilder_;
       }
 
-      private com.google.protobuf.Internal.LongList cNEDJCMCBEA_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList cNEDJCMCBEA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureCNEDJCMCBEAIsMutable(int capacity) {
         if (!cNEDJCMCBEA_.isModifiable()) {
-          cNEDJCMCBEA_ = makeMutableCopy(cNEDJCMCBEA_, capacity);
+          cNEDJCMCBEA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cNEDJCMCBEA_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -990,7 +989,7 @@ public final class DMPAECILEGJOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearCNEDJCMCBEA() {
-        cNEDJCMCBEA_ = emptyLongList();
+        cNEDJCMCBEA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

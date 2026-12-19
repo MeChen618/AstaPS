@@ -69,7 +69,7 @@ public final class BrickBreakerSelectSkillReqOuterClass extends com.google.proto
       super(builder);
     }
     private BrickBreakerSelectSkillReq() {
-      skillId_ = emptyIntList();
+      skillId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -92,9 +92,8 @@ public final class BrickBreakerSelectSkillReqOuterClass extends com.google.proto
 
     private int bitField0_;
     public static final int SKILL_ID_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList skillId_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList skillId_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 skill_id = 1;</code>
      * @return A list containing the skillId.
@@ -333,7 +332,7 @@ public final class BrickBreakerSelectSkillReqOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        skillId_ = emptyIntList();
+        skillId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -456,10 +455,10 @@ public final class BrickBreakerSelectSkillReqOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList skillId_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList skillId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSkillIdIsMutable(int capacity) {
         if (!skillId_.isModifiable()) {
-          skillId_ = makeMutableCopy(skillId_, capacity);
+          skillId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(skillId_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -534,7 +533,7 @@ public final class BrickBreakerSelectSkillReqOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearSkillId() {
-        skillId_ = emptyIntList();
+        skillId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

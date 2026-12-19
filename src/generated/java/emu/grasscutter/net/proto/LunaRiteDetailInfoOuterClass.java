@@ -100,8 +100,8 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private LunaRiteDetailInfo() {
-      areaInfoList_ = emptyList(emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo.class);
-      hintPoint_ = emptyList(emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.class);
+      areaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo.class);
+      hintPoint_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -124,8 +124,8 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
 
     private int bitField0_;
     public static final int AREA_INFO_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo> areaInfoList_ =
-        emptyList(emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo> areaInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo.class);
     /**
      * <code>repeated .LunaRiteAreaInfo area_info_list = 1;</code>
      */
@@ -175,8 +175,8 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int HINT_POINT_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint> hintPoint_ =
-        emptyList(emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint> hintPoint_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.class);
     /**
      * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
      */
@@ -442,14 +442,14 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
         super.clear();
         bitField0_ = 0;
         if (areaInfoListBuilder_ == null) {
-          areaInfoList_ = emptyList(emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo.class);
+          areaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo.class);
         } else {
           areaInfoList_ = null;
           areaInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         if (hintPointBuilder_ == null) {
-          hintPoint_ = emptyList(emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.class);
+          hintPoint_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.class);
         } else {
           hintPoint_ = null;
           hintPointBuilder_.clear();
@@ -494,7 +494,7 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
           areaInfoList_.makeImmutable();
           result.areaInfoList_ = areaInfoList_;
         } else {
-          result.areaInfoList_ = areaInfoListBuilder_.buildProtobufList();
+          result.areaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(areaInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
           hintPoint_.makeImmutable();
           result.hintPoint_ = hintPoint_;
         } else {
-          result.hintPoint_ = hintPointBuilder_.buildProtobufList();
+          result.hintPoint_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hintPointBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -645,11 +645,11 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo> areaInfoList_ =
-          emptyList(emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo> areaInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo.class);
       private void ensureAreaInfoListIsMutable() {
         if (!areaInfoList_.isModifiable()) {
-          areaInfoList_ = makeMutableCopy(areaInfoList_);
+          areaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(areaInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -767,7 +767,7 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
       public Builder addAllAreaInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo> values) {
         if (areaInfoListBuilder_ == null) {
-          areaInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          areaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               areaInfoList_, values);
         } else {
           areaInfoListBuilder_.addAllMessages(values);
@@ -783,7 +783,7 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearAreaInfoList() {
         if (areaInfoListBuilder_ == null) {
-          areaInfoList_ = emptyList(emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo.class);
+          areaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo.class);
         } else {
           areaInfoListBuilder_.clear();
         }
@@ -879,11 +879,11 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
         return areaInfoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint> hintPoint_ =
-          emptyList(emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint> hintPoint_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.class);
       private void ensureHintPointIsMutable() {
         if (!hintPoint_.isModifiable()) {
-          hintPoint_ = makeMutableCopy(hintPoint_);
+          hintPoint_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hintPoint_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1001,7 +1001,7 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
       public Builder addAllHintPoint(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint> values) {
         if (hintPointBuilder_ == null) {
-          hintPoint_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          hintPoint_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               hintPoint_, values);
         } else {
           hintPointBuilder_.addAllMessages(values);
@@ -1017,7 +1017,7 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearHintPoint() {
         if (hintPointBuilder_ == null) {
-          hintPoint_ = emptyList(emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.class);
+          hintPoint_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.class);
         } else {
           hintPointBuilder_.clear();
         }

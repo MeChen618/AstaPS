@@ -88,7 +88,7 @@ public final class ChessEntranceInfoOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private ChessEntranceInfo() {
-      monsterInfoList_ = emptyList(emu.grasscutter.net.proto.ChessMonsterInfoOuterClass.ChessMonsterInfo.class);
+      monsterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChessMonsterInfoOuterClass.ChessMonsterInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -122,8 +122,8 @@ public final class ChessEntranceInfoOuterClass extends com.google.protobuf.Gener
     }
 
     public static final int MONSTER_INFO_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChessMonsterInfoOuterClass.ChessMonsterInfo> monsterInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ChessMonsterInfoOuterClass.ChessMonsterInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChessMonsterInfoOuterClass.ChessMonsterInfo> monsterInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChessMonsterInfoOuterClass.ChessMonsterInfo.class);
     /**
      * <code>repeated .ChessMonsterInfo monster_info_list = 2;</code>
      */
@@ -407,7 +407,7 @@ public final class ChessEntranceInfoOuterClass extends com.google.protobuf.Gener
         bitField0_ = 0;
         entranceIndex_ = 0;
         if (monsterInfoListBuilder_ == null) {
-          monsterInfoList_ = emptyList(emu.grasscutter.net.proto.ChessMonsterInfoOuterClass.ChessMonsterInfo.class);
+          monsterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChessMonsterInfoOuterClass.ChessMonsterInfo.class);
         } else {
           monsterInfoList_ = null;
           monsterInfoListBuilder_.clear();
@@ -457,7 +457,7 @@ public final class ChessEntranceInfoOuterClass extends com.google.protobuf.Gener
           monsterInfoList_.makeImmutable();
           result.monsterInfoList_ = monsterInfoList_;
         } else {
-          result.monsterInfoList_ = monsterInfoListBuilder_.buildProtobufList();
+          result.monsterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(monsterInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -610,11 +610,11 @@ public final class ChessEntranceInfoOuterClass extends com.google.protobuf.Gener
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChessMonsterInfoOuterClass.ChessMonsterInfo> monsterInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ChessMonsterInfoOuterClass.ChessMonsterInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChessMonsterInfoOuterClass.ChessMonsterInfo> monsterInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChessMonsterInfoOuterClass.ChessMonsterInfo.class);
       private void ensureMonsterInfoListIsMutable() {
         if (!monsterInfoList_.isModifiable()) {
-          monsterInfoList_ = makeMutableCopy(monsterInfoList_);
+          monsterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(monsterInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -732,7 +732,7 @@ public final class ChessEntranceInfoOuterClass extends com.google.protobuf.Gener
       public Builder addAllMonsterInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ChessMonsterInfoOuterClass.ChessMonsterInfo> values) {
         if (monsterInfoListBuilder_ == null) {
-          monsterInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          monsterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               monsterInfoList_, values);
         } else {
           monsterInfoListBuilder_.addAllMessages(values);
@@ -748,7 +748,7 @@ public final class ChessEntranceInfoOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearMonsterInfoList() {
         if (monsterInfoListBuilder_ == null) {
-          monsterInfoList_ = emptyList(emu.grasscutter.net.proto.ChessMonsterInfoOuterClass.ChessMonsterInfo.class);
+          monsterInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChessMonsterInfoOuterClass.ChessMonsterInfo.class);
         } else {
           monsterInfoListBuilder_.clear();
         }

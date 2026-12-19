@@ -85,7 +85,7 @@ public final class SceneWeatherForcastRspOuterClass extends com.google.protobuf.
       super(builder);
     }
     private SceneWeatherForcastRsp() {
-      forcastClimateList_ = emptyIntList();
+      forcastClimateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -108,9 +108,8 @@ public final class SceneWeatherForcastRspOuterClass extends com.google.protobuf.
 
     private int bitField0_;
     public static final int FORCAST_CLIMATE_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList forcastClimateList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList forcastClimateList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 forcast_climate_list = 5;</code>
      * @return A list containing the forcastClimateList.
@@ -398,7 +397,7 @@ public final class SceneWeatherForcastRspOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        forcastClimateList_ = emptyIntList();
+        forcastClimateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         retcode_ = 0;
         nextClimateTime_ = 0L;
         return this;
@@ -547,10 +546,10 @@ public final class SceneWeatherForcastRspOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList forcastClimateList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList forcastClimateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureForcastClimateListIsMutable(int capacity) {
         if (!forcastClimateList_.isModifiable()) {
-          forcastClimateList_ = makeMutableCopy(forcastClimateList_, capacity);
+          forcastClimateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(forcastClimateList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -625,7 +624,7 @@ public final class SceneWeatherForcastRspOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearForcastClimateList() {
-        forcastClimateList_ = emptyIntList();
+        forcastClimateList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

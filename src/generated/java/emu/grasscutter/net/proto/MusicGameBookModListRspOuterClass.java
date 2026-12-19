@@ -79,7 +79,7 @@ public final class MusicGameBookModListRspOuterClass extends com.google.protobuf
       super(builder);
     }
     private MusicGameBookModListRsp() {
-      gEFGNJNPBDE_ = emptyIntList();
+      gEFGNJNPBDE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -113,9 +113,8 @@ public final class MusicGameBookModListRspOuterClass extends com.google.protobuf
     }
 
     public static final int GEFGNJNPBDE_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gEFGNJNPBDE_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gEFGNJNPBDE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 GEFGNJNPBDE = 3;</code>
      * @return A list containing the gEFGNJNPBDE.
@@ -370,7 +369,7 @@ public final class MusicGameBookModListRspOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         retcode_ = 0;
-        gEFGNJNPBDE_ = emptyIntList();
+        gEFGNJNPBDE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -537,10 +536,10 @@ public final class MusicGameBookModListRspOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList gEFGNJNPBDE_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gEFGNJNPBDE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGEFGNJNPBDEIsMutable(int capacity) {
         if (!gEFGNJNPBDE_.isModifiable()) {
-          gEFGNJNPBDE_ = makeMutableCopy(gEFGNJNPBDE_, capacity);
+          gEFGNJNPBDE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gEFGNJNPBDE_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -615,7 +614,7 @@ public final class MusicGameBookModListRspOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearGEFGNJNPBDE() {
-        gEFGNJNPBDE_ = emptyIntList();
+        gEFGNJNPBDE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

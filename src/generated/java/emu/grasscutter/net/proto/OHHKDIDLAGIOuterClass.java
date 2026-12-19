@@ -82,7 +82,7 @@ public final class OHHKDIDLAGIOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private OHHKDIDLAGI() {
-      nodeList_ = emptyList(emu.grasscutter.net.proto.BeyondBattleShopEventNodeOuterClass.BeyondBattleShopEventNode.class);
+      nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBattleShopEventNodeOuterClass.BeyondBattleShopEventNode.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class OHHKDIDLAGIOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int NODE_LIST_FIELD_NUMBER = 14;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondBattleShopEventNodeOuterClass.BeyondBattleShopEventNode> nodeList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondBattleShopEventNodeOuterClass.BeyondBattleShopEventNode.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondBattleShopEventNodeOuterClass.BeyondBattleShopEventNode> nodeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBattleShopEventNodeOuterClass.BeyondBattleShopEventNode.class);
     /**
      * <code>repeated .BeyondBattleShopEventNode node_list = 14;</code>
      */
@@ -379,7 +379,7 @@ public final class OHHKDIDLAGIOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ = 0;
         routeId_ = 0;
         if (nodeListBuilder_ == null) {
-          nodeList_ = emptyList(emu.grasscutter.net.proto.BeyondBattleShopEventNodeOuterClass.BeyondBattleShopEventNode.class);
+          nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBattleShopEventNodeOuterClass.BeyondBattleShopEventNode.class);
         } else {
           nodeList_ = null;
           nodeListBuilder_.clear();
@@ -428,7 +428,7 @@ public final class OHHKDIDLAGIOuterClass extends com.google.protobuf.GeneratedFi
           nodeList_.makeImmutable();
           result.nodeList_ = nodeList_;
         } else {
-          result.nodeList_ = nodeListBuilder_.buildProtobufList();
+          result.nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nodeListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -569,11 +569,11 @@ public final class OHHKDIDLAGIOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondBattleShopEventNodeOuterClass.BeyondBattleShopEventNode> nodeList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondBattleShopEventNodeOuterClass.BeyondBattleShopEventNode.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondBattleShopEventNodeOuterClass.BeyondBattleShopEventNode> nodeList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBattleShopEventNodeOuterClass.BeyondBattleShopEventNode.class);
       private void ensureNodeListIsMutable() {
         if (!nodeList_.isModifiable()) {
-          nodeList_ = makeMutableCopy(nodeList_);
+          nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nodeList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -691,7 +691,7 @@ public final class OHHKDIDLAGIOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllNodeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondBattleShopEventNodeOuterClass.BeyondBattleShopEventNode> values) {
         if (nodeListBuilder_ == null) {
-          nodeList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               nodeList_, values);
         } else {
           nodeListBuilder_.addAllMessages(values);
@@ -707,7 +707,7 @@ public final class OHHKDIDLAGIOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearNodeList() {
         if (nodeListBuilder_ == null) {
-          nodeList_ = emptyList(emu.grasscutter.net.proto.BeyondBattleShopEventNodeOuterClass.BeyondBattleShopEventNode.class);
+          nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBattleShopEventNodeOuterClass.BeyondBattleShopEventNode.class);
         } else {
           nodeListBuilder_.clear();
         }

@@ -104,8 +104,8 @@ public final class BeyondPrivateHallBriefUpdateNotifyOuterClass extends com.goog
       super(builder);
     }
     private BeyondPrivateHallBriefUpdateNotify() {
-      cAOLGOCFLPE_ = emptyList(emu.grasscutter.net.proto.OKNNMDLMEJJOuterClass.OKNNMDLMEJJ.class);
-      slotList_ = emptyList(emu.grasscutter.net.proto.BeyondHallTemplateNameOuterClass.BeyondHallTemplateName.class);
+      cAOLGOCFLPE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OKNNMDLMEJJOuterClass.OKNNMDLMEJJ.class);
+      slotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondHallTemplateNameOuterClass.BeyondHallTemplateName.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -128,8 +128,8 @@ public final class BeyondPrivateHallBriefUpdateNotifyOuterClass extends com.goog
 
     private int bitField0_;
     public static final int CAOLGOCFLPE_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.OKNNMDLMEJJOuterClass.OKNNMDLMEJJ> cAOLGOCFLPE_ =
-        emptyList(emu.grasscutter.net.proto.OKNNMDLMEJJOuterClass.OKNNMDLMEJJ.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.OKNNMDLMEJJOuterClass.OKNNMDLMEJJ> cAOLGOCFLPE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OKNNMDLMEJJOuterClass.OKNNMDLMEJJ.class);
     /**
      * <code>repeated .OKNNMDLMEJJ CAOLGOCFLPE = 1;</code>
      */
@@ -179,8 +179,8 @@ public final class BeyondPrivateHallBriefUpdateNotifyOuterClass extends com.goog
     }
 
     public static final int SLOT_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondHallTemplateNameOuterClass.BeyondHallTemplateName> slotList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondHallTemplateNameOuterClass.BeyondHallTemplateName.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondHallTemplateNameOuterClass.BeyondHallTemplateName> slotList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondHallTemplateNameOuterClass.BeyondHallTemplateName.class);
     /**
      * <code>repeated .BeyondHallTemplateName slot_list = 5;</code>
      */
@@ -450,14 +450,14 @@ public final class BeyondPrivateHallBriefUpdateNotifyOuterClass extends com.goog
         super.clear();
         bitField0_ = 0;
         if (cAOLGOCFLPEBuilder_ == null) {
-          cAOLGOCFLPE_ = emptyList(emu.grasscutter.net.proto.OKNNMDLMEJJOuterClass.OKNNMDLMEJJ.class);
+          cAOLGOCFLPE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OKNNMDLMEJJOuterClass.OKNNMDLMEJJ.class);
         } else {
           cAOLGOCFLPE_ = null;
           cAOLGOCFLPEBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         if (slotListBuilder_ == null) {
-          slotList_ = emptyList(emu.grasscutter.net.proto.BeyondHallTemplateNameOuterClass.BeyondHallTemplateName.class);
+          slotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondHallTemplateNameOuterClass.BeyondHallTemplateName.class);
         } else {
           slotList_ = null;
           slotListBuilder_.clear();
@@ -502,7 +502,7 @@ public final class BeyondPrivateHallBriefUpdateNotifyOuterClass extends com.goog
           cAOLGOCFLPE_.makeImmutable();
           result.cAOLGOCFLPE_ = cAOLGOCFLPE_;
         } else {
-          result.cAOLGOCFLPE_ = cAOLGOCFLPEBuilder_.buildProtobufList();
+          result.cAOLGOCFLPE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cAOLGOCFLPEBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -510,7 +510,7 @@ public final class BeyondPrivateHallBriefUpdateNotifyOuterClass extends com.goog
           slotList_.makeImmutable();
           result.slotList_ = slotList_;
         } else {
-          result.slotList_ = slotListBuilder_.buildProtobufList();
+          result.slotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(slotListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -653,11 +653,11 @@ public final class BeyondPrivateHallBriefUpdateNotifyOuterClass extends com.goog
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.OKNNMDLMEJJOuterClass.OKNNMDLMEJJ> cAOLGOCFLPE_ =
-          emptyList(emu.grasscutter.net.proto.OKNNMDLMEJJOuterClass.OKNNMDLMEJJ.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.OKNNMDLMEJJOuterClass.OKNNMDLMEJJ> cAOLGOCFLPE_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OKNNMDLMEJJOuterClass.OKNNMDLMEJJ.class);
       private void ensureCAOLGOCFLPEIsMutable() {
         if (!cAOLGOCFLPE_.isModifiable()) {
-          cAOLGOCFLPE_ = makeMutableCopy(cAOLGOCFLPE_);
+          cAOLGOCFLPE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cAOLGOCFLPE_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -775,7 +775,7 @@ public final class BeyondPrivateHallBriefUpdateNotifyOuterClass extends com.goog
       public Builder addAllCAOLGOCFLPE(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.OKNNMDLMEJJOuterClass.OKNNMDLMEJJ> values) {
         if (cAOLGOCFLPEBuilder_ == null) {
-          cAOLGOCFLPE_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          cAOLGOCFLPE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               cAOLGOCFLPE_, values);
         } else {
           cAOLGOCFLPEBuilder_.addAllMessages(values);
@@ -791,7 +791,7 @@ public final class BeyondPrivateHallBriefUpdateNotifyOuterClass extends com.goog
        */
       public Builder clearCAOLGOCFLPE() {
         if (cAOLGOCFLPEBuilder_ == null) {
-          cAOLGOCFLPE_ = emptyList(emu.grasscutter.net.proto.OKNNMDLMEJJOuterClass.OKNNMDLMEJJ.class);
+          cAOLGOCFLPE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OKNNMDLMEJJOuterClass.OKNNMDLMEJJ.class);
         } else {
           cAOLGOCFLPEBuilder_.clear();
         }
@@ -887,11 +887,11 @@ public final class BeyondPrivateHallBriefUpdateNotifyOuterClass extends com.goog
         return cAOLGOCFLPEBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondHallTemplateNameOuterClass.BeyondHallTemplateName> slotList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondHallTemplateNameOuterClass.BeyondHallTemplateName.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondHallTemplateNameOuterClass.BeyondHallTemplateName> slotList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondHallTemplateNameOuterClass.BeyondHallTemplateName.class);
       private void ensureSlotListIsMutable() {
         if (!slotList_.isModifiable()) {
-          slotList_ = makeMutableCopy(slotList_);
+          slotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(slotList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1009,7 +1009,7 @@ public final class BeyondPrivateHallBriefUpdateNotifyOuterClass extends com.goog
       public Builder addAllSlotList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondHallTemplateNameOuterClass.BeyondHallTemplateName> values) {
         if (slotListBuilder_ == null) {
-          slotList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          slotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               slotList_, values);
         } else {
           slotListBuilder_.addAllMessages(values);
@@ -1025,7 +1025,7 @@ public final class BeyondPrivateHallBriefUpdateNotifyOuterClass extends com.goog
        */
       public Builder clearSlotList() {
         if (slotListBuilder_ == null) {
-          slotList_ = emptyList(emu.grasscutter.net.proto.BeyondHallTemplateNameOuterClass.BeyondHallTemplateName.class);
+          slotList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondHallTemplateNameOuterClass.BeyondHallTemplateName.class);
         } else {
           slotListBuilder_.clear();
         }

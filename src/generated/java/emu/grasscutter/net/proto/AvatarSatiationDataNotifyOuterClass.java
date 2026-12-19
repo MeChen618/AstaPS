@@ -80,7 +80,7 @@ public final class AvatarSatiationDataNotifyOuterClass extends com.google.protob
       super(builder);
     }
     private AvatarSatiationDataNotify() {
-      satiationDataList_ = emptyList(emu.grasscutter.net.proto.AvatarSatiationDataOuterClass.AvatarSatiationData.class);
+      satiationDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarSatiationDataOuterClass.AvatarSatiationData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class AvatarSatiationDataNotifyOuterClass extends com.google.protob
 
     private int bitField0_;
     public static final int SATIATION_DATA_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AvatarSatiationDataOuterClass.AvatarSatiationData> satiationDataList_ =
-        emptyList(emu.grasscutter.net.proto.AvatarSatiationDataOuterClass.AvatarSatiationData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AvatarSatiationDataOuterClass.AvatarSatiationData> satiationDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarSatiationDataOuterClass.AvatarSatiationData.class);
     /**
      * <code>repeated .AvatarSatiationData satiation_data_list = 2;</code>
      */
@@ -358,7 +358,7 @@ public final class AvatarSatiationDataNotifyOuterClass extends com.google.protob
         super.clear();
         bitField0_ = 0;
         if (satiationDataListBuilder_ == null) {
-          satiationDataList_ = emptyList(emu.grasscutter.net.proto.AvatarSatiationDataOuterClass.AvatarSatiationData.class);
+          satiationDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarSatiationDataOuterClass.AvatarSatiationData.class);
         } else {
           satiationDataList_ = null;
           satiationDataListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class AvatarSatiationDataNotifyOuterClass extends com.google.protob
           satiationDataList_.makeImmutable();
           result.satiationDataList_ = satiationDataList_;
         } else {
-          result.satiationDataList_ = satiationDataListBuilder_.buildProtobufList();
+          result.satiationDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(satiationDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class AvatarSatiationDataNotifyOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AvatarSatiationDataOuterClass.AvatarSatiationData> satiationDataList_ =
-          emptyList(emu.grasscutter.net.proto.AvatarSatiationDataOuterClass.AvatarSatiationData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AvatarSatiationDataOuterClass.AvatarSatiationData> satiationDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarSatiationDataOuterClass.AvatarSatiationData.class);
       private void ensureSatiationDataListIsMutable() {
         if (!satiationDataList_.isModifiable()) {
-          satiationDataList_ = makeMutableCopy(satiationDataList_);
+          satiationDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(satiationDataList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class AvatarSatiationDataNotifyOuterClass extends com.google.protob
       public Builder addAllSatiationDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AvatarSatiationDataOuterClass.AvatarSatiationData> values) {
         if (satiationDataListBuilder_ == null) {
-          satiationDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          satiationDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               satiationDataList_, values);
         } else {
           satiationDataListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class AvatarSatiationDataNotifyOuterClass extends com.google.protob
        */
       public Builder clearSatiationDataList() {
         if (satiationDataListBuilder_ == null) {
-          satiationDataList_ = emptyList(emu.grasscutter.net.proto.AvatarSatiationDataOuterClass.AvatarSatiationData.class);
+          satiationDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarSatiationDataOuterClass.AvatarSatiationData.class);
         } else {
           satiationDataListBuilder_.clear();
         }

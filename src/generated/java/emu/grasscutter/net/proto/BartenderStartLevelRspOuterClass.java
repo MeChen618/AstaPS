@@ -87,7 +87,7 @@ public final class BartenderStartLevelRspOuterClass extends com.google.protobuf.
       super(builder);
     }
     private BartenderStartLevelRsp() {
-      orderList_ = emptyIntList();
+      orderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -132,9 +132,8 @@ public final class BartenderStartLevelRspOuterClass extends com.google.protobuf.
     }
 
     public static final int ORDER_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList orderList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList orderList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 order_list = 3;</code>
      * @return A list containing the orderList.
@@ -419,7 +418,7 @@ public final class BartenderStartLevelRspOuterClass extends com.google.protobuf.
         bitField0_ = 0;
         retcode_ = 0;
         levelId_ = 0;
-        orderList_ = emptyIntList();
+        orderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         time_ = 0;
         return this;
       }
@@ -643,10 +642,10 @@ public final class BartenderStartLevelRspOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList orderList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList orderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureOrderListIsMutable(int capacity) {
         if (!orderList_.isModifiable()) {
-          orderList_ = makeMutableCopy(orderList_, capacity);
+          orderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(orderList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -721,7 +720,7 @@ public final class BartenderStartLevelRspOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearOrderList() {
-        orderList_ = emptyIntList();
+        orderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

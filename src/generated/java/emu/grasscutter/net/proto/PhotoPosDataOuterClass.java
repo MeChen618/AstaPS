@@ -108,7 +108,7 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
       super(builder);
     }
     private PhotoPosData() {
-      aBKGKANIDEJ_ = emptyIntList();
+      aBKGKANIDEJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -165,9 +165,8 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
     }
 
     public static final int ABKGKANIDEJ_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aBKGKANIDEJ_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList aBKGKANIDEJ_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 ABKGKANIDEJ = 3;</code>
      * @return A list containing the aBKGKANIDEJ.
@@ -523,7 +522,7 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
           centerBuilder_.dispose();
           centerBuilder_ = null;
         }
-        aBKGKANIDEJ_ = emptyIntList();
+        aBKGKANIDEJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         openTime_ = 0;
         isOpen_ = false;
         isView_ = false;
@@ -839,10 +838,10 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.IntList aBKGKANIDEJ_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList aBKGKANIDEJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureABKGKANIDEJIsMutable(int capacity) {
         if (!aBKGKANIDEJ_.isModifiable()) {
-          aBKGKANIDEJ_ = makeMutableCopy(aBKGKANIDEJ_, capacity);
+          aBKGKANIDEJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aBKGKANIDEJ_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -917,7 +916,7 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearABKGKANIDEJ() {
-        aBKGKANIDEJ_ = emptyIntList();
+        aBKGKANIDEJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

@@ -80,7 +80,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
       super(builder);
     }
     private ClientAbilitiesInitFinishCombineNotify() {
-      entityInvokeList_ = emptyList(emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.class);
+      entityInvokeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
 
     private int bitField0_;
     public static final int ENTITY_INVOKE_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry> entityInvokeList_ =
-        emptyList(emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry> entityInvokeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.class);
     /**
      * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
      */
@@ -358,7 +358,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
         super.clear();
         bitField0_ = 0;
         if (entityInvokeListBuilder_ == null) {
-          entityInvokeList_ = emptyList(emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.class);
+          entityInvokeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.class);
         } else {
           entityInvokeList_ = null;
           entityInvokeListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
           entityInvokeList_.makeImmutable();
           result.entityInvokeList_ = entityInvokeList_;
         } else {
-          result.entityInvokeList_ = entityInvokeListBuilder_.buildProtobufList();
+          result.entityInvokeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(entityInvokeListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry> entityInvokeList_ =
-          emptyList(emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry> entityInvokeList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.class);
       private void ensureEntityInvokeListIsMutable() {
         if (!entityInvokeList_.isModifiable()) {
-          entityInvokeList_ = makeMutableCopy(entityInvokeList_);
+          entityInvokeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(entityInvokeList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
       public Builder addAllEntityInvokeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry> values) {
         if (entityInvokeListBuilder_ == null) {
-          entityInvokeList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          entityInvokeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               entityInvokeList_, values);
         } else {
           entityInvokeListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
        */
       public Builder clearEntityInvokeList() {
         if (entityInvokeListBuilder_ == null) {
-          entityInvokeList_ = emptyList(emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.class);
+          entityInvokeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.class);
         } else {
           entityInvokeListBuilder_.clear();
         }

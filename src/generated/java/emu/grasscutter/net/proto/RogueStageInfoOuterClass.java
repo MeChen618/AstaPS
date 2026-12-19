@@ -169,7 +169,7 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
       super(builder);
     }
     private RogueStageInfo() {
-      runeRecordList_ = emptyList(emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord.class);
+      runeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -325,8 +325,8 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
     }
 
     public static final int RUNE_RECORD_LIST_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord> runeRecordList_ =
-        emptyList(emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord> runeRecordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord.class);
     /**
      * <code>repeated .RoguelikeRuneRecord rune_record_list = 13;</code>
      */
@@ -805,7 +805,7 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
         curLevel_ = 0;
         lDMJIHEIGIH_ = 0;
         if (runeRecordListBuilder_ == null) {
-          runeRecordList_ = emptyList(emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord.class);
+          runeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord.class);
         } else {
           runeRecordList_ = null;
           runeRecordListBuilder_.clear();
@@ -896,7 +896,7 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
           runeRecordList_.makeImmutable();
           result.runeRecordList_ = runeRecordList_;
         } else {
-          result.runeRecordList_ = runeRecordListBuilder_.buildProtobufList();
+          result.runeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(runeRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
@@ -1540,11 +1540,11 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord> runeRecordList_ =
-          emptyList(emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord> runeRecordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord.class);
       private void ensureRuneRecordListIsMutable() {
         if (!runeRecordList_.isModifiable()) {
-          runeRecordList_ = makeMutableCopy(runeRecordList_);
+          runeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(runeRecordList_);
         }
         bitField0_ |= 0x00000400;
       }
@@ -1662,7 +1662,7 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
       public Builder addAllRuneRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord> values) {
         if (runeRecordListBuilder_ == null) {
-          runeRecordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          runeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               runeRecordList_, values);
         } else {
           runeRecordListBuilder_.addAllMessages(values);
@@ -1678,7 +1678,7 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
        */
       public Builder clearRuneRecordList() {
         if (runeRecordListBuilder_ == null) {
-          runeRecordList_ = emptyList(emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord.class);
+          runeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord.class);
         } else {
           runeRecordListBuilder_.clear();
         }

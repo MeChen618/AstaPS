@@ -334,7 +334,7 @@ public final class BeyondLocalClientFogWeatherConfigDataOuterClass extends com.g
     private BeyondLocalClientFogWeatherConfigData() {
       oLINJPGDENH_ = 0;
       heightFogColor_ = 0;
-      kDCMFPEDGKP_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData.class);
+      kDCMFPEDGKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -876,8 +876,8 @@ public final class BeyondLocalClientFogWeatherConfigDataOuterClass extends com.g
     }
 
     public static final int KDCMFPEDGKP_FIELD_NUMBER = 501;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData> kDCMFPEDGKP_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData> kDCMFPEDGKP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData.class);
     /**
      * <code>repeated .BeyondLocalTimePointData KDCMFPEDGKP = 501;</code>
      */
@@ -1576,7 +1576,7 @@ public final class BeyondLocalClientFogWeatherConfigDataOuterClass extends com.g
         }
         isSwitchByTimeEditor_ = false;
         if (kDCMFPEDGKPBuilder_ == null) {
-          kDCMFPEDGKP_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData.class);
+          kDCMFPEDGKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData.class);
         } else {
           kDCMFPEDGKP_ = null;
           kDCMFPEDGKPBuilder_.clear();
@@ -1742,7 +1742,7 @@ public final class BeyondLocalClientFogWeatherConfigDataOuterClass extends com.g
           kDCMFPEDGKP_.makeImmutable();
           result.kDCMFPEDGKP_ = kDCMFPEDGKP_;
         } else {
-          result.kDCMFPEDGKP_ = kDCMFPEDGKPBuilder_.buildProtobufList();
+          result.kDCMFPEDGKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kDCMFPEDGKPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x04000000) != 0)) {
@@ -3845,11 +3845,11 @@ public final class BeyondLocalClientFogWeatherConfigDataOuterClass extends com.g
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData> kDCMFPEDGKP_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData> kDCMFPEDGKP_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData.class);
       private void ensureKDCMFPEDGKPIsMutable() {
         if (!kDCMFPEDGKP_.isModifiable()) {
-          kDCMFPEDGKP_ = makeMutableCopy(kDCMFPEDGKP_);
+          kDCMFPEDGKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kDCMFPEDGKP_);
         }
         bitField0_ |= 0x02000000;
       }
@@ -3967,7 +3967,7 @@ public final class BeyondLocalClientFogWeatherConfigDataOuterClass extends com.g
       public Builder addAllKDCMFPEDGKP(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData> values) {
         if (kDCMFPEDGKPBuilder_ == null) {
-          kDCMFPEDGKP_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          kDCMFPEDGKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               kDCMFPEDGKP_, values);
         } else {
           kDCMFPEDGKPBuilder_.addAllMessages(values);
@@ -3983,7 +3983,7 @@ public final class BeyondLocalClientFogWeatherConfigDataOuterClass extends com.g
        */
       public Builder clearKDCMFPEDGKP() {
         if (kDCMFPEDGKPBuilder_ == null) {
-          kDCMFPEDGKP_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData.class);
+          kDCMFPEDGKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData.class);
         } else {
           kDCMFPEDGKPBuilder_.clear();
         }

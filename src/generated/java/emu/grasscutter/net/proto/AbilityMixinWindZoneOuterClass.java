@@ -86,8 +86,8 @@ public final class AbilityMixinWindZoneOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private AbilityMixinWindZone() {
-      kKBFLHAKECO_ = emptyIntList();
-      bGADKAKNEKJ_ = emptyIntList();
+      kKBFLHAKECO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      bGADKAKNEKJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -110,9 +110,8 @@ public final class AbilityMixinWindZoneOuterClass extends com.google.protobuf.Ge
 
     private int bitField0_;
     public static final int KKBFLHAKECO_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList kKBFLHAKECO_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList kKBFLHAKECO_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 KKBFLHAKECO = 7;</code>
      * @return A list containing the kKBFLHAKECO.
@@ -140,9 +139,8 @@ public final class AbilityMixinWindZoneOuterClass extends com.google.protobuf.Ge
     private int kKBFLHAKECOMemoizedSerializedSize = -1;
 
     public static final int BGADKAKNEKJ_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList bGADKAKNEKJ_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList bGADKAKNEKJ_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 BGADKAKNEKJ = 11;</code>
      * @return A list containing the bGADKAKNEKJ.
@@ -408,8 +406,8 @@ public final class AbilityMixinWindZoneOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        kKBFLHAKECO_ = emptyIntList();
-        bGADKAKNEKJ_ = emptyIntList();
+        kKBFLHAKECO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        bGADKAKNEKJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -564,10 +562,10 @@ public final class AbilityMixinWindZoneOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList kKBFLHAKECO_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList kKBFLHAKECO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureKKBFLHAKECOIsMutable(int capacity) {
         if (!kKBFLHAKECO_.isModifiable()) {
-          kKBFLHAKECO_ = makeMutableCopy(kKBFLHAKECO_, capacity);
+          kKBFLHAKECO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kKBFLHAKECO_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -642,16 +640,16 @@ public final class AbilityMixinWindZoneOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearKKBFLHAKECO() {
-        kKBFLHAKECO_ = emptyIntList();
+        kKBFLHAKECO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList bGADKAKNEKJ_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList bGADKAKNEKJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureBGADKAKNEKJIsMutable(int capacity) {
         if (!bGADKAKNEKJ_.isModifiable()) {
-          bGADKAKNEKJ_ = makeMutableCopy(bGADKAKNEKJ_, capacity);
+          bGADKAKNEKJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bGADKAKNEKJ_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -726,7 +724,7 @@ public final class AbilityMixinWindZoneOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearBGADKAKNEKJ() {
-        bGADKAKNEKJ_ = emptyIntList();
+        bGADKAKNEKJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

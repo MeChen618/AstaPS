@@ -100,7 +100,7 @@ public final class BeyondChipTemplateConfigOuterClass extends com.google.protobu
       super(builder);
     }
     private BeyondChipTemplateConfig() {
-      gDGDBLJIBCP_ = emptyList(emu.grasscutter.net.proto.BeyondChipCustomEntryConfigOuterClass.BeyondChipCustomEntryConfig.class);
+      gDGDBLJIBCP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondChipCustomEntryConfigOuterClass.BeyondChipCustomEntryConfig.class);
       customChipDesc_ = "";
     }
 
@@ -135,8 +135,8 @@ public final class BeyondChipTemplateConfigOuterClass extends com.google.protobu
     }
 
     public static final int GDGDBLJIBCP_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondChipCustomEntryConfigOuterClass.BeyondChipCustomEntryConfig> gDGDBLJIBCP_ =
-        emptyList(emu.grasscutter.net.proto.BeyondChipCustomEntryConfigOuterClass.BeyondChipCustomEntryConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondChipCustomEntryConfigOuterClass.BeyondChipCustomEntryConfig> gDGDBLJIBCP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondChipCustomEntryConfigOuterClass.BeyondChipCustomEntryConfig.class);
     /**
      * <code>repeated .BeyondChipCustomEntryConfig GDGDBLJIBCP = 2;</code>
      */
@@ -470,7 +470,7 @@ public final class BeyondChipTemplateConfigOuterClass extends com.google.protobu
         bitField0_ = 0;
         isActive_ = false;
         if (gDGDBLJIBCPBuilder_ == null) {
-          gDGDBLJIBCP_ = emptyList(emu.grasscutter.net.proto.BeyondChipCustomEntryConfigOuterClass.BeyondChipCustomEntryConfig.class);
+          gDGDBLJIBCP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondChipCustomEntryConfigOuterClass.BeyondChipCustomEntryConfig.class);
         } else {
           gDGDBLJIBCP_ = null;
           gDGDBLJIBCPBuilder_.clear();
@@ -521,7 +521,7 @@ public final class BeyondChipTemplateConfigOuterClass extends com.google.protobu
           gDGDBLJIBCP_.makeImmutable();
           result.gDGDBLJIBCP_ = gDGDBLJIBCP_;
         } else {
-          result.gDGDBLJIBCP_ = gDGDBLJIBCPBuilder_.buildProtobufList();
+          result.gDGDBLJIBCP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gDGDBLJIBCPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -688,11 +688,11 @@ public final class BeyondChipTemplateConfigOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondChipCustomEntryConfigOuterClass.BeyondChipCustomEntryConfig> gDGDBLJIBCP_ =
-          emptyList(emu.grasscutter.net.proto.BeyondChipCustomEntryConfigOuterClass.BeyondChipCustomEntryConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondChipCustomEntryConfigOuterClass.BeyondChipCustomEntryConfig> gDGDBLJIBCP_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondChipCustomEntryConfigOuterClass.BeyondChipCustomEntryConfig.class);
       private void ensureGDGDBLJIBCPIsMutable() {
         if (!gDGDBLJIBCP_.isModifiable()) {
-          gDGDBLJIBCP_ = makeMutableCopy(gDGDBLJIBCP_);
+          gDGDBLJIBCP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gDGDBLJIBCP_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -810,7 +810,7 @@ public final class BeyondChipTemplateConfigOuterClass extends com.google.protobu
       public Builder addAllGDGDBLJIBCP(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondChipCustomEntryConfigOuterClass.BeyondChipCustomEntryConfig> values) {
         if (gDGDBLJIBCPBuilder_ == null) {
-          gDGDBLJIBCP_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          gDGDBLJIBCP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               gDGDBLJIBCP_, values);
         } else {
           gDGDBLJIBCPBuilder_.addAllMessages(values);
@@ -826,7 +826,7 @@ public final class BeyondChipTemplateConfigOuterClass extends com.google.protobu
        */
       public Builder clearGDGDBLJIBCP() {
         if (gDGDBLJIBCPBuilder_ == null) {
-          gDGDBLJIBCP_ = emptyList(emu.grasscutter.net.proto.BeyondChipCustomEntryConfigOuterClass.BeyondChipCustomEntryConfig.class);
+          gDGDBLJIBCP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondChipCustomEntryConfigOuterClass.BeyondChipCustomEntryConfig.class);
         } else {
           gDGDBLJIBCPBuilder_.clear();
         }

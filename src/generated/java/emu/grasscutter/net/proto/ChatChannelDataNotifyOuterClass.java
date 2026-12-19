@@ -104,8 +104,8 @@ public final class ChatChannelDataNotifyOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private ChatChannelDataNotify() {
-      channelInfoList_ = emptyList(emu.grasscutter.net.proto.ChatChannelInfoOuterClass.ChatChannelInfo.class);
-      ChannelPlayerInfoList_ = emptyList(emu.grasscutter.net.proto.ChatChannelPlayerInfo._ChatChannelPlayerInfo.class);
+      channelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChatChannelInfoOuterClass.ChatChannelInfo.class);
+      ChannelPlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChatChannelPlayerInfo._ChatChannelPlayerInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -128,8 +128,8 @@ public final class ChatChannelDataNotifyOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int CHANNEL_INFO_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChatChannelInfoOuterClass.ChatChannelInfo> channelInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ChatChannelInfoOuterClass.ChatChannelInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChatChannelInfoOuterClass.ChatChannelInfo> channelInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChatChannelInfoOuterClass.ChatChannelInfo.class);
     /**
      * <code>repeated .ChatChannelInfo channel_info_list = 2;</code>
      */
@@ -179,8 +179,8 @@ public final class ChatChannelDataNotifyOuterClass extends com.google.protobuf.G
     }
 
     public static final int _CHANNEL_PLAYER_INFO_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChatChannelPlayerInfo._ChatChannelPlayerInfo> ChannelPlayerInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ChatChannelPlayerInfo._ChatChannelPlayerInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChatChannelPlayerInfo._ChatChannelPlayerInfo> ChannelPlayerInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChatChannelPlayerInfo._ChatChannelPlayerInfo.class);
     /**
      * <code>repeated ._ChatChannelPlayerInfo _channel_player_info_list = 7;</code>
      */
@@ -450,14 +450,14 @@ public final class ChatChannelDataNotifyOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         if (channelInfoListBuilder_ == null) {
-          channelInfoList_ = emptyList(emu.grasscutter.net.proto.ChatChannelInfoOuterClass.ChatChannelInfo.class);
+          channelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChatChannelInfoOuterClass.ChatChannelInfo.class);
         } else {
           channelInfoList_ = null;
           channelInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         if (ChannelPlayerInfoListBuilder_ == null) {
-          ChannelPlayerInfoList_ = emptyList(emu.grasscutter.net.proto.ChatChannelPlayerInfo._ChatChannelPlayerInfo.class);
+          ChannelPlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChatChannelPlayerInfo._ChatChannelPlayerInfo.class);
         } else {
           ChannelPlayerInfoList_ = null;
           ChannelPlayerInfoListBuilder_.clear();
@@ -502,7 +502,7 @@ public final class ChatChannelDataNotifyOuterClass extends com.google.protobuf.G
           channelInfoList_.makeImmutable();
           result.channelInfoList_ = channelInfoList_;
         } else {
-          result.channelInfoList_ = channelInfoListBuilder_.buildProtobufList();
+          result.channelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(channelInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -510,7 +510,7 @@ public final class ChatChannelDataNotifyOuterClass extends com.google.protobuf.G
           ChannelPlayerInfoList_.makeImmutable();
           result.ChannelPlayerInfoList_ = ChannelPlayerInfoList_;
         } else {
-          result.ChannelPlayerInfoList_ = ChannelPlayerInfoListBuilder_.buildProtobufList();
+          result.ChannelPlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ChannelPlayerInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -653,11 +653,11 @@ public final class ChatChannelDataNotifyOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChatChannelInfoOuterClass.ChatChannelInfo> channelInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ChatChannelInfoOuterClass.ChatChannelInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChatChannelInfoOuterClass.ChatChannelInfo> channelInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChatChannelInfoOuterClass.ChatChannelInfo.class);
       private void ensureChannelInfoListIsMutable() {
         if (!channelInfoList_.isModifiable()) {
-          channelInfoList_ = makeMutableCopy(channelInfoList_);
+          channelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(channelInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -775,7 +775,7 @@ public final class ChatChannelDataNotifyOuterClass extends com.google.protobuf.G
       public Builder addAllChannelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ChatChannelInfoOuterClass.ChatChannelInfo> values) {
         if (channelInfoListBuilder_ == null) {
-          channelInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          channelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               channelInfoList_, values);
         } else {
           channelInfoListBuilder_.addAllMessages(values);
@@ -791,7 +791,7 @@ public final class ChatChannelDataNotifyOuterClass extends com.google.protobuf.G
        */
       public Builder clearChannelInfoList() {
         if (channelInfoListBuilder_ == null) {
-          channelInfoList_ = emptyList(emu.grasscutter.net.proto.ChatChannelInfoOuterClass.ChatChannelInfo.class);
+          channelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChatChannelInfoOuterClass.ChatChannelInfo.class);
         } else {
           channelInfoListBuilder_.clear();
         }
@@ -887,11 +887,11 @@ public final class ChatChannelDataNotifyOuterClass extends com.google.protobuf.G
         return channelInfoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChatChannelPlayerInfo._ChatChannelPlayerInfo> ChannelPlayerInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ChatChannelPlayerInfo._ChatChannelPlayerInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChatChannelPlayerInfo._ChatChannelPlayerInfo> ChannelPlayerInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChatChannelPlayerInfo._ChatChannelPlayerInfo.class);
       private void ensureChannelPlayerInfoListIsMutable() {
         if (!ChannelPlayerInfoList_.isModifiable()) {
-          ChannelPlayerInfoList_ = makeMutableCopy(ChannelPlayerInfoList_);
+          ChannelPlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(ChannelPlayerInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1009,7 +1009,7 @@ public final class ChatChannelDataNotifyOuterClass extends com.google.protobuf.G
       public Builder addAllChannelPlayerInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ChatChannelPlayerInfo._ChatChannelPlayerInfo> values) {
         if (ChannelPlayerInfoListBuilder_ == null) {
-          ChannelPlayerInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          ChannelPlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               ChannelPlayerInfoList_, values);
         } else {
           ChannelPlayerInfoListBuilder_.addAllMessages(values);
@@ -1025,7 +1025,7 @@ public final class ChatChannelDataNotifyOuterClass extends com.google.protobuf.G
        */
       public Builder clearChannelPlayerInfoList() {
         if (ChannelPlayerInfoListBuilder_ == null) {
-          ChannelPlayerInfoList_ = emptyList(emu.grasscutter.net.proto.ChatChannelPlayerInfo._ChatChannelPlayerInfo.class);
+          ChannelPlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChatChannelPlayerInfo._ChatChannelPlayerInfo.class);
         } else {
           ChannelPlayerInfoListBuilder_.clear();
         }

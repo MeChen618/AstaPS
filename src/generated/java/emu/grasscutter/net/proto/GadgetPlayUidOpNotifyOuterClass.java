@@ -120,9 +120,9 @@ public final class GadgetPlayUidOpNotifyOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private GadgetPlayUidOpNotify() {
-      uidList_ = emptyIntList();
+      uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       paramStr_ = "";
-      paramList_ = emptyIntList();
+      paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -145,9 +145,8 @@ public final class GadgetPlayUidOpNotifyOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int UID_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList uidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList uidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 uid_list = 1;</code>
      * @return A list containing the uidList.
@@ -236,9 +235,8 @@ public final class GadgetPlayUidOpNotifyOuterClass extends com.google.protobuf.G
     }
 
     public static final int PARAM_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList paramList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList paramList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 param_list = 13;</code>
      * @return A list containing the paramList.
@@ -562,11 +560,11 @@ public final class GadgetPlayUidOpNotifyOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        uidList_ = emptyIntList();
+        uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         entityId_ = 0;
         op_ = 0;
         paramStr_ = "";
-        paramList_ = emptyIntList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         playType_ = 0;
         return this;
       }
@@ -772,10 +770,10 @@ public final class GadgetPlayUidOpNotifyOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList uidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUidListIsMutable(int capacity) {
         if (!uidList_.isModifiable()) {
-          uidList_ = makeMutableCopy(uidList_, capacity);
+          uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(uidList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -850,7 +848,7 @@ public final class GadgetPlayUidOpNotifyOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearUidList() {
-        uidList_ = emptyIntList();
+        uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -992,10 +990,10 @@ public final class GadgetPlayUidOpNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList paramList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureParamListIsMutable(int capacity) {
         if (!paramList_.isModifiable()) {
-          paramList_ = makeMutableCopy(paramList_, capacity);
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(paramList_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1070,7 +1068,7 @@ public final class GadgetPlayUidOpNotifyOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearParamList() {
-        paramList_ = emptyIntList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;

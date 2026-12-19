@@ -110,8 +110,8 @@ public final class RoleCombatGetTarotExchangeRecordRspOuterClass extends com.goo
       super(builder);
     }
     private RoleCombatGetTarotExchangeRecordRsp() {
-      exchangeRecordList_ = emptyList(emu.grasscutter.net.proto.RoleCombatTarotExchangeRecordOuterClass.RoleCombatTarotExchangeRecord.class);
-      friendBriefList_ = emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+      exchangeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatTarotExchangeRecordOuterClass.RoleCombatTarotExchangeRecord.class);
+      friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -134,8 +134,8 @@ public final class RoleCombatGetTarotExchangeRecordRspOuterClass extends com.goo
 
     private int bitField0_;
     public static final int EXCHANGE_RECORD_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatTarotExchangeRecordOuterClass.RoleCombatTarotExchangeRecord> exchangeRecordList_ =
-        emptyList(emu.grasscutter.net.proto.RoleCombatTarotExchangeRecordOuterClass.RoleCombatTarotExchangeRecord.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatTarotExchangeRecordOuterClass.RoleCombatTarotExchangeRecord> exchangeRecordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatTarotExchangeRecordOuterClass.RoleCombatTarotExchangeRecord.class);
     /**
      * <code>repeated .RoleCombatTarotExchangeRecord exchange_record_list = 1;</code>
      */
@@ -196,8 +196,8 @@ public final class RoleCombatGetTarotExchangeRecordRspOuterClass extends com.goo
     }
 
     public static final int FRIEND_BRIEF_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> friendBriefList_ =
-        emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> friendBriefList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
     /**
      * <code>repeated .FriendBrief friend_brief_list = 6;</code>
      */
@@ -478,7 +478,7 @@ public final class RoleCombatGetTarotExchangeRecordRspOuterClass extends com.goo
         super.clear();
         bitField0_ = 0;
         if (exchangeRecordListBuilder_ == null) {
-          exchangeRecordList_ = emptyList(emu.grasscutter.net.proto.RoleCombatTarotExchangeRecordOuterClass.RoleCombatTarotExchangeRecord.class);
+          exchangeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatTarotExchangeRecordOuterClass.RoleCombatTarotExchangeRecord.class);
         } else {
           exchangeRecordList_ = null;
           exchangeRecordListBuilder_.clear();
@@ -486,7 +486,7 @@ public final class RoleCombatGetTarotExchangeRecordRspOuterClass extends com.goo
         bitField0_ = (bitField0_ & ~0x00000001);;
         retcode_ = 0;
         if (friendBriefListBuilder_ == null) {
-          friendBriefList_ = emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+          friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
         } else {
           friendBriefList_ = null;
           friendBriefListBuilder_.clear();
@@ -531,7 +531,7 @@ public final class RoleCombatGetTarotExchangeRecordRspOuterClass extends com.goo
           exchangeRecordList_.makeImmutable();
           result.exchangeRecordList_ = exchangeRecordList_;
         } else {
-          result.exchangeRecordList_ = exchangeRecordListBuilder_.buildProtobufList();
+          result.exchangeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(exchangeRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -543,7 +543,7 @@ public final class RoleCombatGetTarotExchangeRecordRspOuterClass extends com.goo
           friendBriefList_.makeImmutable();
           result.friendBriefList_ = friendBriefList_;
         } else {
-          result.friendBriefList_ = friendBriefListBuilder_.buildProtobufList();
+          result.friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(friendBriefListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -694,11 +694,11 @@ public final class RoleCombatGetTarotExchangeRecordRspOuterClass extends com.goo
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatTarotExchangeRecordOuterClass.RoleCombatTarotExchangeRecord> exchangeRecordList_ =
-          emptyList(emu.grasscutter.net.proto.RoleCombatTarotExchangeRecordOuterClass.RoleCombatTarotExchangeRecord.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatTarotExchangeRecordOuterClass.RoleCombatTarotExchangeRecord> exchangeRecordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatTarotExchangeRecordOuterClass.RoleCombatTarotExchangeRecord.class);
       private void ensureExchangeRecordListIsMutable() {
         if (!exchangeRecordList_.isModifiable()) {
-          exchangeRecordList_ = makeMutableCopy(exchangeRecordList_);
+          exchangeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(exchangeRecordList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -816,7 +816,7 @@ public final class RoleCombatGetTarotExchangeRecordRspOuterClass extends com.goo
       public Builder addAllExchangeRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RoleCombatTarotExchangeRecordOuterClass.RoleCombatTarotExchangeRecord> values) {
         if (exchangeRecordListBuilder_ == null) {
-          exchangeRecordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          exchangeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               exchangeRecordList_, values);
         } else {
           exchangeRecordListBuilder_.addAllMessages(values);
@@ -832,7 +832,7 @@ public final class RoleCombatGetTarotExchangeRecordRspOuterClass extends com.goo
        */
       public Builder clearExchangeRecordList() {
         if (exchangeRecordListBuilder_ == null) {
-          exchangeRecordList_ = emptyList(emu.grasscutter.net.proto.RoleCombatTarotExchangeRecordOuterClass.RoleCombatTarotExchangeRecord.class);
+          exchangeRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatTarotExchangeRecordOuterClass.RoleCombatTarotExchangeRecord.class);
         } else {
           exchangeRecordListBuilder_.clear();
         }
@@ -960,11 +960,11 @@ public final class RoleCombatGetTarotExchangeRecordRspOuterClass extends com.goo
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> friendBriefList_ =
-          emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> friendBriefList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
       private void ensureFriendBriefListIsMutable() {
         if (!friendBriefList_.isModifiable()) {
-          friendBriefList_ = makeMutableCopy(friendBriefList_);
+          friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(friendBriefList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1082,7 +1082,7 @@ public final class RoleCombatGetTarotExchangeRecordRspOuterClass extends com.goo
       public Builder addAllFriendBriefList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> values) {
         if (friendBriefListBuilder_ == null) {
-          friendBriefList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               friendBriefList_, values);
         } else {
           friendBriefListBuilder_.addAllMessages(values);
@@ -1098,7 +1098,7 @@ public final class RoleCombatGetTarotExchangeRecordRspOuterClass extends com.goo
        */
       public Builder clearFriendBriefList() {
         if (friendBriefListBuilder_ == null) {
-          friendBriefList_ = emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+          friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
         } else {
           friendBriefListBuilder_.clear();
         }

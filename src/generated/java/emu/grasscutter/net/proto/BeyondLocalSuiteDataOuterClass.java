@@ -163,10 +163,10 @@ public final class BeyondLocalSuiteDataOuterClass extends com.google.protobuf.Ge
     }
     private BeyondLocalSuiteData() {
       name_ = "";
-      kEAONLIHEIG_ = emptyIntList();
-      MonsterGuidList_ = emptyIntList();
-      fLAMMNBGAFE_ = emptyIntList();
-      oODFJMGLBII_ = emptyIntList();
+      kEAONLIHEIG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      MonsterGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      fLAMMNBGAFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      oODFJMGLBII_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       desc_ = "";
     }
 
@@ -251,9 +251,8 @@ public final class BeyondLocalSuiteDataOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int KEAONLIHEIG_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList kEAONLIHEIG_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList kEAONLIHEIG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 KEAONLIHEIG = 4;</code>
      * @return A list containing the kEAONLIHEIG.
@@ -281,9 +280,8 @@ public final class BeyondLocalSuiteDataOuterClass extends com.google.protobuf.Ge
     private int kEAONLIHEIGMemoizedSerializedSize = -1;
 
     public static final int _MONSTER_GUID_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList MonsterGuidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList MonsterGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 _monster_guid_list = 5;</code>
      * @return A list containing the monsterGuidList.
@@ -311,9 +309,8 @@ public final class BeyondLocalSuiteDataOuterClass extends com.google.protobuf.Ge
     private int MonsterGuidListMemoizedSerializedSize = -1;
 
     public static final int FLAMMNBGAFE_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fLAMMNBGAFE_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fLAMMNBGAFE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 FLAMMNBGAFE = 6;</code>
      * @return A list containing the fLAMMNBGAFE.
@@ -341,9 +338,8 @@ public final class BeyondLocalSuiteDataOuterClass extends com.google.protobuf.Ge
     private int fLAMMNBGAFEMemoizedSerializedSize = -1;
 
     public static final int OODFJMGLBII_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList oODFJMGLBII_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList oODFJMGLBII_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 OODFJMGLBII = 7;</code>
      * @return A list containing the oODFJMGLBII.
@@ -771,10 +767,10 @@ public final class BeyondLocalSuiteDataOuterClass extends com.google.protobuf.Ge
         id_ = 0;
         name_ = "";
         activeOnInit_ = false;
-        kEAONLIHEIG_ = emptyIntList();
-        MonsterGuidList_ = emptyIntList();
-        fLAMMNBGAFE_ = emptyIntList();
-        oODFJMGLBII_ = emptyIntList();
+        kEAONLIHEIG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        MonsterGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        fLAMMNBGAFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        oODFJMGLBII_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         hBMFEJLGJAP_ = false;
         desc_ = "";
         return this;
@@ -1195,10 +1191,10 @@ public final class BeyondLocalSuiteDataOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList kEAONLIHEIG_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList kEAONLIHEIG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureKEAONLIHEIGIsMutable(int capacity) {
         if (!kEAONLIHEIG_.isModifiable()) {
-          kEAONLIHEIG_ = makeMutableCopy(kEAONLIHEIG_, capacity);
+          kEAONLIHEIG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kEAONLIHEIG_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1273,16 +1269,16 @@ public final class BeyondLocalSuiteDataOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearKEAONLIHEIG() {
-        kEAONLIHEIG_ = emptyIntList();
+        kEAONLIHEIG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList MonsterGuidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList MonsterGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMonsterGuidListIsMutable(int capacity) {
         if (!MonsterGuidList_.isModifiable()) {
-          MonsterGuidList_ = makeMutableCopy(MonsterGuidList_, capacity);
+          MonsterGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(MonsterGuidList_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1357,16 +1353,16 @@ public final class BeyondLocalSuiteDataOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearMonsterGuidList() {
-        MonsterGuidList_ = emptyIntList();
+        MonsterGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList fLAMMNBGAFE_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fLAMMNBGAFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFLAMMNBGAFEIsMutable(int capacity) {
         if (!fLAMMNBGAFE_.isModifiable()) {
-          fLAMMNBGAFE_ = makeMutableCopy(fLAMMNBGAFE_, capacity);
+          fLAMMNBGAFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fLAMMNBGAFE_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1441,16 +1437,16 @@ public final class BeyondLocalSuiteDataOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearFLAMMNBGAFE() {
-        fLAMMNBGAFE_ = emptyIntList();
+        fLAMMNBGAFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList oODFJMGLBII_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList oODFJMGLBII_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureOODFJMGLBIIIsMutable(int capacity) {
         if (!oODFJMGLBII_.isModifiable()) {
-          oODFJMGLBII_ = makeMutableCopy(oODFJMGLBII_, capacity);
+          oODFJMGLBII_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oODFJMGLBII_, capacity);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1525,7 +1521,7 @@ public final class BeyondLocalSuiteDataOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearOODFJMGLBII() {
-        oODFJMGLBII_ = emptyIntList();
+        oODFJMGLBII_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;

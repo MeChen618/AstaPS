@@ -92,7 +92,7 @@ public final class CutSceneBeginNotifyOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private CutSceneBeginNotify() {
-      extraParamList_ = emptyList(emu.grasscutter.net.proto.CutSceneExtraParamOuterClass.CutSceneExtraParam.class);
+      extraParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CutSceneExtraParamOuterClass.CutSceneExtraParam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -115,8 +115,8 @@ public final class CutSceneBeginNotifyOuterClass extends com.google.protobuf.Gen
 
     private int bitField0_;
     public static final int EXTRA_PARAM_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CutSceneExtraParamOuterClass.CutSceneExtraParam> extraParamList_ =
-        emptyList(emu.grasscutter.net.proto.CutSceneExtraParamOuterClass.CutSceneExtraParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CutSceneExtraParamOuterClass.CutSceneExtraParam> extraParamList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CutSceneExtraParamOuterClass.CutSceneExtraParam.class);
     /**
      * <code>repeated .CutSceneExtraParam extra_param_list = 1;</code>
      */
@@ -415,7 +415,7 @@ public final class CutSceneBeginNotifyOuterClass extends com.google.protobuf.Gen
         super.clear();
         bitField0_ = 0;
         if (extraParamListBuilder_ == null) {
-          extraParamList_ = emptyList(emu.grasscutter.net.proto.CutSceneExtraParamOuterClass.CutSceneExtraParam.class);
+          extraParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CutSceneExtraParamOuterClass.CutSceneExtraParam.class);
         } else {
           extraParamList_ = null;
           extraParamListBuilder_.clear();
@@ -462,7 +462,7 @@ public final class CutSceneBeginNotifyOuterClass extends com.google.protobuf.Gen
           extraParamList_.makeImmutable();
           result.extraParamList_ = extraParamList_;
         } else {
-          result.extraParamList_ = extraParamListBuilder_.buildProtobufList();
+          result.extraParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(extraParamListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -587,11 +587,11 @@ public final class CutSceneBeginNotifyOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CutSceneExtraParamOuterClass.CutSceneExtraParam> extraParamList_ =
-          emptyList(emu.grasscutter.net.proto.CutSceneExtraParamOuterClass.CutSceneExtraParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CutSceneExtraParamOuterClass.CutSceneExtraParam> extraParamList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CutSceneExtraParamOuterClass.CutSceneExtraParam.class);
       private void ensureExtraParamListIsMutable() {
         if (!extraParamList_.isModifiable()) {
-          extraParamList_ = makeMutableCopy(extraParamList_);
+          extraParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(extraParamList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -709,7 +709,7 @@ public final class CutSceneBeginNotifyOuterClass extends com.google.protobuf.Gen
       public Builder addAllExtraParamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CutSceneExtraParamOuterClass.CutSceneExtraParam> values) {
         if (extraParamListBuilder_ == null) {
-          extraParamList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          extraParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               extraParamList_, values);
         } else {
           extraParamListBuilder_.addAllMessages(values);
@@ -725,7 +725,7 @@ public final class CutSceneBeginNotifyOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearExtraParamList() {
         if (extraParamListBuilder_ == null) {
-          extraParamList_ = emptyList(emu.grasscutter.net.proto.CutSceneExtraParamOuterClass.CutSceneExtraParam.class);
+          extraParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CutSceneExtraParamOuterClass.CutSceneExtraParam.class);
         } else {
           extraParamListBuilder_.clear();
         }

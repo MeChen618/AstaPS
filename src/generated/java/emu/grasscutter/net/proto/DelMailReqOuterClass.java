@@ -73,7 +73,7 @@ public final class DelMailReqOuterClass extends com.google.protobuf.GeneratedFil
       super(builder);
     }
     private DelMailReq() {
-      mailIdList_ = emptyIntList();
+      mailIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class DelMailReqOuterClass extends com.google.protobuf.GeneratedFil
 
     private int bitField0_;
     public static final int MAIL_ID_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mailIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mailIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 mail_id_list = 13;</code>
      * @return A list containing the mailIdList.
@@ -341,7 +340,7 @@ public final class DelMailReqOuterClass extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        mailIdList_ = emptyIntList();
+        mailIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class DelMailReqOuterClass extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList mailIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mailIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMailIdListIsMutable(int capacity) {
         if (!mailIdList_.isModifiable()) {
-          mailIdList_ = makeMutableCopy(mailIdList_, capacity);
+          mailIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mailIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class DelMailReqOuterClass extends com.google.protobuf.GeneratedFil
        * @return This builder for chaining.
        */
       public Builder clearMailIdList() {
-        mailIdList_ = emptyIntList();
+        mailIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

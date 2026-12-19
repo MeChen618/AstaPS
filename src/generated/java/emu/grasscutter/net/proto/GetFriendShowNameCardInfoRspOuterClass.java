@@ -85,7 +85,7 @@ public final class GetFriendShowNameCardInfoRspOuterClass extends com.google.pro
       super(builder);
     }
     private GetFriendShowNameCardInfoRsp() {
-      showNameCardIdList_ = emptyIntList();
+      showNameCardIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -119,9 +119,8 @@ public final class GetFriendShowNameCardInfoRspOuterClass extends com.google.pro
     }
 
     public static final int SHOW_NAME_CARD_ID_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList showNameCardIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList showNameCardIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 show_name_card_id_list = 6;</code>
      * @return A list containing the showNameCardIdList.
@@ -398,7 +397,7 @@ public final class GetFriendShowNameCardInfoRspOuterClass extends com.google.pro
         super.clear();
         bitField0_ = 0;
         retcode_ = 0;
-        showNameCardIdList_ = emptyIntList();
+        showNameCardIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         uid_ = 0;
         return this;
       }
@@ -578,10 +577,10 @@ public final class GetFriendShowNameCardInfoRspOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList showNameCardIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList showNameCardIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureShowNameCardIdListIsMutable(int capacity) {
         if (!showNameCardIdList_.isModifiable()) {
-          showNameCardIdList_ = makeMutableCopy(showNameCardIdList_, capacity);
+          showNameCardIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(showNameCardIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -656,7 +655,7 @@ public final class GetFriendShowNameCardInfoRspOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearShowNameCardIdList() {
-        showNameCardIdList_ = emptyIntList();
+        showNameCardIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

@@ -78,7 +78,7 @@ public final class BeyondLocalLocalBulletDestroyActionDataOuterClass extends com
     }
     private BeyondLocalLocalBulletDestroyActionData() {
       onLifeOverActionNameList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,7 +103,7 @@ public final class BeyondLocalLocalBulletDestroyActionDataOuterClass extends com
     public static final int ON_LIFE_OVER_ACTION_NAME_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList onLifeOverActionNameList_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
     /**
      * <code>repeated string on_life_over_action_name_list = 1;</code>
      * @return A list containing the onLifeOverActionNameList.
@@ -339,7 +339,7 @@ public final class BeyondLocalLocalBulletDestroyActionDataOuterClass extends com
         super.clear();
         bitField0_ = 0;
         onLifeOverActionNameList_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         return this;
       }
 
@@ -450,7 +450,7 @@ public final class BeyondLocalLocalBulletDestroyActionDataOuterClass extends com
       private int bitField0_;
 
       private com.google.protobuf.LazyStringArrayList onLifeOverActionNameList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
       private void ensureOnLifeOverActionNameListIsMutable() {
         if (!onLifeOverActionNameList_.isModifiable()) {
           onLifeOverActionNameList_ = new com.google.protobuf.LazyStringArrayList(onLifeOverActionNameList_);
@@ -539,7 +539,7 @@ public final class BeyondLocalLocalBulletDestroyActionDataOuterClass extends com
        */
       public Builder clearOnLifeOverActionNameList() {
         onLifeOverActionNameList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000001);;
         onChanged();
         return this;

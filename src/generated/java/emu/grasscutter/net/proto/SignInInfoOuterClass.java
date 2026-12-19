@@ -141,8 +141,8 @@ public final class SignInInfoOuterClass extends com.google.protobuf.GeneratedFil
       super(builder);
     }
     private SignInInfo() {
-      signinDataList_ = emptyList(emu.grasscutter.net.proto.SignInDataOuterClass.SignInData.class);
-      rewardDayList_ = emptyIntList();
+      signinDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SignInDataOuterClass.SignInData.class);
+      rewardDayList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -187,8 +187,8 @@ public final class SignInInfoOuterClass extends com.google.protobuf.GeneratedFil
     }
 
     public static final int SIGNIN_DATA_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SignInDataOuterClass.SignInData> signinDataList_ =
-        emptyList(emu.grasscutter.net.proto.SignInDataOuterClass.SignInData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SignInDataOuterClass.SignInData> signinDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SignInDataOuterClass.SignInData.class);
     /**
      * <code>repeated .SignInData signin_data_list = 6;</code>
      */
@@ -293,9 +293,8 @@ public final class SignInInfoOuterClass extends com.google.protobuf.GeneratedFil
     }
 
     public static final int REWARD_DAY_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList rewardDayList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList rewardDayList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 reward_day_list = 13;</code>
      * @return A list containing the rewardDayList.
@@ -654,7 +653,7 @@ public final class SignInInfoOuterClass extends com.google.protobuf.GeneratedFil
         scheduleId_ = 0;
         configId_ = 0;
         if (signinDataListBuilder_ == null) {
-          signinDataList_ = emptyList(emu.grasscutter.net.proto.SignInDataOuterClass.SignInData.class);
+          signinDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SignInDataOuterClass.SignInData.class);
         } else {
           signinDataList_ = null;
           signinDataListBuilder_.clear();
@@ -665,7 +664,7 @@ public final class SignInInfoOuterClass extends com.google.protobuf.GeneratedFil
         dBGENOIHOHA_ = 0;
         endTime_ = 0;
         beginTime_ = 0;
-        rewardDayList_ = emptyIntList();
+        rewardDayList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         mCFIALFHGJB_ = false;
         return this;
       }
@@ -714,7 +713,7 @@ public final class SignInInfoOuterClass extends com.google.protobuf.GeneratedFil
           signinDataList_.makeImmutable();
           result.signinDataList_ = signinDataList_;
         } else {
-          result.signinDataList_ = signinDataListBuilder_.buildProtobufList();
+          result.signinDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(signinDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -999,11 +998,11 @@ public final class SignInInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SignInDataOuterClass.SignInData> signinDataList_ =
-          emptyList(emu.grasscutter.net.proto.SignInDataOuterClass.SignInData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SignInDataOuterClass.SignInData> signinDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SignInDataOuterClass.SignInData.class);
       private void ensureSigninDataListIsMutable() {
         if (!signinDataList_.isModifiable()) {
-          signinDataList_ = makeMutableCopy(signinDataList_);
+          signinDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(signinDataList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1121,7 +1120,7 @@ public final class SignInInfoOuterClass extends com.google.protobuf.GeneratedFil
       public Builder addAllSigninDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SignInDataOuterClass.SignInData> values) {
         if (signinDataListBuilder_ == null) {
-          signinDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          signinDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               signinDataList_, values);
         } else {
           signinDataListBuilder_.addAllMessages(values);
@@ -1137,7 +1136,7 @@ public final class SignInInfoOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder clearSigninDataList() {
         if (signinDataListBuilder_ == null) {
-          signinDataList_ = emptyList(emu.grasscutter.net.proto.SignInDataOuterClass.SignInData.class);
+          signinDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SignInDataOuterClass.SignInData.class);
         } else {
           signinDataListBuilder_.clear();
         }
@@ -1393,10 +1392,10 @@ public final class SignInInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList rewardDayList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList rewardDayList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureRewardDayListIsMutable(int capacity) {
         if (!rewardDayList_.isModifiable()) {
-          rewardDayList_ = makeMutableCopy(rewardDayList_, capacity);
+          rewardDayList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(rewardDayList_, capacity);
         }
         bitField0_ |= 0x00000100;
       }
@@ -1471,7 +1470,7 @@ public final class SignInInfoOuterClass extends com.google.protobuf.GeneratedFil
        * @return This builder for chaining.
        */
       public Builder clearRewardDayList() {
-        rewardDayList_ = emptyIntList();
+        rewardDayList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;

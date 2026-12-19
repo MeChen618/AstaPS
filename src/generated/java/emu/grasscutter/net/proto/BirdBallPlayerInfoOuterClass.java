@@ -88,7 +88,7 @@ public final class BirdBallPlayerInfoOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private BirdBallPlayerInfo() {
-      recordList_ = emptyList(emu.grasscutter.net.proto.HFNPPEEAHMDOuterClass.HFNPPEEAHMD.class);
+      recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HFNPPEEAHMDOuterClass.HFNPPEEAHMD.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,8 +133,8 @@ public final class BirdBallPlayerInfoOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int RECORD_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HFNPPEEAHMDOuterClass.HFNPPEEAHMD> recordList_ =
-        emptyList(emu.grasscutter.net.proto.HFNPPEEAHMDOuterClass.HFNPPEEAHMD.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HFNPPEEAHMDOuterClass.HFNPPEEAHMD> recordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HFNPPEEAHMDOuterClass.HFNPPEEAHMD.class);
     /**
      * <code>repeated .HFNPPEEAHMD record_list = 3;</code>
      */
@@ -408,7 +408,7 @@ public final class BirdBallPlayerInfoOuterClass extends com.google.protobuf.Gene
         uid_ = 0;
         score_ = 0;
         if (recordListBuilder_ == null) {
-          recordList_ = emptyList(emu.grasscutter.net.proto.HFNPPEEAHMDOuterClass.HFNPPEEAHMD.class);
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HFNPPEEAHMDOuterClass.HFNPPEEAHMD.class);
         } else {
           recordList_ = null;
           recordListBuilder_.clear();
@@ -461,7 +461,7 @@ public final class BirdBallPlayerInfoOuterClass extends com.google.protobuf.Gene
           recordList_.makeImmutable();
           result.recordList_ = recordList_;
         } else {
-          result.recordList_ = recordListBuilder_.buildProtobufList();
+          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recordListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -642,11 +642,11 @@ public final class BirdBallPlayerInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HFNPPEEAHMDOuterClass.HFNPPEEAHMD> recordList_ =
-          emptyList(emu.grasscutter.net.proto.HFNPPEEAHMDOuterClass.HFNPPEEAHMD.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HFNPPEEAHMDOuterClass.HFNPPEEAHMD> recordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HFNPPEEAHMDOuterClass.HFNPPEEAHMD.class);
       private void ensureRecordListIsMutable() {
         if (!recordList_.isModifiable()) {
-          recordList_ = makeMutableCopy(recordList_);
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(recordList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -764,7 +764,7 @@ public final class BirdBallPlayerInfoOuterClass extends com.google.protobuf.Gene
       public Builder addAllRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HFNPPEEAHMDOuterClass.HFNPPEEAHMD> values) {
         if (recordListBuilder_ == null) {
-          recordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               recordList_, values);
         } else {
           recordListBuilder_.addAllMessages(values);
@@ -780,7 +780,7 @@ public final class BirdBallPlayerInfoOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearRecordList() {
         if (recordListBuilder_ == null) {
-          recordList_ = emptyList(emu.grasscutter.net.proto.HFNPPEEAHMDOuterClass.HFNPPEEAHMD.class);
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HFNPPEEAHMDOuterClass.HFNPPEEAHMD.class);
         } else {
           recordListBuilder_.clear();
         }

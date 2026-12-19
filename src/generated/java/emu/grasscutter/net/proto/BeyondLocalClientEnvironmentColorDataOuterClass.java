@@ -88,7 +88,7 @@ public final class BeyondLocalClientEnvironmentColorDataOuterClass extends com.g
       super(builder);
     }
     private BeyondLocalClientEnvironmentColorData() {
-      timePointList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointInfoUintDataOuterClass.BeyondLocalTimePointInfoUintData.class);
+      timePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointInfoUintDataOuterClass.BeyondLocalTimePointInfoUintData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,8 +133,8 @@ public final class BeyondLocalClientEnvironmentColorDataOuterClass extends com.g
     }
 
     public static final int TIME_POINT_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalTimePointInfoUintDataOuterClass.BeyondLocalTimePointInfoUintData> timePointList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointInfoUintDataOuterClass.BeyondLocalTimePointInfoUintData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalTimePointInfoUintDataOuterClass.BeyondLocalTimePointInfoUintData> timePointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointInfoUintDataOuterClass.BeyondLocalTimePointInfoUintData.class);
     /**
      * <code>repeated .BeyondLocalTimePointInfoUintData time_point_list = 3;</code>
      */
@@ -408,7 +408,7 @@ public final class BeyondLocalClientEnvironmentColorDataOuterClass extends com.g
         valueType_ = 0;
         inputValue_ = 0;
         if (timePointListBuilder_ == null) {
-          timePointList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointInfoUintDataOuterClass.BeyondLocalTimePointInfoUintData.class);
+          timePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointInfoUintDataOuterClass.BeyondLocalTimePointInfoUintData.class);
         } else {
           timePointList_ = null;
           timePointListBuilder_.clear();
@@ -461,7 +461,7 @@ public final class BeyondLocalClientEnvironmentColorDataOuterClass extends com.g
           timePointList_.makeImmutable();
           result.timePointList_ = timePointList_;
         } else {
-          result.timePointList_ = timePointListBuilder_.buildProtobufList();
+          result.timePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(timePointListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -642,11 +642,11 @@ public final class BeyondLocalClientEnvironmentColorDataOuterClass extends com.g
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalTimePointInfoUintDataOuterClass.BeyondLocalTimePointInfoUintData> timePointList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointInfoUintDataOuterClass.BeyondLocalTimePointInfoUintData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalTimePointInfoUintDataOuterClass.BeyondLocalTimePointInfoUintData> timePointList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointInfoUintDataOuterClass.BeyondLocalTimePointInfoUintData.class);
       private void ensureTimePointListIsMutable() {
         if (!timePointList_.isModifiable()) {
-          timePointList_ = makeMutableCopy(timePointList_);
+          timePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(timePointList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -764,7 +764,7 @@ public final class BeyondLocalClientEnvironmentColorDataOuterClass extends com.g
       public Builder addAllTimePointList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalTimePointInfoUintDataOuterClass.BeyondLocalTimePointInfoUintData> values) {
         if (timePointListBuilder_ == null) {
-          timePointList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          timePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               timePointList_, values);
         } else {
           timePointListBuilder_.addAllMessages(values);
@@ -780,7 +780,7 @@ public final class BeyondLocalClientEnvironmentColorDataOuterClass extends com.g
        */
       public Builder clearTimePointList() {
         if (timePointListBuilder_ == null) {
-          timePointList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointInfoUintDataOuterClass.BeyondLocalTimePointInfoUintData.class);
+          timePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointInfoUintDataOuterClass.BeyondLocalTimePointInfoUintData.class);
         } else {
           timePointListBuilder_.clear();
         }

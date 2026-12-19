@@ -82,7 +82,7 @@ public final class HomeCustomFurnitureInfoOuterClass extends com.google.protobuf
       super(builder);
     }
     private HomeCustomFurnitureInfo() {
-      subFurnitureList_ = emptyList(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class);
+      subFurnitureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -105,8 +105,8 @@ public final class HomeCustomFurnitureInfoOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int SUB_FURNITURE_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo> subFurnitureList_ =
-        emptyList(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo> subFurnitureList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class);
     /**
      * <code>repeated .CustomCommonNodeInfo sub_furniture_list = 4;</code>
      */
@@ -378,7 +378,7 @@ public final class HomeCustomFurnitureInfoOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         if (subFurnitureListBuilder_ == null) {
-          subFurnitureList_ = emptyList(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class);
+          subFurnitureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class);
         } else {
           subFurnitureList_ = null;
           subFurnitureListBuilder_.clear();
@@ -424,7 +424,7 @@ public final class HomeCustomFurnitureInfoOuterClass extends com.google.protobuf
           subFurnitureList_.makeImmutable();
           result.subFurnitureList_ = subFurnitureList_;
         } else {
-          result.subFurnitureList_ = subFurnitureListBuilder_.buildProtobufList();
+          result.subFurnitureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(subFurnitureListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -537,11 +537,11 @@ public final class HomeCustomFurnitureInfoOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo> subFurnitureList_ =
-          emptyList(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo> subFurnitureList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class);
       private void ensureSubFurnitureListIsMutable() {
         if (!subFurnitureList_.isModifiable()) {
-          subFurnitureList_ = makeMutableCopy(subFurnitureList_);
+          subFurnitureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(subFurnitureList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -659,7 +659,7 @@ public final class HomeCustomFurnitureInfoOuterClass extends com.google.protobuf
       public Builder addAllSubFurnitureList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo> values) {
         if (subFurnitureListBuilder_ == null) {
-          subFurnitureList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          subFurnitureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               subFurnitureList_, values);
         } else {
           subFurnitureListBuilder_.addAllMessages(values);
@@ -675,7 +675,7 @@ public final class HomeCustomFurnitureInfoOuterClass extends com.google.protobuf
        */
       public Builder clearSubFurnitureList() {
         if (subFurnitureListBuilder_ == null) {
-          subFurnitureList_ = emptyList(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class);
+          subFurnitureList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class);
         } else {
           subFurnitureListBuilder_.clear();
         }

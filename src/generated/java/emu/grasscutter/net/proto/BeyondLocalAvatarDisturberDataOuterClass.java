@@ -217,9 +217,9 @@ public final class BeyondLocalAvatarDisturberDataOuterClass extends com.google.p
       super(builder);
     }
     private BeyondLocalAvatarDisturberData() {
-      colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+      colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
       avatarDisturberType_ = 0;
-      validIntParamList_ = emptyIntList();
+      validIntParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       name_ = "";
     }
 
@@ -300,8 +300,8 @@ public final class BeyondLocalAvatarDisturberDataOuterClass extends com.google.p
     }
 
     public static final int COLLIDER_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> colliderList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> colliderList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
     /**
      * <code>repeated .BeyondLocalBaseColliderData collider_list = 2;</code>
      */
@@ -403,9 +403,8 @@ public final class BeyondLocalAvatarDisturberDataOuterClass extends com.google.p
     }
 
     public static final int VALID_INT_PARAM_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList validIntParamList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList validIntParamList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 valid_int_param_list = 6;</code>
      * @return A list containing the validIntParamList.
@@ -1047,7 +1046,7 @@ public final class BeyondLocalAvatarDisturberDataOuterClass extends com.google.p
         bitField0_ = 0;
         pluginId_ = 0;
         if (colliderListBuilder_ == null) {
-          colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
         } else {
           colliderList_ = null;
           colliderListBuilder_.clear();
@@ -1059,7 +1058,7 @@ public final class BeyondLocalAvatarDisturberDataOuterClass extends com.google.p
           clientFrogprintReferenceBuilder_.dispose();
           clientFrogprintReferenceBuilder_ = null;
         }
-        validIntParamList_ = emptyIntList();
+        validIntParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         index_ = 0;
         isActive_ = false;
         name_ = "";
@@ -1128,7 +1127,7 @@ public final class BeyondLocalAvatarDisturberDataOuterClass extends com.google.p
           colliderList_.makeImmutable();
           result.colliderList_ = colliderList_;
         } else {
-          result.colliderList_ = colliderListBuilder_.buildProtobufList();
+          result.colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(colliderListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -1456,11 +1455,11 @@ public final class BeyondLocalAvatarDisturberDataOuterClass extends com.google.p
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> colliderList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> colliderList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
       private void ensureColliderListIsMutable() {
         if (!colliderList_.isModifiable()) {
-          colliderList_ = makeMutableCopy(colliderList_);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(colliderList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1578,7 +1577,7 @@ public final class BeyondLocalAvatarDisturberDataOuterClass extends com.google.p
       public Builder addAllColliderList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> values) {
         if (colliderListBuilder_ == null) {
-          colliderList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               colliderList_, values);
         } else {
           colliderListBuilder_.addAllMessages(values);
@@ -1594,7 +1593,7 @@ public final class BeyondLocalAvatarDisturberDataOuterClass extends com.google.p
        */
       public Builder clearColliderList() {
         if (colliderListBuilder_ == null) {
-          colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
         } else {
           colliderListBuilder_.clear();
         }
@@ -1870,10 +1869,10 @@ public final class BeyondLocalAvatarDisturberDataOuterClass extends com.google.p
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.IntList validIntParamList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList validIntParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureValidIntParamListIsMutable(int capacity) {
         if (!validIntParamList_.isModifiable()) {
-          validIntParamList_ = makeMutableCopy(validIntParamList_, capacity);
+          validIntParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(validIntParamList_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1948,7 +1947,7 @@ public final class BeyondLocalAvatarDisturberDataOuterClass extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearValidIntParamList() {
-        validIntParamList_ = emptyIntList();
+        validIntParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;

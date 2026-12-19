@@ -107,7 +107,7 @@ public final class BeyondLocalAnnouncementRuleDataOuterClass extends com.google.
     }
     private BeyondLocalAnnouncementRuleData() {
       customAnnouncement_ = "";
-      pIBJILGGEFH_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTierScoreConfigDataOuterClass.BeyondLocalTierScoreConfigData.class);
+      pIBJILGGEFH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTierScoreConfigDataOuterClass.BeyondLocalTierScoreConfigData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -202,8 +202,8 @@ public final class BeyondLocalAnnouncementRuleDataOuterClass extends com.google.
     }
 
     public static final int PIBJILGGEFH_FIELD_NUMBER = 501;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalTierScoreConfigDataOuterClass.BeyondLocalTierScoreConfigData> pIBJILGGEFH_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalTierScoreConfigDataOuterClass.BeyondLocalTierScoreConfigData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalTierScoreConfigDataOuterClass.BeyondLocalTierScoreConfigData> pIBJILGGEFH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTierScoreConfigDataOuterClass.BeyondLocalTierScoreConfigData.class);
     /**
      * <code>repeated .BeyondLocalTierScoreConfigData PIBJILGGEFH = 501;</code>
      */
@@ -502,7 +502,7 @@ public final class BeyondLocalAnnouncementRuleDataOuterClass extends com.google.
         isValidWhenEnterByRoom_ = false;
         gGACGEDMGBC_ = 0;
         if (pIBJILGGEFHBuilder_ == null) {
-          pIBJILGGEFH_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTierScoreConfigDataOuterClass.BeyondLocalTierScoreConfigData.class);
+          pIBJILGGEFH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTierScoreConfigDataOuterClass.BeyondLocalTierScoreConfigData.class);
         } else {
           pIBJILGGEFH_ = null;
           pIBJILGGEFHBuilder_.clear();
@@ -563,7 +563,7 @@ public final class BeyondLocalAnnouncementRuleDataOuterClass extends com.google.
           pIBJILGGEFH_.makeImmutable();
           result.pIBJILGGEFH_ = pIBJILGGEFH_;
         } else {
-          result.pIBJILGGEFH_ = pIBJILGGEFHBuilder_.buildProtobufList();
+          result.pIBJILGGEFH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pIBJILGGEFHBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -866,11 +866,11 @@ public final class BeyondLocalAnnouncementRuleDataOuterClass extends com.google.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalTierScoreConfigDataOuterClass.BeyondLocalTierScoreConfigData> pIBJILGGEFH_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalTierScoreConfigDataOuterClass.BeyondLocalTierScoreConfigData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalTierScoreConfigDataOuterClass.BeyondLocalTierScoreConfigData> pIBJILGGEFH_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTierScoreConfigDataOuterClass.BeyondLocalTierScoreConfigData.class);
       private void ensurePIBJILGGEFHIsMutable() {
         if (!pIBJILGGEFH_.isModifiable()) {
-          pIBJILGGEFH_ = makeMutableCopy(pIBJILGGEFH_);
+          pIBJILGGEFH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pIBJILGGEFH_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -988,7 +988,7 @@ public final class BeyondLocalAnnouncementRuleDataOuterClass extends com.google.
       public Builder addAllPIBJILGGEFH(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalTierScoreConfigDataOuterClass.BeyondLocalTierScoreConfigData> values) {
         if (pIBJILGGEFHBuilder_ == null) {
-          pIBJILGGEFH_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          pIBJILGGEFH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               pIBJILGGEFH_, values);
         } else {
           pIBJILGGEFHBuilder_.addAllMessages(values);
@@ -1004,7 +1004,7 @@ public final class BeyondLocalAnnouncementRuleDataOuterClass extends com.google.
        */
       public Builder clearPIBJILGGEFH() {
         if (pIBJILGGEFHBuilder_ == null) {
-          pIBJILGGEFH_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTierScoreConfigDataOuterClass.BeyondLocalTierScoreConfigData.class);
+          pIBJILGGEFH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTierScoreConfigDataOuterClass.BeyondLocalTierScoreConfigData.class);
         } else {
           pIBJILGGEFHBuilder_.clear();
         }

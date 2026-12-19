@@ -76,7 +76,7 @@ public final class BeyondLocalArchivePlayerCollectionOuterClass extends com.goog
       super(builder);
     }
     private BeyondLocalArchivePlayerCollection() {
-      jOGPBLKFAPG_ = emptyList(emu.grasscutter.net.proto.NJNEBCEDGLOOuterClass.NJNEBCEDGLO.class);
+      jOGPBLKFAPG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NJNEBCEDGLOOuterClass.NJNEBCEDGLO.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalArchivePlayerCollectionOuterClass extends com.goog
 
     private int bitField0_;
     public static final int JOGPBLKFAPG_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.NJNEBCEDGLOOuterClass.NJNEBCEDGLO> jOGPBLKFAPG_ =
-        emptyList(emu.grasscutter.net.proto.NJNEBCEDGLOOuterClass.NJNEBCEDGLO.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.NJNEBCEDGLOOuterClass.NJNEBCEDGLO> jOGPBLKFAPG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NJNEBCEDGLOOuterClass.NJNEBCEDGLO.class);
     /**
      * <code>repeated .NJNEBCEDGLO JOGPBLKFAPG = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalArchivePlayerCollectionOuterClass extends com.goog
         super.clear();
         bitField0_ = 0;
         if (jOGPBLKFAPGBuilder_ == null) {
-          jOGPBLKFAPG_ = emptyList(emu.grasscutter.net.proto.NJNEBCEDGLOOuterClass.NJNEBCEDGLO.class);
+          jOGPBLKFAPG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NJNEBCEDGLOOuterClass.NJNEBCEDGLO.class);
         } else {
           jOGPBLKFAPG_ = null;
           jOGPBLKFAPGBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalArchivePlayerCollectionOuterClass extends com.goog
           jOGPBLKFAPG_.makeImmutable();
           result.jOGPBLKFAPG_ = jOGPBLKFAPG_;
         } else {
-          result.jOGPBLKFAPG_ = jOGPBLKFAPGBuilder_.buildProtobufList();
+          result.jOGPBLKFAPG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jOGPBLKFAPGBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalArchivePlayerCollectionOuterClass extends com.goog
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.NJNEBCEDGLOOuterClass.NJNEBCEDGLO> jOGPBLKFAPG_ =
-          emptyList(emu.grasscutter.net.proto.NJNEBCEDGLOOuterClass.NJNEBCEDGLO.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.NJNEBCEDGLOOuterClass.NJNEBCEDGLO> jOGPBLKFAPG_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NJNEBCEDGLOOuterClass.NJNEBCEDGLO.class);
       private void ensureJOGPBLKFAPGIsMutable() {
         if (!jOGPBLKFAPG_.isModifiable()) {
-          jOGPBLKFAPG_ = makeMutableCopy(jOGPBLKFAPG_);
+          jOGPBLKFAPG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(jOGPBLKFAPG_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalArchivePlayerCollectionOuterClass extends com.goog
       public Builder addAllJOGPBLKFAPG(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.NJNEBCEDGLOOuterClass.NJNEBCEDGLO> values) {
         if (jOGPBLKFAPGBuilder_ == null) {
-          jOGPBLKFAPG_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          jOGPBLKFAPG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               jOGPBLKFAPG_, values);
         } else {
           jOGPBLKFAPGBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalArchivePlayerCollectionOuterClass extends com.goog
        */
       public Builder clearJOGPBLKFAPG() {
         if (jOGPBLKFAPGBuilder_ == null) {
-          jOGPBLKFAPG_ = emptyList(emu.grasscutter.net.proto.NJNEBCEDGLOOuterClass.NJNEBCEDGLO.class);
+          jOGPBLKFAPG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NJNEBCEDGLOOuterClass.NJNEBCEDGLO.class);
         } else {
           jOGPBLKFAPGBuilder_.clear();
         }

@@ -85,7 +85,7 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
       super(builder);
     }
     private IceCreatureGadgetRemoveReq() {
-      entityIdList_ = emptyIntList();
+      entityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -108,9 +108,8 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
 
     private int bitField0_;
     public static final int ENTITY_ID_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList entityIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList entityIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 entity_id_list = 2;</code>
      * @return A list containing the entityIdList.
@@ -398,7 +397,7 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        entityIdList_ = emptyIntList();
+        entityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         pJLLKEJMNNB_ = false;
         sceneId_ = 0;
         return this;
@@ -547,10 +546,10 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList entityIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList entityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEntityIdListIsMutable(int capacity) {
         if (!entityIdList_.isModifiable()) {
-          entityIdList_ = makeMutableCopy(entityIdList_, capacity);
+          entityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(entityIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -625,7 +624,7 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearEntityIdList() {
-        entityIdList_ = emptyIntList();
+        entityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

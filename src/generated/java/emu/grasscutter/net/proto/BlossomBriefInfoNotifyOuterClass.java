@@ -80,7 +80,7 @@ public final class BlossomBriefInfoNotifyOuterClass extends com.google.protobuf.
       super(builder);
     }
     private BlossomBriefInfoNotify() {
-      briefInfoList_ = emptyList(emu.grasscutter.net.proto.BlossomBriefInfoOuterClass.BlossomBriefInfo.class);
+      briefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BlossomBriefInfoOuterClass.BlossomBriefInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class BlossomBriefInfoNotifyOuterClass extends com.google.protobuf.
 
     private int bitField0_;
     public static final int BRIEF_INFO_LIST_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BlossomBriefInfoOuterClass.BlossomBriefInfo> briefInfoList_ =
-        emptyList(emu.grasscutter.net.proto.BlossomBriefInfoOuterClass.BlossomBriefInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BlossomBriefInfoOuterClass.BlossomBriefInfo> briefInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BlossomBriefInfoOuterClass.BlossomBriefInfo.class);
     /**
      * <code>repeated .BlossomBriefInfo brief_info_list = 12;</code>
      */
@@ -358,7 +358,7 @@ public final class BlossomBriefInfoNotifyOuterClass extends com.google.protobuf.
         super.clear();
         bitField0_ = 0;
         if (briefInfoListBuilder_ == null) {
-          briefInfoList_ = emptyList(emu.grasscutter.net.proto.BlossomBriefInfoOuterClass.BlossomBriefInfo.class);
+          briefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BlossomBriefInfoOuterClass.BlossomBriefInfo.class);
         } else {
           briefInfoList_ = null;
           briefInfoListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class BlossomBriefInfoNotifyOuterClass extends com.google.protobuf.
           briefInfoList_.makeImmutable();
           result.briefInfoList_ = briefInfoList_;
         } else {
-          result.briefInfoList_ = briefInfoListBuilder_.buildProtobufList();
+          result.briefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(briefInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class BlossomBriefInfoNotifyOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BlossomBriefInfoOuterClass.BlossomBriefInfo> briefInfoList_ =
-          emptyList(emu.grasscutter.net.proto.BlossomBriefInfoOuterClass.BlossomBriefInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BlossomBriefInfoOuterClass.BlossomBriefInfo> briefInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BlossomBriefInfoOuterClass.BlossomBriefInfo.class);
       private void ensureBriefInfoListIsMutable() {
         if (!briefInfoList_.isModifiable()) {
-          briefInfoList_ = makeMutableCopy(briefInfoList_);
+          briefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(briefInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class BlossomBriefInfoNotifyOuterClass extends com.google.protobuf.
       public Builder addAllBriefInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BlossomBriefInfoOuterClass.BlossomBriefInfo> values) {
         if (briefInfoListBuilder_ == null) {
-          briefInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          briefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               briefInfoList_, values);
         } else {
           briefInfoListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class BlossomBriefInfoNotifyOuterClass extends com.google.protobuf.
        */
       public Builder clearBriefInfoList() {
         if (briefInfoListBuilder_ == null) {
-          briefInfoList_ = emptyList(emu.grasscutter.net.proto.BlossomBriefInfoOuterClass.BlossomBriefInfo.class);
+          briefInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BlossomBriefInfoOuterClass.BlossomBriefInfo.class);
         } else {
           briefInfoListBuilder_.clear();
         }

@@ -217,8 +217,8 @@ public final class BeyondLocalTalkDataOuterClass extends com.google.protobuf.Gen
     }
     private BeyondLocalTalkData() {
       attachPoint_ = "";
-      talkContentList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTalkContentDataOuterClass.BeyondLocalTalkContentData.class);
-      fFLBFKCEKNC_ = emptyIntList();
+      talkContentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTalkContentDataOuterClass.BeyondLocalTalkContentData.class);
+      fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       talkName_ = "";
     }
 
@@ -404,8 +404,8 @@ public final class BeyondLocalTalkDataOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int TALK_CONTENT_LIST_FIELD_NUMBER = 509;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalTalkContentDataOuterClass.BeyondLocalTalkContentData> talkContentList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalTalkContentDataOuterClass.BeyondLocalTalkContentData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalTalkContentDataOuterClass.BeyondLocalTalkContentData> talkContentList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTalkContentDataOuterClass.BeyondLocalTalkContentData.class);
     /**
      * <code>repeated .BeyondLocalTalkContentData talk_content_list = 509;</code>
      */
@@ -477,9 +477,8 @@ public final class BeyondLocalTalkDataOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int FFLBFKCEKNC_FIELD_NUMBER = 512;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fFLBFKCEKNC_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fFLBFKCEKNC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 FFLBFKCEKNC = 512;</code>
      * @return A list containing the fFLBFKCEKNC.
@@ -1027,7 +1026,7 @@ public final class BeyondLocalTalkDataOuterClass extends com.google.protobuf.Gen
         loop_ = false;
         sendEndEvent_ = false;
         if (talkContentListBuilder_ == null) {
-          talkContentList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTalkContentDataOuterClass.BeyondLocalTalkContentData.class);
+          talkContentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTalkContentDataOuterClass.BeyondLocalTalkContentData.class);
         } else {
           talkContentList_ = null;
           talkContentListBuilder_.clear();
@@ -1035,7 +1034,7 @@ public final class BeyondLocalTalkDataOuterClass extends com.google.protobuf.Gen
         bitField0_ = (bitField0_ & ~0x00000200);;
         prefabId_ = 0;
         fontSize_ = 0;
-        fFLBFKCEKNC_ = emptyIntList();
+        fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         talkName_ = "";
         attachPointSlotId_ = 0;
         configReference_ = null;
@@ -1125,7 +1124,7 @@ public final class BeyondLocalTalkDataOuterClass extends com.google.protobuf.Gen
           talkContentList_.makeImmutable();
           result.talkContentList_ = talkContentList_;
         } else {
-          result.talkContentList_ = talkContentListBuilder_.buildProtobufList();
+          result.talkContentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(talkContentListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
@@ -1879,11 +1878,11 @@ public final class BeyondLocalTalkDataOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalTalkContentDataOuterClass.BeyondLocalTalkContentData> talkContentList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalTalkContentDataOuterClass.BeyondLocalTalkContentData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalTalkContentDataOuterClass.BeyondLocalTalkContentData> talkContentList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTalkContentDataOuterClass.BeyondLocalTalkContentData.class);
       private void ensureTalkContentListIsMutable() {
         if (!talkContentList_.isModifiable()) {
-          talkContentList_ = makeMutableCopy(talkContentList_);
+          talkContentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(talkContentList_);
         }
         bitField0_ |= 0x00000200;
       }
@@ -2001,7 +2000,7 @@ public final class BeyondLocalTalkDataOuterClass extends com.google.protobuf.Gen
       public Builder addAllTalkContentList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalTalkContentDataOuterClass.BeyondLocalTalkContentData> values) {
         if (talkContentListBuilder_ == null) {
-          talkContentList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          talkContentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               talkContentList_, values);
         } else {
           talkContentListBuilder_.addAllMessages(values);
@@ -2017,7 +2016,7 @@ public final class BeyondLocalTalkDataOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearTalkContentList() {
         if (talkContentListBuilder_ == null) {
-          talkContentList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTalkContentDataOuterClass.BeyondLocalTalkContentData.class);
+          talkContentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTalkContentDataOuterClass.BeyondLocalTalkContentData.class);
         } else {
           talkContentListBuilder_.clear();
         }
@@ -2177,10 +2176,10 @@ public final class BeyondLocalTalkDataOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList fFLBFKCEKNC_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFFLBFKCEKNCIsMutable(int capacity) {
         if (!fFLBFKCEKNC_.isModifiable()) {
-          fFLBFKCEKNC_ = makeMutableCopy(fFLBFKCEKNC_, capacity);
+          fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fFLBFKCEKNC_, capacity);
         }
         bitField0_ |= 0x00001000;
       }
@@ -2255,7 +2254,7 @@ public final class BeyondLocalTalkDataOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearFFLBFKCEKNC() {
-        fFLBFKCEKNC_ = emptyIntList();
+        fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00001000);
         onChanged();
         return this;

@@ -109,8 +109,8 @@ public final class CodexDataFullNotifyOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private CodexDataFullNotify() {
-      recentViewedPushtipsList_ = emptyIntList();
-      typeDataList_ = emptyList(emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.class);
+      recentViewedPushtipsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      typeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,9 +133,8 @@ public final class CodexDataFullNotifyOuterClass extends com.google.protobuf.Gen
 
     private int bitField0_;
     public static final int RECENT_VIEWED_PUSHTIPS_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList recentViewedPushtipsList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList recentViewedPushtipsList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 recent_viewed_pushtips_list = 1;</code>
      * @return A list containing the recentViewedPushtipsList.
@@ -174,8 +173,8 @@ public final class CodexDataFullNotifyOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int TYPE_DATA_LIST_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData> typeDataList_ =
-        emptyList(emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData> typeDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.class);
     /**
      * <code>repeated .CodexTypeData type_data_list = 13;</code>
      */
@@ -489,10 +488,10 @@ public final class CodexDataFullNotifyOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        recentViewedPushtipsList_ = emptyIntList();
+        recentViewedPushtipsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         lastReadPushtipsTypeId_ = 0;
         if (typeDataListBuilder_ == null) {
-          typeDataList_ = emptyList(emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.class);
+          typeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.class);
         } else {
           typeDataList_ = null;
           typeDataListBuilder_.clear();
@@ -546,7 +545,7 @@ public final class CodexDataFullNotifyOuterClass extends com.google.protobuf.Gen
           typeDataList_.makeImmutable();
           result.typeDataList_ = typeDataList_;
         } else {
-          result.typeDataList_ = typeDataListBuilder_.buildProtobufList();
+          result.typeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(typeDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -695,10 +694,10 @@ public final class CodexDataFullNotifyOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList recentViewedPushtipsList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList recentViewedPushtipsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureRecentViewedPushtipsListIsMutable(int capacity) {
         if (!recentViewedPushtipsList_.isModifiable()) {
-          recentViewedPushtipsList_ = makeMutableCopy(recentViewedPushtipsList_, capacity);
+          recentViewedPushtipsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(recentViewedPushtipsList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -773,7 +772,7 @@ public final class CodexDataFullNotifyOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearRecentViewedPushtipsList() {
-        recentViewedPushtipsList_ = emptyIntList();
+        recentViewedPushtipsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -811,11 +810,11 @@ public final class CodexDataFullNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData> typeDataList_ =
-          emptyList(emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData> typeDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.class);
       private void ensureTypeDataListIsMutable() {
         if (!typeDataList_.isModifiable()) {
-          typeDataList_ = makeMutableCopy(typeDataList_);
+          typeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(typeDataList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -933,7 +932,7 @@ public final class CodexDataFullNotifyOuterClass extends com.google.protobuf.Gen
       public Builder addAllTypeDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData> values) {
         if (typeDataListBuilder_ == null) {
-          typeDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          typeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               typeDataList_, values);
         } else {
           typeDataListBuilder_.addAllMessages(values);
@@ -949,7 +948,7 @@ public final class CodexDataFullNotifyOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearTypeDataList() {
         if (typeDataListBuilder_ == null) {
-          typeDataList_ = emptyList(emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.class);
+          typeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.class);
         } else {
           typeDataListBuilder_.clear();
         }

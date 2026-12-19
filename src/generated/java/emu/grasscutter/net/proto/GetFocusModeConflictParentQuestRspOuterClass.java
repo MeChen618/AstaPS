@@ -108,8 +108,8 @@ public final class GetFocusModeConflictParentQuestRspOuterClass extends com.goog
       super(builder);
     }
     private GetFocusModeConflictParentQuestRsp() {
-      pGGNCFPPHJL_ = emptyIntList();
-      eJBBIFLGOEN_ = emptyIntList();
+      pGGNCFPPHJL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      eJBBIFLGOEN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -132,9 +132,8 @@ public final class GetFocusModeConflictParentQuestRspOuterClass extends com.goog
 
     private int bitField0_;
     public static final int PGGNCFPPHJL_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pGGNCFPPHJL_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList pGGNCFPPHJL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 PGGNCFPPHJL = 1;</code>
      * @return A list containing the pGGNCFPPHJL.
@@ -195,9 +194,8 @@ public final class GetFocusModeConflictParentQuestRspOuterClass extends com.goog
     }
 
     public static final int EJBBIFLGOEN_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList eJBBIFLGOEN_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList eJBBIFLGOEN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 EJBBIFLGOEN = 13;</code>
      * @return A list containing the eJBBIFLGOEN.
@@ -501,11 +499,11 @@ public final class GetFocusModeConflictParentQuestRspOuterClass extends com.goog
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        pGGNCFPPHJL_ = emptyIntList();
+        pGGNCFPPHJL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         gMPCBMKECKC_ = false;
         retcode_ = 0;
         parentQuestId_ = 0;
-        eJBBIFLGOEN_ = emptyIntList();
+        eJBBIFLGOEN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -696,10 +694,10 @@ public final class GetFocusModeConflictParentQuestRspOuterClass extends com.goog
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList pGGNCFPPHJL_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList pGGNCFPPHJL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePGGNCFPPHJLIsMutable(int capacity) {
         if (!pGGNCFPPHJL_.isModifiable()) {
-          pGGNCFPPHJL_ = makeMutableCopy(pGGNCFPPHJL_, capacity);
+          pGGNCFPPHJL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pGGNCFPPHJL_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -774,7 +772,7 @@ public final class GetFocusModeConflictParentQuestRspOuterClass extends com.goog
        * @return This builder for chaining.
        */
       public Builder clearPGGNCFPPHJL() {
-        pGGNCFPPHJL_ = emptyIntList();
+        pGGNCFPPHJL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -876,10 +874,10 @@ public final class GetFocusModeConflictParentQuestRspOuterClass extends com.goog
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList eJBBIFLGOEN_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList eJBBIFLGOEN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEJBBIFLGOENIsMutable(int capacity) {
         if (!eJBBIFLGOEN_.isModifiable()) {
-          eJBBIFLGOEN_ = makeMutableCopy(eJBBIFLGOEN_, capacity);
+          eJBBIFLGOEN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eJBBIFLGOEN_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -954,7 +952,7 @@ public final class GetFocusModeConflictParentQuestRspOuterClass extends com.goog
        * @return This builder for chaining.
        */
       public Builder clearEJBBIFLGOEN() {
-        eJBBIFLGOEN_ = emptyIntList();
+        eJBBIFLGOEN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;

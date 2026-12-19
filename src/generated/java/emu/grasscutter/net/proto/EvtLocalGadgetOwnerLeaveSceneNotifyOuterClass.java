@@ -91,7 +91,7 @@ public final class EvtLocalGadgetOwnerLeaveSceneNotifyOuterClass extends com.goo
       super(builder);
     }
     private EvtLocalGadgetOwnerLeaveSceneNotify() {
-      LifeByOwnerTypeList_ = emptyIntList();
+      LifeByOwnerTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -114,9 +114,8 @@ public final class EvtLocalGadgetOwnerLeaveSceneNotifyOuterClass extends com.goo
 
     private int bitField0_;
     public static final int _LIFE_BY_OWNER_TYPE_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList LifeByOwnerTypeList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList LifeByOwnerTypeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
         emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType> LifeByOwnerTypeList_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -409,7 +408,7 @@ public final class EvtLocalGadgetOwnerLeaveSceneNotifyOuterClass extends com.goo
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        LifeByOwnerTypeList_ = emptyIntList();
+        LifeByOwnerTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         entityId_ = 0;
         return this;
       }
@@ -545,10 +544,10 @@ public final class EvtLocalGadgetOwnerLeaveSceneNotifyOuterClass extends com.goo
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList LifeByOwnerTypeList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList LifeByOwnerTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLifeByOwnerTypeListIsMutable(int capacity) {
         if (!LifeByOwnerTypeList_.isModifiable()) {
-          LifeByOwnerTypeList_ = makeMutableCopy(LifeByOwnerTypeList_, capacity);
+          LifeByOwnerTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(LifeByOwnerTypeList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -622,7 +621,7 @@ public final class EvtLocalGadgetOwnerLeaveSceneNotifyOuterClass extends com.goo
        * @return This builder for chaining.
        */
       public Builder clearLifeByOwnerTypeList() {
-        LifeByOwnerTypeList_ = emptyIntList();
+        LifeByOwnerTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

@@ -76,7 +76,7 @@ public final class BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass extends com
       super(builder);
     }
     private BeyondLocalEquipStuffBagRowSlotInfoData() {
-      slotInfoList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEquipStuffBagSlotInfoDataOuterClass.BeyondLocalEquipStuffBagSlotInfoData.class);
+      slotInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEquipStuffBagSlotInfoDataOuterClass.BeyondLocalEquipStuffBagSlotInfoData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass extends com
 
     private int bitField0_;
     public static final int SLOT_INFO_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalEquipStuffBagSlotInfoDataOuterClass.BeyondLocalEquipStuffBagSlotInfoData> slotInfoList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalEquipStuffBagSlotInfoDataOuterClass.BeyondLocalEquipStuffBagSlotInfoData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalEquipStuffBagSlotInfoDataOuterClass.BeyondLocalEquipStuffBagSlotInfoData> slotInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEquipStuffBagSlotInfoDataOuterClass.BeyondLocalEquipStuffBagSlotInfoData.class);
     /**
      * <code>repeated .BeyondLocalEquipStuffBagSlotInfoData slot_info_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass extends com
         super.clear();
         bitField0_ = 0;
         if (slotInfoListBuilder_ == null) {
-          slotInfoList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEquipStuffBagSlotInfoDataOuterClass.BeyondLocalEquipStuffBagSlotInfoData.class);
+          slotInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEquipStuffBagSlotInfoDataOuterClass.BeyondLocalEquipStuffBagSlotInfoData.class);
         } else {
           slotInfoList_ = null;
           slotInfoListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass extends com
           slotInfoList_.makeImmutable();
           result.slotInfoList_ = slotInfoList_;
         } else {
-          result.slotInfoList_ = slotInfoListBuilder_.buildProtobufList();
+          result.slotInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(slotInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass extends com
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalEquipStuffBagSlotInfoDataOuterClass.BeyondLocalEquipStuffBagSlotInfoData> slotInfoList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalEquipStuffBagSlotInfoDataOuterClass.BeyondLocalEquipStuffBagSlotInfoData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalEquipStuffBagSlotInfoDataOuterClass.BeyondLocalEquipStuffBagSlotInfoData> slotInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEquipStuffBagSlotInfoDataOuterClass.BeyondLocalEquipStuffBagSlotInfoData.class);
       private void ensureSlotInfoListIsMutable() {
         if (!slotInfoList_.isModifiable()) {
-          slotInfoList_ = makeMutableCopy(slotInfoList_);
+          slotInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(slotInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass extends com
       public Builder addAllSlotInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalEquipStuffBagSlotInfoDataOuterClass.BeyondLocalEquipStuffBagSlotInfoData> values) {
         if (slotInfoListBuilder_ == null) {
-          slotInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          slotInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               slotInfoList_, values);
         } else {
           slotInfoListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass extends com
        */
       public Builder clearSlotInfoList() {
         if (slotInfoListBuilder_ == null) {
-          slotInfoList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEquipStuffBagSlotInfoDataOuterClass.BeyondLocalEquipStuffBagSlotInfoData.class);
+          slotInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEquipStuffBagSlotInfoDataOuterClass.BeyondLocalEquipStuffBagSlotInfoData.class);
         } else {
           slotInfoListBuilder_.clear();
         }

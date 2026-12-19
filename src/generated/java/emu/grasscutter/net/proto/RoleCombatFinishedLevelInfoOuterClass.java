@@ -105,7 +105,7 @@ public final class RoleCombatFinishedLevelInfoOuterClass extends com.google.prot
       super(builder);
     }
     private RoleCombatFinishedLevelInfo() {
-      oGDFFKLHEEE_ = emptyIntList();
+      oGDFFKLHEEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -183,9 +183,8 @@ public final class RoleCombatFinishedLevelInfoOuterClass extends com.google.prot
     }
 
     public static final int OGDFFKLHEEE_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList oGDFFKLHEEE_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList oGDFFKLHEEE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 OGDFFKLHEEE = 13;</code>
      * @return A list containing the oGDFFKLHEEE.
@@ -508,7 +507,7 @@ public final class RoleCombatFinishedLevelInfoOuterClass extends com.google.prot
         isFinish_ = false;
         isStarObtained_ = false;
         count_ = 0;
-        oGDFFKLHEEE_ = emptyIntList();
+        oGDFFKLHEEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         gAFICBBFJHL_ = 0;
         return this;
       }
@@ -864,10 +863,10 @@ public final class RoleCombatFinishedLevelInfoOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList oGDFFKLHEEE_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList oGDFFKLHEEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureOGDFFKLHEEEIsMutable(int capacity) {
         if (!oGDFFKLHEEE_.isModifiable()) {
-          oGDFFKLHEEE_ = makeMutableCopy(oGDFFKLHEEE_, capacity);
+          oGDFFKLHEEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oGDFFKLHEEE_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -942,7 +941,7 @@ public final class RoleCombatFinishedLevelInfoOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearOGDFFKLHEEE() {
-        oGDFFKLHEEE_ = emptyIntList();
+        oGDFFKLHEEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;

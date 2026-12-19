@@ -75,7 +75,7 @@ public final class BrickBreakerSelectSkillRspOuterClass extends com.google.proto
       super(builder);
     }
     private BrickBreakerSelectSkillRsp() {
-      skillId_ = emptyIntList();
+      skillId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,9 +109,8 @@ public final class BrickBreakerSelectSkillRspOuterClass extends com.google.proto
     }
 
     public static final int SKILL_ID_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList skillId_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList skillId_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 skill_id = 2;</code>
      * @return A list containing the skillId.
@@ -362,7 +361,7 @@ public final class BrickBreakerSelectSkillRspOuterClass extends com.google.proto
         super.clear();
         bitField0_ = 0;
         retcode_ = 0;
-        skillId_ = emptyIntList();
+        skillId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -529,10 +528,10 @@ public final class BrickBreakerSelectSkillRspOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList skillId_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList skillId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSkillIdIsMutable(int capacity) {
         if (!skillId_.isModifiable()) {
-          skillId_ = makeMutableCopy(skillId_, capacity);
+          skillId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(skillId_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -607,7 +606,7 @@ public final class BrickBreakerSelectSkillRspOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearSkillId() {
-        skillId_ = emptyIntList();
+        skillId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

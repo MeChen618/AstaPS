@@ -103,7 +103,7 @@ public final class BeyondShopBuyBackGoodConfigOuterClass extends com.google.prot
       super(builder);
     }
     private BeyondShopBuyBackGoodConfig() {
-      buyBackPriceList_ = emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
+      buyBackPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -182,8 +182,8 @@ public final class BeyondShopBuyBackGoodConfigOuterClass extends com.google.prot
     }
 
     public static final int BUY_BACK_PRICE_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig> buyBackPriceList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig> buyBackPriceList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
     /**
      * <code>repeated .BeyondStuffValueConfig buy_back_price_list = 4;</code>
      */
@@ -486,7 +486,7 @@ public final class BeyondShopBuyBackGoodConfigOuterClass extends com.google.prot
         sortPriority_ = 0;
         isCanBuyBack_ = false;
         if (buyBackPriceListBuilder_ == null) {
-          buyBackPriceList_ = emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
+          buyBackPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
         } else {
           buyBackPriceList_ = null;
           buyBackPriceListBuilder_.clear();
@@ -545,7 +545,7 @@ public final class BeyondShopBuyBackGoodConfigOuterClass extends com.google.prot
           buyBackPriceList_.makeImmutable();
           result.buyBackPriceList_ = buyBackPriceList_;
         } else {
-          result.buyBackPriceList_ = buyBackPriceListBuilder_.buildProtobufList();
+          result.buyBackPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(buyBackPriceListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -861,11 +861,11 @@ public final class BeyondShopBuyBackGoodConfigOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig> buyBackPriceList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig> buyBackPriceList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
       private void ensureBuyBackPriceListIsMutable() {
         if (!buyBackPriceList_.isModifiable()) {
-          buyBackPriceList_ = makeMutableCopy(buyBackPriceList_);
+          buyBackPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(buyBackPriceList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -983,7 +983,7 @@ public final class BeyondShopBuyBackGoodConfigOuterClass extends com.google.prot
       public Builder addAllBuyBackPriceList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig> values) {
         if (buyBackPriceListBuilder_ == null) {
-          buyBackPriceList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          buyBackPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               buyBackPriceList_, values);
         } else {
           buyBackPriceListBuilder_.addAllMessages(values);
@@ -999,7 +999,7 @@ public final class BeyondShopBuyBackGoodConfigOuterClass extends com.google.prot
        */
       public Builder clearBuyBackPriceList() {
         if (buyBackPriceListBuilder_ == null) {
-          buyBackPriceList_ = emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
+          buyBackPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
         } else {
           buyBackPriceListBuilder_.clear();
         }

@@ -178,7 +178,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
       super(builder);
     }
     private QueryPathReq() {
-      destinationPos_ = emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+      destinationPos_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
       queryType_ = 0;
     }
 
@@ -484,8 +484,8 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
     }
 
     public static final int DESTINATION_POS_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.VectorOuterClass.Vector> destinationPos_ =
-        emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.VectorOuterClass.Vector> destinationPos_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
     /**
      * <code>repeated .Vector destination_pos = 9;</code>
      */
@@ -946,7 +946,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
           sourcePosBuilder_ = null;
         }
         if (destinationPosBuilder_ == null) {
-          destinationPos_ = emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+          destinationPos_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
         } else {
           destinationPos_ = null;
           destinationPosBuilder_.clear();
@@ -1032,7 +1032,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
           destinationPos_.makeImmutable();
           result.destinationPos_ = destinationPos_;
         } else {
-          result.destinationPos_ = destinationPosBuilder_.buildProtobufList();
+          result.destinationPos_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(destinationPosBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -1744,11 +1744,11 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
         bitField0_ |= 0x00000008;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.VectorOuterClass.Vector> destinationPos_ =
-          emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.VectorOuterClass.Vector> destinationPos_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
       private void ensureDestinationPosIsMutable() {
         if (!destinationPos_.isModifiable()) {
-          destinationPos_ = makeMutableCopy(destinationPos_);
+          destinationPos_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(destinationPos_);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1866,7 +1866,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
       public Builder addAllDestinationPos(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.VectorOuterClass.Vector> values) {
         if (destinationPosBuilder_ == null) {
-          destinationPos_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          destinationPos_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               destinationPos_, values);
         } else {
           destinationPosBuilder_.addAllMessages(values);
@@ -1882,7 +1882,7 @@ public final class QueryPathReqOuterClass extends com.google.protobuf.GeneratedF
        */
       public Builder clearDestinationPos() {
         if (destinationPosBuilder_ == null) {
-          destinationPos_ = emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+          destinationPos_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
         } else {
           destinationPosBuilder_.clear();
         }

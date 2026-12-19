@@ -122,9 +122,9 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
       super(builder);
     }
     private PotionStageData() {
-      aJDEOIMAFML_ = emptyIntList();
-      pJPJHBCFACN_ = emptyIntList();
-      levelList_ = emptyList(emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData.class);
+      aJDEOIMAFML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      pJPJHBCFACN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -169,9 +169,8 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int AJDEOIMAFML_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aJDEOIMAFML_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList aJDEOIMAFML_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 AJDEOIMAFML = 3;</code>
      * @return A list containing the aJDEOIMAFML.
@@ -199,9 +198,8 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
     private int aJDEOIMAFMLMemoizedSerializedSize = -1;
 
     public static final int PJPJHBCFACN_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pJPJHBCFACN_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList pJPJHBCFACN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 PJPJHBCFACN = 4;</code>
      * @return A list containing the pJPJHBCFACN.
@@ -229,8 +227,8 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
     private int pJPJHBCFACNMemoizedSerializedSize = -1;
 
     public static final int LEVEL_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData> levelList_ =
-        emptyList(emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData> levelList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData.class);
     /**
      * <code>repeated .PotionLevelData level_list = 5;</code>
      */
@@ -559,10 +557,10 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
         bitField0_ = 0;
         stageId_ = 0;
         isOpen_ = false;
-        aJDEOIMAFML_ = emptyIntList();
-        pJPJHBCFACN_ = emptyIntList();
+        aJDEOIMAFML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        pJPJHBCFACN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (levelListBuilder_ == null) {
-          levelList_ = emptyList(emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData.class);
+          levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData.class);
         } else {
           levelList_ = null;
           levelListBuilder_.clear();
@@ -623,7 +621,7 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
           levelList_.makeImmutable();
           result.levelList_ = levelList_;
         } else {
-          result.levelList_ = levelListBuilder_.buildProtobufList();
+          result.levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -860,10 +858,10 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList aJDEOIMAFML_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList aJDEOIMAFML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAJDEOIMAFMLIsMutable(int capacity) {
         if (!aJDEOIMAFML_.isModifiable()) {
-          aJDEOIMAFML_ = makeMutableCopy(aJDEOIMAFML_, capacity);
+          aJDEOIMAFML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aJDEOIMAFML_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -938,16 +936,16 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearAJDEOIMAFML() {
-        aJDEOIMAFML_ = emptyIntList();
+        aJDEOIMAFML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList pJPJHBCFACN_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList pJPJHBCFACN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePJPJHBCFACNIsMutable(int capacity) {
         if (!pJPJHBCFACN_.isModifiable()) {
-          pJPJHBCFACN_ = makeMutableCopy(pJPJHBCFACN_, capacity);
+          pJPJHBCFACN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pJPJHBCFACN_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1022,17 +1020,17 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearPJPJHBCFACN() {
-        pJPJHBCFACN_ = emptyIntList();
+        pJPJHBCFACN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData> levelList_ =
-          emptyList(emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData> levelList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData.class);
       private void ensureLevelListIsMutable() {
         if (!levelList_.isModifiable()) {
-          levelList_ = makeMutableCopy(levelList_);
+          levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(levelList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1150,7 +1148,7 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
       public Builder addAllLevelList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData> values) {
         if (levelListBuilder_ == null) {
-          levelList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               levelList_, values);
         } else {
           levelListBuilder_.addAllMessages(values);
@@ -1166,7 +1164,7 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearLevelList() {
         if (levelListBuilder_ == null) {
-          levelList_ = emptyList(emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData.class);
+          levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData.class);
         } else {
           levelListBuilder_.clear();
         }

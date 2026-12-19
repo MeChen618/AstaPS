@@ -117,7 +117,7 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
       super(builder);
     }
     private ChessActivityDetailInfo() {
-      finishedMapIdList_ = emptyIntList();
+      finishedMapIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -195,9 +195,8 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
     }
 
     public static final int FINISHED_MAP_ID_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList finishedMapIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList finishedMapIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 finished_map_id_list = 6;</code>
      * @return A list containing the finishedMapIdList.
@@ -564,7 +563,7 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
         isTeachDungeonFinished_ = false;
         lHJGGCEAHGP_ = 0;
         fGKHNDJEJHB_ = 0;
-        finishedMapIdList_ = emptyIntList();
+        finishedMapIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         kCBOMFMBFIK_ = 0;
         contentCloseTime_ = 0;
         isContentClosed_ = false;
@@ -946,10 +945,10 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList finishedMapIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList finishedMapIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFinishedMapIdListIsMutable(int capacity) {
         if (!finishedMapIdList_.isModifiable()) {
-          finishedMapIdList_ = makeMutableCopy(finishedMapIdList_, capacity);
+          finishedMapIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(finishedMapIdList_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1024,7 +1023,7 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearFinishedMapIdList() {
-        finishedMapIdList_ = emptyIntList();
+        finishedMapIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;

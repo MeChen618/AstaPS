@@ -90,8 +90,8 @@ public final class IceCreatureGadgetUnlockNotifyOuterClass extends com.google.pr
       super(builder);
     }
     private IceCreatureGadgetUnlockNotify() {
-      oILLOKAPPBE_ = emptyIntList();
-      unlockedGadgetIdList_ = emptyIntList();
+      oILLOKAPPBE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      unlockedGadgetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -114,9 +114,8 @@ public final class IceCreatureGadgetUnlockNotifyOuterClass extends com.google.pr
 
     private int bitField0_;
     public static final int OILLOKAPPBE_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList oILLOKAPPBE_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList oILLOKAPPBE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 OILLOKAPPBE = 5;</code>
      * @return A list containing the oILLOKAPPBE.
@@ -144,9 +143,8 @@ public final class IceCreatureGadgetUnlockNotifyOuterClass extends com.google.pr
     private int oILLOKAPPBEMemoizedSerializedSize = -1;
 
     public static final int UNLOCKED_GADGET_ID_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList unlockedGadgetIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList unlockedGadgetIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 unlocked_gadget_id_list = 12;</code>
      * @return A list containing the unlockedGadgetIdList.
@@ -416,8 +414,8 @@ public final class IceCreatureGadgetUnlockNotifyOuterClass extends com.google.pr
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        oILLOKAPPBE_ = emptyIntList();
-        unlockedGadgetIdList_ = emptyIntList();
+        oILLOKAPPBE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        unlockedGadgetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -572,10 +570,10 @@ public final class IceCreatureGadgetUnlockNotifyOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList oILLOKAPPBE_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList oILLOKAPPBE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureOILLOKAPPBEIsMutable(int capacity) {
         if (!oILLOKAPPBE_.isModifiable()) {
-          oILLOKAPPBE_ = makeMutableCopy(oILLOKAPPBE_, capacity);
+          oILLOKAPPBE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oILLOKAPPBE_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -650,16 +648,16 @@ public final class IceCreatureGadgetUnlockNotifyOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearOILLOKAPPBE() {
-        oILLOKAPPBE_ = emptyIntList();
+        oILLOKAPPBE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList unlockedGadgetIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList unlockedGadgetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUnlockedGadgetIdListIsMutable(int capacity) {
         if (!unlockedGadgetIdList_.isModifiable()) {
-          unlockedGadgetIdList_ = makeMutableCopy(unlockedGadgetIdList_, capacity);
+          unlockedGadgetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(unlockedGadgetIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -734,7 +732,7 @@ public final class IceCreatureGadgetUnlockNotifyOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearUnlockedGadgetIdList() {
-        unlockedGadgetIdList_ = emptyIntList();
+        unlockedGadgetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

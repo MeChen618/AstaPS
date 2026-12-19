@@ -92,8 +92,8 @@ public final class ILGDOJDDLCNOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private ILGDOJDDLCN() {
-      mCPDDLDCMAK_ = emptyIntList();
-      cNDOEFBAMMP_ = emptyIntList();
+      mCPDDLDCMAK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      cNDOEFBAMMP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -127,9 +127,8 @@ public final class ILGDOJDDLCNOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int MCPDDLDCMAK_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mCPDDLDCMAK_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mCPDDLDCMAK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 MCPDDLDCMAK = 7;</code>
      * @return A list containing the mCPDDLDCMAK.
@@ -157,9 +156,8 @@ public final class ILGDOJDDLCNOuterClass extends com.google.protobuf.GeneratedFi
     private int mCPDDLDCMAKMemoizedSerializedSize = -1;
 
     public static final int CNDOEFBAMMP_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cNDOEFBAMMP_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList cNDOEFBAMMP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 CNDOEFBAMMP = 12;</code>
      * @return A list containing the cNDOEFBAMMP.
@@ -437,8 +435,8 @@ public final class ILGDOJDDLCNOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         dJPBDGMCMBB_ = 0;
-        mCPDDLDCMAK_ = emptyIntList();
-        cNDOEFBAMMP_ = emptyIntList();
+        mCPDDLDCMAK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        cNDOEFBAMMP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -637,10 +635,10 @@ public final class ILGDOJDDLCNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList mCPDDLDCMAK_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mCPDDLDCMAK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMCPDDLDCMAKIsMutable(int capacity) {
         if (!mCPDDLDCMAK_.isModifiable()) {
-          mCPDDLDCMAK_ = makeMutableCopy(mCPDDLDCMAK_, capacity);
+          mCPDDLDCMAK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mCPDDLDCMAK_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -715,16 +713,16 @@ public final class ILGDOJDDLCNOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearMCPDDLDCMAK() {
-        mCPDDLDCMAK_ = emptyIntList();
+        mCPDDLDCMAK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList cNDOEFBAMMP_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList cNDOEFBAMMP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCNDOEFBAMMPIsMutable(int capacity) {
         if (!cNDOEFBAMMP_.isModifiable()) {
-          cNDOEFBAMMP_ = makeMutableCopy(cNDOEFBAMMP_, capacity);
+          cNDOEFBAMMP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cNDOEFBAMMP_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -799,7 +797,7 @@ public final class ILGDOJDDLCNOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearCNDOEFBAMMP() {
-        cNDOEFBAMMP_ = emptyIntList();
+        cNDOEFBAMMP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

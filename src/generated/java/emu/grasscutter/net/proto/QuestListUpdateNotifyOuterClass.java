@@ -80,7 +80,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private QuestListUpdateNotify() {
-      questList_ = emptyList(emu.grasscutter.net.proto.QuestOuterClass.Quest.class);
+      questList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.QuestOuterClass.Quest.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int QUEST_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.QuestOuterClass.Quest> questList_ =
-        emptyList(emu.grasscutter.net.proto.QuestOuterClass.Quest.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.QuestOuterClass.Quest> questList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.QuestOuterClass.Quest.class);
     /**
      * <code>repeated .Quest quest_list = 9;</code>
      */
@@ -358,7 +358,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         if (questListBuilder_ == null) {
-          questList_ = emptyList(emu.grasscutter.net.proto.QuestOuterClass.Quest.class);
+          questList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.QuestOuterClass.Quest.class);
         } else {
           questList_ = null;
           questListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
           questList_.makeImmutable();
           result.questList_ = questList_;
         } else {
-          result.questList_ = questListBuilder_.buildProtobufList();
+          result.questList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(questListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.QuestOuterClass.Quest> questList_ =
-          emptyList(emu.grasscutter.net.proto.QuestOuterClass.Quest.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.QuestOuterClass.Quest> questList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.QuestOuterClass.Quest.class);
       private void ensureQuestListIsMutable() {
         if (!questList_.isModifiable()) {
-          questList_ = makeMutableCopy(questList_);
+          questList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(questList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
       public Builder addAllQuestList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.QuestOuterClass.Quest> values) {
         if (questListBuilder_ == null) {
-          questList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          questList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               questList_, values);
         } else {
           questListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class QuestListUpdateNotifyOuterClass extends com.google.protobuf.G
        */
       public Builder clearQuestList() {
         if (questListBuilder_ == null) {
-          questList_ = emptyList(emu.grasscutter.net.proto.QuestOuterClass.Quest.class);
+          questList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.QuestOuterClass.Quest.class);
         } else {
           questListBuilder_.clear();
         }

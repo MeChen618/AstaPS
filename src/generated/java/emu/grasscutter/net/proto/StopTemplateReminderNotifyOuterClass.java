@@ -79,7 +79,7 @@ public final class StopTemplateReminderNotifyOuterClass extends com.google.proto
       super(builder);
     }
     private StopTemplateReminderNotify() {
-      paramList_ = emptyLongList();
+      paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -102,9 +102,8 @@ public final class StopTemplateReminderNotifyOuterClass extends com.google.proto
 
     private int bitField0_;
     public static final int PARAM_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList paramList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList paramList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated int64 param_list = 1;</code>
      * @return A list containing the paramList.
@@ -369,7 +368,7 @@ public final class StopTemplateReminderNotifyOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        paramList_ = emptyLongList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         templateReminderId_ = 0;
         return this;
       }
@@ -505,10 +504,10 @@ public final class StopTemplateReminderNotifyOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.LongList paramList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureParamListIsMutable(int capacity) {
         if (!paramList_.isModifiable()) {
-          paramList_ = makeMutableCopy(paramList_, capacity);
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(paramList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -583,7 +582,7 @@ public final class StopTemplateReminderNotifyOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearParamList() {
-        paramList_ = emptyLongList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

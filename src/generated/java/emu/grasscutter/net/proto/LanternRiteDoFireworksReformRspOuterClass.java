@@ -124,7 +124,7 @@ public final class LanternRiteDoFireworksReformRspOuterClass extends com.google.
       super(builder);
     }
     private LanternRiteDoFireworksReformRsp() {
-      factorInfoList_ = emptyList(emu.grasscutter.net.proto.LanternRiteFireworksReformFactorInfoOuterClass.LanternRiteFireworksReformFactorInfo.class);
+      factorInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanternRiteFireworksReformFactorInfoOuterClass.LanternRiteFireworksReformFactorInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -224,8 +224,8 @@ public final class LanternRiteDoFireworksReformRspOuterClass extends com.google.
     }
 
     public static final int FACTOR_INFO_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LanternRiteFireworksReformFactorInfoOuterClass.LanternRiteFireworksReformFactorInfo> factorInfoList_ =
-        emptyList(emu.grasscutter.net.proto.LanternRiteFireworksReformFactorInfoOuterClass.LanternRiteFireworksReformFactorInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LanternRiteFireworksReformFactorInfoOuterClass.LanternRiteFireworksReformFactorInfo> factorInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanternRiteFireworksReformFactorInfoOuterClass.LanternRiteFireworksReformFactorInfo.class);
     /**
      * <code>repeated .LanternRiteFireworksReformFactorInfo factor_info_list = 8;</code>
      */
@@ -582,7 +582,7 @@ public final class LanternRiteDoFireworksReformRspOuterClass extends com.google.
         hHHAFOBGHLO_ = 0;
         kOJDACPEAHJ_ = 0;
         if (factorInfoListBuilder_ == null) {
-          factorInfoList_ = emptyList(emu.grasscutter.net.proto.LanternRiteFireworksReformFactorInfoOuterClass.LanternRiteFireworksReformFactorInfo.class);
+          factorInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanternRiteFireworksReformFactorInfoOuterClass.LanternRiteFireworksReformFactorInfo.class);
         } else {
           factorInfoList_ = null;
           factorInfoListBuilder_.clear();
@@ -656,7 +656,7 @@ public final class LanternRiteDoFireworksReformRspOuterClass extends com.google.
           factorInfoList_.makeImmutable();
           result.factorInfoList_ = factorInfoList_;
         } else {
-          result.factorInfoList_ = factorInfoListBuilder_.buildProtobufList();
+          result.factorInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(factorInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -1049,11 +1049,11 @@ public final class LanternRiteDoFireworksReformRspOuterClass extends com.google.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LanternRiteFireworksReformFactorInfoOuterClass.LanternRiteFireworksReformFactorInfo> factorInfoList_ =
-          emptyList(emu.grasscutter.net.proto.LanternRiteFireworksReformFactorInfoOuterClass.LanternRiteFireworksReformFactorInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LanternRiteFireworksReformFactorInfoOuterClass.LanternRiteFireworksReformFactorInfo> factorInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanternRiteFireworksReformFactorInfoOuterClass.LanternRiteFireworksReformFactorInfo.class);
       private void ensureFactorInfoListIsMutable() {
         if (!factorInfoList_.isModifiable()) {
-          factorInfoList_ = makeMutableCopy(factorInfoList_);
+          factorInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(factorInfoList_);
         }
         bitField0_ |= 0x00000080;
       }
@@ -1171,7 +1171,7 @@ public final class LanternRiteDoFireworksReformRspOuterClass extends com.google.
       public Builder addAllFactorInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LanternRiteFireworksReformFactorInfoOuterClass.LanternRiteFireworksReformFactorInfo> values) {
         if (factorInfoListBuilder_ == null) {
-          factorInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          factorInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               factorInfoList_, values);
         } else {
           factorInfoListBuilder_.addAllMessages(values);
@@ -1187,7 +1187,7 @@ public final class LanternRiteDoFireworksReformRspOuterClass extends com.google.
        */
       public Builder clearFactorInfoList() {
         if (factorInfoListBuilder_ == null) {
-          factorInfoList_ = emptyList(emu.grasscutter.net.proto.LanternRiteFireworksReformFactorInfoOuterClass.LanternRiteFireworksReformFactorInfo.class);
+          factorInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanternRiteFireworksReformFactorInfoOuterClass.LanternRiteFireworksReformFactorInfo.class);
         } else {
           factorInfoListBuilder_.clear();
         }

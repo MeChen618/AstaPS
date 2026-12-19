@@ -80,7 +80,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private ScenePlayerInfoNotify() {
-      playerInfoList_ = emptyList(emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.class);
+      playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int PLAYER_INFO_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo> playerInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo> playerInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.class);
     /**
      * <code>repeated .ScenePlayerInfo player_info_list = 4;</code>
      */
@@ -358,7 +358,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         if (playerInfoListBuilder_ == null) {
-          playerInfoList_ = emptyList(emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.class);
+          playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.class);
         } else {
           playerInfoList_ = null;
           playerInfoListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
           playerInfoList_.makeImmutable();
           result.playerInfoList_ = playerInfoList_;
         } else {
-          result.playerInfoList_ = playerInfoListBuilder_.buildProtobufList();
+          result.playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo> playerInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo> playerInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.class);
       private void ensurePlayerInfoListIsMutable() {
         if (!playerInfoList_.isModifiable()) {
-          playerInfoList_ = makeMutableCopy(playerInfoList_);
+          playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(playerInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
       public Builder addAllPlayerInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo> values) {
         if (playerInfoListBuilder_ == null) {
-          playerInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               playerInfoList_, values);
         } else {
           playerInfoListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class ScenePlayerInfoNotifyOuterClass extends com.google.protobuf.G
        */
       public Builder clearPlayerInfoList() {
         if (playerInfoListBuilder_ == null) {
-          playerInfoList_ = emptyList(emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.class);
+          playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayerInfoOuterClass.ScenePlayerInfo.class);
         } else {
           playerInfoListBuilder_.clear();
         }

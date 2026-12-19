@@ -191,7 +191,7 @@ public final class PAABGKKOLNFOuterClass extends com.google.protobuf.GeneratedFi
       XboxGamertag_ = "";
       Xuid_ = "";
       platformType_ = 0;
-      bABONPANAJF_ = emptyIntList();
+      bABONPANAJF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -516,9 +516,8 @@ public final class PAABGKKOLNFOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int BABONPANAJF_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList bABONPANAJF_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList bABONPANAJF_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 BABONPANAJF = 13;</code>
      * @return A list containing the bABONPANAJF.
@@ -914,7 +913,7 @@ public final class PAABGKKOLNFOuterClass extends com.google.protobuf.GeneratedFi
         XboxGamertag_ = "";
         Xuid_ = "";
         platformType_ = 0;
-        bABONPANAJF_ = emptyIntList();
+        bABONPANAJF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -1892,10 +1891,10 @@ public final class PAABGKKOLNFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList bABONPANAJF_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList bABONPANAJF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureBABONPANAJFIsMutable(int capacity) {
         if (!bABONPANAJF_.isModifiable()) {
-          bABONPANAJF_ = makeMutableCopy(bABONPANAJF_, capacity);
+          bABONPANAJF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bABONPANAJF_, capacity);
         }
         bitField0_ |= 0x00001000;
       }
@@ -1970,7 +1969,7 @@ public final class PAABGKKOLNFOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearBABONPANAJF() {
-        bABONPANAJF_ = emptyIntList();
+        bABONPANAJF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00001000);
         onChanged();
         return this;

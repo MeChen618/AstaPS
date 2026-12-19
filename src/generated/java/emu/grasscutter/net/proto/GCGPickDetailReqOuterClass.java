@@ -73,7 +73,7 @@ public final class GCGPickDetailReqOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private GCGPickDetailReq() {
-      satisfiedCondList_ = emptyIntList();
+      satisfiedCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class GCGPickDetailReqOuterClass extends com.google.protobuf.Genera
 
     private int bitField0_;
     public static final int SATISFIED_COND_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList satisfiedCondList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList satisfiedCondList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 satisfied_cond_list = 2;</code>
      * @return A list containing the satisfiedCondList.
@@ -341,7 +340,7 @@ public final class GCGPickDetailReqOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        satisfiedCondList_ = emptyIntList();
+        satisfiedCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class GCGPickDetailReqOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList satisfiedCondList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList satisfiedCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSatisfiedCondListIsMutable(int capacity) {
         if (!satisfiedCondList_.isModifiable()) {
-          satisfiedCondList_ = makeMutableCopy(satisfiedCondList_, capacity);
+          satisfiedCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(satisfiedCondList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class GCGPickDetailReqOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearSatisfiedCondList() {
-        satisfiedCondList_ = emptyIntList();
+        satisfiedCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

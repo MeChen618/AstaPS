@@ -75,7 +75,7 @@ public final class PCFCEPCDAFKOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private PCFCEPCDAFK() {
-      mALMHGCCJLL_ = emptyIntList();
+      mALMHGCCJLL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,9 +109,8 @@ public final class PCFCEPCDAFKOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int MALMHGCCJLL_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mALMHGCCJLL_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mALMHGCCJLL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 MALMHGCCJLL = 15;</code>
      * @return A list containing the mALMHGCCJLL.
@@ -362,7 +361,7 @@ public final class PCFCEPCDAFKOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         difficultyId_ = 0;
-        mALMHGCCJLL_ = emptyIntList();
+        mALMHGCCJLL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -529,10 +528,10 @@ public final class PCFCEPCDAFKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList mALMHGCCJLL_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mALMHGCCJLL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMALMHGCCJLLIsMutable(int capacity) {
         if (!mALMHGCCJLL_.isModifiable()) {
-          mALMHGCCJLL_ = makeMutableCopy(mALMHGCCJLL_, capacity);
+          mALMHGCCJLL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mALMHGCCJLL_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -607,7 +606,7 @@ public final class PCFCEPCDAFKOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearMALMHGCCJLL() {
-        mALMHGCCJLL_ = emptyIntList();
+        mALMHGCCJLL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

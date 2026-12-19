@@ -96,8 +96,8 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private DestroyMaterialRsp() {
-      itemIdList_ = emptyIntList();
-      itemCountList_ = emptyIntList();
+      itemIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      itemCountList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -131,9 +131,8 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int ITEM_ID_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList itemIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList itemIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 item_id_list = 12;</code>
      * @return A list containing the itemIdList.
@@ -161,9 +160,8 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
     private int itemIdListMemoizedSerializedSize = -1;
 
     public static final int ITEM_COUNT_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList itemCountList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList itemCountList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 item_count_list = 13;</code>
      * @return A list containing the itemCountList.
@@ -445,8 +443,8 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
         super.clear();
         bitField0_ = 0;
         retcode_ = 0;
-        itemIdList_ = emptyIntList();
-        itemCountList_ = emptyIntList();
+        itemIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        itemCountList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -645,10 +643,10 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList itemIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList itemIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureItemIdListIsMutable(int capacity) {
         if (!itemIdList_.isModifiable()) {
-          itemIdList_ = makeMutableCopy(itemIdList_, capacity);
+          itemIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(itemIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -723,16 +721,16 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearItemIdList() {
-        itemIdList_ = emptyIntList();
+        itemIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList itemCountList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList itemCountList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureItemCountListIsMutable(int capacity) {
         if (!itemCountList_.isModifiable()) {
-          itemCountList_ = makeMutableCopy(itemCountList_, capacity);
+          itemCountList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(itemCountList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -807,7 +805,7 @@ public final class DestroyMaterialRspOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearItemCountList() {
-        itemCountList_ = emptyIntList();
+        itemCountList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

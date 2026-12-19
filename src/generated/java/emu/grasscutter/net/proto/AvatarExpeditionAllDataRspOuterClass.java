@@ -119,7 +119,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       super(builder);
     }
     private AvatarExpeditionAllDataRsp() {
-      openExpeditionList_ = emptyIntList();
+      openExpeditionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -245,9 +245,8 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
     }
 
     public static final int OPEN_EXPEDITION_LIST_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList openExpeditionList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList openExpeditionList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 open_expedition_list = 9;</code>
      * @return A list containing the openExpeditionList.
@@ -573,7 +572,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         bitField0_ = 0;
         expeditionCountLimit_ = 0;
         internalGetMutableExpeditionInfoMap().clear();
-        openExpeditionList_ = emptyIntList();
+        openExpeditionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         retcode_ = 0;
         return this;
       }
@@ -925,10 +924,10 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         return (emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo.Builder) entry;
       }
 
-      private com.google.protobuf.Internal.IntList openExpeditionList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList openExpeditionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureOpenExpeditionListIsMutable(int capacity) {
         if (!openExpeditionList_.isModifiable()) {
-          openExpeditionList_ = makeMutableCopy(openExpeditionList_, capacity);
+          openExpeditionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(openExpeditionList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1003,7 +1002,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
        * @return This builder for chaining.
        */
       public Builder clearOpenExpeditionList() {
-        openExpeditionList_ = emptyIntList();
+        openExpeditionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

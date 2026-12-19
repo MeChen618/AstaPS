@@ -212,10 +212,10 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       super(builder);
     }
     private AvatarSkillDepotChangeNotify() {
-      SpecialProudSkillList_ = emptyIntList();
-      talentIdList_ = emptyIntList();
-      UnlockedSkillDepotIdList_ = emptyIntList();
-      proudSkillList_ = emptyIntList();
+      SpecialProudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      talentIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      UnlockedSkillDepotIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      proudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -430,9 +430,8 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
     }
 
     public static final int _SPECIAL_PROUD_SKILL_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList SpecialProudSkillList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList SpecialProudSkillList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 _special_proud_skill_list = 7;</code>
      * @return A list containing the specialProudSkillList.
@@ -471,9 +470,8 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
     }
 
     public static final int TALENT_ID_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList talentIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList talentIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 talent_id_list = 11;</code>
      * @return A list containing the talentIdList.
@@ -501,9 +499,8 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
     private int talentIdListMemoizedSerializedSize = -1;
 
     public static final int _UNLOCKED_SKILL_DEPOT_ID_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList UnlockedSkillDepotIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList UnlockedSkillDepotIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 _unlocked_skill_depot_id_list = 12;</code>
      * @return A list containing the unlockedSkillDepotIdList.
@@ -542,9 +539,8 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
     }
 
     public static final int PROUD_SKILL_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList proudSkillList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList proudSkillList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 proud_skill_list = 15;</code>
      * @return A list containing the proudSkillList.
@@ -995,12 +991,12 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
         entityId_ = 0;
         internalGetMutableProudSkillExtraLevelMap().clear();
         skillDepotId_ = 0;
-        SpecialProudSkillList_ = emptyIntList();
+        SpecialProudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         coreProudSkillLevel_ = 0;
-        talentIdList_ = emptyIntList();
-        UnlockedSkillDepotIdList_ = emptyIntList();
+        talentIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        UnlockedSkillDepotIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         avatarGuid_ = 0L;
-        proudSkillList_ = emptyIntList();
+        proudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -1619,10 +1615,10 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList SpecialProudSkillList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList SpecialProudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSpecialProudSkillListIsMutable(int capacity) {
         if (!SpecialProudSkillList_.isModifiable()) {
-          SpecialProudSkillList_ = makeMutableCopy(SpecialProudSkillList_, capacity);
+          SpecialProudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(SpecialProudSkillList_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1697,7 +1693,7 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearSpecialProudSkillList() {
-        SpecialProudSkillList_ = emptyIntList();
+        SpecialProudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
@@ -1735,10 +1731,10 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList talentIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList talentIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTalentIdListIsMutable(int capacity) {
         if (!talentIdList_.isModifiable()) {
-          talentIdList_ = makeMutableCopy(talentIdList_, capacity);
+          talentIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(talentIdList_, capacity);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1813,16 +1809,16 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearTalentIdList() {
-        talentIdList_ = emptyIntList();
+        talentIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList UnlockedSkillDepotIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList UnlockedSkillDepotIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUnlockedSkillDepotIdListIsMutable(int capacity) {
         if (!UnlockedSkillDepotIdList_.isModifiable()) {
-          UnlockedSkillDepotIdList_ = makeMutableCopy(UnlockedSkillDepotIdList_, capacity);
+          UnlockedSkillDepotIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(UnlockedSkillDepotIdList_, capacity);
         }
         bitField0_ |= 0x00000080;
       }
@@ -1897,7 +1893,7 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearUnlockedSkillDepotIdList() {
-        UnlockedSkillDepotIdList_ = emptyIntList();
+        UnlockedSkillDepotIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
@@ -1935,10 +1931,10 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList proudSkillList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList proudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureProudSkillListIsMutable(int capacity) {
         if (!proudSkillList_.isModifiable()) {
-          proudSkillList_ = makeMutableCopy(proudSkillList_, capacity);
+          proudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(proudSkillList_, capacity);
         }
         bitField0_ |= 0x00000200;
       }
@@ -2013,7 +2009,7 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearProudSkillList() {
-        proudSkillList_ = emptyIntList();
+        proudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;

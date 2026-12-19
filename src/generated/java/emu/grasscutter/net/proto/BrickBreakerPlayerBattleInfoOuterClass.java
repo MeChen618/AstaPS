@@ -150,11 +150,11 @@ public final class BrickBreakerPlayerBattleInfoOuterClass extends com.google.pro
       super(builder);
     }
     private BrickBreakerPlayerBattleInfo() {
-      avatarId_ = emptyIntList();
-      costumeId_ = emptyIntList();
-      skillList_ = emptyIntList();
+      avatarId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      costumeId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       nickname_ = "";
-      dAOEBJPMJCK_ = emptyIntList();
+      dAOEBJPMJCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -188,9 +188,8 @@ public final class BrickBreakerPlayerBattleInfoOuterClass extends com.google.pro
     }
 
     public static final int AVATAR_ID_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList avatarId_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList avatarId_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 avatar_id = 2;</code>
      * @return A list containing the avatarId.
@@ -218,9 +217,8 @@ public final class BrickBreakerPlayerBattleInfoOuterClass extends com.google.pro
     private int avatarIdMemoizedSerializedSize = -1;
 
     public static final int COSTUME_ID_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList costumeId_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList costumeId_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 costume_id = 3;</code>
      * @return A list containing the costumeId.
@@ -248,9 +246,8 @@ public final class BrickBreakerPlayerBattleInfoOuterClass extends com.google.pro
     private int costumeIdMemoizedSerializedSize = -1;
 
     public static final int SKILL_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList skillList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList skillList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 skill_list = 4;</code>
      * @return A list containing the skillList.
@@ -339,9 +336,8 @@ public final class BrickBreakerPlayerBattleInfoOuterClass extends com.google.pro
     }
 
     public static final int DAOEBJPMJCK_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList dAOEBJPMJCK_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList dAOEBJPMJCK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 DAOEBJPMJCK = 8;</code>
      * @return A list containing the dAOEBJPMJCK.
@@ -707,13 +703,13 @@ public final class BrickBreakerPlayerBattleInfoOuterClass extends com.google.pro
         super.clear();
         bitField0_ = 0;
         uid_ = 0;
-        avatarId_ = emptyIntList();
-        costumeId_ = emptyIntList();
-        skillList_ = emptyIntList();
+        avatarId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        costumeId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         isReady_ = false;
         nickname_ = "";
         isChanging_ = false;
-        dAOEBJPMJCK_ = emptyIntList();
+        dAOEBJPMJCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -1014,10 +1010,10 @@ public final class BrickBreakerPlayerBattleInfoOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList avatarId_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList avatarId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAvatarIdIsMutable(int capacity) {
         if (!avatarId_.isModifiable()) {
-          avatarId_ = makeMutableCopy(avatarId_, capacity);
+          avatarId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarId_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1092,16 +1088,16 @@ public final class BrickBreakerPlayerBattleInfoOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
-        avatarId_ = emptyIntList();
+        avatarId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList costumeId_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList costumeId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCostumeIdIsMutable(int capacity) {
         if (!costumeId_.isModifiable()) {
-          costumeId_ = makeMutableCopy(costumeId_, capacity);
+          costumeId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(costumeId_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1176,16 +1172,16 @@ public final class BrickBreakerPlayerBattleInfoOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearCostumeId() {
-        costumeId_ = emptyIntList();
+        costumeId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList skillList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSkillListIsMutable(int capacity) {
         if (!skillList_.isModifiable()) {
-          skillList_ = makeMutableCopy(skillList_, capacity);
+          skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(skillList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1260,7 +1256,7 @@ public final class BrickBreakerPlayerBattleInfoOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearSkillList() {
-        skillList_ = emptyIntList();
+        skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
@@ -1402,10 +1398,10 @@ public final class BrickBreakerPlayerBattleInfoOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList dAOEBJPMJCK_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList dAOEBJPMJCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDAOEBJPMJCKIsMutable(int capacity) {
         if (!dAOEBJPMJCK_.isModifiable()) {
-          dAOEBJPMJCK_ = makeMutableCopy(dAOEBJPMJCK_, capacity);
+          dAOEBJPMJCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dAOEBJPMJCK_, capacity);
         }
         bitField0_ |= 0x00000080;
       }
@@ -1480,7 +1476,7 @@ public final class BrickBreakerPlayerBattleInfoOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearDAOEBJPMJCK() {
-        dAOEBJPMJCK_ = emptyIntList();
+        dAOEBJPMJCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;

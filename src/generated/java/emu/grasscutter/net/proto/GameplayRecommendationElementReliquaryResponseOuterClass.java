@@ -112,8 +112,8 @@ public final class GameplayRecommendationElementReliquaryResponseOuterClass exte
       super(builder);
     }
     private GameplayRecommendationElementReliquaryResponse() {
-      mainPropDataList_ = emptyList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.class);
-      iLGHFHIGLGO_ = emptyList(emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.class);
+      mainPropDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.class);
+      iLGHFHIGLGO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -147,8 +147,8 @@ public final class GameplayRecommendationElementReliquaryResponseOuterClass exte
     }
 
     public static final int MAIN_PROP_DATA_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData> mainPropDataList_ =
-        emptyList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData> mainPropDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.class);
     /**
      * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 11;</code>
      */
@@ -198,8 +198,8 @@ public final class GameplayRecommendationElementReliquaryResponseOuterClass exte
     }
 
     public static final int ILGHFHIGLGO_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN> iLGHFHIGLGO_ =
-        emptyList(emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN> iLGHFHIGLGO_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.class);
     /**
      * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 13;</code>
      */
@@ -499,14 +499,14 @@ public final class GameplayRecommendationElementReliquaryResponseOuterClass exte
         bitField0_ = 0;
         elementType_ = 0;
         if (mainPropDataListBuilder_ == null) {
-          mainPropDataList_ = emptyList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.class);
+          mainPropDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.class);
         } else {
           mainPropDataList_ = null;
           mainPropDataListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
         if (iLGHFHIGLGOBuilder_ == null) {
-          iLGHFHIGLGO_ = emptyList(emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.class);
+          iLGHFHIGLGO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.class);
         } else {
           iLGHFHIGLGO_ = null;
           iLGHFHIGLGOBuilder_.clear();
@@ -556,7 +556,7 @@ public final class GameplayRecommendationElementReliquaryResponseOuterClass exte
           mainPropDataList_.makeImmutable();
           result.mainPropDataList_ = mainPropDataList_;
         } else {
-          result.mainPropDataList_ = mainPropDataListBuilder_.buildProtobufList();
+          result.mainPropDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mainPropDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -564,7 +564,7 @@ public final class GameplayRecommendationElementReliquaryResponseOuterClass exte
           iLGHFHIGLGO_.makeImmutable();
           result.iLGHFHIGLGO_ = iLGHFHIGLGO_;
         } else {
-          result.iLGHFHIGLGO_ = iLGHFHIGLGOBuilder_.buildProtobufList();
+          result.iLGHFHIGLGO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iLGHFHIGLGOBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -759,11 +759,11 @@ public final class GameplayRecommendationElementReliquaryResponseOuterClass exte
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData> mainPropDataList_ =
-          emptyList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData> mainPropDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.class);
       private void ensureMainPropDataListIsMutable() {
         if (!mainPropDataList_.isModifiable()) {
-          mainPropDataList_ = makeMutableCopy(mainPropDataList_);
+          mainPropDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mainPropDataList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -881,7 +881,7 @@ public final class GameplayRecommendationElementReliquaryResponseOuterClass exte
       public Builder addAllMainPropDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData> values) {
         if (mainPropDataListBuilder_ == null) {
-          mainPropDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          mainPropDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               mainPropDataList_, values);
         } else {
           mainPropDataListBuilder_.addAllMessages(values);
@@ -897,7 +897,7 @@ public final class GameplayRecommendationElementReliquaryResponseOuterClass exte
        */
       public Builder clearMainPropDataList() {
         if (mainPropDataListBuilder_ == null) {
-          mainPropDataList_ = emptyList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.class);
+          mainPropDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.class);
         } else {
           mainPropDataListBuilder_.clear();
         }
@@ -993,11 +993,11 @@ public final class GameplayRecommendationElementReliquaryResponseOuterClass exte
         return mainPropDataListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN> iLGHFHIGLGO_ =
-          emptyList(emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN> iLGHFHIGLGO_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.class);
       private void ensureILGHFHIGLGOIsMutable() {
         if (!iLGHFHIGLGO_.isModifiable()) {
-          iLGHFHIGLGO_ = makeMutableCopy(iLGHFHIGLGO_);
+          iLGHFHIGLGO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(iLGHFHIGLGO_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1115,7 +1115,7 @@ public final class GameplayRecommendationElementReliquaryResponseOuterClass exte
       public Builder addAllILGHFHIGLGO(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN> values) {
         if (iLGHFHIGLGOBuilder_ == null) {
-          iLGHFHIGLGO_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          iLGHFHIGLGO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               iLGHFHIGLGO_, values);
         } else {
           iLGHFHIGLGOBuilder_.addAllMessages(values);
@@ -1131,7 +1131,7 @@ public final class GameplayRecommendationElementReliquaryResponseOuterClass exte
        */
       public Builder clearILGHFHIGLGO() {
         if (iLGHFHIGLGOBuilder_ == null) {
-          iLGHFHIGLGO_ = emptyList(emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.class);
+          iLGHFHIGLGO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.class);
         } else {
           iLGHFHIGLGOBuilder_.clear();
         }

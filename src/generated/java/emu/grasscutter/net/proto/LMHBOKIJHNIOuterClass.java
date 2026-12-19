@@ -76,7 +76,7 @@ public final class LMHBOKIJHNIOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private LMHBOKIJHNI() {
-      nBGAAMLENNF_ = emptyList(emu.grasscutter.net.proto.BeyondLocalCustomAssetDataOuterClass.BeyondLocalCustomAssetData.class);
+      nBGAAMLENNF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalCustomAssetDataOuterClass.BeyondLocalCustomAssetData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class LMHBOKIJHNIOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int NBGAAMLENNF_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalCustomAssetDataOuterClass.BeyondLocalCustomAssetData> nBGAAMLENNF_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalCustomAssetDataOuterClass.BeyondLocalCustomAssetData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalCustomAssetDataOuterClass.BeyondLocalCustomAssetData> nBGAAMLENNF_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalCustomAssetDataOuterClass.BeyondLocalCustomAssetData.class);
     /**
      * <code>repeated .BeyondLocalCustomAssetData NBGAAMLENNF = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class LMHBOKIJHNIOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         if (nBGAAMLENNFBuilder_ == null) {
-          nBGAAMLENNF_ = emptyList(emu.grasscutter.net.proto.BeyondLocalCustomAssetDataOuterClass.BeyondLocalCustomAssetData.class);
+          nBGAAMLENNF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalCustomAssetDataOuterClass.BeyondLocalCustomAssetData.class);
         } else {
           nBGAAMLENNF_ = null;
           nBGAAMLENNFBuilder_.clear();
@@ -395,7 +395,7 @@ public final class LMHBOKIJHNIOuterClass extends com.google.protobuf.GeneratedFi
           nBGAAMLENNF_.makeImmutable();
           result.nBGAAMLENNF_ = nBGAAMLENNF_;
         } else {
-          result.nBGAAMLENNF_ = nBGAAMLENNFBuilder_.buildProtobufList();
+          result.nBGAAMLENNF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nBGAAMLENNFBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class LMHBOKIJHNIOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalCustomAssetDataOuterClass.BeyondLocalCustomAssetData> nBGAAMLENNF_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalCustomAssetDataOuterClass.BeyondLocalCustomAssetData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalCustomAssetDataOuterClass.BeyondLocalCustomAssetData> nBGAAMLENNF_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalCustomAssetDataOuterClass.BeyondLocalCustomAssetData.class);
       private void ensureNBGAAMLENNFIsMutable() {
         if (!nBGAAMLENNF_.isModifiable()) {
-          nBGAAMLENNF_ = makeMutableCopy(nBGAAMLENNF_);
+          nBGAAMLENNF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nBGAAMLENNF_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class LMHBOKIJHNIOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllNBGAAMLENNF(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalCustomAssetDataOuterClass.BeyondLocalCustomAssetData> values) {
         if (nBGAAMLENNFBuilder_ == null) {
-          nBGAAMLENNF_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          nBGAAMLENNF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               nBGAAMLENNF_, values);
         } else {
           nBGAAMLENNFBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class LMHBOKIJHNIOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearNBGAAMLENNF() {
         if (nBGAAMLENNFBuilder_ == null) {
-          nBGAAMLENNF_ = emptyList(emu.grasscutter.net.proto.BeyondLocalCustomAssetDataOuterClass.BeyondLocalCustomAssetData.class);
+          nBGAAMLENNF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalCustomAssetDataOuterClass.BeyondLocalCustomAssetData.class);
         } else {
           nBGAAMLENNFBuilder_.clear();
         }

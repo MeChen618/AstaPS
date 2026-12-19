@@ -130,10 +130,10 @@ public final class RoleCombatTakeRewardRspOuterClass extends com.google.protobuf
       super(builder);
     }
     private RoleCombatTakeRewardRsp() {
-      tarotRewardLevelList_ = emptyIntList();
-      aJIFOGPNIHA_ = emptyIntList();
-      jNPHAGKJFIB_ = emptyIntList();
-      rewardLevelList_ = emptyIntList();
+      tarotRewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      aJIFOGPNIHA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      jNPHAGKJFIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      rewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -167,9 +167,8 @@ public final class RoleCombatTakeRewardRspOuterClass extends com.google.protobuf
     }
 
     public static final int TAROT_REWARD_LEVEL_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList tarotRewardLevelList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList tarotRewardLevelList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 tarot_reward_level_list = 4;</code>
      * @return A list containing the tarotRewardLevelList.
@@ -197,9 +196,8 @@ public final class RoleCombatTakeRewardRspOuterClass extends com.google.protobuf
     private int tarotRewardLevelListMemoizedSerializedSize = -1;
 
     public static final int AJIFOGPNIHA_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aJIFOGPNIHA_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList aJIFOGPNIHA_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 AJIFOGPNIHA = 8;</code>
      * @return A list containing the aJIFOGPNIHA.
@@ -227,9 +225,8 @@ public final class RoleCombatTakeRewardRspOuterClass extends com.google.protobuf
     private int aJIFOGPNIHAMemoizedSerializedSize = -1;
 
     public static final int JNPHAGKJFIB_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList jNPHAGKJFIB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList jNPHAGKJFIB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 JNPHAGKJFIB = 11;</code>
      * @return A list containing the jNPHAGKJFIB.
@@ -257,9 +254,8 @@ public final class RoleCombatTakeRewardRspOuterClass extends com.google.protobuf
     private int jNPHAGKJFIBMemoizedSerializedSize = -1;
 
     public static final int REWARD_LEVEL_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList rewardLevelList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList rewardLevelList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 reward_level_list = 15;</code>
      * @return A list containing the rewardLevelList.
@@ -595,10 +591,10 @@ public final class RoleCombatTakeRewardRspOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         retcode_ = 0;
-        tarotRewardLevelList_ = emptyIntList();
-        aJIFOGPNIHA_ = emptyIntList();
-        jNPHAGKJFIB_ = emptyIntList();
-        rewardLevelList_ = emptyIntList();
+        tarotRewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        aJIFOGPNIHA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        jNPHAGKJFIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        rewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -861,10 +857,10 @@ public final class RoleCombatTakeRewardRspOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList tarotRewardLevelList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList tarotRewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTarotRewardLevelListIsMutable(int capacity) {
         if (!tarotRewardLevelList_.isModifiable()) {
-          tarotRewardLevelList_ = makeMutableCopy(tarotRewardLevelList_, capacity);
+          tarotRewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(tarotRewardLevelList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -939,16 +935,16 @@ public final class RoleCombatTakeRewardRspOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearTarotRewardLevelList() {
-        tarotRewardLevelList_ = emptyIntList();
+        tarotRewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList aJIFOGPNIHA_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList aJIFOGPNIHA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAJIFOGPNIHAIsMutable(int capacity) {
         if (!aJIFOGPNIHA_.isModifiable()) {
-          aJIFOGPNIHA_ = makeMutableCopy(aJIFOGPNIHA_, capacity);
+          aJIFOGPNIHA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aJIFOGPNIHA_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1023,16 +1019,16 @@ public final class RoleCombatTakeRewardRspOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearAJIFOGPNIHA() {
-        aJIFOGPNIHA_ = emptyIntList();
+        aJIFOGPNIHA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList jNPHAGKJFIB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList jNPHAGKJFIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureJNPHAGKJFIBIsMutable(int capacity) {
         if (!jNPHAGKJFIB_.isModifiable()) {
-          jNPHAGKJFIB_ = makeMutableCopy(jNPHAGKJFIB_, capacity);
+          jNPHAGKJFIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(jNPHAGKJFIB_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1107,16 +1103,16 @@ public final class RoleCombatTakeRewardRspOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearJNPHAGKJFIB() {
-        jNPHAGKJFIB_ = emptyIntList();
+        jNPHAGKJFIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList rewardLevelList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList rewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureRewardLevelListIsMutable(int capacity) {
         if (!rewardLevelList_.isModifiable()) {
-          rewardLevelList_ = makeMutableCopy(rewardLevelList_, capacity);
+          rewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(rewardLevelList_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1191,7 +1187,7 @@ public final class RoleCombatTakeRewardRspOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearRewardLevelList() {
-        rewardLevelList_ = emptyIntList();
+        rewardLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;

@@ -79,7 +79,7 @@ public final class GetBeyondPlayerDetailReqOuterClass extends com.google.protobu
       super(builder);
     }
     private GetBeyondPlayerDetailReq() {
-      playerUidList_ = emptyIntList();
+      playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -102,9 +102,8 @@ public final class GetBeyondPlayerDetailReqOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int PLAYER_UID_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList playerUidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList playerUidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 player_uid_list = 7;</code>
      * @return A list containing the playerUidList.
@@ -369,7 +368,7 @@ public final class GetBeyondPlayerDetailReqOuterClass extends com.google.protobu
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        playerUidList_ = emptyIntList();
+        playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         param_ = 0;
         return this;
       }
@@ -505,10 +504,10 @@ public final class GetBeyondPlayerDetailReqOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList playerUidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePlayerUidListIsMutable(int capacity) {
         if (!playerUidList_.isModifiable()) {
-          playerUidList_ = makeMutableCopy(playerUidList_, capacity);
+          playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(playerUidList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -583,7 +582,7 @@ public final class GetBeyondPlayerDetailReqOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearPlayerUidList() {
-        playerUidList_ = emptyIntList();
+        playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

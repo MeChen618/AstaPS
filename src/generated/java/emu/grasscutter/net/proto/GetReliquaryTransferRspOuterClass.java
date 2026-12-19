@@ -104,7 +104,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
       super(builder);
     }
     private GetReliquaryTransferRsp() {
-      transferItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -149,8 +149,8 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
     }
 
     public static final int TRANSFER_ITEM_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> transferItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> transferItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam transfer_item_list = 9;</code>
      */
@@ -472,7 +472,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         oldExp_ = 0;
         retcode_ = 0;
         if (transferItemListBuilder_ == null) {
-          transferItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           transferItemList_ = null;
           transferItemListBuilder_.clear();
@@ -527,7 +527,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
           transferItemList_.makeImmutable();
           result.transferItemList_ = transferItemList_;
         } else {
-          result.transferItemList_ = transferItemListBuilder_.buildProtobufList();
+          result.transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(transferItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -732,11 +732,11 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> transferItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> transferItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureTransferItemListIsMutable() {
         if (!transferItemList_.isModifiable()) {
-          transferItemList_ = makeMutableCopy(transferItemList_);
+          transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(transferItemList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -854,7 +854,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
       public Builder addAllTransferItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (transferItemListBuilder_ == null) {
-          transferItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               transferItemList_, values);
         } else {
           transferItemListBuilder_.addAllMessages(values);
@@ -870,7 +870,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
        */
       public Builder clearTransferItemList() {
         if (transferItemListBuilder_ == null) {
-          transferItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           transferItemListBuilder_.clear();
         }

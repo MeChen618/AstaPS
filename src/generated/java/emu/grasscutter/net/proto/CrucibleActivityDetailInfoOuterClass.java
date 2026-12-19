@@ -103,7 +103,7 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
       super(builder);
     }
     private CrucibleActivityDetailInfo() {
-      uidInfoList_ = emptyList(emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo.class);
+      uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -137,8 +137,8 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
     }
 
     public static final int UID_INFO_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo> uidInfoList_ =
-        emptyList(emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo> uidInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo.class);
     /**
      * <code>repeated .CrucibleBattleUidInfo uid_info_list = 2;</code>
      */
@@ -479,7 +479,7 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
         bitField0_ = 0;
         costTime_ = 0;
         if (uidInfoListBuilder_ == null) {
-          uidInfoList_ = emptyList(emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo.class);
+          uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo.class);
         } else {
           uidInfoList_ = null;
           uidInfoListBuilder_.clear();
@@ -540,7 +540,7 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
           uidInfoList_.makeImmutable();
           result.uidInfoList_ = uidInfoList_;
         } else {
-          result.uidInfoList_ = uidInfoListBuilder_.buildProtobufList();
+          result.uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(uidInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -700,11 +700,11 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo> uidInfoList_ =
-          emptyList(emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo> uidInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo.class);
       private void ensureUidInfoListIsMutable() {
         if (!uidInfoList_.isModifiable()) {
-          uidInfoList_ = makeMutableCopy(uidInfoList_);
+          uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(uidInfoList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -822,7 +822,7 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
       public Builder addAllUidInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo> values) {
         if (uidInfoListBuilder_ == null) {
-          uidInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               uidInfoList_, values);
         } else {
           uidInfoListBuilder_.addAllMessages(values);
@@ -838,7 +838,7 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
        */
       public Builder clearUidInfoList() {
         if (uidInfoListBuilder_ == null) {
-          uidInfoList_ = emptyList(emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo.class);
+          uidInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo.class);
         } else {
           uidInfoListBuilder_.clear();
         }

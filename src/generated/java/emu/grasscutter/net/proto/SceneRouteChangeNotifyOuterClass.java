@@ -92,7 +92,7 @@ public final class SceneRouteChangeNotifyOuterClass extends com.google.protobuf.
       super(builder);
     }
     private SceneRouteChangeNotify() {
-      routeList_ = emptyList(emu.grasscutter.net.proto.SceneRouteChangeInfoOuterClass.SceneRouteChangeInfo.class);
+      routeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneRouteChangeInfoOuterClass.SceneRouteChangeInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -115,8 +115,8 @@ public final class SceneRouteChangeNotifyOuterClass extends com.google.protobuf.
 
     private int bitField0_;
     public static final int ROUTE_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SceneRouteChangeInfoOuterClass.SceneRouteChangeInfo> routeList_ =
-        emptyList(emu.grasscutter.net.proto.SceneRouteChangeInfoOuterClass.SceneRouteChangeInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SceneRouteChangeInfoOuterClass.SceneRouteChangeInfo> routeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneRouteChangeInfoOuterClass.SceneRouteChangeInfo.class);
     /**
      * <code>repeated .SceneRouteChangeInfo route_list = 1;</code>
      */
@@ -414,7 +414,7 @@ public final class SceneRouteChangeNotifyOuterClass extends com.google.protobuf.
         super.clear();
         bitField0_ = 0;
         if (routeListBuilder_ == null) {
-          routeList_ = emptyList(emu.grasscutter.net.proto.SceneRouteChangeInfoOuterClass.SceneRouteChangeInfo.class);
+          routeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneRouteChangeInfoOuterClass.SceneRouteChangeInfo.class);
         } else {
           routeList_ = null;
           routeListBuilder_.clear();
@@ -461,7 +461,7 @@ public final class SceneRouteChangeNotifyOuterClass extends com.google.protobuf.
           routeList_.makeImmutable();
           result.routeList_ = routeList_;
         } else {
-          result.routeList_ = routeListBuilder_.buildProtobufList();
+          result.routeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(routeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -586,11 +586,11 @@ public final class SceneRouteChangeNotifyOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SceneRouteChangeInfoOuterClass.SceneRouteChangeInfo> routeList_ =
-          emptyList(emu.grasscutter.net.proto.SceneRouteChangeInfoOuterClass.SceneRouteChangeInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SceneRouteChangeInfoOuterClass.SceneRouteChangeInfo> routeList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneRouteChangeInfoOuterClass.SceneRouteChangeInfo.class);
       private void ensureRouteListIsMutable() {
         if (!routeList_.isModifiable()) {
-          routeList_ = makeMutableCopy(routeList_);
+          routeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(routeList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -708,7 +708,7 @@ public final class SceneRouteChangeNotifyOuterClass extends com.google.protobuf.
       public Builder addAllRouteList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SceneRouteChangeInfoOuterClass.SceneRouteChangeInfo> values) {
         if (routeListBuilder_ == null) {
-          routeList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          routeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               routeList_, values);
         } else {
           routeListBuilder_.addAllMessages(values);
@@ -724,7 +724,7 @@ public final class SceneRouteChangeNotifyOuterClass extends com.google.protobuf.
        */
       public Builder clearRouteList() {
         if (routeListBuilder_ == null) {
-          routeList_ = emptyList(emu.grasscutter.net.proto.SceneRouteChangeInfoOuterClass.SceneRouteChangeInfo.class);
+          routeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneRouteChangeInfoOuterClass.SceneRouteChangeInfo.class);
         } else {
           routeListBuilder_.clear();
         }

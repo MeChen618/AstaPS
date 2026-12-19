@@ -79,7 +79,7 @@ public final class BigTalentPointConvertReqOuterClass extends com.google.protobu
       super(builder);
     }
     private BigTalentPointConvertReq() {
-      itemGuidList_ = emptyLongList();
+      itemGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -113,9 +113,8 @@ public final class BigTalentPointConvertReqOuterClass extends com.google.protobu
     }
 
     public static final int ITEM_GUID_LIST_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList itemGuidList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList itemGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 item_guid_list = 9;</code>
      * @return A list containing the itemGuidList.
@@ -371,7 +370,7 @@ public final class BigTalentPointConvertReqOuterClass extends com.google.protobu
         super.clear();
         bitField0_ = 0;
         avatarGuid_ = 0L;
-        itemGuidList_ = emptyLongList();
+        itemGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         return this;
       }
 
@@ -538,10 +537,10 @@ public final class BigTalentPointConvertReqOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList itemGuidList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList itemGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureItemGuidListIsMutable(int capacity) {
         if (!itemGuidList_.isModifiable()) {
-          itemGuidList_ = makeMutableCopy(itemGuidList_, capacity);
+          itemGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(itemGuidList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -616,7 +615,7 @@ public final class BigTalentPointConvertReqOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearItemGuidList() {
-        itemGuidList_ = emptyLongList();
+        itemGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

@@ -111,7 +111,7 @@ public final class NPIANBEODEPOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private NPIANBEODEP() {
-      aNJFIEMIBLD_ = emptyLongList();
+      aNJFIEMIBLD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -189,9 +189,8 @@ public final class NPIANBEODEPOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int ANJFIEMIBLD_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList aNJFIEMIBLD_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList aNJFIEMIBLD_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 ANJFIEMIBLD = 6;</code>
      * @return A list containing the aNJFIEMIBLD.
@@ -536,7 +535,7 @@ public final class NPIANBEODEPOuterClass extends com.google.protobuf.GeneratedFi
         lCBOAOGNFLI_ = false;
         iDCHEKFBEKK_ = 0;
         fGHNOCEDHPK_ = 0;
-        aNJFIEMIBLD_ = emptyLongList();
+        aNJFIEMIBLD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         fAAKFJPMKJD_ = 0;
         pJDEMKHKLJF_ = 0;
         return this;
@@ -905,10 +904,10 @@ public final class NPIANBEODEPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList aNJFIEMIBLD_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList aNJFIEMIBLD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureANJFIEMIBLDIsMutable(int capacity) {
         if (!aNJFIEMIBLD_.isModifiable()) {
-          aNJFIEMIBLD_ = makeMutableCopy(aNJFIEMIBLD_, capacity);
+          aNJFIEMIBLD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aNJFIEMIBLD_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -983,7 +982,7 @@ public final class NPIANBEODEPOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearANJFIEMIBLD() {
-        aNJFIEMIBLD_ = emptyLongList();
+        aNJFIEMIBLD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;

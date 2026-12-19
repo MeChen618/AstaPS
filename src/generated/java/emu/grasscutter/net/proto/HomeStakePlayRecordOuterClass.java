@@ -82,7 +82,7 @@ public final class HomeStakePlayRecordOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private HomeStakePlayRecord() {
-      engagedPlayerInfoList_ = emptyList(emu.grasscutter.net.proto.HomeGroupPlayerInfoOuterClass.HomeGroupPlayerInfo.class);
+      engagedPlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeGroupPlayerInfoOuterClass.HomeGroupPlayerInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class HomeStakePlayRecordOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int ENGAGED_PLAYER_INFO_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeGroupPlayerInfoOuterClass.HomeGroupPlayerInfo> engagedPlayerInfoList_ =
-        emptyList(emu.grasscutter.net.proto.HomeGroupPlayerInfoOuterClass.HomeGroupPlayerInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeGroupPlayerInfoOuterClass.HomeGroupPlayerInfo> engagedPlayerInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeGroupPlayerInfoOuterClass.HomeGroupPlayerInfo.class);
     /**
      * <code>repeated .HomeGroupPlayerInfo engaged_player_info_list = 10;</code>
      */
@@ -379,7 +379,7 @@ public final class HomeStakePlayRecordOuterClass extends com.google.protobuf.Gen
         bitField0_ = 0;
         timestamp_ = 0;
         if (engagedPlayerInfoListBuilder_ == null) {
-          engagedPlayerInfoList_ = emptyList(emu.grasscutter.net.proto.HomeGroupPlayerInfoOuterClass.HomeGroupPlayerInfo.class);
+          engagedPlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeGroupPlayerInfoOuterClass.HomeGroupPlayerInfo.class);
         } else {
           engagedPlayerInfoList_ = null;
           engagedPlayerInfoListBuilder_.clear();
@@ -428,7 +428,7 @@ public final class HomeStakePlayRecordOuterClass extends com.google.protobuf.Gen
           engagedPlayerInfoList_.makeImmutable();
           result.engagedPlayerInfoList_ = engagedPlayerInfoList_;
         } else {
-          result.engagedPlayerInfoList_ = engagedPlayerInfoListBuilder_.buildProtobufList();
+          result.engagedPlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(engagedPlayerInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -569,11 +569,11 @@ public final class HomeStakePlayRecordOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeGroupPlayerInfoOuterClass.HomeGroupPlayerInfo> engagedPlayerInfoList_ =
-          emptyList(emu.grasscutter.net.proto.HomeGroupPlayerInfoOuterClass.HomeGroupPlayerInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeGroupPlayerInfoOuterClass.HomeGroupPlayerInfo> engagedPlayerInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeGroupPlayerInfoOuterClass.HomeGroupPlayerInfo.class);
       private void ensureEngagedPlayerInfoListIsMutable() {
         if (!engagedPlayerInfoList_.isModifiable()) {
-          engagedPlayerInfoList_ = makeMutableCopy(engagedPlayerInfoList_);
+          engagedPlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(engagedPlayerInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -691,7 +691,7 @@ public final class HomeStakePlayRecordOuterClass extends com.google.protobuf.Gen
       public Builder addAllEngagedPlayerInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeGroupPlayerInfoOuterClass.HomeGroupPlayerInfo> values) {
         if (engagedPlayerInfoListBuilder_ == null) {
-          engagedPlayerInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          engagedPlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               engagedPlayerInfoList_, values);
         } else {
           engagedPlayerInfoListBuilder_.addAllMessages(values);
@@ -707,7 +707,7 @@ public final class HomeStakePlayRecordOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearEngagedPlayerInfoList() {
         if (engagedPlayerInfoListBuilder_ == null) {
-          engagedPlayerInfoList_ = emptyList(emu.grasscutter.net.proto.HomeGroupPlayerInfoOuterClass.HomeGroupPlayerInfo.class);
+          engagedPlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeGroupPlayerInfoOuterClass.HomeGroupPlayerInfo.class);
         } else {
           engagedPlayerInfoListBuilder_.clear();
         }

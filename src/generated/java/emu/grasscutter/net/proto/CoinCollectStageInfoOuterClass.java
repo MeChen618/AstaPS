@@ -88,7 +88,7 @@ public final class CoinCollectStageInfoOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private CoinCollectStageInfo() {
-      playerInfoList_ = emptyList(emu.grasscutter.net.proto.CoinCollectPlayerInfoOuterClass.CoinCollectPlayerInfo.class);
+      playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoinCollectPlayerInfoOuterClass.CoinCollectPlayerInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,8 +133,8 @@ public final class CoinCollectStageInfoOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int PLAYER_INFO_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CoinCollectPlayerInfoOuterClass.CoinCollectPlayerInfo> playerInfoList_ =
-        emptyList(emu.grasscutter.net.proto.CoinCollectPlayerInfoOuterClass.CoinCollectPlayerInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CoinCollectPlayerInfoOuterClass.CoinCollectPlayerInfo> playerInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoinCollectPlayerInfoOuterClass.CoinCollectPlayerInfo.class);
     /**
      * <code>repeated .CoinCollectPlayerInfo player_info_list = 3;</code>
      */
@@ -408,7 +408,7 @@ public final class CoinCollectStageInfoOuterClass extends com.google.protobuf.Ge
         playIndex_ = 0;
         levelId_ = 0;
         if (playerInfoListBuilder_ == null) {
-          playerInfoList_ = emptyList(emu.grasscutter.net.proto.CoinCollectPlayerInfoOuterClass.CoinCollectPlayerInfo.class);
+          playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoinCollectPlayerInfoOuterClass.CoinCollectPlayerInfo.class);
         } else {
           playerInfoList_ = null;
           playerInfoListBuilder_.clear();
@@ -461,7 +461,7 @@ public final class CoinCollectStageInfoOuterClass extends com.google.protobuf.Ge
           playerInfoList_.makeImmutable();
           result.playerInfoList_ = playerInfoList_;
         } else {
-          result.playerInfoList_ = playerInfoListBuilder_.buildProtobufList();
+          result.playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -642,11 +642,11 @@ public final class CoinCollectStageInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CoinCollectPlayerInfoOuterClass.CoinCollectPlayerInfo> playerInfoList_ =
-          emptyList(emu.grasscutter.net.proto.CoinCollectPlayerInfoOuterClass.CoinCollectPlayerInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CoinCollectPlayerInfoOuterClass.CoinCollectPlayerInfo> playerInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoinCollectPlayerInfoOuterClass.CoinCollectPlayerInfo.class);
       private void ensurePlayerInfoListIsMutable() {
         if (!playerInfoList_.isModifiable()) {
-          playerInfoList_ = makeMutableCopy(playerInfoList_);
+          playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(playerInfoList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -764,7 +764,7 @@ public final class CoinCollectStageInfoOuterClass extends com.google.protobuf.Ge
       public Builder addAllPlayerInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CoinCollectPlayerInfoOuterClass.CoinCollectPlayerInfo> values) {
         if (playerInfoListBuilder_ == null) {
-          playerInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               playerInfoList_, values);
         } else {
           playerInfoListBuilder_.addAllMessages(values);
@@ -780,7 +780,7 @@ public final class CoinCollectStageInfoOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearPlayerInfoList() {
         if (playerInfoListBuilder_ == null) {
-          playerInfoList_ = emptyList(emu.grasscutter.net.proto.CoinCollectPlayerInfoOuterClass.CoinCollectPlayerInfo.class);
+          playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoinCollectPlayerInfoOuterClass.CoinCollectPlayerInfo.class);
         } else {
           playerInfoListBuilder_.clear();
         }

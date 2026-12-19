@@ -118,8 +118,8 @@ public final class BeyondLocalClientMultiLanguageDataOuterClass extends com.goog
     }
     private BeyondLocalClientMultiLanguageData() {
       originalString_ = "";
-      infoList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageSubInfoDataOuterClass.BeyondLocalClientMultiLanguageSubInfoData.class);
-      sourceList_ = emptyIntList();
+      infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageSubInfoDataOuterClass.BeyondLocalClientMultiLanguageSubInfoData.class);
+      sourceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -192,8 +192,8 @@ public final class BeyondLocalClientMultiLanguageDataOuterClass extends com.goog
     }
 
     public static final int INFO_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageSubInfoDataOuterClass.BeyondLocalClientMultiLanguageSubInfoData> infoList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageSubInfoDataOuterClass.BeyondLocalClientMultiLanguageSubInfoData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageSubInfoDataOuterClass.BeyondLocalClientMultiLanguageSubInfoData> infoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageSubInfoDataOuterClass.BeyondLocalClientMultiLanguageSubInfoData.class);
     /**
      * <code>repeated .BeyondLocalClientMultiLanguageSubInfoData info_list = 3;</code>
      */
@@ -254,9 +254,8 @@ public final class BeyondLocalClientMultiLanguageDataOuterClass extends com.goog
     }
 
     public static final int SOURCE_LIST_FIELD_NUMBER = 501;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList sourceList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList sourceList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 source_list = 501;</code>
      * @return A list containing the sourceList.
@@ -547,14 +546,14 @@ public final class BeyondLocalClientMultiLanguageDataOuterClass extends com.goog
         originalString_ = "";
         hashCode_ = 0;
         if (infoListBuilder_ == null) {
-          infoList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageSubInfoDataOuterClass.BeyondLocalClientMultiLanguageSubInfoData.class);
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageSubInfoDataOuterClass.BeyondLocalClientMultiLanguageSubInfoData.class);
         } else {
           infoList_ = null;
           infoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);;
         pAFDDPOGJHN_ = false;
-        sourceList_ = emptyIntList();
+        sourceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -602,7 +601,7 @@ public final class BeyondLocalClientMultiLanguageDataOuterClass extends com.goog
           infoList_.makeImmutable();
           result.infoList_ = infoList_;
         } else {
-          result.infoList_ = infoListBuilder_.buildProtobufList();
+          result.infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(infoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -869,11 +868,11 @@ public final class BeyondLocalClientMultiLanguageDataOuterClass extends com.goog
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageSubInfoDataOuterClass.BeyondLocalClientMultiLanguageSubInfoData> infoList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageSubInfoDataOuterClass.BeyondLocalClientMultiLanguageSubInfoData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageSubInfoDataOuterClass.BeyondLocalClientMultiLanguageSubInfoData> infoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageSubInfoDataOuterClass.BeyondLocalClientMultiLanguageSubInfoData.class);
       private void ensureInfoListIsMutable() {
         if (!infoList_.isModifiable()) {
-          infoList_ = makeMutableCopy(infoList_);
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(infoList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -991,7 +990,7 @@ public final class BeyondLocalClientMultiLanguageDataOuterClass extends com.goog
       public Builder addAllInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageSubInfoDataOuterClass.BeyondLocalClientMultiLanguageSubInfoData> values) {
         if (infoListBuilder_ == null) {
-          infoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               infoList_, values);
         } else {
           infoListBuilder_.addAllMessages(values);
@@ -1007,7 +1006,7 @@ public final class BeyondLocalClientMultiLanguageDataOuterClass extends com.goog
        */
       public Builder clearInfoList() {
         if (infoListBuilder_ == null) {
-          infoList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageSubInfoDataOuterClass.BeyondLocalClientMultiLanguageSubInfoData.class);
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageSubInfoDataOuterClass.BeyondLocalClientMultiLanguageSubInfoData.class);
         } else {
           infoListBuilder_.clear();
         }
@@ -1135,10 +1134,10 @@ public final class BeyondLocalClientMultiLanguageDataOuterClass extends com.goog
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList sourceList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList sourceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSourceListIsMutable(int capacity) {
         if (!sourceList_.isModifiable()) {
-          sourceList_ = makeMutableCopy(sourceList_, capacity);
+          sourceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(sourceList_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1213,7 +1212,7 @@ public final class BeyondLocalClientMultiLanguageDataOuterClass extends com.goog
        * @return This builder for chaining.
        */
       public Builder clearSourceList() {
-        sourceList_ = emptyIntList();
+        sourceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;

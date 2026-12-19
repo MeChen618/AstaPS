@@ -76,7 +76,7 @@ public final class ChessSelectedCardsNotifyOuterClass extends com.google.protobu
       super(builder);
     }
     private ChessSelectedCardsNotify() {
-      selectedCardInfoList_ = emptyList(emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo.class);
+      selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class ChessSelectedCardsNotifyOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int SELECTED_CARD_INFO_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo> selectedCardInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo> selectedCardInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo.class);
     /**
      * <code>repeated .ChessCardInfo selected_card_info_list = 2;</code>
      */
@@ -350,7 +350,7 @@ public final class ChessSelectedCardsNotifyOuterClass extends com.google.protobu
         super.clear();
         bitField0_ = 0;
         if (selectedCardInfoListBuilder_ == null) {
-          selectedCardInfoList_ = emptyList(emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo.class);
+          selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo.class);
         } else {
           selectedCardInfoList_ = null;
           selectedCardInfoListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class ChessSelectedCardsNotifyOuterClass extends com.google.protobu
           selectedCardInfoList_.makeImmutable();
           result.selectedCardInfoList_ = selectedCardInfoList_;
         } else {
-          result.selectedCardInfoList_ = selectedCardInfoListBuilder_.buildProtobufList();
+          result.selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(selectedCardInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class ChessSelectedCardsNotifyOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo> selectedCardInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo> selectedCardInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo.class);
       private void ensureSelectedCardInfoListIsMutable() {
         if (!selectedCardInfoList_.isModifiable()) {
-          selectedCardInfoList_ = makeMutableCopy(selectedCardInfoList_);
+          selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(selectedCardInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class ChessSelectedCardsNotifyOuterClass extends com.google.protobu
       public Builder addAllSelectedCardInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo> values) {
         if (selectedCardInfoListBuilder_ == null) {
-          selectedCardInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               selectedCardInfoList_, values);
         } else {
           selectedCardInfoListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class ChessSelectedCardsNotifyOuterClass extends com.google.protobu
        */
       public Builder clearSelectedCardInfoList() {
         if (selectedCardInfoListBuilder_ == null) {
-          selectedCardInfoList_ = emptyList(emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo.class);
+          selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo.class);
         } else {
           selectedCardInfoListBuilder_.clear();
         }

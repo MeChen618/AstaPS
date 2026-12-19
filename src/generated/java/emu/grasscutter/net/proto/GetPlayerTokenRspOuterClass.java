@@ -433,7 +433,7 @@ public final class GetPlayerTokenRspOuterClass extends com.google.protobuf.Gener
       clientVersion_ = "";
       sign_ = "";
       gameBiz_ = "";
-      finishCollectionIdList_ = emptyIntList();
+      finishCollectionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       psnId_ = "";
       clientIpStr_ = "";
       birthday_ = "";
@@ -1216,9 +1216,8 @@ public final class GetPlayerTokenRspOuterClass extends com.google.protobuf.Gener
     }
 
     public static final int FINISH_COLLECTION_ID_LIST_FIELD_NUMBER = 1641;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList finishCollectionIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList finishCollectionIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 finish_collection_id_list = 1641;</code>
      * @return A list containing the finishCollectionIdList.
@@ -2104,7 +2103,7 @@ public final class GetPlayerTokenRspOuterClass extends com.google.protobuf.Gener
         }
         subChannelId_ = 0;
         lEFCKAGGDMK_ = false;
-        finishCollectionIdList_ = emptyIntList();
+        finishCollectionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         psnId_ = "";
         clientIpStr_ = "";
         birthday_ = "";
@@ -4488,10 +4487,10 @@ public final class GetPlayerTokenRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList finishCollectionIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList finishCollectionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFinishCollectionIdListIsMutable(int capacity) {
         if (!finishCollectionIdList_.isModifiable()) {
-          finishCollectionIdList_ = makeMutableCopy(finishCollectionIdList_, capacity);
+          finishCollectionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(finishCollectionIdList_, capacity);
         }
         bitField1_ |= 0x00000010;
       }
@@ -4566,7 +4565,7 @@ public final class GetPlayerTokenRspOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearFinishCollectionIdList() {
-        finishCollectionIdList_ = emptyIntList();
+        finishCollectionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField1_ = (bitField1_ & ~0x00000010);
         onChanged();
         return this;

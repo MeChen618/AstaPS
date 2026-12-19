@@ -112,7 +112,7 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private AbilityAppliedAbility() {
-      overrideMap_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+      overrideMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -203,8 +203,8 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
     }
 
     public static final int OVERRIDE_MAP_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> overrideMap_ =
-        emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> overrideMap_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
     /**
      * <code>repeated .AbilityScalarValueEntry override_map = 3;</code>
      */
@@ -526,7 +526,7 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
           abilityOverrideBuilder_ = null;
         }
         if (overrideMapBuilder_ == null) {
-          overrideMap_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+          overrideMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
         } else {
           overrideMap_ = null;
           overrideMapBuilder_.clear();
@@ -584,7 +584,7 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
           overrideMap_.makeImmutable();
           result.overrideMap_ = overrideMap_;
         } else {
-          result.overrideMap_ = overrideMapBuilder_.buildProtobufList();
+          result.overrideMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(overrideMapBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -967,11 +967,11 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
         bitField0_ |= 0x00000002;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> overrideMap_ =
-          emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> overrideMap_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
       private void ensureOverrideMapIsMutable() {
         if (!overrideMap_.isModifiable()) {
-          overrideMap_ = makeMutableCopy(overrideMap_);
+          overrideMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(overrideMap_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1089,7 +1089,7 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
       public Builder addAllOverrideMap(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> values) {
         if (overrideMapBuilder_ == null) {
-          overrideMap_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          overrideMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               overrideMap_, values);
         } else {
           overrideMapBuilder_.addAllMessages(values);
@@ -1105,7 +1105,7 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
        */
       public Builder clearOverrideMap() {
         if (overrideMapBuilder_ == null) {
-          overrideMap_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+          overrideMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
         } else {
           overrideMapBuilder_.clear();
         }

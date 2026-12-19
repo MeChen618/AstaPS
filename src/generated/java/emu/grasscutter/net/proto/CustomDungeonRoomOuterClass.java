@@ -82,7 +82,7 @@ public final class CustomDungeonRoomOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private CustomDungeonRoom() {
-      blockList_ = emptyList(emu.grasscutter.net.proto.CustomDungeonBlockOuterClass.CustomDungeonBlock.class);
+      blockList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CustomDungeonBlockOuterClass.CustomDungeonBlock.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -105,8 +105,8 @@ public final class CustomDungeonRoomOuterClass extends com.google.protobuf.Gener
 
     private int bitField0_;
     public static final int BLOCK_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CustomDungeonBlockOuterClass.CustomDungeonBlock> blockList_ =
-        emptyList(emu.grasscutter.net.proto.CustomDungeonBlockOuterClass.CustomDungeonBlock.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CustomDungeonBlockOuterClass.CustomDungeonBlock> blockList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CustomDungeonBlockOuterClass.CustomDungeonBlock.class);
     /**
      * <code>repeated .CustomDungeonBlock block_list = 1;</code>
      */
@@ -378,7 +378,7 @@ public final class CustomDungeonRoomOuterClass extends com.google.protobuf.Gener
         super.clear();
         bitField0_ = 0;
         if (blockListBuilder_ == null) {
-          blockList_ = emptyList(emu.grasscutter.net.proto.CustomDungeonBlockOuterClass.CustomDungeonBlock.class);
+          blockList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CustomDungeonBlockOuterClass.CustomDungeonBlock.class);
         } else {
           blockList_ = null;
           blockListBuilder_.clear();
@@ -424,7 +424,7 @@ public final class CustomDungeonRoomOuterClass extends com.google.protobuf.Gener
           blockList_.makeImmutable();
           result.blockList_ = blockList_;
         } else {
-          result.blockList_ = blockListBuilder_.buildProtobufList();
+          result.blockList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(blockListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -537,11 +537,11 @@ public final class CustomDungeonRoomOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CustomDungeonBlockOuterClass.CustomDungeonBlock> blockList_ =
-          emptyList(emu.grasscutter.net.proto.CustomDungeonBlockOuterClass.CustomDungeonBlock.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CustomDungeonBlockOuterClass.CustomDungeonBlock> blockList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CustomDungeonBlockOuterClass.CustomDungeonBlock.class);
       private void ensureBlockListIsMutable() {
         if (!blockList_.isModifiable()) {
-          blockList_ = makeMutableCopy(blockList_);
+          blockList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(blockList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -659,7 +659,7 @@ public final class CustomDungeonRoomOuterClass extends com.google.protobuf.Gener
       public Builder addAllBlockList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CustomDungeonBlockOuterClass.CustomDungeonBlock> values) {
         if (blockListBuilder_ == null) {
-          blockList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          blockList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               blockList_, values);
         } else {
           blockListBuilder_.addAllMessages(values);
@@ -675,7 +675,7 @@ public final class CustomDungeonRoomOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearBlockList() {
         if (blockListBuilder_ == null) {
-          blockList_ = emptyList(emu.grasscutter.net.proto.CustomDungeonBlockOuterClass.CustomDungeonBlock.class);
+          blockList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CustomDungeonBlockOuterClass.CustomDungeonBlock.class);
         } else {
           blockListBuilder_.clear();
         }

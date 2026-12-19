@@ -75,7 +75,7 @@ public final class CANMDFCGKAAOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private CANMDFCGKAA() {
-      iNJFAGDPDDM_ = emptyIntList();
+      iNJFAGDPDDM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,9 +109,8 @@ public final class CANMDFCGKAAOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int INJFAGDPDDM_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList iNJFAGDPDDM_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList iNJFAGDPDDM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 INJFAGDPDDM = 2;</code>
      * @return A list containing the iNJFAGDPDDM.
@@ -363,7 +362,7 @@ public final class CANMDFCGKAAOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         cMNGEMLGAIF_ = false;
-        iNJFAGDPDDM_ = emptyIntList();
+        iNJFAGDPDDM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -530,10 +529,10 @@ public final class CANMDFCGKAAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList iNJFAGDPDDM_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList iNJFAGDPDDM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureINJFAGDPDDMIsMutable(int capacity) {
         if (!iNJFAGDPDDM_.isModifiable()) {
-          iNJFAGDPDDM_ = makeMutableCopy(iNJFAGDPDDM_, capacity);
+          iNJFAGDPDDM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(iNJFAGDPDDM_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -608,7 +607,7 @@ public final class CANMDFCGKAAOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearINJFAGDPDDM() {
-        iNJFAGDPDDM_ = emptyIntList();
+        iNJFAGDPDDM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

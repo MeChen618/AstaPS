@@ -102,7 +102,7 @@ public final class HomeFurnitureSuiteDataOuterClass extends com.google.protobuf.
       super(builder);
     }
     private HomeFurnitureSuiteData() {
-      includedFurnitureIndexList_ = emptyIntList();
+      includedFurnitureIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -136,9 +136,8 @@ public final class HomeFurnitureSuiteDataOuterClass extends com.google.protobuf.
     }
 
     public static final int INCLUDED_FURNITURE_INDEX_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList includedFurnitureIndexList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList includedFurnitureIndexList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 included_furniture_index_list = 11;</code>
      * @return A list containing the includedFurnitureIndexList.
@@ -490,7 +489,7 @@ public final class HomeFurnitureSuiteDataOuterClass extends com.google.protobuf.
         super.clear();
         bitField0_ = 0;
         guid_ = 0;
-        includedFurnitureIndexList_ = emptyIntList();
+        includedFurnitureIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         suiteId_ = 0;
         isAllowSummon_ = false;
         spawnPos_ = null;
@@ -701,10 +700,10 @@ public final class HomeFurnitureSuiteDataOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList includedFurnitureIndexList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList includedFurnitureIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureIncludedFurnitureIndexListIsMutable(int capacity) {
         if (!includedFurnitureIndexList_.isModifiable()) {
-          includedFurnitureIndexList_ = makeMutableCopy(includedFurnitureIndexList_, capacity);
+          includedFurnitureIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(includedFurnitureIndexList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -779,7 +778,7 @@ public final class HomeFurnitureSuiteDataOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearIncludedFurnitureIndexList() {
-        includedFurnitureIndexList_ = emptyIntList();
+        includedFurnitureIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

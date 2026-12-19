@@ -130,8 +130,8 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
     }
     private CodexTypeData() {
       type_ = 0;
-      codexIdList_ = emptyIntList();
-      haveViewedList_ = emptyBooleanList();
+      codexIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      haveViewedList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -184,9 +184,8 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
     }
 
     public static final int CODEX_ID_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList codexIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList codexIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 codex_id_list = 8;</code>
      * @return A list containing the codexIdList.
@@ -214,9 +213,8 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
     private int codexIdListMemoizedSerializedSize = -1;
 
     public static final int HAVE_VIEWED_LIST_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.BooleanList haveViewedList_ =
-        emptyBooleanList();
+    private emu.grasscutter.tools.protocol.SerializableBooleanList haveViewedList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
     /**
      * <code>repeated bool have_viewed_list = 10;</code>
      * @return A list containing the haveViewedList.
@@ -616,8 +614,8 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
         super.clear();
         bitField0_ = 0;
         type_ = 0;
-        codexIdList_ = emptyIntList();
-        haveViewedList_ = emptyBooleanList();
+        codexIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        haveViewedList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
         internalGetMutableWeaponMaxPromoteLevelMap().clear();
         return this;
       }
@@ -855,10 +853,10 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList codexIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList codexIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCodexIdListIsMutable(int capacity) {
         if (!codexIdList_.isModifiable()) {
-          codexIdList_ = makeMutableCopy(codexIdList_, capacity);
+          codexIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(codexIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -933,16 +931,16 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
        * @return This builder for chaining.
        */
       public Builder clearCodexIdList() {
-        codexIdList_ = emptyIntList();
+        codexIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.BooleanList haveViewedList_ = emptyBooleanList();
+      private emu.grasscutter.tools.protocol.SerializableBooleanList haveViewedList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
       private void ensureHaveViewedListIsMutable(int capacity) {
         if (!haveViewedList_.isModifiable()) {
-          haveViewedList_ = makeMutableCopy(haveViewedList_, capacity);
+          haveViewedList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(haveViewedList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1017,7 +1015,7 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
        * @return This builder for chaining.
        */
       public Builder clearHaveViewedList() {
-        haveViewedList_ = emptyBooleanList();
+        haveViewedList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

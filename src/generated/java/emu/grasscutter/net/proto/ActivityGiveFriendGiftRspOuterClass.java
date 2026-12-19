@@ -91,7 +91,7 @@ public final class ActivityGiveFriendGiftRspOuterClass extends com.google.protob
       super(builder);
     }
     private ActivityGiveFriendGiftRsp() {
-      kMIJKFKCJEI_ = emptyIntList();
+      kMIJKFKCJEI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -147,9 +147,8 @@ public final class ActivityGiveFriendGiftRspOuterClass extends com.google.protob
     }
 
     public static final int KMIJKFKCJEI_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList kMIJKFKCJEI_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList kMIJKFKCJEI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 KMIJKFKCJEI = 15;</code>
      * @return A list containing the kMIJKFKCJEI.
@@ -428,7 +427,7 @@ public final class ActivityGiveFriendGiftRspOuterClass extends com.google.protob
         scheduleId_ = 0;
         retcode_ = 0;
         uid_ = 0;
-        kMIJKFKCJEI_ = emptyIntList();
+        kMIJKFKCJEI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -683,10 +682,10 @@ public final class ActivityGiveFriendGiftRspOuterClass extends com.google.protob
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList kMIJKFKCJEI_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList kMIJKFKCJEI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureKMIJKFKCJEIIsMutable(int capacity) {
         if (!kMIJKFKCJEI_.isModifiable()) {
-          kMIJKFKCJEI_ = makeMutableCopy(kMIJKFKCJEI_, capacity);
+          kMIJKFKCJEI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kMIJKFKCJEI_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -761,7 +760,7 @@ public final class ActivityGiveFriendGiftRspOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearKMIJKFKCJEI() {
-        kMIJKFKCJEI_ = emptyIntList();
+        kMIJKFKCJEI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

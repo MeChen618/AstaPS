@@ -86,7 +86,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private SyncTeamEntityNotify() {
-      teamEntityInfoList_ = emptyList(emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.class);
+      teamEntityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,8 +120,8 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int TEAM_ENTITY_INFO_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo> teamEntityInfoList_ =
-        emptyList(emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo> teamEntityInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.class);
     /**
      * <code>repeated .TeamEntityInfo team_entity_info_list = 10;</code>
      */
@@ -387,7 +387,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
         bitField0_ = 0;
         sceneId_ = 0;
         if (teamEntityInfoListBuilder_ == null) {
-          teamEntityInfoList_ = emptyList(emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.class);
+          teamEntityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.class);
         } else {
           teamEntityInfoList_ = null;
           teamEntityInfoListBuilder_.clear();
@@ -436,7 +436,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
           teamEntityInfoList_.makeImmutable();
           result.teamEntityInfoList_ = teamEntityInfoList_;
         } else {
-          result.teamEntityInfoList_ = teamEntityInfoListBuilder_.buildProtobufList();
+          result.teamEntityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(teamEntityInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -577,11 +577,11 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo> teamEntityInfoList_ =
-          emptyList(emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo> teamEntityInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.class);
       private void ensureTeamEntityInfoListIsMutable() {
         if (!teamEntityInfoList_.isModifiable()) {
-          teamEntityInfoList_ = makeMutableCopy(teamEntityInfoList_);
+          teamEntityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(teamEntityInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -699,7 +699,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
       public Builder addAllTeamEntityInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo> values) {
         if (teamEntityInfoListBuilder_ == null) {
-          teamEntityInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          teamEntityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               teamEntityInfoList_, values);
         } else {
           teamEntityInfoListBuilder_.addAllMessages(values);
@@ -715,7 +715,7 @@ public final class SyncTeamEntityNotifyOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearTeamEntityInfoList() {
         if (teamEntityInfoListBuilder_ == null) {
-          teamEntityInfoList_ = emptyList(emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.class);
+          teamEntityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TeamEntityInfoOuterClass.TeamEntityInfo.class);
         } else {
           teamEntityInfoListBuilder_.clear();
         }

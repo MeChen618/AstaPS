@@ -86,7 +86,7 @@ public final class GetAvatarReliquaryFilterRspOuterClass extends com.google.prot
       super(builder);
     }
     private GetAvatarReliquaryFilterRsp() {
-      paramList_ = emptyList(emu.grasscutter.net.proto.ReliquaryFilterSettingsOuterClass.ReliquaryFilterSettings.class);
+      paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryFilterSettingsOuterClass.ReliquaryFilterSettings.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,8 +120,8 @@ public final class GetAvatarReliquaryFilterRspOuterClass extends com.google.prot
     }
 
     public static final int PARAM_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReliquaryFilterSettingsOuterClass.ReliquaryFilterSettings> paramList_ =
-        emptyList(emu.grasscutter.net.proto.ReliquaryFilterSettingsOuterClass.ReliquaryFilterSettings.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReliquaryFilterSettingsOuterClass.ReliquaryFilterSettings> paramList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryFilterSettingsOuterClass.ReliquaryFilterSettings.class);
     /**
      * <code>repeated .ReliquaryFilterSettings param_list = 9;</code>
      */
@@ -387,7 +387,7 @@ public final class GetAvatarReliquaryFilterRspOuterClass extends com.google.prot
         bitField0_ = 0;
         retcode_ = 0;
         if (paramListBuilder_ == null) {
-          paramList_ = emptyList(emu.grasscutter.net.proto.ReliquaryFilterSettingsOuterClass.ReliquaryFilterSettings.class);
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryFilterSettingsOuterClass.ReliquaryFilterSettings.class);
         } else {
           paramList_ = null;
           paramListBuilder_.clear();
@@ -436,7 +436,7 @@ public final class GetAvatarReliquaryFilterRspOuterClass extends com.google.prot
           paramList_.makeImmutable();
           result.paramList_ = paramList_;
         } else {
-          result.paramList_ = paramListBuilder_.buildProtobufList();
+          result.paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(paramListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -577,11 +577,11 @@ public final class GetAvatarReliquaryFilterRspOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReliquaryFilterSettingsOuterClass.ReliquaryFilterSettings> paramList_ =
-          emptyList(emu.grasscutter.net.proto.ReliquaryFilterSettingsOuterClass.ReliquaryFilterSettings.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReliquaryFilterSettingsOuterClass.ReliquaryFilterSettings> paramList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryFilterSettingsOuterClass.ReliquaryFilterSettings.class);
       private void ensureParamListIsMutable() {
         if (!paramList_.isModifiable()) {
-          paramList_ = makeMutableCopy(paramList_);
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(paramList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -699,7 +699,7 @@ public final class GetAvatarReliquaryFilterRspOuterClass extends com.google.prot
       public Builder addAllParamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ReliquaryFilterSettingsOuterClass.ReliquaryFilterSettings> values) {
         if (paramListBuilder_ == null) {
-          paramList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               paramList_, values);
         } else {
           paramListBuilder_.addAllMessages(values);
@@ -715,7 +715,7 @@ public final class GetAvatarReliquaryFilterRspOuterClass extends com.google.prot
        */
       public Builder clearParamList() {
         if (paramListBuilder_ == null) {
-          paramList_ = emptyList(emu.grasscutter.net.proto.ReliquaryFilterSettingsOuterClass.ReliquaryFilterSettings.class);
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquaryFilterSettingsOuterClass.ReliquaryFilterSettings.class);
         } else {
           paramListBuilder_.clear();
         }

@@ -73,7 +73,7 @@ public final class GCGDSBanCardNotifyOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private GCGDSBanCardNotify() {
-      cardList_ = emptyIntList();
+      cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class GCGDSBanCardNotifyOuterClass extends com.google.protobuf.Gene
 
     private int bitField0_;
     public static final int CARD_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cardList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList cardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 card_list = 15;</code>
      * @return A list containing the cardList.
@@ -341,7 +340,7 @@ public final class GCGDSBanCardNotifyOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        cardList_ = emptyIntList();
+        cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class GCGDSBanCardNotifyOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList cardList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCardListIsMutable(int capacity) {
         if (!cardList_.isModifiable()) {
-          cardList_ = makeMutableCopy(cardList_, capacity);
+          cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cardList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class GCGDSBanCardNotifyOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearCardList() {
-        cardList_ = emptyIntList();
+        cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

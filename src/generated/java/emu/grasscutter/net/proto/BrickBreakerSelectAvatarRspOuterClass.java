@@ -75,7 +75,7 @@ public final class BrickBreakerSelectAvatarRspOuterClass extends com.google.prot
       super(builder);
     }
     private BrickBreakerSelectAvatarRsp() {
-      avatarId_ = emptyIntList();
+      avatarId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,9 +109,8 @@ public final class BrickBreakerSelectAvatarRspOuterClass extends com.google.prot
     }
 
     public static final int AVATAR_ID_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList avatarId_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList avatarId_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 avatar_id = 2;</code>
      * @return A list containing the avatarId.
@@ -362,7 +361,7 @@ public final class BrickBreakerSelectAvatarRspOuterClass extends com.google.prot
         super.clear();
         bitField0_ = 0;
         retcode_ = 0;
-        avatarId_ = emptyIntList();
+        avatarId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -529,10 +528,10 @@ public final class BrickBreakerSelectAvatarRspOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList avatarId_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList avatarId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAvatarIdIsMutable(int capacity) {
         if (!avatarId_.isModifiable()) {
-          avatarId_ = makeMutableCopy(avatarId_, capacity);
+          avatarId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarId_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -607,7 +606,7 @@ public final class BrickBreakerSelectAvatarRspOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
-        avatarId_ = emptyIntList();
+        avatarId_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

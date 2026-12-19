@@ -97,7 +97,7 @@ public final class BeyondGachaGiftModeInfoRspOuterClass extends com.google.proto
       super(builder);
     }
     private BeyondGachaGiftModeInfoRsp() {
-      fFOOLHHCBFC_ = emptyIntList();
+      fFOOLHHCBFC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -153,9 +153,8 @@ public final class BeyondGachaGiftModeInfoRspOuterClass extends com.google.proto
     }
 
     public static final int FFOOLHHCBFC_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fFOOLHHCBFC_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fFOOLHHCBFC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 FFOOLHHCBFC = 5;</code>
      * @return A list containing the fFOOLHHCBFC.
@@ -456,7 +455,7 @@ public final class BeyondGachaGiftModeInfoRspOuterClass extends com.google.proto
         kLBNKBHCGFG_ = 0;
         iOMENDLNFLA_ = 0;
         BeyondGachaType_ = 0;
-        fFOOLHHCBFC_ = emptyIntList();
+        fFOOLHHCBFC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         retcode_ = 0;
         return this;
       }
@@ -724,10 +723,10 @@ public final class BeyondGachaGiftModeInfoRspOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList fFOOLHHCBFC_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fFOOLHHCBFC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFFOOLHHCBFCIsMutable(int capacity) {
         if (!fFOOLHHCBFC_.isModifiable()) {
-          fFOOLHHCBFC_ = makeMutableCopy(fFOOLHHCBFC_, capacity);
+          fFOOLHHCBFC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fFOOLHHCBFC_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -802,7 +801,7 @@ public final class BeyondGachaGiftModeInfoRspOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearFFOOLHHCBFC() {
-        fFOOLHHCBFC_ = emptyIntList();
+        fFOOLHHCBFC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

@@ -536,7 +536,7 @@ public final class BeyondExportAssetOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private BeyondExportAsset() {
-      dependencyGuidList_ = emptyList(emu.grasscutter.net.proto.BeyondAssetGuidOuterClass.BeyondAssetGuid.class);
+      dependencyGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondAssetGuidOuterClass.BeyondAssetGuid.class);
       name_ = "";
       assetType_ = 0;
     }
@@ -8564,8 +8564,8 @@ public final class BeyondExportAssetOuterClass extends com.google.protobuf.Gener
     }
 
     public static final int DEPENDENCY_GUID_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondAssetGuidOuterClass.BeyondAssetGuid> dependencyGuidList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondAssetGuidOuterClass.BeyondAssetGuid.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondAssetGuidOuterClass.BeyondAssetGuid> dependencyGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondAssetGuidOuterClass.BeyondAssetGuid.class);
     /**
      * <code>repeated .BeyondAssetGuid dependency_guid_list = 2;</code>
      */
@@ -10441,7 +10441,7 @@ public final class BeyondExportAssetOuterClass extends com.google.protobuf.Gener
           guidBuilder_ = null;
         }
         if (dependencyGuidListBuilder_ == null) {
-          dependencyGuidList_ = emptyList(emu.grasscutter.net.proto.BeyondAssetGuidOuterClass.BeyondAssetGuid.class);
+          dependencyGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondAssetGuidOuterClass.BeyondAssetGuid.class);
         } else {
           dependencyGuidList_ = null;
           dependencyGuidListBuilder_.clear();
@@ -10581,7 +10581,7 @@ public final class BeyondExportAssetOuterClass extends com.google.protobuf.Gener
           dependencyGuidList_.makeImmutable();
           result.dependencyGuidList_ = dependencyGuidList_;
         } else {
-          result.dependencyGuidList_ = dependencyGuidListBuilder_.buildProtobufList();
+          result.dependencyGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dependencyGuidListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -11289,11 +11289,11 @@ public final class BeyondExportAssetOuterClass extends com.google.protobuf.Gener
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondAssetGuidOuterClass.BeyondAssetGuid> dependencyGuidList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondAssetGuidOuterClass.BeyondAssetGuid.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondAssetGuidOuterClass.BeyondAssetGuid> dependencyGuidList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondAssetGuidOuterClass.BeyondAssetGuid.class);
       private void ensureDependencyGuidListIsMutable() {
         if (!dependencyGuidList_.isModifiable()) {
-          dependencyGuidList_ = makeMutableCopy(dependencyGuidList_);
+          dependencyGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dependencyGuidList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -11411,7 +11411,7 @@ public final class BeyondExportAssetOuterClass extends com.google.protobuf.Gener
       public Builder addAllDependencyGuidList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondAssetGuidOuterClass.BeyondAssetGuid> values) {
         if (dependencyGuidListBuilder_ == null) {
-          dependencyGuidList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dependencyGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dependencyGuidList_, values);
         } else {
           dependencyGuidListBuilder_.addAllMessages(values);
@@ -11427,7 +11427,7 @@ public final class BeyondExportAssetOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearDependencyGuidList() {
         if (dependencyGuidListBuilder_ == null) {
-          dependencyGuidList_ = emptyList(emu.grasscutter.net.proto.BeyondAssetGuidOuterClass.BeyondAssetGuid.class);
+          dependencyGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondAssetGuidOuterClass.BeyondAssetGuid.class);
         } else {
           dependencyGuidListBuilder_.clear();
         }

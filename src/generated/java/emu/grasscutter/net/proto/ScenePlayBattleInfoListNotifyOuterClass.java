@@ -80,7 +80,7 @@ public final class ScenePlayBattleInfoListNotifyOuterClass extends com.google.pr
       super(builder);
     }
     private ScenePlayBattleInfoListNotify() {
-      battleInfoList_ = emptyList(emu.grasscutter.net.proto.ScenePlayBattleInfoOuterClass.ScenePlayBattleInfo.class);
+      battleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayBattleInfoOuterClass.ScenePlayBattleInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class ScenePlayBattleInfoListNotifyOuterClass extends com.google.pr
 
     private int bitField0_;
     public static final int BATTLE_INFO_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ScenePlayBattleInfoOuterClass.ScenePlayBattleInfo> battleInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ScenePlayBattleInfoOuterClass.ScenePlayBattleInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ScenePlayBattleInfoOuterClass.ScenePlayBattleInfo> battleInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayBattleInfoOuterClass.ScenePlayBattleInfo.class);
     /**
      * <code>repeated .ScenePlayBattleInfo battle_info_list = 4;</code>
      */
@@ -358,7 +358,7 @@ public final class ScenePlayBattleInfoListNotifyOuterClass extends com.google.pr
         super.clear();
         bitField0_ = 0;
         if (battleInfoListBuilder_ == null) {
-          battleInfoList_ = emptyList(emu.grasscutter.net.proto.ScenePlayBattleInfoOuterClass.ScenePlayBattleInfo.class);
+          battleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayBattleInfoOuterClass.ScenePlayBattleInfo.class);
         } else {
           battleInfoList_ = null;
           battleInfoListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class ScenePlayBattleInfoListNotifyOuterClass extends com.google.pr
           battleInfoList_.makeImmutable();
           result.battleInfoList_ = battleInfoList_;
         } else {
-          result.battleInfoList_ = battleInfoListBuilder_.buildProtobufList();
+          result.battleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(battleInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class ScenePlayBattleInfoListNotifyOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ScenePlayBattleInfoOuterClass.ScenePlayBattleInfo> battleInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ScenePlayBattleInfoOuterClass.ScenePlayBattleInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ScenePlayBattleInfoOuterClass.ScenePlayBattleInfo> battleInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayBattleInfoOuterClass.ScenePlayBattleInfo.class);
       private void ensureBattleInfoListIsMutable() {
         if (!battleInfoList_.isModifiable()) {
-          battleInfoList_ = makeMutableCopy(battleInfoList_);
+          battleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(battleInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class ScenePlayBattleInfoListNotifyOuterClass extends com.google.pr
       public Builder addAllBattleInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ScenePlayBattleInfoOuterClass.ScenePlayBattleInfo> values) {
         if (battleInfoListBuilder_ == null) {
-          battleInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          battleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               battleInfoList_, values);
         } else {
           battleInfoListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class ScenePlayBattleInfoListNotifyOuterClass extends com.google.pr
        */
       public Builder clearBattleInfoList() {
         if (battleInfoListBuilder_ == null) {
-          battleInfoList_ = emptyList(emu.grasscutter.net.proto.ScenePlayBattleInfoOuterClass.ScenePlayBattleInfo.class);
+          battleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayBattleInfoOuterClass.ScenePlayBattleInfo.class);
         } else {
           battleInfoListBuilder_.clear();
         }

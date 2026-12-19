@@ -82,7 +82,7 @@ public final class HomeSeekFurnitureOneRecordOuterClass extends com.google.proto
       super(builder);
     }
     private HomeSeekFurnitureOneRecord() {
-      engagedPlayerScoreList_ = emptyList(emu.grasscutter.net.proto.HomeSeekFurniturePlayerScoreOuterClass.HomeSeekFurniturePlayerScore.class);
+      engagedPlayerScoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeSeekFurniturePlayerScoreOuterClass.HomeSeekFurniturePlayerScore.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class HomeSeekFurnitureOneRecordOuterClass extends com.google.proto
     }
 
     public static final int ENGAGED_PLAYER_SCORE_LIST_FIELD_NUMBER = 14;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeSeekFurniturePlayerScoreOuterClass.HomeSeekFurniturePlayerScore> engagedPlayerScoreList_ =
-        emptyList(emu.grasscutter.net.proto.HomeSeekFurniturePlayerScoreOuterClass.HomeSeekFurniturePlayerScore.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeSeekFurniturePlayerScoreOuterClass.HomeSeekFurniturePlayerScore> engagedPlayerScoreList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeSeekFurniturePlayerScoreOuterClass.HomeSeekFurniturePlayerScore.class);
     /**
      * <code>repeated .HomeSeekFurniturePlayerScore engaged_player_score_list = 14;</code>
      */
@@ -379,7 +379,7 @@ public final class HomeSeekFurnitureOneRecordOuterClass extends com.google.proto
         bitField0_ = 0;
         timestamp_ = 0;
         if (engagedPlayerScoreListBuilder_ == null) {
-          engagedPlayerScoreList_ = emptyList(emu.grasscutter.net.proto.HomeSeekFurniturePlayerScoreOuterClass.HomeSeekFurniturePlayerScore.class);
+          engagedPlayerScoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeSeekFurniturePlayerScoreOuterClass.HomeSeekFurniturePlayerScore.class);
         } else {
           engagedPlayerScoreList_ = null;
           engagedPlayerScoreListBuilder_.clear();
@@ -428,7 +428,7 @@ public final class HomeSeekFurnitureOneRecordOuterClass extends com.google.proto
           engagedPlayerScoreList_.makeImmutable();
           result.engagedPlayerScoreList_ = engagedPlayerScoreList_;
         } else {
-          result.engagedPlayerScoreList_ = engagedPlayerScoreListBuilder_.buildProtobufList();
+          result.engagedPlayerScoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(engagedPlayerScoreListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -569,11 +569,11 @@ public final class HomeSeekFurnitureOneRecordOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeSeekFurniturePlayerScoreOuterClass.HomeSeekFurniturePlayerScore> engagedPlayerScoreList_ =
-          emptyList(emu.grasscutter.net.proto.HomeSeekFurniturePlayerScoreOuterClass.HomeSeekFurniturePlayerScore.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeSeekFurniturePlayerScoreOuterClass.HomeSeekFurniturePlayerScore> engagedPlayerScoreList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeSeekFurniturePlayerScoreOuterClass.HomeSeekFurniturePlayerScore.class);
       private void ensureEngagedPlayerScoreListIsMutable() {
         if (!engagedPlayerScoreList_.isModifiable()) {
-          engagedPlayerScoreList_ = makeMutableCopy(engagedPlayerScoreList_);
+          engagedPlayerScoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(engagedPlayerScoreList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -691,7 +691,7 @@ public final class HomeSeekFurnitureOneRecordOuterClass extends com.google.proto
       public Builder addAllEngagedPlayerScoreList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeSeekFurniturePlayerScoreOuterClass.HomeSeekFurniturePlayerScore> values) {
         if (engagedPlayerScoreListBuilder_ == null) {
-          engagedPlayerScoreList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          engagedPlayerScoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               engagedPlayerScoreList_, values);
         } else {
           engagedPlayerScoreListBuilder_.addAllMessages(values);
@@ -707,7 +707,7 @@ public final class HomeSeekFurnitureOneRecordOuterClass extends com.google.proto
        */
       public Builder clearEngagedPlayerScoreList() {
         if (engagedPlayerScoreListBuilder_ == null) {
-          engagedPlayerScoreList_ = emptyList(emu.grasscutter.net.proto.HomeSeekFurniturePlayerScoreOuterClass.HomeSeekFurniturePlayerScore.class);
+          engagedPlayerScoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeSeekFurniturePlayerScoreOuterClass.HomeSeekFurniturePlayerScore.class);
         } else {
           engagedPlayerScoreListBuilder_.clear();
         }

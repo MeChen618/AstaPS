@@ -192,7 +192,7 @@ public final class BeyondLocalMpActionAttackParamConfigDataOuterClass extends co
       elementType_ = 0;
       strikeType_ = 0;
       attackType_ = 0;
-      attackTagList_ = emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
+      attackTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
       damageAttenuationType_ = 0;
     }
 
@@ -336,8 +336,8 @@ public final class BeyondLocalMpActionAttackParamConfigDataOuterClass extends co
     }
 
     public static final int ATTACK_TAG_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag> attackTagList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag> attackTagList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
     /**
      * <code>repeated .BeyondMpActionAttackTag attack_tag_list = 11;</code>
      */
@@ -857,7 +857,7 @@ public final class BeyondLocalMpActionAttackParamConfigDataOuterClass extends co
         ignoreAttackerProperty_ = false;
         trueDamage_ = false;
         if (attackTagListBuilder_ == null) {
-          attackTagList_ = emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
+          attackTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
         } else {
           attackTagList_ = null;
           attackTagListBuilder_.clear();
@@ -953,7 +953,7 @@ public final class BeyondLocalMpActionAttackParamConfigDataOuterClass extends co
           attackTagList_.makeImmutable();
           result.attackTagList_ = attackTagList_;
         } else {
-          result.attackTagList_ = attackTagListBuilder_.buildProtobufList();
+          result.attackTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(attackTagListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
@@ -1529,11 +1529,11 @@ public final class BeyondLocalMpActionAttackParamConfigDataOuterClass extends co
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag> attackTagList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag> attackTagList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
       private void ensureAttackTagListIsMutable() {
         if (!attackTagList_.isModifiable()) {
-          attackTagList_ = makeMutableCopy(attackTagList_);
+          attackTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(attackTagList_);
         }
         bitField0_ |= 0x00000400;
       }
@@ -1651,7 +1651,7 @@ public final class BeyondLocalMpActionAttackParamConfigDataOuterClass extends co
       public Builder addAllAttackTagList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag> values) {
         if (attackTagListBuilder_ == null) {
-          attackTagList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          attackTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               attackTagList_, values);
         } else {
           attackTagListBuilder_.addAllMessages(values);
@@ -1667,7 +1667,7 @@ public final class BeyondLocalMpActionAttackParamConfigDataOuterClass extends co
        */
       public Builder clearAttackTagList() {
         if (attackTagListBuilder_ == null) {
-          attackTagList_ = emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
+          attackTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMpActionAttackTagOuterClass.BeyondMpActionAttackTag.class);
         } else {
           attackTagListBuilder_.clear();
         }

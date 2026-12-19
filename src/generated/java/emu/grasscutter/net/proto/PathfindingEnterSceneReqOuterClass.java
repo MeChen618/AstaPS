@@ -151,9 +151,9 @@ public final class PathfindingEnterSceneReqOuterClass extends com.google.protobu
       super(builder);
     }
     private PathfindingEnterSceneReq() {
-      obstacles_ = emptyList(emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo.class);
-      oBOMHHMCJNC_ = emptyList(emu.grasscutter.net.proto.AddInfo._AddInfo.class);
-      nABJBMCBJDP_ = emptyIntList();
+      obstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo.class);
+      oBOMHHMCJNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AddInfo._AddInfo.class);
+      nABJBMCBJDP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -187,8 +187,8 @@ public final class PathfindingEnterSceneReqOuterClass extends com.google.protobu
     }
 
     public static final int OBSTACLES_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo> obstacles_ =
-        emptyList(emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo> obstacles_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo.class);
     /**
      * <code>repeated .ObstacleInfo obstacles = 2;</code>
      */
@@ -260,8 +260,8 @@ public final class PathfindingEnterSceneReqOuterClass extends com.google.protobu
     }
 
     public static final int OBOMHHMCJNC_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AddInfo._AddInfo> oBOMHHMCJNC_ =
-        emptyList(emu.grasscutter.net.proto.AddInfo._AddInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AddInfo._AddInfo> oBOMHHMCJNC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AddInfo._AddInfo.class);
     /**
      * <code>repeated ._AddInfo OBOMHHMCJNC = 6;</code>
      */
@@ -333,9 +333,8 @@ public final class PathfindingEnterSceneReqOuterClass extends com.google.protobu
     }
 
     public static final int NABJBMCBJDP_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList nABJBMCBJDP_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList nABJBMCBJDP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 NABJBMCBJDP = 15;</code>
      * @return A list containing the nABJBMCBJDP.
@@ -668,7 +667,7 @@ public final class PathfindingEnterSceneReqOuterClass extends com.google.protobu
         bitField0_ = 0;
         iPLEIIPMDJE_ = 0;
         if (obstaclesBuilder_ == null) {
-          obstacles_ = emptyList(emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo.class);
+          obstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo.class);
         } else {
           obstacles_ = null;
           obstaclesBuilder_.clear();
@@ -677,7 +676,7 @@ public final class PathfindingEnterSceneReqOuterClass extends com.google.protobu
         sceneId_ = 0;
         version_ = 0;
         if (oBOMHHMCJNCBuilder_ == null) {
-          oBOMHHMCJNC_ = emptyList(emu.grasscutter.net.proto.AddInfo._AddInfo.class);
+          oBOMHHMCJNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AddInfo._AddInfo.class);
         } else {
           oBOMHHMCJNC_ = null;
           oBOMHHMCJNCBuilder_.clear();
@@ -685,7 +684,7 @@ public final class PathfindingEnterSceneReqOuterClass extends com.google.protobu
         bitField0_ = (bitField0_ & ~0x00000010);;
         isEditor_ = false;
         bPLDKMCIDCM_ = 0;
-        nABJBMCBJDP_ = emptyIntList();
+        nABJBMCBJDP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -729,7 +728,7 @@ public final class PathfindingEnterSceneReqOuterClass extends com.google.protobu
           obstacles_.makeImmutable();
           result.obstacles_ = obstacles_;
         } else {
-          result.obstacles_ = obstaclesBuilder_.buildProtobufList();
+          result.obstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(obstaclesBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -745,7 +744,7 @@ public final class PathfindingEnterSceneReqOuterClass extends com.google.protobu
           oBOMHHMCJNC_.makeImmutable();
           result.oBOMHHMCJNC_ = oBOMHHMCJNC_;
         } else {
-          result.oBOMHHMCJNC_ = oBOMHHMCJNCBuilder_.buildProtobufList();
+          result.oBOMHHMCJNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oBOMHHMCJNCBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -1000,11 +999,11 @@ public final class PathfindingEnterSceneReqOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo> obstacles_ =
-          emptyList(emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo> obstacles_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo.class);
       private void ensureObstaclesIsMutable() {
         if (!obstacles_.isModifiable()) {
-          obstacles_ = makeMutableCopy(obstacles_);
+          obstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(obstacles_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1122,7 +1121,7 @@ public final class PathfindingEnterSceneReqOuterClass extends com.google.protobu
       public Builder addAllObstacles(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo> values) {
         if (obstaclesBuilder_ == null) {
-          obstacles_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          obstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               obstacles_, values);
         } else {
           obstaclesBuilder_.addAllMessages(values);
@@ -1138,7 +1137,7 @@ public final class PathfindingEnterSceneReqOuterClass extends com.google.protobu
        */
       public Builder clearObstacles() {
         if (obstaclesBuilder_ == null) {
-          obstacles_ = emptyList(emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo.class);
+          obstacles_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ObstacleInfoOuterClass.ObstacleInfo.class);
         } else {
           obstaclesBuilder_.clear();
         }
@@ -1298,11 +1297,11 @@ public final class PathfindingEnterSceneReqOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AddInfo._AddInfo> oBOMHHMCJNC_ =
-          emptyList(emu.grasscutter.net.proto.AddInfo._AddInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AddInfo._AddInfo> oBOMHHMCJNC_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AddInfo._AddInfo.class);
       private void ensureOBOMHHMCJNCIsMutable() {
         if (!oBOMHHMCJNC_.isModifiable()) {
-          oBOMHHMCJNC_ = makeMutableCopy(oBOMHHMCJNC_);
+          oBOMHHMCJNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oBOMHHMCJNC_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1420,7 +1419,7 @@ public final class PathfindingEnterSceneReqOuterClass extends com.google.protobu
       public Builder addAllOBOMHHMCJNC(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AddInfo._AddInfo> values) {
         if (oBOMHHMCJNCBuilder_ == null) {
-          oBOMHHMCJNC_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          oBOMHHMCJNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               oBOMHHMCJNC_, values);
         } else {
           oBOMHHMCJNCBuilder_.addAllMessages(values);
@@ -1436,7 +1435,7 @@ public final class PathfindingEnterSceneReqOuterClass extends com.google.protobu
        */
       public Builder clearOBOMHHMCJNC() {
         if (oBOMHHMCJNCBuilder_ == null) {
-          oBOMHHMCJNC_ = emptyList(emu.grasscutter.net.proto.AddInfo._AddInfo.class);
+          oBOMHHMCJNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AddInfo._AddInfo.class);
         } else {
           oBOMHHMCJNCBuilder_.clear();
         }
@@ -1596,10 +1595,10 @@ public final class PathfindingEnterSceneReqOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList nABJBMCBJDP_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList nABJBMCBJDP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureNABJBMCBJDPIsMutable(int capacity) {
         if (!nABJBMCBJDP_.isModifiable()) {
-          nABJBMCBJDP_ = makeMutableCopy(nABJBMCBJDP_, capacity);
+          nABJBMCBJDP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nABJBMCBJDP_, capacity);
         }
         bitField0_ |= 0x00000080;
       }
@@ -1674,7 +1673,7 @@ public final class PathfindingEnterSceneReqOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearNABJBMCBJDP() {
-        nABJBMCBJDP_ = emptyIntList();
+        nABJBMCBJDP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;

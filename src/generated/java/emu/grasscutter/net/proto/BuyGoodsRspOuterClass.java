@@ -98,7 +98,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private BuyGoodsRsp() {
-      goodsList_ = emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
+      goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -121,8 +121,8 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int GOODS_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> goodsList_ =
-        emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> goodsList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
     /**
      * <code>repeated .ShopGoods goods_list = 4;</code>
      */
@@ -442,7 +442,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         if (goodsListBuilder_ == null) {
-          goodsList_ = emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
+          goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
         } else {
           goodsList_ = null;
           goodsListBuilder_.clear();
@@ -490,7 +490,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
           goodsList_.makeImmutable();
           result.goodsList_ = goodsList_;
         } else {
-          result.goodsList_ = goodsListBuilder_.buildProtobufList();
+          result.goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(goodsListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -627,11 +627,11 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> goodsList_ =
-          emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> goodsList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
       private void ensureGoodsListIsMutable() {
         if (!goodsList_.isModifiable()) {
-          goodsList_ = makeMutableCopy(goodsList_);
+          goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(goodsList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -749,7 +749,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllGoodsList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> values) {
         if (goodsListBuilder_ == null) {
-          goodsList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               goodsList_, values);
         } else {
           goodsListBuilder_.addAllMessages(values);
@@ -765,7 +765,7 @@ public final class BuyGoodsRspOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearGoodsList() {
         if (goodsListBuilder_ == null) {
-          goodsList_ = emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
+          goodsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
         } else {
           goodsListBuilder_.clear();
         }

@@ -73,7 +73,7 @@ public final class DungeonCandidateTeamChangeAvatarReqOuterClass extends com.goo
       super(builder);
     }
     private DungeonCandidateTeamChangeAvatarReq() {
-      avatarGuidList_ = emptyLongList();
+      avatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class DungeonCandidateTeamChangeAvatarReqOuterClass extends com.goo
 
     private int bitField0_;
     public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList avatarGuidList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList avatarGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 avatar_guid_list = 8;</code>
      * @return A list containing the avatarGuidList.
@@ -341,7 +340,7 @@ public final class DungeonCandidateTeamChangeAvatarReqOuterClass extends com.goo
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        avatarGuidList_ = emptyLongList();
+        avatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class DungeonCandidateTeamChangeAvatarReqOuterClass extends com.goo
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.LongList avatarGuidList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList avatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureAvatarGuidListIsMutable(int capacity) {
         if (!avatarGuidList_.isModifiable()) {
-          avatarGuidList_ = makeMutableCopy(avatarGuidList_, capacity);
+          avatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarGuidList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class DungeonCandidateTeamChangeAvatarReqOuterClass extends com.goo
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuidList() {
-        avatarGuidList_ = emptyLongList();
+        avatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

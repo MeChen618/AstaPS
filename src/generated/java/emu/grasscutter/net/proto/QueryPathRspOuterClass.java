@@ -133,8 +133,8 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
       super(builder);
     }
     private QueryPathRsp() {
-      dMPIHLPKKBN_ = emptyList(emu.grasscutter.net.proto.MABODPPHEEAOuterClass.MABODPPHEEA.class);
-      corners_ = emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+      dMPIHLPKKBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MABODPPHEEAOuterClass.MABODPPHEEA.class);
+      corners_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
       queryStatus_ = 0;
     }
 
@@ -295,8 +295,8 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
     }
 
     public static final int DMPIHLPKKBN_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MABODPPHEEAOuterClass.MABODPPHEEA> dMPIHLPKKBN_ =
-        emptyList(emu.grasscutter.net.proto.MABODPPHEEAOuterClass.MABODPPHEEA.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MABODPPHEEAOuterClass.MABODPPHEEA> dMPIHLPKKBN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MABODPPHEEAOuterClass.MABODPPHEEA.class);
     /**
      * <code>repeated .MABODPPHEEA DMPIHLPKKBN = 2;</code>
      */
@@ -368,8 +368,8 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
     }
 
     public static final int CORNERS_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.VectorOuterClass.Vector> corners_ =
-        emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.VectorOuterClass.Vector> corners_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
     /**
      * <code>repeated .Vector corners = 8;</code>
      */
@@ -701,7 +701,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         bitField0_ = 0;
         aHNJHBDINGN_ = 0;
         if (dMPIHLPKKBNBuilder_ == null) {
-          dMPIHLPKKBN_ = emptyList(emu.grasscutter.net.proto.MABODPPHEEAOuterClass.MABODPPHEEA.class);
+          dMPIHLPKKBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MABODPPHEEAOuterClass.MABODPPHEEA.class);
         } else {
           dMPIHLPKKBN_ = null;
           dMPIHLPKKBNBuilder_.clear();
@@ -710,7 +710,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         queryId_ = 0;
         retcode_ = 0;
         if (cornersBuilder_ == null) {
-          corners_ = emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+          corners_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
         } else {
           corners_ = null;
           cornersBuilder_.clear();
@@ -760,7 +760,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
           dMPIHLPKKBN_.makeImmutable();
           result.dMPIHLPKKBN_ = dMPIHLPKKBN_;
         } else {
-          result.dMPIHLPKKBN_ = dMPIHLPKKBNBuilder_.buildProtobufList();
+          result.dMPIHLPKKBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dMPIHLPKKBNBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -776,7 +776,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
           corners_.makeImmutable();
           result.corners_ = corners_;
         } else {
-          result.corners_ = cornersBuilder_.buildProtobufList();
+          result.corners_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cornersBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -987,11 +987,11 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MABODPPHEEAOuterClass.MABODPPHEEA> dMPIHLPKKBN_ =
-          emptyList(emu.grasscutter.net.proto.MABODPPHEEAOuterClass.MABODPPHEEA.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MABODPPHEEAOuterClass.MABODPPHEEA> dMPIHLPKKBN_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MABODPPHEEAOuterClass.MABODPPHEEA.class);
       private void ensureDMPIHLPKKBNIsMutable() {
         if (!dMPIHLPKKBN_.isModifiable()) {
-          dMPIHLPKKBN_ = makeMutableCopy(dMPIHLPKKBN_);
+          dMPIHLPKKBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dMPIHLPKKBN_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1109,7 +1109,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
       public Builder addAllDMPIHLPKKBN(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MABODPPHEEAOuterClass.MABODPPHEEA> values) {
         if (dMPIHLPKKBNBuilder_ == null) {
-          dMPIHLPKKBN_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dMPIHLPKKBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dMPIHLPKKBN_, values);
         } else {
           dMPIHLPKKBNBuilder_.addAllMessages(values);
@@ -1125,7 +1125,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
        */
       public Builder clearDMPIHLPKKBN() {
         if (dMPIHLPKKBNBuilder_ == null) {
-          dMPIHLPKKBN_ = emptyList(emu.grasscutter.net.proto.MABODPPHEEAOuterClass.MABODPPHEEA.class);
+          dMPIHLPKKBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MABODPPHEEAOuterClass.MABODPPHEEA.class);
         } else {
           dMPIHLPKKBNBuilder_.clear();
         }
@@ -1285,11 +1285,11 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.VectorOuterClass.Vector> corners_ =
-          emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.VectorOuterClass.Vector> corners_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
       private void ensureCornersIsMutable() {
         if (!corners_.isModifiable()) {
-          corners_ = makeMutableCopy(corners_);
+          corners_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(corners_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1407,7 +1407,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
       public Builder addAllCorners(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.VectorOuterClass.Vector> values) {
         if (cornersBuilder_ == null) {
-          corners_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          corners_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               corners_, values);
         } else {
           cornersBuilder_.addAllMessages(values);
@@ -1423,7 +1423,7 @@ public final class QueryPathRspOuterClass extends com.google.protobuf.GeneratedF
        */
       public Builder clearCorners() {
         if (cornersBuilder_ == null) {
-          corners_ = emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+          corners_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
         } else {
           cornersBuilder_.clear();
         }

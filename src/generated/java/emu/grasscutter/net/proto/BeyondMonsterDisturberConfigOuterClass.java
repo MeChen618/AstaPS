@@ -172,8 +172,8 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
       super(builder);
     }
     private BeyondMonsterDisturberConfig() {
-      colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
-      fFLBFKCEKNC_ = emptyIntList();
+      colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+      fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       monsterDisturberType_ = 0;
     }
 
@@ -252,8 +252,8 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
     }
 
     public static final int COLLIDER_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> colliderList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> colliderList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
     /**
      * <code>repeated .BeyondBaseColliderConfig collider_list = 2;</code>
      */
@@ -337,9 +337,8 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
     }
 
     public static final int FFLBFKCEKNC_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fFLBFKCEKNC_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fFLBFKCEKNC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 FFLBFKCEKNC = 4;</code>
      * @return A list containing the fFLBFKCEKNC.
@@ -829,7 +828,7 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
         bitField0_ = 0;
         pluginId_ = 0;
         if (colliderListBuilder_ == null) {
-          colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
         } else {
           colliderList_ = null;
           colliderListBuilder_.clear();
@@ -840,7 +839,7 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
           clientFrogprintReferenceBuilder_.dispose();
           clientFrogprintReferenceBuilder_ = null;
         }
-        fFLBFKCEKNC_ = emptyIntList();
+        fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         monsterDisturberType_ = 0;
         if (beyondMonsterDisturberFieldBuilder_ != null) {
           beyondMonsterDisturberFieldBuilder_.clear();
@@ -903,7 +902,7 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
           colliderList_.makeImmutable();
           result.colliderList_ = colliderList_;
         } else {
-          result.colliderList_ = colliderListBuilder_.buildProtobufList();
+          result.colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(colliderListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -1166,11 +1165,11 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> colliderList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> colliderList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
       private void ensureColliderListIsMutable() {
         if (!colliderList_.isModifiable()) {
-          colliderList_ = makeMutableCopy(colliderList_);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(colliderList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1288,7 +1287,7 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
       public Builder addAllColliderList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> values) {
         if (colliderListBuilder_ == null) {
-          colliderList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               colliderList_, values);
         } else {
           colliderListBuilder_.addAllMessages(values);
@@ -1304,7 +1303,7 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
        */
       public Builder clearColliderList() {
         if (colliderListBuilder_ == null) {
-          colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
         } else {
           colliderListBuilder_.clear();
         }
@@ -1528,10 +1527,10 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.IntList fFLBFKCEKNC_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFFLBFKCEKNCIsMutable(int capacity) {
         if (!fFLBFKCEKNC_.isModifiable()) {
-          fFLBFKCEKNC_ = makeMutableCopy(fFLBFKCEKNC_, capacity);
+          fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fFLBFKCEKNC_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1606,7 +1605,7 @@ public final class BeyondMonsterDisturberConfigOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearFFLBFKCEKNC() {
-        fFLBFKCEKNC_ = emptyIntList();
+        fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

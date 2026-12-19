@@ -75,7 +75,7 @@ public final class GCGOperationOnStageSelectOuterClass extends com.google.protob
       super(builder);
     }
     private GCGOperationOnStageSelect() {
-      costDiceIndexList_ = emptyIntList();
+      costDiceIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -98,9 +98,8 @@ public final class GCGOperationOnStageSelectOuterClass extends com.google.protob
 
     private int bitField0_;
     public static final int COST_DICE_INDEX_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList costDiceIndexList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList costDiceIndexList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 cost_dice_index_list = 8;</code>
      * @return A list containing the costDiceIndexList.
@@ -361,7 +360,7 @@ public final class GCGOperationOnStageSelectOuterClass extends com.google.protob
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        costDiceIndexList_ = emptyIntList();
+        costDiceIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         cardGuid_ = 0;
         return this;
       }
@@ -497,10 +496,10 @@ public final class GCGOperationOnStageSelectOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList costDiceIndexList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList costDiceIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCostDiceIndexListIsMutable(int capacity) {
         if (!costDiceIndexList_.isModifiable()) {
-          costDiceIndexList_ = makeMutableCopy(costDiceIndexList_, capacity);
+          costDiceIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(costDiceIndexList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -575,7 +574,7 @@ public final class GCGOperationOnStageSelectOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearCostDiceIndexList() {
-        costDiceIndexList_ = emptyIntList();
+        costDiceIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

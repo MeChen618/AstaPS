@@ -96,7 +96,7 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private IrodoriChessMapData() {
-      equipedCardList_ = emptyIntList();
+      equipedCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -130,9 +130,8 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int EQUIPED_CARD_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList equipedCardList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList equipedCardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 equiped_card_list = 2;</code>
      * @return A list containing the equipedCardList.
@@ -461,7 +460,7 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
         super.clear();
         bitField0_ = 0;
         bestScore_ = 0;
-        equipedCardList_ = emptyIntList();
+        equipedCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         mapId_ = 0;
         entranceDetailInfo_ = null;
         if (entranceDetailInfoBuilder_ != null) {
@@ -659,10 +658,10 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList equipedCardList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList equipedCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEquipedCardListIsMutable(int capacity) {
         if (!equipedCardList_.isModifiable()) {
-          equipedCardList_ = makeMutableCopy(equipedCardList_, capacity);
+          equipedCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(equipedCardList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -737,7 +736,7 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearEquipedCardList() {
-        equipedCardList_ = emptyIntList();
+        equipedCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

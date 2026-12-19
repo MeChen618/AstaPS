@@ -110,9 +110,9 @@ public final class GCGSkillPreviewElementReactionInfoOuterClass extends com.goog
       super(builder);
     }
     private GCGSkillPreviewElementReactionInfo() {
-      mAIGPNJOMIP_ = emptyIntList();
-      reactionList_ = emptyList(emu.grasscutter.net.proto.GCGSkillPreviewReactionInfoOuterClass.GCGSkillPreviewReactionInfo.class);
-      kBMECJOFKJG_ = emptyIntList();
+      mAIGPNJOMIP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      reactionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewReactionInfoOuterClass.GCGSkillPreviewReactionInfo.class);
+      kBMECJOFKJG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -135,9 +135,8 @@ public final class GCGSkillPreviewElementReactionInfoOuterClass extends com.goog
 
     private int bitField0_;
     public static final int MAIGPNJOMIP_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mAIGPNJOMIP_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mAIGPNJOMIP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 MAIGPNJOMIP = 3;</code>
      * @return A list containing the mAIGPNJOMIP.
@@ -165,8 +164,8 @@ public final class GCGSkillPreviewElementReactionInfoOuterClass extends com.goog
     private int mAIGPNJOMIPMemoizedSerializedSize = -1;
 
     public static final int REACTION_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGSkillPreviewReactionInfoOuterClass.GCGSkillPreviewReactionInfo> reactionList_ =
-        emptyList(emu.grasscutter.net.proto.GCGSkillPreviewReactionInfoOuterClass.GCGSkillPreviewReactionInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGSkillPreviewReactionInfoOuterClass.GCGSkillPreviewReactionInfo> reactionList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewReactionInfoOuterClass.GCGSkillPreviewReactionInfo.class);
     /**
      * <code>repeated .GCGSkillPreviewReactionInfo reaction_list = 6;</code>
      */
@@ -216,9 +215,8 @@ public final class GCGSkillPreviewElementReactionInfoOuterClass extends com.goog
     }
 
     public static final int KBMECJOFKJG_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList kBMECJOFKJG_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList kBMECJOFKJG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 KBMECJOFKJG = 7;</code>
      * @return A list containing the kBMECJOFKJG.
@@ -500,15 +498,15 @@ public final class GCGSkillPreviewElementReactionInfoOuterClass extends com.goog
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        mAIGPNJOMIP_ = emptyIntList();
+        mAIGPNJOMIP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (reactionListBuilder_ == null) {
-          reactionList_ = emptyList(emu.grasscutter.net.proto.GCGSkillPreviewReactionInfoOuterClass.GCGSkillPreviewReactionInfo.class);
+          reactionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewReactionInfoOuterClass.GCGSkillPreviewReactionInfo.class);
         } else {
           reactionList_ = null;
           reactionListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
-        kBMECJOFKJG_ = emptyIntList();
+        kBMECJOFKJG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -552,7 +550,7 @@ public final class GCGSkillPreviewElementReactionInfoOuterClass extends com.goog
           reactionList_.makeImmutable();
           result.reactionList_ = reactionList_;
         } else {
-          result.reactionList_ = reactionListBuilder_.buildProtobufList();
+          result.reactionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(reactionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -713,10 +711,10 @@ public final class GCGSkillPreviewElementReactionInfoOuterClass extends com.goog
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList mAIGPNJOMIP_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mAIGPNJOMIP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMAIGPNJOMIPIsMutable(int capacity) {
         if (!mAIGPNJOMIP_.isModifiable()) {
-          mAIGPNJOMIP_ = makeMutableCopy(mAIGPNJOMIP_, capacity);
+          mAIGPNJOMIP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mAIGPNJOMIP_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -791,17 +789,17 @@ public final class GCGSkillPreviewElementReactionInfoOuterClass extends com.goog
        * @return This builder for chaining.
        */
       public Builder clearMAIGPNJOMIP() {
-        mAIGPNJOMIP_ = emptyIntList();
+        mAIGPNJOMIP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGSkillPreviewReactionInfoOuterClass.GCGSkillPreviewReactionInfo> reactionList_ =
-          emptyList(emu.grasscutter.net.proto.GCGSkillPreviewReactionInfoOuterClass.GCGSkillPreviewReactionInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGSkillPreviewReactionInfoOuterClass.GCGSkillPreviewReactionInfo> reactionList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewReactionInfoOuterClass.GCGSkillPreviewReactionInfo.class);
       private void ensureReactionListIsMutable() {
         if (!reactionList_.isModifiable()) {
-          reactionList_ = makeMutableCopy(reactionList_);
+          reactionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(reactionList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -919,7 +917,7 @@ public final class GCGSkillPreviewElementReactionInfoOuterClass extends com.goog
       public Builder addAllReactionList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGSkillPreviewReactionInfoOuterClass.GCGSkillPreviewReactionInfo> values) {
         if (reactionListBuilder_ == null) {
-          reactionList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          reactionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               reactionList_, values);
         } else {
           reactionListBuilder_.addAllMessages(values);
@@ -935,7 +933,7 @@ public final class GCGSkillPreviewElementReactionInfoOuterClass extends com.goog
        */
       public Builder clearReactionList() {
         if (reactionListBuilder_ == null) {
-          reactionList_ = emptyList(emu.grasscutter.net.proto.GCGSkillPreviewReactionInfoOuterClass.GCGSkillPreviewReactionInfo.class);
+          reactionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewReactionInfoOuterClass.GCGSkillPreviewReactionInfo.class);
         } else {
           reactionListBuilder_.clear();
         }
@@ -1031,10 +1029,10 @@ public final class GCGSkillPreviewElementReactionInfoOuterClass extends com.goog
         return reactionListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList kBMECJOFKJG_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList kBMECJOFKJG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureKBMECJOFKJGIsMutable(int capacity) {
         if (!kBMECJOFKJG_.isModifiable()) {
-          kBMECJOFKJG_ = makeMutableCopy(kBMECJOFKJG_, capacity);
+          kBMECJOFKJG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kBMECJOFKJG_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1109,7 +1107,7 @@ public final class GCGSkillPreviewElementReactionInfoOuterClass extends com.goog
        * @return This builder for chaining.
        */
       public Builder clearKBMECJOFKJG() {
-        kBMECJOFKJG_ = emptyIntList();
+        kBMECJOFKJG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

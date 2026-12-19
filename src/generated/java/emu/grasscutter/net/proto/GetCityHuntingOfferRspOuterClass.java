@@ -119,7 +119,7 @@ public final class GetCityHuntingOfferRspOuterClass extends com.google.protobuf.
       super(builder);
     }
     private GetCityHuntingOfferRsp() {
-      huntingOfferList_ = emptyList(emu.grasscutter.net.proto.HuntingOfferDataOuterClass.HuntingOfferData.class);
+      huntingOfferList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HuntingOfferDataOuterClass.HuntingOfferData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -153,8 +153,8 @@ public final class GetCityHuntingOfferRspOuterClass extends com.google.protobuf.
     }
 
     public static final int HUNTING_OFFER_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HuntingOfferDataOuterClass.HuntingOfferData> huntingOfferList_ =
-        emptyList(emu.grasscutter.net.proto.HuntingOfferDataOuterClass.HuntingOfferData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HuntingOfferDataOuterClass.HuntingOfferData> huntingOfferList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HuntingOfferDataOuterClass.HuntingOfferData.class);
     /**
      * <code>repeated .HuntingOfferData hunting_offer_list = 5;</code>
      */
@@ -543,7 +543,7 @@ public final class GetCityHuntingOfferRspOuterClass extends com.google.protobuf.
         bitField0_ = 0;
         retcode_ = 0;
         if (huntingOfferListBuilder_ == null) {
-          huntingOfferList_ = emptyList(emu.grasscutter.net.proto.HuntingOfferDataOuterClass.HuntingOfferData.class);
+          huntingOfferList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HuntingOfferDataOuterClass.HuntingOfferData.class);
         } else {
           huntingOfferList_ = null;
           huntingOfferListBuilder_.clear();
@@ -606,7 +606,7 @@ public final class GetCityHuntingOfferRspOuterClass extends com.google.protobuf.
           huntingOfferList_.makeImmutable();
           result.huntingOfferList_ = huntingOfferList_;
         } else {
-          result.huntingOfferList_ = huntingOfferListBuilder_.buildProtobufList();
+          result.huntingOfferList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(huntingOfferListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -790,11 +790,11 @@ public final class GetCityHuntingOfferRspOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HuntingOfferDataOuterClass.HuntingOfferData> huntingOfferList_ =
-          emptyList(emu.grasscutter.net.proto.HuntingOfferDataOuterClass.HuntingOfferData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HuntingOfferDataOuterClass.HuntingOfferData> huntingOfferList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HuntingOfferDataOuterClass.HuntingOfferData.class);
       private void ensureHuntingOfferListIsMutable() {
         if (!huntingOfferList_.isModifiable()) {
-          huntingOfferList_ = makeMutableCopy(huntingOfferList_);
+          huntingOfferList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(huntingOfferList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -912,7 +912,7 @@ public final class GetCityHuntingOfferRspOuterClass extends com.google.protobuf.
       public Builder addAllHuntingOfferList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HuntingOfferDataOuterClass.HuntingOfferData> values) {
         if (huntingOfferListBuilder_ == null) {
-          huntingOfferList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          huntingOfferList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               huntingOfferList_, values);
         } else {
           huntingOfferListBuilder_.addAllMessages(values);
@@ -928,7 +928,7 @@ public final class GetCityHuntingOfferRspOuterClass extends com.google.protobuf.
        */
       public Builder clearHuntingOfferList() {
         if (huntingOfferListBuilder_ == null) {
-          huntingOfferList_ = emptyList(emu.grasscutter.net.proto.HuntingOfferDataOuterClass.HuntingOfferData.class);
+          huntingOfferList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HuntingOfferDataOuterClass.HuntingOfferData.class);
         } else {
           huntingOfferListBuilder_.clear();
         }

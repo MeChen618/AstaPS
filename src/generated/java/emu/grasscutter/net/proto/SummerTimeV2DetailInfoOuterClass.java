@@ -118,8 +118,8 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
       super(builder);
     }
     private SummerTimeV2DetailInfo() {
-      dungeonStageInfoList_ = emptyList(emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfo.class);
-      boatStageInfoList_ = emptyList(emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.class);
+      dungeonStageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfo.class);
+      boatStageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -142,8 +142,8 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
 
     private int bitField0_;
     public static final int DUNGEON_STAGE_INFO_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfo> dungeonStageInfoList_ =
-        emptyList(emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfo> dungeonStageInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfo.class);
     /**
      * <code>repeated .SummerTimeV2DungeonStageInfo dungeon_stage_info_list = 1;</code>
      */
@@ -193,8 +193,8 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
     }
 
     public static final int BOAT_STAGE_INFO_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo> boatStageInfoList_ =
-        emptyList(emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo> boatStageInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.class);
     /**
      * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
      */
@@ -527,14 +527,14 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
         super.clear();
         bitField0_ = 0;
         if (dungeonStageInfoListBuilder_ == null) {
-          dungeonStageInfoList_ = emptyList(emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfo.class);
+          dungeonStageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfo.class);
         } else {
           dungeonStageInfoList_ = null;
           dungeonStageInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         if (boatStageInfoListBuilder_ == null) {
-          boatStageInfoList_ = emptyList(emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.class);
+          boatStageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.class);
         } else {
           boatStageInfoList_ = null;
           boatStageInfoListBuilder_.clear();
@@ -582,7 +582,7 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
           dungeonStageInfoList_.makeImmutable();
           result.dungeonStageInfoList_ = dungeonStageInfoList_;
         } else {
-          result.dungeonStageInfoList_ = dungeonStageInfoListBuilder_.buildProtobufList();
+          result.dungeonStageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dungeonStageInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -590,7 +590,7 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
           boatStageInfoList_.makeImmutable();
           result.boatStageInfoList_ = boatStageInfoList_;
         } else {
-          result.boatStageInfoList_ = boatStageInfoListBuilder_.buildProtobufList();
+          result.boatStageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(boatStageInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -769,11 +769,11 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfo> dungeonStageInfoList_ =
-          emptyList(emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfo> dungeonStageInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfo.class);
       private void ensureDungeonStageInfoListIsMutable() {
         if (!dungeonStageInfoList_.isModifiable()) {
-          dungeonStageInfoList_ = makeMutableCopy(dungeonStageInfoList_);
+          dungeonStageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dungeonStageInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -891,7 +891,7 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
       public Builder addAllDungeonStageInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfo> values) {
         if (dungeonStageInfoListBuilder_ == null) {
-          dungeonStageInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dungeonStageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dungeonStageInfoList_, values);
         } else {
           dungeonStageInfoListBuilder_.addAllMessages(values);
@@ -907,7 +907,7 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
        */
       public Builder clearDungeonStageInfoList() {
         if (dungeonStageInfoListBuilder_ == null) {
-          dungeonStageInfoList_ = emptyList(emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfo.class);
+          dungeonStageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfo.class);
         } else {
           dungeonStageInfoListBuilder_.clear();
         }
@@ -1003,11 +1003,11 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
         return dungeonStageInfoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo> boatStageInfoList_ =
-          emptyList(emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo> boatStageInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.class);
       private void ensureBoatStageInfoListIsMutable() {
         if (!boatStageInfoList_.isModifiable()) {
-          boatStageInfoList_ = makeMutableCopy(boatStageInfoList_);
+          boatStageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(boatStageInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1125,7 +1125,7 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
       public Builder addAllBoatStageInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo> values) {
         if (boatStageInfoListBuilder_ == null) {
-          boatStageInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          boatStageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               boatStageInfoList_, values);
         } else {
           boatStageInfoListBuilder_.addAllMessages(values);
@@ -1141,7 +1141,7 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
        */
       public Builder clearBoatStageInfoList() {
         if (boatStageInfoListBuilder_ == null) {
-          boatStageInfoList_ = emptyList(emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.class);
+          boatStageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.class);
         } else {
           boatStageInfoListBuilder_.clear();
         }

@@ -86,7 +86,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
       super(builder);
     }
     private FireworksLaunchDataNotify() {
-      schemeDataList_ = emptyList(emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.class);
+      schemeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,8 +109,8 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
 
     private int bitField0_;
     public static final int SCHEME_DATA_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData> schemeDataList_ =
-        emptyList(emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData> schemeDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.class);
     /**
      * <code>repeated .FireworksLaunchSchemeData scheme_data_list = 10;</code>
      */
@@ -386,7 +386,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
         super.clear();
         bitField0_ = 0;
         if (schemeDataListBuilder_ == null) {
-          schemeDataList_ = emptyList(emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.class);
+          schemeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.class);
         } else {
           schemeDataList_ = null;
           schemeDataListBuilder_.clear();
@@ -432,7 +432,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
           schemeDataList_.makeImmutable();
           result.schemeDataList_ = schemeDataList_;
         } else {
-          result.schemeDataList_ = schemeDataListBuilder_.buildProtobufList();
+          result.schemeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(schemeDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -545,11 +545,11 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData> schemeDataList_ =
-          emptyList(emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData> schemeDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.class);
       private void ensureSchemeDataListIsMutable() {
         if (!schemeDataList_.isModifiable()) {
-          schemeDataList_ = makeMutableCopy(schemeDataList_);
+          schemeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(schemeDataList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -667,7 +667,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
       public Builder addAllSchemeDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData> values) {
         if (schemeDataListBuilder_ == null) {
-          schemeDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          schemeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               schemeDataList_, values);
         } else {
           schemeDataListBuilder_.addAllMessages(values);
@@ -683,7 +683,7 @@ public final class FireworksLaunchDataNotifyOuterClass extends com.google.protob
        */
       public Builder clearSchemeDataList() {
         if (schemeDataListBuilder_ == null) {
-          schemeDataList_ = emptyList(emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.class);
+          schemeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FireworksLaunchSchemeDataOuterClass.FireworksLaunchSchemeData.class);
         } else {
           schemeDataListBuilder_.clear();
         }

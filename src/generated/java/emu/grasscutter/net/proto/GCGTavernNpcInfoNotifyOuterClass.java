@@ -119,8 +119,8 @@ public final class GCGTavernNpcInfoNotifyOuterClass extends com.google.protobuf.
       super(builder);
     }
     private GCGTavernNpcInfoNotify() {
-      oOCCEHMCLEM_ = emptyList(emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo.class);
-      nBNKHCLKNPC_ = emptyList(emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo.class);
+      oOCCEHMCLEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo.class);
+      nBNKHCLKNPC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -177,8 +177,8 @@ public final class GCGTavernNpcInfoNotifyOuterClass extends com.google.protobuf.
     }
 
     public static final int OOCCEHMCLEM_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo> oOCCEHMCLEM_ =
-        emptyList(emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo> oOCCEHMCLEM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo.class);
     /**
      * <code>repeated .GCGTavernNpcInfo OOCCEHMCLEM = 10;</code>
      */
@@ -228,8 +228,8 @@ public final class GCGTavernNpcInfoNotifyOuterClass extends com.google.protobuf.
     }
 
     public static final int NBNKHCLKNPC_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo> nBNKHCLKNPC_ =
-        emptyList(emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo> nBNKHCLKNPC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo.class);
     /**
      * <code>repeated .GCGTavernNpcInfo NBNKHCLKNPC = 13;</code>
      */
@@ -528,14 +528,14 @@ public final class GCGTavernNpcInfoNotifyOuterClass extends com.google.protobuf.
           characterNpcBuilder_ = null;
         }
         if (oOCCEHMCLEMBuilder_ == null) {
-          oOCCEHMCLEM_ = emptyList(emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo.class);
+          oOCCEHMCLEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo.class);
         } else {
           oOCCEHMCLEM_ = null;
           oOCCEHMCLEMBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
         if (nBNKHCLKNPCBuilder_ == null) {
-          nBNKHCLKNPC_ = emptyList(emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo.class);
+          nBNKHCLKNPC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo.class);
         } else {
           nBNKHCLKNPC_ = null;
           nBNKHCLKNPCBuilder_.clear();
@@ -586,7 +586,7 @@ public final class GCGTavernNpcInfoNotifyOuterClass extends com.google.protobuf.
           oOCCEHMCLEM_.makeImmutable();
           result.oOCCEHMCLEM_ = oOCCEHMCLEM_;
         } else {
-          result.oOCCEHMCLEM_ = oOCCEHMCLEMBuilder_.buildProtobufList();
+          result.oOCCEHMCLEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oOCCEHMCLEMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -594,7 +594,7 @@ public final class GCGTavernNpcInfoNotifyOuterClass extends com.google.protobuf.
           nBNKHCLKNPC_.makeImmutable();
           result.nBNKHCLKNPC_ = nBNKHCLKNPC_;
         } else {
-          result.nBNKHCLKNPC_ = nBNKHCLKNPCBuilder_.buildProtobufList();
+          result.nBNKHCLKNPC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nBNKHCLKNPCBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -872,11 +872,11 @@ public final class GCGTavernNpcInfoNotifyOuterClass extends com.google.protobuf.
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo> oOCCEHMCLEM_ =
-          emptyList(emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo> oOCCEHMCLEM_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo.class);
       private void ensureOOCCEHMCLEMIsMutable() {
         if (!oOCCEHMCLEM_.isModifiable()) {
-          oOCCEHMCLEM_ = makeMutableCopy(oOCCEHMCLEM_);
+          oOCCEHMCLEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oOCCEHMCLEM_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -994,7 +994,7 @@ public final class GCGTavernNpcInfoNotifyOuterClass extends com.google.protobuf.
       public Builder addAllOOCCEHMCLEM(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo> values) {
         if (oOCCEHMCLEMBuilder_ == null) {
-          oOCCEHMCLEM_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          oOCCEHMCLEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               oOCCEHMCLEM_, values);
         } else {
           oOCCEHMCLEMBuilder_.addAllMessages(values);
@@ -1010,7 +1010,7 @@ public final class GCGTavernNpcInfoNotifyOuterClass extends com.google.protobuf.
        */
       public Builder clearOOCCEHMCLEM() {
         if (oOCCEHMCLEMBuilder_ == null) {
-          oOCCEHMCLEM_ = emptyList(emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo.class);
+          oOCCEHMCLEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo.class);
         } else {
           oOCCEHMCLEMBuilder_.clear();
         }
@@ -1106,11 +1106,11 @@ public final class GCGTavernNpcInfoNotifyOuterClass extends com.google.protobuf.
         return oOCCEHMCLEMBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo> nBNKHCLKNPC_ =
-          emptyList(emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo> nBNKHCLKNPC_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo.class);
       private void ensureNBNKHCLKNPCIsMutable() {
         if (!nBNKHCLKNPC_.isModifiable()) {
-          nBNKHCLKNPC_ = makeMutableCopy(nBNKHCLKNPC_);
+          nBNKHCLKNPC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nBNKHCLKNPC_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1228,7 +1228,7 @@ public final class GCGTavernNpcInfoNotifyOuterClass extends com.google.protobuf.
       public Builder addAllNBNKHCLKNPC(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo> values) {
         if (nBNKHCLKNPCBuilder_ == null) {
-          nBNKHCLKNPC_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          nBNKHCLKNPC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               nBNKHCLKNPC_, values);
         } else {
           nBNKHCLKNPCBuilder_.addAllMessages(values);
@@ -1244,7 +1244,7 @@ public final class GCGTavernNpcInfoNotifyOuterClass extends com.google.protobuf.
        */
       public Builder clearNBNKHCLKNPC() {
         if (nBNKHCLKNPCBuilder_ == null) {
-          nBNKHCLKNPC_ = emptyList(emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo.class);
+          nBNKHCLKNPC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGTavernNpcInfoOuterClass.GCGTavernNpcInfo.class);
         } else {
           nBNKHCLKNPCBuilder_.clear();
         }

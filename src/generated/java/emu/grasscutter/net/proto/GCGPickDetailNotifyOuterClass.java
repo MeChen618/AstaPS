@@ -141,9 +141,9 @@ public final class GCGPickDetailNotifyOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private GCGPickDetailNotify() {
-      playerInfoList_ = emptyList(emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.class);
+      playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.class);
       businessType_ = 0;
-      oGDJLFCGKIO_ = emptyIntList();
+      oGDJLFCGKIO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -200,8 +200,8 @@ public final class GCGPickDetailNotifyOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int PLAYER_INFO_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo> playerInfoList_ =
-        emptyList(emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo> playerInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.class);
     /**
      * <code>repeated .OnlinePlayerInfo player_info_list = 5;</code>
      */
@@ -291,9 +291,8 @@ public final class GCGPickDetailNotifyOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int OGDJLFCGKIO_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList oGDJLFCGKIO_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList oGDJLFCGKIO_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 OGDJLFCGKIO = 13;</code>
      * @return A list containing the oGDJLFCGKIO.
@@ -635,7 +634,7 @@ public final class GCGPickDetailNotifyOuterClass extends com.google.protobuf.Gen
           hOBBKNOFBMABuilder_ = null;
         }
         if (playerInfoListBuilder_ == null) {
-          playerInfoList_ = emptyList(emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.class);
+          playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.class);
         } else {
           playerInfoList_ = null;
           playerInfoListBuilder_.clear();
@@ -644,7 +643,7 @@ public final class GCGPickDetailNotifyOuterClass extends com.google.protobuf.Gen
         lEBPNPPDBKG_ = 0;
         businessType_ = 0;
         gameId_ = 0;
-        oGDJLFCGKIO_ = emptyIntList();
+        oGDJLFCGKIO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         matchId_ = 0;
         return this;
       }
@@ -691,7 +690,7 @@ public final class GCGPickDetailNotifyOuterClass extends com.google.protobuf.Gen
           playerInfoList_.makeImmutable();
           result.playerInfoList_ = playerInfoList_;
         } else {
-          result.playerInfoList_ = playerInfoListBuilder_.buildProtobufList();
+          result.playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -1007,11 +1006,11 @@ public final class GCGPickDetailNotifyOuterClass extends com.google.protobuf.Gen
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo> playerInfoList_ =
-          emptyList(emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo> playerInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.class);
       private void ensurePlayerInfoListIsMutable() {
         if (!playerInfoList_.isModifiable()) {
-          playerInfoList_ = makeMutableCopy(playerInfoList_);
+          playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(playerInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1129,7 +1128,7 @@ public final class GCGPickDetailNotifyOuterClass extends com.google.protobuf.Gen
       public Builder addAllPlayerInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo> values) {
         if (playerInfoListBuilder_ == null) {
-          playerInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               playerInfoList_, values);
         } else {
           playerInfoListBuilder_.addAllMessages(values);
@@ -1145,7 +1144,7 @@ public final class GCGPickDetailNotifyOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearPlayerInfoList() {
         if (playerInfoListBuilder_ == null) {
-          playerInfoList_ = emptyList(emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.class);
+          playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.class);
         } else {
           playerInfoListBuilder_.clear();
         }
@@ -1357,10 +1356,10 @@ public final class GCGPickDetailNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList oGDJLFCGKIO_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList oGDJLFCGKIO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureOGDJLFCGKIOIsMutable(int capacity) {
         if (!oGDJLFCGKIO_.isModifiable()) {
-          oGDJLFCGKIO_ = makeMutableCopy(oGDJLFCGKIO_, capacity);
+          oGDJLFCGKIO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oGDJLFCGKIO_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1435,7 +1434,7 @@ public final class GCGPickDetailNotifyOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearOGDJLFCGKIO() {
-        oGDJLFCGKIO_ = emptyIntList();
+        oGDJLFCGKIO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;

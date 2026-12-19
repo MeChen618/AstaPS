@@ -92,7 +92,7 @@ public final class RoleCombatTarotExchangeFinishNotifyOuterClass extends com.goo
       super(builder);
     }
     private RoleCombatTarotExchangeFinishNotify() {
-      effectResultList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      effectResultList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -137,8 +137,8 @@ public final class RoleCombatTarotExchangeFinishNotifyOuterClass extends com.goo
     }
 
     public static final int EFFECT_RESULT_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> effectResultList_ =
-        emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> effectResultList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     /**
      * <code>repeated .Uint32Pair effect_result_list = 4;</code>
      */
@@ -417,7 +417,7 @@ public final class RoleCombatTarotExchangeFinishNotifyOuterClass extends com.goo
         dHHEKIEIPPI_ = 0;
         lBDJGJBPFCC_ = false;
         if (effectResultListBuilder_ == null) {
-          effectResultList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          effectResultList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           effectResultList_ = null;
           effectResultListBuilder_.clear();
@@ -470,7 +470,7 @@ public final class RoleCombatTarotExchangeFinishNotifyOuterClass extends com.goo
           effectResultList_.makeImmutable();
           result.effectResultList_ = effectResultList_;
         } else {
-          result.effectResultList_ = effectResultListBuilder_.buildProtobufList();
+          result.effectResultList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(effectResultListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -651,11 +651,11 @@ public final class RoleCombatTarotExchangeFinishNotifyOuterClass extends com.goo
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> effectResultList_ =
-          emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> effectResultList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       private void ensureEffectResultListIsMutable() {
         if (!effectResultList_.isModifiable()) {
-          effectResultList_ = makeMutableCopy(effectResultList_);
+          effectResultList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(effectResultList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -773,7 +773,7 @@ public final class RoleCombatTarotExchangeFinishNotifyOuterClass extends com.goo
       public Builder addAllEffectResultList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
         if (effectResultListBuilder_ == null) {
-          effectResultList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          effectResultList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               effectResultList_, values);
         } else {
           effectResultListBuilder_.addAllMessages(values);
@@ -789,7 +789,7 @@ public final class RoleCombatTarotExchangeFinishNotifyOuterClass extends com.goo
        */
       public Builder clearEffectResultList() {
         if (effectResultListBuilder_ == null) {
-          effectResultList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          effectResultList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           effectResultListBuilder_.clear();
         }

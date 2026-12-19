@@ -100,7 +100,7 @@ public final class InBattleMechanicusPlayerInfoOuterClass extends com.google.pro
       super(builder);
     }
     private InBattleMechanicusPlayerInfo() {
-      buildingList_ = emptyList(emu.grasscutter.net.proto.InBattleMechanicusBuildingInfoOuterClass.InBattleMechanicusBuildingInfo.class);
+      buildingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusBuildingInfoOuterClass.InBattleMechanicusBuildingInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -145,8 +145,8 @@ public final class InBattleMechanicusPlayerInfoOuterClass extends com.google.pro
     }
 
     public static final int BUILDING_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InBattleMechanicusBuildingInfoOuterClass.InBattleMechanicusBuildingInfo> buildingList_ =
-        emptyList(emu.grasscutter.net.proto.InBattleMechanicusBuildingInfoOuterClass.InBattleMechanicusBuildingInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InBattleMechanicusBuildingInfoOuterClass.InBattleMechanicusBuildingInfo> buildingList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusBuildingInfoOuterClass.InBattleMechanicusBuildingInfo.class);
     /**
      * <code>repeated .InBattleMechanicusBuildingInfo building_list = 3;</code>
      */
@@ -465,7 +465,7 @@ public final class InBattleMechanicusPlayerInfoOuterClass extends com.google.pro
         uid_ = 0;
         buildingPoints_ = 0;
         if (buildingListBuilder_ == null) {
-          buildingList_ = emptyList(emu.grasscutter.net.proto.InBattleMechanicusBuildingInfoOuterClass.InBattleMechanicusBuildingInfo.class);
+          buildingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusBuildingInfoOuterClass.InBattleMechanicusBuildingInfo.class);
         } else {
           buildingList_ = null;
           buildingListBuilder_.clear();
@@ -520,7 +520,7 @@ public final class InBattleMechanicusPlayerInfoOuterClass extends com.google.pro
           buildingList_.makeImmutable();
           result.buildingList_ = buildingList_;
         } else {
-          result.buildingList_ = buildingListBuilder_.buildProtobufList();
+          result.buildingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(buildingListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -725,11 +725,11 @@ public final class InBattleMechanicusPlayerInfoOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InBattleMechanicusBuildingInfoOuterClass.InBattleMechanicusBuildingInfo> buildingList_ =
-          emptyList(emu.grasscutter.net.proto.InBattleMechanicusBuildingInfoOuterClass.InBattleMechanicusBuildingInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InBattleMechanicusBuildingInfoOuterClass.InBattleMechanicusBuildingInfo> buildingList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusBuildingInfoOuterClass.InBattleMechanicusBuildingInfo.class);
       private void ensureBuildingListIsMutable() {
         if (!buildingList_.isModifiable()) {
-          buildingList_ = makeMutableCopy(buildingList_);
+          buildingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(buildingList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -847,7 +847,7 @@ public final class InBattleMechanicusPlayerInfoOuterClass extends com.google.pro
       public Builder addAllBuildingList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InBattleMechanicusBuildingInfoOuterClass.InBattleMechanicusBuildingInfo> values) {
         if (buildingListBuilder_ == null) {
-          buildingList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          buildingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               buildingList_, values);
         } else {
           buildingListBuilder_.addAllMessages(values);
@@ -863,7 +863,7 @@ public final class InBattleMechanicusPlayerInfoOuterClass extends com.google.pro
        */
       public Builder clearBuildingList() {
         if (buildingListBuilder_ == null) {
-          buildingList_ = emptyList(emu.grasscutter.net.proto.InBattleMechanicusBuildingInfoOuterClass.InBattleMechanicusBuildingInfo.class);
+          buildingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusBuildingInfoOuterClass.InBattleMechanicusBuildingInfo.class);
         } else {
           buildingListBuilder_.clear();
         }

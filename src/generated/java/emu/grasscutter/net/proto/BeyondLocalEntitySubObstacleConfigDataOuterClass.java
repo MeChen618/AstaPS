@@ -112,8 +112,8 @@ public final class BeyondLocalEntitySubObstacleConfigDataOuterClass extends com.
       super(builder);
     }
     private BeyondLocalEntitySubObstacleConfigData() {
-      kBAODPEOMFP_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
-      obstacleList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalObstacleColliderDataOuterClass.BeyondLocalObstacleColliderData.class);
+      kBAODPEOMFP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+      obstacleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalObstacleColliderDataOuterClass.BeyondLocalObstacleColliderData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -158,8 +158,8 @@ public final class BeyondLocalEntitySubObstacleConfigDataOuterClass extends com.
     }
 
     public static final int KBAODPEOMFP_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> kBAODPEOMFP_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> kBAODPEOMFP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
     /**
      * <code>repeated .BeyondLocalBaseColliderData KBAODPEOMFP = 3;</code>
      */
@@ -209,8 +209,8 @@ public final class BeyondLocalEntitySubObstacleConfigDataOuterClass extends com.
     }
 
     public static final int OBSTACLE_LIST_FIELD_NUMBER = 502;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalObstacleColliderDataOuterClass.BeyondLocalObstacleColliderData> obstacleList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalObstacleColliderDataOuterClass.BeyondLocalObstacleColliderData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalObstacleColliderDataOuterClass.BeyondLocalObstacleColliderData> obstacleList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalObstacleColliderDataOuterClass.BeyondLocalObstacleColliderData.class);
     /**
      * <code>repeated .BeyondLocalObstacleColliderData obstacle_list = 502;</code>
      */
@@ -501,14 +501,14 @@ public final class BeyondLocalEntitySubObstacleConfigDataOuterClass extends com.
         index_ = 0;
         isActive_ = false;
         if (kBAODPEOMFPBuilder_ == null) {
-          kBAODPEOMFP_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+          kBAODPEOMFP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
         } else {
           kBAODPEOMFP_ = null;
           kBAODPEOMFPBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);;
         if (obstacleListBuilder_ == null) {
-          obstacleList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalObstacleColliderDataOuterClass.BeyondLocalObstacleColliderData.class);
+          obstacleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalObstacleColliderDataOuterClass.BeyondLocalObstacleColliderData.class);
         } else {
           obstacleList_ = null;
           obstacleListBuilder_.clear();
@@ -561,7 +561,7 @@ public final class BeyondLocalEntitySubObstacleConfigDataOuterClass extends com.
           kBAODPEOMFP_.makeImmutable();
           result.kBAODPEOMFP_ = kBAODPEOMFP_;
         } else {
-          result.kBAODPEOMFP_ = kBAODPEOMFPBuilder_.buildProtobufList();
+          result.kBAODPEOMFP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kBAODPEOMFPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -569,7 +569,7 @@ public final class BeyondLocalEntitySubObstacleConfigDataOuterClass extends com.
           obstacleList_.makeImmutable();
           result.obstacleList_ = obstacleList_;
         } else {
-          result.obstacleList_ = obstacleListBuilder_.buildProtobufList();
+          result.obstacleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(obstacleListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -792,11 +792,11 @@ public final class BeyondLocalEntitySubObstacleConfigDataOuterClass extends com.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> kBAODPEOMFP_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> kBAODPEOMFP_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
       private void ensureKBAODPEOMFPIsMutable() {
         if (!kBAODPEOMFP_.isModifiable()) {
-          kBAODPEOMFP_ = makeMutableCopy(kBAODPEOMFP_);
+          kBAODPEOMFP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kBAODPEOMFP_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -914,7 +914,7 @@ public final class BeyondLocalEntitySubObstacleConfigDataOuterClass extends com.
       public Builder addAllKBAODPEOMFP(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> values) {
         if (kBAODPEOMFPBuilder_ == null) {
-          kBAODPEOMFP_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          kBAODPEOMFP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               kBAODPEOMFP_, values);
         } else {
           kBAODPEOMFPBuilder_.addAllMessages(values);
@@ -930,7 +930,7 @@ public final class BeyondLocalEntitySubObstacleConfigDataOuterClass extends com.
        */
       public Builder clearKBAODPEOMFP() {
         if (kBAODPEOMFPBuilder_ == null) {
-          kBAODPEOMFP_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+          kBAODPEOMFP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
         } else {
           kBAODPEOMFPBuilder_.clear();
         }
@@ -1026,11 +1026,11 @@ public final class BeyondLocalEntitySubObstacleConfigDataOuterClass extends com.
         return kBAODPEOMFPBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalObstacleColliderDataOuterClass.BeyondLocalObstacleColliderData> obstacleList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalObstacleColliderDataOuterClass.BeyondLocalObstacleColliderData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalObstacleColliderDataOuterClass.BeyondLocalObstacleColliderData> obstacleList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalObstacleColliderDataOuterClass.BeyondLocalObstacleColliderData.class);
       private void ensureObstacleListIsMutable() {
         if (!obstacleList_.isModifiable()) {
-          obstacleList_ = makeMutableCopy(obstacleList_);
+          obstacleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(obstacleList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1148,7 +1148,7 @@ public final class BeyondLocalEntitySubObstacleConfigDataOuterClass extends com.
       public Builder addAllObstacleList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalObstacleColliderDataOuterClass.BeyondLocalObstacleColliderData> values) {
         if (obstacleListBuilder_ == null) {
-          obstacleList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          obstacleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               obstacleList_, values);
         } else {
           obstacleListBuilder_.addAllMessages(values);
@@ -1164,7 +1164,7 @@ public final class BeyondLocalEntitySubObstacleConfigDataOuterClass extends com.
        */
       public Builder clearObstacleList() {
         if (obstacleListBuilder_ == null) {
-          obstacleList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalObstacleColliderDataOuterClass.BeyondLocalObstacleColliderData.class);
+          obstacleList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalObstacleColliderDataOuterClass.BeyondLocalObstacleColliderData.class);
         } else {
           obstacleListBuilder_.clear();
         }

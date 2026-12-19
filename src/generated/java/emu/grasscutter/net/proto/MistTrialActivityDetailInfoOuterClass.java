@@ -76,7 +76,7 @@ public final class MistTrialActivityDetailInfoOuterClass extends com.google.prot
       super(builder);
     }
     private MistTrialActivityDetailInfo() {
-      trialLevelDataList_ = emptyList(emu.grasscutter.net.proto.MistTrialLevelDataOuterClass.MistTrialLevelData.class);
+      trialLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MistTrialLevelDataOuterClass.MistTrialLevelData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class MistTrialActivityDetailInfoOuterClass extends com.google.prot
 
     private int bitField0_;
     public static final int TRIAL_LEVEL_DATA_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MistTrialLevelDataOuterClass.MistTrialLevelData> trialLevelDataList_ =
-        emptyList(emu.grasscutter.net.proto.MistTrialLevelDataOuterClass.MistTrialLevelData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MistTrialLevelDataOuterClass.MistTrialLevelData> trialLevelDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MistTrialLevelDataOuterClass.MistTrialLevelData.class);
     /**
      * <code>repeated .MistTrialLevelData trial_level_data_list = 8;</code>
      */
@@ -350,7 +350,7 @@ public final class MistTrialActivityDetailInfoOuterClass extends com.google.prot
         super.clear();
         bitField0_ = 0;
         if (trialLevelDataListBuilder_ == null) {
-          trialLevelDataList_ = emptyList(emu.grasscutter.net.proto.MistTrialLevelDataOuterClass.MistTrialLevelData.class);
+          trialLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MistTrialLevelDataOuterClass.MistTrialLevelData.class);
         } else {
           trialLevelDataList_ = null;
           trialLevelDataListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class MistTrialActivityDetailInfoOuterClass extends com.google.prot
           trialLevelDataList_.makeImmutable();
           result.trialLevelDataList_ = trialLevelDataList_;
         } else {
-          result.trialLevelDataList_ = trialLevelDataListBuilder_.buildProtobufList();
+          result.trialLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(trialLevelDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class MistTrialActivityDetailInfoOuterClass extends com.google.prot
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MistTrialLevelDataOuterClass.MistTrialLevelData> trialLevelDataList_ =
-          emptyList(emu.grasscutter.net.proto.MistTrialLevelDataOuterClass.MistTrialLevelData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MistTrialLevelDataOuterClass.MistTrialLevelData> trialLevelDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MistTrialLevelDataOuterClass.MistTrialLevelData.class);
       private void ensureTrialLevelDataListIsMutable() {
         if (!trialLevelDataList_.isModifiable()) {
-          trialLevelDataList_ = makeMutableCopy(trialLevelDataList_);
+          trialLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(trialLevelDataList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class MistTrialActivityDetailInfoOuterClass extends com.google.prot
       public Builder addAllTrialLevelDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MistTrialLevelDataOuterClass.MistTrialLevelData> values) {
         if (trialLevelDataListBuilder_ == null) {
-          trialLevelDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          trialLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               trialLevelDataList_, values);
         } else {
           trialLevelDataListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class MistTrialActivityDetailInfoOuterClass extends com.google.prot
        */
       public Builder clearTrialLevelDataList() {
         if (trialLevelDataListBuilder_ == null) {
-          trialLevelDataList_ = emptyList(emu.grasscutter.net.proto.MistTrialLevelDataOuterClass.MistTrialLevelData.class);
+          trialLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MistTrialLevelDataOuterClass.MistTrialLevelData.class);
         } else {
           trialLevelDataListBuilder_.clear();
         }

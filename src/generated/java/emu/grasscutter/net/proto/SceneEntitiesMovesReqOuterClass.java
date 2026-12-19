@@ -80,7 +80,7 @@ public final class SceneEntitiesMovesReqOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private SceneEntitiesMovesReq() {
-      entityMoveInfoList_ = emptyList(emu.grasscutter.net.proto.EntityMoveInfoOuterClass.EntityMoveInfo.class);
+      entityMoveInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityMoveInfoOuterClass.EntityMoveInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class SceneEntitiesMovesReqOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int ENTITY_MOVE_INFO_LIST_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EntityMoveInfoOuterClass.EntityMoveInfo> entityMoveInfoList_ =
-        emptyList(emu.grasscutter.net.proto.EntityMoveInfoOuterClass.EntityMoveInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EntityMoveInfoOuterClass.EntityMoveInfo> entityMoveInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityMoveInfoOuterClass.EntityMoveInfo.class);
     /**
      * <code>repeated .EntityMoveInfo entity_move_info_list = 15;</code>
      */
@@ -358,7 +358,7 @@ public final class SceneEntitiesMovesReqOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         if (entityMoveInfoListBuilder_ == null) {
-          entityMoveInfoList_ = emptyList(emu.grasscutter.net.proto.EntityMoveInfoOuterClass.EntityMoveInfo.class);
+          entityMoveInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityMoveInfoOuterClass.EntityMoveInfo.class);
         } else {
           entityMoveInfoList_ = null;
           entityMoveInfoListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class SceneEntitiesMovesReqOuterClass extends com.google.protobuf.G
           entityMoveInfoList_.makeImmutable();
           result.entityMoveInfoList_ = entityMoveInfoList_;
         } else {
-          result.entityMoveInfoList_ = entityMoveInfoListBuilder_.buildProtobufList();
+          result.entityMoveInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(entityMoveInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class SceneEntitiesMovesReqOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EntityMoveInfoOuterClass.EntityMoveInfo> entityMoveInfoList_ =
-          emptyList(emu.grasscutter.net.proto.EntityMoveInfoOuterClass.EntityMoveInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EntityMoveInfoOuterClass.EntityMoveInfo> entityMoveInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityMoveInfoOuterClass.EntityMoveInfo.class);
       private void ensureEntityMoveInfoListIsMutable() {
         if (!entityMoveInfoList_.isModifiable()) {
-          entityMoveInfoList_ = makeMutableCopy(entityMoveInfoList_);
+          entityMoveInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(entityMoveInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class SceneEntitiesMovesReqOuterClass extends com.google.protobuf.G
       public Builder addAllEntityMoveInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EntityMoveInfoOuterClass.EntityMoveInfo> values) {
         if (entityMoveInfoListBuilder_ == null) {
-          entityMoveInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          entityMoveInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               entityMoveInfoList_, values);
         } else {
           entityMoveInfoListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class SceneEntitiesMovesReqOuterClass extends com.google.protobuf.G
        */
       public Builder clearEntityMoveInfoList() {
         if (entityMoveInfoListBuilder_ == null) {
-          entityMoveInfoList_ = emptyList(emu.grasscutter.net.proto.EntityMoveInfoOuterClass.EntityMoveInfo.class);
+          entityMoveInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityMoveInfoOuterClass.EntityMoveInfo.class);
         } else {
           entityMoveInfoListBuilder_.clear();
         }

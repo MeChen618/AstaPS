@@ -91,7 +91,7 @@ public final class BeyondBpRefDetailConfigOuterClass extends com.google.protobuf
       super(builder);
     }
     private BeyondBpRefDetailConfig() {
-      nDFMJBBAGOG_ = emptyList(emu.grasscutter.net.proto.BeyondBlueprintVariableConfigOuterClass.BeyondBlueprintVariableConfig.class);
+      nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBlueprintVariableConfigOuterClass.BeyondBlueprintVariableConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -148,8 +148,8 @@ public final class BeyondBpRefDetailConfigOuterClass extends com.google.protobuf
     }
 
     public static final int NDFMJBBAGOG_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondBlueprintVariableConfigOuterClass.BeyondBlueprintVariableConfig> nDFMJBBAGOG_ =
-        emptyList(emu.grasscutter.net.proto.BeyondBlueprintVariableConfigOuterClass.BeyondBlueprintVariableConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondBlueprintVariableConfigOuterClass.BeyondBlueprintVariableConfig> nDFMJBBAGOG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBlueprintVariableConfigOuterClass.BeyondBlueprintVariableConfig.class);
     /**
      * <code>repeated .BeyondBlueprintVariableConfig NDFMJBBAGOG = 2;</code>
      */
@@ -427,7 +427,7 @@ public final class BeyondBpRefDetailConfigOuterClass extends com.google.protobuf
           blueprintReferenceBuilder_ = null;
         }
         if (nDFMJBBAGOGBuilder_ == null) {
-          nDFMJBBAGOG_ = emptyList(emu.grasscutter.net.proto.BeyondBlueprintVariableConfigOuterClass.BeyondBlueprintVariableConfig.class);
+          nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBlueprintVariableConfigOuterClass.BeyondBlueprintVariableConfig.class);
         } else {
           nDFMJBBAGOG_ = null;
           nDFMJBBAGOGBuilder_.clear();
@@ -478,7 +478,7 @@ public final class BeyondBpRefDetailConfigOuterClass extends com.google.protobuf
           nDFMJBBAGOG_.makeImmutable();
           result.nDFMJBBAGOG_ = nDFMJBBAGOG_;
         } else {
-          result.nDFMJBBAGOG_ = nDFMJBBAGOGBuilder_.buildProtobufList();
+          result.nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nDFMJBBAGOGBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -714,11 +714,11 @@ public final class BeyondBpRefDetailConfigOuterClass extends com.google.protobuf
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondBlueprintVariableConfigOuterClass.BeyondBlueprintVariableConfig> nDFMJBBAGOG_ =
-          emptyList(emu.grasscutter.net.proto.BeyondBlueprintVariableConfigOuterClass.BeyondBlueprintVariableConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondBlueprintVariableConfigOuterClass.BeyondBlueprintVariableConfig> nDFMJBBAGOG_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBlueprintVariableConfigOuterClass.BeyondBlueprintVariableConfig.class);
       private void ensureNDFMJBBAGOGIsMutable() {
         if (!nDFMJBBAGOG_.isModifiable()) {
-          nDFMJBBAGOG_ = makeMutableCopy(nDFMJBBAGOG_);
+          nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nDFMJBBAGOG_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -836,7 +836,7 @@ public final class BeyondBpRefDetailConfigOuterClass extends com.google.protobuf
       public Builder addAllNDFMJBBAGOG(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondBlueprintVariableConfigOuterClass.BeyondBlueprintVariableConfig> values) {
         if (nDFMJBBAGOGBuilder_ == null) {
-          nDFMJBBAGOG_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               nDFMJBBAGOG_, values);
         } else {
           nDFMJBBAGOGBuilder_.addAllMessages(values);
@@ -852,7 +852,7 @@ public final class BeyondBpRefDetailConfigOuterClass extends com.google.protobuf
        */
       public Builder clearNDFMJBBAGOG() {
         if (nDFMJBBAGOGBuilder_ == null) {
-          nDFMJBBAGOG_ = emptyList(emu.grasscutter.net.proto.BeyondBlueprintVariableConfigOuterClass.BeyondBlueprintVariableConfig.class);
+          nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBlueprintVariableConfigOuterClass.BeyondBlueprintVariableConfig.class);
         } else {
           nDFMJBBAGOGBuilder_.clear();
         }

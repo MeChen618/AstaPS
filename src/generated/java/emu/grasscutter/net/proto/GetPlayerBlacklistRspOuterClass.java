@@ -86,7 +86,7 @@ public final class GetPlayerBlacklistRspOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private GetPlayerBlacklistRsp() {
-      friendBriefList_ = emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+      friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,8 +109,8 @@ public final class GetPlayerBlacklistRspOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int FRIEND_BRIEF_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> friendBriefList_ =
-        emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> friendBriefList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
     /**
      * <code>repeated .FriendBrief friend_brief_list = 8;</code>
      */
@@ -386,7 +386,7 @@ public final class GetPlayerBlacklistRspOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         if (friendBriefListBuilder_ == null) {
-          friendBriefList_ = emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+          friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
         } else {
           friendBriefList_ = null;
           friendBriefListBuilder_.clear();
@@ -432,7 +432,7 @@ public final class GetPlayerBlacklistRspOuterClass extends com.google.protobuf.G
           friendBriefList_.makeImmutable();
           result.friendBriefList_ = friendBriefList_;
         } else {
-          result.friendBriefList_ = friendBriefListBuilder_.buildProtobufList();
+          result.friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(friendBriefListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -545,11 +545,11 @@ public final class GetPlayerBlacklistRspOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> friendBriefList_ =
-          emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> friendBriefList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
       private void ensureFriendBriefListIsMutable() {
         if (!friendBriefList_.isModifiable()) {
-          friendBriefList_ = makeMutableCopy(friendBriefList_);
+          friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(friendBriefList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -667,7 +667,7 @@ public final class GetPlayerBlacklistRspOuterClass extends com.google.protobuf.G
       public Builder addAllFriendBriefList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> values) {
         if (friendBriefListBuilder_ == null) {
-          friendBriefList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               friendBriefList_, values);
         } else {
           friendBriefListBuilder_.addAllMessages(values);
@@ -683,7 +683,7 @@ public final class GetPlayerBlacklistRspOuterClass extends com.google.protobuf.G
        */
       public Builder clearFriendBriefList() {
         if (friendBriefListBuilder_ == null) {
-          friendBriefList_ = emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+          friendBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
         } else {
           friendBriefListBuilder_.clear();
         }

@@ -82,7 +82,7 @@ public final class BeyondLocalAbsoluteRoutePointListDataOuterClass extends com.g
       super(builder);
     }
     private BeyondLocalAbsoluteRoutePointListData() {
-      routePoints_ = emptyList(emu.grasscutter.net.proto.BeyondLocalAbosulteRoutePointExtraDataOuterClass.BeyondLocalAbosulteRoutePointExtraData.class);
+      routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAbosulteRoutePointExtraDataOuterClass.BeyondLocalAbosulteRoutePointExtraData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class BeyondLocalAbsoluteRoutePointListDataOuterClass extends com.g
     }
 
     public static final int ROUTE_POINTS_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalAbosulteRoutePointExtraDataOuterClass.BeyondLocalAbosulteRoutePointExtraData> routePoints_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalAbosulteRoutePointExtraDataOuterClass.BeyondLocalAbosulteRoutePointExtraData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalAbosulteRoutePointExtraDataOuterClass.BeyondLocalAbosulteRoutePointExtraData> routePoints_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAbosulteRoutePointExtraDataOuterClass.BeyondLocalAbosulteRoutePointExtraData.class);
     /**
      * <code>repeated .BeyondLocalAbosulteRoutePointExtraData route_points = 2;</code>
      */
@@ -379,7 +379,7 @@ public final class BeyondLocalAbsoluteRoutePointListDataOuterClass extends com.g
         bitField0_ = 0;
         routeId_ = 0;
         if (routePointsBuilder_ == null) {
-          routePoints_ = emptyList(emu.grasscutter.net.proto.BeyondLocalAbosulteRoutePointExtraDataOuterClass.BeyondLocalAbosulteRoutePointExtraData.class);
+          routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAbosulteRoutePointExtraDataOuterClass.BeyondLocalAbosulteRoutePointExtraData.class);
         } else {
           routePoints_ = null;
           routePointsBuilder_.clear();
@@ -428,7 +428,7 @@ public final class BeyondLocalAbsoluteRoutePointListDataOuterClass extends com.g
           routePoints_.makeImmutable();
           result.routePoints_ = routePoints_;
         } else {
-          result.routePoints_ = routePointsBuilder_.buildProtobufList();
+          result.routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(routePointsBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -569,11 +569,11 @@ public final class BeyondLocalAbsoluteRoutePointListDataOuterClass extends com.g
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalAbosulteRoutePointExtraDataOuterClass.BeyondLocalAbosulteRoutePointExtraData> routePoints_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalAbosulteRoutePointExtraDataOuterClass.BeyondLocalAbosulteRoutePointExtraData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalAbosulteRoutePointExtraDataOuterClass.BeyondLocalAbosulteRoutePointExtraData> routePoints_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAbosulteRoutePointExtraDataOuterClass.BeyondLocalAbosulteRoutePointExtraData.class);
       private void ensureRoutePointsIsMutable() {
         if (!routePoints_.isModifiable()) {
-          routePoints_ = makeMutableCopy(routePoints_);
+          routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(routePoints_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -691,7 +691,7 @@ public final class BeyondLocalAbsoluteRoutePointListDataOuterClass extends com.g
       public Builder addAllRoutePoints(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalAbosulteRoutePointExtraDataOuterClass.BeyondLocalAbosulteRoutePointExtraData> values) {
         if (routePointsBuilder_ == null) {
-          routePoints_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               routePoints_, values);
         } else {
           routePointsBuilder_.addAllMessages(values);
@@ -707,7 +707,7 @@ public final class BeyondLocalAbsoluteRoutePointListDataOuterClass extends com.g
        */
       public Builder clearRoutePoints() {
         if (routePointsBuilder_ == null) {
-          routePoints_ = emptyList(emu.grasscutter.net.proto.BeyondLocalAbosulteRoutePointExtraDataOuterClass.BeyondLocalAbosulteRoutePointExtraData.class);
+          routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAbosulteRoutePointExtraDataOuterClass.BeyondLocalAbosulteRoutePointExtraData.class);
         } else {
           routePointsBuilder_.clear();
         }

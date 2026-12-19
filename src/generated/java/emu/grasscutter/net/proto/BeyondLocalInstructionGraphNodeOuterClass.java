@@ -208,9 +208,9 @@ public final class BeyondLocalInstructionGraphNodeOuterClass extends com.google.
       super(builder);
     }
     private BeyondLocalInstructionGraphNode() {
-      aLKGHHPPAJM_ = emptyList(emu.grasscutter.net.proto.InstructionGraphNodePinValueOuterClass.InstructionGraphNodePinValue.class);
-      hFJFGHOAJIK_ = emptyList(emu.grasscutter.net.proto.InstructionNodeTagConfigOuterClass.InstructionNodeTagConfig.class);
-      iLIDAJBKCKA_ = emptyList(emu.grasscutter.net.proto.InstructionPinVisibilityControllerDataOuterClass.InstructionPinVisibilityControllerData.class);
+      aLKGHHPPAJM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionGraphNodePinValueOuterClass.InstructionGraphNodePinValue.class);
+      hFJFGHOAJIK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeTagConfigOuterClass.InstructionNodeTagConfig.class);
+      iLIDAJBKCKA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionPinVisibilityControllerDataOuterClass.InstructionPinVisibilityControllerData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -312,8 +312,8 @@ public final class BeyondLocalInstructionGraphNodeOuterClass extends com.google.
     }
 
     public static final int ALKGHHPPAJM_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionGraphNodePinValueOuterClass.InstructionGraphNodePinValue> aLKGHHPPAJM_ =
-        emptyList(emu.grasscutter.net.proto.InstructionGraphNodePinValueOuterClass.InstructionGraphNodePinValue.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionGraphNodePinValueOuterClass.InstructionGraphNodePinValue> aLKGHHPPAJM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionGraphNodePinValueOuterClass.InstructionGraphNodePinValue.class);
     /**
      * <code>repeated .InstructionGraphNodePinValue ALKGHHPPAJM = 4;</code>
      */
@@ -419,8 +419,8 @@ public final class BeyondLocalInstructionGraphNodeOuterClass extends com.google.
     }
 
     public static final int HFJFGHOAJIK_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionNodeTagConfigOuterClass.InstructionNodeTagConfig> hFJFGHOAJIK_ =
-        emptyList(emu.grasscutter.net.proto.InstructionNodeTagConfigOuterClass.InstructionNodeTagConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionNodeTagConfigOuterClass.InstructionNodeTagConfig> hFJFGHOAJIK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeTagConfigOuterClass.InstructionNodeTagConfig.class);
     /**
      * <code>repeated .InstructionNodeTagConfig HFJFGHOAJIK = 8;</code>
      */
@@ -515,8 +515,8 @@ public final class BeyondLocalInstructionGraphNodeOuterClass extends com.google.
     }
 
     public static final int ILIDAJBKCKA_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionPinVisibilityControllerDataOuterClass.InstructionPinVisibilityControllerData> iLIDAJBKCKA_ =
-        emptyList(emu.grasscutter.net.proto.InstructionPinVisibilityControllerDataOuterClass.InstructionPinVisibilityControllerData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionPinVisibilityControllerDataOuterClass.InstructionPinVisibilityControllerData> iLIDAJBKCKA_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionPinVisibilityControllerDataOuterClass.InstructionPinVisibilityControllerData.class);
     /**
      * <code>repeated .InstructionPinVisibilityControllerData ILIDAJBKCKA = 11;</code>
      */
@@ -933,7 +933,7 @@ public final class BeyondLocalInstructionGraphNodeOuterClass extends com.google.
           serverGuidBuilder_ = null;
         }
         if (aLKGHHPPAJMBuilder_ == null) {
-          aLKGHHPPAJM_ = emptyList(emu.grasscutter.net.proto.InstructionGraphNodePinValueOuterClass.InstructionGraphNodePinValue.class);
+          aLKGHHPPAJM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionGraphNodePinValueOuterClass.InstructionGraphNodePinValue.class);
         } else {
           aLKGHHPPAJM_ = null;
           aLKGHHPPAJMBuilder_.clear();
@@ -947,7 +947,7 @@ public final class BeyondLocalInstructionGraphNodeOuterClass extends com.google.
           nANMCOKCNIMBuilder_ = null;
         }
         if (hFJFGHOAJIKBuilder_ == null) {
-          hFJFGHOAJIK_ = emptyList(emu.grasscutter.net.proto.InstructionNodeTagConfigOuterClass.InstructionNodeTagConfig.class);
+          hFJFGHOAJIK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeTagConfigOuterClass.InstructionNodeTagConfig.class);
         } else {
           hFJFGHOAJIK_ = null;
           hFJFGHOAJIKBuilder_.clear();
@@ -960,7 +960,7 @@ public final class BeyondLocalInstructionGraphNodeOuterClass extends com.google.
           dKKMPHMIBPGBuilder_ = null;
         }
         if (iLIDAJBKCKABuilder_ == null) {
-          iLIDAJBKCKA_ = emptyList(emu.grasscutter.net.proto.InstructionPinVisibilityControllerDataOuterClass.InstructionPinVisibilityControllerData.class);
+          iLIDAJBKCKA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionPinVisibilityControllerDataOuterClass.InstructionPinVisibilityControllerData.class);
         } else {
           iLIDAJBKCKA_ = null;
           iLIDAJBKCKABuilder_.clear();
@@ -1033,7 +1033,7 @@ public final class BeyondLocalInstructionGraphNodeOuterClass extends com.google.
           aLKGHHPPAJM_.makeImmutable();
           result.aLKGHHPPAJM_ = aLKGHHPPAJM_;
         } else {
-          result.aLKGHHPPAJM_ = aLKGHHPPAJMBuilder_.buildProtobufList();
+          result.aLKGHHPPAJM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aLKGHHPPAJMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -1049,7 +1049,7 @@ public final class BeyondLocalInstructionGraphNodeOuterClass extends com.google.
           hFJFGHOAJIK_.makeImmutable();
           result.hFJFGHOAJIK_ = hFJFGHOAJIK_;
         } else {
-          result.hFJFGHOAJIK_ = hFJFGHOAJIKBuilder_.buildProtobufList();
+          result.hFJFGHOAJIK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hFJFGHOAJIKBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
@@ -1061,7 +1061,7 @@ public final class BeyondLocalInstructionGraphNodeOuterClass extends com.google.
           iLIDAJBKCKA_.makeImmutable();
           result.iLIDAJBKCKA_ = iLIDAJBKCKA_;
         } else {
-          result.iLIDAJBKCKA_ = iLIDAJBKCKABuilder_.buildProtobufList();
+          result.iLIDAJBKCKA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iLIDAJBKCKABuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1594,11 +1594,11 @@ public final class BeyondLocalInstructionGraphNodeOuterClass extends com.google.
         bitField0_ |= 0x00000002;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionGraphNodePinValueOuterClass.InstructionGraphNodePinValue> aLKGHHPPAJM_ =
-          emptyList(emu.grasscutter.net.proto.InstructionGraphNodePinValueOuterClass.InstructionGraphNodePinValue.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionGraphNodePinValueOuterClass.InstructionGraphNodePinValue> aLKGHHPPAJM_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionGraphNodePinValueOuterClass.InstructionGraphNodePinValue.class);
       private void ensureALKGHHPPAJMIsMutable() {
         if (!aLKGHHPPAJM_.isModifiable()) {
-          aLKGHHPPAJM_ = makeMutableCopy(aLKGHHPPAJM_);
+          aLKGHHPPAJM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aLKGHHPPAJM_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1716,7 +1716,7 @@ public final class BeyondLocalInstructionGraphNodeOuterClass extends com.google.
       public Builder addAllALKGHHPPAJM(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InstructionGraphNodePinValueOuterClass.InstructionGraphNodePinValue> values) {
         if (aLKGHHPPAJMBuilder_ == null) {
-          aLKGHHPPAJM_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          aLKGHHPPAJM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               aLKGHHPPAJM_, values);
         } else {
           aLKGHHPPAJMBuilder_.addAllMessages(values);
@@ -1732,7 +1732,7 @@ public final class BeyondLocalInstructionGraphNodeOuterClass extends com.google.
        */
       public Builder clearALKGHHPPAJM() {
         if (aLKGHHPPAJMBuilder_ == null) {
-          aLKGHHPPAJM_ = emptyList(emu.grasscutter.net.proto.InstructionGraphNodePinValueOuterClass.InstructionGraphNodePinValue.class);
+          aLKGHHPPAJM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionGraphNodePinValueOuterClass.InstructionGraphNodePinValue.class);
         } else {
           aLKGHHPPAJMBuilder_.clear();
         }
@@ -2020,11 +2020,11 @@ public final class BeyondLocalInstructionGraphNodeOuterClass extends com.google.
         bitField0_ |= 0x00000004;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionNodeTagConfigOuterClass.InstructionNodeTagConfig> hFJFGHOAJIK_ =
-          emptyList(emu.grasscutter.net.proto.InstructionNodeTagConfigOuterClass.InstructionNodeTagConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionNodeTagConfigOuterClass.InstructionNodeTagConfig> hFJFGHOAJIK_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeTagConfigOuterClass.InstructionNodeTagConfig.class);
       private void ensureHFJFGHOAJIKIsMutable() {
         if (!hFJFGHOAJIK_.isModifiable()) {
-          hFJFGHOAJIK_ = makeMutableCopy(hFJFGHOAJIK_);
+          hFJFGHOAJIK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hFJFGHOAJIK_);
         }
         bitField0_ |= 0x00000100;
       }
@@ -2142,7 +2142,7 @@ public final class BeyondLocalInstructionGraphNodeOuterClass extends com.google.
       public Builder addAllHFJFGHOAJIK(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InstructionNodeTagConfigOuterClass.InstructionNodeTagConfig> values) {
         if (hFJFGHOAJIKBuilder_ == null) {
-          hFJFGHOAJIK_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          hFJFGHOAJIK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               hFJFGHOAJIK_, values);
         } else {
           hFJFGHOAJIKBuilder_.addAllMessages(values);
@@ -2158,7 +2158,7 @@ public final class BeyondLocalInstructionGraphNodeOuterClass extends com.google.
        */
       public Builder clearHFJFGHOAJIK() {
         if (hFJFGHOAJIKBuilder_ == null) {
-          hFJFGHOAJIK_ = emptyList(emu.grasscutter.net.proto.InstructionNodeTagConfigOuterClass.InstructionNodeTagConfig.class);
+          hFJFGHOAJIK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeTagConfigOuterClass.InstructionNodeTagConfig.class);
         } else {
           hFJFGHOAJIKBuilder_.clear();
         }
@@ -2414,11 +2414,11 @@ public final class BeyondLocalInstructionGraphNodeOuterClass extends com.google.
         bitField0_ |= 0x00000008;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionPinVisibilityControllerDataOuterClass.InstructionPinVisibilityControllerData> iLIDAJBKCKA_ =
-          emptyList(emu.grasscutter.net.proto.InstructionPinVisibilityControllerDataOuterClass.InstructionPinVisibilityControllerData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionPinVisibilityControllerDataOuterClass.InstructionPinVisibilityControllerData> iLIDAJBKCKA_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionPinVisibilityControllerDataOuterClass.InstructionPinVisibilityControllerData.class);
       private void ensureILIDAJBKCKAIsMutable() {
         if (!iLIDAJBKCKA_.isModifiable()) {
-          iLIDAJBKCKA_ = makeMutableCopy(iLIDAJBKCKA_);
+          iLIDAJBKCKA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(iLIDAJBKCKA_);
         }
         bitField0_ |= 0x00000400;
       }
@@ -2536,7 +2536,7 @@ public final class BeyondLocalInstructionGraphNodeOuterClass extends com.google.
       public Builder addAllILIDAJBKCKA(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InstructionPinVisibilityControllerDataOuterClass.InstructionPinVisibilityControllerData> values) {
         if (iLIDAJBKCKABuilder_ == null) {
-          iLIDAJBKCKA_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          iLIDAJBKCKA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               iLIDAJBKCKA_, values);
         } else {
           iLIDAJBKCKABuilder_.addAllMessages(values);
@@ -2552,7 +2552,7 @@ public final class BeyondLocalInstructionGraphNodeOuterClass extends com.google.
        */
       public Builder clearILIDAJBKCKA() {
         if (iLIDAJBKCKABuilder_ == null) {
-          iLIDAJBKCKA_ = emptyList(emu.grasscutter.net.proto.InstructionPinVisibilityControllerDataOuterClass.InstructionPinVisibilityControllerData.class);
+          iLIDAJBKCKA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionPinVisibilityControllerDataOuterClass.InstructionPinVisibilityControllerData.class);
         } else {
           iLIDAJBKCKABuilder_.clear();
         }

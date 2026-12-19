@@ -76,7 +76,7 @@ public final class DynamicNodesOuterClass extends com.google.protobuf.GeneratedF
       super(builder);
     }
     private DynamicNodes() {
-      nodes_ = emptyList(emu.grasscutter.net.proto.DynamicLayerNodesOuterClass.DynamicLayerNodes.class);
+      nodes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DynamicLayerNodesOuterClass.DynamicLayerNodes.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class DynamicNodesOuterClass extends com.google.protobuf.GeneratedF
 
     private int bitField0_;
     public static final int NODES_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DynamicLayerNodesOuterClass.DynamicLayerNodes> nodes_ =
-        emptyList(emu.grasscutter.net.proto.DynamicLayerNodesOuterClass.DynamicLayerNodes.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DynamicLayerNodesOuterClass.DynamicLayerNodes> nodes_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DynamicLayerNodesOuterClass.DynamicLayerNodes.class);
     /**
      * <code>repeated .DynamicLayerNodes nodes = 2;</code>
      */
@@ -350,7 +350,7 @@ public final class DynamicNodesOuterClass extends com.google.protobuf.GeneratedF
         super.clear();
         bitField0_ = 0;
         if (nodesBuilder_ == null) {
-          nodes_ = emptyList(emu.grasscutter.net.proto.DynamicLayerNodesOuterClass.DynamicLayerNodes.class);
+          nodes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DynamicLayerNodesOuterClass.DynamicLayerNodes.class);
         } else {
           nodes_ = null;
           nodesBuilder_.clear();
@@ -395,7 +395,7 @@ public final class DynamicNodesOuterClass extends com.google.protobuf.GeneratedF
           nodes_.makeImmutable();
           result.nodes_ = nodes_;
         } else {
-          result.nodes_ = nodesBuilder_.buildProtobufList();
+          result.nodes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nodesBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class DynamicNodesOuterClass extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DynamicLayerNodesOuterClass.DynamicLayerNodes> nodes_ =
-          emptyList(emu.grasscutter.net.proto.DynamicLayerNodesOuterClass.DynamicLayerNodes.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DynamicLayerNodesOuterClass.DynamicLayerNodes> nodes_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DynamicLayerNodesOuterClass.DynamicLayerNodes.class);
       private void ensureNodesIsMutable() {
         if (!nodes_.isModifiable()) {
-          nodes_ = makeMutableCopy(nodes_);
+          nodes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nodes_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class DynamicNodesOuterClass extends com.google.protobuf.GeneratedF
       public Builder addAllNodes(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DynamicLayerNodesOuterClass.DynamicLayerNodes> values) {
         if (nodesBuilder_ == null) {
-          nodes_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          nodes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               nodes_, values);
         } else {
           nodesBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class DynamicNodesOuterClass extends com.google.protobuf.GeneratedF
        */
       public Builder clearNodes() {
         if (nodesBuilder_ == null) {
-          nodes_ = emptyList(emu.grasscutter.net.proto.DynamicLayerNodesOuterClass.DynamicLayerNodes.class);
+          nodes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DynamicLayerNodesOuterClass.DynamicLayerNodes.class);
         } else {
           nodesBuilder_.clear();
         }

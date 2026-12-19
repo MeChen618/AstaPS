@@ -73,7 +73,7 @@ public final class LevelTagDataNotifyOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private LevelTagDataNotify() {
-      levelTagIdList_ = emptyIntList();
+      levelTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class LevelTagDataNotifyOuterClass extends com.google.protobuf.Gene
 
     private int bitField0_;
     public static final int LEVEL_TAG_ID_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList levelTagIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList levelTagIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 level_tag_id_list = 13;</code>
      * @return A list containing the levelTagIdList.
@@ -341,7 +340,7 @@ public final class LevelTagDataNotifyOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        levelTagIdList_ = emptyIntList();
+        levelTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class LevelTagDataNotifyOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList levelTagIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList levelTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLevelTagIdListIsMutable(int capacity) {
         if (!levelTagIdList_.isModifiable()) {
-          levelTagIdList_ = makeMutableCopy(levelTagIdList_, capacity);
+          levelTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(levelTagIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class LevelTagDataNotifyOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearLevelTagIdList() {
-        levelTagIdList_ = emptyIntList();
+        levelTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

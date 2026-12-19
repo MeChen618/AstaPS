@@ -158,10 +158,10 @@ public final class BeyondLocalEntityClientTriggerDataOuterClass extends com.goog
       super(builder);
     }
     private BeyondLocalEntityClientTriggerData() {
-      iKOIAPEDFHM_ = emptyIntList();
-      colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+      iKOIAPEDFHM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
       triggerName_ = "";
-      lOGJOJKPEKO_ = emptyIntList();
+      lOGJOJKPEKO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -206,9 +206,8 @@ public final class BeyondLocalEntityClientTriggerDataOuterClass extends com.goog
     }
 
     public static final int IKOIAPEDFHM_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList iKOIAPEDFHM_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList iKOIAPEDFHM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
         emu.grasscutter.net.proto.AMCAODIKJNGOuterClass.AMCAODIKJNG> iKOIAPEDFHM_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -265,8 +264,8 @@ public final class BeyondLocalEntityClientTriggerDataOuterClass extends com.goog
     private int iKOIAPEDFHMMemoizedSerializedSize;
 
     public static final int COLLIDER_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> colliderList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> colliderList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
     /**
      * <code>repeated .BeyondLocalBaseColliderData collider_list = 4;</code>
      */
@@ -355,9 +354,8 @@ public final class BeyondLocalEntityClientTriggerDataOuterClass extends com.goog
     }
 
     public static final int LOGJOJKPEKO_FIELD_NUMBER = 503;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lOGJOJKPEKO_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList lOGJOJKPEKO_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
         emu.grasscutter.net.proto.AMCAODIKJNGOuterClass.AMCAODIKJNG> lOGJOJKPEKO_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -701,16 +699,16 @@ public final class BeyondLocalEntityClientTriggerDataOuterClass extends com.goog
         bitField0_ = 0;
         index_ = 0;
         isActive_ = false;
-        iKOIAPEDFHM_ = emptyIntList();
+        iKOIAPEDFHM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (colliderListBuilder_ == null) {
-          colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
         } else {
           colliderList_ = null;
           colliderListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000008);;
         triggerName_ = "";
-        lOGJOJKPEKO_ = emptyIntList();
+        lOGJOJKPEKO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -762,7 +760,7 @@ public final class BeyondLocalEntityClientTriggerDataOuterClass extends com.goog
           colliderList_.makeImmutable();
           result.colliderList_ = colliderList_;
         } else {
-          result.colliderList_ = colliderListBuilder_.buildProtobufList();
+          result.colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(colliderListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -1017,10 +1015,10 @@ public final class BeyondLocalEntityClientTriggerDataOuterClass extends com.goog
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList iKOIAPEDFHM_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList iKOIAPEDFHM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureIKOIAPEDFHMIsMutable(int capacity) {
         if (!iKOIAPEDFHM_.isModifiable()) {
-          iKOIAPEDFHM_ = makeMutableCopy(iKOIAPEDFHM_, capacity);
+          iKOIAPEDFHM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(iKOIAPEDFHM_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1094,7 +1092,7 @@ public final class BeyondLocalEntityClientTriggerDataOuterClass extends com.goog
        * @return This builder for chaining.
        */
       public Builder clearIKOIAPEDFHM() {
-        iKOIAPEDFHM_ = emptyIntList();
+        iKOIAPEDFHM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
@@ -1155,11 +1153,11 @@ public final class BeyondLocalEntityClientTriggerDataOuterClass extends com.goog
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> colliderList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> colliderList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
       private void ensureColliderListIsMutable() {
         if (!colliderList_.isModifiable()) {
-          colliderList_ = makeMutableCopy(colliderList_);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(colliderList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1277,7 +1275,7 @@ public final class BeyondLocalEntityClientTriggerDataOuterClass extends com.goog
       public Builder addAllColliderList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData> values) {
         if (colliderListBuilder_ == null) {
-          colliderList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               colliderList_, values);
         } else {
           colliderListBuilder_.addAllMessages(values);
@@ -1293,7 +1291,7 @@ public final class BeyondLocalEntityClientTriggerDataOuterClass extends com.goog
        */
       public Builder clearColliderList() {
         if (colliderListBuilder_ == null) {
-          colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBaseColliderDataOuterClass.BeyondLocalBaseColliderData.class);
         } else {
           colliderListBuilder_.clear();
         }
@@ -1461,10 +1459,10 @@ public final class BeyondLocalEntityClientTriggerDataOuterClass extends com.goog
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList lOGJOJKPEKO_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList lOGJOJKPEKO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLOGJOJKPEKOIsMutable(int capacity) {
         if (!lOGJOJKPEKO_.isModifiable()) {
-          lOGJOJKPEKO_ = makeMutableCopy(lOGJOJKPEKO_, capacity);
+          lOGJOJKPEKO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lOGJOJKPEKO_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1538,7 +1536,7 @@ public final class BeyondLocalEntityClientTriggerDataOuterClass extends com.goog
        * @return This builder for chaining.
        */
       public Builder clearLOGJOJKPEKO() {
-        lOGJOJKPEKO_ = emptyIntList();
+        lOGJOJKPEKO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;

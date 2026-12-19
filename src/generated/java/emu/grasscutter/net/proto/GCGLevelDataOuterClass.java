@@ -75,7 +75,7 @@ public final class GCGLevelDataOuterClass extends com.google.protobuf.GeneratedF
       super(builder);
     }
     private GCGLevelData() {
-      finishedChallengeIdList_ = emptyIntList();
+      finishedChallengeIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,9 +109,8 @@ public final class GCGLevelDataOuterClass extends com.google.protobuf.GeneratedF
     }
 
     public static final int FINISHED_CHALLENGE_ID_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList finishedChallengeIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList finishedChallengeIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 finished_challenge_id_list = 15;</code>
      * @return A list containing the finishedChallengeIdList.
@@ -362,7 +361,7 @@ public final class GCGLevelDataOuterClass extends com.google.protobuf.GeneratedF
         super.clear();
         bitField0_ = 0;
         levelId_ = 0;
-        finishedChallengeIdList_ = emptyIntList();
+        finishedChallengeIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -529,10 +528,10 @@ public final class GCGLevelDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList finishedChallengeIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList finishedChallengeIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFinishedChallengeIdListIsMutable(int capacity) {
         if (!finishedChallengeIdList_.isModifiable()) {
-          finishedChallengeIdList_ = makeMutableCopy(finishedChallengeIdList_, capacity);
+          finishedChallengeIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(finishedChallengeIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -607,7 +606,7 @@ public final class GCGLevelDataOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearFinishedChallengeIdList() {
-        finishedChallengeIdList_ = emptyIntList();
+        finishedChallengeIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

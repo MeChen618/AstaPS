@@ -81,7 +81,7 @@ public final class BeyondLocalActiveConfigDataOuterClass extends com.google.prot
       super(builder);
     }
     private BeyondLocalActiveConfigData() {
-      iPIMCAPEDKB_ = emptyIntList();
+      iPIMCAPEDKB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -126,9 +126,8 @@ public final class BeyondLocalActiveConfigDataOuterClass extends com.google.prot
     }
 
     public static final int IPIMCAPEDKB_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList iPIMCAPEDKB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList iPIMCAPEDKB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 IPIMCAPEDKB = 3;</code>
      * @return A list containing the iPIMCAPEDKB.
@@ -393,7 +392,7 @@ public final class BeyondLocalActiveConfigDataOuterClass extends com.google.prot
         bitField0_ = 0;
         isActive_ = false;
         pKFFNCIMOAG_ = false;
-        iPIMCAPEDKB_ = emptyIntList();
+        iPIMCAPEDKB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -604,10 +603,10 @@ public final class BeyondLocalActiveConfigDataOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList iPIMCAPEDKB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList iPIMCAPEDKB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureIPIMCAPEDKBIsMutable(int capacity) {
         if (!iPIMCAPEDKB_.isModifiable()) {
-          iPIMCAPEDKB_ = makeMutableCopy(iPIMCAPEDKB_, capacity);
+          iPIMCAPEDKB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(iPIMCAPEDKB_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -682,7 +681,7 @@ public final class BeyondLocalActiveConfigDataOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearIPIMCAPEDKB() {
-        iPIMCAPEDKB_ = emptyIntList();
+        iPIMCAPEDKB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

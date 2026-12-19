@@ -88,7 +88,7 @@ public final class LeyLineChallengeFriendRecordOuterClass extends com.google.pro
       super(builder);
     }
     private LeyLineChallengeFriendRecord() {
-      recordList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeFriendScheduleRecordOuterClass.LeyLineChallengeFriendScheduleRecord.class);
+      recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeFriendScheduleRecordOuterClass.LeyLineChallengeFriendScheduleRecord.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,8 +133,8 @@ public final class LeyLineChallengeFriendRecordOuterClass extends com.google.pro
     }
 
     public static final int RECORD_LIST_FIELD_NUMBER = 14;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LeyLineChallengeFriendScheduleRecordOuterClass.LeyLineChallengeFriendScheduleRecord> recordList_ =
-        emptyList(emu.grasscutter.net.proto.LeyLineChallengeFriendScheduleRecordOuterClass.LeyLineChallengeFriendScheduleRecord.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LeyLineChallengeFriendScheduleRecordOuterClass.LeyLineChallengeFriendScheduleRecord> recordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeFriendScheduleRecordOuterClass.LeyLineChallengeFriendScheduleRecord.class);
     /**
      * <code>repeated .LeyLineChallengeFriendScheduleRecord record_list = 14;</code>
      */
@@ -409,7 +409,7 @@ public final class LeyLineChallengeFriendRecordOuterClass extends com.google.pro
         isShowRecord_ = false;
         uid_ = 0;
         if (recordListBuilder_ == null) {
-          recordList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeFriendScheduleRecordOuterClass.LeyLineChallengeFriendScheduleRecord.class);
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeFriendScheduleRecordOuterClass.LeyLineChallengeFriendScheduleRecord.class);
         } else {
           recordList_ = null;
           recordListBuilder_.clear();
@@ -462,7 +462,7 @@ public final class LeyLineChallengeFriendRecordOuterClass extends com.google.pro
           recordList_.makeImmutable();
           result.recordList_ = recordList_;
         } else {
-          result.recordList_ = recordListBuilder_.buildProtobufList();
+          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recordListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -643,11 +643,11 @@ public final class LeyLineChallengeFriendRecordOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LeyLineChallengeFriendScheduleRecordOuterClass.LeyLineChallengeFriendScheduleRecord> recordList_ =
-          emptyList(emu.grasscutter.net.proto.LeyLineChallengeFriendScheduleRecordOuterClass.LeyLineChallengeFriendScheduleRecord.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LeyLineChallengeFriendScheduleRecordOuterClass.LeyLineChallengeFriendScheduleRecord> recordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeFriendScheduleRecordOuterClass.LeyLineChallengeFriendScheduleRecord.class);
       private void ensureRecordListIsMutable() {
         if (!recordList_.isModifiable()) {
-          recordList_ = makeMutableCopy(recordList_);
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(recordList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -765,7 +765,7 @@ public final class LeyLineChallengeFriendRecordOuterClass extends com.google.pro
       public Builder addAllRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LeyLineChallengeFriendScheduleRecordOuterClass.LeyLineChallengeFriendScheduleRecord> values) {
         if (recordListBuilder_ == null) {
-          recordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               recordList_, values);
         } else {
           recordListBuilder_.addAllMessages(values);
@@ -781,7 +781,7 @@ public final class LeyLineChallengeFriendRecordOuterClass extends com.google.pro
        */
       public Builder clearRecordList() {
         if (recordListBuilder_ == null) {
-          recordList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeFriendScheduleRecordOuterClass.LeyLineChallengeFriendScheduleRecord.class);
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeFriendScheduleRecordOuterClass.LeyLineChallengeFriendScheduleRecord.class);
         } else {
           recordListBuilder_.clear();
         }

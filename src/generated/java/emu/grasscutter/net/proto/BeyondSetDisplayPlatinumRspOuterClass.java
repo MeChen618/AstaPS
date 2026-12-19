@@ -79,7 +79,7 @@ public final class BeyondSetDisplayPlatinumRspOuterClass extends com.google.prot
       super(builder);
     }
     private BeyondSetDisplayPlatinumRsp() {
-      nEJAEJPKDEP_ = emptyLongList();
+      nEJAEJPKDEP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -102,9 +102,8 @@ public final class BeyondSetDisplayPlatinumRspOuterClass extends com.google.prot
 
     private int bitField0_;
     public static final int NEJAEJPKDEP_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList nEJAEJPKDEP_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList nEJAEJPKDEP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 NEJAEJPKDEP = 10;</code>
      * @return A list containing the nEJAEJPKDEP.
@@ -369,7 +368,7 @@ public final class BeyondSetDisplayPlatinumRspOuterClass extends com.google.prot
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        nEJAEJPKDEP_ = emptyLongList();
+        nEJAEJPKDEP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         retcode_ = 0;
         return this;
       }
@@ -505,10 +504,10 @@ public final class BeyondSetDisplayPlatinumRspOuterClass extends com.google.prot
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.LongList nEJAEJPKDEP_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList nEJAEJPKDEP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureNEJAEJPKDEPIsMutable(int capacity) {
         if (!nEJAEJPKDEP_.isModifiable()) {
-          nEJAEJPKDEP_ = makeMutableCopy(nEJAEJPKDEP_, capacity);
+          nEJAEJPKDEP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nEJAEJPKDEP_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -583,7 +582,7 @@ public final class BeyondSetDisplayPlatinumRspOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearNEJAEJPKDEP() {
-        nEJAEJPKDEP_ = emptyLongList();
+        nEJAEJPKDEP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

@@ -85,7 +85,7 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
       super(builder);
     }
     private SetEquipAvatarPreviewReq() {
-      equipGuidList_ = emptyLongList();
+      equipGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -119,9 +119,8 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
     }
 
     public static final int EQUIP_GUID_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList equipGuidList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList equipGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 equip_guid_list = 7;</code>
      * @return A list containing the equipGuidList.
@@ -399,7 +398,7 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
         super.clear();
         bitField0_ = 0;
         avatarGuid_ = 0L;
-        equipGuidList_ = emptyLongList();
+        equipGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         index_ = 0;
         return this;
       }
@@ -579,10 +578,10 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList equipGuidList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList equipGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureEquipGuidListIsMutable(int capacity) {
         if (!equipGuidList_.isModifiable()) {
-          equipGuidList_ = makeMutableCopy(equipGuidList_, capacity);
+          equipGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(equipGuidList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -657,7 +656,7 @@ public final class SetEquipAvatarPreviewReqOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearEquipGuidList() {
-        equipGuidList_ = emptyLongList();
+        equipGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

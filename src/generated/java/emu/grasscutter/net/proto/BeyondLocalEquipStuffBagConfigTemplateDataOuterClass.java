@@ -76,7 +76,7 @@ public final class BeyondLocalEquipStuffBagConfigTemplateDataOuterClass extends 
       super(builder);
     }
     private BeyondLocalEquipStuffBagConfigTemplateData() {
-      hHIMOGAHDPD_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass.BeyondLocalEquipStuffBagRowSlotInfoData.class);
+      hHIMOGAHDPD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass.BeyondLocalEquipStuffBagRowSlotInfoData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalEquipStuffBagConfigTemplateDataOuterClass extends 
 
     private int bitField0_;
     public static final int HHIMOGAHDPD_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass.BeyondLocalEquipStuffBagRowSlotInfoData> hHIMOGAHDPD_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass.BeyondLocalEquipStuffBagRowSlotInfoData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass.BeyondLocalEquipStuffBagRowSlotInfoData> hHIMOGAHDPD_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass.BeyondLocalEquipStuffBagRowSlotInfoData.class);
     /**
      * <code>repeated .BeyondLocalEquipStuffBagRowSlotInfoData HHIMOGAHDPD = 2;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalEquipStuffBagConfigTemplateDataOuterClass extends 
         super.clear();
         bitField0_ = 0;
         if (hHIMOGAHDPDBuilder_ == null) {
-          hHIMOGAHDPD_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass.BeyondLocalEquipStuffBagRowSlotInfoData.class);
+          hHIMOGAHDPD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass.BeyondLocalEquipStuffBagRowSlotInfoData.class);
         } else {
           hHIMOGAHDPD_ = null;
           hHIMOGAHDPDBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalEquipStuffBagConfigTemplateDataOuterClass extends 
           hHIMOGAHDPD_.makeImmutable();
           result.hHIMOGAHDPD_ = hHIMOGAHDPD_;
         } else {
-          result.hHIMOGAHDPD_ = hHIMOGAHDPDBuilder_.buildProtobufList();
+          result.hHIMOGAHDPD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hHIMOGAHDPDBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalEquipStuffBagConfigTemplateDataOuterClass extends 
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass.BeyondLocalEquipStuffBagRowSlotInfoData> hHIMOGAHDPD_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass.BeyondLocalEquipStuffBagRowSlotInfoData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass.BeyondLocalEquipStuffBagRowSlotInfoData> hHIMOGAHDPD_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass.BeyondLocalEquipStuffBagRowSlotInfoData.class);
       private void ensureHHIMOGAHDPDIsMutable() {
         if (!hHIMOGAHDPD_.isModifiable()) {
-          hHIMOGAHDPD_ = makeMutableCopy(hHIMOGAHDPD_);
+          hHIMOGAHDPD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hHIMOGAHDPD_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalEquipStuffBagConfigTemplateDataOuterClass extends 
       public Builder addAllHHIMOGAHDPD(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass.BeyondLocalEquipStuffBagRowSlotInfoData> values) {
         if (hHIMOGAHDPDBuilder_ == null) {
-          hHIMOGAHDPD_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          hHIMOGAHDPD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               hHIMOGAHDPD_, values);
         } else {
           hHIMOGAHDPDBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalEquipStuffBagConfigTemplateDataOuterClass extends 
        */
       public Builder clearHHIMOGAHDPD() {
         if (hHIMOGAHDPDBuilder_ == null) {
-          hHIMOGAHDPD_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass.BeyondLocalEquipStuffBagRowSlotInfoData.class);
+          hHIMOGAHDPD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEquipStuffBagRowSlotInfoDataOuterClass.BeyondLocalEquipStuffBagRowSlotInfoData.class);
         } else {
           hHIMOGAHDPDBuilder_.clear();
         }

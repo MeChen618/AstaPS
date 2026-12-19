@@ -88,7 +88,7 @@ public final class BeyondShopCartGoodsCostInfoOuterClass extends com.google.prot
       super(builder);
     }
     private BeyondShopCartGoodsCostInfo() {
-      discountInfoList_ = emptyList(emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo.class);
+      discountInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -122,8 +122,8 @@ public final class BeyondShopCartGoodsCostInfoOuterClass extends com.google.prot
     }
 
     public static final int DISCOUNT_INFO_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo> discountInfoList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo> discountInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo.class);
     /**
      * <code>repeated .BeyondShopGoodsDiscountInfo discount_info_list = 7;</code>
      */
@@ -407,7 +407,7 @@ public final class BeyondShopCartGoodsCostInfoOuterClass extends com.google.prot
         bitField0_ = 0;
         bydMcoinCost_ = 0;
         if (discountInfoListBuilder_ == null) {
-          discountInfoList_ = emptyList(emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo.class);
+          discountInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo.class);
         } else {
           discountInfoList_ = null;
           discountInfoListBuilder_.clear();
@@ -457,7 +457,7 @@ public final class BeyondShopCartGoodsCostInfoOuterClass extends com.google.prot
           discountInfoList_.makeImmutable();
           result.discountInfoList_ = discountInfoList_;
         } else {
-          result.discountInfoList_ = discountInfoListBuilder_.buildProtobufList();
+          result.discountInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(discountInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -610,11 +610,11 @@ public final class BeyondShopCartGoodsCostInfoOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo> discountInfoList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo> discountInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo.class);
       private void ensureDiscountInfoListIsMutable() {
         if (!discountInfoList_.isModifiable()) {
-          discountInfoList_ = makeMutableCopy(discountInfoList_);
+          discountInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(discountInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -732,7 +732,7 @@ public final class BeyondShopCartGoodsCostInfoOuterClass extends com.google.prot
       public Builder addAllDiscountInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo> values) {
         if (discountInfoListBuilder_ == null) {
-          discountInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          discountInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               discountInfoList_, values);
         } else {
           discountInfoListBuilder_.addAllMessages(values);
@@ -748,7 +748,7 @@ public final class BeyondShopCartGoodsCostInfoOuterClass extends com.google.prot
        */
       public Builder clearDiscountInfoList() {
         if (discountInfoListBuilder_ == null) {
-          discountInfoList_ = emptyList(emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo.class);
+          discountInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo.class);
         } else {
           discountInfoListBuilder_.clear();
         }

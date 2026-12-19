@@ -81,7 +81,7 @@ public final class AbilityMixinVoxelRockExcavationOuterClass extends com.google.
       super(builder);
     }
     private AbilityMixinVoxelRockExcavation() {
-      kMCJDBEKIBI_ = emptyIntList();
+      kMCJDBEKIBI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -126,9 +126,8 @@ public final class AbilityMixinVoxelRockExcavationOuterClass extends com.google.
     }
 
     public static final int KMCJDBEKIBI_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList kMCJDBEKIBI_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList kMCJDBEKIBI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 KMCJDBEKIBI = 8;</code>
      * @return A list containing the kMCJDBEKIBI.
@@ -391,7 +390,7 @@ public final class AbilityMixinVoxelRockExcavationOuterClass extends com.google.
         bitField0_ = 0;
         startIndex_ = 0;
         totalNum_ = 0;
-        kMCJDBEKIBI_ = emptyIntList();
+        kMCJDBEKIBI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -602,10 +601,10 @@ public final class AbilityMixinVoxelRockExcavationOuterClass extends com.google.
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList kMCJDBEKIBI_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList kMCJDBEKIBI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureKMCJDBEKIBIIsMutable(int capacity) {
         if (!kMCJDBEKIBI_.isModifiable()) {
-          kMCJDBEKIBI_ = makeMutableCopy(kMCJDBEKIBI_, capacity);
+          kMCJDBEKIBI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kMCJDBEKIBI_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -680,7 +679,7 @@ public final class AbilityMixinVoxelRockExcavationOuterClass extends com.google.
        * @return This builder for chaining.
        */
       public Builder clearKMCJDBEKIBI() {
-        kMCJDBEKIBI_ = emptyIntList();
+        kMCJDBEKIBI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

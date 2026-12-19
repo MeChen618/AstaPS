@@ -81,7 +81,7 @@ public final class DOEGIPLIEPLOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private DOEGIPLIEPL() {
-      uidList_ = emptyIntList();
+      uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -126,9 +126,8 @@ public final class DOEGIPLIEPLOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int UID_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList uidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList uidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 uid_list = 15;</code>
      * @return A list containing the uidList.
@@ -391,7 +390,7 @@ public final class DOEGIPLIEPLOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ = 0;
         jCHIONCJNMB_ = 0;
         dGOJLBPIPAE_ = 0;
-        uidList_ = emptyIntList();
+        uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -602,10 +601,10 @@ public final class DOEGIPLIEPLOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList uidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUidListIsMutable(int capacity) {
         if (!uidList_.isModifiable()) {
-          uidList_ = makeMutableCopy(uidList_, capacity);
+          uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(uidList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -680,7 +679,7 @@ public final class DOEGIPLIEPLOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearUidList() {
-        uidList_ = emptyIntList();
+        uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

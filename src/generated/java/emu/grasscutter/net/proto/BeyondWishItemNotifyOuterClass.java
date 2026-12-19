@@ -104,8 +104,8 @@ public final class BeyondWishItemNotifyOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private BeyondWishItemNotify() {
-      mFNDFKCNNBH_ = emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
-      kFEMCIPLEBL_ = emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
+      mFNDFKCNNBH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
+      kFEMCIPLEBL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -128,8 +128,8 @@ public final class BeyondWishItemNotifyOuterClass extends com.google.protobuf.Ge
 
     private int bitField0_;
     public static final int MFNDFKCNNBH_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> mFNDFKCNNBH_ =
-        emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> mFNDFKCNNBH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
     /**
      * <code>repeated .ShopGoods MFNDFKCNNBH = 4;</code>
      */
@@ -179,8 +179,8 @@ public final class BeyondWishItemNotifyOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int KFEMCIPLEBL_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> kFEMCIPLEBL_ =
-        emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> kFEMCIPLEBL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
     /**
      * <code>repeated .ShopGoods KFEMCIPLEBL = 10;</code>
      */
@@ -450,14 +450,14 @@ public final class BeyondWishItemNotifyOuterClass extends com.google.protobuf.Ge
         super.clear();
         bitField0_ = 0;
         if (mFNDFKCNNBHBuilder_ == null) {
-          mFNDFKCNNBH_ = emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
+          mFNDFKCNNBH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
         } else {
           mFNDFKCNNBH_ = null;
           mFNDFKCNNBHBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         if (kFEMCIPLEBLBuilder_ == null) {
-          kFEMCIPLEBL_ = emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
+          kFEMCIPLEBL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
         } else {
           kFEMCIPLEBL_ = null;
           kFEMCIPLEBLBuilder_.clear();
@@ -502,7 +502,7 @@ public final class BeyondWishItemNotifyOuterClass extends com.google.protobuf.Ge
           mFNDFKCNNBH_.makeImmutable();
           result.mFNDFKCNNBH_ = mFNDFKCNNBH_;
         } else {
-          result.mFNDFKCNNBH_ = mFNDFKCNNBHBuilder_.buildProtobufList();
+          result.mFNDFKCNNBH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mFNDFKCNNBHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -510,7 +510,7 @@ public final class BeyondWishItemNotifyOuterClass extends com.google.protobuf.Ge
           kFEMCIPLEBL_.makeImmutable();
           result.kFEMCIPLEBL_ = kFEMCIPLEBL_;
         } else {
-          result.kFEMCIPLEBL_ = kFEMCIPLEBLBuilder_.buildProtobufList();
+          result.kFEMCIPLEBL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kFEMCIPLEBLBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -653,11 +653,11 @@ public final class BeyondWishItemNotifyOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> mFNDFKCNNBH_ =
-          emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> mFNDFKCNNBH_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
       private void ensureMFNDFKCNNBHIsMutable() {
         if (!mFNDFKCNNBH_.isModifiable()) {
-          mFNDFKCNNBH_ = makeMutableCopy(mFNDFKCNNBH_);
+          mFNDFKCNNBH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mFNDFKCNNBH_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -775,7 +775,7 @@ public final class BeyondWishItemNotifyOuterClass extends com.google.protobuf.Ge
       public Builder addAllMFNDFKCNNBH(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> values) {
         if (mFNDFKCNNBHBuilder_ == null) {
-          mFNDFKCNNBH_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          mFNDFKCNNBH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               mFNDFKCNNBH_, values);
         } else {
           mFNDFKCNNBHBuilder_.addAllMessages(values);
@@ -791,7 +791,7 @@ public final class BeyondWishItemNotifyOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearMFNDFKCNNBH() {
         if (mFNDFKCNNBHBuilder_ == null) {
-          mFNDFKCNNBH_ = emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
+          mFNDFKCNNBH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
         } else {
           mFNDFKCNNBHBuilder_.clear();
         }
@@ -887,11 +887,11 @@ public final class BeyondWishItemNotifyOuterClass extends com.google.protobuf.Ge
         return mFNDFKCNNBHBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> kFEMCIPLEBL_ =
-          emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> kFEMCIPLEBL_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
       private void ensureKFEMCIPLEBLIsMutable() {
         if (!kFEMCIPLEBL_.isModifiable()) {
-          kFEMCIPLEBL_ = makeMutableCopy(kFEMCIPLEBL_);
+          kFEMCIPLEBL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kFEMCIPLEBL_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1009,7 +1009,7 @@ public final class BeyondWishItemNotifyOuterClass extends com.google.protobuf.Ge
       public Builder addAllKFEMCIPLEBL(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> values) {
         if (kFEMCIPLEBLBuilder_ == null) {
-          kFEMCIPLEBL_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          kFEMCIPLEBL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               kFEMCIPLEBL_, values);
         } else {
           kFEMCIPLEBLBuilder_.addAllMessages(values);
@@ -1025,7 +1025,7 @@ public final class BeyondWishItemNotifyOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearKFEMCIPLEBL() {
         if (kFEMCIPLEBLBuilder_ == null) {
-          kFEMCIPLEBL_ = emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
+          kFEMCIPLEBL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.class);
         } else {
           kFEMCIPLEBLBuilder_.clear();
         }

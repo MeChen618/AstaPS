@@ -81,7 +81,7 @@ public final class JKBMCIBFDGBOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private JKBMCIBFDGB() {
-      equipIdList_ = emptyIntList();
+      equipIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -115,9 +115,8 @@ public final class JKBMCIBFDGBOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int EQUIP_ID_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList equipIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList equipIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 equip_id_list = 7;</code>
      * @return A list containing the equipIdList.
@@ -390,7 +389,7 @@ public final class JKBMCIBFDGBOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         ChessLevelUpId_ = 0;
-        equipIdList_ = emptyIntList();
+        equipIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         AutoChessChessId_ = 0;
         return this;
       }
@@ -570,10 +569,10 @@ public final class JKBMCIBFDGBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList equipIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList equipIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEquipIdListIsMutable(int capacity) {
         if (!equipIdList_.isModifiable()) {
-          equipIdList_ = makeMutableCopy(equipIdList_, capacity);
+          equipIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(equipIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -648,7 +647,7 @@ public final class JKBMCIBFDGBOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearEquipIdList() {
-        equipIdList_ = emptyIntList();
+        equipIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

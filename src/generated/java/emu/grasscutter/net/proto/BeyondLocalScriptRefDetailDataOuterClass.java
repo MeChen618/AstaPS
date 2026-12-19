@@ -91,7 +91,7 @@ public final class BeyondLocalScriptRefDetailDataOuterClass extends com.google.p
       super(builder);
     }
     private BeyondLocalScriptRefDetailData() {
-      nDFMJBBAGOG_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientScriptVariableDataOuterClass.BeyondLocalClientScriptVariableData.class);
+      nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientScriptVariableDataOuterClass.BeyondLocalClientScriptVariableData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -148,8 +148,8 @@ public final class BeyondLocalScriptRefDetailDataOuterClass extends com.google.p
     }
 
     public static final int NDFMJBBAGOG_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalClientScriptVariableDataOuterClass.BeyondLocalClientScriptVariableData> nDFMJBBAGOG_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalClientScriptVariableDataOuterClass.BeyondLocalClientScriptVariableData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalClientScriptVariableDataOuterClass.BeyondLocalClientScriptVariableData> nDFMJBBAGOG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientScriptVariableDataOuterClass.BeyondLocalClientScriptVariableData.class);
     /**
      * <code>repeated .BeyondLocalClientScriptVariableData NDFMJBBAGOG = 3;</code>
      */
@@ -427,7 +427,7 @@ public final class BeyondLocalScriptRefDetailDataOuterClass extends com.google.p
           scriptReferenceBuilder_ = null;
         }
         if (nDFMJBBAGOGBuilder_ == null) {
-          nDFMJBBAGOG_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientScriptVariableDataOuterClass.BeyondLocalClientScriptVariableData.class);
+          nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientScriptVariableDataOuterClass.BeyondLocalClientScriptVariableData.class);
         } else {
           nDFMJBBAGOG_ = null;
           nDFMJBBAGOGBuilder_.clear();
@@ -478,7 +478,7 @@ public final class BeyondLocalScriptRefDetailDataOuterClass extends com.google.p
           nDFMJBBAGOG_.makeImmutable();
           result.nDFMJBBAGOG_ = nDFMJBBAGOG_;
         } else {
-          result.nDFMJBBAGOG_ = nDFMJBBAGOGBuilder_.buildProtobufList();
+          result.nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nDFMJBBAGOGBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -714,11 +714,11 @@ public final class BeyondLocalScriptRefDetailDataOuterClass extends com.google.p
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalClientScriptVariableDataOuterClass.BeyondLocalClientScriptVariableData> nDFMJBBAGOG_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalClientScriptVariableDataOuterClass.BeyondLocalClientScriptVariableData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalClientScriptVariableDataOuterClass.BeyondLocalClientScriptVariableData> nDFMJBBAGOG_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientScriptVariableDataOuterClass.BeyondLocalClientScriptVariableData.class);
       private void ensureNDFMJBBAGOGIsMutable() {
         if (!nDFMJBBAGOG_.isModifiable()) {
-          nDFMJBBAGOG_ = makeMutableCopy(nDFMJBBAGOG_);
+          nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nDFMJBBAGOG_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -836,7 +836,7 @@ public final class BeyondLocalScriptRefDetailDataOuterClass extends com.google.p
       public Builder addAllNDFMJBBAGOG(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalClientScriptVariableDataOuterClass.BeyondLocalClientScriptVariableData> values) {
         if (nDFMJBBAGOGBuilder_ == null) {
-          nDFMJBBAGOG_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               nDFMJBBAGOG_, values);
         } else {
           nDFMJBBAGOGBuilder_.addAllMessages(values);
@@ -852,7 +852,7 @@ public final class BeyondLocalScriptRefDetailDataOuterClass extends com.google.p
        */
       public Builder clearNDFMJBBAGOG() {
         if (nDFMJBBAGOGBuilder_ == null) {
-          nDFMJBBAGOG_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientScriptVariableDataOuterClass.BeyondLocalClientScriptVariableData.class);
+          nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientScriptVariableDataOuterClass.BeyondLocalClientScriptVariableData.class);
         } else {
           nDFMJBBAGOGBuilder_.clear();
         }

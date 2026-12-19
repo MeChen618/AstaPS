@@ -2789,13 +2789,13 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
       super(builder);
     }
     private ActivityInfo() {
-      meetCondList_ = emptyIntList();
-      watcherInfoList_ = emptyList(emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.class);
-      expireCondList_ = emptyIntList();
-      activityPushTipsDataList_ = emptyList(emu.grasscutter.net.proto.ActivityPushTipsDataOuterClass.ActivityPushTipsData.class);
-      activityLiveIdList_ = emptyLongList();
-      takenRewardList_ = emptyIntList();
-      quickOpenPreQuestList_ = emptyIntList();
+      meetCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      watcherInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.class);
+      expireCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      activityPushTipsDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityPushTipsDataOuterClass.ActivityPushTipsData.class);
+      activityLiveIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
+      takenRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      quickOpenPreQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -3215,9 +3215,8 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
     }
 
     public static final int MEET_COND_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList meetCondList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList meetCondList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 meet_cond_list = 4;</code>
      * @return A list containing the meetCondList.
@@ -3245,8 +3244,8 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
     private int meetCondListMemoizedSerializedSize = -1;
 
     public static final int WATCHER_INFO_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo> watcherInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo> watcherInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.class);
     /**
      * <code>repeated .ActivityWatcherInfo watcher_info_list = 5;</code>
      */
@@ -3351,9 +3350,8 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
     }
 
     public static final int EXPIRE_COND_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList expireCondList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList expireCondList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 expire_cond_list = 13;</code>
      * @return A list containing the expireCondList.
@@ -3414,8 +3412,8 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
     }
 
     public static final int ACTIVITY_PUSH_TIPS_DATA_LIST_FIELD_NUMBER = 192;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ActivityPushTipsDataOuterClass.ActivityPushTipsData> activityPushTipsDataList_ =
-        emptyList(emu.grasscutter.net.proto.ActivityPushTipsDataOuterClass.ActivityPushTipsData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ActivityPushTipsDataOuterClass.ActivityPushTipsData> activityPushTipsDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityPushTipsDataOuterClass.ActivityPushTipsData.class);
     /**
      * <code>repeated .ActivityPushTipsData activity_push_tips_data_list = 192;</code>
      */
@@ -3487,9 +3485,8 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
     }
 
     public static final int ACTIVITY_LIVE_ID_LIST_FIELD_NUMBER = 483;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList activityLiveIdList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList activityLiveIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 activity_live_id_list = 483;</code>
      * @return A list containing the activityLiveIdList.
@@ -3673,9 +3670,8 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
     }
 
     public static final int TAKEN_REWARD_LIST_FIELD_NUMBER = 1241;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList takenRewardList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList takenRewardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 taken_reward_list = 1241;</code>
      * @return A list containing the takenRewardList.
@@ -3837,9 +3833,8 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
     }
 
     public static final int QUICK_OPEN_PRE_QUEST_LIST_FIELD_NUMBER = 1865;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList quickOpenPreQuestList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList quickOpenPreQuestList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 quick_open_pre_quest_list = 1865;</code>
      * @return A list containing the quickOpenPreQuestList.
@@ -13221,9 +13216,9 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         bitField5_ = 0;
         endTime_ = 0;
         isFinished_ = false;
-        meetCondList_ = emptyIntList();
+        meetCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (watcherInfoListBuilder_ == null) {
-          watcherInfoList_ = emptyList(emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.class);
+          watcherInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.class);
         } else {
           watcherInfoList_ = null;
           watcherInfoListBuilder_.clear();
@@ -13234,12 +13229,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         scheduleId_ = 0;
         isStarting_ = false;
         activityId_ = 0;
-        expireCondList_ = emptyIntList();
+        expireCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         isPlayOpenAnim_ = false;
         iFGBCMIBJPP_ = 0;
         fMHBEMILKGM_ = false;
         if (activityPushTipsDataListBuilder_ == null) {
-          activityPushTipsDataList_ = emptyList(emu.grasscutter.net.proto.ActivityPushTipsDataOuterClass.ActivityPushTipsData.class);
+          activityPushTipsDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityPushTipsDataOuterClass.ActivityPushTipsData.class);
         } else {
           activityPushTipsDataList_ = null;
           activityPushTipsDataListBuilder_.clear();
@@ -13247,7 +13242,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         bitField0_ = (bitField0_ & ~0x00010000);;
         firstDayStartTime_ = 0;
         isHidden_ = false;
-        activityLiveIdList_ = emptyLongList();
+        activityLiveIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         curScore_ = 0;
         internalGetMutableActivityCoinMap().clear();
         oAAJCDKCPMH_ = 0;
@@ -13258,7 +13253,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         cHOLIIMAGIF_ = false;
         isQuickOpen_ = false;
-        takenRewardList_ = emptyIntList();
+        takenRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         ClientPlayData_ = null;
         if (ClientPlayDataBuilder_ != null) {
           ClientPlayDataBuilder_.dispose();
@@ -13267,7 +13262,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         internalGetMutableWishGiftNumMap().clear();
         dPABHODKFJB_ = 0L;
         scoreLimit_ = 0;
-        quickOpenPreQuestList_ = emptyIntList();
+        quickOpenPreQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         ClientPlayCurLevelInfo_ = null;
         if (ClientPlayCurLevelInfoBuilder_ != null) {
           ClientPlayCurLevelInfoBuilder_.dispose();
@@ -13832,7 +13827,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
           watcherInfoList_.makeImmutable();
           result.watcherInfoList_ = watcherInfoList_;
         } else {
-          result.watcherInfoList_ = watcherInfoListBuilder_.buildProtobufList();
+          result.watcherInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(watcherInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -13876,7 +13871,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
           activityPushTipsDataList_.makeImmutable();
           result.activityPushTipsDataList_ = activityPushTipsDataList_;
         } else {
-          result.activityPushTipsDataList_ = activityPushTipsDataListBuilder_.buildProtobufList();
+          result.activityPushTipsDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(activityPushTipsDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00020000) != 0)) {
@@ -16924,10 +16919,10 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList meetCondList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList meetCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMeetCondListIsMutable(int capacity) {
         if (!meetCondList_.isModifiable()) {
-          meetCondList_ = makeMutableCopy(meetCondList_, capacity);
+          meetCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(meetCondList_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -17002,17 +16997,17 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearMeetCondList() {
-        meetCondList_ = emptyIntList();
+        meetCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo> watcherInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo> watcherInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.class);
       private void ensureWatcherInfoListIsMutable() {
         if (!watcherInfoList_.isModifiable()) {
-          watcherInfoList_ = makeMutableCopy(watcherInfoList_);
+          watcherInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(watcherInfoList_);
         }
         bitField0_ |= 0x00000040;
       }
@@ -17130,7 +17125,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
       public Builder addAllWatcherInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo> values) {
         if (watcherInfoListBuilder_ == null) {
-          watcherInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          watcherInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               watcherInfoList_, values);
         } else {
           watcherInfoListBuilder_.addAllMessages(values);
@@ -17146,7 +17141,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
        */
       public Builder clearWatcherInfoList() {
         if (watcherInfoListBuilder_ == null) {
-          watcherInfoList_ = emptyList(emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.class);
+          watcherInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.class);
         } else {
           watcherInfoListBuilder_.clear();
         }
@@ -17402,10 +17397,10 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList expireCondList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList expireCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureExpireCondListIsMutable(int capacity) {
         if (!expireCondList_.isModifiable()) {
-          expireCondList_ = makeMutableCopy(expireCondList_, capacity);
+          expireCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(expireCondList_, capacity);
         }
         bitField0_ |= 0x00001000;
       }
@@ -17480,7 +17475,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearExpireCondList() {
-        expireCondList_ = emptyIntList();
+        expireCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00001000);
         onChanged();
         return this;
@@ -17582,11 +17577,11 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ActivityPushTipsDataOuterClass.ActivityPushTipsData> activityPushTipsDataList_ =
-          emptyList(emu.grasscutter.net.proto.ActivityPushTipsDataOuterClass.ActivityPushTipsData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ActivityPushTipsDataOuterClass.ActivityPushTipsData> activityPushTipsDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityPushTipsDataOuterClass.ActivityPushTipsData.class);
       private void ensureActivityPushTipsDataListIsMutable() {
         if (!activityPushTipsDataList_.isModifiable()) {
-          activityPushTipsDataList_ = makeMutableCopy(activityPushTipsDataList_);
+          activityPushTipsDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(activityPushTipsDataList_);
         }
         bitField0_ |= 0x00010000;
       }
@@ -17704,7 +17699,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
       public Builder addAllActivityPushTipsDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ActivityPushTipsDataOuterClass.ActivityPushTipsData> values) {
         if (activityPushTipsDataListBuilder_ == null) {
-          activityPushTipsDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          activityPushTipsDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               activityPushTipsDataList_, values);
         } else {
           activityPushTipsDataListBuilder_.addAllMessages(values);
@@ -17720,7 +17715,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
        */
       public Builder clearActivityPushTipsDataList() {
         if (activityPushTipsDataListBuilder_ == null) {
-          activityPushTipsDataList_ = emptyList(emu.grasscutter.net.proto.ActivityPushTipsDataOuterClass.ActivityPushTipsData.class);
+          activityPushTipsDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityPushTipsDataOuterClass.ActivityPushTipsData.class);
         } else {
           activityPushTipsDataListBuilder_.clear();
         }
@@ -17880,10 +17875,10 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList activityLiveIdList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList activityLiveIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureActivityLiveIdListIsMutable(int capacity) {
         if (!activityLiveIdList_.isModifiable()) {
-          activityLiveIdList_ = makeMutableCopy(activityLiveIdList_, capacity);
+          activityLiveIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(activityLiveIdList_, capacity);
         }
         bitField0_ |= 0x00080000;
       }
@@ -17958,7 +17953,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearActivityLiveIdList() {
-        activityLiveIdList_ = emptyLongList();
+        activityLiveIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00080000);
         onChanged();
         return this;
@@ -18346,10 +18341,10 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList takenRewardList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList takenRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTakenRewardListIsMutable(int capacity) {
         if (!takenRewardList_.isModifiable()) {
-          takenRewardList_ = makeMutableCopy(takenRewardList_, capacity);
+          takenRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(takenRewardList_, capacity);
         }
         bitField0_ |= 0x02000000;
       }
@@ -18424,7 +18419,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearTakenRewardList() {
-        takenRewardList_ = emptyIntList();
+        takenRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x02000000);
         onChanged();
         return this;
@@ -18748,10 +18743,10 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList quickOpenPreQuestList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList quickOpenPreQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureQuickOpenPreQuestListIsMutable(int capacity) {
         if (!quickOpenPreQuestList_.isModifiable()) {
-          quickOpenPreQuestList_ = makeMutableCopy(quickOpenPreQuestList_, capacity);
+          quickOpenPreQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(quickOpenPreQuestList_, capacity);
         }
         bitField0_ |= 0x20000000;
       }
@@ -18826,7 +18821,7 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearQuickOpenPreQuestList() {
-        quickOpenPreQuestList_ = emptyIntList();
+        quickOpenPreQuestList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x20000000);
         onChanged();
         return this;

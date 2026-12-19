@@ -127,7 +127,7 @@ public final class BeyondCustomShopSellGoodConfigOuterClass extends com.google.p
       super(builder);
     }
     private BeyondCustomShopSellGoodConfig() {
-      iKBMOIFJFEM_ = emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
+      iKBMOIFJFEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -217,8 +217,8 @@ public final class BeyondCustomShopSellGoodConfigOuterClass extends com.google.p
     }
 
     public static final int IKBMOIFJFEM_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig> iKBMOIFJFEM_ =
-        emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig> iKBMOIFJFEM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
     /**
      * <code>repeated .BeyondStuffValueConfig IKBMOIFJFEM = 5;</code>
      */
@@ -600,7 +600,7 @@ public final class BeyondCustomShopSellGoodConfigOuterClass extends com.google.p
         sortPriority_ = 0;
         isCanSell_ = false;
         if (iKBMOIFJFEMBuilder_ == null) {
-          iKBMOIFJFEM_ = emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
+          iKBMOIFJFEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
         } else {
           iKBMOIFJFEM_ = null;
           iKBMOIFJFEMBuilder_.clear();
@@ -666,7 +666,7 @@ public final class BeyondCustomShopSellGoodConfigOuterClass extends com.google.p
           iKBMOIFJFEM_.makeImmutable();
           result.iKBMOIFJFEM_ = iKBMOIFJFEM_;
         } else {
-          result.iKBMOIFJFEM_ = iKBMOIFJFEMBuilder_.buildProtobufList();
+          result.iKBMOIFJFEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(iKBMOIFJFEMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -1058,11 +1058,11 @@ public final class BeyondCustomShopSellGoodConfigOuterClass extends com.google.p
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig> iKBMOIFJFEM_ =
-          emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig> iKBMOIFJFEM_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
       private void ensureIKBMOIFJFEMIsMutable() {
         if (!iKBMOIFJFEM_.isModifiable()) {
-          iKBMOIFJFEM_ = makeMutableCopy(iKBMOIFJFEM_);
+          iKBMOIFJFEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(iKBMOIFJFEM_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1180,7 +1180,7 @@ public final class BeyondCustomShopSellGoodConfigOuterClass extends com.google.p
       public Builder addAllIKBMOIFJFEM(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig> values) {
         if (iKBMOIFJFEMBuilder_ == null) {
-          iKBMOIFJFEM_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          iKBMOIFJFEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               iKBMOIFJFEM_, values);
         } else {
           iKBMOIFJFEMBuilder_.addAllMessages(values);
@@ -1196,7 +1196,7 @@ public final class BeyondCustomShopSellGoodConfigOuterClass extends com.google.p
        */
       public Builder clearIKBMOIFJFEM() {
         if (iKBMOIFJFEMBuilder_ == null) {
-          iKBMOIFJFEM_ = emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
+          iKBMOIFJFEM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
         } else {
           iKBMOIFJFEMBuilder_.clear();
         }

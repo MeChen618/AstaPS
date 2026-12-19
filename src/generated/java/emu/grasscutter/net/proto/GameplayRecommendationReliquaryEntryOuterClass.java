@@ -158,8 +158,8 @@ emu.grasscutter.net.proto.OJKKNONHONDOuterClass.OJKKNONHOND defaultValue);
       super(builder);
     }
     private GameplayRecommendationReliquaryEntry() {
-      cLHDKJDOKKO_ = emptyIntList();
-      pHMHEEDPKEP_ = emptyIntList();
+      cLHDKJDOKKO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      pHMHEEDPKEP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -354,9 +354,8 @@ emu.grasscutter.net.proto.OJKKNONHONDOuterClass.OJKKNONHOND defaultValue) {
     }
 
     public static final int CLHDKJDOKKO_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cLHDKJDOKKO_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList cLHDKJDOKKO_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 CLHDKJDOKKO = 9;</code>
      * @return A list containing the cLHDKJDOKKO.
@@ -384,9 +383,8 @@ emu.grasscutter.net.proto.OJKKNONHONDOuterClass.OJKKNONHOND defaultValue) {
     private int cLHDKJDOKKOMemoizedSerializedSize = -1;
 
     public static final int PHMHEEDPKEP_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pHMHEEDPKEP_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList pHMHEEDPKEP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 PHMHEEDPKEP = 12;</code>
      * @return A list containing the pHMHEEDPKEP.
@@ -754,8 +752,8 @@ emu.grasscutter.net.proto.OJKKNONHONDOuterClass.OJKKNONHOND defaultValue) {
         bitField0_ = 0;
         internalGetMutableDOLAENLOPFM().clear();
         internalGetMutableEMDMGGHCPPH().clear();
-        cLHDKJDOKKO_ = emptyIntList();
-        pHMHEEDPKEP_ = emptyIntList();
+        cLHDKJDOKKO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        pHMHEEDPKEP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         permillage_ = 0;
         return this;
       }
@@ -1239,10 +1237,10 @@ emu.grasscutter.net.proto.OJKKNONHONDOuterClass.OJKKNONHOND defaultValue) {
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList cLHDKJDOKKO_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList cLHDKJDOKKO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCLHDKJDOKKOIsMutable(int capacity) {
         if (!cLHDKJDOKKO_.isModifiable()) {
-          cLHDKJDOKKO_ = makeMutableCopy(cLHDKJDOKKO_, capacity);
+          cLHDKJDOKKO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cLHDKJDOKKO_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1317,16 +1315,16 @@ emu.grasscutter.net.proto.OJKKNONHONDOuterClass.OJKKNONHOND defaultValue) {
        * @return This builder for chaining.
        */
       public Builder clearCLHDKJDOKKO() {
-        cLHDKJDOKKO_ = emptyIntList();
+        cLHDKJDOKKO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList pHMHEEDPKEP_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList pHMHEEDPKEP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePHMHEEDPKEPIsMutable(int capacity) {
         if (!pHMHEEDPKEP_.isModifiable()) {
-          pHMHEEDPKEP_ = makeMutableCopy(pHMHEEDPKEP_, capacity);
+          pHMHEEDPKEP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pHMHEEDPKEP_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1401,7 +1399,7 @@ emu.grasscutter.net.proto.OJKKNONHONDOuterClass.OJKKNONHOND defaultValue) {
        * @return This builder for chaining.
        */
       public Builder clearPHMHEEDPKEP() {
-        pHMHEEDPKEP_ = emptyIntList();
+        pHMHEEDPKEP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

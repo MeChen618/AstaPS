@@ -80,7 +80,7 @@ public final class GCGTCTavernChallengeDataNotifyOuterClass extends com.google.p
       super(builder);
     }
     private GCGTCTavernChallengeDataNotify() {
-      tavernChallengeList_ = emptyList(emu.grasscutter.net.proto.GCGTCTavernChallengeDataOuterClass.GCGTCTavernChallengeData.class);
+      tavernChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGTCTavernChallengeDataOuterClass.GCGTCTavernChallengeData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class GCGTCTavernChallengeDataNotifyOuterClass extends com.google.p
 
     private int bitField0_;
     public static final int TAVERN_CHALLENGE_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGTCTavernChallengeDataOuterClass.GCGTCTavernChallengeData> tavernChallengeList_ =
-        emptyList(emu.grasscutter.net.proto.GCGTCTavernChallengeDataOuterClass.GCGTCTavernChallengeData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGTCTavernChallengeDataOuterClass.GCGTCTavernChallengeData> tavernChallengeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGTCTavernChallengeDataOuterClass.GCGTCTavernChallengeData.class);
     /**
      * <code>repeated .GCGTCTavernChallengeData tavern_challenge_list = 4;</code>
      */
@@ -358,7 +358,7 @@ public final class GCGTCTavernChallengeDataNotifyOuterClass extends com.google.p
         super.clear();
         bitField0_ = 0;
         if (tavernChallengeListBuilder_ == null) {
-          tavernChallengeList_ = emptyList(emu.grasscutter.net.proto.GCGTCTavernChallengeDataOuterClass.GCGTCTavernChallengeData.class);
+          tavernChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGTCTavernChallengeDataOuterClass.GCGTCTavernChallengeData.class);
         } else {
           tavernChallengeList_ = null;
           tavernChallengeListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class GCGTCTavernChallengeDataNotifyOuterClass extends com.google.p
           tavernChallengeList_.makeImmutable();
           result.tavernChallengeList_ = tavernChallengeList_;
         } else {
-          result.tavernChallengeList_ = tavernChallengeListBuilder_.buildProtobufList();
+          result.tavernChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tavernChallengeListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class GCGTCTavernChallengeDataNotifyOuterClass extends com.google.p
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGTCTavernChallengeDataOuterClass.GCGTCTavernChallengeData> tavernChallengeList_ =
-          emptyList(emu.grasscutter.net.proto.GCGTCTavernChallengeDataOuterClass.GCGTCTavernChallengeData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGTCTavernChallengeDataOuterClass.GCGTCTavernChallengeData> tavernChallengeList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGTCTavernChallengeDataOuterClass.GCGTCTavernChallengeData.class);
       private void ensureTavernChallengeListIsMutable() {
         if (!tavernChallengeList_.isModifiable()) {
-          tavernChallengeList_ = makeMutableCopy(tavernChallengeList_);
+          tavernChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(tavernChallengeList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class GCGTCTavernChallengeDataNotifyOuterClass extends com.google.p
       public Builder addAllTavernChallengeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGTCTavernChallengeDataOuterClass.GCGTCTavernChallengeData> values) {
         if (tavernChallengeListBuilder_ == null) {
-          tavernChallengeList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          tavernChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               tavernChallengeList_, values);
         } else {
           tavernChallengeListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class GCGTCTavernChallengeDataNotifyOuterClass extends com.google.p
        */
       public Builder clearTavernChallengeList() {
         if (tavernChallengeListBuilder_ == null) {
-          tavernChallengeList_ = emptyList(emu.grasscutter.net.proto.GCGTCTavernChallengeDataOuterClass.GCGTCTavernChallengeData.class);
+          tavernChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGTCTavernChallengeDataOuterClass.GCGTCTavernChallengeData.class);
         } else {
           tavernChallengeListBuilder_.clear();
         }

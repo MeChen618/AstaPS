@@ -87,7 +87,7 @@ public final class GetFairyTalesCapsuleToyLotterRspOuterClass extends com.google
       super(builder);
     }
     private GetFairyTalesCapsuleToyLotterRsp() {
-      eNPLNEAJOGN_ = emptyIntList();
+      eNPLNEAJOGN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -143,9 +143,8 @@ public final class GetFairyTalesCapsuleToyLotterRspOuterClass extends com.google
     }
 
     public static final int ENPLNEAJOGN_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList eNPLNEAJOGN_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList eNPLNEAJOGN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 ENPLNEAJOGN = 4;</code>
      * @return A list containing the eNPLNEAJOGN.
@@ -420,7 +419,7 @@ public final class GetFairyTalesCapsuleToyLotterRspOuterClass extends com.google
         retcode_ = 0;
         iJFDCHALLNK_ = 0;
         gMACNDNGBHH_ = 0;
-        eNPLNEAJOGN_ = emptyIntList();
+        eNPLNEAJOGN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -675,10 +674,10 @@ public final class GetFairyTalesCapsuleToyLotterRspOuterClass extends com.google
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList eNPLNEAJOGN_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList eNPLNEAJOGN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureENPLNEAJOGNIsMutable(int capacity) {
         if (!eNPLNEAJOGN_.isModifiable()) {
-          eNPLNEAJOGN_ = makeMutableCopy(eNPLNEAJOGN_, capacity);
+          eNPLNEAJOGN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eNPLNEAJOGN_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -753,7 +752,7 @@ public final class GetFairyTalesCapsuleToyLotterRspOuterClass extends com.google
        * @return This builder for chaining.
        */
       public Builder clearENPLNEAJOGN() {
-        eNPLNEAJOGN_ = emptyIntList();
+        eNPLNEAJOGN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

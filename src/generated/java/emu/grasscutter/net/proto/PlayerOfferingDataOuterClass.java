@@ -142,7 +142,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private PlayerOfferingData() {
-      takenLevelRewardList_ = emptyIntList();
+      takenLevelRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -317,9 +317,8 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int TAKEN_LEVEL_REWARD_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList takenLevelRewardList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList takenLevelRewardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 taken_level_reward_list = 8;</code>
      * @return A list containing the takenLevelRewardList.
@@ -740,7 +739,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         level_ = 0;
         internalGetMutableNNDCBFEDDNA().clear();
         offeringId_ = 0;
-        takenLevelRewardList_ = emptyIntList();
+        takenLevelRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         isFirstInteract_ = false;
         isNewMaxLevel_ = false;
         if (offeringPariDetailDataBuilder_ != null) {
@@ -1168,10 +1167,10 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList takenLevelRewardList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList takenLevelRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTakenLevelRewardListIsMutable(int capacity) {
         if (!takenLevelRewardList_.isModifiable()) {
-          takenLevelRewardList_ = makeMutableCopy(takenLevelRewardList_, capacity);
+          takenLevelRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(takenLevelRewardList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1246,7 +1245,7 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearTakenLevelRewardList() {
-        takenLevelRewardList_ = emptyIntList();
+        takenLevelRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

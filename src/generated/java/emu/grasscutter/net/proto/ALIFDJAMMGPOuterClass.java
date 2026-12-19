@@ -173,7 +173,7 @@ public final class ALIFDJAMMGPOuterClass extends com.google.protobuf.GeneratedFi
       mMBEPKEPAOF_ = 0;
       pMLCFGJCCAH_ = 0;
       icon_ = "";
-      lNGFENKKNEE_ = emptyList(emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP.class);
+      lNGFENKKNEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -405,8 +405,8 @@ public final class ALIFDJAMMGPOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int LNGFENKKNEE_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP> lNGFENKKNEE_ =
-        emptyList(emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP> lNGFENKKNEE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP.class);
     /**
      * <code>repeated .ALIFDJAMMGP LNGFENKKNEE = 10;</code>
      */
@@ -827,7 +827,7 @@ public final class ALIFDJAMMGPOuterClass extends com.google.protobuf.GeneratedFi
         memoryUsage_ = 0F;
         icon_ = "";
         if (lNGFENKKNEEBuilder_ == null) {
-          lNGFENKKNEE_ = emptyList(emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP.class);
+          lNGFENKKNEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP.class);
         } else {
           lNGFENKKNEE_ = null;
           lNGFENKKNEEBuilder_.clear();
@@ -914,7 +914,7 @@ public final class ALIFDJAMMGPOuterClass extends com.google.protobuf.GeneratedFi
           lNGFENKKNEE_.makeImmutable();
           result.lNGFENKKNEE_ = lNGFENKKNEE_;
         } else {
-          result.lNGFENKKNEE_ = lNGFENKKNEEBuilder_.buildProtobufList();
+          result.lNGFENKKNEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lNGFENKKNEEBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
@@ -1540,11 +1540,11 @@ public final class ALIFDJAMMGPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP> lNGFENKKNEE_ =
-          emptyList(emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP> lNGFENKKNEE_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP.class);
       private void ensureLNGFENKKNEEIsMutable() {
         if (!lNGFENKKNEE_.isModifiable()) {
-          lNGFENKKNEE_ = makeMutableCopy(lNGFENKKNEE_);
+          lNGFENKKNEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lNGFENKKNEE_);
         }
         bitField0_ |= 0x00000200;
       }
@@ -1662,7 +1662,7 @@ public final class ALIFDJAMMGPOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllLNGFENKKNEE(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP> values) {
         if (lNGFENKKNEEBuilder_ == null) {
-          lNGFENKKNEE_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          lNGFENKKNEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               lNGFENKKNEE_, values);
         } else {
           lNGFENKKNEEBuilder_.addAllMessages(values);
@@ -1678,7 +1678,7 @@ public final class ALIFDJAMMGPOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearLNGFENKKNEE() {
         if (lNGFENKKNEEBuilder_ == null) {
-          lNGFENKKNEE_ = emptyList(emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP.class);
+          lNGFENKKNEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ALIFDJAMMGPOuterClass.ALIFDJAMMGP.class);
         } else {
           lNGFENKKNEEBuilder_.clear();
         }

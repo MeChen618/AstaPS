@@ -85,7 +85,7 @@ public final class ActivityTakeAllScoreRewardRspOuterClass extends com.google.pr
       super(builder);
     }
     private ActivityTakeAllScoreRewardRsp() {
-      rewardConfigList_ = emptyIntList();
+      rewardConfigList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -108,9 +108,8 @@ public final class ActivityTakeAllScoreRewardRspOuterClass extends com.google.pr
 
     private int bitField0_;
     public static final int REWARD_CONFIG_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList rewardConfigList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList rewardConfigList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 reward_config_list = 5;</code>
      * @return A list containing the rewardConfigList.
@@ -397,7 +396,7 @@ public final class ActivityTakeAllScoreRewardRspOuterClass extends com.google.pr
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        rewardConfigList_ = emptyIntList();
+        rewardConfigList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         activityId_ = 0;
         retcode_ = 0;
         return this;
@@ -546,10 +545,10 @@ public final class ActivityTakeAllScoreRewardRspOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList rewardConfigList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList rewardConfigList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureRewardConfigListIsMutable(int capacity) {
         if (!rewardConfigList_.isModifiable()) {
-          rewardConfigList_ = makeMutableCopy(rewardConfigList_, capacity);
+          rewardConfigList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(rewardConfigList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -624,7 +623,7 @@ public final class ActivityTakeAllScoreRewardRspOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearRewardConfigList() {
-        rewardConfigList_ = emptyIntList();
+        rewardConfigList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

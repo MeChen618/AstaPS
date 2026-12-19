@@ -140,7 +140,7 @@ public final class ChatRoomUpdateNotifyOuterClass extends com.google.protobuf.Ge
     }
     private ChatRoomUpdateNotify() {
       jFDKLMCGDMI_ = "";
-      uidList_ = emptyIntList();
+      uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -269,9 +269,8 @@ public final class ChatRoomUpdateNotifyOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int UID_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList uidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList uidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 uid_list = 8;</code>
      * @return A list containing the uidList.
@@ -665,7 +664,7 @@ public final class ChatRoomUpdateNotifyOuterClass extends com.google.protobuf.Ge
         jFDKLMCGDMI_ = "";
         oFKNEHGJKDK_ = false;
         eKJHHDPCHFC_ = false;
-        uidList_ = emptyIntList();
+        uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         index_ = null;
         if (indexBuilder_ != null) {
           indexBuilder_.dispose();
@@ -1178,10 +1177,10 @@ public final class ChatRoomUpdateNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList uidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUidListIsMutable(int capacity) {
         if (!uidList_.isModifiable()) {
-          uidList_ = makeMutableCopy(uidList_, capacity);
+          uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(uidList_, capacity);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1256,7 +1255,7 @@ public final class ChatRoomUpdateNotifyOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearUidList() {
-        uidList_ = emptyIntList();
+        uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;

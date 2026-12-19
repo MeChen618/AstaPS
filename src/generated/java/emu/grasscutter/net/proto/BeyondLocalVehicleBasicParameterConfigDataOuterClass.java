@@ -219,7 +219,7 @@ public final class BeyondLocalVehicleBasicParameterConfigDataOuterClass extends 
         super(builder);
       }
       private AttachPointMoveConfigList() {
-        eBCOEJPHBLF_ = emptyList(emu.grasscutter.net.proto.BeyondLocalSingleAttachPointMoveConfigDataOuterClass.BeyondLocalSingleAttachPointMoveConfigData.class);
+        eBCOEJPHBLF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalSingleAttachPointMoveConfigDataOuterClass.BeyondLocalSingleAttachPointMoveConfigData.class);
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -242,8 +242,8 @@ public final class BeyondLocalVehicleBasicParameterConfigDataOuterClass extends 
 
       private int bitField0_;
       public static final int EBCOEJPHBLF_FIELD_NUMBER = 1;
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalSingleAttachPointMoveConfigDataOuterClass.BeyondLocalSingleAttachPointMoveConfigData> eBCOEJPHBLF_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalSingleAttachPointMoveConfigDataOuterClass.BeyondLocalSingleAttachPointMoveConfigData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalSingleAttachPointMoveConfigDataOuterClass.BeyondLocalSingleAttachPointMoveConfigData> eBCOEJPHBLF_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalSingleAttachPointMoveConfigDataOuterClass.BeyondLocalSingleAttachPointMoveConfigData.class);
       /**
        * <code>repeated .BeyondLocalSingleAttachPointMoveConfigData EBCOEJPHBLF = 1;</code>
        */
@@ -493,7 +493,7 @@ public final class BeyondLocalVehicleBasicParameterConfigDataOuterClass extends 
           super.clear();
           bitField0_ = 0;
           if (eBCOEJPHBLFBuilder_ == null) {
-            eBCOEJPHBLF_ = emptyList(emu.grasscutter.net.proto.BeyondLocalSingleAttachPointMoveConfigDataOuterClass.BeyondLocalSingleAttachPointMoveConfigData.class);
+            eBCOEJPHBLF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalSingleAttachPointMoveConfigDataOuterClass.BeyondLocalSingleAttachPointMoveConfigData.class);
           } else {
             eBCOEJPHBLF_ = null;
             eBCOEJPHBLFBuilder_.clear();
@@ -538,7 +538,7 @@ public final class BeyondLocalVehicleBasicParameterConfigDataOuterClass extends 
             eBCOEJPHBLF_.makeImmutable();
             result.eBCOEJPHBLF_ = eBCOEJPHBLF_;
           } else {
-            result.eBCOEJPHBLF_ = eBCOEJPHBLFBuilder_.buildProtobufList();
+            result.eBCOEJPHBLF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eBCOEJPHBLFBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -639,11 +639,11 @@ public final class BeyondLocalVehicleBasicParameterConfigDataOuterClass extends 
         }
         private int bitField0_;
 
-        private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalSingleAttachPointMoveConfigDataOuterClass.BeyondLocalSingleAttachPointMoveConfigData> eBCOEJPHBLF_ =
-            emptyList(emu.grasscutter.net.proto.BeyondLocalSingleAttachPointMoveConfigDataOuterClass.BeyondLocalSingleAttachPointMoveConfigData.class);
+        private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalSingleAttachPointMoveConfigDataOuterClass.BeyondLocalSingleAttachPointMoveConfigData> eBCOEJPHBLF_ =
+            emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalSingleAttachPointMoveConfigDataOuterClass.BeyondLocalSingleAttachPointMoveConfigData.class);
         private void ensureEBCOEJPHBLFIsMutable() {
           if (!eBCOEJPHBLF_.isModifiable()) {
-            eBCOEJPHBLF_ = makeMutableCopy(eBCOEJPHBLF_);
+            eBCOEJPHBLF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eBCOEJPHBLF_);
           }
           bitField0_ |= 0x00000001;
         }
@@ -761,7 +761,7 @@ public final class BeyondLocalVehicleBasicParameterConfigDataOuterClass extends 
         public Builder addAllEBCOEJPHBLF(
             java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalSingleAttachPointMoveConfigDataOuterClass.BeyondLocalSingleAttachPointMoveConfigData> values) {
           if (eBCOEJPHBLFBuilder_ == null) {
-            eBCOEJPHBLF_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+            eBCOEJPHBLF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
                 eBCOEJPHBLF_, values);
           } else {
             eBCOEJPHBLFBuilder_.addAllMessages(values);
@@ -777,7 +777,7 @@ public final class BeyondLocalVehicleBasicParameterConfigDataOuterClass extends 
          */
         public Builder clearEBCOEJPHBLF() {
           if (eBCOEJPHBLFBuilder_ == null) {
-            eBCOEJPHBLF_ = emptyList(emu.grasscutter.net.proto.BeyondLocalSingleAttachPointMoveConfigDataOuterClass.BeyondLocalSingleAttachPointMoveConfigData.class);
+            eBCOEJPHBLF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalSingleAttachPointMoveConfigDataOuterClass.BeyondLocalSingleAttachPointMoveConfigData.class);
           } else {
             eBCOEJPHBLFBuilder_.clear();
           }

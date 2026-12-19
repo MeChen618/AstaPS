@@ -76,7 +76,7 @@ public final class BeyondClientEnvironmentLightInfoConfigOuterClass extends com.
       super(builder);
     }
     private BeyondClientEnvironmentLightInfoConfig() {
-      lightTemplateReference_ = emptyList(emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.class);
+      lightTemplateReference_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondClientEnvironmentLightInfoConfigOuterClass extends com.
 
     private int bitField0_;
     public static final int LIGHT_TEMPLATE_REFERENCE_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig> lightTemplateReference_ =
-        emptyList(emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig> lightTemplateReference_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.class);
     /**
      * <code>repeated .BeyondConfigReferenceConfig light_template_reference = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondClientEnvironmentLightInfoConfigOuterClass extends com.
         super.clear();
         bitField0_ = 0;
         if (lightTemplateReferenceBuilder_ == null) {
-          lightTemplateReference_ = emptyList(emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.class);
+          lightTemplateReference_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.class);
         } else {
           lightTemplateReference_ = null;
           lightTemplateReferenceBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondClientEnvironmentLightInfoConfigOuterClass extends com.
           lightTemplateReference_.makeImmutable();
           result.lightTemplateReference_ = lightTemplateReference_;
         } else {
-          result.lightTemplateReference_ = lightTemplateReferenceBuilder_.buildProtobufList();
+          result.lightTemplateReference_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lightTemplateReferenceBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondClientEnvironmentLightInfoConfigOuterClass extends com.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig> lightTemplateReference_ =
-          emptyList(emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig> lightTemplateReference_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.class);
       private void ensureLightTemplateReferenceIsMutable() {
         if (!lightTemplateReference_.isModifiable()) {
-          lightTemplateReference_ = makeMutableCopy(lightTemplateReference_);
+          lightTemplateReference_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lightTemplateReference_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondClientEnvironmentLightInfoConfigOuterClass extends com.
       public Builder addAllLightTemplateReference(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig> values) {
         if (lightTemplateReferenceBuilder_ == null) {
-          lightTemplateReference_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          lightTemplateReference_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               lightTemplateReference_, values);
         } else {
           lightTemplateReferenceBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondClientEnvironmentLightInfoConfigOuterClass extends com.
        */
       public Builder clearLightTemplateReference() {
         if (lightTemplateReferenceBuilder_ == null) {
-          lightTemplateReference_ = emptyList(emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.class);
+          lightTemplateReference_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondConfigReferenceConfigOuterClass.BeyondConfigReferenceConfig.class);
         } else {
           lightTemplateReferenceBuilder_.clear();
         }

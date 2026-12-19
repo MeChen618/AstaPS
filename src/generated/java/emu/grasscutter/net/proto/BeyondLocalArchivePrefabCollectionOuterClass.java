@@ -76,7 +76,7 @@ public final class BeyondLocalArchivePrefabCollectionOuterClass extends com.goog
       super(builder);
     }
     private BeyondLocalArchivePrefabCollection() {
-      prefabList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalPrefabDataOuterClass.BeyondLocalPrefabData.class);
+      prefabList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPrefabDataOuterClass.BeyondLocalPrefabData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalArchivePrefabCollectionOuterClass extends com.goog
 
     private int bitField0_;
     public static final int PREFAB_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalPrefabDataOuterClass.BeyondLocalPrefabData> prefabList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalPrefabDataOuterClass.BeyondLocalPrefabData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalPrefabDataOuterClass.BeyondLocalPrefabData> prefabList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPrefabDataOuterClass.BeyondLocalPrefabData.class);
     /**
      * <code>repeated .BeyondLocalPrefabData prefab_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalArchivePrefabCollectionOuterClass extends com.goog
         super.clear();
         bitField0_ = 0;
         if (prefabListBuilder_ == null) {
-          prefabList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalPrefabDataOuterClass.BeyondLocalPrefabData.class);
+          prefabList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPrefabDataOuterClass.BeyondLocalPrefabData.class);
         } else {
           prefabList_ = null;
           prefabListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalArchivePrefabCollectionOuterClass extends com.goog
           prefabList_.makeImmutable();
           result.prefabList_ = prefabList_;
         } else {
-          result.prefabList_ = prefabListBuilder_.buildProtobufList();
+          result.prefabList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(prefabListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalArchivePrefabCollectionOuterClass extends com.goog
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalPrefabDataOuterClass.BeyondLocalPrefabData> prefabList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalPrefabDataOuterClass.BeyondLocalPrefabData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalPrefabDataOuterClass.BeyondLocalPrefabData> prefabList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPrefabDataOuterClass.BeyondLocalPrefabData.class);
       private void ensurePrefabListIsMutable() {
         if (!prefabList_.isModifiable()) {
-          prefabList_ = makeMutableCopy(prefabList_);
+          prefabList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(prefabList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalArchivePrefabCollectionOuterClass extends com.goog
       public Builder addAllPrefabList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalPrefabDataOuterClass.BeyondLocalPrefabData> values) {
         if (prefabListBuilder_ == null) {
-          prefabList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          prefabList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               prefabList_, values);
         } else {
           prefabListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalArchivePrefabCollectionOuterClass extends com.goog
        */
       public Builder clearPrefabList() {
         if (prefabListBuilder_ == null) {
-          prefabList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalPrefabDataOuterClass.BeyondLocalPrefabData.class);
+          prefabList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPrefabDataOuterClass.BeyondLocalPrefabData.class);
         } else {
           prefabListBuilder_.clear();
         }

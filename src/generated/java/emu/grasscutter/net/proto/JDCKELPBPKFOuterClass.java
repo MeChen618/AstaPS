@@ -121,7 +121,7 @@ public final class JDCKELPBPKFOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private JDCKELPBPKF() {
-      jAPIKILNBGI_ = emptyList(emu.grasscutter.net.proto.InstructionParamMatchInfoOuterClass.InstructionParamMatchInfo.class);
+      jAPIKILNBGI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamMatchInfoOuterClass.InstructionParamMatchInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -178,8 +178,8 @@ public final class JDCKELPBPKFOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int JAPIKILNBGI_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionParamMatchInfoOuterClass.InstructionParamMatchInfo> jAPIKILNBGI_ =
-        emptyList(emu.grasscutter.net.proto.InstructionParamMatchInfoOuterClass.InstructionParamMatchInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionParamMatchInfoOuterClass.InstructionParamMatchInfo> jAPIKILNBGI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamMatchInfoOuterClass.InstructionParamMatchInfo.class);
     /**
      * <code>repeated .InstructionParamMatchInfo JAPIKILNBGI = 2;</code>
      */
@@ -559,7 +559,7 @@ public final class JDCKELPBPKFOuterClass extends com.google.protobuf.GeneratedFi
           aDBDOALEKAHBuilder_ = null;
         }
         if (jAPIKILNBGIBuilder_ == null) {
-          jAPIKILNBGI_ = emptyList(emu.grasscutter.net.proto.InstructionParamMatchInfoOuterClass.InstructionParamMatchInfo.class);
+          jAPIKILNBGI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamMatchInfoOuterClass.InstructionParamMatchInfo.class);
         } else {
           jAPIKILNBGI_ = null;
           jAPIKILNBGIBuilder_.clear();
@@ -632,7 +632,7 @@ public final class JDCKELPBPKFOuterClass extends com.google.protobuf.GeneratedFi
           jAPIKILNBGI_.makeImmutable();
           result.jAPIKILNBGI_ = jAPIKILNBGI_;
         } else {
-          result.jAPIKILNBGI_ = jAPIKILNBGIBuilder_.buildProtobufList();
+          result.jAPIKILNBGI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(jAPIKILNBGIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -882,11 +882,11 @@ public final class JDCKELPBPKFOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionParamMatchInfoOuterClass.InstructionParamMatchInfo> jAPIKILNBGI_ =
-          emptyList(emu.grasscutter.net.proto.InstructionParamMatchInfoOuterClass.InstructionParamMatchInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionParamMatchInfoOuterClass.InstructionParamMatchInfo> jAPIKILNBGI_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamMatchInfoOuterClass.InstructionParamMatchInfo.class);
       private void ensureJAPIKILNBGIIsMutable() {
         if (!jAPIKILNBGI_.isModifiable()) {
-          jAPIKILNBGI_ = makeMutableCopy(jAPIKILNBGI_);
+          jAPIKILNBGI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(jAPIKILNBGI_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1004,7 +1004,7 @@ public final class JDCKELPBPKFOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllJAPIKILNBGI(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InstructionParamMatchInfoOuterClass.InstructionParamMatchInfo> values) {
         if (jAPIKILNBGIBuilder_ == null) {
-          jAPIKILNBGI_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          jAPIKILNBGI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               jAPIKILNBGI_, values);
         } else {
           jAPIKILNBGIBuilder_.addAllMessages(values);
@@ -1020,7 +1020,7 @@ public final class JDCKELPBPKFOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearJAPIKILNBGI() {
         if (jAPIKILNBGIBuilder_ == null) {
-          jAPIKILNBGI_ = emptyList(emu.grasscutter.net.proto.InstructionParamMatchInfoOuterClass.InstructionParamMatchInfo.class);
+          jAPIKILNBGI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamMatchInfoOuterClass.InstructionParamMatchInfo.class);
         } else {
           jAPIKILNBGIBuilder_.clear();
         }

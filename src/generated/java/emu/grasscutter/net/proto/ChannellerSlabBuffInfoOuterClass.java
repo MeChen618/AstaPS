@@ -123,8 +123,8 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
       super(builder);
     }
     private ChannellerSlabBuffInfo() {
-      buffIdList_ = emptyIntList();
-      assistInfoList_ = emptyList(emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo.class);
+      buffIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      assistInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -147,9 +147,8 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
 
     private int bitField0_;
     public static final int BUFF_ID_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList buffIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList buffIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 buff_id_list = 1;</code>
      * @return A list containing the buffIdList.
@@ -245,8 +244,8 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
     }
 
     public static final int ASSIST_INFO_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo> assistInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo> assistInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo.class);
     /**
      * <code>repeated .ChannellerSlabAssistInfo assist_info_list = 4;</code>
      */
@@ -563,7 +562,7 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        buffIdList_ = emptyIntList();
+        buffIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         cFELFKMBEAP_ = null;
         if (cFELFKMBEAPBuilder_ != null) {
           cFELFKMBEAPBuilder_.dispose();
@@ -575,7 +574,7 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
           oEHFEPLNEJABuilder_ = null;
         }
         if (assistInfoListBuilder_ == null) {
-          assistInfoList_ = emptyList(emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo.class);
+          assistInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo.class);
         } else {
           assistInfoList_ = null;
           assistInfoListBuilder_.clear();
@@ -636,7 +635,7 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
           assistInfoList_.makeImmutable();
           result.assistInfoList_ = assistInfoList_;
         } else {
-          result.assistInfoList_ = assistInfoListBuilder_.buildProtobufList();
+          result.assistInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(assistInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -779,10 +778,10 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList buffIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList buffIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureBuffIdListIsMutable(int capacity) {
         if (!buffIdList_.isModifiable()) {
-          buffIdList_ = makeMutableCopy(buffIdList_, capacity);
+          buffIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(buffIdList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -857,7 +856,7 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearBuffIdList() {
-        buffIdList_ = emptyIntList();
+        buffIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
@@ -1119,11 +1118,11 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
         bitField0_ |= 0x00000002;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo> assistInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo> assistInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo.class);
       private void ensureAssistInfoListIsMutable() {
         if (!assistInfoList_.isModifiable()) {
-          assistInfoList_ = makeMutableCopy(assistInfoList_);
+          assistInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(assistInfoList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1241,7 +1240,7 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
       public Builder addAllAssistInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo> values) {
         if (assistInfoListBuilder_ == null) {
-          assistInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          assistInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               assistInfoList_, values);
         } else {
           assistInfoListBuilder_.addAllMessages(values);
@@ -1257,7 +1256,7 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
        */
       public Builder clearAssistInfoList() {
         if (assistInfoListBuilder_ == null) {
-          assistInfoList_ = emptyList(emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo.class);
+          assistInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo.class);
         } else {
           assistInfoListBuilder_.clear();
         }

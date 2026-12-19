@@ -76,7 +76,7 @@ public final class BeyondLocalArchiveCameraCollectionOuterClass extends com.goog
       super(builder);
     }
     private BeyondLocalArchiveCameraCollection() {
-      cameraList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalCameraDataOuterClass.BeyondLocalCameraData.class);
+      cameraList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalCameraDataOuterClass.BeyondLocalCameraData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalArchiveCameraCollectionOuterClass extends com.goog
 
     private int bitField0_;
     public static final int CAMERA_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalCameraDataOuterClass.BeyondLocalCameraData> cameraList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalCameraDataOuterClass.BeyondLocalCameraData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalCameraDataOuterClass.BeyondLocalCameraData> cameraList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalCameraDataOuterClass.BeyondLocalCameraData.class);
     /**
      * <code>repeated .BeyondLocalCameraData camera_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalArchiveCameraCollectionOuterClass extends com.goog
         super.clear();
         bitField0_ = 0;
         if (cameraListBuilder_ == null) {
-          cameraList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalCameraDataOuterClass.BeyondLocalCameraData.class);
+          cameraList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalCameraDataOuterClass.BeyondLocalCameraData.class);
         } else {
           cameraList_ = null;
           cameraListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveCameraCollectionOuterClass extends com.goog
           cameraList_.makeImmutable();
           result.cameraList_ = cameraList_;
         } else {
-          result.cameraList_ = cameraListBuilder_.buildProtobufList();
+          result.cameraList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cameraListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalArchiveCameraCollectionOuterClass extends com.goog
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalCameraDataOuterClass.BeyondLocalCameraData> cameraList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalCameraDataOuterClass.BeyondLocalCameraData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalCameraDataOuterClass.BeyondLocalCameraData> cameraList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalCameraDataOuterClass.BeyondLocalCameraData.class);
       private void ensureCameraListIsMutable() {
         if (!cameraList_.isModifiable()) {
-          cameraList_ = makeMutableCopy(cameraList_);
+          cameraList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cameraList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalArchiveCameraCollectionOuterClass extends com.goog
       public Builder addAllCameraList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalCameraDataOuterClass.BeyondLocalCameraData> values) {
         if (cameraListBuilder_ == null) {
-          cameraList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          cameraList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               cameraList_, values);
         } else {
           cameraListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalArchiveCameraCollectionOuterClass extends com.goog
        */
       public Builder clearCameraList() {
         if (cameraListBuilder_ == null) {
-          cameraList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalCameraDataOuterClass.BeyondLocalCameraData.class);
+          cameraList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalCameraDataOuterClass.BeyondLocalCameraData.class);
         } else {
           cameraListBuilder_.clear();
         }

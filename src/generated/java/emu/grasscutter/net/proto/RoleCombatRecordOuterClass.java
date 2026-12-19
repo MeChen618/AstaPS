@@ -250,12 +250,12 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private RoleCombatRecord() {
-      starRoundIdList_ = emptyIntList();
-      fKOOIFDMFGB_ = emptyIntList();
-      mNGKMGECOFB_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
-      aDBMFENBNGB_ = emptyIntList();
-      finishedLevelList_ = emptyList(emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo.class);
-      roundAvatarInfoList_ = emptyList(emu.grasscutter.net.proto.RoleCombatRoundAvatarInfoOuterClass.RoleCombatRoundAvatarInfo.class);
+      starRoundIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      fKOOIFDMFGB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      mNGKMGECOFB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      aDBMFENBNGB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      finishedLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo.class);
+      roundAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatRoundAvatarInfoOuterClass.RoleCombatRoundAvatarInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -278,9 +278,8 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
 
     private int bitField0_;
     public static final int STAR_ROUND_ID_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList starRoundIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList starRoundIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 star_round_id_list = 2;</code>
      * @return A list containing the starRoundIdList.
@@ -342,9 +341,8 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int FKOOIFDMFGB_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fKOOIFDMFGB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fKOOIFDMFGB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 FKOOIFDMFGB = 4;</code>
      * @return A list containing the fKOOIFDMFGB.
@@ -406,8 +404,8 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int MNGKMGECOFB_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> mNGKMGECOFB_ =
-        emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> mNGKMGECOFB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     /**
      * <code>repeated .Uint32Pair MNGKMGECOFB = 6;</code>
      */
@@ -457,9 +455,8 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int ADBMFENBNGB_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aDBMFENBNGB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList aDBMFENBNGB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 ADBMFENBNGB = 7;</code>
      * @return A list containing the aDBMFENBNGB.
@@ -487,8 +484,8 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
     private int aDBMFENBNGBMemoizedSerializedSize = -1;
 
     public static final int FINISHED_LEVEL_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo> finishedLevelList_ =
-        emptyList(emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo> finishedLevelList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo.class);
     /**
      * <code>repeated .RoleCombatFinishedLevelInfo finished_level_list = 8;</code>
      */
@@ -594,8 +591,8 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int ROUND_AVATAR_INFO_LIST_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatRoundAvatarInfoOuterClass.RoleCombatRoundAvatarInfo> roundAvatarInfoList_ =
-        emptyList(emu.grasscutter.net.proto.RoleCombatRoundAvatarInfoOuterClass.RoleCombatRoundAvatarInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatRoundAvatarInfoOuterClass.RoleCombatRoundAvatarInfo> roundAvatarInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatRoundAvatarInfoOuterClass.RoleCombatRoundAvatarInfo.class);
     /**
      * <code>repeated .RoleCombatRoundAvatarInfo round_avatar_info_list = 12;</code>
      */
@@ -1105,28 +1102,28 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        starRoundIdList_ = emptyIntList();
+        starRoundIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         pCLPBBABDKC_ = null;
         if (pCLPBBABDKCBuilder_ != null) {
           pCLPBBABDKCBuilder_.dispose();
           pCLPBBABDKCBuilder_ = null;
         }
-        fKOOIFDMFGB_ = emptyIntList();
+        fKOOIFDMFGB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         kFINMOFAKFF_ = null;
         if (kFINMOFAKFFBuilder_ != null) {
           kFINMOFAKFFBuilder_.dispose();
           kFINMOFAKFFBuilder_ = null;
         }
         if (mNGKMGECOFBBuilder_ == null) {
-          mNGKMGECOFB_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          mNGKMGECOFB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           mNGKMGECOFB_ = null;
           mNGKMGECOFBBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000020);;
-        aDBMFENBNGB_ = emptyIntList();
+        aDBMFENBNGB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (finishedLevelListBuilder_ == null) {
-          finishedLevelList_ = emptyList(emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo.class);
+          finishedLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo.class);
         } else {
           finishedLevelList_ = null;
           finishedLevelListBuilder_.clear();
@@ -1140,7 +1137,7 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
         totalCostTime_ = 0;
         difficultyId_ = 0;
         if (roundAvatarInfoListBuilder_ == null) {
-          roundAvatarInfoList_ = emptyList(emu.grasscutter.net.proto.RoleCombatRoundAvatarInfoOuterClass.RoleCombatRoundAvatarInfo.class);
+          roundAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatRoundAvatarInfoOuterClass.RoleCombatRoundAvatarInfo.class);
         } else {
           roundAvatarInfoList_ = null;
           roundAvatarInfoListBuilder_.clear();
@@ -1214,7 +1211,7 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
           mNGKMGECOFB_.makeImmutable();
           result.mNGKMGECOFB_ = mNGKMGECOFB_;
         } else {
-          result.mNGKMGECOFB_ = mNGKMGECOFBBuilder_.buildProtobufList();
+          result.mNGKMGECOFB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mNGKMGECOFBBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -1226,7 +1223,7 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
           finishedLevelList_.makeImmutable();
           result.finishedLevelList_ = finishedLevelList_;
         } else {
-          result.finishedLevelList_ = finishedLevelListBuilder_.buildProtobufList();
+          result.finishedLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(finishedLevelListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -1242,7 +1239,7 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
           roundAvatarInfoList_.makeImmutable();
           result.roundAvatarInfoList_ = roundAvatarInfoList_;
         } else {
-          result.roundAvatarInfoList_ = roundAvatarInfoListBuilder_.buildProtobufList();
+          result.roundAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(roundAvatarInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
@@ -1584,10 +1581,10 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList starRoundIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList starRoundIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureStarRoundIdListIsMutable(int capacity) {
         if (!starRoundIdList_.isModifiable()) {
-          starRoundIdList_ = makeMutableCopy(starRoundIdList_, capacity);
+          starRoundIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(starRoundIdList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1662,7 +1659,7 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearStarRoundIdList() {
-        starRoundIdList_ = emptyIntList();
+        starRoundIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
@@ -1796,10 +1793,10 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.IntList fKOOIFDMFGB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fKOOIFDMFGB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFKOOIFDMFGBIsMutable(int capacity) {
         if (!fKOOIFDMFGB_.isModifiable()) {
-          fKOOIFDMFGB_ = makeMutableCopy(fKOOIFDMFGB_, capacity);
+          fKOOIFDMFGB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fKOOIFDMFGB_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1874,7 +1871,7 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearFKOOIFDMFGB() {
-        fKOOIFDMFGB_ = emptyIntList();
+        fKOOIFDMFGB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
@@ -2008,11 +2005,11 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
         bitField0_ |= 0x00000002;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> mNGKMGECOFB_ =
-          emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> mNGKMGECOFB_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       private void ensureMNGKMGECOFBIsMutable() {
         if (!mNGKMGECOFB_.isModifiable()) {
-          mNGKMGECOFB_ = makeMutableCopy(mNGKMGECOFB_);
+          mNGKMGECOFB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mNGKMGECOFB_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -2130,7 +2127,7 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
       public Builder addAllMNGKMGECOFB(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
         if (mNGKMGECOFBBuilder_ == null) {
-          mNGKMGECOFB_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          mNGKMGECOFB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               mNGKMGECOFB_, values);
         } else {
           mNGKMGECOFBBuilder_.addAllMessages(values);
@@ -2146,7 +2143,7 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearMNGKMGECOFB() {
         if (mNGKMGECOFBBuilder_ == null) {
-          mNGKMGECOFB_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          mNGKMGECOFB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           mNGKMGECOFBBuilder_.clear();
         }
@@ -2242,10 +2239,10 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
         return mNGKMGECOFBBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList aDBMFENBNGB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList aDBMFENBNGB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureADBMFENBNGBIsMutable(int capacity) {
         if (!aDBMFENBNGB_.isModifiable()) {
-          aDBMFENBNGB_ = makeMutableCopy(aDBMFENBNGB_, capacity);
+          aDBMFENBNGB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aDBMFENBNGB_, capacity);
         }
         bitField0_ |= 0x00000040;
       }
@@ -2320,17 +2317,17 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearADBMFENBNGB() {
-        aDBMFENBNGB_ = emptyIntList();
+        aDBMFENBNGB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo> finishedLevelList_ =
-          emptyList(emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo> finishedLevelList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo.class);
       private void ensureFinishedLevelListIsMutable() {
         if (!finishedLevelList_.isModifiable()) {
-          finishedLevelList_ = makeMutableCopy(finishedLevelList_);
+          finishedLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(finishedLevelList_);
         }
         bitField0_ |= 0x00000080;
       }
@@ -2448,7 +2445,7 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
       public Builder addAllFinishedLevelList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo> values) {
         if (finishedLevelListBuilder_ == null) {
-          finishedLevelList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          finishedLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               finishedLevelList_, values);
         } else {
           finishedLevelListBuilder_.addAllMessages(values);
@@ -2464,7 +2461,7 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearFinishedLevelList() {
         if (finishedLevelListBuilder_ == null) {
-          finishedLevelList_ = emptyList(emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo.class);
+          finishedLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatFinishedLevelInfoOuterClass.RoleCombatFinishedLevelInfo.class);
         } else {
           finishedLevelListBuilder_.clear();
         }
@@ -2752,11 +2749,11 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatRoundAvatarInfoOuterClass.RoleCombatRoundAvatarInfo> roundAvatarInfoList_ =
-          emptyList(emu.grasscutter.net.proto.RoleCombatRoundAvatarInfoOuterClass.RoleCombatRoundAvatarInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatRoundAvatarInfoOuterClass.RoleCombatRoundAvatarInfo> roundAvatarInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatRoundAvatarInfoOuterClass.RoleCombatRoundAvatarInfo.class);
       private void ensureRoundAvatarInfoListIsMutable() {
         if (!roundAvatarInfoList_.isModifiable()) {
-          roundAvatarInfoList_ = makeMutableCopy(roundAvatarInfoList_);
+          roundAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(roundAvatarInfoList_);
         }
         bitField0_ |= 0x00000400;
       }
@@ -2874,7 +2871,7 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
       public Builder addAllRoundAvatarInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RoleCombatRoundAvatarInfoOuterClass.RoleCombatRoundAvatarInfo> values) {
         if (roundAvatarInfoListBuilder_ == null) {
-          roundAvatarInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          roundAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               roundAvatarInfoList_, values);
         } else {
           roundAvatarInfoListBuilder_.addAllMessages(values);
@@ -2890,7 +2887,7 @@ public final class RoleCombatRecordOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearRoundAvatarInfoList() {
         if (roundAvatarInfoListBuilder_ == null) {
-          roundAvatarInfoList_ = emptyList(emu.grasscutter.net.proto.RoleCombatRoundAvatarInfoOuterClass.RoleCombatRoundAvatarInfo.class);
+          roundAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatRoundAvatarInfoOuterClass.RoleCombatRoundAvatarInfo.class);
         } else {
           roundAvatarInfoListBuilder_.clear();
         }

@@ -102,7 +102,7 @@ public final class InBattleIrodoriChessInfoOuterClass extends com.google.protobu
       super(builder);
     }
     private InBattleIrodoriChessInfo() {
-      selectedCardIdList_ = emptyIntList();
+      selectedCardIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -181,9 +181,8 @@ public final class InBattleIrodoriChessInfoOuterClass extends com.google.protobu
     }
 
     public static final int SELECTED_CARD_ID_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList selectedCardIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList selectedCardIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 selected_card_id_list = 4;</code>
      * @return A list containing the selectedCardIdList.
@@ -495,7 +494,7 @@ public final class InBattleIrodoriChessInfoOuterClass extends com.google.protobu
           mysteryInfoBuilder_.dispose();
           mysteryInfoBuilder_ = null;
         }
-        selectedCardIdList_ = emptyIntList();
+        selectedCardIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         settleScore_ = 0;
         return this;
       }
@@ -860,10 +859,10 @@ public final class InBattleIrodoriChessInfoOuterClass extends com.google.protobu
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.IntList selectedCardIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList selectedCardIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSelectedCardIdListIsMutable(int capacity) {
         if (!selectedCardIdList_.isModifiable()) {
-          selectedCardIdList_ = makeMutableCopy(selectedCardIdList_, capacity);
+          selectedCardIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(selectedCardIdList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -938,7 +937,7 @@ public final class InBattleIrodoriChessInfoOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearSelectedCardIdList() {
-        selectedCardIdList_ = emptyIntList();
+        selectedCardIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

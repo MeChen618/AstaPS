@@ -101,7 +101,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
       super(builder);
     }
     private HomeAvatarRewardEventNotify() {
-      pendingList_ = emptyList(emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.class);
+      pendingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -124,8 +124,8 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
 
     private int bitField0_;
     public static final int PENDING_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo> pendingList_ =
-        emptyList(emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo> pendingList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.class);
     /**
      * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
      */
@@ -459,7 +459,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         super.clear();
         bitField0_ = 0;
         if (pendingListBuilder_ == null) {
-          pendingList_ = emptyList(emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.class);
+          pendingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.class);
         } else {
           pendingList_ = null;
           pendingListBuilder_.clear();
@@ -516,7 +516,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
           pendingList_.makeImmutable();
           result.pendingList_ = pendingList_;
         } else {
-          result.pendingList_ = pendingListBuilder_.buildProtobufList();
+          result.pendingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pendingListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -636,11 +636,11 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo> pendingList_ =
-          emptyList(emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo> pendingList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.class);
       private void ensurePendingListIsMutable() {
         if (!pendingList_.isModifiable()) {
-          pendingList_ = makeMutableCopy(pendingList_);
+          pendingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pendingList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -758,7 +758,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
       public Builder addAllPendingList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo> values) {
         if (pendingListBuilder_ == null) {
-          pendingList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          pendingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               pendingList_, values);
         } else {
           pendingListBuilder_.addAllMessages(values);
@@ -774,7 +774,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
        */
       public Builder clearPendingList() {
         if (pendingListBuilder_ == null) {
-          pendingList_ = emptyList(emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.class);
+          pendingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.class);
         } else {
           pendingListBuilder_.clear();
         }

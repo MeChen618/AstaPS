@@ -181,7 +181,7 @@ public final class AbilityMetaModifierChangeOuterClass extends com.google.protob
     }
     private AbilityMetaModifierChange() {
       action_ = 0;
-      properties_ = emptyList(emu.grasscutter.net.proto.ModifierPropertyOuterClass.ModifierProperty.class);
+      properties_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ModifierPropertyOuterClass.ModifierProperty.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -322,8 +322,8 @@ public final class AbilityMetaModifierChangeOuterClass extends com.google.protob
     }
 
     public static final int PROPERTIES_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ModifierPropertyOuterClass.ModifierProperty> properties_ =
-        emptyList(emu.grasscutter.net.proto.ModifierPropertyOuterClass.ModifierProperty.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ModifierPropertyOuterClass.ModifierProperty> properties_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ModifierPropertyOuterClass.ModifierProperty.class);
     /**
      * <code>repeated .ModifierProperty properties = 11;</code>
      */
@@ -836,7 +836,7 @@ public final class AbilityMetaModifierChangeOuterClass extends com.google.protob
         mLAPJHIBHFN_ = false;
         gBJNFHEDHMM_ = 0L;
         if (propertiesBuilder_ == null) {
-          properties_ = emptyList(emu.grasscutter.net.proto.ModifierPropertyOuterClass.ModifierProperty.class);
+          properties_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ModifierPropertyOuterClass.ModifierProperty.class);
         } else {
           properties_ = null;
           propertiesBuilder_.clear();
@@ -939,7 +939,7 @@ public final class AbilityMetaModifierChangeOuterClass extends com.google.protob
           properties_.makeImmutable();
           result.properties_ = properties_;
         } else {
-          result.properties_ = propertiesBuilder_.buildProtobufList();
+          result.properties_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(propertiesBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
@@ -1513,11 +1513,11 @@ public final class AbilityMetaModifierChangeOuterClass extends com.google.protob
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ModifierPropertyOuterClass.ModifierProperty> properties_ =
-          emptyList(emu.grasscutter.net.proto.ModifierPropertyOuterClass.ModifierProperty.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ModifierPropertyOuterClass.ModifierProperty> properties_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ModifierPropertyOuterClass.ModifierProperty.class);
       private void ensurePropertiesIsMutable() {
         if (!properties_.isModifiable()) {
-          properties_ = makeMutableCopy(properties_);
+          properties_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(properties_);
         }
         bitField0_ |= 0x00000400;
       }
@@ -1635,7 +1635,7 @@ public final class AbilityMetaModifierChangeOuterClass extends com.google.protob
       public Builder addAllProperties(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ModifierPropertyOuterClass.ModifierProperty> values) {
         if (propertiesBuilder_ == null) {
-          properties_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          properties_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               properties_, values);
         } else {
           propertiesBuilder_.addAllMessages(values);
@@ -1651,7 +1651,7 @@ public final class AbilityMetaModifierChangeOuterClass extends com.google.protob
        */
       public Builder clearProperties() {
         if (propertiesBuilder_ == null) {
-          properties_ = emptyList(emu.grasscutter.net.proto.ModifierPropertyOuterClass.ModifierProperty.class);
+          properties_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ModifierPropertyOuterClass.ModifierProperty.class);
         } else {
           propertiesBuilder_.clear();
         }

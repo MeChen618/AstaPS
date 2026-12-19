@@ -76,7 +76,7 @@ public final class BeyondLocalArchiveTagCollectionOuterClass extends com.google.
       super(builder);
     }
     private BeyondLocalArchiveTagCollection() {
-      eDOCPIGLDJJ_ = emptyList(emu.grasscutter.net.proto.NPNONGIDDEPOuterClass.NPNONGIDDEP.class);
+      eDOCPIGLDJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NPNONGIDDEPOuterClass.NPNONGIDDEP.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalArchiveTagCollectionOuterClass extends com.google.
 
     private int bitField0_;
     public static final int EDOCPIGLDJJ_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.NPNONGIDDEPOuterClass.NPNONGIDDEP> eDOCPIGLDJJ_ =
-        emptyList(emu.grasscutter.net.proto.NPNONGIDDEPOuterClass.NPNONGIDDEP.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.NPNONGIDDEPOuterClass.NPNONGIDDEP> eDOCPIGLDJJ_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NPNONGIDDEPOuterClass.NPNONGIDDEP.class);
     /**
      * <code>repeated .NPNONGIDDEP EDOCPIGLDJJ = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalArchiveTagCollectionOuterClass extends com.google.
         super.clear();
         bitField0_ = 0;
         if (eDOCPIGLDJJBuilder_ == null) {
-          eDOCPIGLDJJ_ = emptyList(emu.grasscutter.net.proto.NPNONGIDDEPOuterClass.NPNONGIDDEP.class);
+          eDOCPIGLDJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NPNONGIDDEPOuterClass.NPNONGIDDEP.class);
         } else {
           eDOCPIGLDJJ_ = null;
           eDOCPIGLDJJBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveTagCollectionOuterClass extends com.google.
           eDOCPIGLDJJ_.makeImmutable();
           result.eDOCPIGLDJJ_ = eDOCPIGLDJJ_;
         } else {
-          result.eDOCPIGLDJJ_ = eDOCPIGLDJJBuilder_.buildProtobufList();
+          result.eDOCPIGLDJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eDOCPIGLDJJBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalArchiveTagCollectionOuterClass extends com.google.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.NPNONGIDDEPOuterClass.NPNONGIDDEP> eDOCPIGLDJJ_ =
-          emptyList(emu.grasscutter.net.proto.NPNONGIDDEPOuterClass.NPNONGIDDEP.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.NPNONGIDDEPOuterClass.NPNONGIDDEP> eDOCPIGLDJJ_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NPNONGIDDEPOuterClass.NPNONGIDDEP.class);
       private void ensureEDOCPIGLDJJIsMutable() {
         if (!eDOCPIGLDJJ_.isModifiable()) {
-          eDOCPIGLDJJ_ = makeMutableCopy(eDOCPIGLDJJ_);
+          eDOCPIGLDJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eDOCPIGLDJJ_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalArchiveTagCollectionOuterClass extends com.google.
       public Builder addAllEDOCPIGLDJJ(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.NPNONGIDDEPOuterClass.NPNONGIDDEP> values) {
         if (eDOCPIGLDJJBuilder_ == null) {
-          eDOCPIGLDJJ_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          eDOCPIGLDJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               eDOCPIGLDJJ_, values);
         } else {
           eDOCPIGLDJJBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalArchiveTagCollectionOuterClass extends com.google.
        */
       public Builder clearEDOCPIGLDJJ() {
         if (eDOCPIGLDJJBuilder_ == null) {
-          eDOCPIGLDJJ_ = emptyList(emu.grasscutter.net.proto.NPNONGIDDEPOuterClass.NPNONGIDDEP.class);
+          eDOCPIGLDJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NPNONGIDDEPOuterClass.NPNONGIDDEP.class);
         } else {
           eDOCPIGLDJJBuilder_.clear();
         }

@@ -152,10 +152,10 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
       super(builder);
     }
     private FungusTrainingProgressDetail() {
-      monsterDetailList_ = emptyList(emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail.class);
-      mPLMENKDOGM_ = emptyIntList();
-      pHOGOGHEJPK_ = emptyIntList();
-      monsterPoolPreviewList_ = emptyList(emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail.class);
+      monsterDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail.class);
+      mPLMENKDOGM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      pHOGOGHEJPK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      monsterPoolPreviewList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -200,8 +200,8 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
     }
 
     public static final int MONSTER_DETAIL_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail> monsterDetailList_ =
-        emptyList(emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail> monsterDetailList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail.class);
     /**
      * <code>repeated .FungusFighterMonsterDetail monster_detail_list = 3;</code>
      */
@@ -251,9 +251,8 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
     }
 
     public static final int MPLMENKDOGM_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mPLMENKDOGM_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mPLMENKDOGM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 MPLMENKDOGM = 4;</code>
      * @return A list containing the mPLMENKDOGM.
@@ -281,9 +280,8 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
     private int mPLMENKDOGMMemoizedSerializedSize = -1;
 
     public static final int PHOGOGHEJPK_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pHOGOGHEJPK_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList pHOGOGHEJPK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 PHOGOGHEJPK = 5;</code>
      * @return A list containing the pHOGOGHEJPK.
@@ -322,8 +320,8 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
     }
 
     public static final int MONSTER_POOL_PREVIEW_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail> monsterPoolPreviewList_ =
-        emptyList(emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail> monsterPoolPreviewList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail.class);
     /**
      * <code>repeated .FungusTrainingPoolPreviewDetail monster_pool_preview_list = 7;</code>
      */
@@ -679,17 +677,17 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
         dungeonId_ = 0;
         curRound_ = 0;
         if (monsterDetailListBuilder_ == null) {
-          monsterDetailList_ = emptyList(emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail.class);
+          monsterDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail.class);
         } else {
           monsterDetailList_ = null;
           monsterDetailListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);;
-        mPLMENKDOGM_ = emptyIntList();
-        pHOGOGHEJPK_ = emptyIntList();
+        mPLMENKDOGM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        pHOGOGHEJPK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         totalUsedTime_ = 0;
         if (monsterPoolPreviewListBuilder_ == null) {
-          monsterPoolPreviewList_ = emptyList(emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail.class);
+          monsterPoolPreviewList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail.class);
         } else {
           monsterPoolPreviewList_ = null;
           monsterPoolPreviewListBuilder_.clear();
@@ -742,7 +740,7 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
           monsterDetailList_.makeImmutable();
           result.monsterDetailList_ = monsterDetailList_;
         } else {
-          result.monsterDetailList_ = monsterDetailListBuilder_.buildProtobufList();
+          result.monsterDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(monsterDetailListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -762,7 +760,7 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
           monsterPoolPreviewList_.makeImmutable();
           result.monsterPoolPreviewList_ = monsterPoolPreviewList_;
         } else {
-          result.monsterPoolPreviewList_ = monsterPoolPreviewListBuilder_.buildProtobufList();
+          result.monsterPoolPreviewList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(monsterPoolPreviewListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1049,11 +1047,11 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail> monsterDetailList_ =
-          emptyList(emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail> monsterDetailList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail.class);
       private void ensureMonsterDetailListIsMutable() {
         if (!monsterDetailList_.isModifiable()) {
-          monsterDetailList_ = makeMutableCopy(monsterDetailList_);
+          monsterDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(monsterDetailList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1171,7 +1169,7 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
       public Builder addAllMonsterDetailList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail> values) {
         if (monsterDetailListBuilder_ == null) {
-          monsterDetailList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          monsterDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               monsterDetailList_, values);
         } else {
           monsterDetailListBuilder_.addAllMessages(values);
@@ -1187,7 +1185,7 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
        */
       public Builder clearMonsterDetailList() {
         if (monsterDetailListBuilder_ == null) {
-          monsterDetailList_ = emptyList(emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail.class);
+          monsterDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail.class);
         } else {
           monsterDetailListBuilder_.clear();
         }
@@ -1283,10 +1281,10 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
         return monsterDetailListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList mPLMENKDOGM_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mPLMENKDOGM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMPLMENKDOGMIsMutable(int capacity) {
         if (!mPLMENKDOGM_.isModifiable()) {
-          mPLMENKDOGM_ = makeMutableCopy(mPLMENKDOGM_, capacity);
+          mPLMENKDOGM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mPLMENKDOGM_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1361,16 +1359,16 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearMPLMENKDOGM() {
-        mPLMENKDOGM_ = emptyIntList();
+        mPLMENKDOGM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList pHOGOGHEJPK_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList pHOGOGHEJPK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePHOGOGHEJPKIsMutable(int capacity) {
         if (!pHOGOGHEJPK_.isModifiable()) {
-          pHOGOGHEJPK_ = makeMutableCopy(pHOGOGHEJPK_, capacity);
+          pHOGOGHEJPK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pHOGOGHEJPK_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1445,7 +1443,7 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearPHOGOGHEJPK() {
-        pHOGOGHEJPK_ = emptyIntList();
+        pHOGOGHEJPK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
@@ -1483,11 +1481,11 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail> monsterPoolPreviewList_ =
-          emptyList(emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail> monsterPoolPreviewList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail.class);
       private void ensureMonsterPoolPreviewListIsMutable() {
         if (!monsterPoolPreviewList_.isModifiable()) {
-          monsterPoolPreviewList_ = makeMutableCopy(monsterPoolPreviewList_);
+          monsterPoolPreviewList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(monsterPoolPreviewList_);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1605,7 +1603,7 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
       public Builder addAllMonsterPoolPreviewList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail> values) {
         if (monsterPoolPreviewListBuilder_ == null) {
-          monsterPoolPreviewList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          monsterPoolPreviewList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               monsterPoolPreviewList_, values);
         } else {
           monsterPoolPreviewListBuilder_.addAllMessages(values);
@@ -1621,7 +1619,7 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
        */
       public Builder clearMonsterPoolPreviewList() {
         if (monsterPoolPreviewListBuilder_ == null) {
-          monsterPoolPreviewList_ = emptyList(emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail.class);
+          monsterPoolPreviewList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail.class);
         } else {
           monsterPoolPreviewListBuilder_.clear();
         }

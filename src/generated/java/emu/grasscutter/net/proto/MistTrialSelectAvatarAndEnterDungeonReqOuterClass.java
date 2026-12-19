@@ -109,8 +109,8 @@ public final class MistTrialSelectAvatarAndEnterDungeonReqOuterClass extends com
       super(builder);
     }
     private MistTrialSelectAvatarAndEnterDungeonReq() {
-      selectAvatarIndexList_ = emptyList(emu.grasscutter.net.proto.SelectAvatarIndexOuterClass.SelectAvatarIndex.class);
-      selectTrialAvatarIdList_ = emptyIntList();
+      selectAvatarIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SelectAvatarIndexOuterClass.SelectAvatarIndex.class);
+      selectTrialAvatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -144,8 +144,8 @@ public final class MistTrialSelectAvatarAndEnterDungeonReqOuterClass extends com
     }
 
     public static final int SELECT_AVATAR_INDEX_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SelectAvatarIndexOuterClass.SelectAvatarIndex> selectAvatarIndexList_ =
-        emptyList(emu.grasscutter.net.proto.SelectAvatarIndexOuterClass.SelectAvatarIndex.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SelectAvatarIndexOuterClass.SelectAvatarIndex> selectAvatarIndexList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SelectAvatarIndexOuterClass.SelectAvatarIndex.class);
     /**
      * <code>repeated .SelectAvatarIndex select_avatar_index_list = 2;</code>
      */
@@ -206,9 +206,8 @@ public final class MistTrialSelectAvatarAndEnterDungeonReqOuterClass extends com
     }
 
     public static final int SELECT_TRIAL_AVATAR_ID_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList selectTrialAvatarIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList selectTrialAvatarIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 select_trial_avatar_id_list = 11;</code>
      * @return A list containing the selectTrialAvatarIdList.
@@ -491,14 +490,14 @@ public final class MistTrialSelectAvatarAndEnterDungeonReqOuterClass extends com
         bitField0_ = 0;
         enterPointId_ = 0;
         if (selectAvatarIndexListBuilder_ == null) {
-          selectAvatarIndexList_ = emptyList(emu.grasscutter.net.proto.SelectAvatarIndexOuterClass.SelectAvatarIndex.class);
+          selectAvatarIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SelectAvatarIndexOuterClass.SelectAvatarIndex.class);
         } else {
           selectAvatarIndexList_ = null;
           selectAvatarIndexListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
         trialId_ = 0;
-        selectTrialAvatarIdList_ = emptyIntList();
+        selectTrialAvatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -542,7 +541,7 @@ public final class MistTrialSelectAvatarAndEnterDungeonReqOuterClass extends com
           selectAvatarIndexList_.makeImmutable();
           result.selectAvatarIndexList_ = selectAvatarIndexList_;
         } else {
-          result.selectAvatarIndexList_ = selectAvatarIndexListBuilder_.buildProtobufList();
+          result.selectAvatarIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(selectAvatarIndexListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -727,11 +726,11 @@ public final class MistTrialSelectAvatarAndEnterDungeonReqOuterClass extends com
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SelectAvatarIndexOuterClass.SelectAvatarIndex> selectAvatarIndexList_ =
-          emptyList(emu.grasscutter.net.proto.SelectAvatarIndexOuterClass.SelectAvatarIndex.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SelectAvatarIndexOuterClass.SelectAvatarIndex> selectAvatarIndexList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SelectAvatarIndexOuterClass.SelectAvatarIndex.class);
       private void ensureSelectAvatarIndexListIsMutable() {
         if (!selectAvatarIndexList_.isModifiable()) {
-          selectAvatarIndexList_ = makeMutableCopy(selectAvatarIndexList_);
+          selectAvatarIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(selectAvatarIndexList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -849,7 +848,7 @@ public final class MistTrialSelectAvatarAndEnterDungeonReqOuterClass extends com
       public Builder addAllSelectAvatarIndexList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SelectAvatarIndexOuterClass.SelectAvatarIndex> values) {
         if (selectAvatarIndexListBuilder_ == null) {
-          selectAvatarIndexList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          selectAvatarIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               selectAvatarIndexList_, values);
         } else {
           selectAvatarIndexListBuilder_.addAllMessages(values);
@@ -865,7 +864,7 @@ public final class MistTrialSelectAvatarAndEnterDungeonReqOuterClass extends com
        */
       public Builder clearSelectAvatarIndexList() {
         if (selectAvatarIndexListBuilder_ == null) {
-          selectAvatarIndexList_ = emptyList(emu.grasscutter.net.proto.SelectAvatarIndexOuterClass.SelectAvatarIndex.class);
+          selectAvatarIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SelectAvatarIndexOuterClass.SelectAvatarIndex.class);
         } else {
           selectAvatarIndexListBuilder_.clear();
         }
@@ -993,10 +992,10 @@ public final class MistTrialSelectAvatarAndEnterDungeonReqOuterClass extends com
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList selectTrialAvatarIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList selectTrialAvatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSelectTrialAvatarIdListIsMutable(int capacity) {
         if (!selectTrialAvatarIdList_.isModifiable()) {
-          selectTrialAvatarIdList_ = makeMutableCopy(selectTrialAvatarIdList_, capacity);
+          selectTrialAvatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(selectTrialAvatarIdList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1071,7 +1070,7 @@ public final class MistTrialSelectAvatarAndEnterDungeonReqOuterClass extends com
        * @return This builder for chaining.
        */
       public Builder clearSelectTrialAvatarIdList() {
-        selectTrialAvatarIdList_ = emptyIntList();
+        selectTrialAvatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

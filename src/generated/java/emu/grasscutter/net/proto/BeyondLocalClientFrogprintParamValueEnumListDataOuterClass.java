@@ -81,7 +81,7 @@ public final class BeyondLocalClientFrogprintParamValueEnumListDataOuterClass ex
       super(builder);
     }
     private BeyondLocalClientFrogprintParamValueEnumListData() {
-      valueList_ = emptyIntList();
+      valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -104,9 +104,8 @@ public final class BeyondLocalClientFrogprintParamValueEnumListDataOuterClass ex
 
     private int bitField0_;
     public static final int VALUE_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList valueList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList valueList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
         emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType> valueList_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -373,7 +372,7 @@ public final class BeyondLocalClientFrogprintParamValueEnumListDataOuterClass ex
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        valueList_ = emptyIntList();
+        valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -496,10 +495,10 @@ public final class BeyondLocalClientFrogprintParamValueEnumListDataOuterClass ex
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList valueList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureValueListIsMutable(int capacity) {
         if (!valueList_.isModifiable()) {
-          valueList_ = makeMutableCopy(valueList_, capacity);
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(valueList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -573,7 +572,7 @@ public final class BeyondLocalClientFrogprintParamValueEnumListDataOuterClass ex
        * @return This builder for chaining.
        */
       public Builder clearValueList() {
-        valueList_ = emptyIntList();
+        valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

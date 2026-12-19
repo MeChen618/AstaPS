@@ -121,7 +121,7 @@ public final class IrodoriActivityDetailInfoOuterClass extends com.google.protob
       super(builder);
     }
     private IrodoriActivityDetailInfo() {
-      masterLevelList_ = emptyList(emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo.class);
+      masterLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -246,8 +246,8 @@ public final class IrodoriActivityDetailInfoOuterClass extends com.google.protob
     }
 
     public static final int MASTER_LEVEL_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo> masterLevelList_ =
-        emptyList(emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo> masterLevelList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo.class);
     /**
      * <code>repeated .IrodoriMasterLevelInfo master_level_list = 4;</code>
      */
@@ -569,7 +569,7 @@ public final class IrodoriActivityDetailInfoOuterClass extends com.google.protob
           poetryDataBuilder_ = null;
         }
         if (masterLevelListBuilder_ == null) {
-          masterLevelList_ = emptyList(emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo.class);
+          masterLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo.class);
         } else {
           masterLevelList_ = null;
           masterLevelListBuilder_.clear();
@@ -632,7 +632,7 @@ public final class IrodoriActivityDetailInfoOuterClass extends com.google.protob
           masterLevelList_.makeImmutable();
           result.masterLevelList_ = masterLevelList_;
         } else {
-          result.masterLevelList_ = masterLevelListBuilder_.buildProtobufList();
+          result.masterLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(masterLevelListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1138,11 +1138,11 @@ public final class IrodoriActivityDetailInfoOuterClass extends com.google.protob
         bitField0_ |= 0x00000004;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo> masterLevelList_ =
-          emptyList(emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo> masterLevelList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo.class);
       private void ensureMasterLevelListIsMutable() {
         if (!masterLevelList_.isModifiable()) {
-          masterLevelList_ = makeMutableCopy(masterLevelList_);
+          masterLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(masterLevelList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1260,7 +1260,7 @@ public final class IrodoriActivityDetailInfoOuterClass extends com.google.protob
       public Builder addAllMasterLevelList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo> values) {
         if (masterLevelListBuilder_ == null) {
-          masterLevelList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          masterLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               masterLevelList_, values);
         } else {
           masterLevelListBuilder_.addAllMessages(values);
@@ -1276,7 +1276,7 @@ public final class IrodoriActivityDetailInfoOuterClass extends com.google.protob
        */
       public Builder clearMasterLevelList() {
         if (masterLevelListBuilder_ == null) {
-          masterLevelList_ = emptyList(emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo.class);
+          masterLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo.class);
         } else {
           masterLevelListBuilder_.clear();
         }

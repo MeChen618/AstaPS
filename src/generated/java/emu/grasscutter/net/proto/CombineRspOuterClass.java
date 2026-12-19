@@ -224,12 +224,12 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
       super(builder);
     }
     private CombineRsp() {
-      resultItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
-      totalRandomItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
-      totalReturnItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
-      totalExtraItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
-      bPKJEGGDPEE_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
-      costItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      resultItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      totalRandomItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      totalReturnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      totalExtraItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      bPKJEGGDPEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      costItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -263,8 +263,8 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
     }
 
     public static final int RESULT_ITEM_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> resultItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> resultItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam result_item_list = 3;</code>
      */
@@ -314,8 +314,8 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
     }
 
     public static final int TOTAL_RANDOM_ITEM_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> totalRandomItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> totalRandomItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam total_random_item_list = 5;</code>
      */
@@ -365,8 +365,8 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
     }
 
     public static final int TOTAL_RETURN_ITEM_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> totalReturnItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> totalReturnItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam total_return_item_list = 7;</code>
      */
@@ -449,8 +449,8 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
     }
 
     public static final int TOTAL_EXTRA_ITEM_LIST_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> totalExtraItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> totalExtraItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam total_extra_item_list = 12;</code>
      */
@@ -500,8 +500,8 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
     }
 
     public static final int BPKJEGGDPEE_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> bPKJEGGDPEE_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> bPKJEGGDPEE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam BPKJEGGDPEE = 13;</code>
      */
@@ -551,8 +551,8 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
     }
 
     public static final int COST_ITEM_LIST_FIELD_NUMBER = 14;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> costItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> costItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam cost_item_list = 14;</code>
      */
@@ -932,21 +932,21 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
         bitField0_ = 0;
         combineId_ = 0;
         if (resultItemListBuilder_ == null) {
-          resultItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          resultItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           resultItemList_ = null;
           resultItemListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
         if (totalRandomItemListBuilder_ == null) {
-          totalRandomItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          totalRandomItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           totalRandomItemList_ = null;
           totalRandomItemListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);;
         if (totalReturnItemListBuilder_ == null) {
-          totalReturnItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          totalReturnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           totalReturnItemList_ = null;
           totalReturnItemListBuilder_.clear();
@@ -956,21 +956,21 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
         retcode_ = 0;
         avatarGuid_ = 0L;
         if (totalExtraItemListBuilder_ == null) {
-          totalExtraItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          totalExtraItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           totalExtraItemList_ = null;
           totalExtraItemListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000080);;
         if (bPKJEGGDPEEBuilder_ == null) {
-          bPKJEGGDPEE_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          bPKJEGGDPEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           bPKJEGGDPEE_ = null;
           bPKJEGGDPEEBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000100);;
         if (costItemListBuilder_ == null) {
-          costItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          costItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           costItemList_ = null;
           costItemListBuilder_.clear();
@@ -1019,7 +1019,7 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
           resultItemList_.makeImmutable();
           result.resultItemList_ = resultItemList_;
         } else {
-          result.resultItemList_ = resultItemListBuilder_.buildProtobufList();
+          result.resultItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(resultItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -1027,7 +1027,7 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
           totalRandomItemList_.makeImmutable();
           result.totalRandomItemList_ = totalRandomItemList_;
         } else {
-          result.totalRandomItemList_ = totalRandomItemListBuilder_.buildProtobufList();
+          result.totalRandomItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(totalRandomItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -1035,7 +1035,7 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
           totalReturnItemList_.makeImmutable();
           result.totalReturnItemList_ = totalReturnItemList_;
         } else {
-          result.totalReturnItemList_ = totalReturnItemListBuilder_.buildProtobufList();
+          result.totalReturnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(totalReturnItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -1055,7 +1055,7 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
           totalExtraItemList_.makeImmutable();
           result.totalExtraItemList_ = totalExtraItemList_;
         } else {
-          result.totalExtraItemList_ = totalExtraItemListBuilder_.buildProtobufList();
+          result.totalExtraItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(totalExtraItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -1063,7 +1063,7 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
           bPKJEGGDPEE_.makeImmutable();
           result.bPKJEGGDPEE_ = bPKJEGGDPEE_;
         } else {
-          result.bPKJEGGDPEE_ = bPKJEGGDPEEBuilder_.buildProtobufList();
+          result.bPKJEGGDPEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bPKJEGGDPEEBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
@@ -1071,7 +1071,7 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
           costItemList_.makeImmutable();
           result.costItemList_ = costItemList_;
         } else {
-          result.costItemList_ = costItemListBuilder_.buildProtobufList();
+          result.costItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(costItemListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1446,11 +1446,11 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> resultItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> resultItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureResultItemListIsMutable() {
         if (!resultItemList_.isModifiable()) {
-          resultItemList_ = makeMutableCopy(resultItemList_);
+          resultItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(resultItemList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1568,7 +1568,7 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
       public Builder addAllResultItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (resultItemListBuilder_ == null) {
-          resultItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          resultItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               resultItemList_, values);
         } else {
           resultItemListBuilder_.addAllMessages(values);
@@ -1584,7 +1584,7 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder clearResultItemList() {
         if (resultItemListBuilder_ == null) {
-          resultItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          resultItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           resultItemListBuilder_.clear();
         }
@@ -1680,11 +1680,11 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
         return resultItemListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> totalRandomItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> totalRandomItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureTotalRandomItemListIsMutable() {
         if (!totalRandomItemList_.isModifiable()) {
-          totalRandomItemList_ = makeMutableCopy(totalRandomItemList_);
+          totalRandomItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(totalRandomItemList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1802,7 +1802,7 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
       public Builder addAllTotalRandomItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (totalRandomItemListBuilder_ == null) {
-          totalRandomItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          totalRandomItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               totalRandomItemList_, values);
         } else {
           totalRandomItemListBuilder_.addAllMessages(values);
@@ -1818,7 +1818,7 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder clearTotalRandomItemList() {
         if (totalRandomItemListBuilder_ == null) {
-          totalRandomItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          totalRandomItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           totalRandomItemListBuilder_.clear();
         }
@@ -1914,11 +1914,11 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
         return totalRandomItemListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> totalReturnItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> totalReturnItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureTotalReturnItemListIsMutable() {
         if (!totalReturnItemList_.isModifiable()) {
-          totalReturnItemList_ = makeMutableCopy(totalReturnItemList_);
+          totalReturnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(totalReturnItemList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -2036,7 +2036,7 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
       public Builder addAllTotalReturnItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (totalReturnItemListBuilder_ == null) {
-          totalReturnItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          totalReturnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               totalReturnItemList_, values);
         } else {
           totalReturnItemListBuilder_.addAllMessages(values);
@@ -2052,7 +2052,7 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder clearTotalReturnItemList() {
         if (totalReturnItemListBuilder_ == null) {
-          totalReturnItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          totalReturnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           totalReturnItemListBuilder_.clear();
         }
@@ -2244,11 +2244,11 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> totalExtraItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> totalExtraItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureTotalExtraItemListIsMutable() {
         if (!totalExtraItemList_.isModifiable()) {
-          totalExtraItemList_ = makeMutableCopy(totalExtraItemList_);
+          totalExtraItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(totalExtraItemList_);
         }
         bitField0_ |= 0x00000080;
       }
@@ -2366,7 +2366,7 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
       public Builder addAllTotalExtraItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (totalExtraItemListBuilder_ == null) {
-          totalExtraItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          totalExtraItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               totalExtraItemList_, values);
         } else {
           totalExtraItemListBuilder_.addAllMessages(values);
@@ -2382,7 +2382,7 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder clearTotalExtraItemList() {
         if (totalExtraItemListBuilder_ == null) {
-          totalExtraItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          totalExtraItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           totalExtraItemListBuilder_.clear();
         }
@@ -2478,11 +2478,11 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
         return totalExtraItemListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> bPKJEGGDPEE_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> bPKJEGGDPEE_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureBPKJEGGDPEEIsMutable() {
         if (!bPKJEGGDPEE_.isModifiable()) {
-          bPKJEGGDPEE_ = makeMutableCopy(bPKJEGGDPEE_);
+          bPKJEGGDPEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bPKJEGGDPEE_);
         }
         bitField0_ |= 0x00000100;
       }
@@ -2600,7 +2600,7 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
       public Builder addAllBPKJEGGDPEE(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (bPKJEGGDPEEBuilder_ == null) {
-          bPKJEGGDPEE_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          bPKJEGGDPEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               bPKJEGGDPEE_, values);
         } else {
           bPKJEGGDPEEBuilder_.addAllMessages(values);
@@ -2616,7 +2616,7 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder clearBPKJEGGDPEE() {
         if (bPKJEGGDPEEBuilder_ == null) {
-          bPKJEGGDPEE_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          bPKJEGGDPEE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           bPKJEGGDPEEBuilder_.clear();
         }
@@ -2712,11 +2712,11 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
         return bPKJEGGDPEEBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> costItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> costItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureCostItemListIsMutable() {
         if (!costItemList_.isModifiable()) {
-          costItemList_ = makeMutableCopy(costItemList_);
+          costItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(costItemList_);
         }
         bitField0_ |= 0x00000200;
       }
@@ -2834,7 +2834,7 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
       public Builder addAllCostItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (costItemListBuilder_ == null) {
-          costItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          costItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               costItemList_, values);
         } else {
           costItemListBuilder_.addAllMessages(values);
@@ -2850,7 +2850,7 @@ public final class CombineRspOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder clearCostItemList() {
         if (costItemListBuilder_ == null) {
-          costItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          costItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           costItemListBuilder_.clear();
         }

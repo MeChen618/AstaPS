@@ -176,7 +176,7 @@ public final class BeyondStuffBaseConfigOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private BeyondStuffBaseConfig() {
-      valueList_ = emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
+      valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
       rarity_ = 0;
       category_ = 0;
       jMOAGEAJIEM_ = "";
@@ -214,8 +214,8 @@ public final class BeyondStuffBaseConfigOuterClass extends com.google.protobuf.G
     }
 
     public static final int VALUE_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig> valueList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig> valueList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
     /**
      * <code>repeated .BeyondStuffValueConfig value_list = 2;</code>
      */
@@ -808,7 +808,7 @@ public final class BeyondStuffBaseConfigOuterClass extends com.google.protobuf.G
         bitField0_ = 0;
         iconId_ = 0;
         if (valueListBuilder_ == null) {
-          valueList_ = emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
         } else {
           valueList_ = null;
           valueListBuilder_.clear();
@@ -886,7 +886,7 @@ public final class BeyondStuffBaseConfigOuterClass extends com.google.protobuf.G
           valueList_.makeImmutable();
           result.valueList_ = valueList_;
         } else {
-          result.valueList_ = valueListBuilder_.buildProtobufList();
+          result.valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(valueListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -1129,11 +1129,11 @@ public final class BeyondStuffBaseConfigOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig> valueList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig> valueList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
       private void ensureValueListIsMutable() {
         if (!valueList_.isModifiable()) {
-          valueList_ = makeMutableCopy(valueList_);
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(valueList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1251,7 +1251,7 @@ public final class BeyondStuffBaseConfigOuterClass extends com.google.protobuf.G
       public Builder addAllValueList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig> values) {
         if (valueListBuilder_ == null) {
-          valueList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               valueList_, values);
         } else {
           valueListBuilder_.addAllMessages(values);
@@ -1267,7 +1267,7 @@ public final class BeyondStuffBaseConfigOuterClass extends com.google.protobuf.G
        */
       public Builder clearValueList() {
         if (valueListBuilder_ == null) {
-          valueList_ = emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondStuffValueConfigOuterClass.BeyondStuffValueConfig.class);
         } else {
           valueListBuilder_.clear();
         }

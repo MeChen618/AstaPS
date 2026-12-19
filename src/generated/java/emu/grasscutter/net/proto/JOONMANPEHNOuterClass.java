@@ -87,7 +87,7 @@ public final class JOONMANPEHNOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private JOONMANPEHN() {
-      lKNDFEKDKEH_ = emptyIntList();
+      lKNDFEKDKEH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -132,9 +132,8 @@ public final class JOONMANPEHNOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int LKNDFEKDKEH_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lKNDFEKDKEH_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList lKNDFEKDKEH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 LKNDFEKDKEH = 3;</code>
      * @return A list containing the lKNDFEKDKEH.
@@ -423,7 +422,7 @@ public final class JOONMANPEHNOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ = 0;
         hGEOBGDMFAK_ = 0F;
         lDBEBIJOKNC_ = 0;
-        lKNDFEKDKEH_ = emptyIntList();
+        lKNDFEKDKEH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         dIHJBFKKLCB_ = 0F;
         return this;
       }
@@ -647,10 +646,10 @@ public final class JOONMANPEHNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList lKNDFEKDKEH_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList lKNDFEKDKEH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLKNDFEKDKEHIsMutable(int capacity) {
         if (!lKNDFEKDKEH_.isModifiable()) {
-          lKNDFEKDKEH_ = makeMutableCopy(lKNDFEKDKEH_, capacity);
+          lKNDFEKDKEH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lKNDFEKDKEH_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -725,7 +724,7 @@ public final class JOONMANPEHNOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearLKNDFEKDKEH() {
-        lKNDFEKDKEH_ = emptyIntList();
+        lKNDFEKDKEH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

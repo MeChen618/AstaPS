@@ -81,7 +81,7 @@ public final class BeyondBornPointConfigOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private BeyondBornPointConfig() {
-      mBFAJCICODO_ = emptyIntList();
+      mBFAJCICODO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -115,9 +115,8 @@ public final class BeyondBornPointConfigOuterClass extends com.google.protobuf.G
     }
 
     public static final int MBFAJCICODO_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mBFAJCICODO_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mBFAJCICODO_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 MBFAJCICODO = 2;</code>
      * @return A list containing the mBFAJCICODO.
@@ -390,7 +389,7 @@ public final class BeyondBornPointConfigOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         id_ = 0;
-        mBFAJCICODO_ = emptyIntList();
+        mBFAJCICODO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         pointId_ = 0;
         return this;
       }
@@ -570,10 +569,10 @@ public final class BeyondBornPointConfigOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList mBFAJCICODO_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mBFAJCICODO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMBFAJCICODOIsMutable(int capacity) {
         if (!mBFAJCICODO_.isModifiable()) {
-          mBFAJCICODO_ = makeMutableCopy(mBFAJCICODO_, capacity);
+          mBFAJCICODO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mBFAJCICODO_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -648,7 +647,7 @@ public final class BeyondBornPointConfigOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearMBFAJCICODO() {
-        mBFAJCICODO_ = emptyIntList();
+        mBFAJCICODO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

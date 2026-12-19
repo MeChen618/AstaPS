@@ -143,10 +143,10 @@ public final class ActivityCondStateChangeNotifyOuterClass extends com.google.pr
       super(builder);
     }
     private ActivityCondStateChangeNotify() {
-      disableTransferPointInteractionList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
-      expireCondList_ = emptyIntList();
-      meetCondList_ = emptyIntList();
-      activatedSaleIdList_ = emptyIntList();
+      disableTransferPointInteractionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      expireCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      meetCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      activatedSaleIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -180,8 +180,8 @@ public final class ActivityCondStateChangeNotifyOuterClass extends com.google.pr
     }
 
     public static final int DISABLE_TRANSFER_POINT_INTERACTION_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> disableTransferPointInteractionList_ =
-        emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> disableTransferPointInteractionList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     /**
      * <code>repeated .Uint32Pair disable_transfer_point_interaction_list = 2;</code>
      */
@@ -242,9 +242,8 @@ public final class ActivityCondStateChangeNotifyOuterClass extends com.google.pr
     }
 
     public static final int EXPIRE_COND_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList expireCondList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList expireCondList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 expire_cond_list = 11;</code>
      * @return A list containing the expireCondList.
@@ -272,9 +271,8 @@ public final class ActivityCondStateChangeNotifyOuterClass extends com.google.pr
     private int expireCondListMemoizedSerializedSize = -1;
 
     public static final int MEET_COND_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList meetCondList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList meetCondList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 meet_cond_list = 13;</code>
      * @return A list containing the meetCondList.
@@ -302,9 +300,8 @@ public final class ActivityCondStateChangeNotifyOuterClass extends com.google.pr
     private int meetCondListMemoizedSerializedSize = -1;
 
     public static final int ACTIVATED_SALE_ID_LIST_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList activatedSaleIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList activatedSaleIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 activated_sale_id_list = 14;</code>
      * @return A list containing the activatedSaleIdList.
@@ -641,16 +638,16 @@ public final class ActivityCondStateChangeNotifyOuterClass extends com.google.pr
         bitField0_ = 0;
         activityId_ = 0;
         if (disableTransferPointInteractionListBuilder_ == null) {
-          disableTransferPointInteractionList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          disableTransferPointInteractionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           disableTransferPointInteractionList_ = null;
           disableTransferPointInteractionListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
         scheduleId_ = 0;
-        expireCondList_ = emptyIntList();
-        meetCondList_ = emptyIntList();
-        activatedSaleIdList_ = emptyIntList();
+        expireCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        meetCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        activatedSaleIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -694,7 +691,7 @@ public final class ActivityCondStateChangeNotifyOuterClass extends com.google.pr
           disableTransferPointInteractionList_.makeImmutable();
           result.disableTransferPointInteractionList_ = disableTransferPointInteractionList_;
         } else {
-          result.disableTransferPointInteractionList_ = disableTransferPointInteractionListBuilder_.buildProtobufList();
+          result.disableTransferPointInteractionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(disableTransferPointInteractionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -943,11 +940,11 @@ public final class ActivityCondStateChangeNotifyOuterClass extends com.google.pr
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> disableTransferPointInteractionList_ =
-          emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> disableTransferPointInteractionList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       private void ensureDisableTransferPointInteractionListIsMutable() {
         if (!disableTransferPointInteractionList_.isModifiable()) {
-          disableTransferPointInteractionList_ = makeMutableCopy(disableTransferPointInteractionList_);
+          disableTransferPointInteractionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(disableTransferPointInteractionList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1065,7 +1062,7 @@ public final class ActivityCondStateChangeNotifyOuterClass extends com.google.pr
       public Builder addAllDisableTransferPointInteractionList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
         if (disableTransferPointInteractionListBuilder_ == null) {
-          disableTransferPointInteractionList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          disableTransferPointInteractionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               disableTransferPointInteractionList_, values);
         } else {
           disableTransferPointInteractionListBuilder_.addAllMessages(values);
@@ -1081,7 +1078,7 @@ public final class ActivityCondStateChangeNotifyOuterClass extends com.google.pr
        */
       public Builder clearDisableTransferPointInteractionList() {
         if (disableTransferPointInteractionListBuilder_ == null) {
-          disableTransferPointInteractionList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          disableTransferPointInteractionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           disableTransferPointInteractionListBuilder_.clear();
         }
@@ -1209,10 +1206,10 @@ public final class ActivityCondStateChangeNotifyOuterClass extends com.google.pr
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList expireCondList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList expireCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureExpireCondListIsMutable(int capacity) {
         if (!expireCondList_.isModifiable()) {
-          expireCondList_ = makeMutableCopy(expireCondList_, capacity);
+          expireCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(expireCondList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1287,16 +1284,16 @@ public final class ActivityCondStateChangeNotifyOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearExpireCondList() {
-        expireCondList_ = emptyIntList();
+        expireCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList meetCondList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList meetCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMeetCondListIsMutable(int capacity) {
         if (!meetCondList_.isModifiable()) {
-          meetCondList_ = makeMutableCopy(meetCondList_, capacity);
+          meetCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(meetCondList_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1371,16 +1368,16 @@ public final class ActivityCondStateChangeNotifyOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearMeetCondList() {
-        meetCondList_ = emptyIntList();
+        meetCondList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList activatedSaleIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList activatedSaleIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureActivatedSaleIdListIsMutable(int capacity) {
         if (!activatedSaleIdList_.isModifiable()) {
-          activatedSaleIdList_ = makeMutableCopy(activatedSaleIdList_, capacity);
+          activatedSaleIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(activatedSaleIdList_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1455,7 +1452,7 @@ public final class ActivityCondStateChangeNotifyOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearActivatedSaleIdList() {
-        activatedSaleIdList_ = emptyIntList();
+        activatedSaleIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;

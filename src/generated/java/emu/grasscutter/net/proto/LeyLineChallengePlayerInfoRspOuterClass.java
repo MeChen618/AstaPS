@@ -86,7 +86,7 @@ public final class LeyLineChallengePlayerInfoRspOuterClass extends com.google.pr
       super(builder);
     }
     private LeyLineChallengePlayerInfoRsp() {
-      playerInfoList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengePlayerInfoOuterClass.LeyLineChallengePlayerInfo.class);
+      playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengePlayerInfoOuterClass.LeyLineChallengePlayerInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,8 +120,8 @@ public final class LeyLineChallengePlayerInfoRspOuterClass extends com.google.pr
     }
 
     public static final int PLAYER_INFO_LIST_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LeyLineChallengePlayerInfoOuterClass.LeyLineChallengePlayerInfo> playerInfoList_ =
-        emptyList(emu.grasscutter.net.proto.LeyLineChallengePlayerInfoOuterClass.LeyLineChallengePlayerInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LeyLineChallengePlayerInfoOuterClass.LeyLineChallengePlayerInfo> playerInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengePlayerInfoOuterClass.LeyLineChallengePlayerInfo.class);
     /**
      * <code>repeated .LeyLineChallengePlayerInfo player_info_list = 15;</code>
      */
@@ -387,7 +387,7 @@ public final class LeyLineChallengePlayerInfoRspOuterClass extends com.google.pr
         bitField0_ = 0;
         retcode_ = 0;
         if (playerInfoListBuilder_ == null) {
-          playerInfoList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengePlayerInfoOuterClass.LeyLineChallengePlayerInfo.class);
+          playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengePlayerInfoOuterClass.LeyLineChallengePlayerInfo.class);
         } else {
           playerInfoList_ = null;
           playerInfoListBuilder_.clear();
@@ -436,7 +436,7 @@ public final class LeyLineChallengePlayerInfoRspOuterClass extends com.google.pr
           playerInfoList_.makeImmutable();
           result.playerInfoList_ = playerInfoList_;
         } else {
-          result.playerInfoList_ = playerInfoListBuilder_.buildProtobufList();
+          result.playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -577,11 +577,11 @@ public final class LeyLineChallengePlayerInfoRspOuterClass extends com.google.pr
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LeyLineChallengePlayerInfoOuterClass.LeyLineChallengePlayerInfo> playerInfoList_ =
-          emptyList(emu.grasscutter.net.proto.LeyLineChallengePlayerInfoOuterClass.LeyLineChallengePlayerInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LeyLineChallengePlayerInfoOuterClass.LeyLineChallengePlayerInfo> playerInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengePlayerInfoOuterClass.LeyLineChallengePlayerInfo.class);
       private void ensurePlayerInfoListIsMutable() {
         if (!playerInfoList_.isModifiable()) {
-          playerInfoList_ = makeMutableCopy(playerInfoList_);
+          playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(playerInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -699,7 +699,7 @@ public final class LeyLineChallengePlayerInfoRspOuterClass extends com.google.pr
       public Builder addAllPlayerInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LeyLineChallengePlayerInfoOuterClass.LeyLineChallengePlayerInfo> values) {
         if (playerInfoListBuilder_ == null) {
-          playerInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               playerInfoList_, values);
         } else {
           playerInfoListBuilder_.addAllMessages(values);
@@ -715,7 +715,7 @@ public final class LeyLineChallengePlayerInfoRspOuterClass extends com.google.pr
        */
       public Builder clearPlayerInfoList() {
         if (playerInfoListBuilder_ == null) {
-          playerInfoList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengePlayerInfoOuterClass.LeyLineChallengePlayerInfo.class);
+          playerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengePlayerInfoOuterClass.LeyLineChallengePlayerInfo.class);
         } else {
           playerInfoListBuilder_.clear();
         }

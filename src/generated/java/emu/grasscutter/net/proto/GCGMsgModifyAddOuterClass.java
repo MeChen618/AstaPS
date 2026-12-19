@@ -98,7 +98,7 @@ public final class GCGMsgModifyAddOuterClass extends com.google.protobuf.Generat
       super(builder);
     }
     private GCGMsgModifyAdd() {
-      cardGuidList_ = emptyIntList();
+      cardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       reason_ = 0;
     }
 
@@ -144,9 +144,8 @@ public final class GCGMsgModifyAddOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int CARD_GUID_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cardGuidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList cardGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 card_guid_list = 6;</code>
      * @return A list containing the cardGuidList.
@@ -459,7 +458,7 @@ public final class GCGMsgModifyAddOuterClass extends com.google.protobuf.Generat
         bitField0_ = 0;
         controllerId_ = 0;
         pos_ = 0;
-        cardGuidList_ = emptyIntList();
+        cardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         reason_ = 0;
         ownerCardGuid_ = 0;
         return this;
@@ -696,10 +695,10 @@ public final class GCGMsgModifyAddOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList cardGuidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList cardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCardGuidListIsMutable(int capacity) {
         if (!cardGuidList_.isModifiable()) {
-          cardGuidList_ = makeMutableCopy(cardGuidList_, capacity);
+          cardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cardGuidList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -774,7 +773,7 @@ public final class GCGMsgModifyAddOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearCardGuidList() {
-        cardGuidList_ = emptyIntList();
+        cardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

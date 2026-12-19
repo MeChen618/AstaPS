@@ -461,19 +461,19 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
     private SocialDetail() {
       nickname_ = "";
       signature_ = "";
-      reservedList_ = emptyIntList();
+      reservedList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       onlineState_ = 0;
       onlineId_ = "";
       remarkName_ = "";
-      showAvatarInfoList_ = emptyList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class);
-      showNameCardIdList_ = emptyIntList();
+      showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class);
+      showNameCardIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       friendEnterHomeOption_ = 0;
       ipCode_ = "";
       XboxGamertag_ = "";
       Xuid_ = "";
       platformType_ = 0;
       dataVersion_ = 0;
-      mHNAJPOGEPB_ = emptyIntList();
+      mHNAJPOGEPB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -779,9 +779,8 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
     }
 
     public static final int RESERVED_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList reservedList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList reservedList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 reserved_list = 8;</code>
      * @return A list containing the reservedList.
@@ -1015,8 +1014,8 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
     }
 
     public static final int SHOW_AVATAR_INFO_LIST_FIELD_NUMBER = 22;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo> showAvatarInfoList_ =
-        emptyList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo> showAvatarInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class);
     /**
      * <code>repeated .SocialShowAvatarInfo show_avatar_info_list = 22;</code>
      */
@@ -1066,9 +1065,8 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
     }
 
     public static final int SHOW_NAME_CARD_ID_LIST_FIELD_NUMBER = 23;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList showNameCardIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList showNameCardIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 show_name_card_id_list = 23;</code>
      * @return A list containing the showNameCardIdList.
@@ -1433,9 +1431,8 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
     }
 
     public static final int MHNAJPOGEPB_FIELD_NUMBER = 43;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mHNAJPOGEPB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mHNAJPOGEPB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
         emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> mHNAJPOGEPB_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -2255,7 +2252,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
           birthdayBuilder_ = null;
         }
         worldLevel_ = 0;
-        reservedList_ = emptyIntList();
+        reservedList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         onlineState_ = 0;
         param_ = 0;
         isFriend_ = false;
@@ -2270,13 +2267,13 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         towerLevelIndex_ = 0;
         isShowAvatar_ = false;
         if (showAvatarInfoListBuilder_ == null) {
-          showAvatarInfoList_ = emptyList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class);
+          showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class);
         } else {
           showAvatarInfoList_ = null;
           showAvatarInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00400000);;
-        showNameCardIdList_ = emptyIntList();
+        showNameCardIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         friendEnterHomeOption_ = 0;
         profilePicture_ = null;
         if (profilePictureBuilder_ != null) {
@@ -2300,7 +2297,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         lJAHOACOHGC_ = false;
         nCJJONLDCOE_ = 0;
         aDNLOELOIHA_ = false;
-        mHNAJPOGEPB_ = emptyIntList();
+        mHNAJPOGEPB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         aCFFHLBBFMI_ = 0;
         return this;
       }
@@ -2434,7 +2431,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
           showAvatarInfoList_.makeImmutable();
           result.showAvatarInfoList_ = showAvatarInfoList_;
         } else {
-          result.showAvatarInfoList_ = showAvatarInfoListBuilder_.buildProtobufList();
+          result.showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(showAvatarInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00800000) != 0)) {
@@ -3450,10 +3447,10 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList reservedList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList reservedList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureReservedListIsMutable(int capacity) {
         if (!reservedList_.isModifiable()) {
-          reservedList_ = makeMutableCopy(reservedList_, capacity);
+          reservedList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(reservedList_, capacity);
         }
         bitField0_ |= 0x00000100;
       }
@@ -3528,7 +3525,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearReservedList() {
-        reservedList_ = emptyIntList();
+        reservedList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
@@ -4050,11 +4047,11 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo> showAvatarInfoList_ =
-          emptyList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo> showAvatarInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class);
       private void ensureShowAvatarInfoListIsMutable() {
         if (!showAvatarInfoList_.isModifiable()) {
-          showAvatarInfoList_ = makeMutableCopy(showAvatarInfoList_);
+          showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(showAvatarInfoList_);
         }
         bitField0_ |= 0x00400000;
       }
@@ -4172,7 +4169,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
       public Builder addAllShowAvatarInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo> values) {
         if (showAvatarInfoListBuilder_ == null) {
-          showAvatarInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               showAvatarInfoList_, values);
         } else {
           showAvatarInfoListBuilder_.addAllMessages(values);
@@ -4188,7 +4185,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
        */
       public Builder clearShowAvatarInfoList() {
         if (showAvatarInfoListBuilder_ == null) {
-          showAvatarInfoList_ = emptyList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class);
+          showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class);
         } else {
           showAvatarInfoListBuilder_.clear();
         }
@@ -4284,10 +4281,10 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         return showAvatarInfoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList showNameCardIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList showNameCardIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureShowNameCardIdListIsMutable(int capacity) {
         if (!showNameCardIdList_.isModifiable()) {
-          showNameCardIdList_ = makeMutableCopy(showNameCardIdList_, capacity);
+          showNameCardIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(showNameCardIdList_, capacity);
         }
         bitField0_ |= 0x00800000;
       }
@@ -4362,7 +4359,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearShowNameCardIdList() {
-        showNameCardIdList_ = emptyIntList();
+        showNameCardIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00800000);
         onChanged();
         return this;
@@ -5252,10 +5249,10 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList mHNAJPOGEPB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mHNAJPOGEPB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMHNAJPOGEPBIsMutable(int capacity) {
         if (!mHNAJPOGEPB_.isModifiable()) {
-          mHNAJPOGEPB_ = makeMutableCopy(mHNAJPOGEPB_, capacity);
+          mHNAJPOGEPB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mHNAJPOGEPB_, capacity);
         }
         bitField1_ |= 0x00000400;
       }
@@ -5329,7 +5326,7 @@ public final class SocialDetailOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearMHNAJPOGEPB() {
-        mHNAJPOGEPB_ = emptyIntList();
+        mHNAJPOGEPB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField1_ = (bitField1_ & ~0x00000400);
         onChanged();
         return this;

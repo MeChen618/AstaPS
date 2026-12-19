@@ -76,7 +76,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
       super(builder);
     }
     private CountDownComp() {
-      aIGKCJBFBDG_ = emptyList(emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.class);
+      aIGKCJBFBDG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
 
     private int bitField0_;
     public static final int AIGKCJBFBDG_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII> aIGKCJBFBDG_ =
-        emptyList(emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII> aIGKCJBFBDG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.class);
     /**
      * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
         super.clear();
         bitField0_ = 0;
         if (aIGKCJBFBDGBuilder_ == null) {
-          aIGKCJBFBDG_ = emptyList(emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.class);
+          aIGKCJBFBDG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.class);
         } else {
           aIGKCJBFBDG_ = null;
           aIGKCJBFBDGBuilder_.clear();
@@ -395,7 +395,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
           aIGKCJBFBDG_.makeImmutable();
           result.aIGKCJBFBDG_ = aIGKCJBFBDG_;
         } else {
-          result.aIGKCJBFBDG_ = aIGKCJBFBDGBuilder_.buildProtobufList();
+          result.aIGKCJBFBDG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aIGKCJBFBDGBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII> aIGKCJBFBDG_ =
-          emptyList(emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII> aIGKCJBFBDG_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.class);
       private void ensureAIGKCJBFBDGIsMutable() {
         if (!aIGKCJBFBDG_.isModifiable()) {
-          aIGKCJBFBDG_ = makeMutableCopy(aIGKCJBFBDG_);
+          aIGKCJBFBDG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aIGKCJBFBDG_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
       public Builder addAllAIGKCJBFBDG(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII> values) {
         if (aIGKCJBFBDGBuilder_ == null) {
-          aIGKCJBFBDG_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          aIGKCJBFBDG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               aIGKCJBFBDG_, values);
         } else {
           aIGKCJBFBDGBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
        */
       public Builder clearAIGKCJBFBDG() {
         if (aIGKCJBFBDGBuilder_ == null) {
-          aIGKCJBFBDG_ = emptyList(emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.class);
+          aIGKCJBFBDG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.class);
         } else {
           aIGKCJBFBDGBuilder_.clear();
         }

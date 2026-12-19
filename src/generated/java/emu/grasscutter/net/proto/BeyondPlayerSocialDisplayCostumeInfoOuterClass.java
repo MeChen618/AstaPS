@@ -76,7 +76,7 @@ public final class BeyondPlayerSocialDisplayCostumeInfoOuterClass extends com.go
       super(builder);
     }
     private BeyondPlayerSocialDisplayCostumeInfo() {
-      hDODNBPMCPN_ = emptyList(emu.grasscutter.net.proto.IIHJPCMIGLNOuterClass.IIHJPCMIGLN.class);
+      hDODNBPMCPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IIHJPCMIGLNOuterClass.IIHJPCMIGLN.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondPlayerSocialDisplayCostumeInfoOuterClass extends com.go
 
     private int bitField0_;
     public static final int HDODNBPMCPN_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.IIHJPCMIGLNOuterClass.IIHJPCMIGLN> hDODNBPMCPN_ =
-        emptyList(emu.grasscutter.net.proto.IIHJPCMIGLNOuterClass.IIHJPCMIGLN.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.IIHJPCMIGLNOuterClass.IIHJPCMIGLN> hDODNBPMCPN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IIHJPCMIGLNOuterClass.IIHJPCMIGLN.class);
     /**
      * <code>repeated .IIHJPCMIGLN HDODNBPMCPN = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondPlayerSocialDisplayCostumeInfoOuterClass extends com.go
         super.clear();
         bitField0_ = 0;
         if (hDODNBPMCPNBuilder_ == null) {
-          hDODNBPMCPN_ = emptyList(emu.grasscutter.net.proto.IIHJPCMIGLNOuterClass.IIHJPCMIGLN.class);
+          hDODNBPMCPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IIHJPCMIGLNOuterClass.IIHJPCMIGLN.class);
         } else {
           hDODNBPMCPN_ = null;
           hDODNBPMCPNBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondPlayerSocialDisplayCostumeInfoOuterClass extends com.go
           hDODNBPMCPN_.makeImmutable();
           result.hDODNBPMCPN_ = hDODNBPMCPN_;
         } else {
-          result.hDODNBPMCPN_ = hDODNBPMCPNBuilder_.buildProtobufList();
+          result.hDODNBPMCPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hDODNBPMCPNBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondPlayerSocialDisplayCostumeInfoOuterClass extends com.go
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.IIHJPCMIGLNOuterClass.IIHJPCMIGLN> hDODNBPMCPN_ =
-          emptyList(emu.grasscutter.net.proto.IIHJPCMIGLNOuterClass.IIHJPCMIGLN.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.IIHJPCMIGLNOuterClass.IIHJPCMIGLN> hDODNBPMCPN_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IIHJPCMIGLNOuterClass.IIHJPCMIGLN.class);
       private void ensureHDODNBPMCPNIsMutable() {
         if (!hDODNBPMCPN_.isModifiable()) {
-          hDODNBPMCPN_ = makeMutableCopy(hDODNBPMCPN_);
+          hDODNBPMCPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hDODNBPMCPN_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondPlayerSocialDisplayCostumeInfoOuterClass extends com.go
       public Builder addAllHDODNBPMCPN(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.IIHJPCMIGLNOuterClass.IIHJPCMIGLN> values) {
         if (hDODNBPMCPNBuilder_ == null) {
-          hDODNBPMCPN_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          hDODNBPMCPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               hDODNBPMCPN_, values);
         } else {
           hDODNBPMCPNBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondPlayerSocialDisplayCostumeInfoOuterClass extends com.go
        */
       public Builder clearHDODNBPMCPN() {
         if (hDODNBPMCPNBuilder_ == null) {
-          hDODNBPMCPN_ = emptyList(emu.grasscutter.net.proto.IIHJPCMIGLNOuterClass.IIHJPCMIGLN.class);
+          hDODNBPMCPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IIHJPCMIGLNOuterClass.IIHJPCMIGLN.class);
         } else {
           hDODNBPMCPNBuilder_.clear();
         }

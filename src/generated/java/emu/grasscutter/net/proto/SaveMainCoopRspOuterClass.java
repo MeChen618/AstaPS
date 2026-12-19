@@ -85,7 +85,7 @@ public final class SaveMainCoopRspOuterClass extends com.google.protobuf.Generat
       super(builder);
     }
     private SaveMainCoopRsp() {
-      savePointIdList_ = emptyIntList();
+      savePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -119,9 +119,8 @@ public final class SaveMainCoopRspOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int SAVE_POINT_ID_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList savePointIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList savePointIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 save_point_id_list = 7;</code>
      * @return A list containing the savePointIdList.
@@ -398,7 +397,7 @@ public final class SaveMainCoopRspOuterClass extends com.google.protobuf.Generat
         super.clear();
         bitField0_ = 0;
         retcode_ = 0;
-        savePointIdList_ = emptyIntList();
+        savePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         id_ = 0;
         return this;
       }
@@ -578,10 +577,10 @@ public final class SaveMainCoopRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList savePointIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList savePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSavePointIdListIsMutable(int capacity) {
         if (!savePointIdList_.isModifiable()) {
-          savePointIdList_ = makeMutableCopy(savePointIdList_, capacity);
+          savePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(savePointIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -656,7 +655,7 @@ public final class SaveMainCoopRspOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearSavePointIdList() {
-        savePointIdList_ = emptyIntList();
+        savePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

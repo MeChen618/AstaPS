@@ -144,11 +144,11 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
       super(builder);
     }
     private HideAndSeekActivityDetailInfo() {
-      cEDIHDFNHJA_ = emptyIntList();
-      cNPGFJPAOOF_ = emptyIntList();
-      hDENGHFKHJG_ = emptyIntList();
-      openMapInfoList_ = emptyList(emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo.class);
-      lFPHNIFCNIE_ = emptyIntList();
+      cEDIHDFNHJA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      cNPGFJPAOOF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      hDENGHFKHJG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      openMapInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo.class);
+      lFPHNIFCNIE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -171,9 +171,8 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
 
     private int bitField0_;
     public static final int CEDIHDFNHJA_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cEDIHDFNHJA_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList cEDIHDFNHJA_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 CEDIHDFNHJA = 1;</code>
      * @return A list containing the cEDIHDFNHJA.
@@ -201,9 +200,8 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
     private int cEDIHDFNHJAMemoizedSerializedSize = -1;
 
     public static final int CNPGFJPAOOF_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cNPGFJPAOOF_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList cNPGFJPAOOF_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 CNPGFJPAOOF = 2;</code>
      * @return A list containing the cNPGFJPAOOF.
@@ -231,9 +229,8 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
     private int cNPGFJPAOOFMemoizedSerializedSize = -1;
 
     public static final int HDENGHFKHJG_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList hDENGHFKHJG_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList hDENGHFKHJG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 HDENGHFKHJG = 3;</code>
      * @return A list containing the hDENGHFKHJG.
@@ -261,8 +258,8 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
     private int hDENGHFKHJGMemoizedSerializedSize = -1;
 
     public static final int OPEN_MAP_INFO_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo> openMapInfoList_ =
-        emptyList(emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo> openMapInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo.class);
     /**
      * <code>repeated .HideAndSeekMapInfo open_map_info_list = 4;</code>
      */
@@ -312,9 +309,8 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
     }
 
     public static final int LFPHNIFCNIE_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lFPHNIFCNIE_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList lFPHNIFCNIE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 LFPHNIFCNIE = 5;</code>
      * @return A list containing the lFPHNIFCNIE.
@@ -650,17 +646,17 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        cEDIHDFNHJA_ = emptyIntList();
-        cNPGFJPAOOF_ = emptyIntList();
-        hDENGHFKHJG_ = emptyIntList();
+        cEDIHDFNHJA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        cNPGFJPAOOF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        hDENGHFKHJG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (openMapInfoListBuilder_ == null) {
-          openMapInfoList_ = emptyList(emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo.class);
+          openMapInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo.class);
         } else {
           openMapInfoList_ = null;
           openMapInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000008);;
-        lFPHNIFCNIE_ = emptyIntList();
+        lFPHNIFCNIE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -712,7 +708,7 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
           openMapInfoList_.makeImmutable();
           result.openMapInfoList_ = openMapInfoList_;
         } else {
-          result.openMapInfoList_ = openMapInfoListBuilder_.buildProtobufList();
+          result.openMapInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(openMapInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -929,10 +925,10 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList cEDIHDFNHJA_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList cEDIHDFNHJA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCEDIHDFNHJAIsMutable(int capacity) {
         if (!cEDIHDFNHJA_.isModifiable()) {
-          cEDIHDFNHJA_ = makeMutableCopy(cEDIHDFNHJA_, capacity);
+          cEDIHDFNHJA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cEDIHDFNHJA_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -1007,16 +1003,16 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearCEDIHDFNHJA() {
-        cEDIHDFNHJA_ = emptyIntList();
+        cEDIHDFNHJA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList cNPGFJPAOOF_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList cNPGFJPAOOF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCNPGFJPAOOFIsMutable(int capacity) {
         if (!cNPGFJPAOOF_.isModifiable()) {
-          cNPGFJPAOOF_ = makeMutableCopy(cNPGFJPAOOF_, capacity);
+          cNPGFJPAOOF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cNPGFJPAOOF_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1091,16 +1087,16 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearCNPGFJPAOOF() {
-        cNPGFJPAOOF_ = emptyIntList();
+        cNPGFJPAOOF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList hDENGHFKHJG_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList hDENGHFKHJG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureHDENGHFKHJGIsMutable(int capacity) {
         if (!hDENGHFKHJG_.isModifiable()) {
-          hDENGHFKHJG_ = makeMutableCopy(hDENGHFKHJG_, capacity);
+          hDENGHFKHJG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hDENGHFKHJG_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1175,17 +1171,17 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearHDENGHFKHJG() {
-        hDENGHFKHJG_ = emptyIntList();
+        hDENGHFKHJG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo> openMapInfoList_ =
-          emptyList(emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo> openMapInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo.class);
       private void ensureOpenMapInfoListIsMutable() {
         if (!openMapInfoList_.isModifiable()) {
-          openMapInfoList_ = makeMutableCopy(openMapInfoList_);
+          openMapInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(openMapInfoList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1303,7 +1299,7 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
       public Builder addAllOpenMapInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo> values) {
         if (openMapInfoListBuilder_ == null) {
-          openMapInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          openMapInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               openMapInfoList_, values);
         } else {
           openMapInfoListBuilder_.addAllMessages(values);
@@ -1319,7 +1315,7 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
        */
       public Builder clearOpenMapInfoList() {
         if (openMapInfoListBuilder_ == null) {
-          openMapInfoList_ = emptyList(emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo.class);
+          openMapInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo.class);
         } else {
           openMapInfoListBuilder_.clear();
         }
@@ -1415,10 +1411,10 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
         return openMapInfoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList lFPHNIFCNIE_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList lFPHNIFCNIE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLFPHNIFCNIEIsMutable(int capacity) {
         if (!lFPHNIFCNIE_.isModifiable()) {
-          lFPHNIFCNIE_ = makeMutableCopy(lFPHNIFCNIE_, capacity);
+          lFPHNIFCNIE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lFPHNIFCNIE_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1493,7 +1489,7 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearLFPHNIFCNIE() {
-        lFPHNIFCNIE_ = emptyIntList();
+        lFPHNIFCNIE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;

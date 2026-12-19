@@ -259,9 +259,9 @@ public final class BeyondLocalLevelConfigBasicDataOuterClass extends com.google.
       super(builder);
     }
     private BeyondLocalLevelConfigBasicData() {
-      bAOBAKIECMI_ = emptyLongList();
+      bAOBAKIECMI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       performanceType_ = 0;
-      gOGNJMIMGOI_ = emptyIntList();
+      gOGNJMIMGOI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -363,9 +363,8 @@ public final class BeyondLocalLevelConfigBasicDataOuterClass extends com.google.
     }
 
     public static final int BAOBAKIECMI_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList bAOBAKIECMI_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList bAOBAKIECMI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 BAOBAKIECMI = 5;</code>
      * @return A list containing the bAOBAKIECMI.
@@ -598,9 +597,8 @@ public final class BeyondLocalLevelConfigBasicDataOuterClass extends com.google.
     }
 
     public static final int GOGNJMIMGOI_FIELD_NUMBER = 24;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gOGNJMIMGOI_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gOGNJMIMGOI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 GOGNJMIMGOI = 24;</code>
      * @return A list containing the gOGNJMIMGOI.
@@ -1219,7 +1217,7 @@ public final class BeyondLocalLevelConfigBasicDataOuterClass extends com.google.
           lastCustomRangeBuilder_ = null;
         }
         avatarBanType_ = 0;
-        bAOBAKIECMI_ = emptyLongList();
+        bAOBAKIECMI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         playerCountType_ = 0;
         fixPlayerCount_ = 0;
         minRangePlayer_ = 0;
@@ -1238,7 +1236,7 @@ public final class BeyondLocalLevelConfigBasicDataOuterClass extends com.google.
         classicModeAvatarNumForSinglePlayer_ = 0;
         classicModeAvatarNumForTwoPlayer_ = 0;
         classicModeAvatarOptionalRange_ = 0;
-        gOGNJMIMGOI_ = emptyIntList();
+        gOGNJMIMGOI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         blockOvergrowSubHurt_ = false;
         oMBLDEDCPOP_ = 0;
         useAlterTilemapColliderMesh_ = false;
@@ -1987,10 +1985,10 @@ public final class BeyondLocalLevelConfigBasicDataOuterClass extends com.google.
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList bAOBAKIECMI_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList bAOBAKIECMI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureBAOBAKIECMIIsMutable(int capacity) {
         if (!bAOBAKIECMI_.isModifiable()) {
-          bAOBAKIECMI_ = makeMutableCopy(bAOBAKIECMI_, capacity);
+          bAOBAKIECMI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bAOBAKIECMI_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -2065,7 +2063,7 @@ public final class BeyondLocalLevelConfigBasicDataOuterClass extends com.google.
        * @return This builder for chaining.
        */
       public Builder clearBAOBAKIECMI() {
-        bAOBAKIECMI_ = emptyLongList();
+        bAOBAKIECMI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
@@ -2667,10 +2665,10 @@ public final class BeyondLocalLevelConfigBasicDataOuterClass extends com.google.
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList gOGNJMIMGOI_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gOGNJMIMGOI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGOGNJMIMGOIIsMutable(int capacity) {
         if (!gOGNJMIMGOI_.isModifiable()) {
-          gOGNJMIMGOI_ = makeMutableCopy(gOGNJMIMGOI_, capacity);
+          gOGNJMIMGOI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gOGNJMIMGOI_, capacity);
         }
         bitField0_ |= 0x00400000;
       }
@@ -2745,7 +2743,7 @@ public final class BeyondLocalLevelConfigBasicDataOuterClass extends com.google.
        * @return This builder for chaining.
        */
       public Builder clearGOGNJMIMGOI() {
-        gOGNJMIMGOI_ = emptyIntList();
+        gOGNJMIMGOI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00400000);
         onChanged();
         return this;

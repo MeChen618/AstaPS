@@ -79,7 +79,7 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private GetPushTipsRewardRsp() {
-      pushTipsIdList_ = emptyIntList();
+      pushTipsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -113,9 +113,8 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int PUSH_TIPS_ID_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pushTipsIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList pushTipsIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 push_tips_id_list = 11;</code>
      * @return A list containing the pushTipsIdList.
@@ -370,7 +369,7 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
         super.clear();
         bitField0_ = 0;
         retcode_ = 0;
-        pushTipsIdList_ = emptyIntList();
+        pushTipsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -537,10 +536,10 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList pushTipsIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList pushTipsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePushTipsIdListIsMutable(int capacity) {
         if (!pushTipsIdList_.isModifiable()) {
-          pushTipsIdList_ = makeMutableCopy(pushTipsIdList_, capacity);
+          pushTipsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pushTipsIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -615,7 +614,7 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearPushTipsIdList() {
-        pushTipsIdList_ = emptyIntList();
+        pushTipsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

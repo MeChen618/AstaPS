@@ -148,7 +148,7 @@ public final class MonsterChessPveRuntimeInfoUpdateNotifyOuterClass extends com.
       super(builder);
     }
     private MonsterChessPveRuntimeInfoUpdateNotify() {
-      specialUnitCandidateIdList_ = emptyIntList();
+      specialUnitCandidateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -171,9 +171,8 @@ public final class MonsterChessPveRuntimeInfoUpdateNotifyOuterClass extends com.
 
     private int bitField0_;
     public static final int SPECIAL_UNIT_CANDIDATE_ID_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList specialUnitCandidateIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList specialUnitCandidateIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 special_unit_candidate_id_list = 1;</code>
      * @return A list containing the specialUnitCandidateIdList.
@@ -684,7 +683,7 @@ public final class MonsterChessPveRuntimeInfoUpdateNotifyOuterClass extends com.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        specialUnitCandidateIdList_ = emptyIntList();
+        specialUnitCandidateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         enemyWinCount_ = 0;
         playerWinCount_ = 0;
         boardInfo_ = null;
@@ -926,10 +925,10 @@ public final class MonsterChessPveRuntimeInfoUpdateNotifyOuterClass extends com.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList specialUnitCandidateIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList specialUnitCandidateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSpecialUnitCandidateIdListIsMutable(int capacity) {
         if (!specialUnitCandidateIdList_.isModifiable()) {
-          specialUnitCandidateIdList_ = makeMutableCopy(specialUnitCandidateIdList_, capacity);
+          specialUnitCandidateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(specialUnitCandidateIdList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1004,7 +1003,7 @@ public final class MonsterChessPveRuntimeInfoUpdateNotifyOuterClass extends com.
        * @return This builder for chaining.
        */
       public Builder clearSpecialUnitCandidateIdList() {
-        specialUnitCandidateIdList_ = emptyIntList();
+        specialUnitCandidateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

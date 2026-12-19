@@ -109,8 +109,8 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private LunaRiteAreaInfo() {
-      gIBOLAHANDB_ = emptyIntList();
-      kOFBCJAHMFC_ = emptyIntList();
+      gIBOLAHANDB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      kOFBCJAHMFC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       hintStatus_ = 0;
     }
 
@@ -156,9 +156,8 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int GIBOLAHANDB_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gIBOLAHANDB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gIBOLAHANDB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 GIBOLAHANDB = 3;</code>
      * @return A list containing the gIBOLAHANDB.
@@ -186,9 +185,8 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
     private int gIBOLAHANDBMemoizedSerializedSize = -1;
 
     public static final int KOFBCJAHMFC_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList kOFBCJAHMFC_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList kOFBCJAHMFC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 KOFBCJAHMFC = 4;</code>
      * @return A list containing the kOFBCJAHMFC.
@@ -506,8 +504,8 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
         bitField0_ = 0;
         areaId_ = 0;
         challengeIndex_ = 0;
-        gIBOLAHANDB_ = emptyIntList();
-        kOFBCJAHMFC_ = emptyIntList();
+        gIBOLAHANDB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        kOFBCJAHMFC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         hintStatus_ = 0;
         return this;
       }
@@ -763,10 +761,10 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList gIBOLAHANDB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gIBOLAHANDB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGIBOLAHANDBIsMutable(int capacity) {
         if (!gIBOLAHANDB_.isModifiable()) {
-          gIBOLAHANDB_ = makeMutableCopy(gIBOLAHANDB_, capacity);
+          gIBOLAHANDB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gIBOLAHANDB_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -841,16 +839,16 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearGIBOLAHANDB() {
-        gIBOLAHANDB_ = emptyIntList();
+        gIBOLAHANDB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList kOFBCJAHMFC_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList kOFBCJAHMFC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureKOFBCJAHMFCIsMutable(int capacity) {
         if (!kOFBCJAHMFC_.isModifiable()) {
-          kOFBCJAHMFC_ = makeMutableCopy(kOFBCJAHMFC_, capacity);
+          kOFBCJAHMFC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kOFBCJAHMFC_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -925,7 +923,7 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearKOFBCJAHMFC() {
-        kOFBCJAHMFC_ = emptyIntList();
+        kOFBCJAHMFC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

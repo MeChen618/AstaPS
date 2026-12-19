@@ -85,7 +85,7 @@ public final class GetPlayerMpModeAvailabilityRspOuterClass extends com.google.p
       super(builder);
     }
     private GetPlayerMpModeAvailabilityRsp() {
-      paramList_ = emptyIntList();
+      paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -119,9 +119,8 @@ public final class GetPlayerMpModeAvailabilityRspOuterClass extends com.google.p
     }
 
     public static final int PARAM_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList paramList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList paramList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 param_list = 12;</code>
      * @return A list containing the paramList.
@@ -398,7 +397,7 @@ public final class GetPlayerMpModeAvailabilityRspOuterClass extends com.google.p
         super.clear();
         bitField0_ = 0;
         mpRet_ = 0;
-        paramList_ = emptyIntList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         retcode_ = 0;
         return this;
       }
@@ -578,10 +577,10 @@ public final class GetPlayerMpModeAvailabilityRspOuterClass extends com.google.p
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList paramList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureParamListIsMutable(int capacity) {
         if (!paramList_.isModifiable()) {
-          paramList_ = makeMutableCopy(paramList_, capacity);
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(paramList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -656,7 +655,7 @@ public final class GetPlayerMpModeAvailabilityRspOuterClass extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearParamList() {
-        paramList_ = emptyIntList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

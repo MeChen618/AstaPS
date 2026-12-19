@@ -75,7 +75,7 @@ public final class GCGPVEIntentionOuterClass extends com.google.protobuf.Generat
       super(builder);
     }
     private GCGPVEIntention() {
-      skillIdList_ = emptyIntList();
+      skillIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,9 +109,8 @@ public final class GCGPVEIntentionOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int SKILL_ID_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList skillIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList skillIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 skill_id_list = 12;</code>
      * @return A list containing the skillIdList.
@@ -362,7 +361,7 @@ public final class GCGPVEIntentionOuterClass extends com.google.protobuf.Generat
         super.clear();
         bitField0_ = 0;
         cardGuid_ = 0;
-        skillIdList_ = emptyIntList();
+        skillIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -529,10 +528,10 @@ public final class GCGPVEIntentionOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList skillIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList skillIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSkillIdListIsMutable(int capacity) {
         if (!skillIdList_.isModifiable()) {
-          skillIdList_ = makeMutableCopy(skillIdList_, capacity);
+          skillIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(skillIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -607,7 +606,7 @@ public final class GCGPVEIntentionOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearSkillIdList() {
-        skillIdList_ = emptyIntList();
+        skillIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

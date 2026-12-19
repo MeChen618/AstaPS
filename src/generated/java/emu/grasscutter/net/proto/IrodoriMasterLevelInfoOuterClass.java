@@ -82,7 +82,7 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
       super(builder);
     }
     private IrodoriMasterLevelInfo() {
-      detailInfo_ = emptyList(emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo.class);
+      detailInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
     }
 
     public static final int DETAIL_INFO_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo> detailInfo_ =
-        emptyList(emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo> detailInfo_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo.class);
     /**
      * <code>repeated .IrodoriMasterLevelDetailInfo detail_info = 2;</code>
      */
@@ -379,7 +379,7 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
         bitField0_ = 0;
         levelId_ = 0;
         if (detailInfoBuilder_ == null) {
-          detailInfo_ = emptyList(emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo.class);
+          detailInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo.class);
         } else {
           detailInfo_ = null;
           detailInfoBuilder_.clear();
@@ -428,7 +428,7 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
           detailInfo_.makeImmutable();
           result.detailInfo_ = detailInfo_;
         } else {
-          result.detailInfo_ = detailInfoBuilder_.buildProtobufList();
+          result.detailInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(detailInfoBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -569,11 +569,11 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo> detailInfo_ =
-          emptyList(emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo> detailInfo_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo.class);
       private void ensureDetailInfoIsMutable() {
         if (!detailInfo_.isModifiable()) {
-          detailInfo_ = makeMutableCopy(detailInfo_);
+          detailInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(detailInfo_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -691,7 +691,7 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
       public Builder addAllDetailInfo(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo> values) {
         if (detailInfoBuilder_ == null) {
-          detailInfo_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          detailInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               detailInfo_, values);
         } else {
           detailInfoBuilder_.addAllMessages(values);
@@ -707,7 +707,7 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
        */
       public Builder clearDetailInfo() {
         if (detailInfoBuilder_ == null) {
-          detailInfo_ = emptyList(emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo.class);
+          detailInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo.class);
         } else {
           detailInfoBuilder_.clear();
         }

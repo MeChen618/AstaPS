@@ -94,7 +94,7 @@ public final class BeyondLocalEquipStuffBagSlotInfoDataOuterClass extends com.go
       super(builder);
     }
     private BeyondLocalEquipStuffBagSlotInfoData() {
-      suitableEquipTypeReferenceList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
+      suitableEquipTypeReferenceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
       slotName_ = "";
     }
 
@@ -129,8 +129,8 @@ public final class BeyondLocalEquipStuffBagSlotInfoDataOuterClass extends com.go
     }
 
     public static final int SUITABLE_EQUIP_TYPE_REFERENCE_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData> suitableEquipTypeReferenceList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData> suitableEquipTypeReferenceList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
     /**
      * <code>repeated .BeyondLocalConfigReferenceData suitable_equip_type_reference_list = 4;</code>
      */
@@ -441,7 +441,7 @@ public final class BeyondLocalEquipStuffBagSlotInfoDataOuterClass extends com.go
         bitField0_ = 0;
         iconId_ = 0;
         if (suitableEquipTypeReferenceListBuilder_ == null) {
-          suitableEquipTypeReferenceList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
+          suitableEquipTypeReferenceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
         } else {
           suitableEquipTypeReferenceList_ = null;
           suitableEquipTypeReferenceListBuilder_.clear();
@@ -491,7 +491,7 @@ public final class BeyondLocalEquipStuffBagSlotInfoDataOuterClass extends com.go
           suitableEquipTypeReferenceList_.makeImmutable();
           result.suitableEquipTypeReferenceList_ = suitableEquipTypeReferenceList_;
         } else {
-          result.suitableEquipTypeReferenceList_ = suitableEquipTypeReferenceListBuilder_.buildProtobufList();
+          result.suitableEquipTypeReferenceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(suitableEquipTypeReferenceListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -646,11 +646,11 @@ public final class BeyondLocalEquipStuffBagSlotInfoDataOuterClass extends com.go
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData> suitableEquipTypeReferenceList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData> suitableEquipTypeReferenceList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
       private void ensureSuitableEquipTypeReferenceListIsMutable() {
         if (!suitableEquipTypeReferenceList_.isModifiable()) {
-          suitableEquipTypeReferenceList_ = makeMutableCopy(suitableEquipTypeReferenceList_);
+          suitableEquipTypeReferenceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(suitableEquipTypeReferenceList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -768,7 +768,7 @@ public final class BeyondLocalEquipStuffBagSlotInfoDataOuterClass extends com.go
       public Builder addAllSuitableEquipTypeReferenceList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData> values) {
         if (suitableEquipTypeReferenceListBuilder_ == null) {
-          suitableEquipTypeReferenceList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          suitableEquipTypeReferenceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               suitableEquipTypeReferenceList_, values);
         } else {
           suitableEquipTypeReferenceListBuilder_.addAllMessages(values);
@@ -784,7 +784,7 @@ public final class BeyondLocalEquipStuffBagSlotInfoDataOuterClass extends com.go
        */
       public Builder clearSuitableEquipTypeReferenceList() {
         if (suitableEquipTypeReferenceListBuilder_ == null) {
-          suitableEquipTypeReferenceList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
+          suitableEquipTypeReferenceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.class);
         } else {
           suitableEquipTypeReferenceListBuilder_.clear();
         }

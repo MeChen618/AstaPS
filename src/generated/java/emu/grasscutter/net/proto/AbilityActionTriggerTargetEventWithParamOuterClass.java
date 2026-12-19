@@ -76,7 +76,7 @@ public final class AbilityActionTriggerTargetEventWithParamOuterClass extends co
       super(builder);
     }
     private AbilityActionTriggerTargetEventWithParam() {
-      dHMPNDBAGAI_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+      dHMPNDBAGAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class AbilityActionTriggerTargetEventWithParamOuterClass extends co
 
     private int bitField0_;
     public static final int DHMPNDBAGAI_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> dHMPNDBAGAI_ =
-        emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> dHMPNDBAGAI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
     /**
      * <code>repeated .AbilityScalarValueEntry DHMPNDBAGAI = 4;</code>
      */
@@ -350,7 +350,7 @@ public final class AbilityActionTriggerTargetEventWithParamOuterClass extends co
         super.clear();
         bitField0_ = 0;
         if (dHMPNDBAGAIBuilder_ == null) {
-          dHMPNDBAGAI_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+          dHMPNDBAGAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
         } else {
           dHMPNDBAGAI_ = null;
           dHMPNDBAGAIBuilder_.clear();
@@ -395,7 +395,7 @@ public final class AbilityActionTriggerTargetEventWithParamOuterClass extends co
           dHMPNDBAGAI_.makeImmutable();
           result.dHMPNDBAGAI_ = dHMPNDBAGAI_;
         } else {
-          result.dHMPNDBAGAI_ = dHMPNDBAGAIBuilder_.buildProtobufList();
+          result.dHMPNDBAGAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dHMPNDBAGAIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class AbilityActionTriggerTargetEventWithParamOuterClass extends co
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> dHMPNDBAGAI_ =
-          emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> dHMPNDBAGAI_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
       private void ensureDHMPNDBAGAIIsMutable() {
         if (!dHMPNDBAGAI_.isModifiable()) {
-          dHMPNDBAGAI_ = makeMutableCopy(dHMPNDBAGAI_);
+          dHMPNDBAGAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dHMPNDBAGAI_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class AbilityActionTriggerTargetEventWithParamOuterClass extends co
       public Builder addAllDHMPNDBAGAI(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> values) {
         if (dHMPNDBAGAIBuilder_ == null) {
-          dHMPNDBAGAI_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dHMPNDBAGAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dHMPNDBAGAI_, values);
         } else {
           dHMPNDBAGAIBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class AbilityActionTriggerTargetEventWithParamOuterClass extends co
        */
       public Builder clearDHMPNDBAGAI() {
         if (dHMPNDBAGAIBuilder_ == null) {
-          dHMPNDBAGAI_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+          dHMPNDBAGAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
         } else {
           dHMPNDBAGAIBuilder_.clear();
         }

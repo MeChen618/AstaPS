@@ -188,10 +188,10 @@ public final class BeyondHallPlacementOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private BeyondHallPlacement() {
-      oBDKFDIGPME_ = emptyList(emu.grasscutter.net.proto.GCNLEIFCBPDOuterClass.GCNLEIFCBPD.class);
-      avatarList_ = emptyList(emu.grasscutter.net.proto.BeyondAvatarPlacementInfoOuterClass.BeyondAvatarPlacementInfo.class);
-      playerUidList_ = emptyIntList();
-      cNCHCJGFAHP_ = emptyIntList();
+      oBDKFDIGPME_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCNLEIFCBPDOuterClass.GCNLEIFCBPD.class);
+      avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondAvatarPlacementInfoOuterClass.BeyondAvatarPlacementInfo.class);
+      playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      cNCHCJGFAHP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -236,8 +236,8 @@ public final class BeyondHallPlacementOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int OBDKFDIGPME_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCNLEIFCBPDOuterClass.GCNLEIFCBPD> oBDKFDIGPME_ =
-        emptyList(emu.grasscutter.net.proto.GCNLEIFCBPDOuterClass.GCNLEIFCBPD.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCNLEIFCBPDOuterClass.GCNLEIFCBPD> oBDKFDIGPME_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCNLEIFCBPDOuterClass.GCNLEIFCBPD.class);
     /**
      * <code>repeated .GCNLEIFCBPD OBDKFDIGPME = 5;</code>
      */
@@ -287,8 +287,8 @@ public final class BeyondHallPlacementOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int AVATAR_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondAvatarPlacementInfoOuterClass.BeyondAvatarPlacementInfo> avatarList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondAvatarPlacementInfoOuterClass.BeyondAvatarPlacementInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondAvatarPlacementInfoOuterClass.BeyondAvatarPlacementInfo> avatarList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondAvatarPlacementInfoOuterClass.BeyondAvatarPlacementInfo.class);
     /**
      * <code>repeated .BeyondAvatarPlacementInfo avatar_list = 6;</code>
      */
@@ -349,9 +349,8 @@ public final class BeyondHallPlacementOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int PLAYER_UID_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList playerUidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList playerUidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 player_uid_list = 8;</code>
      * @return A list containing the playerUidList.
@@ -379,9 +378,8 @@ public final class BeyondHallPlacementOuterClass extends com.google.protobuf.Gen
     private int playerUidListMemoizedSerializedSize = -1;
 
     public static final int CNCHCJGFAHP_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cNCHCJGFAHP_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList cNCHCJGFAHP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 CNCHCJGFAHP = 9;</code>
      * @return A list containing the cNCHCJGFAHP.
@@ -847,22 +845,22 @@ public final class BeyondHallPlacementOuterClass extends com.google.protobuf.Gen
         dHIBIFCMHKL_ = 0;
         fFJPJJBEJEN_ = 0;
         if (oBDKFDIGPMEBuilder_ == null) {
-          oBDKFDIGPME_ = emptyList(emu.grasscutter.net.proto.GCNLEIFCBPDOuterClass.GCNLEIFCBPD.class);
+          oBDKFDIGPME_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCNLEIFCBPDOuterClass.GCNLEIFCBPD.class);
         } else {
           oBDKFDIGPME_ = null;
           oBDKFDIGPMEBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000010);;
         if (avatarListBuilder_ == null) {
-          avatarList_ = emptyList(emu.grasscutter.net.proto.BeyondAvatarPlacementInfoOuterClass.BeyondAvatarPlacementInfo.class);
+          avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondAvatarPlacementInfoOuterClass.BeyondAvatarPlacementInfo.class);
         } else {
           avatarList_ = null;
           avatarListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000020);;
         templateId_ = 0;
-        playerUidList_ = emptyIntList();
-        cNCHCJGFAHP_ = emptyIntList();
+        playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        cNCHCJGFAHP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         cNEBPCNFKMN_ = false;
         settings_ = null;
         if (settingsBuilder_ != null) {
@@ -933,7 +931,7 @@ public final class BeyondHallPlacementOuterClass extends com.google.protobuf.Gen
           oBDKFDIGPME_.makeImmutable();
           result.oBDKFDIGPME_ = oBDKFDIGPME_;
         } else {
-          result.oBDKFDIGPME_ = oBDKFDIGPMEBuilder_.buildProtobufList();
+          result.oBDKFDIGPME_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oBDKFDIGPMEBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -941,7 +939,7 @@ public final class BeyondHallPlacementOuterClass extends com.google.protobuf.Gen
           avatarList_.makeImmutable();
           result.avatarList_ = avatarList_;
         } else {
-          result.avatarList_ = avatarListBuilder_.buildProtobufList();
+          result.avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -1266,11 +1264,11 @@ public final class BeyondHallPlacementOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCNLEIFCBPDOuterClass.GCNLEIFCBPD> oBDKFDIGPME_ =
-          emptyList(emu.grasscutter.net.proto.GCNLEIFCBPDOuterClass.GCNLEIFCBPD.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCNLEIFCBPDOuterClass.GCNLEIFCBPD> oBDKFDIGPME_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCNLEIFCBPDOuterClass.GCNLEIFCBPD.class);
       private void ensureOBDKFDIGPMEIsMutable() {
         if (!oBDKFDIGPME_.isModifiable()) {
-          oBDKFDIGPME_ = makeMutableCopy(oBDKFDIGPME_);
+          oBDKFDIGPME_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oBDKFDIGPME_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1388,7 +1386,7 @@ public final class BeyondHallPlacementOuterClass extends com.google.protobuf.Gen
       public Builder addAllOBDKFDIGPME(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCNLEIFCBPDOuterClass.GCNLEIFCBPD> values) {
         if (oBDKFDIGPMEBuilder_ == null) {
-          oBDKFDIGPME_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          oBDKFDIGPME_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               oBDKFDIGPME_, values);
         } else {
           oBDKFDIGPMEBuilder_.addAllMessages(values);
@@ -1404,7 +1402,7 @@ public final class BeyondHallPlacementOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearOBDKFDIGPME() {
         if (oBDKFDIGPMEBuilder_ == null) {
-          oBDKFDIGPME_ = emptyList(emu.grasscutter.net.proto.GCNLEIFCBPDOuterClass.GCNLEIFCBPD.class);
+          oBDKFDIGPME_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCNLEIFCBPDOuterClass.GCNLEIFCBPD.class);
         } else {
           oBDKFDIGPMEBuilder_.clear();
         }
@@ -1500,11 +1498,11 @@ public final class BeyondHallPlacementOuterClass extends com.google.protobuf.Gen
         return oBDKFDIGPMEBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondAvatarPlacementInfoOuterClass.BeyondAvatarPlacementInfo> avatarList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondAvatarPlacementInfoOuterClass.BeyondAvatarPlacementInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondAvatarPlacementInfoOuterClass.BeyondAvatarPlacementInfo> avatarList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondAvatarPlacementInfoOuterClass.BeyondAvatarPlacementInfo.class);
       private void ensureAvatarListIsMutable() {
         if (!avatarList_.isModifiable()) {
-          avatarList_ = makeMutableCopy(avatarList_);
+          avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarList_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1622,7 +1620,7 @@ public final class BeyondHallPlacementOuterClass extends com.google.protobuf.Gen
       public Builder addAllAvatarList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondAvatarPlacementInfoOuterClass.BeyondAvatarPlacementInfo> values) {
         if (avatarListBuilder_ == null) {
-          avatarList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               avatarList_, values);
         } else {
           avatarListBuilder_.addAllMessages(values);
@@ -1638,7 +1636,7 @@ public final class BeyondHallPlacementOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearAvatarList() {
         if (avatarListBuilder_ == null) {
-          avatarList_ = emptyList(emu.grasscutter.net.proto.BeyondAvatarPlacementInfoOuterClass.BeyondAvatarPlacementInfo.class);
+          avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondAvatarPlacementInfoOuterClass.BeyondAvatarPlacementInfo.class);
         } else {
           avatarListBuilder_.clear();
         }
@@ -1766,10 +1764,10 @@ public final class BeyondHallPlacementOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList playerUidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePlayerUidListIsMutable(int capacity) {
         if (!playerUidList_.isModifiable()) {
-          playerUidList_ = makeMutableCopy(playerUidList_, capacity);
+          playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(playerUidList_, capacity);
         }
         bitField0_ |= 0x00000080;
       }
@@ -1844,16 +1842,16 @@ public final class BeyondHallPlacementOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearPlayerUidList() {
-        playerUidList_ = emptyIntList();
+        playerUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList cNCHCJGFAHP_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList cNCHCJGFAHP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCNCHCJGFAHPIsMutable(int capacity) {
         if (!cNCHCJGFAHP_.isModifiable()) {
-          cNCHCJGFAHP_ = makeMutableCopy(cNCHCJGFAHP_, capacity);
+          cNCHCJGFAHP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cNCHCJGFAHP_, capacity);
         }
         bitField0_ |= 0x00000100;
       }
@@ -1928,7 +1926,7 @@ public final class BeyondHallPlacementOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearCNCHCJGFAHP() {
-        cNCHCJGFAHP_ = emptyIntList();
+        cNCHCJGFAHP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;

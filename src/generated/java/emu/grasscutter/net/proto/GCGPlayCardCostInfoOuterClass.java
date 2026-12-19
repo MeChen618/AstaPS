@@ -82,7 +82,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private GCGPlayCardCostInfo() {
-      tokenList_ = emptyList(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.TokenEntry.class);
+      tokenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.TokenEntry.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -618,8 +618,8 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
 
     private int bitField0_;
     public static final int TOKEN_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.TokenEntry> tokenList_ =
-        emptyList(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.TokenEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.TokenEntry> tokenList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.TokenEntry.class);
     /**
      * <code>repeated .GCGPlayCardCostInfo.TokenEntry token_list = 3;</code>
      */
@@ -891,7 +891,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
         super.clear();
         bitField0_ = 0;
         if (tokenListBuilder_ == null) {
-          tokenList_ = emptyList(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.TokenEntry.class);
+          tokenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.TokenEntry.class);
         } else {
           tokenList_ = null;
           tokenListBuilder_.clear();
@@ -937,7 +937,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
           tokenList_.makeImmutable();
           result.tokenList_ = tokenList_;
         } else {
-          result.tokenList_ = tokenListBuilder_.buildProtobufList();
+          result.tokenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tokenListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -1050,11 +1050,11 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.TokenEntry> tokenList_ =
-          emptyList(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.TokenEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.TokenEntry> tokenList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.TokenEntry.class);
       private void ensureTokenListIsMutable() {
         if (!tokenList_.isModifiable()) {
-          tokenList_ = makeMutableCopy(tokenList_);
+          tokenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(tokenList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -1172,7 +1172,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
       public Builder addAllTokenList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.TokenEntry> values) {
         if (tokenListBuilder_ == null) {
-          tokenList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          tokenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               tokenList_, values);
         } else {
           tokenListBuilder_.addAllMessages(values);
@@ -1188,7 +1188,7 @@ public final class GCGPlayCardCostInfoOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearTokenList() {
         if (tokenListBuilder_ == null) {
-          tokenList_ = emptyList(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.TokenEntry.class);
+          tokenList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayCardCostInfoOuterClass.GCGPlayCardCostInfo.TokenEntry.class);
         } else {
           tokenListBuilder_.clear();
         }

@@ -1076,7 +1076,7 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private SceneGalleryInfo() {
-      progressInfoList_ = emptyList(emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.class);
+      progressInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.class);
       stage_ = 0;
     }
 
@@ -1262,8 +1262,8 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int PROGRESS_INFO_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo> progressInfoList_ =
-        emptyList(emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo> progressInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.class);
     /**
      * <code>repeated .SceneGalleryProgressInfo progress_info_list = 1;</code>
      */
@@ -5119,7 +5119,7 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         bitField1_ = 0;
         bitField2_ = 0;
         if (progressInfoListBuilder_ == null) {
-          progressInfoList_ = emptyList(emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.class);
+          progressInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.class);
         } else {
           progressInfoList_ = null;
           progressInfoListBuilder_.clear();
@@ -5384,7 +5384,7 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
           progressInfoList_.makeImmutable();
           result.progressInfoList_ = progressInfoList_;
         } else {
-          result.progressInfoList_ = progressInfoListBuilder_.buildProtobufList();
+          result.progressInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(progressInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -6554,11 +6554,11 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
       private int bitField1_;
       private int bitField2_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo> progressInfoList_ =
-          emptyList(emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo> progressInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.class);
       private void ensureProgressInfoListIsMutable() {
         if (!progressInfoList_.isModifiable()) {
-          progressInfoList_ = makeMutableCopy(progressInfoList_);
+          progressInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(progressInfoList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -6676,7 +6676,7 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
       public Builder addAllProgressInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo> values) {
         if (progressInfoListBuilder_ == null) {
-          progressInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          progressInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               progressInfoList_, values);
         } else {
           progressInfoListBuilder_.addAllMessages(values);
@@ -6692,7 +6692,7 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearProgressInfoList() {
         if (progressInfoListBuilder_ == null) {
-          progressInfoList_ = emptyList(emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.class);
+          progressInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneGalleryProgressInfoOuterClass.SceneGalleryProgressInfo.class);
         } else {
           progressInfoListBuilder_.clear();
         }

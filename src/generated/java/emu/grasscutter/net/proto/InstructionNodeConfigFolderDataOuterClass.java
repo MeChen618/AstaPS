@@ -147,8 +147,8 @@ public final class InstructionNodeConfigFolderDataOuterClass extends com.google.
     }
     private InstructionNodeConfigFolderData() {
       name_ = "";
-      eHEDNIIKKNM_ = emptyList(emu.grasscutter.net.proto.InstructionNodeConfigFolderDataOuterClass.InstructionNodeConfigFolderData.class);
-      lMCEENHHAPP_ = emptyList(emu.grasscutter.net.proto.InstructionNodeConfigSummaryDataOuterClass.InstructionNodeConfigSummaryData.class);
+      eHEDNIIKKNM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeConfigFolderDataOuterClass.InstructionNodeConfigFolderData.class);
+      lMCEENHHAPP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeConfigSummaryDataOuterClass.InstructionNodeConfigSummaryData.class);
       aCMMPCFFNKL_ = 0;
     }
 
@@ -828,8 +828,8 @@ public final class InstructionNodeConfigFolderDataOuterClass extends com.google.
     }
 
     public static final int EHEDNIIKKNM_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionNodeConfigFolderDataOuterClass.InstructionNodeConfigFolderData> eHEDNIIKKNM_ =
-        emptyList(emu.grasscutter.net.proto.InstructionNodeConfigFolderDataOuterClass.InstructionNodeConfigFolderData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionNodeConfigFolderDataOuterClass.InstructionNodeConfigFolderData> eHEDNIIKKNM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeConfigFolderDataOuterClass.InstructionNodeConfigFolderData.class);
     /**
      * <code>repeated .InstructionNodeConfigFolderData EHEDNIIKKNM = 2;</code>
      */
@@ -879,8 +879,8 @@ public final class InstructionNodeConfigFolderDataOuterClass extends com.google.
     }
 
     public static final int LMCEENHHAPP_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionNodeConfigSummaryDataOuterClass.InstructionNodeConfigSummaryData> lMCEENHHAPP_ =
-        emptyList(emu.grasscutter.net.proto.InstructionNodeConfigSummaryDataOuterClass.InstructionNodeConfigSummaryData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionNodeConfigSummaryDataOuterClass.InstructionNodeConfigSummaryData> lMCEENHHAPP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeConfigSummaryDataOuterClass.InstructionNodeConfigSummaryData.class);
     /**
      * <code>repeated .InstructionNodeConfigSummaryData LMCEENHHAPP = 3;</code>
      */
@@ -1270,14 +1270,14 @@ public final class InstructionNodeConfigFolderDataOuterClass extends com.google.
         bitField0_ = 0;
         name_ = "";
         if (eHEDNIIKKNMBuilder_ == null) {
-          eHEDNIIKKNM_ = emptyList(emu.grasscutter.net.proto.InstructionNodeConfigFolderDataOuterClass.InstructionNodeConfigFolderData.class);
+          eHEDNIIKKNM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeConfigFolderDataOuterClass.InstructionNodeConfigFolderData.class);
         } else {
           eHEDNIIKKNM_ = null;
           eHEDNIIKKNMBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
         if (lMCEENHHAPPBuilder_ == null) {
-          lMCEENHHAPP_ = emptyList(emu.grasscutter.net.proto.InstructionNodeConfigSummaryDataOuterClass.InstructionNodeConfigSummaryData.class);
+          lMCEENHHAPP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeConfigSummaryDataOuterClass.InstructionNodeConfigSummaryData.class);
         } else {
           lMCEENHHAPP_ = null;
           lMCEENHHAPPBuilder_.clear();
@@ -1334,7 +1334,7 @@ public final class InstructionNodeConfigFolderDataOuterClass extends com.google.
           eHEDNIIKKNM_.makeImmutable();
           result.eHEDNIIKKNM_ = eHEDNIIKKNM_;
         } else {
-          result.eHEDNIIKKNM_ = eHEDNIIKKNMBuilder_.buildProtobufList();
+          result.eHEDNIIKKNM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eHEDNIIKKNMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -1342,7 +1342,7 @@ public final class InstructionNodeConfigFolderDataOuterClass extends com.google.
           lMCEENHHAPP_.makeImmutable();
           result.lMCEENHHAPP_ = lMCEENHHAPP_;
         } else {
-          result.lMCEENHHAPP_ = lMCEENHHAPPBuilder_.buildProtobufList();
+          result.lMCEENHHAPP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lMCEENHHAPPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -1632,11 +1632,11 @@ public final class InstructionNodeConfigFolderDataOuterClass extends com.google.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionNodeConfigFolderDataOuterClass.InstructionNodeConfigFolderData> eHEDNIIKKNM_ =
-          emptyList(emu.grasscutter.net.proto.InstructionNodeConfigFolderDataOuterClass.InstructionNodeConfigFolderData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionNodeConfigFolderDataOuterClass.InstructionNodeConfigFolderData> eHEDNIIKKNM_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeConfigFolderDataOuterClass.InstructionNodeConfigFolderData.class);
       private void ensureEHEDNIIKKNMIsMutable() {
         if (!eHEDNIIKKNM_.isModifiable()) {
-          eHEDNIIKKNM_ = makeMutableCopy(eHEDNIIKKNM_);
+          eHEDNIIKKNM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eHEDNIIKKNM_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1754,7 +1754,7 @@ public final class InstructionNodeConfigFolderDataOuterClass extends com.google.
       public Builder addAllEHEDNIIKKNM(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InstructionNodeConfigFolderDataOuterClass.InstructionNodeConfigFolderData> values) {
         if (eHEDNIIKKNMBuilder_ == null) {
-          eHEDNIIKKNM_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          eHEDNIIKKNM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               eHEDNIIKKNM_, values);
         } else {
           eHEDNIIKKNMBuilder_.addAllMessages(values);
@@ -1770,7 +1770,7 @@ public final class InstructionNodeConfigFolderDataOuterClass extends com.google.
        */
       public Builder clearEHEDNIIKKNM() {
         if (eHEDNIIKKNMBuilder_ == null) {
-          eHEDNIIKKNM_ = emptyList(emu.grasscutter.net.proto.InstructionNodeConfigFolderDataOuterClass.InstructionNodeConfigFolderData.class);
+          eHEDNIIKKNM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeConfigFolderDataOuterClass.InstructionNodeConfigFolderData.class);
         } else {
           eHEDNIIKKNMBuilder_.clear();
         }
@@ -1866,11 +1866,11 @@ public final class InstructionNodeConfigFolderDataOuterClass extends com.google.
         return eHEDNIIKKNMBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionNodeConfigSummaryDataOuterClass.InstructionNodeConfigSummaryData> lMCEENHHAPP_ =
-          emptyList(emu.grasscutter.net.proto.InstructionNodeConfigSummaryDataOuterClass.InstructionNodeConfigSummaryData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionNodeConfigSummaryDataOuterClass.InstructionNodeConfigSummaryData> lMCEENHHAPP_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeConfigSummaryDataOuterClass.InstructionNodeConfigSummaryData.class);
       private void ensureLMCEENHHAPPIsMutable() {
         if (!lMCEENHHAPP_.isModifiable()) {
-          lMCEENHHAPP_ = makeMutableCopy(lMCEENHHAPP_);
+          lMCEENHHAPP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lMCEENHHAPP_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1988,7 +1988,7 @@ public final class InstructionNodeConfigFolderDataOuterClass extends com.google.
       public Builder addAllLMCEENHHAPP(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InstructionNodeConfigSummaryDataOuterClass.InstructionNodeConfigSummaryData> values) {
         if (lMCEENHHAPPBuilder_ == null) {
-          lMCEENHHAPP_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          lMCEENHHAPP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               lMCEENHHAPP_, values);
         } else {
           lMCEENHHAPPBuilder_.addAllMessages(values);
@@ -2004,7 +2004,7 @@ public final class InstructionNodeConfigFolderDataOuterClass extends com.google.
        */
       public Builder clearLMCEENHHAPP() {
         if (lMCEENHHAPPBuilder_ == null) {
-          lMCEENHHAPP_ = emptyList(emu.grasscutter.net.proto.InstructionNodeConfigSummaryDataOuterClass.InstructionNodeConfigSummaryData.class);
+          lMCEENHHAPP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionNodeConfigSummaryDataOuterClass.InstructionNodeConfigSummaryData.class);
         } else {
           lMCEENHHAPPBuilder_.clear();
         }

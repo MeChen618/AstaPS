@@ -75,7 +75,7 @@ public final class JBMBFANKJBBOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private JBMBFANKJBB() {
-      bEACOKBEOLM_ = emptyIntList();
+      bEACOKBEOLM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -98,9 +98,8 @@ public final class JBMBFANKJBBOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int BEACOKBEOLM_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList bEACOKBEOLM_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList bEACOKBEOLM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 BEACOKBEOLM = 7;</code>
      * @return A list containing the bEACOKBEOLM.
@@ -361,7 +360,7 @@ public final class JBMBFANKJBBOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        bEACOKBEOLM_ = emptyIntList();
+        bEACOKBEOLM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         ruleType_ = 0;
         return this;
       }
@@ -497,10 +496,10 @@ public final class JBMBFANKJBBOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList bEACOKBEOLM_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList bEACOKBEOLM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureBEACOKBEOLMIsMutable(int capacity) {
         if (!bEACOKBEOLM_.isModifiable()) {
-          bEACOKBEOLM_ = makeMutableCopy(bEACOKBEOLM_, capacity);
+          bEACOKBEOLM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bEACOKBEOLM_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -575,7 +574,7 @@ public final class JBMBFANKJBBOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearBEACOKBEOLM() {
-        bEACOKBEOLM_ = emptyIntList();
+        bEACOKBEOLM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

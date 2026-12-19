@@ -86,7 +86,7 @@ public final class RoleCombatGetInviteFriendListRspOuterClass extends com.google
       super(builder);
     }
     private RoleCombatGetInviteFriendListRsp() {
-      friendList_ = emptyList(emu.grasscutter.net.proto.RoleCombatGetInviteFriendListRspOuterClass.RoleCombatGetInviteFriendListRsp.RoleCombatInviteFriendInfo.class);
+      friendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatGetInviteFriendListRspOuterClass.RoleCombatGetInviteFriendListRsp.RoleCombatInviteFriendInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -172,7 +172,7 @@ public final class RoleCombatGetInviteFriendListRspOuterClass extends com.google
         super(builder);
       }
       private RoleCombatInviteFriendInfo() {
-        eLKLBOFLIAH_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+        eLKLBOFLIAH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -195,8 +195,8 @@ public final class RoleCombatGetInviteFriendListRspOuterClass extends com.google
 
       private int bitField0_;
       public static final int ELKLBOFLIAH_FIELD_NUMBER = 10;
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> eLKLBOFLIAH_ =
-          emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> eLKLBOFLIAH_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       /**
        * <code>repeated .Uint32Pair ELKLBOFLIAH = 10;</code>
        */
@@ -503,7 +503,7 @@ public final class RoleCombatGetInviteFriendListRspOuterClass extends com.google
           super.clear();
           bitField0_ = 0;
           if (eLKLBOFLIAHBuilder_ == null) {
-            eLKLBOFLIAH_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+            eLKLBOFLIAH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
           } else {
             eLKLBOFLIAH_ = null;
             eLKLBOFLIAHBuilder_.clear();
@@ -559,7 +559,7 @@ public final class RoleCombatGetInviteFriendListRspOuterClass extends com.google
             eLKLBOFLIAH_.makeImmutable();
             result.eLKLBOFLIAH_ = eLKLBOFLIAH_;
           } else {
-            result.eLKLBOFLIAH_ = eLKLBOFLIAHBuilder_.buildProtobufList();
+            result.eLKLBOFLIAH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eLKLBOFLIAHBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -667,11 +667,11 @@ public final class RoleCombatGetInviteFriendListRspOuterClass extends com.google
         }
         private int bitField0_;
 
-        private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> eLKLBOFLIAH_ =
-            emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+        private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> eLKLBOFLIAH_ =
+            emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         private void ensureELKLBOFLIAHIsMutable() {
           if (!eLKLBOFLIAH_.isModifiable()) {
-            eLKLBOFLIAH_ = makeMutableCopy(eLKLBOFLIAH_);
+            eLKLBOFLIAH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eLKLBOFLIAH_);
           }
           bitField0_ |= 0x00000002;
         }
@@ -789,7 +789,7 @@ public final class RoleCombatGetInviteFriendListRspOuterClass extends com.google
         public Builder addAllELKLBOFLIAH(
             java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
           if (eLKLBOFLIAHBuilder_ == null) {
-            eLKLBOFLIAH_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+            eLKLBOFLIAH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
                 eLKLBOFLIAH_, values);
           } else {
             eLKLBOFLIAHBuilder_.addAllMessages(values);
@@ -805,7 +805,7 @@ public final class RoleCombatGetInviteFriendListRspOuterClass extends com.google
          */
         public Builder clearELKLBOFLIAH() {
           if (eLKLBOFLIAHBuilder_ == null) {
-            eLKLBOFLIAH_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+            eLKLBOFLIAH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
           } else {
             eLKLBOFLIAHBuilder_.clear();
           }
@@ -1088,8 +1088,8 @@ public final class RoleCombatGetInviteFriendListRspOuterClass extends com.google
     }
 
     public static final int FRIEND_LIST_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatGetInviteFriendListRspOuterClass.RoleCombatGetInviteFriendListRsp.RoleCombatInviteFriendInfo> friendList_ =
-        emptyList(emu.grasscutter.net.proto.RoleCombatGetInviteFriendListRspOuterClass.RoleCombatGetInviteFriendListRsp.RoleCombatInviteFriendInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatGetInviteFriendListRspOuterClass.RoleCombatGetInviteFriendListRsp.RoleCombatInviteFriendInfo> friendList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatGetInviteFriendListRspOuterClass.RoleCombatGetInviteFriendListRsp.RoleCombatInviteFriendInfo.class);
     /**
      * <code>repeated .RoleCombatGetInviteFriendListRsp.RoleCombatInviteFriendInfo friend_list = 13;</code>
      */
@@ -1355,7 +1355,7 @@ public final class RoleCombatGetInviteFriendListRspOuterClass extends com.google
         bitField0_ = 0;
         retcode_ = 0;
         if (friendListBuilder_ == null) {
-          friendList_ = emptyList(emu.grasscutter.net.proto.RoleCombatGetInviteFriendListRspOuterClass.RoleCombatGetInviteFriendListRsp.RoleCombatInviteFriendInfo.class);
+          friendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatGetInviteFriendListRspOuterClass.RoleCombatGetInviteFriendListRsp.RoleCombatInviteFriendInfo.class);
         } else {
           friendList_ = null;
           friendListBuilder_.clear();
@@ -1404,7 +1404,7 @@ public final class RoleCombatGetInviteFriendListRspOuterClass extends com.google
           friendList_.makeImmutable();
           result.friendList_ = friendList_;
         } else {
-          result.friendList_ = friendListBuilder_.buildProtobufList();
+          result.friendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(friendListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1545,11 +1545,11 @@ public final class RoleCombatGetInviteFriendListRspOuterClass extends com.google
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatGetInviteFriendListRspOuterClass.RoleCombatGetInviteFriendListRsp.RoleCombatInviteFriendInfo> friendList_ =
-          emptyList(emu.grasscutter.net.proto.RoleCombatGetInviteFriendListRspOuterClass.RoleCombatGetInviteFriendListRsp.RoleCombatInviteFriendInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatGetInviteFriendListRspOuterClass.RoleCombatGetInviteFriendListRsp.RoleCombatInviteFriendInfo> friendList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatGetInviteFriendListRspOuterClass.RoleCombatGetInviteFriendListRsp.RoleCombatInviteFriendInfo.class);
       private void ensureFriendListIsMutable() {
         if (!friendList_.isModifiable()) {
-          friendList_ = makeMutableCopy(friendList_);
+          friendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(friendList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1667,7 +1667,7 @@ public final class RoleCombatGetInviteFriendListRspOuterClass extends com.google
       public Builder addAllFriendList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RoleCombatGetInviteFriendListRspOuterClass.RoleCombatGetInviteFriendListRsp.RoleCombatInviteFriendInfo> values) {
         if (friendListBuilder_ == null) {
-          friendList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          friendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               friendList_, values);
         } else {
           friendListBuilder_.addAllMessages(values);
@@ -1683,7 +1683,7 @@ public final class RoleCombatGetInviteFriendListRspOuterClass extends com.google
        */
       public Builder clearFriendList() {
         if (friendListBuilder_ == null) {
-          friendList_ = emptyList(emu.grasscutter.net.proto.RoleCombatGetInviteFriendListRspOuterClass.RoleCombatGetInviteFriendListRsp.RoleCombatInviteFriendInfo.class);
+          friendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatGetInviteFriendListRspOuterClass.RoleCombatGetInviteFriendListRsp.RoleCombatInviteFriendInfo.class);
         } else {
           friendListBuilder_.clear();
         }

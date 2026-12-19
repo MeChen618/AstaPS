@@ -86,7 +86,7 @@ public final class PullRecentChatRspOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private PullRecentChatRsp() {
-      chatInfo_ = emptyList(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.class);
+      chatInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,8 +109,8 @@ public final class PullRecentChatRspOuterClass extends com.google.protobuf.Gener
 
     private int bitField0_;
     public static final int CHAT_INFO_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo> chatInfo_ =
-        emptyList(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo> chatInfo_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.class);
     /**
      * <code>repeated .ChatInfo chat_info = 3;</code>
      */
@@ -386,7 +386,7 @@ public final class PullRecentChatRspOuterClass extends com.google.protobuf.Gener
         super.clear();
         bitField0_ = 0;
         if (chatInfoBuilder_ == null) {
-          chatInfo_ = emptyList(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.class);
+          chatInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.class);
         } else {
           chatInfo_ = null;
           chatInfoBuilder_.clear();
@@ -432,7 +432,7 @@ public final class PullRecentChatRspOuterClass extends com.google.protobuf.Gener
           chatInfo_.makeImmutable();
           result.chatInfo_ = chatInfo_;
         } else {
-          result.chatInfo_ = chatInfoBuilder_.buildProtobufList();
+          result.chatInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(chatInfoBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -545,11 +545,11 @@ public final class PullRecentChatRspOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo> chatInfo_ =
-          emptyList(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo> chatInfo_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.class);
       private void ensureChatInfoIsMutable() {
         if (!chatInfo_.isModifiable()) {
-          chatInfo_ = makeMutableCopy(chatInfo_);
+          chatInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(chatInfo_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -667,7 +667,7 @@ public final class PullRecentChatRspOuterClass extends com.google.protobuf.Gener
       public Builder addAllChatInfo(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo> values) {
         if (chatInfoBuilder_ == null) {
-          chatInfo_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          chatInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               chatInfo_, values);
         } else {
           chatInfoBuilder_.addAllMessages(values);
@@ -683,7 +683,7 @@ public final class PullRecentChatRspOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearChatInfo() {
         if (chatInfoBuilder_ == null) {
-          chatInfo_ = emptyList(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.class);
+          chatInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.class);
         } else {
           chatInfoBuilder_.clear();
         }

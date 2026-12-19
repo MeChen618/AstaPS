@@ -103,8 +103,8 @@ public final class HomeGetBlueprintSlotInfoRspOuterClass extends com.google.prot
       super(builder);
     }
     private HomeGetBlueprintSlotInfoRsp() {
-      deleteSlotIdList_ = emptyIntList();
-      slotInfoList_ = emptyList(emu.grasscutter.net.proto.HomeBlueprintSlotInfoOuterClass.HomeBlueprintSlotInfo.class);
+      deleteSlotIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      slotInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeBlueprintSlotInfoOuterClass.HomeBlueprintSlotInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -127,9 +127,8 @@ public final class HomeGetBlueprintSlotInfoRspOuterClass extends com.google.prot
 
     private int bitField0_;
     public static final int DELETE_SLOT_ID_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList deleteSlotIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList deleteSlotIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 delete_slot_id_list = 1;</code>
      * @return A list containing the deleteSlotIdList.
@@ -157,8 +156,8 @@ public final class HomeGetBlueprintSlotInfoRspOuterClass extends com.google.prot
     private int deleteSlotIdListMemoizedSerializedSize = -1;
 
     public static final int SLOT_INFO_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeBlueprintSlotInfoOuterClass.HomeBlueprintSlotInfo> slotInfoList_ =
-        emptyList(emu.grasscutter.net.proto.HomeBlueprintSlotInfoOuterClass.HomeBlueprintSlotInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeBlueprintSlotInfoOuterClass.HomeBlueprintSlotInfo> slotInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeBlueprintSlotInfoOuterClass.HomeBlueprintSlotInfo.class);
     /**
      * <code>repeated .HomeBlueprintSlotInfo slot_info_list = 11;</code>
      */
@@ -461,9 +460,9 @@ public final class HomeGetBlueprintSlotInfoRspOuterClass extends com.google.prot
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        deleteSlotIdList_ = emptyIntList();
+        deleteSlotIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (slotInfoListBuilder_ == null) {
-          slotInfoList_ = emptyList(emu.grasscutter.net.proto.HomeBlueprintSlotInfoOuterClass.HomeBlueprintSlotInfo.class);
+          slotInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeBlueprintSlotInfoOuterClass.HomeBlueprintSlotInfo.class);
         } else {
           slotInfoList_ = null;
           slotInfoListBuilder_.clear();
@@ -513,7 +512,7 @@ public final class HomeGetBlueprintSlotInfoRspOuterClass extends com.google.prot
           slotInfoList_.makeImmutable();
           result.slotInfoList_ = slotInfoList_;
         } else {
-          result.slotInfoList_ = slotInfoListBuilder_.buildProtobufList();
+          result.slotInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(slotInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -654,10 +653,10 @@ public final class HomeGetBlueprintSlotInfoRspOuterClass extends com.google.prot
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList deleteSlotIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList deleteSlotIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDeleteSlotIdListIsMutable(int capacity) {
         if (!deleteSlotIdList_.isModifiable()) {
-          deleteSlotIdList_ = makeMutableCopy(deleteSlotIdList_, capacity);
+          deleteSlotIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(deleteSlotIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -732,17 +731,17 @@ public final class HomeGetBlueprintSlotInfoRspOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearDeleteSlotIdList() {
-        deleteSlotIdList_ = emptyIntList();
+        deleteSlotIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeBlueprintSlotInfoOuterClass.HomeBlueprintSlotInfo> slotInfoList_ =
-          emptyList(emu.grasscutter.net.proto.HomeBlueprintSlotInfoOuterClass.HomeBlueprintSlotInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeBlueprintSlotInfoOuterClass.HomeBlueprintSlotInfo> slotInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeBlueprintSlotInfoOuterClass.HomeBlueprintSlotInfo.class);
       private void ensureSlotInfoListIsMutable() {
         if (!slotInfoList_.isModifiable()) {
-          slotInfoList_ = makeMutableCopy(slotInfoList_);
+          slotInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(slotInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -860,7 +859,7 @@ public final class HomeGetBlueprintSlotInfoRspOuterClass extends com.google.prot
       public Builder addAllSlotInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeBlueprintSlotInfoOuterClass.HomeBlueprintSlotInfo> values) {
         if (slotInfoListBuilder_ == null) {
-          slotInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          slotInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               slotInfoList_, values);
         } else {
           slotInfoListBuilder_.addAllMessages(values);
@@ -876,7 +875,7 @@ public final class HomeGetBlueprintSlotInfoRspOuterClass extends com.google.prot
        */
       public Builder clearSlotInfoList() {
         if (slotInfoListBuilder_ == null) {
-          slotInfoList_ = emptyList(emu.grasscutter.net.proto.HomeBlueprintSlotInfoOuterClass.HomeBlueprintSlotInfo.class);
+          slotInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeBlueprintSlotInfoOuterClass.HomeBlueprintSlotInfo.class);
         } else {
           slotInfoListBuilder_.clear();
         }

@@ -117,8 +117,8 @@ public final class CNOGDPCKPGMOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private CNOGDPCKPGM() {
-      cIFHOGFGHAM_ = emptyIntList();
-      bCLOGLMGIGD_ = emptyList(emu.grasscutter.net.proto.LGFGPANDPCLOuterClass.LGFGPANDPCL.class);
+      cIFHOGFGHAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      bCLOGLMGIGD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LGFGPANDPCLOuterClass.LGFGPANDPCL.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -152,9 +152,8 @@ public final class CNOGDPCKPGMOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int CIFHOGFGHAM_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cIFHOGFGHAM_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList cIFHOGFGHAM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 CIFHOGFGHAM = 3;</code>
      * @return A list containing the cIFHOGFGHAM.
@@ -215,8 +214,8 @@ public final class CNOGDPCKPGMOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int BCLOGLMGIGD_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LGFGPANDPCLOuterClass.LGFGPANDPCL> bCLOGLMGIGD_ =
-        emptyList(emu.grasscutter.net.proto.LGFGPANDPCLOuterClass.LGFGPANDPCL.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LGFGPANDPCLOuterClass.LGFGPANDPCL> bCLOGLMGIGD_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LGFGPANDPCLOuterClass.LGFGPANDPCL.class);
     /**
      * <code>repeated .LGFGPANDPCL BCLOGLMGIGD = 15;</code>
      */
@@ -538,12 +537,12 @@ public final class CNOGDPCKPGMOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         eKGGGMJLOAO_ = 0;
-        cIFHOGFGHAM_ = emptyIntList();
+        cIFHOGFGHAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         expireTime_ = 0;
         dLLCJDKPKMF_ = 0;
         round_ = 0;
         if (bCLOGLMGIGDBuilder_ == null) {
-          bCLOGLMGIGD_ = emptyList(emu.grasscutter.net.proto.LGFGPANDPCLOuterClass.LGFGPANDPCL.class);
+          bCLOGLMGIGD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LGFGPANDPCLOuterClass.LGFGPANDPCL.class);
         } else {
           bCLOGLMGIGD_ = null;
           bCLOGLMGIGDBuilder_.clear();
@@ -608,7 +607,7 @@ public final class CNOGDPCKPGMOuterClass extends com.google.protobuf.GeneratedFi
           bCLOGLMGIGD_.makeImmutable();
           result.bCLOGLMGIGD_ = bCLOGLMGIGD_;
         } else {
-          result.bCLOGLMGIGD_ = bCLOGLMGIGDBuilder_.buildProtobufList();
+          result.bCLOGLMGIGD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bCLOGLMGIGDBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -801,10 +800,10 @@ public final class CNOGDPCKPGMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList cIFHOGFGHAM_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList cIFHOGFGHAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCIFHOGFGHAMIsMutable(int capacity) {
         if (!cIFHOGFGHAM_.isModifiable()) {
-          cIFHOGFGHAM_ = makeMutableCopy(cIFHOGFGHAM_, capacity);
+          cIFHOGFGHAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cIFHOGFGHAM_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -879,7 +878,7 @@ public final class CNOGDPCKPGMOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearCIFHOGFGHAM() {
-        cIFHOGFGHAM_ = emptyIntList();
+        cIFHOGFGHAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -981,11 +980,11 @@ public final class CNOGDPCKPGMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LGFGPANDPCLOuterClass.LGFGPANDPCL> bCLOGLMGIGD_ =
-          emptyList(emu.grasscutter.net.proto.LGFGPANDPCLOuterClass.LGFGPANDPCL.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LGFGPANDPCLOuterClass.LGFGPANDPCL> bCLOGLMGIGD_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LGFGPANDPCLOuterClass.LGFGPANDPCL.class);
       private void ensureBCLOGLMGIGDIsMutable() {
         if (!bCLOGLMGIGD_.isModifiable()) {
-          bCLOGLMGIGD_ = makeMutableCopy(bCLOGLMGIGD_);
+          bCLOGLMGIGD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bCLOGLMGIGD_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1103,7 +1102,7 @@ public final class CNOGDPCKPGMOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllBCLOGLMGIGD(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LGFGPANDPCLOuterClass.LGFGPANDPCL> values) {
         if (bCLOGLMGIGDBuilder_ == null) {
-          bCLOGLMGIGD_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          bCLOGLMGIGD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               bCLOGLMGIGD_, values);
         } else {
           bCLOGLMGIGDBuilder_.addAllMessages(values);
@@ -1119,7 +1118,7 @@ public final class CNOGDPCKPGMOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearBCLOGLMGIGD() {
         if (bCLOGLMGIGDBuilder_ == null) {
-          bCLOGLMGIGD_ = emptyList(emu.grasscutter.net.proto.LGFGPANDPCLOuterClass.LGFGPANDPCL.class);
+          bCLOGLMGIGD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LGFGPANDPCLOuterClass.LGFGPANDPCL.class);
         } else {
           bCLOGLMGIGDBuilder_.clear();
         }

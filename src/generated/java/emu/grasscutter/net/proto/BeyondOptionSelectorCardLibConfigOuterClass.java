@@ -76,7 +76,7 @@ public final class BeyondOptionSelectorCardLibConfigOuterClass extends com.googl
       super(builder);
     }
     private BeyondOptionSelectorCardLibConfig() {
-      cardList_ = emptyList(emu.grasscutter.net.proto.BeyondOptionSelectorCardConfigOuterClass.BeyondOptionSelectorCardConfig.class);
+      cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOptionSelectorCardConfigOuterClass.BeyondOptionSelectorCardConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondOptionSelectorCardLibConfigOuterClass extends com.googl
 
     private int bitField0_;
     public static final int CARD_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondOptionSelectorCardConfigOuterClass.BeyondOptionSelectorCardConfig> cardList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondOptionSelectorCardConfigOuterClass.BeyondOptionSelectorCardConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondOptionSelectorCardConfigOuterClass.BeyondOptionSelectorCardConfig> cardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOptionSelectorCardConfigOuterClass.BeyondOptionSelectorCardConfig.class);
     /**
      * <code>repeated .BeyondOptionSelectorCardConfig card_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondOptionSelectorCardLibConfigOuterClass extends com.googl
         super.clear();
         bitField0_ = 0;
         if (cardListBuilder_ == null) {
-          cardList_ = emptyList(emu.grasscutter.net.proto.BeyondOptionSelectorCardConfigOuterClass.BeyondOptionSelectorCardConfig.class);
+          cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOptionSelectorCardConfigOuterClass.BeyondOptionSelectorCardConfig.class);
         } else {
           cardList_ = null;
           cardListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondOptionSelectorCardLibConfigOuterClass extends com.googl
           cardList_.makeImmutable();
           result.cardList_ = cardList_;
         } else {
-          result.cardList_ = cardListBuilder_.buildProtobufList();
+          result.cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cardListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondOptionSelectorCardLibConfigOuterClass extends com.googl
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondOptionSelectorCardConfigOuterClass.BeyondOptionSelectorCardConfig> cardList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondOptionSelectorCardConfigOuterClass.BeyondOptionSelectorCardConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondOptionSelectorCardConfigOuterClass.BeyondOptionSelectorCardConfig> cardList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOptionSelectorCardConfigOuterClass.BeyondOptionSelectorCardConfig.class);
       private void ensureCardListIsMutable() {
         if (!cardList_.isModifiable()) {
-          cardList_ = makeMutableCopy(cardList_);
+          cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cardList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondOptionSelectorCardLibConfigOuterClass extends com.googl
       public Builder addAllCardList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondOptionSelectorCardConfigOuterClass.BeyondOptionSelectorCardConfig> values) {
         if (cardListBuilder_ == null) {
-          cardList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               cardList_, values);
         } else {
           cardListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondOptionSelectorCardLibConfigOuterClass extends com.googl
        */
       public Builder clearCardList() {
         if (cardListBuilder_ == null) {
-          cardList_ = emptyList(emu.grasscutter.net.proto.BeyondOptionSelectorCardConfigOuterClass.BeyondOptionSelectorCardConfig.class);
+          cardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOptionSelectorCardConfigOuterClass.BeyondOptionSelectorCardConfig.class);
         } else {
           cardListBuilder_.clear();
         }

@@ -86,7 +86,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
       super(builder);
     }
     private GetReliquarySetSchemeRsp() {
-      setSchemeList_ = emptyList(emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.class);
+      setSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,8 +109,8 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int SET_SCHEME_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData> setSchemeList_ =
-        emptyList(emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData> setSchemeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.class);
     /**
      * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
      */
@@ -386,7 +386,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
         super.clear();
         bitField0_ = 0;
         if (setSchemeListBuilder_ == null) {
-          setSchemeList_ = emptyList(emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.class);
+          setSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.class);
         } else {
           setSchemeList_ = null;
           setSchemeListBuilder_.clear();
@@ -432,7 +432,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
           setSchemeList_.makeImmutable();
           result.setSchemeList_ = setSchemeList_;
         } else {
-          result.setSchemeList_ = setSchemeListBuilder_.buildProtobufList();
+          result.setSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(setSchemeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -545,11 +545,11 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData> setSchemeList_ =
-          emptyList(emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData> setSchemeList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.class);
       private void ensureSetSchemeListIsMutable() {
         if (!setSchemeList_.isModifiable()) {
-          setSchemeList_ = makeMutableCopy(setSchemeList_);
+          setSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(setSchemeList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -667,7 +667,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
       public Builder addAllSetSchemeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData> values) {
         if (setSchemeListBuilder_ == null) {
-          setSchemeList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          setSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               setSchemeList_, values);
         } else {
           setSchemeListBuilder_.addAllMessages(values);
@@ -683,7 +683,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
        */
       public Builder clearSetSchemeList() {
         if (setSchemeListBuilder_ == null) {
-          setSchemeList_ = emptyList(emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.class);
+          setSchemeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.class);
         } else {
           setSchemeListBuilder_.clear();
         }

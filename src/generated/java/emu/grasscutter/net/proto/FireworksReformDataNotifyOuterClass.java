@@ -80,7 +80,7 @@ public final class FireworksReformDataNotifyOuterClass extends com.google.protob
       super(builder);
     }
     private FireworksReformDataNotify() {
-      fireworksReformDataList_ = emptyList(emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData.class);
+      fireworksReformDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class FireworksReformDataNotifyOuterClass extends com.google.protob
 
     private int bitField0_;
     public static final int FIREWORKS_REFORM_DATA_LIST_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData> fireworksReformDataList_ =
-        emptyList(emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData> fireworksReformDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData.class);
     /**
      * <code>repeated .FireworksReformData fireworks_reform_data_list = 12;</code>
      */
@@ -358,7 +358,7 @@ public final class FireworksReformDataNotifyOuterClass extends com.google.protob
         super.clear();
         bitField0_ = 0;
         if (fireworksReformDataListBuilder_ == null) {
-          fireworksReformDataList_ = emptyList(emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData.class);
+          fireworksReformDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData.class);
         } else {
           fireworksReformDataList_ = null;
           fireworksReformDataListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class FireworksReformDataNotifyOuterClass extends com.google.protob
           fireworksReformDataList_.makeImmutable();
           result.fireworksReformDataList_ = fireworksReformDataList_;
         } else {
-          result.fireworksReformDataList_ = fireworksReformDataListBuilder_.buildProtobufList();
+          result.fireworksReformDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fireworksReformDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class FireworksReformDataNotifyOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData> fireworksReformDataList_ =
-          emptyList(emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData> fireworksReformDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData.class);
       private void ensureFireworksReformDataListIsMutable() {
         if (!fireworksReformDataList_.isModifiable()) {
-          fireworksReformDataList_ = makeMutableCopy(fireworksReformDataList_);
+          fireworksReformDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fireworksReformDataList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class FireworksReformDataNotifyOuterClass extends com.google.protob
       public Builder addAllFireworksReformDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData> values) {
         if (fireworksReformDataListBuilder_ == null) {
-          fireworksReformDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          fireworksReformDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               fireworksReformDataList_, values);
         } else {
           fireworksReformDataListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class FireworksReformDataNotifyOuterClass extends com.google.protob
        */
       public Builder clearFireworksReformDataList() {
         if (fireworksReformDataListBuilder_ == null) {
-          fireworksReformDataList_ = emptyList(emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData.class);
+          fireworksReformDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData.class);
         } else {
           fireworksReformDataListBuilder_.clear();
         }

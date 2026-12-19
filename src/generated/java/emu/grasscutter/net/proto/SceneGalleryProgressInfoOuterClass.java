@@ -94,7 +94,7 @@ public final class SceneGalleryProgressInfoOuterClass extends com.google.protobu
     }
     private SceneGalleryProgressInfo() {
       key_ = "";
-      progressStageList_ = emptyIntList();
+      progressStageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -156,9 +156,8 @@ public final class SceneGalleryProgressInfoOuterClass extends com.google.protobu
     }
 
     public static final int PROGRESS_STAGE_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList progressStageList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList progressStageList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 progress_stage_list = 11;</code>
      * @return A list containing the progressStageList.
@@ -452,7 +451,7 @@ public final class SceneGalleryProgressInfoOuterClass extends com.google.protobu
         super.clear();
         bitField0_ = 0;
         key_ = "";
-        progressStageList_ = emptyIntList();
+        progressStageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         progress_ = 0;
         uiForm_ = 0;
         return this;
@@ -687,10 +686,10 @@ public final class SceneGalleryProgressInfoOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList progressStageList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList progressStageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureProgressStageListIsMutable(int capacity) {
         if (!progressStageList_.isModifiable()) {
-          progressStageList_ = makeMutableCopy(progressStageList_, capacity);
+          progressStageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(progressStageList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -765,7 +764,7 @@ public final class SceneGalleryProgressInfoOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearProgressStageList() {
-        progressStageList_ = emptyIntList();
+        progressStageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

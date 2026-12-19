@@ -80,7 +80,7 @@ public final class BeyondAvatarCostumeDataNotifyOuterClass extends com.google.pr
       super(builder);
     }
     private BeyondAvatarCostumeDataNotify() {
-      avatarDataList_ = emptyList(emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData.class);
+      avatarDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class BeyondAvatarCostumeDataNotifyOuterClass extends com.google.pr
 
     private int bitField0_;
     public static final int AVATAR_DATA_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData> avatarDataList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData> avatarDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData.class);
     /**
      * <code>repeated .BeyondAvatarCostumeData avatar_data_list = 2;</code>
      */
@@ -358,7 +358,7 @@ public final class BeyondAvatarCostumeDataNotifyOuterClass extends com.google.pr
         super.clear();
         bitField0_ = 0;
         if (avatarDataListBuilder_ == null) {
-          avatarDataList_ = emptyList(emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData.class);
+          avatarDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData.class);
         } else {
           avatarDataList_ = null;
           avatarDataListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class BeyondAvatarCostumeDataNotifyOuterClass extends com.google.pr
           avatarDataList_.makeImmutable();
           result.avatarDataList_ = avatarDataList_;
         } else {
-          result.avatarDataList_ = avatarDataListBuilder_.buildProtobufList();
+          result.avatarDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class BeyondAvatarCostumeDataNotifyOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData> avatarDataList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData> avatarDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData.class);
       private void ensureAvatarDataListIsMutable() {
         if (!avatarDataList_.isModifiable()) {
-          avatarDataList_ = makeMutableCopy(avatarDataList_);
+          avatarDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarDataList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class BeyondAvatarCostumeDataNotifyOuterClass extends com.google.pr
       public Builder addAllAvatarDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData> values) {
         if (avatarDataListBuilder_ == null) {
-          avatarDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          avatarDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               avatarDataList_, values);
         } else {
           avatarDataListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class BeyondAvatarCostumeDataNotifyOuterClass extends com.google.pr
        */
       public Builder clearAvatarDataList() {
         if (avatarDataListBuilder_ == null) {
-          avatarDataList_ = emptyList(emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData.class);
+          avatarDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData.class);
         } else {
           avatarDataListBuilder_.clear();
         }

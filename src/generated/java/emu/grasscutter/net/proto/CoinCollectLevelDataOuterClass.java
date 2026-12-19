@@ -151,7 +151,7 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private CoinCollectLevelData() {
-      doubleBestTeamInfoList_ = emptyList(emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.class);
+      doubleBestTeamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -285,8 +285,8 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int DOUBLE_BEST_TEAM_INFO_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData> doubleBestTeamInfoList_ =
-        emptyList(emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData> doubleBestTeamInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.class);
     /**
      * <code>repeated .CoinCollectTeamInfoData double_best_team_info_list = 9;</code>
      */
@@ -718,7 +718,7 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
         bPKMNGAMLDI_ = 0;
         aNIONDKIFJH_ = 0;
         if (doubleBestTeamInfoListBuilder_ == null) {
-          doubleBestTeamInfoList_ = emptyList(emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.class);
+          doubleBestTeamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.class);
         } else {
           doubleBestTeamInfoList_ = null;
           doubleBestTeamInfoListBuilder_.clear();
@@ -800,7 +800,7 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
           doubleBestTeamInfoList_.makeImmutable();
           result.doubleBestTeamInfoList_ = doubleBestTeamInfoList_;
         } else {
-          result.doubleBestTeamInfoList_ = doubleBestTeamInfoListBuilder_.buildProtobufList();
+          result.doubleBestTeamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(doubleBestTeamInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
@@ -1352,11 +1352,11 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData> doubleBestTeamInfoList_ =
-          emptyList(emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData> doubleBestTeamInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.class);
       private void ensureDoubleBestTeamInfoListIsMutable() {
         if (!doubleBestTeamInfoList_.isModifiable()) {
-          doubleBestTeamInfoList_ = makeMutableCopy(doubleBestTeamInfoList_);
+          doubleBestTeamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(doubleBestTeamInfoList_);
         }
         bitField0_ |= 0x00000100;
       }
@@ -1474,7 +1474,7 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
       public Builder addAllDoubleBestTeamInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData> values) {
         if (doubleBestTeamInfoListBuilder_ == null) {
-          doubleBestTeamInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          doubleBestTeamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               doubleBestTeamInfoList_, values);
         } else {
           doubleBestTeamInfoListBuilder_.addAllMessages(values);
@@ -1490,7 +1490,7 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearDoubleBestTeamInfoList() {
         if (doubleBestTeamInfoListBuilder_ == null) {
-          doubleBestTeamInfoList_ = emptyList(emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.class);
+          doubleBestTeamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.class);
         } else {
           doubleBestTeamInfoListBuilder_.clear();
         }

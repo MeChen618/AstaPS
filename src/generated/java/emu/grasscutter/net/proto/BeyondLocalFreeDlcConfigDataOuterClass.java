@@ -217,9 +217,9 @@ public final class BeyondLocalFreeDlcConfigDataOuterClass extends com.google.pro
       lJNPACEPKGI_ = 0;
       dlcDesc_ = "";
       cKLPEKIFFOE_ = 0;
-      dHNMMJOJIIB_ = emptyIntList();
+      dHNMMJOJIIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       dlcIconBytes_ = "";
-      aEJPFGKPFME_ = emptyIntList();
+      aEJPFGKPFME_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -418,9 +418,8 @@ public final class BeyondLocalFreeDlcConfigDataOuterClass extends com.google.pro
     }
 
     public static final int DHNMMJOJIIB_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList dHNMMJOJIIB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList dHNMMJOJIIB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 DHNMMJOJIIB = 10;</code>
      * @return A list containing the dHNMMJOJIIB.
@@ -554,9 +553,8 @@ public final class BeyondLocalFreeDlcConfigDataOuterClass extends com.google.pro
     }
 
     public static final int AEJPFGKPFME_FIELD_NUMBER = 503;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aEJPFGKPFME_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList aEJPFGKPFME_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 AEJPFGKPFME = 503;</code>
      * @return A list containing the aEJPFGKPFME.
@@ -992,7 +990,7 @@ public final class BeyondLocalFreeDlcConfigDataOuterClass extends com.google.pro
         dHKGENOHGHE_ = false;
         lBKNKNJIHFI_ = 0;
         cKLPEKIFFOE_ = 0;
-        dHNMMJOJIIB_ = emptyIntList();
+        dHNMMJOJIIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         activeConfig_ = null;
         if (activeConfigBuilder_ != null) {
           activeConfigBuilder_.dispose();
@@ -1002,7 +1000,7 @@ public final class BeyondLocalFreeDlcConfigDataOuterClass extends com.google.pro
         oGHMFCEOJGD_ = 0;
         dlcIconBytes_ = "";
         fIIOBKLEJGH_ = 0;
-        aEJPFGKPFME_ = emptyIntList();
+        aEJPFGKPFME_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -1760,10 +1758,10 @@ public final class BeyondLocalFreeDlcConfigDataOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList dHNMMJOJIIB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList dHNMMJOJIIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDHNMMJOJIIBIsMutable(int capacity) {
         if (!dHNMMJOJIIB_.isModifiable()) {
-          dHNMMJOJIIB_ = makeMutableCopy(dHNMMJOJIIB_, capacity);
+          dHNMMJOJIIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dHNMMJOJIIB_, capacity);
         }
         bitField0_ |= 0x00000400;
       }
@@ -1838,7 +1836,7 @@ public final class BeyondLocalFreeDlcConfigDataOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearDHNMMJOJIIB() {
-        dHNMMJOJIIB_ = emptyIntList();
+        dHNMMJOJIIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
@@ -2140,10 +2138,10 @@ public final class BeyondLocalFreeDlcConfigDataOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList aEJPFGKPFME_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList aEJPFGKPFME_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAEJPFGKPFMEIsMutable(int capacity) {
         if (!aEJPFGKPFME_.isModifiable()) {
-          aEJPFGKPFME_ = makeMutableCopy(aEJPFGKPFME_, capacity);
+          aEJPFGKPFME_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aEJPFGKPFME_, capacity);
         }
         bitField0_ |= 0x00008000;
       }
@@ -2218,7 +2216,7 @@ public final class BeyondLocalFreeDlcConfigDataOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearAEJPFGKPFME() {
-        aEJPFGKPFME_ = emptyIntList();
+        aEJPFGKPFME_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00008000);
         onChanged();
         return this;

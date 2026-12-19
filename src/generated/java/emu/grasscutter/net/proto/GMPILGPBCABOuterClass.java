@@ -69,7 +69,7 @@ public final class GMPILGPBCABOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private GMPILGPBCAB() {
-      bICBMPHADDL_ = emptyIntList();
+      bICBMPHADDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -92,9 +92,8 @@ public final class GMPILGPBCABOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int BICBMPHADDL_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList bICBMPHADDL_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList bICBMPHADDL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 BICBMPHADDL = 3;</code>
      * @return A list containing the bICBMPHADDL.
@@ -333,7 +332,7 @@ public final class GMPILGPBCABOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        bICBMPHADDL_ = emptyIntList();
+        bICBMPHADDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -456,10 +455,10 @@ public final class GMPILGPBCABOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList bICBMPHADDL_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList bICBMPHADDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureBICBMPHADDLIsMutable(int capacity) {
         if (!bICBMPHADDL_.isModifiable()) {
-          bICBMPHADDL_ = makeMutableCopy(bICBMPHADDL_, capacity);
+          bICBMPHADDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bICBMPHADDL_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -534,7 +533,7 @@ public final class GMPILGPBCABOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearBICBMPHADDL() {
-        bICBMPHADDL_ = emptyIntList();
+        bICBMPHADDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

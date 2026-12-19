@@ -82,7 +82,7 @@ public final class SceneGalleryInstaleSprayInfoOuterClass extends com.google.pro
       super(builder);
     }
     private SceneGalleryInstaleSprayInfo() {
-      buffInfoList_ = emptyList(emu.grasscutter.net.proto.SceneGalleryInstableSprayBuffInfoOuterClass.SceneGalleryInstableSprayBuffInfo.class);
+      buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneGalleryInstableSprayBuffInfoOuterClass.SceneGalleryInstableSprayBuffInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class SceneGalleryInstaleSprayInfoOuterClass extends com.google.pro
     }
 
     public static final int BUFF_INFO_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SceneGalleryInstableSprayBuffInfoOuterClass.SceneGalleryInstableSprayBuffInfo> buffInfoList_ =
-        emptyList(emu.grasscutter.net.proto.SceneGalleryInstableSprayBuffInfoOuterClass.SceneGalleryInstableSprayBuffInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SceneGalleryInstableSprayBuffInfoOuterClass.SceneGalleryInstableSprayBuffInfo> buffInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneGalleryInstableSprayBuffInfoOuterClass.SceneGalleryInstableSprayBuffInfo.class);
     /**
      * <code>repeated .SceneGalleryInstableSprayBuffInfo buff_info_list = 2;</code>
      */
@@ -379,7 +379,7 @@ public final class SceneGalleryInstaleSprayInfoOuterClass extends com.google.pro
         bitField0_ = 0;
         score_ = 0;
         if (buffInfoListBuilder_ == null) {
-          buffInfoList_ = emptyList(emu.grasscutter.net.proto.SceneGalleryInstableSprayBuffInfoOuterClass.SceneGalleryInstableSprayBuffInfo.class);
+          buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneGalleryInstableSprayBuffInfoOuterClass.SceneGalleryInstableSprayBuffInfo.class);
         } else {
           buffInfoList_ = null;
           buffInfoListBuilder_.clear();
@@ -428,7 +428,7 @@ public final class SceneGalleryInstaleSprayInfoOuterClass extends com.google.pro
           buffInfoList_.makeImmutable();
           result.buffInfoList_ = buffInfoList_;
         } else {
-          result.buffInfoList_ = buffInfoListBuilder_.buildProtobufList();
+          result.buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(buffInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -569,11 +569,11 @@ public final class SceneGalleryInstaleSprayInfoOuterClass extends com.google.pro
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SceneGalleryInstableSprayBuffInfoOuterClass.SceneGalleryInstableSprayBuffInfo> buffInfoList_ =
-          emptyList(emu.grasscutter.net.proto.SceneGalleryInstableSprayBuffInfoOuterClass.SceneGalleryInstableSprayBuffInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SceneGalleryInstableSprayBuffInfoOuterClass.SceneGalleryInstableSprayBuffInfo> buffInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneGalleryInstableSprayBuffInfoOuterClass.SceneGalleryInstableSprayBuffInfo.class);
       private void ensureBuffInfoListIsMutable() {
         if (!buffInfoList_.isModifiable()) {
-          buffInfoList_ = makeMutableCopy(buffInfoList_);
+          buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(buffInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -691,7 +691,7 @@ public final class SceneGalleryInstaleSprayInfoOuterClass extends com.google.pro
       public Builder addAllBuffInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SceneGalleryInstableSprayBuffInfoOuterClass.SceneGalleryInstableSprayBuffInfo> values) {
         if (buffInfoListBuilder_ == null) {
-          buffInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               buffInfoList_, values);
         } else {
           buffInfoListBuilder_.addAllMessages(values);
@@ -707,7 +707,7 @@ public final class SceneGalleryInstaleSprayInfoOuterClass extends com.google.pro
        */
       public Builder clearBuffInfoList() {
         if (buffInfoListBuilder_ == null) {
-          buffInfoList_ = emptyList(emu.grasscutter.net.proto.SceneGalleryInstableSprayBuffInfoOuterClass.SceneGalleryInstableSprayBuffInfo.class);
+          buffInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneGalleryInstableSprayBuffInfoOuterClass.SceneGalleryInstableSprayBuffInfo.class);
         } else {
           buffInfoListBuilder_.clear();
         }

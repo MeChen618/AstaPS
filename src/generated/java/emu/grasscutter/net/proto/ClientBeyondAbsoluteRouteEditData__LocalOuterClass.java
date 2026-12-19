@@ -94,7 +94,7 @@ public final class ClientBeyondAbsoluteRouteEditData__LocalOuterClass extends co
       super(builder);
     }
     private ClientBeyondAbsoluteRouteEditData__Local() {
-      absolutePointList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalAbsoluteRoutePointDataOuterClass.BeyondLocalAbsoluteRoutePointData.class);
+      absolutePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAbsoluteRoutePointDataOuterClass.BeyondLocalAbsoluteRoutePointData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -128,8 +128,8 @@ public final class ClientBeyondAbsoluteRouteEditData__LocalOuterClass extends co
     }
 
     public static final int ABSOLUTE_POINT_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalAbsoluteRoutePointDataOuterClass.BeyondLocalAbsoluteRoutePointData> absolutePointList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalAbsoluteRoutePointDataOuterClass.BeyondLocalAbsoluteRoutePointData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalAbsoluteRoutePointDataOuterClass.BeyondLocalAbsoluteRoutePointData> absolutePointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAbsoluteRoutePointDataOuterClass.BeyondLocalAbsoluteRoutePointData.class);
     /**
      * <code>repeated .BeyondLocalAbsoluteRoutePointData absolute_point_list = 3;</code>
      */
@@ -437,7 +437,7 @@ public final class ClientBeyondAbsoluteRouteEditData__LocalOuterClass extends co
         bitField0_ = 0;
         absoluteRouteId_ = 0;
         if (absolutePointListBuilder_ == null) {
-          absolutePointList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalAbsoluteRoutePointDataOuterClass.BeyondLocalAbsoluteRoutePointData.class);
+          absolutePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAbsoluteRoutePointDataOuterClass.BeyondLocalAbsoluteRoutePointData.class);
         } else {
           absolutePointList_ = null;
           absolutePointListBuilder_.clear();
@@ -488,7 +488,7 @@ public final class ClientBeyondAbsoluteRouteEditData__LocalOuterClass extends co
           absolutePointList_.makeImmutable();
           result.absolutePointList_ = absolutePointList_;
         } else {
-          result.absolutePointList_ = absolutePointListBuilder_.buildProtobufList();
+          result.absolutePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(absolutePointListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -653,11 +653,11 @@ public final class ClientBeyondAbsoluteRouteEditData__LocalOuterClass extends co
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalAbsoluteRoutePointDataOuterClass.BeyondLocalAbsoluteRoutePointData> absolutePointList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalAbsoluteRoutePointDataOuterClass.BeyondLocalAbsoluteRoutePointData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalAbsoluteRoutePointDataOuterClass.BeyondLocalAbsoluteRoutePointData> absolutePointList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAbsoluteRoutePointDataOuterClass.BeyondLocalAbsoluteRoutePointData.class);
       private void ensureAbsolutePointListIsMutable() {
         if (!absolutePointList_.isModifiable()) {
-          absolutePointList_ = makeMutableCopy(absolutePointList_);
+          absolutePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(absolutePointList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -775,7 +775,7 @@ public final class ClientBeyondAbsoluteRouteEditData__LocalOuterClass extends co
       public Builder addAllAbsolutePointList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalAbsoluteRoutePointDataOuterClass.BeyondLocalAbsoluteRoutePointData> values) {
         if (absolutePointListBuilder_ == null) {
-          absolutePointList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          absolutePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               absolutePointList_, values);
         } else {
           absolutePointListBuilder_.addAllMessages(values);
@@ -791,7 +791,7 @@ public final class ClientBeyondAbsoluteRouteEditData__LocalOuterClass extends co
        */
       public Builder clearAbsolutePointList() {
         if (absolutePointListBuilder_ == null) {
-          absolutePointList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalAbsoluteRoutePointDataOuterClass.BeyondLocalAbsoluteRoutePointData.class);
+          absolutePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalAbsoluteRoutePointDataOuterClass.BeyondLocalAbsoluteRoutePointData.class);
         } else {
           absolutePointListBuilder_.clear();
         }

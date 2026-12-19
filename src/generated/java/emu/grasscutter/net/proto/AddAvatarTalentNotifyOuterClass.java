@@ -98,7 +98,7 @@ public final class AddAvatarTalentNotifyOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private AddAvatarTalentNotify() {
-      transferItemList_ = emptyList(emu.grasscutter.net.proto.AddAvatarTalentTransferItem._AddAvatarTalentTransferItem.class);
+      transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AddAvatarTalentTransferItem._AddAvatarTalentTransferItem.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -121,8 +121,8 @@ public final class AddAvatarTalentNotifyOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int TRANSFER_ITEM_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AddAvatarTalentTransferItem._AddAvatarTalentTransferItem> transferItemList_ =
-        emptyList(emu.grasscutter.net.proto.AddAvatarTalentTransferItem._AddAvatarTalentTransferItem.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AddAvatarTalentTransferItem._AddAvatarTalentTransferItem> transferItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AddAvatarTalentTransferItem._AddAvatarTalentTransferItem.class);
     /**
      * <code>repeated ._AddAvatarTalentTransferItem transfer_item_list = 6;</code>
      */
@@ -442,7 +442,7 @@ public final class AddAvatarTalentNotifyOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         if (transferItemListBuilder_ == null) {
-          transferItemList_ = emptyList(emu.grasscutter.net.proto.AddAvatarTalentTransferItem._AddAvatarTalentTransferItem.class);
+          transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AddAvatarTalentTransferItem._AddAvatarTalentTransferItem.class);
         } else {
           transferItemList_ = null;
           transferItemListBuilder_.clear();
@@ -490,7 +490,7 @@ public final class AddAvatarTalentNotifyOuterClass extends com.google.protobuf.G
           transferItemList_.makeImmutable();
           result.transferItemList_ = transferItemList_;
         } else {
-          result.transferItemList_ = transferItemListBuilder_.buildProtobufList();
+          result.transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(transferItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -627,11 +627,11 @@ public final class AddAvatarTalentNotifyOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AddAvatarTalentTransferItem._AddAvatarTalentTransferItem> transferItemList_ =
-          emptyList(emu.grasscutter.net.proto.AddAvatarTalentTransferItem._AddAvatarTalentTransferItem.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AddAvatarTalentTransferItem._AddAvatarTalentTransferItem> transferItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AddAvatarTalentTransferItem._AddAvatarTalentTransferItem.class);
       private void ensureTransferItemListIsMutable() {
         if (!transferItemList_.isModifiable()) {
-          transferItemList_ = makeMutableCopy(transferItemList_);
+          transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(transferItemList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -749,7 +749,7 @@ public final class AddAvatarTalentNotifyOuterClass extends com.google.protobuf.G
       public Builder addAllTransferItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AddAvatarTalentTransferItem._AddAvatarTalentTransferItem> values) {
         if (transferItemListBuilder_ == null) {
-          transferItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               transferItemList_, values);
         } else {
           transferItemListBuilder_.addAllMessages(values);
@@ -765,7 +765,7 @@ public final class AddAvatarTalentNotifyOuterClass extends com.google.protobuf.G
        */
       public Builder clearTransferItemList() {
         if (transferItemListBuilder_ == null) {
-          transferItemList_ = emptyList(emu.grasscutter.net.proto.AddAvatarTalentTransferItem._AddAvatarTalentTransferItem.class);
+          transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AddAvatarTalentTransferItem._AddAvatarTalentTransferItem.class);
         } else {
           transferItemListBuilder_.clear();
         }

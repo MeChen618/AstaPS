@@ -76,7 +76,7 @@ public final class GLHOFNPADHJOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private GLHOFNPADHJ() {
-      fALOAPGPIDH_ = emptyList(emu.grasscutter.net.proto.BeyondLevelConfigTeamConfigOuterClass.BeyondLevelConfigTeamConfig.class);
+      fALOAPGPIDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLevelConfigTeamConfigOuterClass.BeyondLevelConfigTeamConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class GLHOFNPADHJOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int FALOAPGPIDH_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLevelConfigTeamConfigOuterClass.BeyondLevelConfigTeamConfig> fALOAPGPIDH_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLevelConfigTeamConfigOuterClass.BeyondLevelConfigTeamConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLevelConfigTeamConfigOuterClass.BeyondLevelConfigTeamConfig> fALOAPGPIDH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLevelConfigTeamConfigOuterClass.BeyondLevelConfigTeamConfig.class);
     /**
      * <code>repeated .BeyondLevelConfigTeamConfig FALOAPGPIDH = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class GLHOFNPADHJOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         if (fALOAPGPIDHBuilder_ == null) {
-          fALOAPGPIDH_ = emptyList(emu.grasscutter.net.proto.BeyondLevelConfigTeamConfigOuterClass.BeyondLevelConfigTeamConfig.class);
+          fALOAPGPIDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLevelConfigTeamConfigOuterClass.BeyondLevelConfigTeamConfig.class);
         } else {
           fALOAPGPIDH_ = null;
           fALOAPGPIDHBuilder_.clear();
@@ -395,7 +395,7 @@ public final class GLHOFNPADHJOuterClass extends com.google.protobuf.GeneratedFi
           fALOAPGPIDH_.makeImmutable();
           result.fALOAPGPIDH_ = fALOAPGPIDH_;
         } else {
-          result.fALOAPGPIDH_ = fALOAPGPIDHBuilder_.buildProtobufList();
+          result.fALOAPGPIDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fALOAPGPIDHBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class GLHOFNPADHJOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLevelConfigTeamConfigOuterClass.BeyondLevelConfigTeamConfig> fALOAPGPIDH_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLevelConfigTeamConfigOuterClass.BeyondLevelConfigTeamConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLevelConfigTeamConfigOuterClass.BeyondLevelConfigTeamConfig> fALOAPGPIDH_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLevelConfigTeamConfigOuterClass.BeyondLevelConfigTeamConfig.class);
       private void ensureFALOAPGPIDHIsMutable() {
         if (!fALOAPGPIDH_.isModifiable()) {
-          fALOAPGPIDH_ = makeMutableCopy(fALOAPGPIDH_);
+          fALOAPGPIDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fALOAPGPIDH_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class GLHOFNPADHJOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllFALOAPGPIDH(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLevelConfigTeamConfigOuterClass.BeyondLevelConfigTeamConfig> values) {
         if (fALOAPGPIDHBuilder_ == null) {
-          fALOAPGPIDH_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          fALOAPGPIDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               fALOAPGPIDH_, values);
         } else {
           fALOAPGPIDHBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class GLHOFNPADHJOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearFALOAPGPIDH() {
         if (fALOAPGPIDHBuilder_ == null) {
-          fALOAPGPIDH_ = emptyList(emu.grasscutter.net.proto.BeyondLevelConfigTeamConfigOuterClass.BeyondLevelConfigTeamConfig.class);
+          fALOAPGPIDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLevelConfigTeamConfigOuterClass.BeyondLevelConfigTeamConfig.class);
         } else {
           fALOAPGPIDHBuilder_.clear();
         }

@@ -82,7 +82,7 @@ public final class BlessingGetFriendPicListRspOuterClass extends com.google.prot
       super(builder);
     }
     private BlessingGetFriendPicListRsp() {
-      friendPicDataList_ = emptyList(emu.grasscutter.net.proto.BlessingFriendPicDataOuterClass.BlessingFriendPicData.class);
+      friendPicDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BlessingFriendPicDataOuterClass.BlessingFriendPicData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class BlessingGetFriendPicListRspOuterClass extends com.google.prot
     }
 
     public static final int FRIEND_PIC_DATA_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BlessingFriendPicDataOuterClass.BlessingFriendPicData> friendPicDataList_ =
-        emptyList(emu.grasscutter.net.proto.BlessingFriendPicDataOuterClass.BlessingFriendPicData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BlessingFriendPicDataOuterClass.BlessingFriendPicData> friendPicDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BlessingFriendPicDataOuterClass.BlessingFriendPicData.class);
     /**
      * <code>repeated .BlessingFriendPicData friend_pic_data_list = 2;</code>
      */
@@ -379,7 +379,7 @@ public final class BlessingGetFriendPicListRspOuterClass extends com.google.prot
         bitField0_ = 0;
         retcode_ = 0;
         if (friendPicDataListBuilder_ == null) {
-          friendPicDataList_ = emptyList(emu.grasscutter.net.proto.BlessingFriendPicDataOuterClass.BlessingFriendPicData.class);
+          friendPicDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BlessingFriendPicDataOuterClass.BlessingFriendPicData.class);
         } else {
           friendPicDataList_ = null;
           friendPicDataListBuilder_.clear();
@@ -428,7 +428,7 @@ public final class BlessingGetFriendPicListRspOuterClass extends com.google.prot
           friendPicDataList_.makeImmutable();
           result.friendPicDataList_ = friendPicDataList_;
         } else {
-          result.friendPicDataList_ = friendPicDataListBuilder_.buildProtobufList();
+          result.friendPicDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(friendPicDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -569,11 +569,11 @@ public final class BlessingGetFriendPicListRspOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BlessingFriendPicDataOuterClass.BlessingFriendPicData> friendPicDataList_ =
-          emptyList(emu.grasscutter.net.proto.BlessingFriendPicDataOuterClass.BlessingFriendPicData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BlessingFriendPicDataOuterClass.BlessingFriendPicData> friendPicDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BlessingFriendPicDataOuterClass.BlessingFriendPicData.class);
       private void ensureFriendPicDataListIsMutable() {
         if (!friendPicDataList_.isModifiable()) {
-          friendPicDataList_ = makeMutableCopy(friendPicDataList_);
+          friendPicDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(friendPicDataList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -691,7 +691,7 @@ public final class BlessingGetFriendPicListRspOuterClass extends com.google.prot
       public Builder addAllFriendPicDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BlessingFriendPicDataOuterClass.BlessingFriendPicData> values) {
         if (friendPicDataListBuilder_ == null) {
-          friendPicDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          friendPicDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               friendPicDataList_, values);
         } else {
           friendPicDataListBuilder_.addAllMessages(values);
@@ -707,7 +707,7 @@ public final class BlessingGetFriendPicListRspOuterClass extends com.google.prot
        */
       public Builder clearFriendPicDataList() {
         if (friendPicDataListBuilder_ == null) {
-          friendPicDataList_ = emptyList(emu.grasscutter.net.proto.BlessingFriendPicDataOuterClass.BlessingFriendPicData.class);
+          friendPicDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BlessingFriendPicDataOuterClass.BlessingFriendPicData.class);
         } else {
           friendPicDataListBuilder_.clear();
         }

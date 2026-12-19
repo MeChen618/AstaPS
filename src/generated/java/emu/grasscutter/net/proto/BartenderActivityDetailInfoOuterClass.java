@@ -146,10 +146,10 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
       super(builder);
     }
     private BartenderActivityDetailInfo() {
-      iEKIBJBLNKF_ = emptyIntList();
-      gDBLIGLPIFN_ = emptyIntList();
-      unlockTaskList_ = emptyList(emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo.class);
-      unlockLevelList_ = emptyList(emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.class);
+      iEKIBJBLNKF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      gDBLIGLPIFN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      unlockTaskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo.class);
+      unlockLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -172,9 +172,8 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
 
     private int bitField0_;
     public static final int IEKIBJBLNKF_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList iEKIBJBLNKF_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList iEKIBJBLNKF_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 IEKIBJBLNKF = 1;</code>
      * @return A list containing the iEKIBJBLNKF.
@@ -202,9 +201,8 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
     private int iEKIBJBLNKFMemoizedSerializedSize = -1;
 
     public static final int GDBLIGLPIFN_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gDBLIGLPIFN_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gDBLIGLPIFN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 GDBLIGLPIFN = 2;</code>
      * @return A list containing the gDBLIGLPIFN.
@@ -232,8 +230,8 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
     private int gDBLIGLPIFNMemoizedSerializedSize = -1;
 
     public static final int UNLOCK_TASK_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo> unlockTaskList_ =
-        emptyList(emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo> unlockTaskList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo.class);
     /**
      * <code>repeated .BartenderTaskInfo unlock_task_list = 3;</code>
      */
@@ -283,8 +281,8 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
     }
 
     public static final int UNLOCK_LEVEL_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo> unlockLevelList_ =
-        emptyList(emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo> unlockLevelList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.class);
     /**
      * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
      */
@@ -650,17 +648,17 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        iEKIBJBLNKF_ = emptyIntList();
-        gDBLIGLPIFN_ = emptyIntList();
+        iEKIBJBLNKF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        gDBLIGLPIFN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (unlockTaskListBuilder_ == null) {
-          unlockTaskList_ = emptyList(emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo.class);
+          unlockTaskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo.class);
         } else {
           unlockTaskList_ = null;
           unlockTaskListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);;
         if (unlockLevelListBuilder_ == null) {
-          unlockLevelList_ = emptyList(emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.class);
+          unlockLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.class);
         } else {
           unlockLevelList_ = null;
           unlockLevelListBuilder_.clear();
@@ -715,7 +713,7 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
           unlockTaskList_.makeImmutable();
           result.unlockTaskList_ = unlockTaskList_;
         } else {
-          result.unlockTaskList_ = unlockTaskListBuilder_.buildProtobufList();
+          result.unlockTaskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(unlockTaskListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -723,7 +721,7 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
           unlockLevelList_.makeImmutable();
           result.unlockLevelList_ = unlockLevelList_;
         } else {
-          result.unlockLevelList_ = unlockLevelListBuilder_.buildProtobufList();
+          result.unlockLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(unlockLevelListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -946,10 +944,10 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList iEKIBJBLNKF_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList iEKIBJBLNKF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureIEKIBJBLNKFIsMutable(int capacity) {
         if (!iEKIBJBLNKF_.isModifiable()) {
-          iEKIBJBLNKF_ = makeMutableCopy(iEKIBJBLNKF_, capacity);
+          iEKIBJBLNKF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(iEKIBJBLNKF_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -1024,16 +1022,16 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearIEKIBJBLNKF() {
-        iEKIBJBLNKF_ = emptyIntList();
+        iEKIBJBLNKF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList gDBLIGLPIFN_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gDBLIGLPIFN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGDBLIGLPIFNIsMutable(int capacity) {
         if (!gDBLIGLPIFN_.isModifiable()) {
-          gDBLIGLPIFN_ = makeMutableCopy(gDBLIGLPIFN_, capacity);
+          gDBLIGLPIFN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gDBLIGLPIFN_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1108,17 +1106,17 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearGDBLIGLPIFN() {
-        gDBLIGLPIFN_ = emptyIntList();
+        gDBLIGLPIFN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo> unlockTaskList_ =
-          emptyList(emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo> unlockTaskList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo.class);
       private void ensureUnlockTaskListIsMutable() {
         if (!unlockTaskList_.isModifiable()) {
-          unlockTaskList_ = makeMutableCopy(unlockTaskList_);
+          unlockTaskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(unlockTaskList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1236,7 +1234,7 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
       public Builder addAllUnlockTaskList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo> values) {
         if (unlockTaskListBuilder_ == null) {
-          unlockTaskList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          unlockTaskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               unlockTaskList_, values);
         } else {
           unlockTaskListBuilder_.addAllMessages(values);
@@ -1252,7 +1250,7 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
        */
       public Builder clearUnlockTaskList() {
         if (unlockTaskListBuilder_ == null) {
-          unlockTaskList_ = emptyList(emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo.class);
+          unlockTaskList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo.class);
         } else {
           unlockTaskListBuilder_.clear();
         }
@@ -1348,11 +1346,11 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
         return unlockTaskListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo> unlockLevelList_ =
-          emptyList(emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo> unlockLevelList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.class);
       private void ensureUnlockLevelListIsMutable() {
         if (!unlockLevelList_.isModifiable()) {
-          unlockLevelList_ = makeMutableCopy(unlockLevelList_);
+          unlockLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(unlockLevelList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1470,7 +1468,7 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
       public Builder addAllUnlockLevelList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo> values) {
         if (unlockLevelListBuilder_ == null) {
-          unlockLevelList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          unlockLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               unlockLevelList_, values);
         } else {
           unlockLevelListBuilder_.addAllMessages(values);
@@ -1486,7 +1484,7 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
        */
       public Builder clearUnlockLevelList() {
         if (unlockLevelListBuilder_ == null) {
-          unlockLevelList_ = emptyList(emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.class);
+          unlockLevelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.class);
         } else {
           unlockLevelListBuilder_.clear();
         }

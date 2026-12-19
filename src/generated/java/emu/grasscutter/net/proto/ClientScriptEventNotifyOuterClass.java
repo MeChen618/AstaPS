@@ -91,7 +91,7 @@ public final class ClientScriptEventNotifyOuterClass extends com.google.protobuf
       super(builder);
     }
     private ClientScriptEventNotify() {
-      paramList_ = emptyIntList();
+      paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -136,9 +136,8 @@ public final class ClientScriptEventNotifyOuterClass extends com.google.protobuf
     }
 
     public static final int PARAM_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList paramList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList paramList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 param_list = 7;</code>
      * @return A list containing the paramList.
@@ -427,7 +426,7 @@ public final class ClientScriptEventNotifyOuterClass extends com.google.protobuf
         bitField0_ = 0;
         eventType_ = 0;
         targetEntityId_ = 0;
-        paramList_ = emptyIntList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         sourceEntityId_ = 0;
         return this;
       }
@@ -651,10 +650,10 @@ public final class ClientScriptEventNotifyOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList paramList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureParamListIsMutable(int capacity) {
         if (!paramList_.isModifiable()) {
-          paramList_ = makeMutableCopy(paramList_, capacity);
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(paramList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -729,7 +728,7 @@ public final class ClientScriptEventNotifyOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearParamList() {
-        paramList_ = emptyIntList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

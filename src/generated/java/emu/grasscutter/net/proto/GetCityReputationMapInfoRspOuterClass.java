@@ -104,7 +104,7 @@ public final class GetCityReputationMapInfoRspOuterClass extends com.google.prot
       super(builder);
     }
     private GetCityReputationMapInfoRsp() {
-      rewardInfoList_ = emptyList(emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo.class);
+      rewardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -138,8 +138,8 @@ public final class GetCityReputationMapInfoRspOuterClass extends com.google.prot
     }
 
     public static final int REWARD_INFO_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo> rewardInfoList_ =
-        emptyList(emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo> rewardInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo.class);
     /**
      * <code>repeated ._CityReputationRewardInfo reward_info_list = 4;</code>
      */
@@ -474,7 +474,7 @@ public final class GetCityReputationMapInfoRspOuterClass extends com.google.prot
         bitField0_ = 0;
         retcode_ = 0;
         if (rewardInfoListBuilder_ == null) {
-          rewardInfoList_ = emptyList(emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo.class);
+          rewardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo.class);
         } else {
           rewardInfoList_ = null;
           rewardInfoListBuilder_.clear();
@@ -526,7 +526,7 @@ public final class GetCityReputationMapInfoRspOuterClass extends com.google.prot
           rewardInfoList_.makeImmutable();
           result.rewardInfoList_ = rewardInfoList_;
         } else {
-          result.rewardInfoList_ = rewardInfoListBuilder_.buildProtobufList();
+          result.rewardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rewardInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -703,11 +703,11 @@ public final class GetCityReputationMapInfoRspOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo> rewardInfoList_ =
-          emptyList(emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo> rewardInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo.class);
       private void ensureRewardInfoListIsMutable() {
         if (!rewardInfoList_.isModifiable()) {
-          rewardInfoList_ = makeMutableCopy(rewardInfoList_);
+          rewardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(rewardInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -825,7 +825,7 @@ public final class GetCityReputationMapInfoRspOuterClass extends com.google.prot
       public Builder addAllRewardInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo> values) {
         if (rewardInfoListBuilder_ == null) {
-          rewardInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          rewardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               rewardInfoList_, values);
         } else {
           rewardInfoListBuilder_.addAllMessages(values);
@@ -841,7 +841,7 @@ public final class GetCityReputationMapInfoRspOuterClass extends com.google.prot
        */
       public Builder clearRewardInfoList() {
         if (rewardInfoListBuilder_ == null) {
-          rewardInfoList_ = emptyList(emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo.class);
+          rewardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo.class);
         } else {
           rewardInfoListBuilder_.clear();
         }

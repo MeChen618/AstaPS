@@ -91,7 +91,7 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
       super(builder);
     }
     private ProudSkillChangeNotify() {
-      proudSkillList_ = emptyIntList();
+      proudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -114,9 +114,8 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
 
     private int bitField0_;
     public static final int PROUD_SKILL_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList proudSkillList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList proudSkillList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 proud_skill_list = 3;</code>
      * @return A list containing the proudSkillList.
@@ -426,7 +425,7 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        proudSkillList_ = emptyIntList();
+        proudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         avatarGuid_ = 0L;
         skillDepotId_ = 0;
         entityId_ = 0;
@@ -588,10 +587,10 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList proudSkillList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList proudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureProudSkillListIsMutable(int capacity) {
         if (!proudSkillList_.isModifiable()) {
-          proudSkillList_ = makeMutableCopy(proudSkillList_, capacity);
+          proudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(proudSkillList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -666,7 +665,7 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearProudSkillList() {
-        proudSkillList_ = emptyIntList();
+        proudSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

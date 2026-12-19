@@ -76,7 +76,7 @@ public final class BeyondLocalEntityMpActionCompDataOuterClass extends com.googl
       super(builder);
     }
     private BeyondLocalEntityMpActionCompData() {
-      bECAGGHPKHK_ = emptyList(emu.grasscutter.net.proto.IEFIONFOONBOuterClass.IEFIONFOONB.class);
+      bECAGGHPKHK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IEFIONFOONBOuterClass.IEFIONFOONB.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalEntityMpActionCompDataOuterClass extends com.googl
 
     private int bitField0_;
     public static final int BECAGGHPKHK_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.IEFIONFOONBOuterClass.IEFIONFOONB> bECAGGHPKHK_ =
-        emptyList(emu.grasscutter.net.proto.IEFIONFOONBOuterClass.IEFIONFOONB.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.IEFIONFOONBOuterClass.IEFIONFOONB> bECAGGHPKHK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IEFIONFOONBOuterClass.IEFIONFOONB.class);
     /**
      * <code>repeated .IEFIONFOONB BECAGGHPKHK = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalEntityMpActionCompDataOuterClass extends com.googl
         super.clear();
         bitField0_ = 0;
         if (bECAGGHPKHKBuilder_ == null) {
-          bECAGGHPKHK_ = emptyList(emu.grasscutter.net.proto.IEFIONFOONBOuterClass.IEFIONFOONB.class);
+          bECAGGHPKHK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IEFIONFOONBOuterClass.IEFIONFOONB.class);
         } else {
           bECAGGHPKHK_ = null;
           bECAGGHPKHKBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalEntityMpActionCompDataOuterClass extends com.googl
           bECAGGHPKHK_.makeImmutable();
           result.bECAGGHPKHK_ = bECAGGHPKHK_;
         } else {
-          result.bECAGGHPKHK_ = bECAGGHPKHKBuilder_.buildProtobufList();
+          result.bECAGGHPKHK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bECAGGHPKHKBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalEntityMpActionCompDataOuterClass extends com.googl
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.IEFIONFOONBOuterClass.IEFIONFOONB> bECAGGHPKHK_ =
-          emptyList(emu.grasscutter.net.proto.IEFIONFOONBOuterClass.IEFIONFOONB.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.IEFIONFOONBOuterClass.IEFIONFOONB> bECAGGHPKHK_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IEFIONFOONBOuterClass.IEFIONFOONB.class);
       private void ensureBECAGGHPKHKIsMutable() {
         if (!bECAGGHPKHK_.isModifiable()) {
-          bECAGGHPKHK_ = makeMutableCopy(bECAGGHPKHK_);
+          bECAGGHPKHK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bECAGGHPKHK_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalEntityMpActionCompDataOuterClass extends com.googl
       public Builder addAllBECAGGHPKHK(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.IEFIONFOONBOuterClass.IEFIONFOONB> values) {
         if (bECAGGHPKHKBuilder_ == null) {
-          bECAGGHPKHK_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          bECAGGHPKHK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               bECAGGHPKHK_, values);
         } else {
           bECAGGHPKHKBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalEntityMpActionCompDataOuterClass extends com.googl
        */
       public Builder clearBECAGGHPKHK() {
         if (bECAGGHPKHKBuilder_ == null) {
-          bECAGGHPKHK_ = emptyList(emu.grasscutter.net.proto.IEFIONFOONBOuterClass.IEFIONFOONB.class);
+          bECAGGHPKHK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IEFIONFOONBOuterClass.IEFIONFOONB.class);
         } else {
           bECAGGHPKHKBuilder_.clear();
         }

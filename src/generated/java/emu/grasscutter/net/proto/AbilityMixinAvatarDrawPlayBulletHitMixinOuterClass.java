@@ -92,8 +92,8 @@ public final class AbilityMixinAvatarDrawPlayBulletHitMixinOuterClass extends co
       super(builder);
     }
     private AbilityMixinAvatarDrawPlayBulletHitMixin() {
-      gJDHJDOKIKE_ = emptyIntList();
-      oDGOPJMGPOP_ = emptyIntList();
+      gJDHJDOKIKE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      oDGOPJMGPOP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,9 +116,8 @@ public final class AbilityMixinAvatarDrawPlayBulletHitMixinOuterClass extends co
 
     private int bitField0_;
     public static final int GJDHJDOKIKE_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gJDHJDOKIKE_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gJDHJDOKIKE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 GJDHJDOKIKE = 3;</code>
      * @return A list containing the gJDHJDOKIKE.
@@ -146,9 +145,8 @@ public final class AbilityMixinAvatarDrawPlayBulletHitMixinOuterClass extends co
     private int gJDHJDOKIKEMemoizedSerializedSize = -1;
 
     public static final int ODGOPJMGPOP_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList oDGOPJMGPOP_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList oDGOPJMGPOP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 ODGOPJMGPOP = 11;</code>
      * @return A list containing the oDGOPJMGPOP.
@@ -437,8 +435,8 @@ public final class AbilityMixinAvatarDrawPlayBulletHitMixinOuterClass extends co
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        gJDHJDOKIKE_ = emptyIntList();
-        oDGOPJMGPOP_ = emptyIntList();
+        gJDHJDOKIKE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        oDGOPJMGPOP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         isHost_ = false;
         return this;
       }
@@ -606,10 +604,10 @@ public final class AbilityMixinAvatarDrawPlayBulletHitMixinOuterClass extends co
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList gJDHJDOKIKE_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gJDHJDOKIKE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGJDHJDOKIKEIsMutable(int capacity) {
         if (!gJDHJDOKIKE_.isModifiable()) {
-          gJDHJDOKIKE_ = makeMutableCopy(gJDHJDOKIKE_, capacity);
+          gJDHJDOKIKE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gJDHJDOKIKE_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -684,16 +682,16 @@ public final class AbilityMixinAvatarDrawPlayBulletHitMixinOuterClass extends co
        * @return This builder for chaining.
        */
       public Builder clearGJDHJDOKIKE() {
-        gJDHJDOKIKE_ = emptyIntList();
+        gJDHJDOKIKE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList oDGOPJMGPOP_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList oDGOPJMGPOP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureODGOPJMGPOPIsMutable(int capacity) {
         if (!oDGOPJMGPOP_.isModifiable()) {
-          oDGOPJMGPOP_ = makeMutableCopy(oDGOPJMGPOP_, capacity);
+          oDGOPJMGPOP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oDGOPJMGPOP_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -768,7 +766,7 @@ public final class AbilityMixinAvatarDrawPlayBulletHitMixinOuterClass extends co
        * @return This builder for chaining.
        */
       public Builder clearODGOPJMGPOP() {
-        oDGOPJMGPOP_ = emptyIntList();
+        oDGOPJMGPOP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

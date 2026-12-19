@@ -76,7 +76,7 @@ public final class BeyondLocalArchiveTimelineCollectionOuterClass extends com.go
       super(builder);
     }
     private BeyondLocalArchiveTimelineCollection() {
-      timelineList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.class);
+      timelineList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalArchiveTimelineCollectionOuterClass extends com.go
 
     private int bitField0_;
     public static final int TIMELINE_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData> timelineList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData> timelineList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.class);
     /**
      * <code>repeated .BeyondLocalTimelineData timeline_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalArchiveTimelineCollectionOuterClass extends com.go
         super.clear();
         bitField0_ = 0;
         if (timelineListBuilder_ == null) {
-          timelineList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.class);
+          timelineList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.class);
         } else {
           timelineList_ = null;
           timelineListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveTimelineCollectionOuterClass extends com.go
           timelineList_.makeImmutable();
           result.timelineList_ = timelineList_;
         } else {
-          result.timelineList_ = timelineListBuilder_.buildProtobufList();
+          result.timelineList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(timelineListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalArchiveTimelineCollectionOuterClass extends com.go
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData> timelineList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData> timelineList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.class);
       private void ensureTimelineListIsMutable() {
         if (!timelineList_.isModifiable()) {
-          timelineList_ = makeMutableCopy(timelineList_);
+          timelineList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(timelineList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalArchiveTimelineCollectionOuterClass extends com.go
       public Builder addAllTimelineList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData> values) {
         if (timelineListBuilder_ == null) {
-          timelineList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          timelineList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               timelineList_, values);
         } else {
           timelineListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalArchiveTimelineCollectionOuterClass extends com.go
        */
       public Builder clearTimelineList() {
         if (timelineListBuilder_ == null) {
-          timelineList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.class);
+          timelineList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.class);
         } else {
           timelineListBuilder_.clear();
         }

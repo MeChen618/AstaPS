@@ -86,7 +86,7 @@ public final class RoleCombatGetRecordRspOuterClass extends com.google.protobuf.
       super(builder);
     }
     private RoleCombatGetRecordRsp() {
-      monthlyDetailList_ = emptyList(emu.grasscutter.net.proto.RoleCombatMonthlyDetail._RoleCombatMonthlyDetail.class);
+      monthlyDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatMonthlyDetail._RoleCombatMonthlyDetail.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,8 +109,8 @@ public final class RoleCombatGetRecordRspOuterClass extends com.google.protobuf.
 
     private int bitField0_;
     public static final int MONTHLY_DETAIL_LIST_FIELD_NUMBER = 14;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatMonthlyDetail._RoleCombatMonthlyDetail> monthlyDetailList_ =
-        emptyList(emu.grasscutter.net.proto.RoleCombatMonthlyDetail._RoleCombatMonthlyDetail.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatMonthlyDetail._RoleCombatMonthlyDetail> monthlyDetailList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatMonthlyDetail._RoleCombatMonthlyDetail.class);
     /**
      * <code>repeated ._RoleCombatMonthlyDetail monthly_detail_list = 14;</code>
      */
@@ -386,7 +386,7 @@ public final class RoleCombatGetRecordRspOuterClass extends com.google.protobuf.
         super.clear();
         bitField0_ = 0;
         if (monthlyDetailListBuilder_ == null) {
-          monthlyDetailList_ = emptyList(emu.grasscutter.net.proto.RoleCombatMonthlyDetail._RoleCombatMonthlyDetail.class);
+          monthlyDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatMonthlyDetail._RoleCombatMonthlyDetail.class);
         } else {
           monthlyDetailList_ = null;
           monthlyDetailListBuilder_.clear();
@@ -432,7 +432,7 @@ public final class RoleCombatGetRecordRspOuterClass extends com.google.protobuf.
           monthlyDetailList_.makeImmutable();
           result.monthlyDetailList_ = monthlyDetailList_;
         } else {
-          result.monthlyDetailList_ = monthlyDetailListBuilder_.buildProtobufList();
+          result.monthlyDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(monthlyDetailListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -545,11 +545,11 @@ public final class RoleCombatGetRecordRspOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatMonthlyDetail._RoleCombatMonthlyDetail> monthlyDetailList_ =
-          emptyList(emu.grasscutter.net.proto.RoleCombatMonthlyDetail._RoleCombatMonthlyDetail.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatMonthlyDetail._RoleCombatMonthlyDetail> monthlyDetailList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatMonthlyDetail._RoleCombatMonthlyDetail.class);
       private void ensureMonthlyDetailListIsMutable() {
         if (!monthlyDetailList_.isModifiable()) {
-          monthlyDetailList_ = makeMutableCopy(monthlyDetailList_);
+          monthlyDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(monthlyDetailList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -667,7 +667,7 @@ public final class RoleCombatGetRecordRspOuterClass extends com.google.protobuf.
       public Builder addAllMonthlyDetailList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RoleCombatMonthlyDetail._RoleCombatMonthlyDetail> values) {
         if (monthlyDetailListBuilder_ == null) {
-          monthlyDetailList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          monthlyDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               monthlyDetailList_, values);
         } else {
           monthlyDetailListBuilder_.addAllMessages(values);
@@ -683,7 +683,7 @@ public final class RoleCombatGetRecordRspOuterClass extends com.google.protobuf.
        */
       public Builder clearMonthlyDetailList() {
         if (monthlyDetailListBuilder_ == null) {
-          monthlyDetailList_ = emptyList(emu.grasscutter.net.proto.RoleCombatMonthlyDetail._RoleCombatMonthlyDetail.class);
+          monthlyDetailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatMonthlyDetail._RoleCombatMonthlyDetail.class);
         } else {
           monthlyDetailListBuilder_.clear();
         }

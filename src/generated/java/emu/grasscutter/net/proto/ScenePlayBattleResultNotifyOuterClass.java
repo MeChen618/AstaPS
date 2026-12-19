@@ -128,8 +128,8 @@ public final class ScenePlayBattleResultNotifyOuterClass extends com.google.prot
       super(builder);
     }
     private ScenePlayBattleResultNotify() {
-      settlePlayerInfoList_ = emptyList(emu.grasscutter.net.proto.ScenePlayBattleSettlePlayerInfoOuterClass.ScenePlayBattleSettlePlayerInfo.class);
-      settleRewardInfoList_ = emptyList(emu.grasscutter.net.proto.ScenePlayBattleSettleRewardInfoOuterClass.ScenePlayBattleSettleRewardInfo.class);
+      settlePlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayBattleSettlePlayerInfoOuterClass.ScenePlayBattleSettlePlayerInfo.class);
+      settleRewardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayBattleSettleRewardInfoOuterClass.ScenePlayBattleSettleRewardInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -174,8 +174,8 @@ public final class ScenePlayBattleResultNotifyOuterClass extends com.google.prot
     }
 
     public static final int SETTLE_PLAYER_INFO_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ScenePlayBattleSettlePlayerInfoOuterClass.ScenePlayBattleSettlePlayerInfo> settlePlayerInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ScenePlayBattleSettlePlayerInfoOuterClass.ScenePlayBattleSettlePlayerInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ScenePlayBattleSettlePlayerInfoOuterClass.ScenePlayBattleSettlePlayerInfo> settlePlayerInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayBattleSettlePlayerInfoOuterClass.ScenePlayBattleSettlePlayerInfo.class);
     /**
      * <code>repeated .ScenePlayBattleSettlePlayerInfo settle_player_info_list = 6;</code>
      */
@@ -225,8 +225,8 @@ public final class ScenePlayBattleResultNotifyOuterClass extends com.google.prot
     }
 
     public static final int SETTLE_REWARD_INFO_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ScenePlayBattleSettleRewardInfoOuterClass.ScenePlayBattleSettleRewardInfo> settleRewardInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ScenePlayBattleSettleRewardInfoOuterClass.ScenePlayBattleSettleRewardInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ScenePlayBattleSettleRewardInfoOuterClass.ScenePlayBattleSettleRewardInfo> settleRewardInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayBattleSettleRewardInfoOuterClass.ScenePlayBattleSettleRewardInfo.class);
     /**
      * <code>repeated .ScenePlayBattleSettleRewardInfo settle_reward_info_list = 8;</code>
      */
@@ -565,14 +565,14 @@ public final class ScenePlayBattleResultNotifyOuterClass extends com.google.prot
         costTime_ = 0;
         playType_ = 0;
         if (settlePlayerInfoListBuilder_ == null) {
-          settlePlayerInfoList_ = emptyList(emu.grasscutter.net.proto.ScenePlayBattleSettlePlayerInfoOuterClass.ScenePlayBattleSettlePlayerInfo.class);
+          settlePlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayBattleSettlePlayerInfoOuterClass.ScenePlayBattleSettlePlayerInfo.class);
         } else {
           settlePlayerInfoList_ = null;
           settlePlayerInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);;
         if (settleRewardInfoListBuilder_ == null) {
-          settleRewardInfoList_ = emptyList(emu.grasscutter.net.proto.ScenePlayBattleSettleRewardInfoOuterClass.ScenePlayBattleSettleRewardInfo.class);
+          settleRewardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayBattleSettleRewardInfoOuterClass.ScenePlayBattleSettleRewardInfo.class);
         } else {
           settleRewardInfoList_ = null;
           settleRewardInfoListBuilder_.clear();
@@ -627,7 +627,7 @@ public final class ScenePlayBattleResultNotifyOuterClass extends com.google.prot
           settlePlayerInfoList_.makeImmutable();
           result.settlePlayerInfoList_ = settlePlayerInfoList_;
         } else {
-          result.settlePlayerInfoList_ = settlePlayerInfoListBuilder_.buildProtobufList();
+          result.settlePlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(settlePlayerInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -635,7 +635,7 @@ public final class ScenePlayBattleResultNotifyOuterClass extends com.google.prot
           settleRewardInfoList_.makeImmutable();
           result.settleRewardInfoList_ = settleRewardInfoList_;
         } else {
-          result.settleRewardInfoList_ = settleRewardInfoListBuilder_.buildProtobufList();
+          result.settleRewardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(settleRewardInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -882,11 +882,11 @@ public final class ScenePlayBattleResultNotifyOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ScenePlayBattleSettlePlayerInfoOuterClass.ScenePlayBattleSettlePlayerInfo> settlePlayerInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ScenePlayBattleSettlePlayerInfoOuterClass.ScenePlayBattleSettlePlayerInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ScenePlayBattleSettlePlayerInfoOuterClass.ScenePlayBattleSettlePlayerInfo> settlePlayerInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayBattleSettlePlayerInfoOuterClass.ScenePlayBattleSettlePlayerInfo.class);
       private void ensureSettlePlayerInfoListIsMutable() {
         if (!settlePlayerInfoList_.isModifiable()) {
-          settlePlayerInfoList_ = makeMutableCopy(settlePlayerInfoList_);
+          settlePlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(settlePlayerInfoList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1004,7 +1004,7 @@ public final class ScenePlayBattleResultNotifyOuterClass extends com.google.prot
       public Builder addAllSettlePlayerInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ScenePlayBattleSettlePlayerInfoOuterClass.ScenePlayBattleSettlePlayerInfo> values) {
         if (settlePlayerInfoListBuilder_ == null) {
-          settlePlayerInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          settlePlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               settlePlayerInfoList_, values);
         } else {
           settlePlayerInfoListBuilder_.addAllMessages(values);
@@ -1020,7 +1020,7 @@ public final class ScenePlayBattleResultNotifyOuterClass extends com.google.prot
        */
       public Builder clearSettlePlayerInfoList() {
         if (settlePlayerInfoListBuilder_ == null) {
-          settlePlayerInfoList_ = emptyList(emu.grasscutter.net.proto.ScenePlayBattleSettlePlayerInfoOuterClass.ScenePlayBattleSettlePlayerInfo.class);
+          settlePlayerInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayBattleSettlePlayerInfoOuterClass.ScenePlayBattleSettlePlayerInfo.class);
         } else {
           settlePlayerInfoListBuilder_.clear();
         }
@@ -1116,11 +1116,11 @@ public final class ScenePlayBattleResultNotifyOuterClass extends com.google.prot
         return settlePlayerInfoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ScenePlayBattleSettleRewardInfoOuterClass.ScenePlayBattleSettleRewardInfo> settleRewardInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ScenePlayBattleSettleRewardInfoOuterClass.ScenePlayBattleSettleRewardInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ScenePlayBattleSettleRewardInfoOuterClass.ScenePlayBattleSettleRewardInfo> settleRewardInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayBattleSettleRewardInfoOuterClass.ScenePlayBattleSettleRewardInfo.class);
       private void ensureSettleRewardInfoListIsMutable() {
         if (!settleRewardInfoList_.isModifiable()) {
-          settleRewardInfoList_ = makeMutableCopy(settleRewardInfoList_);
+          settleRewardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(settleRewardInfoList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1238,7 +1238,7 @@ public final class ScenePlayBattleResultNotifyOuterClass extends com.google.prot
       public Builder addAllSettleRewardInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ScenePlayBattleSettleRewardInfoOuterClass.ScenePlayBattleSettleRewardInfo> values) {
         if (settleRewardInfoListBuilder_ == null) {
-          settleRewardInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          settleRewardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               settleRewardInfoList_, values);
         } else {
           settleRewardInfoListBuilder_.addAllMessages(values);
@@ -1254,7 +1254,7 @@ public final class ScenePlayBattleResultNotifyOuterClass extends com.google.prot
        */
       public Builder clearSettleRewardInfoList() {
         if (settleRewardInfoListBuilder_ == null) {
-          settleRewardInfoList_ = emptyList(emu.grasscutter.net.proto.ScenePlayBattleSettleRewardInfoOuterClass.ScenePlayBattleSettleRewardInfo.class);
+          settleRewardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ScenePlayBattleSettleRewardInfoOuterClass.ScenePlayBattleSettleRewardInfo.class);
         } else {
           settleRewardInfoListBuilder_.clear();
         }

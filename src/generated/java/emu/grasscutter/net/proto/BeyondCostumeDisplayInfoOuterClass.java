@@ -75,7 +75,7 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
       super(builder);
     }
     private BeyondCostumeDisplayInfo() {
-      displayStyleIndexList_ = emptyIntList();
+      displayStyleIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,9 +109,8 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
     }
 
     public static final int DISPLAY_STYLE_INDEX_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList displayStyleIndexList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList displayStyleIndexList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 display_style_index_list = 2;</code>
      * @return A list containing the displayStyleIndexList.
@@ -363,7 +362,7 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
         super.clear();
         bitField0_ = 0;
         avatarGuid_ = 0L;
-        displayStyleIndexList_ = emptyIntList();
+        displayStyleIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -530,10 +529,10 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList displayStyleIndexList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList displayStyleIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDisplayStyleIndexListIsMutable(int capacity) {
         if (!displayStyleIndexList_.isModifiable()) {
-          displayStyleIndexList_ = makeMutableCopy(displayStyleIndexList_, capacity);
+          displayStyleIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(displayStyleIndexList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -608,7 +607,7 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearDisplayStyleIndexList() {
-        displayStyleIndexList_ = emptyIntList();
+        displayStyleIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

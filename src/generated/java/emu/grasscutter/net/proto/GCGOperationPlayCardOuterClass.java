@@ -98,8 +98,8 @@ public final class GCGOperationPlayCardOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private GCGOperationPlayCard() {
-      costDiceIndexList_ = emptyIntList();
-      targetCardGuidList_ = emptyIntList();
+      costDiceIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      targetCardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,9 +133,8 @@ public final class GCGOperationPlayCardOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int COST_DICE_INDEX_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList costDiceIndexList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList costDiceIndexList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 cost_dice_index_list = 6;</code>
      * @return A list containing the costDiceIndexList.
@@ -163,9 +162,8 @@ public final class GCGOperationPlayCardOuterClass extends com.google.protobuf.Ge
     private int costDiceIndexListMemoizedSerializedSize = -1;
 
     public static final int TARGET_CARD_GUID_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList targetCardGuidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList targetCardGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 target_card_guid_list = 8;</code>
      * @return A list containing the targetCardGuidList.
@@ -465,8 +463,8 @@ public final class GCGOperationPlayCardOuterClass extends com.google.protobuf.Ge
         super.clear();
         bitField0_ = 0;
         replaceCardGuid_ = 0;
-        costDiceIndexList_ = emptyIntList();
-        targetCardGuidList_ = emptyIntList();
+        costDiceIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        targetCardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         cardGuid_ = 0;
         return this;
       }
@@ -678,10 +676,10 @@ public final class GCGOperationPlayCardOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList costDiceIndexList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList costDiceIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCostDiceIndexListIsMutable(int capacity) {
         if (!costDiceIndexList_.isModifiable()) {
-          costDiceIndexList_ = makeMutableCopy(costDiceIndexList_, capacity);
+          costDiceIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(costDiceIndexList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -756,16 +754,16 @@ public final class GCGOperationPlayCardOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearCostDiceIndexList() {
-        costDiceIndexList_ = emptyIntList();
+        costDiceIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList targetCardGuidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList targetCardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTargetCardGuidListIsMutable(int capacity) {
         if (!targetCardGuidList_.isModifiable()) {
-          targetCardGuidList_ = makeMutableCopy(targetCardGuidList_, capacity);
+          targetCardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(targetCardGuidList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -840,7 +838,7 @@ public final class GCGOperationPlayCardOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearTargetCardGuidList() {
-        targetCardGuidList_ = emptyIntList();
+        targetCardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

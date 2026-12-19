@@ -107,7 +107,7 @@ public final class BlessingAcceptAllGivePicRspOuterClass extends com.google.prot
       super(builder);
     }
     private BlessingAcceptAllGivePicRsp() {
-      acceptIndexList_ = emptyIntList();
+      acceptIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -231,9 +231,8 @@ public final class BlessingAcceptAllGivePicRspOuterClass extends com.google.prot
     }
 
     public static final int ACCEPT_INDEX_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList acceptIndexList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList acceptIndexList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 accept_index_list = 3;</code>
      * @return A list containing the acceptIndexList.
@@ -533,7 +532,7 @@ public final class BlessingAcceptAllGivePicRspOuterClass extends com.google.prot
         bitField0_ = 0;
         retcode_ = 0;
         internalGetMutableAcceptPicNumMap().clear();
-        acceptIndexList_ = emptyIntList();
+        acceptIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -844,10 +843,10 @@ public final class BlessingAcceptAllGivePicRspOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList acceptIndexList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList acceptIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAcceptIndexListIsMutable(int capacity) {
         if (!acceptIndexList_.isModifiable()) {
-          acceptIndexList_ = makeMutableCopy(acceptIndexList_, capacity);
+          acceptIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(acceptIndexList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -922,7 +921,7 @@ public final class BlessingAcceptAllGivePicRspOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearAcceptIndexList() {
-        acceptIndexList_ = emptyIntList();
+        acceptIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

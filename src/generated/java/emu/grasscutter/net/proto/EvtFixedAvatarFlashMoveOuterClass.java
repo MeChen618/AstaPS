@@ -90,7 +90,7 @@ public final class EvtFixedAvatarFlashMoveOuterClass extends com.google.protobuf
       super(builder);
     }
     private EvtFixedAvatarFlashMove() {
-      animatorStateIdList_ = emptyIntList();
+      animatorStateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -158,9 +158,8 @@ public final class EvtFixedAvatarFlashMoveOuterClass extends com.google.protobuf
     }
 
     public static final int ANIMATOR_STATE_ID_LIST_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList animatorStateIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList animatorStateIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 animator_state_id_list = 14;</code>
      * @return A list containing the animatorStateIdList.
@@ -438,7 +437,7 @@ public final class EvtFixedAvatarFlashMoveOuterClass extends com.google.protobuf
           targetPosBuilder_.dispose();
           targetPosBuilder_ = null;
         }
-        animatorStateIdList_ = emptyIntList();
+        animatorStateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -746,10 +745,10 @@ public final class EvtFixedAvatarFlashMoveOuterClass extends com.google.protobuf
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.IntList animatorStateIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList animatorStateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAnimatorStateIdListIsMutable(int capacity) {
         if (!animatorStateIdList_.isModifiable()) {
-          animatorStateIdList_ = makeMutableCopy(animatorStateIdList_, capacity);
+          animatorStateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(animatorStateIdList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -824,7 +823,7 @@ public final class EvtFixedAvatarFlashMoveOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearAnimatorStateIdList() {
-        animatorStateIdList_ = emptyIntList();
+        animatorStateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

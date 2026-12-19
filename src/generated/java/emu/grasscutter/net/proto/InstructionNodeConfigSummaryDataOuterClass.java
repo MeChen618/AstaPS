@@ -177,7 +177,7 @@ public final class InstructionNodeConfigSummaryDataOuterClass extends com.google
         super(builder);
       }
       private InfoNodeConfig() {
-        hLBEEINEMDB_ = emptyIntList();
+        hLBEEINEMDB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -211,9 +211,8 @@ public final class InstructionNodeConfigSummaryDataOuterClass extends com.google
       }
 
       public static final int HLBEEINEMDB_FIELD_NUMBER = 2;
-      @SuppressWarnings("serial")
-      private com.google.protobuf.Internal.IntList hLBEEINEMDB_ =
-          emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList hLBEEINEMDB_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
           emu.grasscutter.net.proto.HNPKAEBENKCOuterClass.HNPKAEBENKC> hLBEEINEMDB_converter_ =
               new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -493,7 +492,7 @@ public final class InstructionNodeConfigSummaryDataOuterClass extends com.google
           super.clear();
           bitField0_ = 0;
           pCIBBOIOGNK_ = false;
-          hLBEEINEMDB_ = emptyIntList();
+          hLBEEINEMDB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
           return this;
         }
 
@@ -660,10 +659,10 @@ public final class InstructionNodeConfigSummaryDataOuterClass extends com.google
           return this;
         }
 
-        private com.google.protobuf.Internal.IntList hLBEEINEMDB_ = emptyIntList();
+        private emu.grasscutter.tools.protocol.SerializableIntList hLBEEINEMDB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         private void ensureHLBEEINEMDBIsMutable(int capacity) {
           if (!hLBEEINEMDB_.isModifiable()) {
-            hLBEEINEMDB_ = makeMutableCopy(hLBEEINEMDB_, capacity);
+            hLBEEINEMDB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hLBEEINEMDB_, capacity);
           }
           bitField0_ |= 0x00000002;
         }
@@ -737,7 +736,7 @@ public final class InstructionNodeConfigSummaryDataOuterClass extends com.google
          * @return This builder for chaining.
          */
         public Builder clearHLBEEINEMDB() {
-          hLBEEINEMDB_ = emptyIntList();
+          hLBEEINEMDB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
           bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
           return this;

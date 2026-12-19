@@ -121,7 +121,7 @@ public final class BeyondLocalShopSellGoodConfigDataOuterClass extends com.googl
       super(builder);
     }
     private BeyondLocalShopSellGoodConfigData() {
-      sellPriceList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData.class);
+      sellPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -233,8 +233,8 @@ public final class BeyondLocalShopSellGoodConfigDataOuterClass extends com.googl
     }
 
     public static final int SELL_PRICE_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData> sellPriceList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData> sellPriceList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData.class);
     /**
      * <code>repeated .BeyondLocalStuffValueConfigData sell_price_list = 7;</code>
      */
@@ -574,7 +574,7 @@ public final class BeyondLocalShopSellGoodConfigDataOuterClass extends com.googl
         sortPriority_ = 0;
         isCanSell_ = false;
         if (sellPriceListBuilder_ == null) {
-          sellPriceList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData.class);
+          sellPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData.class);
         } else {
           sellPriceList_ = null;
           sellPriceListBuilder_.clear();
@@ -645,7 +645,7 @@ public final class BeyondLocalShopSellGoodConfigDataOuterClass extends com.googl
           sellPriceList_.makeImmutable();
           result.sellPriceList_ = sellPriceList_;
         } else {
-          result.sellPriceList_ = sellPriceListBuilder_.buildProtobufList();
+          result.sellPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(sellPriceListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1081,11 +1081,11 @@ public final class BeyondLocalShopSellGoodConfigDataOuterClass extends com.googl
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData> sellPriceList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData> sellPriceList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData.class);
       private void ensureSellPriceListIsMutable() {
         if (!sellPriceList_.isModifiable()) {
-          sellPriceList_ = makeMutableCopy(sellPriceList_);
+          sellPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(sellPriceList_);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1203,7 +1203,7 @@ public final class BeyondLocalShopSellGoodConfigDataOuterClass extends com.googl
       public Builder addAllSellPriceList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData> values) {
         if (sellPriceListBuilder_ == null) {
-          sellPriceList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          sellPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               sellPriceList_, values);
         } else {
           sellPriceListBuilder_.addAllMessages(values);
@@ -1219,7 +1219,7 @@ public final class BeyondLocalShopSellGoodConfigDataOuterClass extends com.googl
        */
       public Builder clearSellPriceList() {
         if (sellPriceListBuilder_ == null) {
-          sellPriceList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData.class);
+          sellPriceList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData.class);
         } else {
           sellPriceListBuilder_.clear();
         }

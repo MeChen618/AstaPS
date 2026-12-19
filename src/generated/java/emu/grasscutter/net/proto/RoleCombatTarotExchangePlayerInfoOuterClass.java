@@ -93,7 +93,7 @@ public final class RoleCombatTarotExchangePlayerInfoOuterClass extends com.googl
       super(builder);
     }
     private RoleCombatTarotExchangePlayerInfo() {
-      wishTarotIdList_ = emptyIntList();
+      wishTarotIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -160,9 +160,8 @@ public final class RoleCombatTarotExchangePlayerInfoOuterClass extends com.googl
     }
 
     public static final int WISH_TAROT_ID_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList wishTarotIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList wishTarotIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 wish_tarot_id_list = 15;</code>
      * @return A list containing the wishTarotIdList.
@@ -450,7 +449,7 @@ public final class RoleCombatTarotExchangePlayerInfoOuterClass extends com.googl
         isConfirmed_ = false;
         isSelected_ = 0;
         uid_ = 0;
-        wishTarotIdList_ = emptyIntList();
+        wishTarotIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -749,10 +748,10 @@ public final class RoleCombatTarotExchangePlayerInfoOuterClass extends com.googl
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList wishTarotIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList wishTarotIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureWishTarotIdListIsMutable(int capacity) {
         if (!wishTarotIdList_.isModifiable()) {
-          wishTarotIdList_ = makeMutableCopy(wishTarotIdList_, capacity);
+          wishTarotIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(wishTarotIdList_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -827,7 +826,7 @@ public final class RoleCombatTarotExchangePlayerInfoOuterClass extends com.googl
        * @return This builder for chaining.
        */
       public Builder clearWishTarotIdList() {
-        wishTarotIdList_ = emptyIntList();
+        wishTarotIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;

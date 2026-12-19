@@ -76,7 +76,7 @@ public final class FurnitureMakeSlotOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private FurnitureMakeSlot() {
-      furnitureMakeDataList_ = emptyList(emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData.class);
+      furnitureMakeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class FurnitureMakeSlotOuterClass extends com.google.protobuf.Gener
 
     private int bitField0_;
     public static final int FURNITURE_MAKE_DATA_LIST_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData> furnitureMakeDataList_ =
-        emptyList(emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData> furnitureMakeDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData.class);
     /**
      * <code>repeated .FurnitureMakeData furniture_make_data_list = 13;</code>
      */
@@ -350,7 +350,7 @@ public final class FurnitureMakeSlotOuterClass extends com.google.protobuf.Gener
         super.clear();
         bitField0_ = 0;
         if (furnitureMakeDataListBuilder_ == null) {
-          furnitureMakeDataList_ = emptyList(emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData.class);
+          furnitureMakeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData.class);
         } else {
           furnitureMakeDataList_ = null;
           furnitureMakeDataListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class FurnitureMakeSlotOuterClass extends com.google.protobuf.Gener
           furnitureMakeDataList_.makeImmutable();
           result.furnitureMakeDataList_ = furnitureMakeDataList_;
         } else {
-          result.furnitureMakeDataList_ = furnitureMakeDataListBuilder_.buildProtobufList();
+          result.furnitureMakeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(furnitureMakeDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class FurnitureMakeSlotOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData> furnitureMakeDataList_ =
-          emptyList(emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData> furnitureMakeDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData.class);
       private void ensureFurnitureMakeDataListIsMutable() {
         if (!furnitureMakeDataList_.isModifiable()) {
-          furnitureMakeDataList_ = makeMutableCopy(furnitureMakeDataList_);
+          furnitureMakeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(furnitureMakeDataList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class FurnitureMakeSlotOuterClass extends com.google.protobuf.Gener
       public Builder addAllFurnitureMakeDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData> values) {
         if (furnitureMakeDataListBuilder_ == null) {
-          furnitureMakeDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          furnitureMakeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               furnitureMakeDataList_, values);
         } else {
           furnitureMakeDataListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class FurnitureMakeSlotOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearFurnitureMakeDataList() {
         if (furnitureMakeDataListBuilder_ == null) {
-          furnitureMakeDataList_ = emptyList(emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData.class);
+          furnitureMakeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData.class);
         } else {
           furnitureMakeDataListBuilder_.clear();
         }

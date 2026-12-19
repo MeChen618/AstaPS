@@ -98,8 +98,8 @@ public final class AvatarTeamResonanceInfoOuterClass extends com.google.protobuf
       super(builder);
     }
     private AvatarTeamResonanceInfo() {
-      aKMNLFMJBFA_ = emptyIntList();
-      dJAEMBJIBJL_ = emptyIntList();
+      aKMNLFMJBFA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      dJAEMBJIBJL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -122,9 +122,8 @@ public final class AvatarTeamResonanceInfoOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int AKMNLFMJBFA_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aKMNLFMJBFA_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList aKMNLFMJBFA_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 AKMNLFMJBFA = 1;</code>
      * @return A list containing the aKMNLFMJBFA.
@@ -152,9 +151,8 @@ public final class AvatarTeamResonanceInfoOuterClass extends com.google.protobuf
     private int aKMNLFMJBFAMemoizedSerializedSize = -1;
 
     public static final int DJAEMBJIBJL_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList dJAEMBJIBJL_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList dJAEMBJIBJL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 DJAEMBJIBJL = 6;</code>
      * @return A list containing the dJAEMBJIBJL.
@@ -465,8 +463,8 @@ public final class AvatarTeamResonanceInfoOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        aKMNLFMJBFA_ = emptyIntList();
-        dJAEMBJIBJL_ = emptyIntList();
+        aKMNLFMJBFA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        dJAEMBJIBJL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         avatarGuid_ = 0L;
         entityId_ = 0;
         return this;
@@ -647,10 +645,10 @@ public final class AvatarTeamResonanceInfoOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList aKMNLFMJBFA_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList aKMNLFMJBFA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAKMNLFMJBFAIsMutable(int capacity) {
         if (!aKMNLFMJBFA_.isModifiable()) {
-          aKMNLFMJBFA_ = makeMutableCopy(aKMNLFMJBFA_, capacity);
+          aKMNLFMJBFA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aKMNLFMJBFA_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -725,16 +723,16 @@ public final class AvatarTeamResonanceInfoOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearAKMNLFMJBFA() {
-        aKMNLFMJBFA_ = emptyIntList();
+        aKMNLFMJBFA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList dJAEMBJIBJL_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList dJAEMBJIBJL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDJAEMBJIBJLIsMutable(int capacity) {
         if (!dJAEMBJIBJL_.isModifiable()) {
-          dJAEMBJIBJL_ = makeMutableCopy(dJAEMBJIBJL_, capacity);
+          dJAEMBJIBJL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dJAEMBJIBJL_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -809,7 +807,7 @@ public final class AvatarTeamResonanceInfoOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearDJAEMBJIBJL() {
-        dJAEMBJIBJL_ = emptyIntList();
+        dJAEMBJIBJL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

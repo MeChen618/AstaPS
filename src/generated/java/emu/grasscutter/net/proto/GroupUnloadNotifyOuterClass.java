@@ -73,7 +73,7 @@ public final class GroupUnloadNotifyOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private GroupUnloadNotify() {
-      groupList_ = emptyIntList();
+      groupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class GroupUnloadNotifyOuterClass extends com.google.protobuf.Gener
 
     private int bitField0_;
     public static final int GROUP_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList groupList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList groupList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 group_list = 15;</code>
      * @return A list containing the groupList.
@@ -341,7 +340,7 @@ public final class GroupUnloadNotifyOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        groupList_ = emptyIntList();
+        groupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class GroupUnloadNotifyOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList groupList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList groupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGroupListIsMutable(int capacity) {
         if (!groupList_.isModifiable()) {
-          groupList_ = makeMutableCopy(groupList_, capacity);
+          groupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(groupList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class GroupUnloadNotifyOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearGroupList() {
-        groupList_ = emptyIntList();
+        groupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

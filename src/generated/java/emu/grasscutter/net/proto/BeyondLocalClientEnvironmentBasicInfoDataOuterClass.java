@@ -801,12 +801,12 @@ public final class BeyondLocalClientEnvironmentBasicInfoDataOuterClass extends c
       super(builder);
     }
     private BeyondLocalClientEnvironmentBasicInfoData() {
-      nFEFBIFFCKL_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
+      nFEFBIFFCKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
       skyColor_ = 0;
       mainLightColor_ = 0;
       shadowColor_ = 0;
       galaxyColor_ = 0;
-      kDCMFPEDGKP_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData.class);
+      kDCMFPEDGKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -830,8 +830,8 @@ public final class BeyondLocalClientEnvironmentBasicInfoDataOuterClass extends c
     private int bitField0_;
     private int bitField1_;
     public static final int NFEFBIFFCKL_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData> nFEFBIFFCKL_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData> nFEFBIFFCKL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
     /**
      * <code>repeated .BeyondLocalEntityReferenceData NFEFBIFFCKL = 1;</code>
      */
@@ -2363,8 +2363,8 @@ public final class BeyondLocalClientEnvironmentBasicInfoDataOuterClass extends c
     }
 
     public static final int KDCMFPEDGKP_FIELD_NUMBER = 501;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData> kDCMFPEDGKP_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData> kDCMFPEDGKP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData.class);
     /**
      * <code>repeated .BeyondLocalTimePointData KDCMFPEDGKP = 501;</code>
      */
@@ -3566,7 +3566,7 @@ public final class BeyondLocalClientEnvironmentBasicInfoDataOuterClass extends c
         bitField0_ = 0;
         bitField1_ = 0;
         if (nFEFBIFFCKLBuilder_ == null) {
-          nFEFBIFFCKL_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
+          nFEFBIFFCKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
         } else {
           nFEFBIFFCKL_ = null;
           nFEFBIFFCKLBuilder_.clear();
@@ -3772,7 +3772,7 @@ public final class BeyondLocalClientEnvironmentBasicInfoDataOuterClass extends c
         switchTimeMinute_ = 0;
         iIPLNGMHDIG_ = false;
         if (kDCMFPEDGKPBuilder_ == null) {
-          kDCMFPEDGKP_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData.class);
+          kDCMFPEDGKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData.class);
         } else {
           kDCMFPEDGKP_ = null;
           kDCMFPEDGKPBuilder_.clear();
@@ -4036,7 +4036,7 @@ public final class BeyondLocalClientEnvironmentBasicInfoDataOuterClass extends c
           nFEFBIFFCKL_.makeImmutable();
           result.nFEFBIFFCKL_ = nFEFBIFFCKL_;
         } else {
-          result.nFEFBIFFCKL_ = nFEFBIFFCKLBuilder_.buildProtobufList();
+          result.nFEFBIFFCKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nFEFBIFFCKLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField1_ & 0x00000010) != 0)) {
@@ -4140,7 +4140,7 @@ public final class BeyondLocalClientEnvironmentBasicInfoDataOuterClass extends c
           kDCMFPEDGKP_.makeImmutable();
           result.kDCMFPEDGKP_ = kDCMFPEDGKP_;
         } else {
-          result.kDCMFPEDGKP_ = kDCMFPEDGKPBuilder_.buildProtobufList();
+          result.kDCMFPEDGKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kDCMFPEDGKPBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField1_ & 0x20000000) != 0)) {
@@ -4753,11 +4753,11 @@ public final class BeyondLocalClientEnvironmentBasicInfoDataOuterClass extends c
       private int bitField0_;
       private int bitField1_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData> nFEFBIFFCKL_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData> nFEFBIFFCKL_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
       private void ensureNFEFBIFFCKLIsMutable() {
         if (!nFEFBIFFCKL_.isModifiable()) {
-          nFEFBIFFCKL_ = makeMutableCopy(nFEFBIFFCKL_);
+          nFEFBIFFCKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nFEFBIFFCKL_);
         }
         bitField1_ |= 0x00000008;
       }
@@ -4875,7 +4875,7 @@ public final class BeyondLocalClientEnvironmentBasicInfoDataOuterClass extends c
       public Builder addAllNFEFBIFFCKL(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData> values) {
         if (nFEFBIFFCKLBuilder_ == null) {
-          nFEFBIFFCKL_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          nFEFBIFFCKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               nFEFBIFFCKL_, values);
         } else {
           nFEFBIFFCKLBuilder_.addAllMessages(values);
@@ -4891,7 +4891,7 @@ public final class BeyondLocalClientEnvironmentBasicInfoDataOuterClass extends c
        */
       public Builder clearNFEFBIFFCKL() {
         if (nFEFBIFFCKLBuilder_ == null) {
-          nFEFBIFFCKL_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
+          nFEFBIFFCKL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityReferenceDataOuterClass.BeyondLocalEntityReferenceData.class);
         } else {
           nFEFBIFFCKLBuilder_.clear();
         }
@@ -10315,11 +10315,11 @@ public final class BeyondLocalClientEnvironmentBasicInfoDataOuterClass extends c
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData> kDCMFPEDGKP_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData> kDCMFPEDGKP_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData.class);
       private void ensureKDCMFPEDGKPIsMutable() {
         if (!kDCMFPEDGKP_.isModifiable()) {
-          kDCMFPEDGKP_ = makeMutableCopy(kDCMFPEDGKP_);
+          kDCMFPEDGKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kDCMFPEDGKP_);
         }
         bitField1_ |= 0x10000000;
       }
@@ -10437,7 +10437,7 @@ public final class BeyondLocalClientEnvironmentBasicInfoDataOuterClass extends c
       public Builder addAllKDCMFPEDGKP(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData> values) {
         if (kDCMFPEDGKPBuilder_ == null) {
-          kDCMFPEDGKP_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          kDCMFPEDGKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               kDCMFPEDGKP_, values);
         } else {
           kDCMFPEDGKPBuilder_.addAllMessages(values);
@@ -10453,7 +10453,7 @@ public final class BeyondLocalClientEnvironmentBasicInfoDataOuterClass extends c
        */
       public Builder clearKDCMFPEDGKP() {
         if (kDCMFPEDGKPBuilder_ == null) {
-          kDCMFPEDGKP_ = emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData.class);
+          kDCMFPEDGKP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalTimePointDataOuterClass.BeyondLocalTimePointData.class);
         } else {
           kDCMFPEDGKPBuilder_.clear();
         }

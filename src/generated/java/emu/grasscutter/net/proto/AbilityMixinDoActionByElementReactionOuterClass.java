@@ -81,7 +81,7 @@ public final class AbilityMixinDoActionByElementReactionOuterClass extends com.g
       super(builder);
     }
     private AbilityMixinDoActionByElementReaction() {
-      eCOEHONLEHH_ = emptyIntList();
+      eCOEHONLEHH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -104,9 +104,8 @@ public final class AbilityMixinDoActionByElementReactionOuterClass extends com.g
 
     private int bitField0_;
     public static final int ECOEHONLEHH_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList eCOEHONLEHH_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList eCOEHONLEHH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 ECOEHONLEHH = 3;</code>
      * @return A list containing the eCOEHONLEHH.
@@ -389,7 +388,7 @@ public final class AbilityMixinDoActionByElementReactionOuterClass extends com.g
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        eCOEHONLEHH_ = emptyIntList();
+        eCOEHONLEHH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         targetEntityId_ = 0;
         reactionType_ = 0;
         return this;
@@ -538,10 +537,10 @@ public final class AbilityMixinDoActionByElementReactionOuterClass extends com.g
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList eCOEHONLEHH_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList eCOEHONLEHH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureECOEHONLEHHIsMutable(int capacity) {
         if (!eCOEHONLEHH_.isModifiable()) {
-          eCOEHONLEHH_ = makeMutableCopy(eCOEHONLEHH_, capacity);
+          eCOEHONLEHH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eCOEHONLEHH_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -616,7 +615,7 @@ public final class AbilityMixinDoActionByElementReactionOuterClass extends com.g
        * @return This builder for chaining.
        */
       public Builder clearECOEHONLEHH() {
-        eCOEHONLEHH_ = emptyIntList();
+        eCOEHONLEHH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

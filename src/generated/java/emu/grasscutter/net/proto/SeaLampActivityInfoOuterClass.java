@@ -124,7 +124,7 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private SeaLampActivityInfo() {
-      sectionInfoList_ = emptyList(emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo.class);
+      sectionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -191,8 +191,8 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int SECTION_INFO_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo> sectionInfoList_ =
-        emptyList(emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo> sectionInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo.class);
     /**
      * <code>repeated .SeaLampSectionInfo section_info_list = 5;</code>
      */
@@ -581,7 +581,7 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
         aKNJDMGLBGL_ = 0;
         isContentClosed_ = false;
         if (sectionInfoListBuilder_ == null) {
-          sectionInfoList_ = emptyList(emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo.class);
+          sectionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo.class);
         } else {
           sectionInfoList_ = null;
           sectionInfoListBuilder_.clear();
@@ -646,7 +646,7 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
           sectionInfoList_.makeImmutable();
           result.sectionInfoList_ = sectionInfoList_;
         } else {
-          result.sectionInfoList_ = sectionInfoListBuilder_.buildProtobufList();
+          result.sectionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(sectionInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -955,11 +955,11 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo> sectionInfoList_ =
-          emptyList(emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo> sectionInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo.class);
       private void ensureSectionInfoListIsMutable() {
         if (!sectionInfoList_.isModifiable()) {
-          sectionInfoList_ = makeMutableCopy(sectionInfoList_);
+          sectionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(sectionInfoList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1077,7 +1077,7 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
       public Builder addAllSectionInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo> values) {
         if (sectionInfoListBuilder_ == null) {
-          sectionInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          sectionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               sectionInfoList_, values);
         } else {
           sectionInfoListBuilder_.addAllMessages(values);
@@ -1093,7 +1093,7 @@ public final class SeaLampActivityInfoOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearSectionInfoList() {
         if (sectionInfoListBuilder_ == null) {
-          sectionInfoList_ = emptyList(emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo.class);
+          sectionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SeaLampSectionInfoOuterClass.SeaLampSectionInfo.class);
         } else {
           sectionInfoListBuilder_.clear();
         }

@@ -82,7 +82,7 @@ public final class BeyondLocalLevelSpawnPointListDataOuterClass extends com.goog
       super(builder);
     }
     private BeyondLocalLevelSpawnPointListData() {
-      spawnPoints_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBornPointConfigDataOuterClass.BeyondLocalBornPointConfigData.class);
+      spawnPoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBornPointConfigDataOuterClass.BeyondLocalBornPointConfigData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class BeyondLocalLevelSpawnPointListDataOuterClass extends com.goog
     }
 
     public static final int SPAWN_POINTS_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalBornPointConfigDataOuterClass.BeyondLocalBornPointConfigData> spawnPoints_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalBornPointConfigDataOuterClass.BeyondLocalBornPointConfigData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalBornPointConfigDataOuterClass.BeyondLocalBornPointConfigData> spawnPoints_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBornPointConfigDataOuterClass.BeyondLocalBornPointConfigData.class);
     /**
      * <code>repeated .BeyondLocalBornPointConfigData spawn_points = 2;</code>
      */
@@ -380,7 +380,7 @@ public final class BeyondLocalLevelSpawnPointListDataOuterClass extends com.goog
         bitField0_ = 0;
         jFBOAOOPJIK_ = false;
         if (spawnPointsBuilder_ == null) {
-          spawnPoints_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBornPointConfigDataOuterClass.BeyondLocalBornPointConfigData.class);
+          spawnPoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBornPointConfigDataOuterClass.BeyondLocalBornPointConfigData.class);
         } else {
           spawnPoints_ = null;
           spawnPointsBuilder_.clear();
@@ -429,7 +429,7 @@ public final class BeyondLocalLevelSpawnPointListDataOuterClass extends com.goog
           spawnPoints_.makeImmutable();
           result.spawnPoints_ = spawnPoints_;
         } else {
-          result.spawnPoints_ = spawnPointsBuilder_.buildProtobufList();
+          result.spawnPoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(spawnPointsBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -570,11 +570,11 @@ public final class BeyondLocalLevelSpawnPointListDataOuterClass extends com.goog
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalBornPointConfigDataOuterClass.BeyondLocalBornPointConfigData> spawnPoints_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalBornPointConfigDataOuterClass.BeyondLocalBornPointConfigData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalBornPointConfigDataOuterClass.BeyondLocalBornPointConfigData> spawnPoints_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBornPointConfigDataOuterClass.BeyondLocalBornPointConfigData.class);
       private void ensureSpawnPointsIsMutable() {
         if (!spawnPoints_.isModifiable()) {
-          spawnPoints_ = makeMutableCopy(spawnPoints_);
+          spawnPoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(spawnPoints_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -692,7 +692,7 @@ public final class BeyondLocalLevelSpawnPointListDataOuterClass extends com.goog
       public Builder addAllSpawnPoints(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalBornPointConfigDataOuterClass.BeyondLocalBornPointConfigData> values) {
         if (spawnPointsBuilder_ == null) {
-          spawnPoints_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          spawnPoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               spawnPoints_, values);
         } else {
           spawnPointsBuilder_.addAllMessages(values);
@@ -708,7 +708,7 @@ public final class BeyondLocalLevelSpawnPointListDataOuterClass extends com.goog
        */
       public Builder clearSpawnPoints() {
         if (spawnPointsBuilder_ == null) {
-          spawnPoints_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBornPointConfigDataOuterClass.BeyondLocalBornPointConfigData.class);
+          spawnPoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBornPointConfigDataOuterClass.BeyondLocalBornPointConfigData.class);
         } else {
           spawnPointsBuilder_.clear();
         }

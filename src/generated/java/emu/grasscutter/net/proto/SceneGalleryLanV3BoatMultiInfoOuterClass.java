@@ -76,7 +76,7 @@ public final class SceneGalleryLanV3BoatMultiInfoOuterClass extends com.google.p
       super(builder);
     }
     private SceneGalleryLanV3BoatMultiInfo() {
-      playerData_ = emptyList(emu.grasscutter.net.proto.LanV3BoatMultiPlayerDataOuterClass.LanV3BoatMultiPlayerData.class);
+      playerData_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanV3BoatMultiPlayerDataOuterClass.LanV3BoatMultiPlayerData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class SceneGalleryLanV3BoatMultiInfoOuterClass extends com.google.p
 
     private int bitField0_;
     public static final int PLAYER_DATA_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LanV3BoatMultiPlayerDataOuterClass.LanV3BoatMultiPlayerData> playerData_ =
-        emptyList(emu.grasscutter.net.proto.LanV3BoatMultiPlayerDataOuterClass.LanV3BoatMultiPlayerData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LanV3BoatMultiPlayerDataOuterClass.LanV3BoatMultiPlayerData> playerData_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanV3BoatMultiPlayerDataOuterClass.LanV3BoatMultiPlayerData.class);
     /**
      * <code>repeated .LanV3BoatMultiPlayerData player_data = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class SceneGalleryLanV3BoatMultiInfoOuterClass extends com.google.p
         super.clear();
         bitField0_ = 0;
         if (playerDataBuilder_ == null) {
-          playerData_ = emptyList(emu.grasscutter.net.proto.LanV3BoatMultiPlayerDataOuterClass.LanV3BoatMultiPlayerData.class);
+          playerData_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanV3BoatMultiPlayerDataOuterClass.LanV3BoatMultiPlayerData.class);
         } else {
           playerData_ = null;
           playerDataBuilder_.clear();
@@ -395,7 +395,7 @@ public final class SceneGalleryLanV3BoatMultiInfoOuterClass extends com.google.p
           playerData_.makeImmutable();
           result.playerData_ = playerData_;
         } else {
-          result.playerData_ = playerDataBuilder_.buildProtobufList();
+          result.playerData_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerDataBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class SceneGalleryLanV3BoatMultiInfoOuterClass extends com.google.p
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LanV3BoatMultiPlayerDataOuterClass.LanV3BoatMultiPlayerData> playerData_ =
-          emptyList(emu.grasscutter.net.proto.LanV3BoatMultiPlayerDataOuterClass.LanV3BoatMultiPlayerData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LanV3BoatMultiPlayerDataOuterClass.LanV3BoatMultiPlayerData> playerData_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanV3BoatMultiPlayerDataOuterClass.LanV3BoatMultiPlayerData.class);
       private void ensurePlayerDataIsMutable() {
         if (!playerData_.isModifiable()) {
-          playerData_ = makeMutableCopy(playerData_);
+          playerData_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(playerData_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class SceneGalleryLanV3BoatMultiInfoOuterClass extends com.google.p
       public Builder addAllPlayerData(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LanV3BoatMultiPlayerDataOuterClass.LanV3BoatMultiPlayerData> values) {
         if (playerDataBuilder_ == null) {
-          playerData_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          playerData_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               playerData_, values);
         } else {
           playerDataBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class SceneGalleryLanV3BoatMultiInfoOuterClass extends com.google.p
        */
       public Builder clearPlayerData() {
         if (playerDataBuilder_ == null) {
-          playerData_ = emptyList(emu.grasscutter.net.proto.LanV3BoatMultiPlayerDataOuterClass.LanV3BoatMultiPlayerData.class);
+          playerData_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanV3BoatMultiPlayerDataOuterClass.LanV3BoatMultiPlayerData.class);
         } else {
           playerDataBuilder_.clear();
         }

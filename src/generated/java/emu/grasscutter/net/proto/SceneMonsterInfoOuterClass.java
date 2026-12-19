@@ -270,8 +270,8 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private SceneMonsterInfo() {
-      weaponList_ = emptyList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.class);
-      affixList_ = emptyIntList();
+      weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.class);
+      affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       bornType_ = 0;
     }
 
@@ -382,8 +382,8 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int WEAPON_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> weaponList_ =
-        emptyList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> weaponList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.class);
     /**
      * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
      */
@@ -444,9 +444,8 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int AFFIX_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList affixList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList affixList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 affix_list = 6;</code>
      * @return A list containing the affixList.
@@ -1308,14 +1307,14 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
         groupId_ = 0;
         configId_ = 0;
         if (weaponListBuilder_ == null) {
-          weaponList_ = emptyList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.class);
+          weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.class);
         } else {
           weaponList_ = null;
           weaponListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000008);;
         authorityPeerId_ = 0;
-        affixList_ = emptyIntList();
+        affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         isElite_ = false;
         ownerEntityId_ = 0;
         summonedTag_ = 0;
@@ -1391,7 +1390,7 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
           weaponList_.makeImmutable();
           result.weaponList_ = weaponList_;
         } else {
-          result.weaponList_ = weaponListBuilder_.buildProtobufList();
+          result.weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(weaponListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -1898,11 +1897,11 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> weaponList_ =
-          emptyList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> weaponList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.class);
       private void ensureWeaponListIsMutable() {
         if (!weaponList_.isModifiable()) {
-          weaponList_ = makeMutableCopy(weaponList_);
+          weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(weaponList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -2020,7 +2019,7 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
       public Builder addAllWeaponList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> values) {
         if (weaponListBuilder_ == null) {
-          weaponList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               weaponList_, values);
         } else {
           weaponListBuilder_.addAllMessages(values);
@@ -2036,7 +2035,7 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearWeaponList() {
         if (weaponListBuilder_ == null) {
-          weaponList_ = emptyList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.class);
+          weaponList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.class);
         } else {
           weaponListBuilder_.clear();
         }
@@ -2164,10 +2163,10 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList affixList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAffixListIsMutable(int capacity) {
         if (!affixList_.isModifiable()) {
-          affixList_ = makeMutableCopy(affixList_, capacity);
+          affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(affixList_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -2242,7 +2241,7 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearAffixList() {
-        affixList_ = emptyIntList();
+        affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;

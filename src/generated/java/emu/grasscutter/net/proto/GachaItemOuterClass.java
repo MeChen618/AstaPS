@@ -127,8 +127,8 @@ public final class GachaItemOuterClass extends com.google.protobuf.GeneratedFile
       super(builder);
     }
     private GachaItem() {
-      transferItems_ = emptyList(emu.grasscutter.net.proto.GachaTransferItemOuterClass.GachaTransferItem.class);
-      tokenItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      transferItems_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GachaTransferItemOuterClass.GachaTransferItem.class);
+      tokenItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -151,8 +151,8 @@ public final class GachaItemOuterClass extends com.google.protobuf.GeneratedFile
 
     private int bitField0_;
     public static final int TRANSFER_ITEMS_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GachaTransferItemOuterClass.GachaTransferItem> transferItems_ =
-        emptyList(emu.grasscutter.net.proto.GachaTransferItemOuterClass.GachaTransferItem.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GachaTransferItemOuterClass.GachaTransferItem> transferItems_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GachaTransferItemOuterClass.GachaTransferItem.class);
     /**
      * <code>repeated .GachaTransferItem transfer_items = 6;</code>
      */
@@ -213,8 +213,8 @@ public final class GachaItemOuterClass extends com.google.protobuf.GeneratedFile
     }
 
     public static final int TOKEN_ITEM_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> tokenItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> tokenItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam token_item_list = 11;</code>
      */
@@ -573,7 +573,7 @@ public final class GachaItemOuterClass extends com.google.protobuf.GeneratedFile
         super.clear();
         bitField0_ = 0;
         if (transferItemsBuilder_ == null) {
-          transferItems_ = emptyList(emu.grasscutter.net.proto.GachaTransferItemOuterClass.GachaTransferItem.class);
+          transferItems_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GachaTransferItemOuterClass.GachaTransferItem.class);
         } else {
           transferItems_ = null;
           transferItemsBuilder_.clear();
@@ -581,7 +581,7 @@ public final class GachaItemOuterClass extends com.google.protobuf.GeneratedFile
         bitField0_ = (bitField0_ & ~0x00000002);;
         isFlashCard_ = false;
         if (tokenItemListBuilder_ == null) {
-          tokenItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          tokenItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           tokenItemList_ = null;
           tokenItemListBuilder_.clear();
@@ -638,7 +638,7 @@ public final class GachaItemOuterClass extends com.google.protobuf.GeneratedFile
           transferItems_.makeImmutable();
           result.transferItems_ = transferItems_;
         } else {
-          result.transferItems_ = transferItemsBuilder_.buildProtobufList();
+          result.transferItems_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(transferItemsBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -650,7 +650,7 @@ public final class GachaItemOuterClass extends com.google.protobuf.GeneratedFile
           tokenItemList_.makeImmutable();
           result.tokenItemList_ = tokenItemList_;
         } else {
-          result.tokenItemList_ = tokenItemListBuilder_.buildProtobufList();
+          result.tokenItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tokenItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -820,11 +820,11 @@ public final class GachaItemOuterClass extends com.google.protobuf.GeneratedFile
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GachaTransferItemOuterClass.GachaTransferItem> transferItems_ =
-          emptyList(emu.grasscutter.net.proto.GachaTransferItemOuterClass.GachaTransferItem.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GachaTransferItemOuterClass.GachaTransferItem> transferItems_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GachaTransferItemOuterClass.GachaTransferItem.class);
       private void ensureTransferItemsIsMutable() {
         if (!transferItems_.isModifiable()) {
-          transferItems_ = makeMutableCopy(transferItems_);
+          transferItems_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(transferItems_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -942,7 +942,7 @@ public final class GachaItemOuterClass extends com.google.protobuf.GeneratedFile
       public Builder addAllTransferItems(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GachaTransferItemOuterClass.GachaTransferItem> values) {
         if (transferItemsBuilder_ == null) {
-          transferItems_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          transferItems_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               transferItems_, values);
         } else {
           transferItemsBuilder_.addAllMessages(values);
@@ -958,7 +958,7 @@ public final class GachaItemOuterClass extends com.google.protobuf.GeneratedFile
        */
       public Builder clearTransferItems() {
         if (transferItemsBuilder_ == null) {
-          transferItems_ = emptyList(emu.grasscutter.net.proto.GachaTransferItemOuterClass.GachaTransferItem.class);
+          transferItems_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GachaTransferItemOuterClass.GachaTransferItem.class);
         } else {
           transferItemsBuilder_.clear();
         }
@@ -1086,11 +1086,11 @@ public final class GachaItemOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> tokenItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> tokenItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureTokenItemListIsMutable() {
         if (!tokenItemList_.isModifiable()) {
-          tokenItemList_ = makeMutableCopy(tokenItemList_);
+          tokenItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(tokenItemList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1208,7 +1208,7 @@ public final class GachaItemOuterClass extends com.google.protobuf.GeneratedFile
       public Builder addAllTokenItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (tokenItemListBuilder_ == null) {
-          tokenItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          tokenItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               tokenItemList_, values);
         } else {
           tokenItemListBuilder_.addAllMessages(values);
@@ -1224,7 +1224,7 @@ public final class GachaItemOuterClass extends com.google.protobuf.GeneratedFile
        */
       public Builder clearTokenItemList() {
         if (tokenItemListBuilder_ == null) {
-          tokenItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          tokenItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           tokenItemListBuilder_.clear();
         }

@@ -86,7 +86,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
       super(builder);
     }
     private CombatInvocationsNotify() {
-      invokeList_ = emptyList(emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.class);
+      invokeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,8 +120,8 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
     }
 
     public static final int INVOKE_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry> invokeList_ =
-        emptyList(emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry> invokeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.class);
     /**
      * <code>repeated .CombatInvokeEntry invoke_list = 11;</code>
      */
@@ -387,7 +387,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
         bitField0_ = 0;
         clientSequenceId_ = 0;
         if (invokeListBuilder_ == null) {
-          invokeList_ = emptyList(emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.class);
+          invokeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.class);
         } else {
           invokeList_ = null;
           invokeListBuilder_.clear();
@@ -436,7 +436,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
           invokeList_.makeImmutable();
           result.invokeList_ = invokeList_;
         } else {
-          result.invokeList_ = invokeListBuilder_.buildProtobufList();
+          result.invokeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(invokeListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -577,11 +577,11 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry> invokeList_ =
-          emptyList(emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry> invokeList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.class);
       private void ensureInvokeListIsMutable() {
         if (!invokeList_.isModifiable()) {
-          invokeList_ = makeMutableCopy(invokeList_);
+          invokeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(invokeList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -699,7 +699,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
       public Builder addAllInvokeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry> values) {
         if (invokeListBuilder_ == null) {
-          invokeList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          invokeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               invokeList_, values);
         } else {
           invokeListBuilder_.addAllMessages(values);
@@ -715,7 +715,7 @@ public final class CombatInvocationsNotifyOuterClass extends com.google.protobuf
        */
       public Builder clearInvokeList() {
         if (invokeListBuilder_ == null) {
-          invokeList_ = emptyList(emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.class);
+          invokeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CombatInvokeEntryOuterClass.CombatInvokeEntry.class);
         } else {
           invokeListBuilder_.clear();
         }

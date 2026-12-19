@@ -288,8 +288,8 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
     private EvtCreateGadgetNotify() {
       forwardType_ = 0;
       LifeByOwnerType_ = 0;
-      targetEntityIdList_ = emptyIntList();
-      targetLockPointIndexList_ = emptyIntList();
+      targetEntityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      targetLockPointIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -615,9 +615,8 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
     }
 
     public static final int TARGET_ENTITY_ID_LIST_FIELD_NUMBER = 1438;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList targetEntityIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList targetEntityIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 target_entity_id_list = 1438;</code>
      * @return A list containing the targetEntityIdList.
@@ -723,9 +722,8 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
     }
 
     public static final int TARGET_LOCK_POINT_INDEX_LIST_FIELD_NUMBER = 1911;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList targetLockPointIndexList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList targetLockPointIndexList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
      * @return A list containing the targetLockPointIndexList.
@@ -1334,7 +1332,7 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
           abilityNameBuilder_ = null;
         }
         initPoseId_ = 0;
-        targetEntityIdList_ = emptyIntList();
+        targetEntityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         isPeerIdFromPlayer_ = false;
         bornSlotIndex_ = 0;
         kEOPOJGMBGI_ = null;
@@ -1344,7 +1342,7 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
         }
         bNKGPGNLFGC_ = false;
         fMMIFHBNPCF_ = 0;
-        targetLockPointIndexList_ = emptyIntList();
+        targetLockPointIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -2771,10 +2769,10 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList targetEntityIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList targetEntityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTargetEntityIdListIsMutable(int capacity) {
         if (!targetEntityIdList_.isModifiable()) {
-          targetEntityIdList_ = makeMutableCopy(targetEntityIdList_, capacity);
+          targetEntityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(targetEntityIdList_, capacity);
         }
         bitField0_ |= 0x00200000;
       }
@@ -2849,7 +2847,7 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearTargetEntityIdList() {
-        targetEntityIdList_ = emptyIntList();
+        targetEntityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00200000);
         onChanged();
         return this;
@@ -3111,10 +3109,10 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList targetLockPointIndexList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList targetLockPointIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTargetLockPointIndexListIsMutable(int capacity) {
         if (!targetLockPointIndexList_.isModifiable()) {
-          targetLockPointIndexList_ = makeMutableCopy(targetLockPointIndexList_, capacity);
+          targetLockPointIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(targetLockPointIndexList_, capacity);
         }
         bitField0_ |= 0x04000000;
       }
@@ -3189,7 +3187,7 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearTargetLockPointIndexList() {
-        targetLockPointIndexList_ = emptyIntList();
+        targetLockPointIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x04000000);
         onChanged();
         return this;

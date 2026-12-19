@@ -86,7 +86,7 @@ public final class GCGWorldPlayerGCGStateRspOuterClass extends com.google.protob
       super(builder);
     }
     private GCGWorldPlayerGCGStateRsp() {
-      playerState_ = emptyList(emu.grasscutter.net.proto.GCGPlayerGCGStateOuterClass.GCGPlayerGCGState.class);
+      playerState_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayerGCGStateOuterClass.GCGPlayerGCGState.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,8 +120,8 @@ public final class GCGWorldPlayerGCGStateRspOuterClass extends com.google.protob
     }
 
     public static final int PLAYER_STATE_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGPlayerGCGStateOuterClass.GCGPlayerGCGState> playerState_ =
-        emptyList(emu.grasscutter.net.proto.GCGPlayerGCGStateOuterClass.GCGPlayerGCGState.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGPlayerGCGStateOuterClass.GCGPlayerGCGState> playerState_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayerGCGStateOuterClass.GCGPlayerGCGState.class);
     /**
      * <code>repeated .GCGPlayerGCGState player_state = 11;</code>
      */
@@ -387,7 +387,7 @@ public final class GCGWorldPlayerGCGStateRspOuterClass extends com.google.protob
         bitField0_ = 0;
         retcode_ = 0;
         if (playerStateBuilder_ == null) {
-          playerState_ = emptyList(emu.grasscutter.net.proto.GCGPlayerGCGStateOuterClass.GCGPlayerGCGState.class);
+          playerState_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayerGCGStateOuterClass.GCGPlayerGCGState.class);
         } else {
           playerState_ = null;
           playerStateBuilder_.clear();
@@ -436,7 +436,7 @@ public final class GCGWorldPlayerGCGStateRspOuterClass extends com.google.protob
           playerState_.makeImmutable();
           result.playerState_ = playerState_;
         } else {
-          result.playerState_ = playerStateBuilder_.buildProtobufList();
+          result.playerState_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerStateBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -577,11 +577,11 @@ public final class GCGWorldPlayerGCGStateRspOuterClass extends com.google.protob
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGPlayerGCGStateOuterClass.GCGPlayerGCGState> playerState_ =
-          emptyList(emu.grasscutter.net.proto.GCGPlayerGCGStateOuterClass.GCGPlayerGCGState.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGPlayerGCGStateOuterClass.GCGPlayerGCGState> playerState_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayerGCGStateOuterClass.GCGPlayerGCGState.class);
       private void ensurePlayerStateIsMutable() {
         if (!playerState_.isModifiable()) {
-          playerState_ = makeMutableCopy(playerState_);
+          playerState_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(playerState_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -699,7 +699,7 @@ public final class GCGWorldPlayerGCGStateRspOuterClass extends com.google.protob
       public Builder addAllPlayerState(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGPlayerGCGStateOuterClass.GCGPlayerGCGState> values) {
         if (playerStateBuilder_ == null) {
-          playerState_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          playerState_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               playerState_, values);
         } else {
           playerStateBuilder_.addAllMessages(values);
@@ -715,7 +715,7 @@ public final class GCGWorldPlayerGCGStateRspOuterClass extends com.google.protob
        */
       public Builder clearPlayerState() {
         if (playerStateBuilder_ == null) {
-          playerState_ = emptyList(emu.grasscutter.net.proto.GCGPlayerGCGStateOuterClass.GCGPlayerGCGState.class);
+          playerState_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayerGCGStateOuterClass.GCGPlayerGCGState.class);
         } else {
           playerStateBuilder_.clear();
         }

@@ -287,9 +287,9 @@ emu.grasscutter.net.proto.MBGAADPKDHNOuterClass.MBGAADPKDHN defaultValue);
       super(builder);
     }
     private GCGSkillPreviewInfo() {
-      changeOnstageCharacterList_ = emptyList(emu.grasscutter.net.proto.GCGSkillPreviewOnstageChangeInfoOuterClass.GCGSkillPreviewOnstageChangeInfo.class);
-      eGABGNIBGNK_ = emptyList(emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo.class);
-      lKBMDHPOCFA_ = emptyList(emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo.class);
+      changeOnstageCharacterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewOnstageChangeInfoOuterClass.GCGSkillPreviewOnstageChangeInfo.class);
+      eGABGNIBGNK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo.class);
+      lKBMDHPOCFA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -330,8 +330,8 @@ emu.grasscutter.net.proto.MBGAADPKDHNOuterClass.MBGAADPKDHN defaultValue);
 
     private int bitField0_;
     public static final int CHANGE_ONSTAGE_CHARACTER_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGSkillPreviewOnstageChangeInfoOuterClass.GCGSkillPreviewOnstageChangeInfo> changeOnstageCharacterList_ =
-        emptyList(emu.grasscutter.net.proto.GCGSkillPreviewOnstageChangeInfoOuterClass.GCGSkillPreviewOnstageChangeInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGSkillPreviewOnstageChangeInfoOuterClass.GCGSkillPreviewOnstageChangeInfo> changeOnstageCharacterList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewOnstageChangeInfoOuterClass.GCGSkillPreviewOnstageChangeInfo.class);
     /**
      * <code>repeated .GCGSkillPreviewOnstageChangeInfo change_onstage_character_list = 1;</code>
      */
@@ -381,8 +381,8 @@ emu.grasscutter.net.proto.MBGAADPKDHNOuterClass.MBGAADPKDHN defaultValue);
     }
 
     public static final int EGABGNIBGNK_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo> eGABGNIBGNK_ =
-        emptyList(emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo> eGABGNIBGNK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo.class);
     /**
      * <code>repeated .GCGSkillPreviewCardInfo EGABGNIBGNK = 2;</code>
      */
@@ -683,8 +683,8 @@ emu.grasscutter.net.proto.GCGSkillPreviewTokenChangeInfoOuterClass.GCGSkillPrevi
     }
 
     public static final int LKBMDHPOCFA_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo> lKBMDHPOCFA_ =
-        emptyList(emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo> lKBMDHPOCFA_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo.class);
     /**
      * <code>repeated .GCGSkillPreviewCardInfo LKBMDHPOCFA = 10;</code>
      */
@@ -1276,14 +1276,14 @@ emu.grasscutter.net.proto.MBGAADPKDHNOuterClass.MBGAADPKDHN defaultValue) {
         super.clear();
         bitField0_ = 0;
         if (changeOnstageCharacterListBuilder_ == null) {
-          changeOnstageCharacterList_ = emptyList(emu.grasscutter.net.proto.GCGSkillPreviewOnstageChangeInfoOuterClass.GCGSkillPreviewOnstageChangeInfo.class);
+          changeOnstageCharacterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewOnstageChangeInfoOuterClass.GCGSkillPreviewOnstageChangeInfo.class);
         } else {
           changeOnstageCharacterList_ = null;
           changeOnstageCharacterListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
         if (eGABGNIBGNKBuilder_ == null) {
-          eGABGNIBGNK_ = emptyList(emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo.class);
+          eGABGNIBGNK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo.class);
         } else {
           eGABGNIBGNK_ = null;
           eGABGNIBGNKBuilder_.clear();
@@ -1294,7 +1294,7 @@ emu.grasscutter.net.proto.MBGAADPKDHNOuterClass.MBGAADPKDHN defaultValue) {
         internalGetMutableHpInfoMap().clear();
         internalGetMutableCardTokenChangeMap().clear();
         if (lKBMDHPOCFABuilder_ == null) {
-          lKBMDHPOCFA_ = emptyList(emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo.class);
+          lKBMDHPOCFA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo.class);
         } else {
           lKBMDHPOCFA_ = null;
           lKBMDHPOCFABuilder_.clear();
@@ -1352,7 +1352,7 @@ emu.grasscutter.net.proto.MBGAADPKDHNOuterClass.MBGAADPKDHN defaultValue) {
           changeOnstageCharacterList_.makeImmutable();
           result.changeOnstageCharacterList_ = changeOnstageCharacterList_;
         } else {
-          result.changeOnstageCharacterList_ = changeOnstageCharacterListBuilder_.buildProtobufList();
+          result.changeOnstageCharacterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(changeOnstageCharacterListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -1360,7 +1360,7 @@ emu.grasscutter.net.proto.MBGAADPKDHNOuterClass.MBGAADPKDHN defaultValue) {
           eGABGNIBGNK_.makeImmutable();
           result.eGABGNIBGNK_ = eGABGNIBGNK_;
         } else {
-          result.eGABGNIBGNK_ = eGABGNIBGNKBuilder_.buildProtobufList();
+          result.eGABGNIBGNK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eGABGNIBGNKBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -1381,7 +1381,7 @@ emu.grasscutter.net.proto.MBGAADPKDHNOuterClass.MBGAADPKDHN defaultValue) {
           lKBMDHPOCFA_.makeImmutable();
           result.lKBMDHPOCFA_ = lKBMDHPOCFA_;
         } else {
-          result.lKBMDHPOCFA_ = lKBMDHPOCFABuilder_.buildProtobufList();
+          result.lKBMDHPOCFA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lKBMDHPOCFABuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -1652,11 +1652,11 @@ emu.grasscutter.net.proto.MBGAADPKDHNOuterClass.MBGAADPKDHN defaultValue) {
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGSkillPreviewOnstageChangeInfoOuterClass.GCGSkillPreviewOnstageChangeInfo> changeOnstageCharacterList_ =
-          emptyList(emu.grasscutter.net.proto.GCGSkillPreviewOnstageChangeInfoOuterClass.GCGSkillPreviewOnstageChangeInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGSkillPreviewOnstageChangeInfoOuterClass.GCGSkillPreviewOnstageChangeInfo> changeOnstageCharacterList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewOnstageChangeInfoOuterClass.GCGSkillPreviewOnstageChangeInfo.class);
       private void ensureChangeOnstageCharacterListIsMutable() {
         if (!changeOnstageCharacterList_.isModifiable()) {
-          changeOnstageCharacterList_ = makeMutableCopy(changeOnstageCharacterList_);
+          changeOnstageCharacterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(changeOnstageCharacterList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1774,7 +1774,7 @@ emu.grasscutter.net.proto.MBGAADPKDHNOuterClass.MBGAADPKDHN defaultValue) {
       public Builder addAllChangeOnstageCharacterList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGSkillPreviewOnstageChangeInfoOuterClass.GCGSkillPreviewOnstageChangeInfo> values) {
         if (changeOnstageCharacterListBuilder_ == null) {
-          changeOnstageCharacterList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          changeOnstageCharacterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               changeOnstageCharacterList_, values);
         } else {
           changeOnstageCharacterListBuilder_.addAllMessages(values);
@@ -1790,7 +1790,7 @@ emu.grasscutter.net.proto.MBGAADPKDHNOuterClass.MBGAADPKDHN defaultValue) {
        */
       public Builder clearChangeOnstageCharacterList() {
         if (changeOnstageCharacterListBuilder_ == null) {
-          changeOnstageCharacterList_ = emptyList(emu.grasscutter.net.proto.GCGSkillPreviewOnstageChangeInfoOuterClass.GCGSkillPreviewOnstageChangeInfo.class);
+          changeOnstageCharacterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewOnstageChangeInfoOuterClass.GCGSkillPreviewOnstageChangeInfo.class);
         } else {
           changeOnstageCharacterListBuilder_.clear();
         }
@@ -1886,11 +1886,11 @@ emu.grasscutter.net.proto.MBGAADPKDHNOuterClass.MBGAADPKDHN defaultValue) {
         return changeOnstageCharacterListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo> eGABGNIBGNK_ =
-          emptyList(emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo> eGABGNIBGNK_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo.class);
       private void ensureEGABGNIBGNKIsMutable() {
         if (!eGABGNIBGNK_.isModifiable()) {
-          eGABGNIBGNK_ = makeMutableCopy(eGABGNIBGNK_);
+          eGABGNIBGNK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eGABGNIBGNK_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -2008,7 +2008,7 @@ emu.grasscutter.net.proto.MBGAADPKDHNOuterClass.MBGAADPKDHN defaultValue) {
       public Builder addAllEGABGNIBGNK(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo> values) {
         if (eGABGNIBGNKBuilder_ == null) {
-          eGABGNIBGNK_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          eGABGNIBGNK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               eGABGNIBGNK_, values);
         } else {
           eGABGNIBGNKBuilder_.addAllMessages(values);
@@ -2024,7 +2024,7 @@ emu.grasscutter.net.proto.MBGAADPKDHNOuterClass.MBGAADPKDHN defaultValue) {
        */
       public Builder clearEGABGNIBGNK() {
         if (eGABGNIBGNKBuilder_ == null) {
-          eGABGNIBGNK_ = emptyList(emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo.class);
+          eGABGNIBGNK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo.class);
         } else {
           eGABGNIBGNKBuilder_.clear();
         }
@@ -2617,11 +2617,11 @@ emu.grasscutter.net.proto.GCGSkillPreviewTokenChangeInfoOuterClass.GCGSkillPrevi
         return (emu.grasscutter.net.proto.GCGSkillPreviewTokenChangeInfoOuterClass.GCGSkillPreviewTokenChangeInfo.Builder) entry;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo> lKBMDHPOCFA_ =
-          emptyList(emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo> lKBMDHPOCFA_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo.class);
       private void ensureLKBMDHPOCFAIsMutable() {
         if (!lKBMDHPOCFA_.isModifiable()) {
-          lKBMDHPOCFA_ = makeMutableCopy(lKBMDHPOCFA_);
+          lKBMDHPOCFA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lKBMDHPOCFA_);
         }
         bitField0_ |= 0x00000080;
       }
@@ -2739,7 +2739,7 @@ emu.grasscutter.net.proto.GCGSkillPreviewTokenChangeInfoOuterClass.GCGSkillPrevi
       public Builder addAllLKBMDHPOCFA(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo> values) {
         if (lKBMDHPOCFABuilder_ == null) {
-          lKBMDHPOCFA_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          lKBMDHPOCFA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               lKBMDHPOCFA_, values);
         } else {
           lKBMDHPOCFABuilder_.addAllMessages(values);
@@ -2755,7 +2755,7 @@ emu.grasscutter.net.proto.GCGSkillPreviewTokenChangeInfoOuterClass.GCGSkillPrevi
        */
       public Builder clearLKBMDHPOCFA() {
         if (lKBMDHPOCFABuilder_ == null) {
-          lKBMDHPOCFA_ = emptyList(emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo.class);
+          lKBMDHPOCFA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillPreviewCardInfoOuterClass.GCGSkillPreviewCardInfo.class);
         } else {
           lKBMDHPOCFABuilder_.clear();
         }

@@ -76,7 +76,7 @@ public final class BeyondLocalComEditCombatInfoFilterConditionDataOuterClass ext
       super(builder);
     }
     private BeyondLocalComEditCombatInfoFilterConditionData() {
-      conditions_ = emptyList(emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterSingleConditionDataOuterClass.BeyondLocalComEditCombatInfoFilterSingleConditionData.class);
+      conditions_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterSingleConditionDataOuterClass.BeyondLocalComEditCombatInfoFilterSingleConditionData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalComEditCombatInfoFilterConditionDataOuterClass ext
 
     private int bitField0_;
     public static final int CONDITIONS_FIELD_NUMBER = 501;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterSingleConditionDataOuterClass.BeyondLocalComEditCombatInfoFilterSingleConditionData> conditions_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterSingleConditionDataOuterClass.BeyondLocalComEditCombatInfoFilterSingleConditionData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterSingleConditionDataOuterClass.BeyondLocalComEditCombatInfoFilterSingleConditionData> conditions_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterSingleConditionDataOuterClass.BeyondLocalComEditCombatInfoFilterSingleConditionData.class);
     /**
      * <code>repeated .BeyondLocalComEditCombatInfoFilterSingleConditionData conditions = 501;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalComEditCombatInfoFilterConditionDataOuterClass ext
         super.clear();
         bitField0_ = 0;
         if (conditionsBuilder_ == null) {
-          conditions_ = emptyList(emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterSingleConditionDataOuterClass.BeyondLocalComEditCombatInfoFilterSingleConditionData.class);
+          conditions_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterSingleConditionDataOuterClass.BeyondLocalComEditCombatInfoFilterSingleConditionData.class);
         } else {
           conditions_ = null;
           conditionsBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalComEditCombatInfoFilterConditionDataOuterClass ext
           conditions_.makeImmutable();
           result.conditions_ = conditions_;
         } else {
-          result.conditions_ = conditionsBuilder_.buildProtobufList();
+          result.conditions_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(conditionsBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalComEditCombatInfoFilterConditionDataOuterClass ext
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterSingleConditionDataOuterClass.BeyondLocalComEditCombatInfoFilterSingleConditionData> conditions_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterSingleConditionDataOuterClass.BeyondLocalComEditCombatInfoFilterSingleConditionData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterSingleConditionDataOuterClass.BeyondLocalComEditCombatInfoFilterSingleConditionData> conditions_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterSingleConditionDataOuterClass.BeyondLocalComEditCombatInfoFilterSingleConditionData.class);
       private void ensureConditionsIsMutable() {
         if (!conditions_.isModifiable()) {
-          conditions_ = makeMutableCopy(conditions_);
+          conditions_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(conditions_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalComEditCombatInfoFilterConditionDataOuterClass ext
       public Builder addAllConditions(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterSingleConditionDataOuterClass.BeyondLocalComEditCombatInfoFilterSingleConditionData> values) {
         if (conditionsBuilder_ == null) {
-          conditions_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          conditions_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               conditions_, values);
         } else {
           conditionsBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalComEditCombatInfoFilterConditionDataOuterClass ext
        */
       public Builder clearConditions() {
         if (conditionsBuilder_ == null) {
-          conditions_ = emptyList(emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterSingleConditionDataOuterClass.BeyondLocalComEditCombatInfoFilterSingleConditionData.class);
+          conditions_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalComEditCombatInfoFilterSingleConditionDataOuterClass.BeyondLocalComEditCombatInfoFilterSingleConditionData.class);
         } else {
           conditionsBuilder_.clear();
         }

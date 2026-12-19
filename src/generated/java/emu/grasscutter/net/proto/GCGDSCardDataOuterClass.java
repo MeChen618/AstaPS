@@ -110,8 +110,8 @@ public final class GCGDSCardDataOuterClass extends com.google.protobuf.Generated
       super(builder);
     }
     private GCGDSCardData() {
-      nFCGPKBFOHI_ = emptyIntList();
-      mOFCEHHFHGK_ = emptyIntList();
+      nFCGPKBFOHI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      mOFCEHHFHGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -167,9 +167,8 @@ public final class GCGDSCardDataOuterClass extends com.google.protobuf.Generated
     }
 
     public static final int NFCGPKBFOHI_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList nFCGPKBFOHI_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList nFCGPKBFOHI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 NFCGPKBFOHI = 8;</code>
      * @return A list containing the nFCGPKBFOHI.
@@ -208,9 +207,8 @@ public final class GCGDSCardDataOuterClass extends com.google.protobuf.Generated
     }
 
     public static final int MOFCEHHFHGK_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mOFCEHHFHGK_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mOFCEHHFHGK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 MOFCEHHFHGK = 12;</code>
      * @return A list containing the mOFCEHHFHGK.
@@ -523,9 +521,9 @@ public final class GCGDSCardDataOuterClass extends com.google.protobuf.Generated
         faceType_ = 0;
         num_ = 0;
         proficiency_ = 0;
-        nFCGPKBFOHI_ = emptyIntList();
+        nFCGPKBFOHI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         cardId_ = 0;
-        mOFCEHHFHGK_ = emptyIntList();
+        mOFCEHHFHGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -824,10 +822,10 @@ public final class GCGDSCardDataOuterClass extends com.google.protobuf.Generated
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList nFCGPKBFOHI_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList nFCGPKBFOHI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureNFCGPKBFOHIIsMutable(int capacity) {
         if (!nFCGPKBFOHI_.isModifiable()) {
-          nFCGPKBFOHI_ = makeMutableCopy(nFCGPKBFOHI_, capacity);
+          nFCGPKBFOHI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nFCGPKBFOHI_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -902,7 +900,7 @@ public final class GCGDSCardDataOuterClass extends com.google.protobuf.Generated
        * @return This builder for chaining.
        */
       public Builder clearNFCGPKBFOHI() {
-        nFCGPKBFOHI_ = emptyIntList();
+        nFCGPKBFOHI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
@@ -940,10 +938,10 @@ public final class GCGDSCardDataOuterClass extends com.google.protobuf.Generated
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList mOFCEHHFHGK_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mOFCEHHFHGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMOFCEHHFHGKIsMutable(int capacity) {
         if (!mOFCEHHFHGK_.isModifiable()) {
-          mOFCEHHFHGK_ = makeMutableCopy(mOFCEHHFHGK_, capacity);
+          mOFCEHHFHGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mOFCEHHFHGK_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1018,7 +1016,7 @@ public final class GCGDSCardDataOuterClass extends com.google.protobuf.Generated
        * @return This builder for chaining.
        */
       public Builder clearMOFCEHHFHGK() {
-        mOFCEHHFHGK_ = emptyIntList();
+        mOFCEHHFHGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;

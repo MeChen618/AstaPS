@@ -92,7 +92,7 @@ public final class GetAllH5ActivityInfoRspOuterClass extends com.google.protobuf
       super(builder);
     }
     private GetAllH5ActivityInfoRsp() {
-      h5ActivityInfoList_ = emptyList(emu.grasscutter.net.proto.H5ActivityInfoOuterClass.H5ActivityInfo.class);
+      h5ActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.H5ActivityInfoOuterClass.H5ActivityInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -137,8 +137,8 @@ public final class GetAllH5ActivityInfoRspOuterClass extends com.google.protobuf
     }
 
     public static final int H5_ACTIVITY_INFO_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.H5ActivityInfoOuterClass.H5ActivityInfo> h5ActivityInfoList_ =
-        emptyList(emu.grasscutter.net.proto.H5ActivityInfoOuterClass.H5ActivityInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.H5ActivityInfoOuterClass.H5ActivityInfo> h5ActivityInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.H5ActivityInfoOuterClass.H5ActivityInfo.class);
     /**
      * <code>repeated .H5ActivityInfo h5_activity_info_list = 10;</code>
      */
@@ -416,7 +416,7 @@ public final class GetAllH5ActivityInfoRspOuterClass extends com.google.protobuf
         clientRedDotTimestamp_ = 0;
         retcode_ = 0;
         if (h5ActivityInfoListBuilder_ == null) {
-          h5ActivityInfoList_ = emptyList(emu.grasscutter.net.proto.H5ActivityInfoOuterClass.H5ActivityInfo.class);
+          h5ActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.H5ActivityInfoOuterClass.H5ActivityInfo.class);
         } else {
           h5ActivityInfoList_ = null;
           h5ActivityInfoListBuilder_.clear();
@@ -469,7 +469,7 @@ public final class GetAllH5ActivityInfoRspOuterClass extends com.google.protobuf
           h5ActivityInfoList_.makeImmutable();
           result.h5ActivityInfoList_ = h5ActivityInfoList_;
         } else {
-          result.h5ActivityInfoList_ = h5ActivityInfoListBuilder_.buildProtobufList();
+          result.h5ActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(h5ActivityInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -650,11 +650,11 @@ public final class GetAllH5ActivityInfoRspOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.H5ActivityInfoOuterClass.H5ActivityInfo> h5ActivityInfoList_ =
-          emptyList(emu.grasscutter.net.proto.H5ActivityInfoOuterClass.H5ActivityInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.H5ActivityInfoOuterClass.H5ActivityInfo> h5ActivityInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.H5ActivityInfoOuterClass.H5ActivityInfo.class);
       private void ensureH5ActivityInfoListIsMutable() {
         if (!h5ActivityInfoList_.isModifiable()) {
-          h5ActivityInfoList_ = makeMutableCopy(h5ActivityInfoList_);
+          h5ActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(h5ActivityInfoList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -772,7 +772,7 @@ public final class GetAllH5ActivityInfoRspOuterClass extends com.google.protobuf
       public Builder addAllH5ActivityInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.H5ActivityInfoOuterClass.H5ActivityInfo> values) {
         if (h5ActivityInfoListBuilder_ == null) {
-          h5ActivityInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          h5ActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               h5ActivityInfoList_, values);
         } else {
           h5ActivityInfoListBuilder_.addAllMessages(values);
@@ -788,7 +788,7 @@ public final class GetAllH5ActivityInfoRspOuterClass extends com.google.protobuf
        */
       public Builder clearH5ActivityInfoList() {
         if (h5ActivityInfoListBuilder_ == null) {
-          h5ActivityInfoList_ = emptyList(emu.grasscutter.net.proto.H5ActivityInfoOuterClass.H5ActivityInfo.class);
+          h5ActivityInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.H5ActivityInfoOuterClass.H5ActivityInfo.class);
         } else {
           h5ActivityInfoListBuilder_.clear();
         }

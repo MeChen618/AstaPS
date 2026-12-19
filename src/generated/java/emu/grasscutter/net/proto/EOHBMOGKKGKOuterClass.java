@@ -87,7 +87,7 @@ public final class EOHBMOGKKGKOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private EOHBMOGKKGK() {
-      eCKCBDLBABI_ = emptyIntList();
+      eCKCBDLBABI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -143,9 +143,8 @@ public final class EOHBMOGKKGKOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int ECKCBDLBABI_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList eCKCBDLBABI_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList eCKCBDLBABI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 ECKCBDLBABI = 15;</code>
      * @return A list containing the eCKCBDLBABI.
@@ -423,7 +422,7 @@ public final class EOHBMOGKKGKOuterClass extends com.google.protobuf.GeneratedFi
         isOpen_ = false;
         isFinish_ = false;
         dINDIOIFHPA_ = false;
-        eCKCBDLBABI_ = emptyIntList();
+        eCKCBDLBABI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -678,10 +677,10 @@ public final class EOHBMOGKKGKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList eCKCBDLBABI_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList eCKCBDLBABI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureECKCBDLBABIIsMutable(int capacity) {
         if (!eCKCBDLBABI_.isModifiable()) {
-          eCKCBDLBABI_ = makeMutableCopy(eCKCBDLBABI_, capacity);
+          eCKCBDLBABI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eCKCBDLBABI_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -756,7 +755,7 @@ public final class EOHBMOGKKGKOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearECKCBDLBABI() {
-        eCKCBDLBABI_ = emptyIntList();
+        eCKCBDLBABI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

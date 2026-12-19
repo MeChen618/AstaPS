@@ -123,8 +123,8 @@ public final class IslandPartySettleNotifyOuterClass extends com.google.protobuf
       super(builder);
     }
     private IslandPartySettleNotify() {
-      scoreList_ = emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
-      settleInfoList_ = emptyList(emu.grasscutter.net.proto.IslandPartyGallerySettleInfoOuterClass.IslandPartyGallerySettleInfo.class);
+      scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
+      settleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IslandPartyGallerySettleInfoOuterClass.IslandPartyGallerySettleInfo.class);
       reason_ = 0;
     }
 
@@ -148,8 +148,8 @@ public final class IslandPartySettleNotifyOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int SCORE_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> scoreList_ =
-        emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> scoreList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
     /**
      * <code>repeated .ExhibitionDisplayInfo score_list = 1;</code>
      */
@@ -199,8 +199,8 @@ public final class IslandPartySettleNotifyOuterClass extends com.google.protobuf
     }
 
     public static final int SETTLE_INFO_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.IslandPartyGallerySettleInfoOuterClass.IslandPartyGallerySettleInfo> settleInfoList_ =
-        emptyList(emu.grasscutter.net.proto.IslandPartyGallerySettleInfoOuterClass.IslandPartyGallerySettleInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.IslandPartyGallerySettleInfoOuterClass.IslandPartyGallerySettleInfo> settleInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IslandPartyGallerySettleInfoOuterClass.IslandPartyGallerySettleInfo.class);
     /**
      * <code>repeated .IslandPartyGallerySettleInfo settle_info_list = 2;</code>
      */
@@ -539,14 +539,14 @@ public final class IslandPartySettleNotifyOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         if (scoreListBuilder_ == null) {
-          scoreList_ = emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
+          scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
         } else {
           scoreList_ = null;
           scoreListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         if (settleInfoListBuilder_ == null) {
-          settleInfoList_ = emptyList(emu.grasscutter.net.proto.IslandPartyGallerySettleInfoOuterClass.IslandPartyGallerySettleInfo.class);
+          settleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IslandPartyGallerySettleInfoOuterClass.IslandPartyGallerySettleInfo.class);
         } else {
           settleInfoList_ = null;
           settleInfoListBuilder_.clear();
@@ -594,7 +594,7 @@ public final class IslandPartySettleNotifyOuterClass extends com.google.protobuf
           scoreList_.makeImmutable();
           result.scoreList_ = scoreList_;
         } else {
-          result.scoreList_ = scoreListBuilder_.buildProtobufList();
+          result.scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(scoreListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -602,7 +602,7 @@ public final class IslandPartySettleNotifyOuterClass extends com.google.protobuf
           settleInfoList_.makeImmutable();
           result.settleInfoList_ = settleInfoList_;
         } else {
-          result.settleInfoList_ = settleInfoListBuilder_.buildProtobufList();
+          result.settleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(settleInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -781,11 +781,11 @@ public final class IslandPartySettleNotifyOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> scoreList_ =
-          emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> scoreList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
       private void ensureScoreListIsMutable() {
         if (!scoreList_.isModifiable()) {
-          scoreList_ = makeMutableCopy(scoreList_);
+          scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(scoreList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -903,7 +903,7 @@ public final class IslandPartySettleNotifyOuterClass extends com.google.protobuf
       public Builder addAllScoreList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> values) {
         if (scoreListBuilder_ == null) {
-          scoreList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               scoreList_, values);
         } else {
           scoreListBuilder_.addAllMessages(values);
@@ -919,7 +919,7 @@ public final class IslandPartySettleNotifyOuterClass extends com.google.protobuf
        */
       public Builder clearScoreList() {
         if (scoreListBuilder_ == null) {
-          scoreList_ = emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
+          scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
         } else {
           scoreListBuilder_.clear();
         }
@@ -1015,11 +1015,11 @@ public final class IslandPartySettleNotifyOuterClass extends com.google.protobuf
         return scoreListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.IslandPartyGallerySettleInfoOuterClass.IslandPartyGallerySettleInfo> settleInfoList_ =
-          emptyList(emu.grasscutter.net.proto.IslandPartyGallerySettleInfoOuterClass.IslandPartyGallerySettleInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.IslandPartyGallerySettleInfoOuterClass.IslandPartyGallerySettleInfo> settleInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IslandPartyGallerySettleInfoOuterClass.IslandPartyGallerySettleInfo.class);
       private void ensureSettleInfoListIsMutable() {
         if (!settleInfoList_.isModifiable()) {
-          settleInfoList_ = makeMutableCopy(settleInfoList_);
+          settleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(settleInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1137,7 +1137,7 @@ public final class IslandPartySettleNotifyOuterClass extends com.google.protobuf
       public Builder addAllSettleInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.IslandPartyGallerySettleInfoOuterClass.IslandPartyGallerySettleInfo> values) {
         if (settleInfoListBuilder_ == null) {
-          settleInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          settleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               settleInfoList_, values);
         } else {
           settleInfoListBuilder_.addAllMessages(values);
@@ -1153,7 +1153,7 @@ public final class IslandPartySettleNotifyOuterClass extends com.google.protobuf
        */
       public Builder clearSettleInfoList() {
         if (settleInfoListBuilder_ == null) {
-          settleInfoList_ = emptyList(emu.grasscutter.net.proto.IslandPartyGallerySettleInfoOuterClass.IslandPartyGallerySettleInfo.class);
+          settleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IslandPartyGallerySettleInfoOuterClass.IslandPartyGallerySettleInfo.class);
         } else {
           settleInfoListBuilder_.clear();
         }

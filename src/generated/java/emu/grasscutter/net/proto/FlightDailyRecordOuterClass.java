@@ -93,7 +93,7 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private FlightDailyRecord() {
-      watcherIdList_ = emptyIntList();
+      watcherIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -149,9 +149,8 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
     }
 
     public static final int WATCHER_ID_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList watcherIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList watcherIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 watcher_id_list = 4;</code>
      * @return A list containing the watcherIdList.
@@ -449,7 +448,7 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
         isTouched_ = false;
         bestScore_ = 0;
         startTime_ = 0;
-        watcherIdList_ = emptyIntList();
+        watcherIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         groupId_ = 0;
         return this;
       }
@@ -717,10 +716,10 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList watcherIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList watcherIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureWatcherIdListIsMutable(int capacity) {
         if (!watcherIdList_.isModifiable()) {
-          watcherIdList_ = makeMutableCopy(watcherIdList_, capacity);
+          watcherIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(watcherIdList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -795,7 +794,7 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearWatcherIdList() {
-        watcherIdList_ = emptyIntList();
+        watcherIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

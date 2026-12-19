@@ -91,7 +91,7 @@ public final class BeyondLocalMonsterAiSkillRefDataOuterClass extends com.google
       super(builder);
     }
     private BeyondLocalMonsterAiSkillRefData() {
-      fBKAHCOKOLI_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEntityAISkillInfoDataOuterClass.BeyondLocalEntityAISkillInfoData.class);
+      fBKAHCOKOLI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityAISkillInfoDataOuterClass.BeyondLocalEntityAISkillInfoData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -114,8 +114,8 @@ public final class BeyondLocalMonsterAiSkillRefDataOuterClass extends com.google
 
     private int bitField0_;
     public static final int FBKAHCOKOLI_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalEntityAISkillInfoDataOuterClass.BeyondLocalEntityAISkillInfoData> fBKAHCOKOLI_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalEntityAISkillInfoDataOuterClass.BeyondLocalEntityAISkillInfoData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalEntityAISkillInfoDataOuterClass.BeyondLocalEntityAISkillInfoData> fBKAHCOKOLI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityAISkillInfoDataOuterClass.BeyondLocalEntityAISkillInfoData.class);
     /**
      * <code>repeated .BeyondLocalEntityAISkillInfoData FBKAHCOKOLI = 1;</code>
      */
@@ -422,7 +422,7 @@ public final class BeyondLocalMonsterAiSkillRefDataOuterClass extends com.google
         super.clear();
         bitField0_ = 0;
         if (fBKAHCOKOLIBuilder_ == null) {
-          fBKAHCOKOLI_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEntityAISkillInfoDataOuterClass.BeyondLocalEntityAISkillInfoData.class);
+          fBKAHCOKOLI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityAISkillInfoDataOuterClass.BeyondLocalEntityAISkillInfoData.class);
         } else {
           fBKAHCOKOLI_ = null;
           fBKAHCOKOLIBuilder_.clear();
@@ -478,7 +478,7 @@ public final class BeyondLocalMonsterAiSkillRefDataOuterClass extends com.google
           fBKAHCOKOLI_.makeImmutable();
           result.fBKAHCOKOLI_ = fBKAHCOKOLI_;
         } else {
-          result.fBKAHCOKOLI_ = fBKAHCOKOLIBuilder_.buildProtobufList();
+          result.fBKAHCOKOLI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fBKAHCOKOLIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -586,11 +586,11 @@ public final class BeyondLocalMonsterAiSkillRefDataOuterClass extends com.google
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalEntityAISkillInfoDataOuterClass.BeyondLocalEntityAISkillInfoData> fBKAHCOKOLI_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalEntityAISkillInfoDataOuterClass.BeyondLocalEntityAISkillInfoData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalEntityAISkillInfoDataOuterClass.BeyondLocalEntityAISkillInfoData> fBKAHCOKOLI_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityAISkillInfoDataOuterClass.BeyondLocalEntityAISkillInfoData.class);
       private void ensureFBKAHCOKOLIIsMutable() {
         if (!fBKAHCOKOLI_.isModifiable()) {
-          fBKAHCOKOLI_ = makeMutableCopy(fBKAHCOKOLI_);
+          fBKAHCOKOLI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fBKAHCOKOLI_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -708,7 +708,7 @@ public final class BeyondLocalMonsterAiSkillRefDataOuterClass extends com.google
       public Builder addAllFBKAHCOKOLI(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalEntityAISkillInfoDataOuterClass.BeyondLocalEntityAISkillInfoData> values) {
         if (fBKAHCOKOLIBuilder_ == null) {
-          fBKAHCOKOLI_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          fBKAHCOKOLI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               fBKAHCOKOLI_, values);
         } else {
           fBKAHCOKOLIBuilder_.addAllMessages(values);
@@ -724,7 +724,7 @@ public final class BeyondLocalMonsterAiSkillRefDataOuterClass extends com.google
        */
       public Builder clearFBKAHCOKOLI() {
         if (fBKAHCOKOLIBuilder_ == null) {
-          fBKAHCOKOLI_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEntityAISkillInfoDataOuterClass.BeyondLocalEntityAISkillInfoData.class);
+          fBKAHCOKOLI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEntityAISkillInfoDataOuterClass.BeyondLocalEntityAISkillInfoData.class);
         } else {
           fBKAHCOKOLIBuilder_.clear();
         }

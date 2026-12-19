@@ -98,8 +98,8 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private MassivePropParam() {
-      reactionInfoList_ = emptyIntList();
-      paramList_ = emptyFloatList();
+      reactionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,9 +133,8 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int REACTION_INFO_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList reactionInfoList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList reactionInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 reaction_info_list = 2;</code>
      * @return A list containing the reactionInfoList.
@@ -163,9 +162,8 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
     private int reactionInfoListMemoizedSerializedSize = -1;
 
     public static final int PARAM_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.FloatList paramList_ =
-        emptyFloatList();
+    private emu.grasscutter.tools.protocol.SerializableFloatList paramList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
     /**
      * <code>repeated float param_list = 3;</code>
      * @return A list containing the paramList.
@@ -462,8 +460,8 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
         super.clear();
         bitField0_ = 0;
         type_ = 0;
-        reactionInfoList_ = emptyIntList();
-        paramList_ = emptyFloatList();
+        reactionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
         syncFlag_ = 0;
         return this;
       }
@@ -675,10 +673,10 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList reactionInfoList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList reactionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureReactionInfoListIsMutable(int capacity) {
         if (!reactionInfoList_.isModifiable()) {
-          reactionInfoList_ = makeMutableCopy(reactionInfoList_, capacity);
+          reactionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(reactionInfoList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -753,16 +751,16 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearReactionInfoList() {
-        reactionInfoList_ = emptyIntList();
+        reactionInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.FloatList paramList_ = emptyFloatList();
+      private emu.grasscutter.tools.protocol.SerializableFloatList paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
       private void ensureParamListIsMutable(int capacity) {
         if (!paramList_.isModifiable()) {
-          paramList_ = makeMutableCopy(paramList_, capacity);
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(paramList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -837,7 +835,7 @@ public final class MassivePropParamOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearParamList() {
-        paramList_ = emptyFloatList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

@@ -76,7 +76,7 @@ public final class BeyondLocalArchiveEditObjectCollectionOuterClass extends com.
       super(builder);
     }
     private BeyondLocalArchiveEditObjectCollection() {
-      editObjectList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEditObjectDataOuterClass.BeyondLocalEditObjectData.class);
+      editObjectList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEditObjectDataOuterClass.BeyondLocalEditObjectData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalArchiveEditObjectCollectionOuterClass extends com.
 
     private int bitField0_;
     public static final int EDIT_OBJECT_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalEditObjectDataOuterClass.BeyondLocalEditObjectData> editObjectList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalEditObjectDataOuterClass.BeyondLocalEditObjectData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalEditObjectDataOuterClass.BeyondLocalEditObjectData> editObjectList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEditObjectDataOuterClass.BeyondLocalEditObjectData.class);
     /**
      * <code>repeated .BeyondLocalEditObjectData edit_object_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalArchiveEditObjectCollectionOuterClass extends com.
         super.clear();
         bitField0_ = 0;
         if (editObjectListBuilder_ == null) {
-          editObjectList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEditObjectDataOuterClass.BeyondLocalEditObjectData.class);
+          editObjectList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEditObjectDataOuterClass.BeyondLocalEditObjectData.class);
         } else {
           editObjectList_ = null;
           editObjectListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveEditObjectCollectionOuterClass extends com.
           editObjectList_.makeImmutable();
           result.editObjectList_ = editObjectList_;
         } else {
-          result.editObjectList_ = editObjectListBuilder_.buildProtobufList();
+          result.editObjectList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(editObjectListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalArchiveEditObjectCollectionOuterClass extends com.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalEditObjectDataOuterClass.BeyondLocalEditObjectData> editObjectList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalEditObjectDataOuterClass.BeyondLocalEditObjectData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalEditObjectDataOuterClass.BeyondLocalEditObjectData> editObjectList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEditObjectDataOuterClass.BeyondLocalEditObjectData.class);
       private void ensureEditObjectListIsMutable() {
         if (!editObjectList_.isModifiable()) {
-          editObjectList_ = makeMutableCopy(editObjectList_);
+          editObjectList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(editObjectList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalArchiveEditObjectCollectionOuterClass extends com.
       public Builder addAllEditObjectList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalEditObjectDataOuterClass.BeyondLocalEditObjectData> values) {
         if (editObjectListBuilder_ == null) {
-          editObjectList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          editObjectList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               editObjectList_, values);
         } else {
           editObjectListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalArchiveEditObjectCollectionOuterClass extends com.
        */
       public Builder clearEditObjectList() {
         if (editObjectListBuilder_ == null) {
-          editObjectList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalEditObjectDataOuterClass.BeyondLocalEditObjectData.class);
+          editObjectList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalEditObjectDataOuterClass.BeyondLocalEditObjectData.class);
         } else {
           editObjectListBuilder_.clear();
         }

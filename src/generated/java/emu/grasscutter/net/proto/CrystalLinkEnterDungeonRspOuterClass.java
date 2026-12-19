@@ -94,7 +94,7 @@ public final class CrystalLinkEnterDungeonRspOuterClass extends com.google.proto
       super(builder);
     }
     private CrystalLinkEnterDungeonRsp() {
-      teamInfoList_ = emptyList(emu.grasscutter.net.proto.CrystalLinkTeamInfoOuterClass.CrystalLinkTeamInfo.class);
+      teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkTeamInfoOuterClass.CrystalLinkTeamInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -150,8 +150,8 @@ public final class CrystalLinkEnterDungeonRspOuterClass extends com.google.proto
     }
 
     public static final int TEAM_INFO_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CrystalLinkTeamInfoOuterClass.CrystalLinkTeamInfo> teamInfoList_ =
-        emptyList(emu.grasscutter.net.proto.CrystalLinkTeamInfoOuterClass.CrystalLinkTeamInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CrystalLinkTeamInfoOuterClass.CrystalLinkTeamInfo> teamInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkTeamInfoOuterClass.CrystalLinkTeamInfo.class);
     /**
      * <code>repeated .CrystalLinkTeamInfo team_info_list = 4;</code>
      */
@@ -437,7 +437,7 @@ public final class CrystalLinkEnterDungeonRspOuterClass extends com.google.proto
         levelId_ = 0;
         difficultyId_ = 0;
         if (teamInfoListBuilder_ == null) {
-          teamInfoList_ = emptyList(emu.grasscutter.net.proto.CrystalLinkTeamInfoOuterClass.CrystalLinkTeamInfo.class);
+          teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkTeamInfoOuterClass.CrystalLinkTeamInfo.class);
         } else {
           teamInfoList_ = null;
           teamInfoListBuilder_.clear();
@@ -494,7 +494,7 @@ public final class CrystalLinkEnterDungeonRspOuterClass extends com.google.proto
           teamInfoList_.makeImmutable();
           result.teamInfoList_ = teamInfoList_;
         } else {
-          result.teamInfoList_ = teamInfoListBuilder_.buildProtobufList();
+          result.teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(teamInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -715,11 +715,11 @@ public final class CrystalLinkEnterDungeonRspOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CrystalLinkTeamInfoOuterClass.CrystalLinkTeamInfo> teamInfoList_ =
-          emptyList(emu.grasscutter.net.proto.CrystalLinkTeamInfoOuterClass.CrystalLinkTeamInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CrystalLinkTeamInfoOuterClass.CrystalLinkTeamInfo> teamInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkTeamInfoOuterClass.CrystalLinkTeamInfo.class);
       private void ensureTeamInfoListIsMutable() {
         if (!teamInfoList_.isModifiable()) {
-          teamInfoList_ = makeMutableCopy(teamInfoList_);
+          teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(teamInfoList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -837,7 +837,7 @@ public final class CrystalLinkEnterDungeonRspOuterClass extends com.google.proto
       public Builder addAllTeamInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CrystalLinkTeamInfoOuterClass.CrystalLinkTeamInfo> values) {
         if (teamInfoListBuilder_ == null) {
-          teamInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               teamInfoList_, values);
         } else {
           teamInfoListBuilder_.addAllMessages(values);
@@ -853,7 +853,7 @@ public final class CrystalLinkEnterDungeonRspOuterClass extends com.google.proto
        */
       public Builder clearTeamInfoList() {
         if (teamInfoListBuilder_ == null) {
-          teamInfoList_ = emptyList(emu.grasscutter.net.proto.CrystalLinkTeamInfoOuterClass.CrystalLinkTeamInfo.class);
+          teamInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkTeamInfoOuterClass.CrystalLinkTeamInfo.class);
         } else {
           teamInfoListBuilder_.clear();
         }

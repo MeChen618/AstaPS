@@ -79,7 +79,7 @@ public final class MonsterChessTriggerArtifactNotifyOuterClass extends com.googl
       super(builder);
     }
     private MonsterChessTriggerArtifactNotify() {
-      ArtifactIdList_ = emptyIntList();
+      ArtifactIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -102,9 +102,8 @@ public final class MonsterChessTriggerArtifactNotifyOuterClass extends com.googl
 
     private int bitField0_;
     public static final int _ARTIFACT_ID_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList ArtifactIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList ArtifactIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 _artifact_id_list = 1;</code>
      * @return A list containing the artifactIdList.
@@ -369,7 +368,7 @@ public final class MonsterChessTriggerArtifactNotifyOuterClass extends com.googl
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        ArtifactIdList_ = emptyIntList();
+        ArtifactIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         MonsterChessTeamNum_ = 0;
         return this;
       }
@@ -505,10 +504,10 @@ public final class MonsterChessTriggerArtifactNotifyOuterClass extends com.googl
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList ArtifactIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList ArtifactIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureArtifactIdListIsMutable(int capacity) {
         if (!ArtifactIdList_.isModifiable()) {
-          ArtifactIdList_ = makeMutableCopy(ArtifactIdList_, capacity);
+          ArtifactIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(ArtifactIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -583,7 +582,7 @@ public final class MonsterChessTriggerArtifactNotifyOuterClass extends com.googl
        * @return This builder for chaining.
        */
       public Builder clearArtifactIdList() {
-        ArtifactIdList_ = emptyIntList();
+        ArtifactIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

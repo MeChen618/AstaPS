@@ -80,7 +80,7 @@ public final class RoleCombatChanceEffectUpdateNotifyOuterClass extends com.goog
       super(builder);
     }
     private RoleCombatChanceEffectUpdateNotify() {
-      effectInfoList_ = emptyList(emu.grasscutter.net.proto.RoleCombatChanceEffectInfoOuterClass.RoleCombatChanceEffectInfo.class);
+      effectInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatChanceEffectInfoOuterClass.RoleCombatChanceEffectInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class RoleCombatChanceEffectUpdateNotifyOuterClass extends com.goog
 
     private int bitField0_;
     public static final int EFFECT_INFO_LIST_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatChanceEffectInfoOuterClass.RoleCombatChanceEffectInfo> effectInfoList_ =
-        emptyList(emu.grasscutter.net.proto.RoleCombatChanceEffectInfoOuterClass.RoleCombatChanceEffectInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatChanceEffectInfoOuterClass.RoleCombatChanceEffectInfo> effectInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatChanceEffectInfoOuterClass.RoleCombatChanceEffectInfo.class);
     /**
      * <code>repeated .RoleCombatChanceEffectInfo effect_info_list = 13;</code>
      */
@@ -358,7 +358,7 @@ public final class RoleCombatChanceEffectUpdateNotifyOuterClass extends com.goog
         super.clear();
         bitField0_ = 0;
         if (effectInfoListBuilder_ == null) {
-          effectInfoList_ = emptyList(emu.grasscutter.net.proto.RoleCombatChanceEffectInfoOuterClass.RoleCombatChanceEffectInfo.class);
+          effectInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatChanceEffectInfoOuterClass.RoleCombatChanceEffectInfo.class);
         } else {
           effectInfoList_ = null;
           effectInfoListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class RoleCombatChanceEffectUpdateNotifyOuterClass extends com.goog
           effectInfoList_.makeImmutable();
           result.effectInfoList_ = effectInfoList_;
         } else {
-          result.effectInfoList_ = effectInfoListBuilder_.buildProtobufList();
+          result.effectInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(effectInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class RoleCombatChanceEffectUpdateNotifyOuterClass extends com.goog
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatChanceEffectInfoOuterClass.RoleCombatChanceEffectInfo> effectInfoList_ =
-          emptyList(emu.grasscutter.net.proto.RoleCombatChanceEffectInfoOuterClass.RoleCombatChanceEffectInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatChanceEffectInfoOuterClass.RoleCombatChanceEffectInfo> effectInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatChanceEffectInfoOuterClass.RoleCombatChanceEffectInfo.class);
       private void ensureEffectInfoListIsMutable() {
         if (!effectInfoList_.isModifiable()) {
-          effectInfoList_ = makeMutableCopy(effectInfoList_);
+          effectInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(effectInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class RoleCombatChanceEffectUpdateNotifyOuterClass extends com.goog
       public Builder addAllEffectInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RoleCombatChanceEffectInfoOuterClass.RoleCombatChanceEffectInfo> values) {
         if (effectInfoListBuilder_ == null) {
-          effectInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          effectInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               effectInfoList_, values);
         } else {
           effectInfoListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class RoleCombatChanceEffectUpdateNotifyOuterClass extends com.goog
        */
       public Builder clearEffectInfoList() {
         if (effectInfoListBuilder_ == null) {
-          effectInfoList_ = emptyList(emu.grasscutter.net.proto.RoleCombatChanceEffectInfoOuterClass.RoleCombatChanceEffectInfo.class);
+          effectInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatChanceEffectInfoOuterClass.RoleCombatChanceEffectInfo.class);
         } else {
           effectInfoListBuilder_.clear();
         }

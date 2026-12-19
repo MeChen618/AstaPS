@@ -121,9 +121,9 @@ public final class GCGLevelChallengeNotifyOuterClass extends com.google.protobuf
       super(builder);
     }
     private GCGLevelChallengeNotify() {
-      unlockBossChallengeList_ = emptyList(emu.grasscutter.net.proto.GCGBossChallengeDataOuterClass.GCGBossChallengeData.class);
-      levelList_ = emptyList(emu.grasscutter.net.proto.GCGLevelDataOuterClass.GCGLevelData.class);
-      unlockWorldChallengeList_ = emptyIntList();
+      unlockBossChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGBossChallengeDataOuterClass.GCGBossChallengeData.class);
+      levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGLevelDataOuterClass.GCGLevelData.class);
+      unlockWorldChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -146,8 +146,8 @@ public final class GCGLevelChallengeNotifyOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int UNLOCK_BOSS_CHALLENGE_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGBossChallengeDataOuterClass.GCGBossChallengeData> unlockBossChallengeList_ =
-        emptyList(emu.grasscutter.net.proto.GCGBossChallengeDataOuterClass.GCGBossChallengeData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGBossChallengeDataOuterClass.GCGBossChallengeData> unlockBossChallengeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGBossChallengeDataOuterClass.GCGBossChallengeData.class);
     /**
      * <code>repeated .GCGBossChallengeData unlock_boss_challenge_list = 3;</code>
      */
@@ -197,8 +197,8 @@ public final class GCGLevelChallengeNotifyOuterClass extends com.google.protobuf
     }
 
     public static final int LEVEL_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGLevelDataOuterClass.GCGLevelData> levelList_ =
-        emptyList(emu.grasscutter.net.proto.GCGLevelDataOuterClass.GCGLevelData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGLevelDataOuterClass.GCGLevelData> levelList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGLevelDataOuterClass.GCGLevelData.class);
     /**
      * <code>repeated .GCGLevelData level_list = 5;</code>
      */
@@ -248,9 +248,8 @@ public final class GCGLevelChallengeNotifyOuterClass extends com.google.protobuf
     }
 
     public static final int UNLOCK_WORLD_CHALLENGE_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList unlockWorldChallengeList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList unlockWorldChallengeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 unlock_world_challenge_list = 15;</code>
      * @return A list containing the unlockWorldChallengeList.
@@ -526,20 +525,20 @@ public final class GCGLevelChallengeNotifyOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         if (unlockBossChallengeListBuilder_ == null) {
-          unlockBossChallengeList_ = emptyList(emu.grasscutter.net.proto.GCGBossChallengeDataOuterClass.GCGBossChallengeData.class);
+          unlockBossChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGBossChallengeDataOuterClass.GCGBossChallengeData.class);
         } else {
           unlockBossChallengeList_ = null;
           unlockBossChallengeListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         if (levelListBuilder_ == null) {
-          levelList_ = emptyList(emu.grasscutter.net.proto.GCGLevelDataOuterClass.GCGLevelData.class);
+          levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGLevelDataOuterClass.GCGLevelData.class);
         } else {
           levelList_ = null;
           levelListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
-        unlockWorldChallengeList_ = emptyIntList();
+        unlockWorldChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -579,7 +578,7 @@ public final class GCGLevelChallengeNotifyOuterClass extends com.google.protobuf
           unlockBossChallengeList_.makeImmutable();
           result.unlockBossChallengeList_ = unlockBossChallengeList_;
         } else {
-          result.unlockBossChallengeList_ = unlockBossChallengeListBuilder_.buildProtobufList();
+          result.unlockBossChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(unlockBossChallengeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -587,7 +586,7 @@ public final class GCGLevelChallengeNotifyOuterClass extends com.google.protobuf
           levelList_.makeImmutable();
           result.levelList_ = levelList_;
         } else {
-          result.levelList_ = levelListBuilder_.buildProtobufList();
+          result.levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -762,11 +761,11 @@ public final class GCGLevelChallengeNotifyOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGBossChallengeDataOuterClass.GCGBossChallengeData> unlockBossChallengeList_ =
-          emptyList(emu.grasscutter.net.proto.GCGBossChallengeDataOuterClass.GCGBossChallengeData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGBossChallengeDataOuterClass.GCGBossChallengeData> unlockBossChallengeList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGBossChallengeDataOuterClass.GCGBossChallengeData.class);
       private void ensureUnlockBossChallengeListIsMutable() {
         if (!unlockBossChallengeList_.isModifiable()) {
-          unlockBossChallengeList_ = makeMutableCopy(unlockBossChallengeList_);
+          unlockBossChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(unlockBossChallengeList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -884,7 +883,7 @@ public final class GCGLevelChallengeNotifyOuterClass extends com.google.protobuf
       public Builder addAllUnlockBossChallengeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGBossChallengeDataOuterClass.GCGBossChallengeData> values) {
         if (unlockBossChallengeListBuilder_ == null) {
-          unlockBossChallengeList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          unlockBossChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               unlockBossChallengeList_, values);
         } else {
           unlockBossChallengeListBuilder_.addAllMessages(values);
@@ -900,7 +899,7 @@ public final class GCGLevelChallengeNotifyOuterClass extends com.google.protobuf
        */
       public Builder clearUnlockBossChallengeList() {
         if (unlockBossChallengeListBuilder_ == null) {
-          unlockBossChallengeList_ = emptyList(emu.grasscutter.net.proto.GCGBossChallengeDataOuterClass.GCGBossChallengeData.class);
+          unlockBossChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGBossChallengeDataOuterClass.GCGBossChallengeData.class);
         } else {
           unlockBossChallengeListBuilder_.clear();
         }
@@ -996,11 +995,11 @@ public final class GCGLevelChallengeNotifyOuterClass extends com.google.protobuf
         return unlockBossChallengeListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGLevelDataOuterClass.GCGLevelData> levelList_ =
-          emptyList(emu.grasscutter.net.proto.GCGLevelDataOuterClass.GCGLevelData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGLevelDataOuterClass.GCGLevelData> levelList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGLevelDataOuterClass.GCGLevelData.class);
       private void ensureLevelListIsMutable() {
         if (!levelList_.isModifiable()) {
-          levelList_ = makeMutableCopy(levelList_);
+          levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(levelList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1118,7 +1117,7 @@ public final class GCGLevelChallengeNotifyOuterClass extends com.google.protobuf
       public Builder addAllLevelList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGLevelDataOuterClass.GCGLevelData> values) {
         if (levelListBuilder_ == null) {
-          levelList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               levelList_, values);
         } else {
           levelListBuilder_.addAllMessages(values);
@@ -1134,7 +1133,7 @@ public final class GCGLevelChallengeNotifyOuterClass extends com.google.protobuf
        */
       public Builder clearLevelList() {
         if (levelListBuilder_ == null) {
-          levelList_ = emptyList(emu.grasscutter.net.proto.GCGLevelDataOuterClass.GCGLevelData.class);
+          levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGLevelDataOuterClass.GCGLevelData.class);
         } else {
           levelListBuilder_.clear();
         }
@@ -1230,10 +1229,10 @@ public final class GCGLevelChallengeNotifyOuterClass extends com.google.protobuf
         return levelListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList unlockWorldChallengeList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList unlockWorldChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUnlockWorldChallengeListIsMutable(int capacity) {
         if (!unlockWorldChallengeList_.isModifiable()) {
-          unlockWorldChallengeList_ = makeMutableCopy(unlockWorldChallengeList_, capacity);
+          unlockWorldChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(unlockWorldChallengeList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1308,7 +1307,7 @@ public final class GCGLevelChallengeNotifyOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearUnlockWorldChallengeList() {
-        unlockWorldChallengeList_ = emptyIntList();
+        unlockWorldChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

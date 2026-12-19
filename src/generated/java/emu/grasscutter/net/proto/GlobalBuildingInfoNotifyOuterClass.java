@@ -88,7 +88,7 @@ public final class GlobalBuildingInfoNotifyOuterClass extends com.google.protobu
       super(builder);
     }
     private GlobalBuildingInfoNotify() {
-      buildingList_ = emptyList(emu.grasscutter.net.proto.BuildingInfoOuterClass.BuildingInfo.class);
+      buildingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BuildingInfoOuterClass.BuildingInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -111,8 +111,8 @@ public final class GlobalBuildingInfoNotifyOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int BUILDING_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BuildingInfoOuterClass.BuildingInfo> buildingList_ =
-        emptyList(emu.grasscutter.net.proto.BuildingInfoOuterClass.BuildingInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BuildingInfoOuterClass.BuildingInfo> buildingList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BuildingInfoOuterClass.BuildingInfo.class);
     /**
      * <code>repeated .BuildingInfo building_list = 1;</code>
      */
@@ -406,7 +406,7 @@ public final class GlobalBuildingInfoNotifyOuterClass extends com.google.protobu
         super.clear();
         bitField0_ = 0;
         if (buildingListBuilder_ == null) {
-          buildingList_ = emptyList(emu.grasscutter.net.proto.BuildingInfoOuterClass.BuildingInfo.class);
+          buildingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BuildingInfoOuterClass.BuildingInfo.class);
         } else {
           buildingList_ = null;
           buildingListBuilder_.clear();
@@ -453,7 +453,7 @@ public final class GlobalBuildingInfoNotifyOuterClass extends com.google.protobu
           buildingList_.makeImmutable();
           result.buildingList_ = buildingList_;
         } else {
-          result.buildingList_ = buildingListBuilder_.buildProtobufList();
+          result.buildingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(buildingListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -578,11 +578,11 @@ public final class GlobalBuildingInfoNotifyOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BuildingInfoOuterClass.BuildingInfo> buildingList_ =
-          emptyList(emu.grasscutter.net.proto.BuildingInfoOuterClass.BuildingInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BuildingInfoOuterClass.BuildingInfo> buildingList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BuildingInfoOuterClass.BuildingInfo.class);
       private void ensureBuildingListIsMutable() {
         if (!buildingList_.isModifiable()) {
-          buildingList_ = makeMutableCopy(buildingList_);
+          buildingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(buildingList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -700,7 +700,7 @@ public final class GlobalBuildingInfoNotifyOuterClass extends com.google.protobu
       public Builder addAllBuildingList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BuildingInfoOuterClass.BuildingInfo> values) {
         if (buildingListBuilder_ == null) {
-          buildingList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          buildingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               buildingList_, values);
         } else {
           buildingListBuilder_.addAllMessages(values);
@@ -716,7 +716,7 @@ public final class GlobalBuildingInfoNotifyOuterClass extends com.google.protobu
        */
       public Builder clearBuildingList() {
         if (buildingListBuilder_ == null) {
-          buildingList_ = emptyList(emu.grasscutter.net.proto.BuildingInfoOuterClass.BuildingInfo.class);
+          buildingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BuildingInfoOuterClass.BuildingInfo.class);
         } else {
           buildingListBuilder_.clear();
         }

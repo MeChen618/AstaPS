@@ -102,8 +102,8 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private AvatarWearFlycloakRsp() {
-      avatarGuidList_ = emptyLongList();
-      failedAvatarGuidList_ = emptyLongList();
+      avatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
+      failedAvatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -126,9 +126,8 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList avatarGuidList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList avatarGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 avatar_guid_list = 10;</code>
      * @return A list containing the avatarGuidList.
@@ -167,9 +166,8 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
     }
 
     public static final int FAILED_AVATAR_GUID_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList failedAvatarGuidList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList failedAvatarGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 failed_avatar_guid_list = 13;</code>
      * @return A list containing the failedAvatarGuidList.
@@ -472,9 +470,9 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        avatarGuidList_ = emptyLongList();
+        avatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         retcode_ = 0;
-        failedAvatarGuidList_ = emptyLongList();
+        failedAvatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         flycloakId_ = 0;
         return this;
       }
@@ -654,10 +652,10 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.LongList avatarGuidList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList avatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureAvatarGuidListIsMutable(int capacity) {
         if (!avatarGuidList_.isModifiable()) {
-          avatarGuidList_ = makeMutableCopy(avatarGuidList_, capacity);
+          avatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarGuidList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -732,7 +730,7 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuidList() {
-        avatarGuidList_ = emptyLongList();
+        avatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -770,10 +768,10 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList failedAvatarGuidList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList failedAvatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureFailedAvatarGuidListIsMutable(int capacity) {
         if (!failedAvatarGuidList_.isModifiable()) {
-          failedAvatarGuidList_ = makeMutableCopy(failedAvatarGuidList_, capacity);
+          failedAvatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(failedAvatarGuidList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -848,7 +846,7 @@ public final class AvatarWearFlycloakRspOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearFailedAvatarGuidList() {
-        failedAvatarGuidList_ = emptyLongList();
+        failedAvatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

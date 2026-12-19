@@ -81,7 +81,7 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
       super(builder);
     }
     private FetterData() {
-      condIndexList_ = emptyIntList();
+      condIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -126,9 +126,8 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
     }
 
     public static final int COND_INDEX_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList condIndexList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList condIndexList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 cond_index_list = 3;</code>
      * @return A list containing the condIndexList.
@@ -391,7 +390,7 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
         bitField0_ = 0;
         fetterId_ = 0;
         fetterState_ = 0;
-        condIndexList_ = emptyIntList();
+        condIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -602,10 +601,10 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList condIndexList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList condIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCondIndexListIsMutable(int capacity) {
         if (!condIndexList_.isModifiable()) {
-          condIndexList_ = makeMutableCopy(condIndexList_, capacity);
+          condIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(condIndexList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -680,7 +679,7 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
        * @return This builder for chaining.
        */
       public Builder clearCondIndexList() {
-        condIndexList_ = emptyIntList();
+        condIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

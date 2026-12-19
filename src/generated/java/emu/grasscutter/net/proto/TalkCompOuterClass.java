@@ -90,7 +90,7 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
       super(builder);
     }
     private TalkComp() {
-      gHJLLDHGJON_ = emptyIntList();
+      gHJLLDHGJON_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -158,9 +158,8 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
     }
 
     public static final int GHJLLDHGJON_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gHJLLDHGJON_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gHJLLDHGJON_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 GHJLLDHGJON = 3;</code>
      * @return A list containing the gHJLLDHGJON.
@@ -438,7 +437,7 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
           kJDJFPMEJPPBuilder_.dispose();
           kJDJFPMEJPPBuilder_ = null;
         }
-        gHJLLDHGJON_ = emptyIntList();
+        gHJLLDHGJON_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -746,10 +745,10 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.IntList gHJLLDHGJON_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gHJLLDHGJON_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGHJLLDHGJONIsMutable(int capacity) {
         if (!gHJLLDHGJON_.isModifiable()) {
-          gHJLLDHGJON_ = makeMutableCopy(gHJLLDHGJON_, capacity);
+          gHJLLDHGJON_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gHJLLDHGJON_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -824,7 +823,7 @@ public final class TalkCompOuterClass extends com.google.protobuf.GeneratedFile 
        * @return This builder for chaining.
        */
       public Builder clearGHJLLDHGJON() {
-        gHJLLDHGJON_ = emptyIntList();
+        gHJLLDHGJON_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

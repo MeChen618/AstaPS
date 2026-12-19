@@ -103,8 +103,8 @@ public final class ReliquaryUpgradeReqOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private ReliquaryUpgradeReq() {
-      itemParamList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
-      foodReliquaryGuidList_ = emptyLongList();
+      itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      foodReliquaryGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -127,8 +127,8 @@ public final class ReliquaryUpgradeReqOuterClass extends com.google.protobuf.Gen
 
     private int bitField0_;
     public static final int ITEM_PARAM_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam item_param_list = 2;</code>
      */
@@ -178,9 +178,8 @@ public final class ReliquaryUpgradeReqOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int FOOD_RELIQUARY_GUID_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList foodReliquaryGuidList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList foodReliquaryGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 food_reliquary_guid_list = 12;</code>
      * @return A list containing the foodReliquaryGuidList.
@@ -463,13 +462,13 @@ public final class ReliquaryUpgradeReqOuterClass extends com.google.protobuf.Gen
         super.clear();
         bitField0_ = 0;
         if (itemParamListBuilder_ == null) {
-          itemParamList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemParamList_ = null;
           itemParamListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
-        foodReliquaryGuidList_ = emptyLongList();
+        foodReliquaryGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         targetReliquaryGuid_ = 0L;
         return this;
       }
@@ -510,7 +509,7 @@ public final class ReliquaryUpgradeReqOuterClass extends com.google.protobuf.Gen
           itemParamList_.makeImmutable();
           result.itemParamList_ = itemParamList_;
         } else {
-          result.itemParamList_ = itemParamListBuilder_.buildProtobufList();
+          result.itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemParamListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -655,11 +654,11 @@ public final class ReliquaryUpgradeReqOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureItemParamListIsMutable() {
         if (!itemParamList_.isModifiable()) {
-          itemParamList_ = makeMutableCopy(itemParamList_);
+          itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(itemParamList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -777,7 +776,7 @@ public final class ReliquaryUpgradeReqOuterClass extends com.google.protobuf.Gen
       public Builder addAllItemParamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (itemParamListBuilder_ == null) {
-          itemParamList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               itemParamList_, values);
         } else {
           itemParamListBuilder_.addAllMessages(values);
@@ -793,7 +792,7 @@ public final class ReliquaryUpgradeReqOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearItemParamList() {
         if (itemParamListBuilder_ == null) {
-          itemParamList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemParamListBuilder_.clear();
         }
@@ -889,10 +888,10 @@ public final class ReliquaryUpgradeReqOuterClass extends com.google.protobuf.Gen
         return itemParamListBuilder_;
       }
 
-      private com.google.protobuf.Internal.LongList foodReliquaryGuidList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList foodReliquaryGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureFoodReliquaryGuidListIsMutable(int capacity) {
         if (!foodReliquaryGuidList_.isModifiable()) {
-          foodReliquaryGuidList_ = makeMutableCopy(foodReliquaryGuidList_, capacity);
+          foodReliquaryGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(foodReliquaryGuidList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -967,7 +966,7 @@ public final class ReliquaryUpgradeReqOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearFoodReliquaryGuidList() {
-        foodReliquaryGuidList_ = emptyLongList();
+        foodReliquaryGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

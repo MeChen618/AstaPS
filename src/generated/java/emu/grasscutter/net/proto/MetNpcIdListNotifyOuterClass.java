@@ -73,7 +73,7 @@ public final class MetNpcIdListNotifyOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private MetNpcIdListNotify() {
-      npcFirstMetIdList_ = emptyIntList();
+      npcFirstMetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class MetNpcIdListNotifyOuterClass extends com.google.protobuf.Gene
 
     private int bitField0_;
     public static final int NPC_FIRST_MET_ID_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList npcFirstMetIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList npcFirstMetIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 npc_first_met_id_list = 11;</code>
      * @return A list containing the npcFirstMetIdList.
@@ -341,7 +340,7 @@ public final class MetNpcIdListNotifyOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        npcFirstMetIdList_ = emptyIntList();
+        npcFirstMetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class MetNpcIdListNotifyOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList npcFirstMetIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList npcFirstMetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureNpcFirstMetIdListIsMutable(int capacity) {
         if (!npcFirstMetIdList_.isModifiable()) {
-          npcFirstMetIdList_ = makeMutableCopy(npcFirstMetIdList_, capacity);
+          npcFirstMetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(npcFirstMetIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class MetNpcIdListNotifyOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearNpcFirstMetIdList() {
-        npcFirstMetIdList_ = emptyIntList();
+        npcFirstMetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

@@ -100,7 +100,7 @@ public final class SumoStageDataOuterClass extends com.google.protobuf.Generated
       super(builder);
     }
     private SumoStageData() {
-      teamList_ = emptyList(emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData.class);
+      teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -167,8 +167,8 @@ public final class SumoStageDataOuterClass extends com.google.protobuf.Generated
     }
 
     public static final int TEAM_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData> teamList_ =
-        emptyList(emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData> teamList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData.class);
     /**
      * <code>repeated .SumoTeamData team_list = 5;</code>
      */
@@ -467,7 +467,7 @@ public final class SumoStageDataOuterClass extends com.google.protobuf.Generated
         openTime_ = 0;
         isOpen_ = false;
         if (teamListBuilder_ == null) {
-          teamList_ = emptyList(emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData.class);
+          teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData.class);
         } else {
           teamList_ = null;
           teamListBuilder_.clear();
@@ -528,7 +528,7 @@ public final class SumoStageDataOuterClass extends com.google.protobuf.Generated
           teamList_.makeImmutable();
           result.teamList_ = teamList_;
         } else {
-          result.teamList_ = teamListBuilder_.buildProtobufList();
+          result.teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(teamListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -789,11 +789,11 @@ public final class SumoStageDataOuterClass extends com.google.protobuf.Generated
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData> teamList_ =
-          emptyList(emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData> teamList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData.class);
       private void ensureTeamListIsMutable() {
         if (!teamList_.isModifiable()) {
-          teamList_ = makeMutableCopy(teamList_);
+          teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(teamList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -911,7 +911,7 @@ public final class SumoStageDataOuterClass extends com.google.protobuf.Generated
       public Builder addAllTeamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData> values) {
         if (teamListBuilder_ == null) {
-          teamList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               teamList_, values);
         } else {
           teamListBuilder_.addAllMessages(values);
@@ -927,7 +927,7 @@ public final class SumoStageDataOuterClass extends com.google.protobuf.Generated
        */
       public Builder clearTeamList() {
         if (teamListBuilder_ == null) {
-          teamList_ = emptyList(emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData.class);
+          teamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData.class);
         } else {
           teamListBuilder_.clear();
         }

@@ -69,7 +69,7 @@ public final class GCGOperationRerollOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private GCGOperationReroll() {
-      diceIndexList_ = emptyIntList();
+      diceIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -92,9 +92,8 @@ public final class GCGOperationRerollOuterClass extends com.google.protobuf.Gene
 
     private int bitField0_;
     public static final int DICE_INDEX_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList diceIndexList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList diceIndexList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 dice_index_list = 11;</code>
      * @return A list containing the diceIndexList.
@@ -333,7 +332,7 @@ public final class GCGOperationRerollOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        diceIndexList_ = emptyIntList();
+        diceIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -456,10 +455,10 @@ public final class GCGOperationRerollOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList diceIndexList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList diceIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDiceIndexListIsMutable(int capacity) {
         if (!diceIndexList_.isModifiable()) {
-          diceIndexList_ = makeMutableCopy(diceIndexList_, capacity);
+          diceIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(diceIndexList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -534,7 +533,7 @@ public final class GCGOperationRerollOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearDiceIndexList() {
-        diceIndexList_ = emptyIntList();
+        diceIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

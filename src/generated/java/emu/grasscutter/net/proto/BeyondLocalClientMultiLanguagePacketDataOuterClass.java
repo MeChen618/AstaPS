@@ -99,8 +99,8 @@ public final class BeyondLocalClientMultiLanguagePacketDataOuterClass extends co
       super(builder);
     }
     private BeyondLocalClientMultiLanguagePacketData() {
-      dataList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageDataOuterClass.BeyondLocalClientMultiLanguageData.class);
-      pHPIFIPGLJB_ = emptyIntList();
+      dataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageDataOuterClass.BeyondLocalClientMultiLanguageData.class);
+      pHPIFIPGLJB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -123,8 +123,8 @@ public final class BeyondLocalClientMultiLanguagePacketDataOuterClass extends co
 
     private int bitField0_;
     public static final int DATA_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageDataOuterClass.BeyondLocalClientMultiLanguageData> dataList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageDataOuterClass.BeyondLocalClientMultiLanguageData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageDataOuterClass.BeyondLocalClientMultiLanguageData> dataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageDataOuterClass.BeyondLocalClientMultiLanguageData.class);
     /**
      * <code>repeated .BeyondLocalClientMultiLanguageData data_list = 1;</code>
      */
@@ -185,9 +185,8 @@ public final class BeyondLocalClientMultiLanguagePacketDataOuterClass extends co
     }
 
     public static final int PHPIFIPGLJB_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pHPIFIPGLJB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList pHPIFIPGLJB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 PHPIFIPGLJB = 3;</code>
      * @return A list containing the pHPIFIPGLJB.
@@ -454,14 +453,14 @@ public final class BeyondLocalClientMultiLanguagePacketDataOuterClass extends co
         super.clear();
         bitField0_ = 0;
         if (dataListBuilder_ == null) {
-          dataList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageDataOuterClass.BeyondLocalClientMultiLanguageData.class);
+          dataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageDataOuterClass.BeyondLocalClientMultiLanguageData.class);
         } else {
           dataList_ = null;
           dataListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         dHKFDKCLBDE_ = 0;
-        pHPIFIPGLJB_ = emptyIntList();
+        pHPIFIPGLJB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -501,7 +500,7 @@ public final class BeyondLocalClientMultiLanguagePacketDataOuterClass extends co
           dataList_.makeImmutable();
           result.dataList_ = dataList_;
         } else {
-          result.dataList_ = dataListBuilder_.buildProtobufList();
+          result.dataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -646,11 +645,11 @@ public final class BeyondLocalClientMultiLanguagePacketDataOuterClass extends co
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageDataOuterClass.BeyondLocalClientMultiLanguageData> dataList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageDataOuterClass.BeyondLocalClientMultiLanguageData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageDataOuterClass.BeyondLocalClientMultiLanguageData> dataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageDataOuterClass.BeyondLocalClientMultiLanguageData.class);
       private void ensureDataListIsMutable() {
         if (!dataList_.isModifiable()) {
-          dataList_ = makeMutableCopy(dataList_);
+          dataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dataList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -768,7 +767,7 @@ public final class BeyondLocalClientMultiLanguagePacketDataOuterClass extends co
       public Builder addAllDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageDataOuterClass.BeyondLocalClientMultiLanguageData> values) {
         if (dataListBuilder_ == null) {
-          dataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dataList_, values);
         } else {
           dataListBuilder_.addAllMessages(values);
@@ -784,7 +783,7 @@ public final class BeyondLocalClientMultiLanguagePacketDataOuterClass extends co
        */
       public Builder clearDataList() {
         if (dataListBuilder_ == null) {
-          dataList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageDataOuterClass.BeyondLocalClientMultiLanguageData.class);
+          dataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalClientMultiLanguageDataOuterClass.BeyondLocalClientMultiLanguageData.class);
         } else {
           dataListBuilder_.clear();
         }
@@ -912,10 +911,10 @@ public final class BeyondLocalClientMultiLanguagePacketDataOuterClass extends co
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList pHPIFIPGLJB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList pHPIFIPGLJB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePHPIFIPGLJBIsMutable(int capacity) {
         if (!pHPIFIPGLJB_.isModifiable()) {
-          pHPIFIPGLJB_ = makeMutableCopy(pHPIFIPGLJB_, capacity);
+          pHPIFIPGLJB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pHPIFIPGLJB_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -990,7 +989,7 @@ public final class BeyondLocalClientMultiLanguagePacketDataOuterClass extends co
        * @return This builder for chaining.
        */
       public Builder clearPHPIFIPGLJB() {
-        pHPIFIPGLJB_ = emptyIntList();
+        pHPIFIPGLJB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

@@ -92,8 +92,8 @@ public final class CityReputationQuestInfoOuterClass extends com.google.protobuf
       super(builder);
     }
     private CityReputationQuestInfo() {
-      eOIKEGGKCNB_ = emptyIntList();
-      aLNNJOJMNCF_ = emptyIntList();
+      eOIKEGGKCNB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      aLNNJOJMNCF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,9 +116,8 @@ public final class CityReputationQuestInfoOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int EOIKEGGKCNB_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList eOIKEGGKCNB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList eOIKEGGKCNB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 EOIKEGGKCNB = 2;</code>
      * @return A list containing the eOIKEGGKCNB.
@@ -157,9 +156,8 @@ public final class CityReputationQuestInfoOuterClass extends com.google.protobuf
     }
 
     public static final int ALNNJOJMNCF_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aLNNJOJMNCF_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList aLNNJOJMNCF_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 ALNNJOJMNCF = 12;</code>
      * @return A list containing the aLNNJOJMNCF.
@@ -437,9 +435,9 @@ public final class CityReputationQuestInfoOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        eOIKEGGKCNB_ = emptyIntList();
+        eOIKEGGKCNB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         isOpen_ = false;
-        aLNNJOJMNCF_ = emptyIntList();
+        aLNNJOJMNCF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -606,10 +604,10 @@ public final class CityReputationQuestInfoOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList eOIKEGGKCNB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList eOIKEGGKCNB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEOIKEGGKCNBIsMutable(int capacity) {
         if (!eOIKEGGKCNB_.isModifiable()) {
-          eOIKEGGKCNB_ = makeMutableCopy(eOIKEGGKCNB_, capacity);
+          eOIKEGGKCNB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eOIKEGGKCNB_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -684,7 +682,7 @@ public final class CityReputationQuestInfoOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearEOIKEGGKCNB() {
-        eOIKEGGKCNB_ = emptyIntList();
+        eOIKEGGKCNB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -722,10 +720,10 @@ public final class CityReputationQuestInfoOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList aLNNJOJMNCF_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList aLNNJOJMNCF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureALNNJOJMNCFIsMutable(int capacity) {
         if (!aLNNJOJMNCF_.isModifiable()) {
-          aLNNJOJMNCF_ = makeMutableCopy(aLNNJOJMNCF_, capacity);
+          aLNNJOJMNCF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aLNNJOJMNCF_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -800,7 +798,7 @@ public final class CityReputationQuestInfoOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearALNNJOJMNCF() {
-        aLNNJOJMNCF_ = emptyIntList();
+        aLNNJOJMNCF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

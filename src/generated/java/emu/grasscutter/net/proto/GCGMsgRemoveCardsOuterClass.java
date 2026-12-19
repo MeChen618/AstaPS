@@ -97,7 +97,7 @@ public final class GCGMsgRemoveCardsOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private GCGMsgRemoveCards() {
-      cardGuidList_ = emptyIntList();
+      cardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       reason_ = 0;
       zone_ = 0;
     }
@@ -122,9 +122,8 @@ public final class GCGMsgRemoveCardsOuterClass extends com.google.protobuf.Gener
 
     private int bitField0_;
     public static final int CARD_GUID_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cardGuidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList cardGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 card_guid_list = 7;</code>
      * @return A list containing the cardGuidList.
@@ -441,7 +440,7 @@ public final class GCGMsgRemoveCardsOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        cardGuidList_ = emptyIntList();
+        cardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         controllerId_ = 0;
         reason_ = 0;
         zone_ = 0;
@@ -603,10 +602,10 @@ public final class GCGMsgRemoveCardsOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList cardGuidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList cardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCardGuidListIsMutable(int capacity) {
         if (!cardGuidList_.isModifiable()) {
-          cardGuidList_ = makeMutableCopy(cardGuidList_, capacity);
+          cardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cardGuidList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -681,7 +680,7 @@ public final class GCGMsgRemoveCardsOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearCardGuidList() {
-        cardGuidList_ = emptyIntList();
+        cardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

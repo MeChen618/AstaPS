@@ -79,7 +79,7 @@ public final class TakeCityReputationExploreRewardReqOuterClass extends com.goog
       super(builder);
     }
     private TakeCityReputationExploreRewardReq() {
-      exploreIdList_ = emptyIntList();
+      exploreIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -113,9 +113,8 @@ public final class TakeCityReputationExploreRewardReqOuterClass extends com.goog
     }
 
     public static final int EXPLORE_ID_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList exploreIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList exploreIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 explore_id_list = 7;</code>
      * @return A list containing the exploreIdList.
@@ -370,7 +369,7 @@ public final class TakeCityReputationExploreRewardReqOuterClass extends com.goog
         super.clear();
         bitField0_ = 0;
         cityId_ = 0;
-        exploreIdList_ = emptyIntList();
+        exploreIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -537,10 +536,10 @@ public final class TakeCityReputationExploreRewardReqOuterClass extends com.goog
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList exploreIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList exploreIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureExploreIdListIsMutable(int capacity) {
         if (!exploreIdList_.isModifiable()) {
-          exploreIdList_ = makeMutableCopy(exploreIdList_, capacity);
+          exploreIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(exploreIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -615,7 +614,7 @@ public final class TakeCityReputationExploreRewardReqOuterClass extends com.goog
        * @return This builder for chaining.
        */
       public Builder clearExploreIdList() {
-        exploreIdList_ = emptyIntList();
+        exploreIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

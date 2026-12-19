@@ -140,8 +140,8 @@ public final class SnezhnayaTrainMapInfoNotifyOuterClass extends com.google.prot
       super(builder);
     }
     private SnezhnayaTrainMapInfoNotify() {
-      passedStationIdList_ = emptyIntList();
-      stationIdList_ = emptyIntList();
+      passedStationIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      stationIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       state_ = 0;
     }
 
@@ -221,9 +221,8 @@ public final class SnezhnayaTrainMapInfoNotifyOuterClass extends com.google.prot
     }
 
     public static final int PASSED_STATION_ID_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList passedStationIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList passedStationIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 passed_station_id_list = 8;</code>
      * @return A list containing the passedStationIdList.
@@ -262,9 +261,8 @@ public final class SnezhnayaTrainMapInfoNotifyOuterClass extends com.google.prot
     }
 
     public static final int STATION_ID_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList stationIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList stationIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 station_id_list = 13;</code>
      * @return A list containing the stationIdList.
@@ -646,9 +644,9 @@ public final class SnezhnayaTrainMapInfoNotifyOuterClass extends com.google.prot
           posBuilder_.dispose();
           posBuilder_ = null;
         }
-        passedStationIdList_ = emptyIntList();
+        passedStationIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         pointIndex_ = 0;
-        stationIdList_ = emptyIntList();
+        stationIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         state_ = 0;
         curveId_ = 0;
         return this;
@@ -1070,10 +1068,10 @@ public final class SnezhnayaTrainMapInfoNotifyOuterClass extends com.google.prot
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.IntList passedStationIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList passedStationIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePassedStationIdListIsMutable(int capacity) {
         if (!passedStationIdList_.isModifiable()) {
-          passedStationIdList_ = makeMutableCopy(passedStationIdList_, capacity);
+          passedStationIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(passedStationIdList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1148,7 +1146,7 @@ public final class SnezhnayaTrainMapInfoNotifyOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearPassedStationIdList() {
-        passedStationIdList_ = emptyIntList();
+        passedStationIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
@@ -1186,10 +1184,10 @@ public final class SnezhnayaTrainMapInfoNotifyOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList stationIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList stationIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureStationIdListIsMutable(int capacity) {
         if (!stationIdList_.isModifiable()) {
-          stationIdList_ = makeMutableCopy(stationIdList_, capacity);
+          stationIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(stationIdList_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1264,7 +1262,7 @@ public final class SnezhnayaTrainMapInfoNotifyOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearStationIdList() {
-        stationIdList_ = emptyIntList();
+        stationIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;

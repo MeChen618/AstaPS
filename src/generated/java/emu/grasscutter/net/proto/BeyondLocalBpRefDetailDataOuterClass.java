@@ -103,7 +103,7 @@ public final class BeyondLocalBpRefDetailDataOuterClass extends com.google.proto
       super(builder);
     }
     private BeyondLocalBpRefDetailData() {
-      nDFMJBBAGOG_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBlueprintVariableDataOuterClass.BeyondLocalBlueprintVariableData.class);
+      nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBlueprintVariableDataOuterClass.BeyondLocalBlueprintVariableData.class);
       clientTag_ = "";
     }
 
@@ -161,8 +161,8 @@ public final class BeyondLocalBpRefDetailDataOuterClass extends com.google.proto
     }
 
     public static final int NDFMJBBAGOG_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalBlueprintVariableDataOuterClass.BeyondLocalBlueprintVariableData> nDFMJBBAGOG_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalBlueprintVariableDataOuterClass.BeyondLocalBlueprintVariableData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalBlueprintVariableDataOuterClass.BeyondLocalBlueprintVariableData> nDFMJBBAGOG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBlueprintVariableDataOuterClass.BeyondLocalBlueprintVariableData.class);
     /**
      * <code>repeated .BeyondLocalBlueprintVariableData NDFMJBBAGOG = 2;</code>
      */
@@ -489,7 +489,7 @@ public final class BeyondLocalBpRefDetailDataOuterClass extends com.google.proto
           blueprintReferenceBuilder_ = null;
         }
         if (nDFMJBBAGOGBuilder_ == null) {
-          nDFMJBBAGOG_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBlueprintVariableDataOuterClass.BeyondLocalBlueprintVariableData.class);
+          nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBlueprintVariableDataOuterClass.BeyondLocalBlueprintVariableData.class);
         } else {
           nDFMJBBAGOG_ = null;
           nDFMJBBAGOGBuilder_.clear();
@@ -541,7 +541,7 @@ public final class BeyondLocalBpRefDetailDataOuterClass extends com.google.proto
           nDFMJBBAGOG_.makeImmutable();
           result.nDFMJBBAGOG_ = nDFMJBBAGOG_;
         } else {
-          result.nDFMJBBAGOG_ = nDFMJBBAGOGBuilder_.buildProtobufList();
+          result.nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nDFMJBBAGOGBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -791,11 +791,11 @@ public final class BeyondLocalBpRefDetailDataOuterClass extends com.google.proto
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalBlueprintVariableDataOuterClass.BeyondLocalBlueprintVariableData> nDFMJBBAGOG_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalBlueprintVariableDataOuterClass.BeyondLocalBlueprintVariableData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalBlueprintVariableDataOuterClass.BeyondLocalBlueprintVariableData> nDFMJBBAGOG_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBlueprintVariableDataOuterClass.BeyondLocalBlueprintVariableData.class);
       private void ensureNDFMJBBAGOGIsMutable() {
         if (!nDFMJBBAGOG_.isModifiable()) {
-          nDFMJBBAGOG_ = makeMutableCopy(nDFMJBBAGOG_);
+          nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nDFMJBBAGOG_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -913,7 +913,7 @@ public final class BeyondLocalBpRefDetailDataOuterClass extends com.google.proto
       public Builder addAllNDFMJBBAGOG(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalBlueprintVariableDataOuterClass.BeyondLocalBlueprintVariableData> values) {
         if (nDFMJBBAGOGBuilder_ == null) {
-          nDFMJBBAGOG_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               nDFMJBBAGOG_, values);
         } else {
           nDFMJBBAGOGBuilder_.addAllMessages(values);
@@ -929,7 +929,7 @@ public final class BeyondLocalBpRefDetailDataOuterClass extends com.google.proto
        */
       public Builder clearNDFMJBBAGOG() {
         if (nDFMJBBAGOGBuilder_ == null) {
-          nDFMJBBAGOG_ = emptyList(emu.grasscutter.net.proto.BeyondLocalBlueprintVariableDataOuterClass.BeyondLocalBlueprintVariableData.class);
+          nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalBlueprintVariableDataOuterClass.BeyondLocalBlueprintVariableData.class);
         } else {
           nDFMJBBAGOGBuilder_.clear();
         }

@@ -109,8 +109,8 @@ public final class LuaEnvironmentEffectNotifyOuterClass extends com.google.proto
     }
     private LuaEnvironmentEffectNotify() {
       effectAlias_ = "";
-      intParamList_ = emptyIntList();
-      floatParamList_ = emptyFloatList();
+      intParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      floatParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -183,9 +183,8 @@ public final class LuaEnvironmentEffectNotifyOuterClass extends com.google.proto
     }
 
     public static final int INT_PARAM_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList intParamList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList intParamList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 int_param_list = 8;</code>
      * @return A list containing the intParamList.
@@ -213,9 +212,8 @@ public final class LuaEnvironmentEffectNotifyOuterClass extends com.google.proto
     private int intParamListMemoizedSerializedSize = -1;
 
     public static final int FLOAT_PARAM_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.FloatList floatParamList_ =
-        emptyFloatList();
+    private emu.grasscutter.tools.protocol.SerializableFloatList floatParamList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
     /**
      * <code>repeated float float_param_list = 13;</code>
      * @return A list containing the floatParamList.
@@ -505,8 +503,8 @@ public final class LuaEnvironmentEffectNotifyOuterClass extends com.google.proto
         bitField0_ = 0;
         effectAlias_ = "";
         type_ = 0;
-        intParamList_ = emptyIntList();
-        floatParamList_ = emptyFloatList();
+        intParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        floatParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
         return this;
       }
 
@@ -791,10 +789,10 @@ public final class LuaEnvironmentEffectNotifyOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList intParamList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList intParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureIntParamListIsMutable(int capacity) {
         if (!intParamList_.isModifiable()) {
-          intParamList_ = makeMutableCopy(intParamList_, capacity);
+          intParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(intParamList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -869,16 +867,16 @@ public final class LuaEnvironmentEffectNotifyOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearIntParamList() {
-        intParamList_ = emptyIntList();
+        intParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.FloatList floatParamList_ = emptyFloatList();
+      private emu.grasscutter.tools.protocol.SerializableFloatList floatParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
       private void ensureFloatParamListIsMutable(int capacity) {
         if (!floatParamList_.isModifiable()) {
-          floatParamList_ = makeMutableCopy(floatParamList_, capacity);
+          floatParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(floatParamList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -953,7 +951,7 @@ public final class LuaEnvironmentEffectNotifyOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearFloatParamList() {
-        floatParamList_ = emptyFloatList();
+        floatParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

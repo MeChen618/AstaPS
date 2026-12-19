@@ -113,9 +113,9 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
       super(builder);
     }
     private QueryCodexMonsterBeKilledNumRsp() {
-      codexIdList_ = emptyIntList();
-      ePMPBOOADMH_ = emptyIntList();
-      gCGENAKNNFL_ = emptyIntList();
+      codexIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      ePMPBOOADMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      gCGENAKNNFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -138,9 +138,8 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
 
     private int bitField0_;
     public static final int CODEX_ID_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList codexIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList codexIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 codex_id_list = 1;</code>
      * @return A list containing the codexIdList.
@@ -168,9 +167,8 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
     private int codexIdListMemoizedSerializedSize = -1;
 
     public static final int EPMPBOOADMH_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList ePMPBOOADMH_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList ePMPBOOADMH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 EPMPBOOADMH = 6;</code>
      * @return A list containing the ePMPBOOADMH.
@@ -198,9 +196,8 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
     private int ePMPBOOADMHMemoizedSerializedSize = -1;
 
     public static final int GCGENAKNNFL_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gCGENAKNNFL_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gCGENAKNNFL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 GCGENAKNNFL = 13;</code>
      * @return A list containing the gCGENAKNNFL.
@@ -519,9 +516,9 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        codexIdList_ = emptyIntList();
-        ePMPBOOADMH_ = emptyIntList();
-        gCGENAKNNFL_ = emptyIntList();
+        codexIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        ePMPBOOADMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        gCGENAKNNFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         retcode_ = 0;
         return this;
       }
@@ -721,10 +718,10 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList codexIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList codexIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCodexIdListIsMutable(int capacity) {
         if (!codexIdList_.isModifiable()) {
-          codexIdList_ = makeMutableCopy(codexIdList_, capacity);
+          codexIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(codexIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -799,16 +796,16 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
        * @return This builder for chaining.
        */
       public Builder clearCodexIdList() {
-        codexIdList_ = emptyIntList();
+        codexIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList ePMPBOOADMH_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList ePMPBOOADMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEPMPBOOADMHIsMutable(int capacity) {
         if (!ePMPBOOADMH_.isModifiable()) {
-          ePMPBOOADMH_ = makeMutableCopy(ePMPBOOADMH_, capacity);
+          ePMPBOOADMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(ePMPBOOADMH_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -883,16 +880,16 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
        * @return This builder for chaining.
        */
       public Builder clearEPMPBOOADMH() {
-        ePMPBOOADMH_ = emptyIntList();
+        ePMPBOOADMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList gCGENAKNNFL_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gCGENAKNNFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGCGENAKNNFLIsMutable(int capacity) {
         if (!gCGENAKNNFL_.isModifiable()) {
-          gCGENAKNNFL_ = makeMutableCopy(gCGENAKNNFL_, capacity);
+          gCGENAKNNFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gCGENAKNNFL_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -967,7 +964,7 @@ public final class QueryCodexMonsterBeKilledNumRspOuterClass extends com.google.
        * @return This builder for chaining.
        */
       public Builder clearGCGENAKNNFL() {
-        gCGENAKNNFL_ = emptyIntList();
+        gCGENAKNNFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

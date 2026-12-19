@@ -233,15 +233,15 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private GetScenePointRsp() {
-      notInteractDungeonEntryList_ = emptyIntList();
-      groupUnlimitPointList_ = emptyIntList();
-      lockedPointList_ = emptyIntList();
-      hidePointList_ = emptyIntList();
-      toBeExploreDungeonEntryList_ = emptyIntList();
-      unhidePointList_ = emptyIntList();
-      notExploredDungeonEntryList_ = emptyIntList();
-      unlockAreaList_ = emptyIntList();
-      unlockedPointList_ = emptyIntList();
+      notInteractDungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      groupUnlimitPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      lockedPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      hidePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      toBeExploreDungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      unhidePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      notExploredDungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      unlockAreaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      unlockedPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -264,9 +264,8 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
 
     private int bitField0_;
     public static final int NOT_INTERACT_DUNGEON_ENTRY_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList notInteractDungeonEntryList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList notInteractDungeonEntryList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 not_interact_dungeon_entry_list = 1;</code>
      * @return A list containing the notInteractDungeonEntryList.
@@ -294,9 +293,8 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
     private int notInteractDungeonEntryListMemoizedSerializedSize = -1;
 
     public static final int GROUP_UNLIMIT_POINT_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList groupUnlimitPointList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList groupUnlimitPointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 group_unlimit_point_list = 2;</code>
      * @return A list containing the groupUnlimitPointList.
@@ -324,9 +322,8 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
     private int groupUnlimitPointListMemoizedSerializedSize = -1;
 
     public static final int LOCKED_POINT_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lockedPointList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList lockedPointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 locked_point_list = 3;</code>
      * @return A list containing the lockedPointList.
@@ -354,9 +351,8 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
     private int lockedPointListMemoizedSerializedSize = -1;
 
     public static final int HIDE_POINT_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList hidePointList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList hidePointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 hide_point_list = 4;</code>
      * @return A list containing the hidePointList.
@@ -384,9 +380,8 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
     private int hidePointListMemoizedSerializedSize = -1;
 
     public static final int TO_BE_EXPLORE_DUNGEON_ENTRY_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList toBeExploreDungeonEntryList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList toBeExploreDungeonEntryList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 to_be_explore_dungeon_entry_list = 5;</code>
      * @return A list containing the toBeExploreDungeonEntryList.
@@ -425,9 +420,8 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int UNHIDE_POINT_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList unhidePointList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList unhidePointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 unhide_point_list = 7;</code>
      * @return A list containing the unhidePointList.
@@ -466,9 +460,8 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int NOT_EXPLORED_DUNGEON_ENTRY_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList notExploredDungeonEntryList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList notExploredDungeonEntryList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 not_explored_dungeon_entry_list = 11;</code>
      * @return A list containing the notExploredDungeonEntryList.
@@ -496,9 +489,8 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
     private int notExploredDungeonEntryListMemoizedSerializedSize = -1;
 
     public static final int UNLOCK_AREA_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList unlockAreaList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList unlockAreaList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 unlock_area_list = 12;</code>
      * @return A list containing the unlockAreaList.
@@ -548,9 +540,8 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int UNLOCKED_POINT_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList unlockedPointList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList unlockedPointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 unlocked_point_list = 15;</code>
      * @return A list containing the unlockedPointList.
@@ -1054,19 +1045,19 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        notInteractDungeonEntryList_ = emptyIntList();
-        groupUnlimitPointList_ = emptyIntList();
-        lockedPointList_ = emptyIntList();
-        hidePointList_ = emptyIntList();
-        toBeExploreDungeonEntryList_ = emptyIntList();
+        notInteractDungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        groupUnlimitPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        lockedPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        hidePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        toBeExploreDungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         retcode_ = 0;
-        unhidePointList_ = emptyIntList();
+        unhidePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         isRelogin_ = false;
-        notExploredDungeonEntryList_ = emptyIntList();
-        unlockAreaList_ = emptyIntList();
+        notExploredDungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        unlockAreaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         belongUid_ = 0;
         sceneId_ = 0;
-        unlockedPointList_ = emptyIntList();
+        unlockedPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -1493,10 +1484,10 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList notInteractDungeonEntryList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList notInteractDungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureNotInteractDungeonEntryListIsMutable(int capacity) {
         if (!notInteractDungeonEntryList_.isModifiable()) {
-          notInteractDungeonEntryList_ = makeMutableCopy(notInteractDungeonEntryList_, capacity);
+          notInteractDungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(notInteractDungeonEntryList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -1571,16 +1562,16 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearNotInteractDungeonEntryList() {
-        notInteractDungeonEntryList_ = emptyIntList();
+        notInteractDungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList groupUnlimitPointList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList groupUnlimitPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGroupUnlimitPointListIsMutable(int capacity) {
         if (!groupUnlimitPointList_.isModifiable()) {
-          groupUnlimitPointList_ = makeMutableCopy(groupUnlimitPointList_, capacity);
+          groupUnlimitPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(groupUnlimitPointList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1655,16 +1646,16 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearGroupUnlimitPointList() {
-        groupUnlimitPointList_ = emptyIntList();
+        groupUnlimitPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList lockedPointList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList lockedPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLockedPointListIsMutable(int capacity) {
         if (!lockedPointList_.isModifiable()) {
-          lockedPointList_ = makeMutableCopy(lockedPointList_, capacity);
+          lockedPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lockedPointList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1739,16 +1730,16 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearLockedPointList() {
-        lockedPointList_ = emptyIntList();
+        lockedPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList hidePointList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList hidePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureHidePointListIsMutable(int capacity) {
         if (!hidePointList_.isModifiable()) {
-          hidePointList_ = makeMutableCopy(hidePointList_, capacity);
+          hidePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hidePointList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1823,16 +1814,16 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearHidePointList() {
-        hidePointList_ = emptyIntList();
+        hidePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList toBeExploreDungeonEntryList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList toBeExploreDungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureToBeExploreDungeonEntryListIsMutable(int capacity) {
         if (!toBeExploreDungeonEntryList_.isModifiable()) {
-          toBeExploreDungeonEntryList_ = makeMutableCopy(toBeExploreDungeonEntryList_, capacity);
+          toBeExploreDungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(toBeExploreDungeonEntryList_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1907,7 +1898,7 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearToBeExploreDungeonEntryList() {
-        toBeExploreDungeonEntryList_ = emptyIntList();
+        toBeExploreDungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
@@ -1945,10 +1936,10 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList unhidePointList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList unhidePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUnhidePointListIsMutable(int capacity) {
         if (!unhidePointList_.isModifiable()) {
-          unhidePointList_ = makeMutableCopy(unhidePointList_, capacity);
+          unhidePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(unhidePointList_, capacity);
         }
         bitField0_ |= 0x00000040;
       }
@@ -2023,7 +2014,7 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearUnhidePointList() {
-        unhidePointList_ = emptyIntList();
+        unhidePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
@@ -2061,10 +2052,10 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList notExploredDungeonEntryList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList notExploredDungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureNotExploredDungeonEntryListIsMutable(int capacity) {
         if (!notExploredDungeonEntryList_.isModifiable()) {
-          notExploredDungeonEntryList_ = makeMutableCopy(notExploredDungeonEntryList_, capacity);
+          notExploredDungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(notExploredDungeonEntryList_, capacity);
         }
         bitField0_ |= 0x00000100;
       }
@@ -2139,16 +2130,16 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearNotExploredDungeonEntryList() {
-        notExploredDungeonEntryList_ = emptyIntList();
+        notExploredDungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList unlockAreaList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList unlockAreaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUnlockAreaListIsMutable(int capacity) {
         if (!unlockAreaList_.isModifiable()) {
-          unlockAreaList_ = makeMutableCopy(unlockAreaList_, capacity);
+          unlockAreaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(unlockAreaList_, capacity);
         }
         bitField0_ |= 0x00000200;
       }
@@ -2223,7 +2214,7 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearUnlockAreaList() {
-        unlockAreaList_ = emptyIntList();
+        unlockAreaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
@@ -2293,10 +2284,10 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList unlockedPointList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList unlockedPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUnlockedPointListIsMutable(int capacity) {
         if (!unlockedPointList_.isModifiable()) {
-          unlockedPointList_ = makeMutableCopy(unlockedPointList_, capacity);
+          unlockedPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(unlockedPointList_, capacity);
         }
         bitField0_ |= 0x00001000;
       }
@@ -2371,7 +2362,7 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearUnlockedPointList() {
-        unlockedPointList_ = emptyIntList();
+        unlockedPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00001000);
         onChanged();
         return this;

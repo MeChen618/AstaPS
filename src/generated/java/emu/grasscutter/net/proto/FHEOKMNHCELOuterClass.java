@@ -87,7 +87,7 @@ public final class FHEOKMNHCELOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private FHEOKMNHCEL() {
-      dGCKCENGGKM_ = emptyLongList();
+      dGCKCENGGKM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -143,9 +143,8 @@ public final class FHEOKMNHCELOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int DGCKCENGGKM_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList dGCKCENGGKM_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList dGCKCENGGKM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 DGCKCENGGKM = 4;</code>
      * @return A list containing the dGCKCENGGKM.
@@ -420,7 +419,7 @@ public final class FHEOKMNHCELOuterClass extends com.google.protobuf.GeneratedFi
         levelId_ = 0;
         maxScore_ = 0;
         lDFIFMPGLCO_ = 0;
-        dGCKCENGGKM_ = emptyLongList();
+        dGCKCENGGKM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         return this;
       }
 
@@ -675,10 +674,10 @@ public final class FHEOKMNHCELOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList dGCKCENGGKM_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList dGCKCENGGKM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureDGCKCENGGKMIsMutable(int capacity) {
         if (!dGCKCENGGKM_.isModifiable()) {
-          dGCKCENGGKM_ = makeMutableCopy(dGCKCENGGKM_, capacity);
+          dGCKCENGGKM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dGCKCENGGKM_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -753,7 +752,7 @@ public final class FHEOKMNHCELOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearDGCKCENGGKM() {
-        dGCKCENGGKM_ = emptyLongList();
+        dGCKCENGGKM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

@@ -80,7 +80,7 @@ public final class SceneEntitiesMovesRspOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private SceneEntitiesMovesRsp() {
-      entityMoveFailInfoList_ = emptyList(emu.grasscutter.net.proto.EntityMoveFailInfoOuterClass.EntityMoveFailInfo.class);
+      entityMoveFailInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityMoveFailInfoOuterClass.EntityMoveFailInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class SceneEntitiesMovesRspOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int ENTITY_MOVE_FAIL_INFO_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EntityMoveFailInfoOuterClass.EntityMoveFailInfo> entityMoveFailInfoList_ =
-        emptyList(emu.grasscutter.net.proto.EntityMoveFailInfoOuterClass.EntityMoveFailInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EntityMoveFailInfoOuterClass.EntityMoveFailInfo> entityMoveFailInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityMoveFailInfoOuterClass.EntityMoveFailInfo.class);
     /**
      * <code>repeated .EntityMoveFailInfo entity_move_fail_info_list = 11;</code>
      */
@@ -358,7 +358,7 @@ public final class SceneEntitiesMovesRspOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         if (entityMoveFailInfoListBuilder_ == null) {
-          entityMoveFailInfoList_ = emptyList(emu.grasscutter.net.proto.EntityMoveFailInfoOuterClass.EntityMoveFailInfo.class);
+          entityMoveFailInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityMoveFailInfoOuterClass.EntityMoveFailInfo.class);
         } else {
           entityMoveFailInfoList_ = null;
           entityMoveFailInfoListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class SceneEntitiesMovesRspOuterClass extends com.google.protobuf.G
           entityMoveFailInfoList_.makeImmutable();
           result.entityMoveFailInfoList_ = entityMoveFailInfoList_;
         } else {
-          result.entityMoveFailInfoList_ = entityMoveFailInfoListBuilder_.buildProtobufList();
+          result.entityMoveFailInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(entityMoveFailInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class SceneEntitiesMovesRspOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EntityMoveFailInfoOuterClass.EntityMoveFailInfo> entityMoveFailInfoList_ =
-          emptyList(emu.grasscutter.net.proto.EntityMoveFailInfoOuterClass.EntityMoveFailInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EntityMoveFailInfoOuterClass.EntityMoveFailInfo> entityMoveFailInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityMoveFailInfoOuterClass.EntityMoveFailInfo.class);
       private void ensureEntityMoveFailInfoListIsMutable() {
         if (!entityMoveFailInfoList_.isModifiable()) {
-          entityMoveFailInfoList_ = makeMutableCopy(entityMoveFailInfoList_);
+          entityMoveFailInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(entityMoveFailInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class SceneEntitiesMovesRspOuterClass extends com.google.protobuf.G
       public Builder addAllEntityMoveFailInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EntityMoveFailInfoOuterClass.EntityMoveFailInfo> values) {
         if (entityMoveFailInfoListBuilder_ == null) {
-          entityMoveFailInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          entityMoveFailInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               entityMoveFailInfoList_, values);
         } else {
           entityMoveFailInfoListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class SceneEntitiesMovesRspOuterClass extends com.google.protobuf.G
        */
       public Builder clearEntityMoveFailInfoList() {
         if (entityMoveFailInfoListBuilder_ == null) {
-          entityMoveFailInfoList_ = emptyList(emu.grasscutter.net.proto.EntityMoveFailInfoOuterClass.EntityMoveFailInfo.class);
+          entityMoveFailInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityMoveFailInfoOuterClass.EntityMoveFailInfo.class);
         } else {
           entityMoveFailInfoListBuilder_.clear();
         }

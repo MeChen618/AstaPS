@@ -109,7 +109,7 @@ public final class BeyondTimelineAssetConfigOuterClass extends com.google.protob
       super(builder);
     }
     private BeyondTimelineAssetConfig() {
-      elements_ = emptyList(emu.grasscutter.net.proto.BeyondTimelineAssetElementConfigOuterClass.BeyondTimelineAssetElementConfig.class);
+      elements_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondTimelineAssetElementConfigOuterClass.BeyondTimelineAssetElementConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -916,8 +916,8 @@ public final class BeyondTimelineAssetConfigOuterClass extends com.google.protob
 
     private int bitField0_;
     public static final int ELEMENTS_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondTimelineAssetElementConfigOuterClass.BeyondTimelineAssetElementConfig> elements_ =
-        emptyList(emu.grasscutter.net.proto.BeyondTimelineAssetElementConfigOuterClass.BeyondTimelineAssetElementConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondTimelineAssetElementConfigOuterClass.BeyondTimelineAssetElementConfig> elements_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondTimelineAssetElementConfigOuterClass.BeyondTimelineAssetElementConfig.class);
     /**
      * <code>repeated .BeyondTimelineAssetElementConfig elements = 1;</code>
      */
@@ -1293,7 +1293,7 @@ public final class BeyondTimelineAssetConfigOuterClass extends com.google.protob
         super.clear();
         bitField0_ = 0;
         if (elementsBuilder_ == null) {
-          elements_ = emptyList(emu.grasscutter.net.proto.BeyondTimelineAssetElementConfigOuterClass.BeyondTimelineAssetElementConfig.class);
+          elements_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondTimelineAssetElementConfigOuterClass.BeyondTimelineAssetElementConfig.class);
         } else {
           elements_ = null;
           elementsBuilder_.clear();
@@ -1352,7 +1352,7 @@ public final class BeyondTimelineAssetConfigOuterClass extends com.google.protob
           elements_.makeImmutable();
           result.elements_ = elements_;
         } else {
-          result.elements_ = elementsBuilder_.buildProtobufList();
+          result.elements_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(elementsBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -1496,11 +1496,11 @@ public final class BeyondTimelineAssetConfigOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondTimelineAssetElementConfigOuterClass.BeyondTimelineAssetElementConfig> elements_ =
-          emptyList(emu.grasscutter.net.proto.BeyondTimelineAssetElementConfigOuterClass.BeyondTimelineAssetElementConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondTimelineAssetElementConfigOuterClass.BeyondTimelineAssetElementConfig> elements_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondTimelineAssetElementConfigOuterClass.BeyondTimelineAssetElementConfig.class);
       private void ensureElementsIsMutable() {
         if (!elements_.isModifiable()) {
-          elements_ = makeMutableCopy(elements_);
+          elements_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(elements_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1618,7 +1618,7 @@ public final class BeyondTimelineAssetConfigOuterClass extends com.google.protob
       public Builder addAllElements(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondTimelineAssetElementConfigOuterClass.BeyondTimelineAssetElementConfig> values) {
         if (elementsBuilder_ == null) {
-          elements_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          elements_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               elements_, values);
         } else {
           elementsBuilder_.addAllMessages(values);
@@ -1634,7 +1634,7 @@ public final class BeyondTimelineAssetConfigOuterClass extends com.google.protob
        */
       public Builder clearElements() {
         if (elementsBuilder_ == null) {
-          elements_ = emptyList(emu.grasscutter.net.proto.BeyondTimelineAssetElementConfigOuterClass.BeyondTimelineAssetElementConfig.class);
+          elements_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondTimelineAssetElementConfigOuterClass.BeyondTimelineAssetElementConfig.class);
         } else {
           elementsBuilder_.clear();
         }

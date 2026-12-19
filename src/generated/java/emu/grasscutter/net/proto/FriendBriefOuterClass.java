@@ -303,7 +303,7 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
       onlineState_ = 0;
       onlineId_ = "";
       remarkName_ = "";
-      showAvatarInfoList_ = emptyList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class);
+      showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class);
       friendEnterHomeOption_ = 0;
       platformType_ = 0;
       XboxGamertag_ = "";
@@ -625,8 +625,8 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int SHOW_AVATAR_INFO_LIST_FIELD_NUMBER = 22;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo> showAvatarInfoList_ =
-        emptyList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo> showAvatarInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class);
     /**
      * <code>repeated .SocialShowAvatarInfo show_avatar_info_list = 22;</code>
      */
@@ -1414,7 +1414,7 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
         chatSequence_ = 0;
         remarkName_ = "";
         if (showAvatarInfoListBuilder_ == null) {
-          showAvatarInfoList_ = emptyList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class);
+          showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class);
         } else {
           showAvatarInfoList_ = null;
           showAvatarInfoListBuilder_.clear();
@@ -1544,7 +1544,7 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
           showAvatarInfoList_.makeImmutable();
           result.showAvatarInfoList_ = showAvatarInfoList_;
         } else {
-          result.showAvatarInfoList_ = showAvatarInfoListBuilder_.buildProtobufList();
+          result.showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(showAvatarInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00040000) != 0)) {
@@ -2604,11 +2604,11 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo> showAvatarInfoList_ =
-          emptyList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo> showAvatarInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class);
       private void ensureShowAvatarInfoListIsMutable() {
         if (!showAvatarInfoList_.isModifiable()) {
-          showAvatarInfoList_ = makeMutableCopy(showAvatarInfoList_);
+          showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(showAvatarInfoList_);
         }
         bitField0_ |= 0x00020000;
       }
@@ -2726,7 +2726,7 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllShowAvatarInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo> values) {
         if (showAvatarInfoListBuilder_ == null) {
-          showAvatarInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               showAvatarInfoList_, values);
         } else {
           showAvatarInfoListBuilder_.addAllMessages(values);
@@ -2742,7 +2742,7 @@ public final class FriendBriefOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearShowAvatarInfoList() {
         if (showAvatarInfoListBuilder_ == null) {
-          showAvatarInfoList_ = emptyList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class);
+          showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class);
         } else {
           showAvatarInfoListBuilder_.clear();
         }

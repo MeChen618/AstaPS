@@ -82,7 +82,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
       super(builder);
     }
     private PhotoActivityDetailInfo() {
-      photoPosDataList_ = emptyList(emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.class);
+      photoPosDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -105,8 +105,8 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int PHOTO_POS_DATA_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData> photoPosDataList_ =
-        emptyList(emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData> photoPosDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.class);
     /**
      * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
      */
@@ -379,7 +379,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         if (photoPosDataListBuilder_ == null) {
-          photoPosDataList_ = emptyList(emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.class);
+          photoPosDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.class);
         } else {
           photoPosDataList_ = null;
           photoPosDataListBuilder_.clear();
@@ -425,7 +425,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
           photoPosDataList_.makeImmutable();
           result.photoPosDataList_ = photoPosDataList_;
         } else {
-          result.photoPosDataList_ = photoPosDataListBuilder_.buildProtobufList();
+          result.photoPosDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(photoPosDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -538,11 +538,11 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData> photoPosDataList_ =
-          emptyList(emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData> photoPosDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.class);
       private void ensurePhotoPosDataListIsMutable() {
         if (!photoPosDataList_.isModifiable()) {
-          photoPosDataList_ = makeMutableCopy(photoPosDataList_);
+          photoPosDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(photoPosDataList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -660,7 +660,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
       public Builder addAllPhotoPosDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData> values) {
         if (photoPosDataListBuilder_ == null) {
-          photoPosDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          photoPosDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               photoPosDataList_, values);
         } else {
           photoPosDataListBuilder_.addAllMessages(values);
@@ -676,7 +676,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
        */
       public Builder clearPhotoPosDataList() {
         if (photoPosDataListBuilder_ == null) {
-          photoPosDataList_ = emptyList(emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.class);
+          photoPosDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.class);
         } else {
           photoPosDataListBuilder_.clear();
         }

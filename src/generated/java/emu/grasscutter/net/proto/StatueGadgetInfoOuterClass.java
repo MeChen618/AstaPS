@@ -69,7 +69,7 @@ public final class StatueGadgetInfoOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private StatueGadgetInfo() {
-      openedStatueUidList_ = emptyIntList();
+      openedStatueUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -92,9 +92,8 @@ public final class StatueGadgetInfoOuterClass extends com.google.protobuf.Genera
 
     private int bitField0_;
     public static final int OPENED_STATUE_UID_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList openedStatueUidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList openedStatueUidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 opened_statue_uid_list = 1;</code>
      * @return A list containing the openedStatueUidList.
@@ -333,7 +332,7 @@ public final class StatueGadgetInfoOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        openedStatueUidList_ = emptyIntList();
+        openedStatueUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -456,10 +455,10 @@ public final class StatueGadgetInfoOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList openedStatueUidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList openedStatueUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureOpenedStatueUidListIsMutable(int capacity) {
         if (!openedStatueUidList_.isModifiable()) {
-          openedStatueUidList_ = makeMutableCopy(openedStatueUidList_, capacity);
+          openedStatueUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(openedStatueUidList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -534,7 +533,7 @@ public final class StatueGadgetInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearOpenedStatueUidList() {
-        openedStatueUidList_ = emptyIntList();
+        openedStatueUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

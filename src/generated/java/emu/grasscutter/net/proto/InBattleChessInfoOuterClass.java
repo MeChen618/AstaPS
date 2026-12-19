@@ -172,8 +172,8 @@ emu.grasscutter.net.proto.ChessPlayerInfoOuterClass.ChessPlayerInfo defaultValue
       super(builder);
     }
     private InBattleChessInfo() {
-      selectedCardInfoList_ = emptyList(emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo.class);
-      banCardTagList_ = emptyIntList();
+      selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo.class);
+      banCardTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -377,8 +377,8 @@ emu.grasscutter.net.proto.ChessPlayerInfoOuterClass.ChessPlayerInfo defaultValue
     }
 
     public static final int SELECTED_CARD_INFO_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo> selectedCardInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo> selectedCardInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo.class);
     /**
      * <code>repeated .ChessCardInfo selected_card_info_list = 9;</code>
      */
@@ -428,9 +428,8 @@ emu.grasscutter.net.proto.ChessPlayerInfoOuterClass.ChessPlayerInfo defaultValue
     }
 
     public static final int BAN_CARD_TAG_LIST_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList banCardTagList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList banCardTagList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 ban_card_tag_list = 10;</code>
      * @return A list containing the banCardTagList.
@@ -823,13 +822,13 @@ emu.grasscutter.net.proto.ChessPlayerInfoOuterClass.ChessPlayerInfo defaultValue
           mysteryInfoBuilder_ = null;
         }
         if (selectedCardInfoListBuilder_ == null) {
-          selectedCardInfoList_ = emptyList(emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo.class);
+          selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo.class);
         } else {
           selectedCardInfoList_ = null;
           selectedCardInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000080);;
-        banCardTagList_ = emptyIntList();
+        banCardTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -898,7 +897,7 @@ emu.grasscutter.net.proto.ChessPlayerInfoOuterClass.ChessPlayerInfo defaultValue
           selectedCardInfoList_.makeImmutable();
           result.selectedCardInfoList_ = selectedCardInfoList_;
         } else {
-          result.selectedCardInfoList_ = selectedCardInfoListBuilder_.buildProtobufList();
+          result.selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(selectedCardInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -1535,11 +1534,11 @@ emu.grasscutter.net.proto.ChessPlayerInfoOuterClass.ChessPlayerInfo defaultValue
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo> selectedCardInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo> selectedCardInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo.class);
       private void ensureSelectedCardInfoListIsMutable() {
         if (!selectedCardInfoList_.isModifiable()) {
-          selectedCardInfoList_ = makeMutableCopy(selectedCardInfoList_);
+          selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(selectedCardInfoList_);
         }
         bitField0_ |= 0x00000080;
       }
@@ -1657,7 +1656,7 @@ emu.grasscutter.net.proto.ChessPlayerInfoOuterClass.ChessPlayerInfo defaultValue
       public Builder addAllSelectedCardInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo> values) {
         if (selectedCardInfoListBuilder_ == null) {
-          selectedCardInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               selectedCardInfoList_, values);
         } else {
           selectedCardInfoListBuilder_.addAllMessages(values);
@@ -1673,7 +1672,7 @@ emu.grasscutter.net.proto.ChessPlayerInfoOuterClass.ChessPlayerInfo defaultValue
        */
       public Builder clearSelectedCardInfoList() {
         if (selectedCardInfoListBuilder_ == null) {
-          selectedCardInfoList_ = emptyList(emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo.class);
+          selectedCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChessCardInfoOuterClass.ChessCardInfo.class);
         } else {
           selectedCardInfoListBuilder_.clear();
         }
@@ -1769,10 +1768,10 @@ emu.grasscutter.net.proto.ChessPlayerInfoOuterClass.ChessPlayerInfo defaultValue
         return selectedCardInfoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList banCardTagList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList banCardTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureBanCardTagListIsMutable(int capacity) {
         if (!banCardTagList_.isModifiable()) {
-          banCardTagList_ = makeMutableCopy(banCardTagList_, capacity);
+          banCardTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(banCardTagList_, capacity);
         }
         bitField0_ |= 0x00000100;
       }
@@ -1847,7 +1846,7 @@ emu.grasscutter.net.proto.ChessPlayerInfoOuterClass.ChessPlayerInfo defaultValue
        * @return This builder for chaining.
        */
       public Builder clearBanCardTagList() {
-        banCardTagList_ = emptyIntList();
+        banCardTagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;

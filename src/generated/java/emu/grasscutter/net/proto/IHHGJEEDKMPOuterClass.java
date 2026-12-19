@@ -87,7 +87,7 @@ public final class IHHGJEEDKMPOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private IHHGJEEDKMP() {
-      lJOKLIIHPAN_ = emptyIntList();
+      lJOKLIIHPAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -143,9 +143,8 @@ public final class IHHGJEEDKMPOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int LJOKLIIHPAN_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lJOKLIIHPAN_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList lJOKLIIHPAN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 LJOKLIIHPAN = 4;</code>
      * @return A list containing the lJOKLIIHPAN.
@@ -422,7 +421,7 @@ public final class IHHGJEEDKMPOuterClass extends com.google.protobuf.GeneratedFi
         levelId_ = 0;
         isOpen_ = false;
         isFinish_ = false;
-        lJOKLIIHPAN_ = emptyIntList();
+        lJOKLIIHPAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -677,10 +676,10 @@ public final class IHHGJEEDKMPOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList lJOKLIIHPAN_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList lJOKLIIHPAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLJOKLIIHPANIsMutable(int capacity) {
         if (!lJOKLIIHPAN_.isModifiable()) {
-          lJOKLIIHPAN_ = makeMutableCopy(lJOKLIIHPAN_, capacity);
+          lJOKLIIHPAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lJOKLIIHPAN_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -755,7 +754,7 @@ public final class IHHGJEEDKMPOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearLJOKLIIHPAN() {
-        lJOKLIIHPAN_ = emptyIntList();
+        lJOKLIIHPAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

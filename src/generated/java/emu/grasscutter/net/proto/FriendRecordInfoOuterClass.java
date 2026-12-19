@@ -91,7 +91,7 @@ public final class FriendRecordInfoOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private FriendRecordInfo() {
-      recordList_ = emptyList(emu.grasscutter.net.proto.ClientPlayRecord._ClientPlayRecord.class);
+      recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ClientPlayRecord._ClientPlayRecord.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -114,8 +114,8 @@ public final class FriendRecordInfoOuterClass extends com.google.protobuf.Genera
 
     private int bitField0_;
     public static final int RECORD_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ClientPlayRecord._ClientPlayRecord> recordList_ =
-        emptyList(emu.grasscutter.net.proto.ClientPlayRecord._ClientPlayRecord.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ClientPlayRecord._ClientPlayRecord> recordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ClientPlayRecord._ClientPlayRecord.class);
     /**
      * <code>repeated ._ClientPlayRecord record_list = 1;</code>
      */
@@ -422,7 +422,7 @@ public final class FriendRecordInfoOuterClass extends com.google.protobuf.Genera
         super.clear();
         bitField0_ = 0;
         if (recordListBuilder_ == null) {
-          recordList_ = emptyList(emu.grasscutter.net.proto.ClientPlayRecord._ClientPlayRecord.class);
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ClientPlayRecord._ClientPlayRecord.class);
         } else {
           recordList_ = null;
           recordListBuilder_.clear();
@@ -478,7 +478,7 @@ public final class FriendRecordInfoOuterClass extends com.google.protobuf.Genera
           recordList_.makeImmutable();
           result.recordList_ = recordList_;
         } else {
-          result.recordList_ = recordListBuilder_.buildProtobufList();
+          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recordListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -586,11 +586,11 @@ public final class FriendRecordInfoOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ClientPlayRecord._ClientPlayRecord> recordList_ =
-          emptyList(emu.grasscutter.net.proto.ClientPlayRecord._ClientPlayRecord.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ClientPlayRecord._ClientPlayRecord> recordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ClientPlayRecord._ClientPlayRecord.class);
       private void ensureRecordListIsMutable() {
         if (!recordList_.isModifiable()) {
-          recordList_ = makeMutableCopy(recordList_);
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(recordList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -708,7 +708,7 @@ public final class FriendRecordInfoOuterClass extends com.google.protobuf.Genera
       public Builder addAllRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ClientPlayRecord._ClientPlayRecord> values) {
         if (recordListBuilder_ == null) {
-          recordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               recordList_, values);
         } else {
           recordListBuilder_.addAllMessages(values);
@@ -724,7 +724,7 @@ public final class FriendRecordInfoOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearRecordList() {
         if (recordListBuilder_ == null) {
-          recordList_ = emptyList(emu.grasscutter.net.proto.ClientPlayRecord._ClientPlayRecord.class);
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ClientPlayRecord._ClientPlayRecord.class);
         } else {
           recordListBuilder_.clear();
         }

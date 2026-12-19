@@ -111,8 +111,8 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
       super(builder);
     }
     private ChannellerSlabLoopDungeonStageInfo() {
-      dungeonInfoList_ = emptyList(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo.class);
-      takenRewardIndexList_ = emptyIntList();
+      dungeonInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo.class);
+      takenRewardIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -135,8 +135,8 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
 
     private int bitField0_;
     public static final int DUNGEON_INFO_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo> dungeonInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo> dungeonInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo.class);
     /**
      * <code>repeated .ChannellerSlabLoopDungeonInfo dungeon_info_list = 1;</code>
      */
@@ -197,9 +197,8 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
     }
 
     public static final int TAKEN_REWARD_INDEX_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList takenRewardIndexList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList takenRewardIndexList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 taken_reward_index_list = 3;</code>
      * @return A list containing the takenRewardIndexList.
@@ -511,14 +510,14 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
         super.clear();
         bitField0_ = 0;
         if (dungeonInfoListBuilder_ == null) {
-          dungeonInfoList_ = emptyList(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo.class);
+          dungeonInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo.class);
         } else {
           dungeonInfoList_ = null;
           dungeonInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         lastDifficultyId_ = 0;
-        takenRewardIndexList_ = emptyIntList();
+        takenRewardIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         openTime_ = 0;
         isOpen_ = false;
         return this;
@@ -560,7 +559,7 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
           dungeonInfoList_.makeImmutable();
           result.dungeonInfoList_ = dungeonInfoList_;
         } else {
-          result.dungeonInfoList_ = dungeonInfoListBuilder_.buildProtobufList();
+          result.dungeonInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dungeonInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -729,11 +728,11 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo> dungeonInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo> dungeonInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo.class);
       private void ensureDungeonInfoListIsMutable() {
         if (!dungeonInfoList_.isModifiable()) {
-          dungeonInfoList_ = makeMutableCopy(dungeonInfoList_);
+          dungeonInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dungeonInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -851,7 +850,7 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
       public Builder addAllDungeonInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo> values) {
         if (dungeonInfoListBuilder_ == null) {
-          dungeonInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dungeonInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dungeonInfoList_, values);
         } else {
           dungeonInfoListBuilder_.addAllMessages(values);
@@ -867,7 +866,7 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
        */
       public Builder clearDungeonInfoList() {
         if (dungeonInfoListBuilder_ == null) {
-          dungeonInfoList_ = emptyList(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo.class);
+          dungeonInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo.class);
         } else {
           dungeonInfoListBuilder_.clear();
         }
@@ -995,10 +994,10 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList takenRewardIndexList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList takenRewardIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTakenRewardIndexListIsMutable(int capacity) {
         if (!takenRewardIndexList_.isModifiable()) {
-          takenRewardIndexList_ = makeMutableCopy(takenRewardIndexList_, capacity);
+          takenRewardIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(takenRewardIndexList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1073,7 +1072,7 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
        * @return This builder for chaining.
        */
       public Builder clearTakenRewardIndexList() {
-        takenRewardIndexList_ = emptyIntList();
+        takenRewardIndexList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

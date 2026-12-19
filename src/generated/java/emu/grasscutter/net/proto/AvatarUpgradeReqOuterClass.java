@@ -86,7 +86,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private AvatarUpgradeReq() {
-      itemParamList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,8 +109,8 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
 
     private int bitField0_;
     public static final int ITEM_PARAM_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam item_param_list = 1;</code>
      */
@@ -387,7 +387,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
         super.clear();
         bitField0_ = 0;
         if (itemParamListBuilder_ == null) {
-          itemParamList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemParamList_ = null;
           itemParamListBuilder_.clear();
@@ -433,7 +433,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
           itemParamList_.makeImmutable();
           result.itemParamList_ = itemParamList_;
         } else {
-          result.itemParamList_ = itemParamListBuilder_.buildProtobufList();
+          result.itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemParamListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -546,11 +546,11 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureItemParamListIsMutable() {
         if (!itemParamList_.isModifiable()) {
-          itemParamList_ = makeMutableCopy(itemParamList_);
+          itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(itemParamList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -668,7 +668,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
       public Builder addAllItemParamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (itemParamListBuilder_ == null) {
-          itemParamList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               itemParamList_, values);
         } else {
           itemParamListBuilder_.addAllMessages(values);
@@ -684,7 +684,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearItemParamList() {
         if (itemParamListBuilder_ == null) {
-          itemParamList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemParamListBuilder_.clear();
         }

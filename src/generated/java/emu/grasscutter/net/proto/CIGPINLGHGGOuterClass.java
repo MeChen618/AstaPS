@@ -100,7 +100,7 @@ public final class CIGPINLGHGGOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private CIGPINLGHGG() {
-      fEEIKBBFJAJ_ = emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
+      fEEIKBBFJAJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -145,8 +145,8 @@ public final class CIGPINLGHGGOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int FEEIKBBFJAJ_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> fEEIKBBFJAJ_ =
-        emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> fEEIKBBFJAJ_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
     /**
      * <code>repeated ._ActivityAvatarInfo FEEIKBBFJAJ = 10;</code>
      */
@@ -466,7 +466,7 @@ public final class CIGPINLGHGGOuterClass extends com.google.protobuf.GeneratedFi
         isFinish_ = false;
         levelId_ = 0;
         if (fEEIKBBFJAJBuilder_ == null) {
-          fEEIKBBFJAJ_ = emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
+          fEEIKBBFJAJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
         } else {
           fEEIKBBFJAJ_ = null;
           fEEIKBBFJAJBuilder_.clear();
@@ -521,7 +521,7 @@ public final class CIGPINLGHGGOuterClass extends com.google.protobuf.GeneratedFi
           fEEIKBBFJAJ_.makeImmutable();
           result.fEEIKBBFJAJ_ = fEEIKBBFJAJ_;
         } else {
-          result.fEEIKBBFJAJ_ = fEEIKBBFJAJBuilder_.buildProtobufList();
+          result.fEEIKBBFJAJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fEEIKBBFJAJBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -726,11 +726,11 @@ public final class CIGPINLGHGGOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> fEEIKBBFJAJ_ =
-          emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> fEEIKBBFJAJ_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
       private void ensureFEEIKBBFJAJIsMutable() {
         if (!fEEIKBBFJAJ_.isModifiable()) {
-          fEEIKBBFJAJ_ = makeMutableCopy(fEEIKBBFJAJ_);
+          fEEIKBBFJAJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fEEIKBBFJAJ_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -848,7 +848,7 @@ public final class CIGPINLGHGGOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllFEEIKBBFJAJ(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> values) {
         if (fEEIKBBFJAJBuilder_ == null) {
-          fEEIKBBFJAJ_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          fEEIKBBFJAJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               fEEIKBBFJAJ_, values);
         } else {
           fEEIKBBFJAJBuilder_.addAllMessages(values);
@@ -864,7 +864,7 @@ public final class CIGPINLGHGGOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearFEEIKBBFJAJ() {
         if (fEEIKBBFJAJBuilder_ == null) {
-          fEEIKBBFJAJ_ = emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
+          fEEIKBBFJAJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
         } else {
           fEEIKBBFJAJBuilder_.clear();
         }

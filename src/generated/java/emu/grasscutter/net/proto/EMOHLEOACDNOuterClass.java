@@ -94,7 +94,7 @@ public final class EMOHLEOACDNOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private EMOHLEOACDN() {
-      mDEAPMNBMCH_ = emptyList(emu.grasscutter.net.proto.ANKHACKHFGGOuterClass.ANKHACKHFGG.class);
+      mDEAPMNBMCH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ANKHACKHFGGOuterClass.ANKHACKHFGG.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -117,8 +117,8 @@ public final class EMOHLEOACDNOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int MDEAPMNBMCH_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ANKHACKHFGGOuterClass.ANKHACKHFGG> mDEAPMNBMCH_ =
-        emptyList(emu.grasscutter.net.proto.ANKHACKHFGGOuterClass.ANKHACKHFGG.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ANKHACKHFGGOuterClass.ANKHACKHFGG> mDEAPMNBMCH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ANKHACKHFGGOuterClass.ANKHACKHFGG.class);
     /**
      * <code>repeated .ANKHACKHFGG MDEAPMNBMCH = 1;</code>
      */
@@ -434,7 +434,7 @@ public final class EMOHLEOACDNOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         if (mDEAPMNBMCHBuilder_ == null) {
-          mDEAPMNBMCH_ = emptyList(emu.grasscutter.net.proto.ANKHACKHFGGOuterClass.ANKHACKHFGG.class);
+          mDEAPMNBMCH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ANKHACKHFGGOuterClass.ANKHACKHFGG.class);
         } else {
           mDEAPMNBMCH_ = null;
           mDEAPMNBMCHBuilder_.clear();
@@ -482,7 +482,7 @@ public final class EMOHLEOACDNOuterClass extends com.google.protobuf.GeneratedFi
           mDEAPMNBMCH_.makeImmutable();
           result.mDEAPMNBMCH_ = mDEAPMNBMCH_;
         } else {
-          result.mDEAPMNBMCH_ = mDEAPMNBMCHBuilder_.buildProtobufList();
+          result.mDEAPMNBMCH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mDEAPMNBMCHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -619,11 +619,11 @@ public final class EMOHLEOACDNOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ANKHACKHFGGOuterClass.ANKHACKHFGG> mDEAPMNBMCH_ =
-          emptyList(emu.grasscutter.net.proto.ANKHACKHFGGOuterClass.ANKHACKHFGG.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ANKHACKHFGGOuterClass.ANKHACKHFGG> mDEAPMNBMCH_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ANKHACKHFGGOuterClass.ANKHACKHFGG.class);
       private void ensureMDEAPMNBMCHIsMutable() {
         if (!mDEAPMNBMCH_.isModifiable()) {
-          mDEAPMNBMCH_ = makeMutableCopy(mDEAPMNBMCH_);
+          mDEAPMNBMCH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mDEAPMNBMCH_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -741,7 +741,7 @@ public final class EMOHLEOACDNOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllMDEAPMNBMCH(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ANKHACKHFGGOuterClass.ANKHACKHFGG> values) {
         if (mDEAPMNBMCHBuilder_ == null) {
-          mDEAPMNBMCH_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          mDEAPMNBMCH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               mDEAPMNBMCH_, values);
         } else {
           mDEAPMNBMCHBuilder_.addAllMessages(values);
@@ -757,7 +757,7 @@ public final class EMOHLEOACDNOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearMDEAPMNBMCH() {
         if (mDEAPMNBMCHBuilder_ == null) {
-          mDEAPMNBMCH_ = emptyList(emu.grasscutter.net.proto.ANKHACKHFGGOuterClass.ANKHACKHFGG.class);
+          mDEAPMNBMCH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ANKHACKHFGGOuterClass.ANKHACKHFGG.class);
         } else {
           mDEAPMNBMCHBuilder_.clear();
         }

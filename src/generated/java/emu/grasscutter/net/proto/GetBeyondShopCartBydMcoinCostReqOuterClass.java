@@ -73,7 +73,7 @@ public final class GetBeyondShopCartBydMcoinCostReqOuterClass extends com.google
       super(builder);
     }
     private GetBeyondShopCartBydMcoinCostReq() {
-      goodsIdList_ = emptyIntList();
+      goodsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class GetBeyondShopCartBydMcoinCostReqOuterClass extends com.google
 
     private int bitField0_;
     public static final int GOODS_ID_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList goodsIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList goodsIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 goods_id_list = 15;</code>
      * @return A list containing the goodsIdList.
@@ -341,7 +340,7 @@ public final class GetBeyondShopCartBydMcoinCostReqOuterClass extends com.google
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        goodsIdList_ = emptyIntList();
+        goodsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class GetBeyondShopCartBydMcoinCostReqOuterClass extends com.google
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList goodsIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList goodsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGoodsIdListIsMutable(int capacity) {
         if (!goodsIdList_.isModifiable()) {
-          goodsIdList_ = makeMutableCopy(goodsIdList_, capacity);
+          goodsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(goodsIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class GetBeyondShopCartBydMcoinCostReqOuterClass extends com.google
        * @return This builder for chaining.
        */
       public Builder clearGoodsIdList() {
-        goodsIdList_ = emptyIntList();
+        goodsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

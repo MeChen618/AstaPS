@@ -94,7 +94,7 @@ public final class RoleCombatCardPreviewOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private RoleCombatCardPreview() {
-      levelList_ = emptyList(emu.grasscutter.net.proto.RoleCombatLevelInfoOuterClass.RoleCombatLevelInfo.class);
+      levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatLevelInfoOuterClass.RoleCombatLevelInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -128,8 +128,8 @@ public final class RoleCombatCardPreviewOuterClass extends com.google.protobuf.G
     }
 
     public static final int LEVEL_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatLevelInfoOuterClass.RoleCombatLevelInfo> levelList_ =
-        emptyList(emu.grasscutter.net.proto.RoleCombatLevelInfoOuterClass.RoleCombatLevelInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatLevelInfoOuterClass.RoleCombatLevelInfo> levelList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatLevelInfoOuterClass.RoleCombatLevelInfo.class);
     /**
      * <code>repeated .RoleCombatLevelInfo level_list = 6;</code>
      */
@@ -436,7 +436,7 @@ public final class RoleCombatCardPreviewOuterClass extends com.google.protobuf.G
         bitField0_ = 0;
         hKFFNNFKLII_ = 0;
         if (levelListBuilder_ == null) {
-          levelList_ = emptyList(emu.grasscutter.net.proto.RoleCombatLevelInfoOuterClass.RoleCombatLevelInfo.class);
+          levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatLevelInfoOuterClass.RoleCombatLevelInfo.class);
         } else {
           levelList_ = null;
           levelListBuilder_.clear();
@@ -487,7 +487,7 @@ public final class RoleCombatCardPreviewOuterClass extends com.google.protobuf.G
           levelList_.makeImmutable();
           result.levelList_ = levelList_;
         } else {
-          result.levelList_ = levelListBuilder_.buildProtobufList();
+          result.levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -652,11 +652,11 @@ public final class RoleCombatCardPreviewOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatLevelInfoOuterClass.RoleCombatLevelInfo> levelList_ =
-          emptyList(emu.grasscutter.net.proto.RoleCombatLevelInfoOuterClass.RoleCombatLevelInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatLevelInfoOuterClass.RoleCombatLevelInfo> levelList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatLevelInfoOuterClass.RoleCombatLevelInfo.class);
       private void ensureLevelListIsMutable() {
         if (!levelList_.isModifiable()) {
-          levelList_ = makeMutableCopy(levelList_);
+          levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(levelList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -774,7 +774,7 @@ public final class RoleCombatCardPreviewOuterClass extends com.google.protobuf.G
       public Builder addAllLevelList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RoleCombatLevelInfoOuterClass.RoleCombatLevelInfo> values) {
         if (levelListBuilder_ == null) {
-          levelList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               levelList_, values);
         } else {
           levelListBuilder_.addAllMessages(values);
@@ -790,7 +790,7 @@ public final class RoleCombatCardPreviewOuterClass extends com.google.protobuf.G
        */
       public Builder clearLevelList() {
         if (levelListBuilder_ == null) {
-          levelList_ = emptyList(emu.grasscutter.net.proto.RoleCombatLevelInfoOuterClass.RoleCombatLevelInfo.class);
+          levelList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatLevelInfoOuterClass.RoleCombatLevelInfo.class);
         } else {
           levelListBuilder_.clear();
         }

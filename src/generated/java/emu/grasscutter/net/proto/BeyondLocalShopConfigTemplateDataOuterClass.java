@@ -174,7 +174,7 @@ public final class BeyondLocalShopConfigTemplateDataOuterClass extends com.googl
       goodSourceType_ = 0;
       sellRange_ = 0;
       buyBackRange_ = 0;
-      kIEHKFLACAM_ = emptyList(emu.grasscutter.net.proto.BeyondLocalShopTabConfigDataOuterClass.BeyondLocalShopTabConfigData.class);
+      kIEHKFLACAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalShopTabConfigDataOuterClass.BeyondLocalShopTabConfigData.class);
       tabType_ = 0;
     }
 
@@ -354,8 +354,8 @@ public final class BeyondLocalShopConfigTemplateDataOuterClass extends com.googl
     }
 
     public static final int KIEHKFLACAM_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalShopTabConfigDataOuterClass.BeyondLocalShopTabConfigData> kIEHKFLACAM_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalShopTabConfigDataOuterClass.BeyondLocalShopTabConfigData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalShopTabConfigDataOuterClass.BeyondLocalShopTabConfigData> kIEHKFLACAM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalShopTabConfigDataOuterClass.BeyondLocalShopTabConfigData.class);
     /**
      * <code>repeated .BeyondLocalShopTabConfigData KIEHKFLACAM = 9;</code>
      */
@@ -761,7 +761,7 @@ public final class BeyondLocalShopConfigTemplateDataOuterClass extends com.googl
           cIPAKDJCKKPBuilder_ = null;
         }
         if (kIEHKFLACAMBuilder_ == null) {
-          kIEHKFLACAM_ = emptyList(emu.grasscutter.net.proto.BeyondLocalShopTabConfigDataOuterClass.BeyondLocalShopTabConfigData.class);
+          kIEHKFLACAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalShopTabConfigDataOuterClass.BeyondLocalShopTabConfigData.class);
         } else {
           kIEHKFLACAM_ = null;
           kIEHKFLACAMBuilder_.clear();
@@ -838,7 +838,7 @@ public final class BeyondLocalShopConfigTemplateDataOuterClass extends com.googl
           kIEHKFLACAM_.makeImmutable();
           result.kIEHKFLACAM_ = kIEHKFLACAM_;
         } else {
-          result.kIEHKFLACAM_ = kIEHKFLACAMBuilder_.buildProtobufList();
+          result.kIEHKFLACAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kIEHKFLACAMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -1548,11 +1548,11 @@ public final class BeyondLocalShopConfigTemplateDataOuterClass extends com.googl
         bitField0_ |= 0x00000004;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalShopTabConfigDataOuterClass.BeyondLocalShopTabConfigData> kIEHKFLACAM_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalShopTabConfigDataOuterClass.BeyondLocalShopTabConfigData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalShopTabConfigDataOuterClass.BeyondLocalShopTabConfigData> kIEHKFLACAM_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalShopTabConfigDataOuterClass.BeyondLocalShopTabConfigData.class);
       private void ensureKIEHKFLACAMIsMutable() {
         if (!kIEHKFLACAM_.isModifiable()) {
-          kIEHKFLACAM_ = makeMutableCopy(kIEHKFLACAM_);
+          kIEHKFLACAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kIEHKFLACAM_);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1670,7 +1670,7 @@ public final class BeyondLocalShopConfigTemplateDataOuterClass extends com.googl
       public Builder addAllKIEHKFLACAM(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalShopTabConfigDataOuterClass.BeyondLocalShopTabConfigData> values) {
         if (kIEHKFLACAMBuilder_ == null) {
-          kIEHKFLACAM_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          kIEHKFLACAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               kIEHKFLACAM_, values);
         } else {
           kIEHKFLACAMBuilder_.addAllMessages(values);
@@ -1686,7 +1686,7 @@ public final class BeyondLocalShopConfigTemplateDataOuterClass extends com.googl
        */
       public Builder clearKIEHKFLACAM() {
         if (kIEHKFLACAMBuilder_ == null) {
-          kIEHKFLACAM_ = emptyList(emu.grasscutter.net.proto.BeyondLocalShopTabConfigDataOuterClass.BeyondLocalShopTabConfigData.class);
+          kIEHKFLACAM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalShopTabConfigDataOuterClass.BeyondLocalShopTabConfigData.class);
         } else {
           kIEHKFLACAMBuilder_.clear();
         }

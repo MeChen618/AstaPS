@@ -111,8 +111,8 @@ public final class PotionEnterDungeonReqOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private PotionEnterDungeonReq() {
-      avatarInfoList_ = emptyList(emu.grasscutter.net.proto.PotionAvatarInfoOuterClass.PotionAvatarInfo.class);
-      buffIdList_ = emptyIntList();
+      avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PotionAvatarInfoOuterClass.PotionAvatarInfo.class);
+      buffIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -168,8 +168,8 @@ public final class PotionEnterDungeonReqOuterClass extends com.google.protobuf.G
     }
 
     public static final int AVATAR_INFO_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PotionAvatarInfoOuterClass.PotionAvatarInfo> avatarInfoList_ =
-        emptyList(emu.grasscutter.net.proto.PotionAvatarInfoOuterClass.PotionAvatarInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PotionAvatarInfoOuterClass.PotionAvatarInfo> avatarInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PotionAvatarInfoOuterClass.PotionAvatarInfo.class);
     /**
      * <code>repeated .PotionAvatarInfo avatar_info_list = 4;</code>
      */
@@ -219,9 +219,8 @@ public final class PotionEnterDungeonReqOuterClass extends com.google.protobuf.G
     }
 
     public static final int BUFF_ID_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList buffIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList buffIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 buff_id_list = 5;</code>
      * @return A list containing the buffIdList.
@@ -513,13 +512,13 @@ public final class PotionEnterDungeonReqOuterClass extends com.google.protobuf.G
         levelId_ = 0;
         modeId_ = 0;
         if (avatarInfoListBuilder_ == null) {
-          avatarInfoList_ = emptyList(emu.grasscutter.net.proto.PotionAvatarInfoOuterClass.PotionAvatarInfo.class);
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PotionAvatarInfoOuterClass.PotionAvatarInfo.class);
         } else {
           avatarInfoList_ = null;
           avatarInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000008);;
-        buffIdList_ = emptyIntList();
+        buffIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -571,7 +570,7 @@ public final class PotionEnterDungeonReqOuterClass extends com.google.protobuf.G
           avatarInfoList_.makeImmutable();
           result.avatarInfoList_ = avatarInfoList_;
         } else {
-          result.avatarInfoList_ = avatarInfoListBuilder_.buildProtobufList();
+          result.avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -824,11 +823,11 @@ public final class PotionEnterDungeonReqOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PotionAvatarInfoOuterClass.PotionAvatarInfo> avatarInfoList_ =
-          emptyList(emu.grasscutter.net.proto.PotionAvatarInfoOuterClass.PotionAvatarInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PotionAvatarInfoOuterClass.PotionAvatarInfo> avatarInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PotionAvatarInfoOuterClass.PotionAvatarInfo.class);
       private void ensureAvatarInfoListIsMutable() {
         if (!avatarInfoList_.isModifiable()) {
-          avatarInfoList_ = makeMutableCopy(avatarInfoList_);
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarInfoList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -946,7 +945,7 @@ public final class PotionEnterDungeonReqOuterClass extends com.google.protobuf.G
       public Builder addAllAvatarInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PotionAvatarInfoOuterClass.PotionAvatarInfo> values) {
         if (avatarInfoListBuilder_ == null) {
-          avatarInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               avatarInfoList_, values);
         } else {
           avatarInfoListBuilder_.addAllMessages(values);
@@ -962,7 +961,7 @@ public final class PotionEnterDungeonReqOuterClass extends com.google.protobuf.G
        */
       public Builder clearAvatarInfoList() {
         if (avatarInfoListBuilder_ == null) {
-          avatarInfoList_ = emptyList(emu.grasscutter.net.proto.PotionAvatarInfoOuterClass.PotionAvatarInfo.class);
+          avatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PotionAvatarInfoOuterClass.PotionAvatarInfo.class);
         } else {
           avatarInfoListBuilder_.clear();
         }
@@ -1058,10 +1057,10 @@ public final class PotionEnterDungeonReqOuterClass extends com.google.protobuf.G
         return avatarInfoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList buffIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList buffIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureBuffIdListIsMutable(int capacity) {
         if (!buffIdList_.isModifiable()) {
-          buffIdList_ = makeMutableCopy(buffIdList_, capacity);
+          buffIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(buffIdList_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1136,7 +1135,7 @@ public final class PotionEnterDungeonReqOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearBuffIdList() {
-        buffIdList_ = emptyIntList();
+        buffIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;

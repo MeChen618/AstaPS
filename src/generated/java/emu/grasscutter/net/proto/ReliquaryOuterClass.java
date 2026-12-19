@@ -133,9 +133,9 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
       super(builder);
     }
     private Reliquary() {
-      appendPropIdList_ = emptyIntList();
-      PurchasedAppendPropIdList_ = emptyIntList();
-      DefiniteAppendPropIdList_ = emptyIntList();
+      appendPropIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      PurchasedAppendPropIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      DefiniteAppendPropIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -202,9 +202,8 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
     }
 
     public static final int APPEND_PROP_ID_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList appendPropIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList appendPropIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 append_prop_id_list = 5;</code>
      * @return A list containing the appendPropIdList.
@@ -243,9 +242,8 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
     }
 
     public static final int _PURCHASED_APPEND_PROP_ID_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList PurchasedAppendPropIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList PurchasedAppendPropIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
      * @return A list containing the purchasedAppendPropIdList.
@@ -273,9 +271,8 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
     private int PurchasedAppendPropIdListMemoizedSerializedSize = -1;
 
     public static final int _DEFINITE_APPEND_PROP_ID_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList DefiniteAppendPropIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList DefiniteAppendPropIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 _definite_append_prop_id_list = 8;</code>
      * @return A list containing the definiteAppendPropIdList.
@@ -628,10 +625,10 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         exp_ = 0;
         promoteLevel_ = 0;
         mainPropId_ = 0;
-        appendPropIdList_ = emptyIntList();
+        appendPropIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         IsRelicStarred_ = false;
-        PurchasedAppendPropIdList_ = emptyIntList();
-        DefiniteAppendPropIdList_ = emptyIntList();
+        PurchasedAppendPropIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        DefiniteAppendPropIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -1006,10 +1003,10 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList appendPropIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList appendPropIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAppendPropIdListIsMutable(int capacity) {
         if (!appendPropIdList_.isModifiable()) {
-          appendPropIdList_ = makeMutableCopy(appendPropIdList_, capacity);
+          appendPropIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(appendPropIdList_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1084,7 +1081,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
        * @return This builder for chaining.
        */
       public Builder clearAppendPropIdList() {
-        appendPropIdList_ = emptyIntList();
+        appendPropIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
@@ -1122,10 +1119,10 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList PurchasedAppendPropIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList PurchasedAppendPropIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePurchasedAppendPropIdListIsMutable(int capacity) {
         if (!PurchasedAppendPropIdList_.isModifiable()) {
-          PurchasedAppendPropIdList_ = makeMutableCopy(PurchasedAppendPropIdList_, capacity);
+          PurchasedAppendPropIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(PurchasedAppendPropIdList_, capacity);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1200,16 +1197,16 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
        * @return This builder for chaining.
        */
       public Builder clearPurchasedAppendPropIdList() {
-        PurchasedAppendPropIdList_ = emptyIntList();
+        PurchasedAppendPropIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList DefiniteAppendPropIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList DefiniteAppendPropIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDefiniteAppendPropIdListIsMutable(int capacity) {
         if (!DefiniteAppendPropIdList_.isModifiable()) {
-          DefiniteAppendPropIdList_ = makeMutableCopy(DefiniteAppendPropIdList_, capacity);
+          DefiniteAppendPropIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(DefiniteAppendPropIdList_, capacity);
         }
         bitField0_ |= 0x00000080;
       }
@@ -1284,7 +1281,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
        * @return This builder for chaining.
        */
       public Builder clearDefiniteAppendPropIdList() {
-        DefiniteAppendPropIdList_ = emptyIntList();
+        DefiniteAppendPropIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;

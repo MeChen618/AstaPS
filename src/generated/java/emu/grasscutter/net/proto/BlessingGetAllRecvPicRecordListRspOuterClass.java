@@ -82,7 +82,7 @@ public final class BlessingGetAllRecvPicRecordListRspOuterClass extends com.goog
       super(builder);
     }
     private BlessingGetAllRecvPicRecordListRsp() {
-      recvPicRecordList_ = emptyList(emu.grasscutter.net.proto.BlessingRecvPicRecordOuterClass.BlessingRecvPicRecord.class);
+      recvPicRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BlessingRecvPicRecordOuterClass.BlessingRecvPicRecord.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class BlessingGetAllRecvPicRecordListRspOuterClass extends com.goog
     }
 
     public static final int RECV_PIC_RECORD_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BlessingRecvPicRecordOuterClass.BlessingRecvPicRecord> recvPicRecordList_ =
-        emptyList(emu.grasscutter.net.proto.BlessingRecvPicRecordOuterClass.BlessingRecvPicRecord.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BlessingRecvPicRecordOuterClass.BlessingRecvPicRecord> recvPicRecordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BlessingRecvPicRecordOuterClass.BlessingRecvPicRecord.class);
     /**
      * <code>repeated .BlessingRecvPicRecord recv_pic_record_list = 3;</code>
      */
@@ -379,7 +379,7 @@ public final class BlessingGetAllRecvPicRecordListRspOuterClass extends com.goog
         bitField0_ = 0;
         retcode_ = 0;
         if (recvPicRecordListBuilder_ == null) {
-          recvPicRecordList_ = emptyList(emu.grasscutter.net.proto.BlessingRecvPicRecordOuterClass.BlessingRecvPicRecord.class);
+          recvPicRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BlessingRecvPicRecordOuterClass.BlessingRecvPicRecord.class);
         } else {
           recvPicRecordList_ = null;
           recvPicRecordListBuilder_.clear();
@@ -428,7 +428,7 @@ public final class BlessingGetAllRecvPicRecordListRspOuterClass extends com.goog
           recvPicRecordList_.makeImmutable();
           result.recvPicRecordList_ = recvPicRecordList_;
         } else {
-          result.recvPicRecordList_ = recvPicRecordListBuilder_.buildProtobufList();
+          result.recvPicRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recvPicRecordListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -569,11 +569,11 @@ public final class BlessingGetAllRecvPicRecordListRspOuterClass extends com.goog
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BlessingRecvPicRecordOuterClass.BlessingRecvPicRecord> recvPicRecordList_ =
-          emptyList(emu.grasscutter.net.proto.BlessingRecvPicRecordOuterClass.BlessingRecvPicRecord.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BlessingRecvPicRecordOuterClass.BlessingRecvPicRecord> recvPicRecordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BlessingRecvPicRecordOuterClass.BlessingRecvPicRecord.class);
       private void ensureRecvPicRecordListIsMutable() {
         if (!recvPicRecordList_.isModifiable()) {
-          recvPicRecordList_ = makeMutableCopy(recvPicRecordList_);
+          recvPicRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(recvPicRecordList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -691,7 +691,7 @@ public final class BlessingGetAllRecvPicRecordListRspOuterClass extends com.goog
       public Builder addAllRecvPicRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BlessingRecvPicRecordOuterClass.BlessingRecvPicRecord> values) {
         if (recvPicRecordListBuilder_ == null) {
-          recvPicRecordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          recvPicRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               recvPicRecordList_, values);
         } else {
           recvPicRecordListBuilder_.addAllMessages(values);
@@ -707,7 +707,7 @@ public final class BlessingGetAllRecvPicRecordListRspOuterClass extends com.goog
        */
       public Builder clearRecvPicRecordList() {
         if (recvPicRecordListBuilder_ == null) {
-          recvPicRecordList_ = emptyList(emu.grasscutter.net.proto.BlessingRecvPicRecordOuterClass.BlessingRecvPicRecord.class);
+          recvPicRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BlessingRecvPicRecordOuterClass.BlessingRecvPicRecord.class);
         } else {
           recvPicRecordListBuilder_.clear();
         }

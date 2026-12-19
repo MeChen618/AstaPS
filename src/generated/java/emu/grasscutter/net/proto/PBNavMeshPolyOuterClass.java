@@ -104,8 +104,8 @@ public final class PBNavMeshPolyOuterClass extends com.google.protobuf.Generated
       super(builder);
     }
     private PBNavMeshPoly() {
-      edgeTypes_ = emptyIntList();
-      vects_ = emptyIntList();
+      edgeTypes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      vects_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -139,9 +139,8 @@ public final class PBNavMeshPolyOuterClass extends com.google.protobuf.Generated
     }
 
     public static final int EDGE_TYPES_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList edgeTypes_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList edgeTypes_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
         emu.grasscutter.net.proto.EdgeTypeOuterClass.EdgeType> edgeTypes_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -198,9 +197,8 @@ public final class PBNavMeshPolyOuterClass extends com.google.protobuf.Generated
     private int edgeTypesMemoizedSerializedSize;
 
     public static final int VECTS_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList vects_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList vects_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 vects = 14;</code>
      * @return A list containing the vects.
@@ -477,8 +475,8 @@ public final class PBNavMeshPolyOuterClass extends com.google.protobuf.Generated
         super.clear();
         bitField0_ = 0;
         area_ = 0;
-        edgeTypes_ = emptyIntList();
-        vects_ = emptyIntList();
+        edgeTypes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        vects_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -677,10 +675,10 @@ public final class PBNavMeshPolyOuterClass extends com.google.protobuf.Generated
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList edgeTypes_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList edgeTypes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEdgeTypesIsMutable(int capacity) {
         if (!edgeTypes_.isModifiable()) {
-          edgeTypes_ = makeMutableCopy(edgeTypes_, capacity);
+          edgeTypes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(edgeTypes_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -754,7 +752,7 @@ public final class PBNavMeshPolyOuterClass extends com.google.protobuf.Generated
        * @return This builder for chaining.
        */
       public Builder clearEdgeTypes() {
-        edgeTypes_ = emptyIntList();
+        edgeTypes_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -815,10 +813,10 @@ public final class PBNavMeshPolyOuterClass extends com.google.protobuf.Generated
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList vects_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList vects_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureVectsIsMutable(int capacity) {
         if (!vects_.isModifiable()) {
-          vects_ = makeMutableCopy(vects_, capacity);
+          vects_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(vects_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -893,7 +891,7 @@ public final class PBNavMeshPolyOuterClass extends com.google.protobuf.Generated
        * @return This builder for chaining.
        */
       public Builder clearVects() {
-        vects_ = emptyIntList();
+        vects_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

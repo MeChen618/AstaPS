@@ -128,7 +128,7 @@ public final class BeyondLocalMonsterAiSensingParameterDataOuterClass extends co
       super(builder);
     }
     private BeyondLocalMonsterAiSensingParameterData() {
-      iIPEKMKOAEA_ = emptyIntList();
+      iIPEKMKOAEA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       viewPanoramic_ = 0;
     }
 
@@ -152,9 +152,8 @@ public final class BeyondLocalMonsterAiSensingParameterDataOuterClass extends co
 
     private int bitField0_;
     public static final int IIPEKMKOAEA_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList iIPEKMKOAEA_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList iIPEKMKOAEA_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 IIPEKMKOAEA = 1;</code>
      * @return A list containing the iIPEKMKOAEA.
@@ -608,7 +607,7 @@ public final class BeyondLocalMonsterAiSensingParameterDataOuterClass extends co
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        iIPEKMKOAEA_ = emptyIntList();
+        iIPEKMKOAEA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         feelRange_ = 0F;
         viewPanoramic_ = 0;
         viewRange_ = 0F;
@@ -848,10 +847,10 @@ public final class BeyondLocalMonsterAiSensingParameterDataOuterClass extends co
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList iIPEKMKOAEA_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList iIPEKMKOAEA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureIIPEKMKOAEAIsMutable(int capacity) {
         if (!iIPEKMKOAEA_.isModifiable()) {
-          iIPEKMKOAEA_ = makeMutableCopy(iIPEKMKOAEA_, capacity);
+          iIPEKMKOAEA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(iIPEKMKOAEA_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -926,7 +925,7 @@ public final class BeyondLocalMonsterAiSensingParameterDataOuterClass extends co
        * @return This builder for chaining.
        */
       public Builder clearIIPEKMKOAEA() {
-        iIPEKMKOAEA_ = emptyIntList();
+        iIPEKMKOAEA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

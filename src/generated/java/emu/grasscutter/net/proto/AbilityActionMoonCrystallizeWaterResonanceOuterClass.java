@@ -99,8 +99,8 @@ public final class AbilityActionMoonCrystallizeWaterResonanceOuterClass extends 
       super(builder);
     }
     private AbilityActionMoonCrystallizeWaterResonance() {
-      mBEPNJJNNGK_ = emptyIntList();
-      dHMPNDBAGAI_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+      mBEPNJJNNGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      dHMPNDBAGAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -123,9 +123,8 @@ public final class AbilityActionMoonCrystallizeWaterResonanceOuterClass extends 
 
     private int bitField0_;
     public static final int MBEPNJJNNGK_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mBEPNJJNNGK_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mBEPNJJNNGK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 MBEPNJJNNGK = 6;</code>
      * @return A list containing the mBEPNJJNNGK.
@@ -164,8 +163,8 @@ public final class AbilityActionMoonCrystallizeWaterResonanceOuterClass extends 
     }
 
     public static final int DHMPNDBAGAI_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> dHMPNDBAGAI_ =
-        emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> dHMPNDBAGAI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
     /**
      * <code>repeated .AbilityScalarValueEntry DHMPNDBAGAI = 13;</code>
      */
@@ -453,10 +452,10 @@ public final class AbilityActionMoonCrystallizeWaterResonanceOuterClass extends 
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        mBEPNJJNNGK_ = emptyIntList();
+        mBEPNJJNNGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bPDKEDAKAPJ_ = 0;
         if (dHMPNDBAGAIBuilder_ == null) {
-          dHMPNDBAGAI_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+          dHMPNDBAGAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
         } else {
           dHMPNDBAGAI_ = null;
           dHMPNDBAGAIBuilder_.clear();
@@ -509,7 +508,7 @@ public final class AbilityActionMoonCrystallizeWaterResonanceOuterClass extends 
           dHMPNDBAGAI_.makeImmutable();
           result.dHMPNDBAGAI_ = dHMPNDBAGAI_;
         } else {
-          result.dHMPNDBAGAI_ = dHMPNDBAGAIBuilder_.buildProtobufList();
+          result.dHMPNDBAGAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dHMPNDBAGAIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -646,10 +645,10 @@ public final class AbilityActionMoonCrystallizeWaterResonanceOuterClass extends 
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList mBEPNJJNNGK_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mBEPNJJNNGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMBEPNJJNNGKIsMutable(int capacity) {
         if (!mBEPNJJNNGK_.isModifiable()) {
-          mBEPNJJNNGK_ = makeMutableCopy(mBEPNJJNNGK_, capacity);
+          mBEPNJJNNGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mBEPNJJNNGK_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -724,7 +723,7 @@ public final class AbilityActionMoonCrystallizeWaterResonanceOuterClass extends 
        * @return This builder for chaining.
        */
       public Builder clearMBEPNJJNNGK() {
-        mBEPNJJNNGK_ = emptyIntList();
+        mBEPNJJNNGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -762,11 +761,11 @@ public final class AbilityActionMoonCrystallizeWaterResonanceOuterClass extends 
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> dHMPNDBAGAI_ =
-          emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> dHMPNDBAGAI_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
       private void ensureDHMPNDBAGAIIsMutable() {
         if (!dHMPNDBAGAI_.isModifiable()) {
-          dHMPNDBAGAI_ = makeMutableCopy(dHMPNDBAGAI_);
+          dHMPNDBAGAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dHMPNDBAGAI_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -884,7 +883,7 @@ public final class AbilityActionMoonCrystallizeWaterResonanceOuterClass extends 
       public Builder addAllDHMPNDBAGAI(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> values) {
         if (dHMPNDBAGAIBuilder_ == null) {
-          dHMPNDBAGAI_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dHMPNDBAGAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dHMPNDBAGAI_, values);
         } else {
           dHMPNDBAGAIBuilder_.addAllMessages(values);
@@ -900,7 +899,7 @@ public final class AbilityActionMoonCrystallizeWaterResonanceOuterClass extends 
        */
       public Builder clearDHMPNDBAGAI() {
         if (dHMPNDBAGAIBuilder_ == null) {
-          dHMPNDBAGAI_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+          dHMPNDBAGAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
         } else {
           dHMPNDBAGAIBuilder_.clear();
         }

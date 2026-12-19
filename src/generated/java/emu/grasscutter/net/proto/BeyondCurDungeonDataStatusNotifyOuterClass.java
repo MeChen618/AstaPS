@@ -154,11 +154,11 @@ public final class BeyondCurDungeonDataStatusNotifyOuterClass extends com.google
       super(builder);
     }
     private BeyondCurDungeonDataStatusNotify() {
-      oCMCOFDKCKM_ = emptyIntList();
+      oCMCOFDKCKM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       oGPJKJDIAHN_ = "";
       runtimeDataMd5_ = "";
       customAssetPackMd5_ = "";
-      lAJKPPKKALI_ = emptyList(emu.grasscutter.net.proto.HJHOGHNMEKMOuterClass.HJHOGHNMEKM.class);
+      lAJKPPKKALI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HJHOGHNMEKMOuterClass.HJHOGHNMEKM.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -181,9 +181,8 @@ public final class BeyondCurDungeonDataStatusNotifyOuterClass extends com.google
 
     private int bitField0_;
     public static final int OCMCOFDKCKM_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList oCMCOFDKCKM_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList oCMCOFDKCKM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 OCMCOFDKCKM = 1;</code>
      * @return A list containing the oCMCOFDKCKM.
@@ -373,8 +372,8 @@ public final class BeyondCurDungeonDataStatusNotifyOuterClass extends com.google
     }
 
     public static final int LAJKPPKKALI_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HJHOGHNMEKMOuterClass.HJHOGHNMEKM> lAJKPPKKALI_ =
-        emptyList(emu.grasscutter.net.proto.HJHOGHNMEKMOuterClass.HJHOGHNMEKM.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HJHOGHNMEKMOuterClass.HJHOGHNMEKM> lAJKPPKKALI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HJHOGHNMEKMOuterClass.HJHOGHNMEKM.class);
     /**
      * <code>repeated .HJHOGHNMEKM LAJKPPKKALI = 11;</code>
      */
@@ -720,7 +719,7 @@ public final class BeyondCurDungeonDataStatusNotifyOuterClass extends com.google
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        oCMCOFDKCKM_ = emptyIntList();
+        oCMCOFDKCKM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         isTrial_ = false;
         oGPJKJDIAHN_ = "";
         runtimeDataMd5_ = "";
@@ -731,7 +730,7 @@ public final class BeyondCurDungeonDataStatusNotifyOuterClass extends com.google
         }
         customAssetPackMd5_ = "";
         if (lAJKPPKKALIBuilder_ == null) {
-          lAJKPPKKALI_ = emptyList(emu.grasscutter.net.proto.HJHOGHNMEKMOuterClass.HJHOGHNMEKM.class);
+          lAJKPPKKALI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HJHOGHNMEKMOuterClass.HJHOGHNMEKM.class);
         } else {
           lAJKPPKKALI_ = null;
           lAJKPPKKALIBuilder_.clear();
@@ -802,7 +801,7 @@ public final class BeyondCurDungeonDataStatusNotifyOuterClass extends com.google
           lAJKPPKKALI_.makeImmutable();
           result.lAJKPPKKALI_ = lAJKPPKKALI_;
         } else {
-          result.lAJKPPKKALI_ = lAJKPPKKALIBuilder_.buildProtobufList();
+          result.lAJKPPKKALI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lAJKPPKKALIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -976,10 +975,10 @@ public final class BeyondCurDungeonDataStatusNotifyOuterClass extends com.google
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList oCMCOFDKCKM_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList oCMCOFDKCKM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureOCMCOFDKCKMIsMutable(int capacity) {
         if (!oCMCOFDKCKM_.isModifiable()) {
-          oCMCOFDKCKM_ = makeMutableCopy(oCMCOFDKCKM_, capacity);
+          oCMCOFDKCKM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oCMCOFDKCKM_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1054,7 +1053,7 @@ public final class BeyondCurDungeonDataStatusNotifyOuterClass extends com.google
        * @return This builder for chaining.
        */
       public Builder clearOCMCOFDKCKM() {
-        oCMCOFDKCKM_ = emptyIntList();
+        oCMCOFDKCKM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -1436,11 +1435,11 @@ public final class BeyondCurDungeonDataStatusNotifyOuterClass extends com.google
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HJHOGHNMEKMOuterClass.HJHOGHNMEKM> lAJKPPKKALI_ =
-          emptyList(emu.grasscutter.net.proto.HJHOGHNMEKMOuterClass.HJHOGHNMEKM.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HJHOGHNMEKMOuterClass.HJHOGHNMEKM> lAJKPPKKALI_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HJHOGHNMEKMOuterClass.HJHOGHNMEKM.class);
       private void ensureLAJKPPKKALIIsMutable() {
         if (!lAJKPPKKALI_.isModifiable()) {
-          lAJKPPKKALI_ = makeMutableCopy(lAJKPPKKALI_);
+          lAJKPPKKALI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lAJKPPKKALI_);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1558,7 +1557,7 @@ public final class BeyondCurDungeonDataStatusNotifyOuterClass extends com.google
       public Builder addAllLAJKPPKKALI(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HJHOGHNMEKMOuterClass.HJHOGHNMEKM> values) {
         if (lAJKPPKKALIBuilder_ == null) {
-          lAJKPPKKALI_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          lAJKPPKKALI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               lAJKPPKKALI_, values);
         } else {
           lAJKPPKKALIBuilder_.addAllMessages(values);
@@ -1574,7 +1573,7 @@ public final class BeyondCurDungeonDataStatusNotifyOuterClass extends com.google
        */
       public Builder clearLAJKPPKKALI() {
         if (lAJKPPKKALIBuilder_ == null) {
-          lAJKPPKKALI_ = emptyList(emu.grasscutter.net.proto.HJHOGHNMEKMOuterClass.HJHOGHNMEKM.class);
+          lAJKPPKKALI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HJHOGHNMEKMOuterClass.HJHOGHNMEKM.class);
         } else {
           lAJKPPKKALIBuilder_.clear();
         }

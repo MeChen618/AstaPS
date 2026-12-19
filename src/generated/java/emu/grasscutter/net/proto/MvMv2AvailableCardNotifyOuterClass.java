@@ -80,7 +80,7 @@ public final class MvMv2AvailableCardNotifyOuterClass extends com.google.protobu
       super(builder);
     }
     private MvMv2AvailableCardNotify() {
-      gKNINKDIMBD_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      gKNINKDIMBD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class MvMv2AvailableCardNotifyOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int GKNINKDIMBD_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> gKNINKDIMBD_ =
-        emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> gKNINKDIMBD_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     /**
      * <code>repeated .Uint32Pair GKNINKDIMBD = 7;</code>
      */
@@ -358,7 +358,7 @@ public final class MvMv2AvailableCardNotifyOuterClass extends com.google.protobu
         super.clear();
         bitField0_ = 0;
         if (gKNINKDIMBDBuilder_ == null) {
-          gKNINKDIMBD_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          gKNINKDIMBD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           gKNINKDIMBD_ = null;
           gKNINKDIMBDBuilder_.clear();
@@ -403,7 +403,7 @@ public final class MvMv2AvailableCardNotifyOuterClass extends com.google.protobu
           gKNINKDIMBD_.makeImmutable();
           result.gKNINKDIMBD_ = gKNINKDIMBD_;
         } else {
-          result.gKNINKDIMBD_ = gKNINKDIMBDBuilder_.buildProtobufList();
+          result.gKNINKDIMBD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gKNINKDIMBDBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class MvMv2AvailableCardNotifyOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> gKNINKDIMBD_ =
-          emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> gKNINKDIMBD_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       private void ensureGKNINKDIMBDIsMutable() {
         if (!gKNINKDIMBD_.isModifiable()) {
-          gKNINKDIMBD_ = makeMutableCopy(gKNINKDIMBD_);
+          gKNINKDIMBD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gKNINKDIMBD_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class MvMv2AvailableCardNotifyOuterClass extends com.google.protobu
       public Builder addAllGKNINKDIMBD(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
         if (gKNINKDIMBDBuilder_ == null) {
-          gKNINKDIMBD_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          gKNINKDIMBD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               gKNINKDIMBD_, values);
         } else {
           gKNINKDIMBDBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class MvMv2AvailableCardNotifyOuterClass extends com.google.protobu
        */
       public Builder clearGKNINKDIMBD() {
         if (gKNINKDIMBDBuilder_ == null) {
-          gKNINKDIMBD_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          gKNINKDIMBD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           gKNINKDIMBDBuilder_.clear();
         }

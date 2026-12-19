@@ -94,7 +94,7 @@ public final class NBBNPNFIFKJOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private NBBNPNFIFKJ() {
-      eBEDGJAPJPN_ = emptyList(emu.grasscutter.net.proto.EPODPLAAPAAOuterClass.EPODPLAAPAA.class);
+      eBEDGJAPJPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EPODPLAAPAAOuterClass.EPODPLAAPAA.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -139,8 +139,8 @@ public final class NBBNPNFIFKJOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int EBEDGJAPJPN_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EPODPLAAPAAOuterClass.EPODPLAAPAA> eBEDGJAPJPN_ =
-        emptyList(emu.grasscutter.net.proto.EPODPLAAPAAOuterClass.EPODPLAAPAA.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EPODPLAAPAAOuterClass.EPODPLAAPAA> eBEDGJAPJPN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EPODPLAAPAAOuterClass.EPODPLAAPAA.class);
     /**
      * <code>repeated .EPODPLAAPAA EBEDGJAPJPN = 8;</code>
      */
@@ -436,7 +436,7 @@ public final class NBBNPNFIFKJOuterClass extends com.google.protobuf.GeneratedFi
         jDOONOMIONK_ = 0;
         value_ = 0;
         if (eBEDGJAPJPNBuilder_ == null) {
-          eBEDGJAPJPN_ = emptyList(emu.grasscutter.net.proto.EPODPLAAPAAOuterClass.EPODPLAAPAA.class);
+          eBEDGJAPJPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EPODPLAAPAAOuterClass.EPODPLAAPAA.class);
         } else {
           eBEDGJAPJPN_ = null;
           eBEDGJAPJPNBuilder_.clear();
@@ -490,7 +490,7 @@ public final class NBBNPNFIFKJOuterClass extends com.google.protobuf.GeneratedFi
           eBEDGJAPJPN_.makeImmutable();
           result.eBEDGJAPJPN_ = eBEDGJAPJPN_;
         } else {
-          result.eBEDGJAPJPN_ = eBEDGJAPJPNBuilder_.buildProtobufList();
+          result.eBEDGJAPJPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eBEDGJAPJPNBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -683,11 +683,11 @@ public final class NBBNPNFIFKJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EPODPLAAPAAOuterClass.EPODPLAAPAA> eBEDGJAPJPN_ =
-          emptyList(emu.grasscutter.net.proto.EPODPLAAPAAOuterClass.EPODPLAAPAA.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EPODPLAAPAAOuterClass.EPODPLAAPAA> eBEDGJAPJPN_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EPODPLAAPAAOuterClass.EPODPLAAPAA.class);
       private void ensureEBEDGJAPJPNIsMutable() {
         if (!eBEDGJAPJPN_.isModifiable()) {
-          eBEDGJAPJPN_ = makeMutableCopy(eBEDGJAPJPN_);
+          eBEDGJAPJPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eBEDGJAPJPN_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -805,7 +805,7 @@ public final class NBBNPNFIFKJOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllEBEDGJAPJPN(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EPODPLAAPAAOuterClass.EPODPLAAPAA> values) {
         if (eBEDGJAPJPNBuilder_ == null) {
-          eBEDGJAPJPN_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          eBEDGJAPJPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               eBEDGJAPJPN_, values);
         } else {
           eBEDGJAPJPNBuilder_.addAllMessages(values);
@@ -821,7 +821,7 @@ public final class NBBNPNFIFKJOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearEBEDGJAPJPN() {
         if (eBEDGJAPJPNBuilder_ == null) {
-          eBEDGJAPJPN_ = emptyList(emu.grasscutter.net.proto.EPODPLAAPAAOuterClass.EPODPLAAPAA.class);
+          eBEDGJAPJPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EPODPLAAPAAOuterClass.EPODPLAAPAA.class);
         } else {
           eBEDGJAPJPNBuilder_.clear();
         }

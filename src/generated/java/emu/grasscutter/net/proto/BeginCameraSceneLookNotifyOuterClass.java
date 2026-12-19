@@ -220,7 +220,7 @@ public final class BeginCameraSceneLookNotifyOuterClass extends com.google.proto
     private BeginCameraSceneLookNotify() {
       keepRotType_ = 0;
       otherParams_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -363,7 +363,7 @@ public final class BeginCameraSceneLookNotifyOuterClass extends com.google.proto
     public static final int OTHER_PARAMS_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList otherParams_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
     /**
      * <code>repeated string other_params = 9;</code>
      * @return A list containing the otherParams.
@@ -1002,7 +1002,7 @@ public final class BeginCameraSceneLookNotifyOuterClass extends com.google.proto
         lNMDOFDJGAM_ = false;
         aJNNHCNPIBK_ = false;
         otherParams_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         gIPMOMKFFJM_ = false;
         dNGFKLILKFG_ = null;
         if (dNGFKLILKFGBuilder_ != null) {
@@ -1730,7 +1730,7 @@ public final class BeginCameraSceneLookNotifyOuterClass extends com.google.proto
       }
 
       private com.google.protobuf.LazyStringArrayList otherParams_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
       private void ensureOtherParamsIsMutable() {
         if (!otherParams_.isModifiable()) {
           otherParams_ = new com.google.protobuf.LazyStringArrayList(otherParams_);
@@ -1819,7 +1819,7 @@ public final class BeginCameraSceneLookNotifyOuterClass extends com.google.proto
        */
       public Builder clearOtherParams() {
         otherParams_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000200);;
         onChanged();
         return this;

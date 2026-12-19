@@ -98,7 +98,7 @@ public final class HomePlantSubFieldDataOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private HomePlantSubFieldData() {
-      entityIdList_ = emptyIntList();
+      entityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       fieldStatus_ = 0;
     }
 
@@ -122,9 +122,8 @@ public final class HomePlantSubFieldDataOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int ENTITY_ID_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList entityIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList entityIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 entity_id_list = 2;</code>
      * @return A list containing the entityIdList.
@@ -457,7 +456,7 @@ public final class HomePlantSubFieldDataOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        entityIdList_ = emptyIntList();
+        entityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         endTime_ = 0;
         seedId_ = 0;
         homeGatherId_ = 0;
@@ -632,10 +631,10 @@ public final class HomePlantSubFieldDataOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList entityIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList entityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEntityIdListIsMutable(int capacity) {
         if (!entityIdList_.isModifiable()) {
-          entityIdList_ = makeMutableCopy(entityIdList_, capacity);
+          entityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(entityIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -710,7 +709,7 @@ public final class HomePlantSubFieldDataOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearEntityIdList() {
-        entityIdList_ = emptyIntList();
+        entityIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

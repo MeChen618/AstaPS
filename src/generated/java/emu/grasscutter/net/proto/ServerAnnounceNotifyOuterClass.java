@@ -80,7 +80,7 @@ public final class ServerAnnounceNotifyOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private ServerAnnounceNotify() {
-      announceDataList_ = emptyList(emu.grasscutter.net.proto.AnnounceDataOuterClass.AnnounceData.class);
+      announceDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnnounceDataOuterClass.AnnounceData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class ServerAnnounceNotifyOuterClass extends com.google.protobuf.Ge
 
     private int bitField0_;
     public static final int ANNOUNCE_DATA_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AnnounceDataOuterClass.AnnounceData> announceDataList_ =
-        emptyList(emu.grasscutter.net.proto.AnnounceDataOuterClass.AnnounceData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AnnounceDataOuterClass.AnnounceData> announceDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnnounceDataOuterClass.AnnounceData.class);
     /**
      * <code>repeated .AnnounceData announce_data_list = 1;</code>
      */
@@ -358,7 +358,7 @@ public final class ServerAnnounceNotifyOuterClass extends com.google.protobuf.Ge
         super.clear();
         bitField0_ = 0;
         if (announceDataListBuilder_ == null) {
-          announceDataList_ = emptyList(emu.grasscutter.net.proto.AnnounceDataOuterClass.AnnounceData.class);
+          announceDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnnounceDataOuterClass.AnnounceData.class);
         } else {
           announceDataList_ = null;
           announceDataListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class ServerAnnounceNotifyOuterClass extends com.google.protobuf.Ge
           announceDataList_.makeImmutable();
           result.announceDataList_ = announceDataList_;
         } else {
-          result.announceDataList_ = announceDataListBuilder_.buildProtobufList();
+          result.announceDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(announceDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class ServerAnnounceNotifyOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AnnounceDataOuterClass.AnnounceData> announceDataList_ =
-          emptyList(emu.grasscutter.net.proto.AnnounceDataOuterClass.AnnounceData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AnnounceDataOuterClass.AnnounceData> announceDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnnounceDataOuterClass.AnnounceData.class);
       private void ensureAnnounceDataListIsMutable() {
         if (!announceDataList_.isModifiable()) {
-          announceDataList_ = makeMutableCopy(announceDataList_);
+          announceDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(announceDataList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class ServerAnnounceNotifyOuterClass extends com.google.protobuf.Ge
       public Builder addAllAnnounceDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AnnounceDataOuterClass.AnnounceData> values) {
         if (announceDataListBuilder_ == null) {
-          announceDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          announceDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               announceDataList_, values);
         } else {
           announceDataListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class ServerAnnounceNotifyOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearAnnounceDataList() {
         if (announceDataListBuilder_ == null) {
-          announceDataList_ = emptyList(emu.grasscutter.net.proto.AnnounceDataOuterClass.AnnounceData.class);
+          announceDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnnounceDataOuterClass.AnnounceData.class);
         } else {
           announceDataListBuilder_.clear();
         }

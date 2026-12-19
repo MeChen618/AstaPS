@@ -127,10 +127,10 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private EchoShellDetailInfo() {
-      takenRewardList_ = emptyIntList();
-      bKGMDOHOJHE_ = emptyIntList();
-      summerTimeDungeonList_ = emptyList(emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.SummerTimeDungeonInfo.class);
-      dGKNADNOPJJ_ = emptyIntList();
+      takenRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      bKGMDOHOJHE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      summerTimeDungeonList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.SummerTimeDungeonInfo.class);
+      dGKNADNOPJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -153,9 +153,8 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
 
     private int bitField0_;
     public static final int TAKEN_REWARD_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList takenRewardList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList takenRewardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 taken_reward_list = 1;</code>
      * @return A list containing the takenRewardList.
@@ -183,9 +182,8 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
     private int takenRewardListMemoizedSerializedSize = -1;
 
     public static final int BKGMDOHOJHE_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList bKGMDOHOJHE_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList bKGMDOHOJHE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 BKGMDOHOJHE = 2;</code>
      * @return A list containing the bKGMDOHOJHE.
@@ -213,8 +211,8 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
     private int bKGMDOHOJHEMemoizedSerializedSize = -1;
 
     public static final int SUMMER_TIME_DUNGEON_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.SummerTimeDungeonInfo> summerTimeDungeonList_ =
-        emptyList(emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.SummerTimeDungeonInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.SummerTimeDungeonInfo> summerTimeDungeonList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.SummerTimeDungeonInfo.class);
     /**
      * <code>repeated .SummerTimeDungeonInfo summer_time_dungeon_list = 3;</code>
      */
@@ -264,9 +262,8 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int DGKNADNOPJJ_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList dGKNADNOPJJ_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList dGKNADNOPJJ_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 DGKNADNOPJJ = 4;</code>
      * @return A list containing the dGKNADNOPJJ.
@@ -575,16 +572,16 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        takenRewardList_ = emptyIntList();
-        bKGMDOHOJHE_ = emptyIntList();
+        takenRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        bKGMDOHOJHE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (summerTimeDungeonListBuilder_ == null) {
-          summerTimeDungeonList_ = emptyList(emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.SummerTimeDungeonInfo.class);
+          summerTimeDungeonList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.SummerTimeDungeonInfo.class);
         } else {
           summerTimeDungeonList_ = null;
           summerTimeDungeonListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);;
-        dGKNADNOPJJ_ = emptyIntList();
+        dGKNADNOPJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -632,7 +629,7 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
           summerTimeDungeonList_.makeImmutable();
           result.summerTimeDungeonList_ = summerTimeDungeonList_;
         } else {
-          result.summerTimeDungeonList_ = summerTimeDungeonListBuilder_.buildProtobufList();
+          result.summerTimeDungeonList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(summerTimeDungeonListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -821,10 +818,10 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList takenRewardList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList takenRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTakenRewardListIsMutable(int capacity) {
         if (!takenRewardList_.isModifiable()) {
-          takenRewardList_ = makeMutableCopy(takenRewardList_, capacity);
+          takenRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(takenRewardList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -899,16 +896,16 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearTakenRewardList() {
-        takenRewardList_ = emptyIntList();
+        takenRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList bKGMDOHOJHE_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList bKGMDOHOJHE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureBKGMDOHOJHEIsMutable(int capacity) {
         if (!bKGMDOHOJHE_.isModifiable()) {
-          bKGMDOHOJHE_ = makeMutableCopy(bKGMDOHOJHE_, capacity);
+          bKGMDOHOJHE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bKGMDOHOJHE_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -983,17 +980,17 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearBKGMDOHOJHE() {
-        bKGMDOHOJHE_ = emptyIntList();
+        bKGMDOHOJHE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.SummerTimeDungeonInfo> summerTimeDungeonList_ =
-          emptyList(emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.SummerTimeDungeonInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.SummerTimeDungeonInfo> summerTimeDungeonList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.SummerTimeDungeonInfo.class);
       private void ensureSummerTimeDungeonListIsMutable() {
         if (!summerTimeDungeonList_.isModifiable()) {
-          summerTimeDungeonList_ = makeMutableCopy(summerTimeDungeonList_);
+          summerTimeDungeonList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(summerTimeDungeonList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1111,7 +1108,7 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
       public Builder addAllSummerTimeDungeonList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.SummerTimeDungeonInfo> values) {
         if (summerTimeDungeonListBuilder_ == null) {
-          summerTimeDungeonList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          summerTimeDungeonList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               summerTimeDungeonList_, values);
         } else {
           summerTimeDungeonListBuilder_.addAllMessages(values);
@@ -1127,7 +1124,7 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearSummerTimeDungeonList() {
         if (summerTimeDungeonListBuilder_ == null) {
-          summerTimeDungeonList_ = emptyList(emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.SummerTimeDungeonInfo.class);
+          summerTimeDungeonList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.SummerTimeDungeonInfo.class);
         } else {
           summerTimeDungeonListBuilder_.clear();
         }
@@ -1223,10 +1220,10 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
         return summerTimeDungeonListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList dGKNADNOPJJ_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList dGKNADNOPJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDGKNADNOPJJIsMutable(int capacity) {
         if (!dGKNADNOPJJ_.isModifiable()) {
-          dGKNADNOPJJ_ = makeMutableCopy(dGKNADNOPJJ_, capacity);
+          dGKNADNOPJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dGKNADNOPJJ_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1301,7 +1298,7 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearDGKNADNOPJJ() {
-        dGKNADNOPJJ_ = emptyIntList();
+        dGKNADNOPJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

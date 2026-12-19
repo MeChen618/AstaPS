@@ -73,7 +73,7 @@ public final class DailyTaskUnlockedCitiesNotifyOuterClass extends com.google.pr
       super(builder);
     }
     private DailyTaskUnlockedCitiesNotify() {
-      unlockedCityList_ = emptyIntList();
+      unlockedCityList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class DailyTaskUnlockedCitiesNotifyOuterClass extends com.google.pr
 
     private int bitField0_;
     public static final int UNLOCKED_CITY_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList unlockedCityList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList unlockedCityList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 unlocked_city_list = 2;</code>
      * @return A list containing the unlockedCityList.
@@ -341,7 +340,7 @@ public final class DailyTaskUnlockedCitiesNotifyOuterClass extends com.google.pr
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        unlockedCityList_ = emptyIntList();
+        unlockedCityList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class DailyTaskUnlockedCitiesNotifyOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList unlockedCityList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList unlockedCityList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUnlockedCityListIsMutable(int capacity) {
         if (!unlockedCityList_.isModifiable()) {
-          unlockedCityList_ = makeMutableCopy(unlockedCityList_, capacity);
+          unlockedCityList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(unlockedCityList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class DailyTaskUnlockedCitiesNotifyOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearUnlockedCityList() {
-        unlockedCityList_ = emptyIntList();
+        unlockedCityList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

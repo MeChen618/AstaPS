@@ -111,7 +111,7 @@ public final class RoleCombatCardOuterClass extends com.google.protobuf.Generate
       super(builder);
     }
     private RoleCombatCard() {
-      fLKAELCBIMI_ = emptyIntList();
+      fLKAELCBIMI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -134,9 +134,8 @@ public final class RoleCombatCardOuterClass extends com.google.protobuf.Generate
 
     private int bitField0_;
     public static final int FLKAELCBIMI_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fLKAELCBIMI_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fLKAELCBIMI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 FLKAELCBIMI = 1;</code>
      * @return A list containing the fLKAELCBIMI.
@@ -533,7 +532,7 @@ public final class RoleCombatCardOuterClass extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        fLKAELCBIMI_ = emptyIntList();
+        fLKAELCBIMI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         cardId_ = 0;
         cardType_ = 0;
         sourceAvatarGuid_ = 0L;
@@ -747,10 +746,10 @@ public final class RoleCombatCardOuterClass extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList fLKAELCBIMI_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fLKAELCBIMI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFLKAELCBIMIIsMutable(int capacity) {
         if (!fLKAELCBIMI_.isModifiable()) {
-          fLKAELCBIMI_ = makeMutableCopy(fLKAELCBIMI_, capacity);
+          fLKAELCBIMI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fLKAELCBIMI_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -825,7 +824,7 @@ public final class RoleCombatCardOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearFLKAELCBIMI() {
-        fLKAELCBIMI_ = emptyIntList();
+        fLKAELCBIMI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

@@ -88,7 +88,7 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
     }
     private ExecuteGroupTriggerRsp() {
       sourceName_ = "";
-      paramList_ = emptyIntList();
+      paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -150,9 +150,8 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
     }
 
     public static final int PARAM_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList paramList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList paramList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 param_list = 8;</code>
      * @return A list containing the paramList.
@@ -424,7 +423,7 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
         super.clear();
         bitField0_ = 0;
         sourceName_ = "";
-        paramList_ = emptyIntList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         retcode_ = 0;
         return this;
       }
@@ -646,10 +645,10 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList paramList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureParamListIsMutable(int capacity) {
         if (!paramList_.isModifiable()) {
-          paramList_ = makeMutableCopy(paramList_, capacity);
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(paramList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -724,7 +723,7 @@ public final class ExecuteGroupTriggerRspOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearParamList() {
-        paramList_ = emptyIntList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

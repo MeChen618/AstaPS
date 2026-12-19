@@ -284,14 +284,14 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
     }
     private BeyondCosmeticChangeNotify() {
       bCAMIGHHLFC_ = 0;
-      kGACFOMMDPN_ = emptyList(emu.grasscutter.net.proto.BeyondOwnedTransferEffectInfoOuterClass.BeyondOwnedTransferEffectInfo.class);
-      bFPMGLEFNMF_ = emptyList(emu.grasscutter.net.proto.BeyondOwnedSuitInfoOuterClass.BeyondOwnedSuitInfo.class);
-      fIHOOBHMACF_ = emptyList(emu.grasscutter.net.proto.BeyondOwnedDrawingInfoOuterClass.BeyondOwnedDrawingInfo.class);
-      kILCFCHHLAL_ = emptyIntList();
-      hLJLPBIMIAI_ = emptyList(emu.grasscutter.net.proto.BeyondOwnedPoseInfoOuterClass.BeyondOwnedPoseInfo.class);
-      nFDHINDCBNC_ = emptyList(emu.grasscutter.net.proto.BeyondOwnedEmojiInfoOuterClass.BeyondOwnedEmojiInfo.class);
-      aBOBNOCLNFO_ = emptyList(emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo.class);
-      bKENBCEPJHL_ = emptyIntList();
+      kGACFOMMDPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedTransferEffectInfoOuterClass.BeyondOwnedTransferEffectInfo.class);
+      bFPMGLEFNMF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedSuitInfoOuterClass.BeyondOwnedSuitInfo.class);
+      fIHOOBHMACF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedDrawingInfoOuterClass.BeyondOwnedDrawingInfo.class);
+      kILCFCHHLAL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      hLJLPBIMIAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedPoseInfoOuterClass.BeyondOwnedPoseInfo.class);
+      nFDHINDCBNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedEmojiInfoOuterClass.BeyondOwnedEmojiInfo.class);
+      aBOBNOCLNFO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo.class);
+      bKENBCEPJHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -422,8 +422,8 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
     }
 
     public static final int KGACFOMMDPN_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondOwnedTransferEffectInfoOuterClass.BeyondOwnedTransferEffectInfo> kGACFOMMDPN_ =
-        emptyList(emu.grasscutter.net.proto.BeyondOwnedTransferEffectInfoOuterClass.BeyondOwnedTransferEffectInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondOwnedTransferEffectInfoOuterClass.BeyondOwnedTransferEffectInfo> kGACFOMMDPN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedTransferEffectInfoOuterClass.BeyondOwnedTransferEffectInfo.class);
     /**
      * <code>repeated .BeyondOwnedTransferEffectInfo KGACFOMMDPN = 4;</code>
      */
@@ -473,8 +473,8 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
     }
 
     public static final int BFPMGLEFNMF_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondOwnedSuitInfoOuterClass.BeyondOwnedSuitInfo> bFPMGLEFNMF_ =
-        emptyList(emu.grasscutter.net.proto.BeyondOwnedSuitInfoOuterClass.BeyondOwnedSuitInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondOwnedSuitInfoOuterClass.BeyondOwnedSuitInfo> bFPMGLEFNMF_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedSuitInfoOuterClass.BeyondOwnedSuitInfo.class);
     /**
      * <code>repeated .BeyondOwnedSuitInfo BFPMGLEFNMF = 5;</code>
      */
@@ -524,8 +524,8 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
     }
 
     public static final int FIHOOBHMACF_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondOwnedDrawingInfoOuterClass.BeyondOwnedDrawingInfo> fIHOOBHMACF_ =
-        emptyList(emu.grasscutter.net.proto.BeyondOwnedDrawingInfoOuterClass.BeyondOwnedDrawingInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondOwnedDrawingInfoOuterClass.BeyondOwnedDrawingInfo> fIHOOBHMACF_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedDrawingInfoOuterClass.BeyondOwnedDrawingInfo.class);
     /**
      * <code>repeated .BeyondOwnedDrawingInfo FIHOOBHMACF = 6;</code>
      */
@@ -575,9 +575,8 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
     }
 
     public static final int KILCFCHHLAL_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList kILCFCHHLAL_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList kILCFCHHLAL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 KILCFCHHLAL = 8;</code>
      * @return A list containing the kILCFCHHLAL.
@@ -605,8 +604,8 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
     private int kILCFCHHLALMemoizedSerializedSize = -1;
 
     public static final int HLJLPBIMIAI_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondOwnedPoseInfoOuterClass.BeyondOwnedPoseInfo> hLJLPBIMIAI_ =
-        emptyList(emu.grasscutter.net.proto.BeyondOwnedPoseInfoOuterClass.BeyondOwnedPoseInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondOwnedPoseInfoOuterClass.BeyondOwnedPoseInfo> hLJLPBIMIAI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedPoseInfoOuterClass.BeyondOwnedPoseInfo.class);
     /**
      * <code>repeated .BeyondOwnedPoseInfo HLJLPBIMIAI = 9;</code>
      */
@@ -656,8 +655,8 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
     }
 
     public static final int NFDHINDCBNC_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondOwnedEmojiInfoOuterClass.BeyondOwnedEmojiInfo> nFDHINDCBNC_ =
-        emptyList(emu.grasscutter.net.proto.BeyondOwnedEmojiInfoOuterClass.BeyondOwnedEmojiInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondOwnedEmojiInfoOuterClass.BeyondOwnedEmojiInfo> nFDHINDCBNC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedEmojiInfoOuterClass.BeyondOwnedEmojiInfo.class);
     /**
      * <code>repeated .BeyondOwnedEmojiInfo NFDHINDCBNC = 10;</code>
      */
@@ -718,8 +717,8 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
     }
 
     public static final int ABOBNOCLNFO_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo> aBOBNOCLNFO_ =
-        emptyList(emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo> aBOBNOCLNFO_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo.class);
     /**
      * <code>repeated .BeyondOwnedCostumeInfo ABOBNOCLNFO = 13;</code>
      */
@@ -769,9 +768,8 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
     }
 
     public static final int BKENBCEPJHL_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList bKENBCEPJHL_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList bKENBCEPJHL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 BKENBCEPJHL = 15;</code>
      * @return A list containing the bKENBCEPJHL.
@@ -1209,36 +1207,36 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
         bCAMIGHHLFC_ = 0;
         internalGetMutableFCHMOCPNCBF().clear();
         if (kGACFOMMDPNBuilder_ == null) {
-          kGACFOMMDPN_ = emptyList(emu.grasscutter.net.proto.BeyondOwnedTransferEffectInfoOuterClass.BeyondOwnedTransferEffectInfo.class);
+          kGACFOMMDPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedTransferEffectInfoOuterClass.BeyondOwnedTransferEffectInfo.class);
         } else {
           kGACFOMMDPN_ = null;
           kGACFOMMDPNBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);;
         if (bFPMGLEFNMFBuilder_ == null) {
-          bFPMGLEFNMF_ = emptyList(emu.grasscutter.net.proto.BeyondOwnedSuitInfoOuterClass.BeyondOwnedSuitInfo.class);
+          bFPMGLEFNMF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedSuitInfoOuterClass.BeyondOwnedSuitInfo.class);
         } else {
           bFPMGLEFNMF_ = null;
           bFPMGLEFNMFBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000008);;
         if (fIHOOBHMACFBuilder_ == null) {
-          fIHOOBHMACF_ = emptyList(emu.grasscutter.net.proto.BeyondOwnedDrawingInfoOuterClass.BeyondOwnedDrawingInfo.class);
+          fIHOOBHMACF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedDrawingInfoOuterClass.BeyondOwnedDrawingInfo.class);
         } else {
           fIHOOBHMACF_ = null;
           fIHOOBHMACFBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000010);;
-        kILCFCHHLAL_ = emptyIntList();
+        kILCFCHHLAL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (hLJLPBIMIAIBuilder_ == null) {
-          hLJLPBIMIAI_ = emptyList(emu.grasscutter.net.proto.BeyondOwnedPoseInfoOuterClass.BeyondOwnedPoseInfo.class);
+          hLJLPBIMIAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedPoseInfoOuterClass.BeyondOwnedPoseInfo.class);
         } else {
           hLJLPBIMIAI_ = null;
           hLJLPBIMIAIBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000040);;
         if (nFDHINDCBNCBuilder_ == null) {
-          nFDHINDCBNC_ = emptyList(emu.grasscutter.net.proto.BeyondOwnedEmojiInfoOuterClass.BeyondOwnedEmojiInfo.class);
+          nFDHINDCBNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedEmojiInfoOuterClass.BeyondOwnedEmojiInfo.class);
         } else {
           nFDHINDCBNC_ = null;
           nFDHINDCBNCBuilder_.clear();
@@ -1246,13 +1244,13 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
         bitField0_ = (bitField0_ & ~0x00000080);;
         bGFIPBLGBGM_ = 0;
         if (aBOBNOCLNFOBuilder_ == null) {
-          aBOBNOCLNFO_ = emptyList(emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo.class);
+          aBOBNOCLNFO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo.class);
         } else {
           aBOBNOCLNFO_ = null;
           aBOBNOCLNFOBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000200);;
-        bKENBCEPJHL_ = emptyIntList();
+        bKENBCEPJHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -1300,7 +1298,7 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
           kGACFOMMDPN_.makeImmutable();
           result.kGACFOMMDPN_ = kGACFOMMDPN_;
         } else {
-          result.kGACFOMMDPN_ = kGACFOMMDPNBuilder_.buildProtobufList();
+          result.kGACFOMMDPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kGACFOMMDPNBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -1308,7 +1306,7 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
           bFPMGLEFNMF_.makeImmutable();
           result.bFPMGLEFNMF_ = bFPMGLEFNMF_;
         } else {
-          result.bFPMGLEFNMF_ = bFPMGLEFNMFBuilder_.buildProtobufList();
+          result.bFPMGLEFNMF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bFPMGLEFNMFBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -1316,7 +1314,7 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
           fIHOOBHMACF_.makeImmutable();
           result.fIHOOBHMACF_ = fIHOOBHMACF_;
         } else {
-          result.fIHOOBHMACF_ = fIHOOBHMACFBuilder_.buildProtobufList();
+          result.fIHOOBHMACF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fIHOOBHMACFBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -1328,7 +1326,7 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
           hLJLPBIMIAI_.makeImmutable();
           result.hLJLPBIMIAI_ = hLJLPBIMIAI_;
         } else {
-          result.hLJLPBIMIAI_ = hLJLPBIMIAIBuilder_.buildProtobufList();
+          result.hLJLPBIMIAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hLJLPBIMIAIBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -1336,7 +1334,7 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
           nFDHINDCBNC_.makeImmutable();
           result.nFDHINDCBNC_ = nFDHINDCBNC_;
         } else {
-          result.nFDHINDCBNC_ = nFDHINDCBNCBuilder_.buildProtobufList();
+          result.nFDHINDCBNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nFDHINDCBNCBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -1348,7 +1346,7 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
           aBOBNOCLNFO_.makeImmutable();
           result.aBOBNOCLNFO_ = aBOBNOCLNFO_;
         } else {
-          result.aBOBNOCLNFO_ = aBOBNOCLNFOBuilder_.buildProtobufList();
+          result.aBOBNOCLNFO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aBOBNOCLNFOBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
@@ -1927,11 +1925,11 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondOwnedTransferEffectInfoOuterClass.BeyondOwnedTransferEffectInfo> kGACFOMMDPN_ =
-          emptyList(emu.grasscutter.net.proto.BeyondOwnedTransferEffectInfoOuterClass.BeyondOwnedTransferEffectInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondOwnedTransferEffectInfoOuterClass.BeyondOwnedTransferEffectInfo> kGACFOMMDPN_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedTransferEffectInfoOuterClass.BeyondOwnedTransferEffectInfo.class);
       private void ensureKGACFOMMDPNIsMutable() {
         if (!kGACFOMMDPN_.isModifiable()) {
-          kGACFOMMDPN_ = makeMutableCopy(kGACFOMMDPN_);
+          kGACFOMMDPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kGACFOMMDPN_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -2049,7 +2047,7 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
       public Builder addAllKGACFOMMDPN(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondOwnedTransferEffectInfoOuterClass.BeyondOwnedTransferEffectInfo> values) {
         if (kGACFOMMDPNBuilder_ == null) {
-          kGACFOMMDPN_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          kGACFOMMDPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               kGACFOMMDPN_, values);
         } else {
           kGACFOMMDPNBuilder_.addAllMessages(values);
@@ -2065,7 +2063,7 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
        */
       public Builder clearKGACFOMMDPN() {
         if (kGACFOMMDPNBuilder_ == null) {
-          kGACFOMMDPN_ = emptyList(emu.grasscutter.net.proto.BeyondOwnedTransferEffectInfoOuterClass.BeyondOwnedTransferEffectInfo.class);
+          kGACFOMMDPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedTransferEffectInfoOuterClass.BeyondOwnedTransferEffectInfo.class);
         } else {
           kGACFOMMDPNBuilder_.clear();
         }
@@ -2161,11 +2159,11 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
         return kGACFOMMDPNBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondOwnedSuitInfoOuterClass.BeyondOwnedSuitInfo> bFPMGLEFNMF_ =
-          emptyList(emu.grasscutter.net.proto.BeyondOwnedSuitInfoOuterClass.BeyondOwnedSuitInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondOwnedSuitInfoOuterClass.BeyondOwnedSuitInfo> bFPMGLEFNMF_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedSuitInfoOuterClass.BeyondOwnedSuitInfo.class);
       private void ensureBFPMGLEFNMFIsMutable() {
         if (!bFPMGLEFNMF_.isModifiable()) {
-          bFPMGLEFNMF_ = makeMutableCopy(bFPMGLEFNMF_);
+          bFPMGLEFNMF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bFPMGLEFNMF_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -2283,7 +2281,7 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
       public Builder addAllBFPMGLEFNMF(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondOwnedSuitInfoOuterClass.BeyondOwnedSuitInfo> values) {
         if (bFPMGLEFNMFBuilder_ == null) {
-          bFPMGLEFNMF_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          bFPMGLEFNMF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               bFPMGLEFNMF_, values);
         } else {
           bFPMGLEFNMFBuilder_.addAllMessages(values);
@@ -2299,7 +2297,7 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
        */
       public Builder clearBFPMGLEFNMF() {
         if (bFPMGLEFNMFBuilder_ == null) {
-          bFPMGLEFNMF_ = emptyList(emu.grasscutter.net.proto.BeyondOwnedSuitInfoOuterClass.BeyondOwnedSuitInfo.class);
+          bFPMGLEFNMF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedSuitInfoOuterClass.BeyondOwnedSuitInfo.class);
         } else {
           bFPMGLEFNMFBuilder_.clear();
         }
@@ -2395,11 +2393,11 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
         return bFPMGLEFNMFBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondOwnedDrawingInfoOuterClass.BeyondOwnedDrawingInfo> fIHOOBHMACF_ =
-          emptyList(emu.grasscutter.net.proto.BeyondOwnedDrawingInfoOuterClass.BeyondOwnedDrawingInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondOwnedDrawingInfoOuterClass.BeyondOwnedDrawingInfo> fIHOOBHMACF_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedDrawingInfoOuterClass.BeyondOwnedDrawingInfo.class);
       private void ensureFIHOOBHMACFIsMutable() {
         if (!fIHOOBHMACF_.isModifiable()) {
-          fIHOOBHMACF_ = makeMutableCopy(fIHOOBHMACF_);
+          fIHOOBHMACF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fIHOOBHMACF_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -2517,7 +2515,7 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
       public Builder addAllFIHOOBHMACF(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondOwnedDrawingInfoOuterClass.BeyondOwnedDrawingInfo> values) {
         if (fIHOOBHMACFBuilder_ == null) {
-          fIHOOBHMACF_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          fIHOOBHMACF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               fIHOOBHMACF_, values);
         } else {
           fIHOOBHMACFBuilder_.addAllMessages(values);
@@ -2533,7 +2531,7 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
        */
       public Builder clearFIHOOBHMACF() {
         if (fIHOOBHMACFBuilder_ == null) {
-          fIHOOBHMACF_ = emptyList(emu.grasscutter.net.proto.BeyondOwnedDrawingInfoOuterClass.BeyondOwnedDrawingInfo.class);
+          fIHOOBHMACF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedDrawingInfoOuterClass.BeyondOwnedDrawingInfo.class);
         } else {
           fIHOOBHMACFBuilder_.clear();
         }
@@ -2629,10 +2627,10 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
         return fIHOOBHMACFBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList kILCFCHHLAL_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList kILCFCHHLAL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureKILCFCHHLALIsMutable(int capacity) {
         if (!kILCFCHHLAL_.isModifiable()) {
-          kILCFCHHLAL_ = makeMutableCopy(kILCFCHHLAL_, capacity);
+          kILCFCHHLAL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kILCFCHHLAL_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -2707,17 +2705,17 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearKILCFCHHLAL() {
-        kILCFCHHLAL_ = emptyIntList();
+        kILCFCHHLAL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondOwnedPoseInfoOuterClass.BeyondOwnedPoseInfo> hLJLPBIMIAI_ =
-          emptyList(emu.grasscutter.net.proto.BeyondOwnedPoseInfoOuterClass.BeyondOwnedPoseInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondOwnedPoseInfoOuterClass.BeyondOwnedPoseInfo> hLJLPBIMIAI_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedPoseInfoOuterClass.BeyondOwnedPoseInfo.class);
       private void ensureHLJLPBIMIAIIsMutable() {
         if (!hLJLPBIMIAI_.isModifiable()) {
-          hLJLPBIMIAI_ = makeMutableCopy(hLJLPBIMIAI_);
+          hLJLPBIMIAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hLJLPBIMIAI_);
         }
         bitField0_ |= 0x00000040;
       }
@@ -2835,7 +2833,7 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
       public Builder addAllHLJLPBIMIAI(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondOwnedPoseInfoOuterClass.BeyondOwnedPoseInfo> values) {
         if (hLJLPBIMIAIBuilder_ == null) {
-          hLJLPBIMIAI_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          hLJLPBIMIAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               hLJLPBIMIAI_, values);
         } else {
           hLJLPBIMIAIBuilder_.addAllMessages(values);
@@ -2851,7 +2849,7 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
        */
       public Builder clearHLJLPBIMIAI() {
         if (hLJLPBIMIAIBuilder_ == null) {
-          hLJLPBIMIAI_ = emptyList(emu.grasscutter.net.proto.BeyondOwnedPoseInfoOuterClass.BeyondOwnedPoseInfo.class);
+          hLJLPBIMIAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedPoseInfoOuterClass.BeyondOwnedPoseInfo.class);
         } else {
           hLJLPBIMIAIBuilder_.clear();
         }
@@ -2947,11 +2945,11 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
         return hLJLPBIMIAIBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondOwnedEmojiInfoOuterClass.BeyondOwnedEmojiInfo> nFDHINDCBNC_ =
-          emptyList(emu.grasscutter.net.proto.BeyondOwnedEmojiInfoOuterClass.BeyondOwnedEmojiInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondOwnedEmojiInfoOuterClass.BeyondOwnedEmojiInfo> nFDHINDCBNC_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedEmojiInfoOuterClass.BeyondOwnedEmojiInfo.class);
       private void ensureNFDHINDCBNCIsMutable() {
         if (!nFDHINDCBNC_.isModifiable()) {
-          nFDHINDCBNC_ = makeMutableCopy(nFDHINDCBNC_);
+          nFDHINDCBNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nFDHINDCBNC_);
         }
         bitField0_ |= 0x00000080;
       }
@@ -3069,7 +3067,7 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
       public Builder addAllNFDHINDCBNC(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondOwnedEmojiInfoOuterClass.BeyondOwnedEmojiInfo> values) {
         if (nFDHINDCBNCBuilder_ == null) {
-          nFDHINDCBNC_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          nFDHINDCBNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               nFDHINDCBNC_, values);
         } else {
           nFDHINDCBNCBuilder_.addAllMessages(values);
@@ -3085,7 +3083,7 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
        */
       public Builder clearNFDHINDCBNC() {
         if (nFDHINDCBNCBuilder_ == null) {
-          nFDHINDCBNC_ = emptyList(emu.grasscutter.net.proto.BeyondOwnedEmojiInfoOuterClass.BeyondOwnedEmojiInfo.class);
+          nFDHINDCBNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedEmojiInfoOuterClass.BeyondOwnedEmojiInfo.class);
         } else {
           nFDHINDCBNCBuilder_.clear();
         }
@@ -3213,11 +3211,11 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo> aBOBNOCLNFO_ =
-          emptyList(emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo> aBOBNOCLNFO_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo.class);
       private void ensureABOBNOCLNFOIsMutable() {
         if (!aBOBNOCLNFO_.isModifiable()) {
-          aBOBNOCLNFO_ = makeMutableCopy(aBOBNOCLNFO_);
+          aBOBNOCLNFO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aBOBNOCLNFO_);
         }
         bitField0_ |= 0x00000200;
       }
@@ -3335,7 +3333,7 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
       public Builder addAllABOBNOCLNFO(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo> values) {
         if (aBOBNOCLNFOBuilder_ == null) {
-          aBOBNOCLNFO_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          aBOBNOCLNFO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               aBOBNOCLNFO_, values);
         } else {
           aBOBNOCLNFOBuilder_.addAllMessages(values);
@@ -3351,7 +3349,7 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
        */
       public Builder clearABOBNOCLNFO() {
         if (aBOBNOCLNFOBuilder_ == null) {
-          aBOBNOCLNFO_ = emptyList(emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo.class);
+          aBOBNOCLNFO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo.class);
         } else {
           aBOBNOCLNFOBuilder_.clear();
         }
@@ -3447,10 +3445,10 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
         return aBOBNOCLNFOBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList bKENBCEPJHL_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList bKENBCEPJHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureBKENBCEPJHLIsMutable(int capacity) {
         if (!bKENBCEPJHL_.isModifiable()) {
-          bKENBCEPJHL_ = makeMutableCopy(bKENBCEPJHL_, capacity);
+          bKENBCEPJHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bKENBCEPJHL_, capacity);
         }
         bitField0_ |= 0x00000400;
       }
@@ -3525,7 +3523,7 @@ public final class BeyondCosmeticChangeNotifyOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearBKENBCEPJHL() {
-        bKENBCEPJHL_ = emptyIntList();
+        bKENBCEPJHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;

@@ -76,7 +76,7 @@ public final class AbilityMetaUpdateResourceGlobalValueOuterClass extends com.go
       super(builder);
     }
     private AbilityMetaUpdateResourceGlobalValue() {
-      UpdateValueList_ = emptyList(emu.grasscutter.net.proto.AbilityUpdateResourceGlobalValue._AbilityUpdateResourceGlobalValue.class);
+      UpdateValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityUpdateResourceGlobalValue._AbilityUpdateResourceGlobalValue.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class AbilityMetaUpdateResourceGlobalValueOuterClass extends com.go
 
     private int bitField0_;
     public static final int _UPDATE_VALUE_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityUpdateResourceGlobalValue._AbilityUpdateResourceGlobalValue> UpdateValueList_ =
-        emptyList(emu.grasscutter.net.proto.AbilityUpdateResourceGlobalValue._AbilityUpdateResourceGlobalValue.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityUpdateResourceGlobalValue._AbilityUpdateResourceGlobalValue> UpdateValueList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityUpdateResourceGlobalValue._AbilityUpdateResourceGlobalValue.class);
     /**
      * <code>repeated ._AbilityUpdateResourceGlobalValue _update_value_list = 9;</code>
      */
@@ -350,7 +350,7 @@ public final class AbilityMetaUpdateResourceGlobalValueOuterClass extends com.go
         super.clear();
         bitField0_ = 0;
         if (UpdateValueListBuilder_ == null) {
-          UpdateValueList_ = emptyList(emu.grasscutter.net.proto.AbilityUpdateResourceGlobalValue._AbilityUpdateResourceGlobalValue.class);
+          UpdateValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityUpdateResourceGlobalValue._AbilityUpdateResourceGlobalValue.class);
         } else {
           UpdateValueList_ = null;
           UpdateValueListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class AbilityMetaUpdateResourceGlobalValueOuterClass extends com.go
           UpdateValueList_.makeImmutable();
           result.UpdateValueList_ = UpdateValueList_;
         } else {
-          result.UpdateValueList_ = UpdateValueListBuilder_.buildProtobufList();
+          result.UpdateValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(UpdateValueListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class AbilityMetaUpdateResourceGlobalValueOuterClass extends com.go
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityUpdateResourceGlobalValue._AbilityUpdateResourceGlobalValue> UpdateValueList_ =
-          emptyList(emu.grasscutter.net.proto.AbilityUpdateResourceGlobalValue._AbilityUpdateResourceGlobalValue.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityUpdateResourceGlobalValue._AbilityUpdateResourceGlobalValue> UpdateValueList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityUpdateResourceGlobalValue._AbilityUpdateResourceGlobalValue.class);
       private void ensureUpdateValueListIsMutable() {
         if (!UpdateValueList_.isModifiable()) {
-          UpdateValueList_ = makeMutableCopy(UpdateValueList_);
+          UpdateValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(UpdateValueList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class AbilityMetaUpdateResourceGlobalValueOuterClass extends com.go
       public Builder addAllUpdateValueList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityUpdateResourceGlobalValue._AbilityUpdateResourceGlobalValue> values) {
         if (UpdateValueListBuilder_ == null) {
-          UpdateValueList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          UpdateValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               UpdateValueList_, values);
         } else {
           UpdateValueListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class AbilityMetaUpdateResourceGlobalValueOuterClass extends com.go
        */
       public Builder clearUpdateValueList() {
         if (UpdateValueListBuilder_ == null) {
-          UpdateValueList_ = emptyList(emu.grasscutter.net.proto.AbilityUpdateResourceGlobalValue._AbilityUpdateResourceGlobalValue.class);
+          UpdateValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityUpdateResourceGlobalValue._AbilityUpdateResourceGlobalValue.class);
         } else {
           UpdateValueListBuilder_.clear();
         }

@@ -82,7 +82,7 @@ public final class IIHJPCMIGLNOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private IIHJPCMIGLN() {
-      kGFDLBFHBII_ = emptyList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.class);
+      kGFDLBFHBII_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class IIHJPCMIGLNOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int KGFDLBFHBII_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo> kGFDLBFHBII_ =
-        emptyList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo> kGFDLBFHBII_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.class);
     /**
      * <code>repeated ._BeyondCostumeSetInfo KGFDLBFHBII = 2;</code>
      */
@@ -379,7 +379,7 @@ public final class IIHJPCMIGLNOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ = 0;
         avatarId_ = 0;
         if (kGFDLBFHBIIBuilder_ == null) {
-          kGFDLBFHBII_ = emptyList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.class);
+          kGFDLBFHBII_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.class);
         } else {
           kGFDLBFHBII_ = null;
           kGFDLBFHBIIBuilder_.clear();
@@ -428,7 +428,7 @@ public final class IIHJPCMIGLNOuterClass extends com.google.protobuf.GeneratedFi
           kGFDLBFHBII_.makeImmutable();
           result.kGFDLBFHBII_ = kGFDLBFHBII_;
         } else {
-          result.kGFDLBFHBII_ = kGFDLBFHBIIBuilder_.buildProtobufList();
+          result.kGFDLBFHBII_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kGFDLBFHBIIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -569,11 +569,11 @@ public final class IIHJPCMIGLNOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo> kGFDLBFHBII_ =
-          emptyList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo> kGFDLBFHBII_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.class);
       private void ensureKGFDLBFHBIIIsMutable() {
         if (!kGFDLBFHBII_.isModifiable()) {
-          kGFDLBFHBII_ = makeMutableCopy(kGFDLBFHBII_);
+          kGFDLBFHBII_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kGFDLBFHBII_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -691,7 +691,7 @@ public final class IIHJPCMIGLNOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllKGFDLBFHBII(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo> values) {
         if (kGFDLBFHBIIBuilder_ == null) {
-          kGFDLBFHBII_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          kGFDLBFHBII_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               kGFDLBFHBII_, values);
         } else {
           kGFDLBFHBIIBuilder_.addAllMessages(values);
@@ -707,7 +707,7 @@ public final class IIHJPCMIGLNOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearKGFDLBFHBII() {
         if (kGFDLBFHBIIBuilder_ == null) {
-          kGFDLBFHBII_ = emptyList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.class);
+          kGFDLBFHBII_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.class);
         } else {
           kGFDLBFHBIIBuilder_.clear();
         }

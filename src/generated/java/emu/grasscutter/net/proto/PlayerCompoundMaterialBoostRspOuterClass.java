@@ -122,8 +122,8 @@ public final class PlayerCompoundMaterialBoostRspOuterClass extends com.google.p
     }
     private PlayerCompoundMaterialBoostRsp() {
       takeStatus_ = 0;
-      compoundQueDataList_ = emptyList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class);
-      takeItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      compoundQueDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class);
+      takeItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -175,8 +175,8 @@ public final class PlayerCompoundMaterialBoostRspOuterClass extends com.google.p
     }
 
     public static final int COMPOUND_QUE_DATA_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData> compoundQueDataList_ =
-        emptyList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData> compoundQueDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class);
     /**
      * <code>repeated .CompoundQueueData compound_que_data_list = 6;</code>
      */
@@ -226,8 +226,8 @@ public final class PlayerCompoundMaterialBoostRspOuterClass extends com.google.p
     }
 
     public static final int TAKE_ITEM_LIST_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> takeItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> takeItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam take_item_list = 13;</code>
      */
@@ -520,14 +520,14 @@ public final class PlayerCompoundMaterialBoostRspOuterClass extends com.google.p
         retcode_ = 0;
         takeStatus_ = 0;
         if (compoundQueDataListBuilder_ == null) {
-          compoundQueDataList_ = emptyList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class);
+          compoundQueDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class);
         } else {
           compoundQueDataList_ = null;
           compoundQueDataListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);;
         if (takeItemListBuilder_ == null) {
-          takeItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          takeItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           takeItemList_ = null;
           takeItemListBuilder_.clear();
@@ -580,7 +580,7 @@ public final class PlayerCompoundMaterialBoostRspOuterClass extends com.google.p
           compoundQueDataList_.makeImmutable();
           result.compoundQueDataList_ = compoundQueDataList_;
         } else {
-          result.compoundQueDataList_ = compoundQueDataListBuilder_.buildProtobufList();
+          result.compoundQueDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(compoundQueDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -588,7 +588,7 @@ public final class PlayerCompoundMaterialBoostRspOuterClass extends com.google.p
           takeItemList_.makeImmutable();
           result.takeItemList_ = takeItemList_;
         } else {
-          result.takeItemList_ = takeItemListBuilder_.buildProtobufList();
+          result.takeItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(takeItemListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -831,11 +831,11 @@ public final class PlayerCompoundMaterialBoostRspOuterClass extends com.google.p
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData> compoundQueDataList_ =
-          emptyList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData> compoundQueDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class);
       private void ensureCompoundQueDataListIsMutable() {
         if (!compoundQueDataList_.isModifiable()) {
-          compoundQueDataList_ = makeMutableCopy(compoundQueDataList_);
+          compoundQueDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(compoundQueDataList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -953,7 +953,7 @@ public final class PlayerCompoundMaterialBoostRspOuterClass extends com.google.p
       public Builder addAllCompoundQueDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData> values) {
         if (compoundQueDataListBuilder_ == null) {
-          compoundQueDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          compoundQueDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               compoundQueDataList_, values);
         } else {
           compoundQueDataListBuilder_.addAllMessages(values);
@@ -969,7 +969,7 @@ public final class PlayerCompoundMaterialBoostRspOuterClass extends com.google.p
        */
       public Builder clearCompoundQueDataList() {
         if (compoundQueDataListBuilder_ == null) {
-          compoundQueDataList_ = emptyList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class);
+          compoundQueDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.class);
         } else {
           compoundQueDataListBuilder_.clear();
         }
@@ -1065,11 +1065,11 @@ public final class PlayerCompoundMaterialBoostRspOuterClass extends com.google.p
         return compoundQueDataListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> takeItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> takeItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureTakeItemListIsMutable() {
         if (!takeItemList_.isModifiable()) {
-          takeItemList_ = makeMutableCopy(takeItemList_);
+          takeItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(takeItemList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1187,7 +1187,7 @@ public final class PlayerCompoundMaterialBoostRspOuterClass extends com.google.p
       public Builder addAllTakeItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (takeItemListBuilder_ == null) {
-          takeItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          takeItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               takeItemList_, values);
         } else {
           takeItemListBuilder_.addAllMessages(values);
@@ -1203,7 +1203,7 @@ public final class PlayerCompoundMaterialBoostRspOuterClass extends com.google.p
        */
       public Builder clearTakeItemList() {
         if (takeItemListBuilder_ == null) {
-          takeItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          takeItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           takeItemListBuilder_.clear();
         }

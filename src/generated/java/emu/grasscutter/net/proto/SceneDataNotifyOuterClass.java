@@ -135,8 +135,8 @@ public final class SceneDataNotifyOuterClass extends com.google.protobuf.Generat
     }
     private SceneDataNotify() {
       levelConfigNameList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      sceneTagIdList_ = emptyIntList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+      sceneTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -161,7 +161,7 @@ public final class SceneDataNotifyOuterClass extends com.google.protobuf.Generat
     public static final int LEVEL_CONFIG_NAME_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList levelConfigNameList_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
     /**
      * <code>repeated string level_config_name_list = 1;</code>
      * @return A list containing the levelConfigNameList.
@@ -196,9 +196,8 @@ public final class SceneDataNotifyOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int SCENE_TAG_ID_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList sceneTagIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList sceneTagIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 scene_tag_id_list = 2;</code>
      * @return A list containing the sceneTagIdList.
@@ -588,8 +587,8 @@ public final class SceneDataNotifyOuterClass extends com.google.protobuf.Generat
         super.clear();
         bitField0_ = 0;
         levelConfigNameList_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
-        sceneTagIdList_ = emptyIntList();
+            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        sceneTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         MapLayerInfo_ = null;
         if (MapLayerInfoBuilder_ != null) {
           MapLayerInfoBuilder_.dispose();
@@ -781,7 +780,7 @@ public final class SceneDataNotifyOuterClass extends com.google.protobuf.Generat
       private int bitField0_;
 
       private com.google.protobuf.LazyStringArrayList levelConfigNameList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
       private void ensureLevelConfigNameListIsMutable() {
         if (!levelConfigNameList_.isModifiable()) {
           levelConfigNameList_ = new com.google.protobuf.LazyStringArrayList(levelConfigNameList_);
@@ -870,7 +869,7 @@ public final class SceneDataNotifyOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearLevelConfigNameList() {
         levelConfigNameList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000004);;
         onChanged();
         return this;
@@ -891,10 +890,10 @@ public final class SceneDataNotifyOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList sceneTagIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList sceneTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSceneTagIdListIsMutable(int capacity) {
         if (!sceneTagIdList_.isModifiable()) {
-          sceneTagIdList_ = makeMutableCopy(sceneTagIdList_, capacity);
+          sceneTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(sceneTagIdList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -969,7 +968,7 @@ public final class SceneDataNotifyOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearSceneTagIdList() {
-        sceneTagIdList_ = emptyIntList();
+        sceneTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

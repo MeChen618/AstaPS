@@ -82,7 +82,7 @@ public final class BeyondChipAchievementTrialConfigOuterClass extends com.google
       super(builder);
     }
     private BeyondChipAchievementTrialConfig() {
-      oINEFFLCAAO_ = emptyList(emu.grasscutter.net.proto.BeyondChipNormalAchievementTrialConfigOuterClass.BeyondChipNormalAchievementTrialConfig.class);
+      oINEFFLCAAO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondChipNormalAchievementTrialConfigOuterClass.BeyondChipNormalAchievementTrialConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class BeyondChipAchievementTrialConfigOuterClass extends com.google
     }
 
     public static final int OINEFFLCAAO_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondChipNormalAchievementTrialConfigOuterClass.BeyondChipNormalAchievementTrialConfig> oINEFFLCAAO_ =
-        emptyList(emu.grasscutter.net.proto.BeyondChipNormalAchievementTrialConfigOuterClass.BeyondChipNormalAchievementTrialConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondChipNormalAchievementTrialConfigOuterClass.BeyondChipNormalAchievementTrialConfig> oINEFFLCAAO_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondChipNormalAchievementTrialConfigOuterClass.BeyondChipNormalAchievementTrialConfig.class);
     /**
      * <code>repeated .BeyondChipNormalAchievementTrialConfig OINEFFLCAAO = 2;</code>
      */
@@ -380,7 +380,7 @@ public final class BeyondChipAchievementTrialConfigOuterClass extends com.google
         bitField0_ = 0;
         fLIAFNNNDNN_ = false;
         if (oINEFFLCAAOBuilder_ == null) {
-          oINEFFLCAAO_ = emptyList(emu.grasscutter.net.proto.BeyondChipNormalAchievementTrialConfigOuterClass.BeyondChipNormalAchievementTrialConfig.class);
+          oINEFFLCAAO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondChipNormalAchievementTrialConfigOuterClass.BeyondChipNormalAchievementTrialConfig.class);
         } else {
           oINEFFLCAAO_ = null;
           oINEFFLCAAOBuilder_.clear();
@@ -429,7 +429,7 @@ public final class BeyondChipAchievementTrialConfigOuterClass extends com.google
           oINEFFLCAAO_.makeImmutable();
           result.oINEFFLCAAO_ = oINEFFLCAAO_;
         } else {
-          result.oINEFFLCAAO_ = oINEFFLCAAOBuilder_.buildProtobufList();
+          result.oINEFFLCAAO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(oINEFFLCAAOBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -570,11 +570,11 @@ public final class BeyondChipAchievementTrialConfigOuterClass extends com.google
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondChipNormalAchievementTrialConfigOuterClass.BeyondChipNormalAchievementTrialConfig> oINEFFLCAAO_ =
-          emptyList(emu.grasscutter.net.proto.BeyondChipNormalAchievementTrialConfigOuterClass.BeyondChipNormalAchievementTrialConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondChipNormalAchievementTrialConfigOuterClass.BeyondChipNormalAchievementTrialConfig> oINEFFLCAAO_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondChipNormalAchievementTrialConfigOuterClass.BeyondChipNormalAchievementTrialConfig.class);
       private void ensureOINEFFLCAAOIsMutable() {
         if (!oINEFFLCAAO_.isModifiable()) {
-          oINEFFLCAAO_ = makeMutableCopy(oINEFFLCAAO_);
+          oINEFFLCAAO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oINEFFLCAAO_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -692,7 +692,7 @@ public final class BeyondChipAchievementTrialConfigOuterClass extends com.google
       public Builder addAllOINEFFLCAAO(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondChipNormalAchievementTrialConfigOuterClass.BeyondChipNormalAchievementTrialConfig> values) {
         if (oINEFFLCAAOBuilder_ == null) {
-          oINEFFLCAAO_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          oINEFFLCAAO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               oINEFFLCAAO_, values);
         } else {
           oINEFFLCAAOBuilder_.addAllMessages(values);
@@ -708,7 +708,7 @@ public final class BeyondChipAchievementTrialConfigOuterClass extends com.google
        */
       public Builder clearOINEFFLCAAO() {
         if (oINEFFLCAAOBuilder_ == null) {
-          oINEFFLCAAO_ = emptyList(emu.grasscutter.net.proto.BeyondChipNormalAchievementTrialConfigOuterClass.BeyondChipNormalAchievementTrialConfig.class);
+          oINEFFLCAAO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondChipNormalAchievementTrialConfigOuterClass.BeyondChipNormalAchievementTrialConfig.class);
         } else {
           oINEFFLCAAOBuilder_.clear();
         }

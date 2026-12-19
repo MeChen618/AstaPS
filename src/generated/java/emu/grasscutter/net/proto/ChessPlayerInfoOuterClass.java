@@ -112,7 +112,7 @@ public final class ChessPlayerInfoOuterClass extends com.google.protobuf.Generat
       super(builder);
     }
     private ChessPlayerInfo() {
-      candidateCardInfoList_ = emptyList(emu.grasscutter.net.proto.ChessNormalCardInfoOuterClass.ChessNormalCardInfo.class);
+      candidateCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChessNormalCardInfoOuterClass.ChessNormalCardInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -179,8 +179,8 @@ public final class ChessPlayerInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int CANDIDATE_CARD_INFO_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChessNormalCardInfoOuterClass.ChessNormalCardInfo> candidateCardInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ChessNormalCardInfoOuterClass.ChessNormalCardInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChessNormalCardInfoOuterClass.ChessNormalCardInfo> candidateCardInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChessNormalCardInfoOuterClass.ChessNormalCardInfo.class);
     /**
      * <code>repeated .ChessNormalCardInfo candidate_card_info_list = 5;</code>
      */
@@ -522,7 +522,7 @@ public final class ChessPlayerInfoOuterClass extends com.google.protobuf.Generat
         pCELLCMGNBN_ = 0;
         oLIDKJLNNKM_ = 0;
         if (candidateCardInfoListBuilder_ == null) {
-          candidateCardInfoList_ = emptyList(emu.grasscutter.net.proto.ChessNormalCardInfoOuterClass.ChessNormalCardInfo.class);
+          candidateCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChessNormalCardInfoOuterClass.ChessNormalCardInfo.class);
         } else {
           candidateCardInfoList_ = null;
           candidateCardInfoListBuilder_.clear();
@@ -585,7 +585,7 @@ public final class ChessPlayerInfoOuterClass extends com.google.protobuf.Generat
           candidateCardInfoList_.makeImmutable();
           result.candidateCardInfoList_ = candidateCardInfoList_;
         } else {
-          result.candidateCardInfoList_ = candidateCardInfoListBuilder_.buildProtobufList();
+          result.candidateCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(candidateCardInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -870,11 +870,11 @@ public final class ChessPlayerInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ChessNormalCardInfoOuterClass.ChessNormalCardInfo> candidateCardInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ChessNormalCardInfoOuterClass.ChessNormalCardInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ChessNormalCardInfoOuterClass.ChessNormalCardInfo> candidateCardInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChessNormalCardInfoOuterClass.ChessNormalCardInfo.class);
       private void ensureCandidateCardInfoListIsMutable() {
         if (!candidateCardInfoList_.isModifiable()) {
-          candidateCardInfoList_ = makeMutableCopy(candidateCardInfoList_);
+          candidateCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(candidateCardInfoList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -992,7 +992,7 @@ public final class ChessPlayerInfoOuterClass extends com.google.protobuf.Generat
       public Builder addAllCandidateCardInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ChessNormalCardInfoOuterClass.ChessNormalCardInfo> values) {
         if (candidateCardInfoListBuilder_ == null) {
-          candidateCardInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          candidateCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               candidateCardInfoList_, values);
         } else {
           candidateCardInfoListBuilder_.addAllMessages(values);
@@ -1008,7 +1008,7 @@ public final class ChessPlayerInfoOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearCandidateCardInfoList() {
         if (candidateCardInfoListBuilder_ == null) {
-          candidateCardInfoList_ = emptyList(emu.grasscutter.net.proto.ChessNormalCardInfoOuterClass.ChessNormalCardInfo.class);
+          candidateCardInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ChessNormalCardInfoOuterClass.ChessNormalCardInfo.class);
         } else {
           candidateCardInfoListBuilder_.clear();
         }

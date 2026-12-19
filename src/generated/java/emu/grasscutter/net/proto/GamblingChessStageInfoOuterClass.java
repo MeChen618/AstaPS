@@ -82,7 +82,7 @@ public final class GamblingChessStageInfoOuterClass extends com.google.protobuf.
       super(builder);
     }
     private GamblingChessStageInfo() {
-      gameInfoList_ = emptyList(emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo.class);
+      gameInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class GamblingChessStageInfoOuterClass extends com.google.protobuf.
     }
 
     public static final int GAME_INFO_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo> gameInfoList_ =
-        emptyList(emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo> gameInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo.class);
     /**
      * <code>repeated .GamblingChessGameInfo game_info_list = 9;</code>
      */
@@ -379,7 +379,7 @@ public final class GamblingChessStageInfoOuterClass extends com.google.protobuf.
         bitField0_ = 0;
         stageId_ = 0;
         if (gameInfoListBuilder_ == null) {
-          gameInfoList_ = emptyList(emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo.class);
+          gameInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo.class);
         } else {
           gameInfoList_ = null;
           gameInfoListBuilder_.clear();
@@ -428,7 +428,7 @@ public final class GamblingChessStageInfoOuterClass extends com.google.protobuf.
           gameInfoList_.makeImmutable();
           result.gameInfoList_ = gameInfoList_;
         } else {
-          result.gameInfoList_ = gameInfoListBuilder_.buildProtobufList();
+          result.gameInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gameInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -569,11 +569,11 @@ public final class GamblingChessStageInfoOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo> gameInfoList_ =
-          emptyList(emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo> gameInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo.class);
       private void ensureGameInfoListIsMutable() {
         if (!gameInfoList_.isModifiable()) {
-          gameInfoList_ = makeMutableCopy(gameInfoList_);
+          gameInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gameInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -691,7 +691,7 @@ public final class GamblingChessStageInfoOuterClass extends com.google.protobuf.
       public Builder addAllGameInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo> values) {
         if (gameInfoListBuilder_ == null) {
-          gameInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          gameInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               gameInfoList_, values);
         } else {
           gameInfoListBuilder_.addAllMessages(values);
@@ -707,7 +707,7 @@ public final class GamblingChessStageInfoOuterClass extends com.google.protobuf.
        */
       public Builder clearGameInfoList() {
         if (gameInfoListBuilder_ == null) {
-          gameInfoList_ = emptyList(emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo.class);
+          gameInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo.class);
         } else {
           gameInfoListBuilder_.clear();
         }

@@ -150,7 +150,7 @@ public final class BeyondLocalLevelObjectiveConfigDataOuterClass extends com.goo
       super(builder);
     }
     private BeyondLocalLevelObjectiveConfigData() {
-      rewardDlcMapDataList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalLevelObjectiveConfigDataOuterClass.BeyondLocalLevelObjectiveConfigData.RewardDlcMapDataEntry.class);
+      rewardDlcMapDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalLevelObjectiveConfigDataOuterClass.BeyondLocalLevelObjectiveConfigData.RewardDlcMapDataEntry.class);
       refreshType_ = 0;
       desc_ = "";
     }
@@ -721,8 +721,8 @@ public final class BeyondLocalLevelObjectiveConfigDataOuterClass extends com.goo
     }
 
     public static final int REWARD_DLC_MAP_DATA_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalLevelObjectiveConfigDataOuterClass.BeyondLocalLevelObjectiveConfigData.RewardDlcMapDataEntry> rewardDlcMapDataList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalLevelObjectiveConfigDataOuterClass.BeyondLocalLevelObjectiveConfigData.RewardDlcMapDataEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalLevelObjectiveConfigDataOuterClass.BeyondLocalLevelObjectiveConfigData.RewardDlcMapDataEntry> rewardDlcMapDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalLevelObjectiveConfigDataOuterClass.BeyondLocalLevelObjectiveConfigData.RewardDlcMapDataEntry.class);
     /**
      * <code>repeated .BeyondLocalLevelObjectiveConfigData.RewardDlcMapDataEntry reward_dlc_map_data_list = 4;</code>
      */
@@ -1210,7 +1210,7 @@ public final class BeyondLocalLevelObjectiveConfigDataOuterClass extends com.goo
         nFOFNIPCANM_ = 0;
         totalProgress_ = 0;
         if (rewardDlcMapDataListBuilder_ == null) {
-          rewardDlcMapDataList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalLevelObjectiveConfigDataOuterClass.BeyondLocalLevelObjectiveConfigData.RewardDlcMapDataEntry.class);
+          rewardDlcMapDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalLevelObjectiveConfigDataOuterClass.BeyondLocalLevelObjectiveConfigData.RewardDlcMapDataEntry.class);
         } else {
           rewardDlcMapDataList_ = null;
           rewardDlcMapDataListBuilder_.clear();
@@ -1283,7 +1283,7 @@ public final class BeyondLocalLevelObjectiveConfigDataOuterClass extends com.goo
           rewardDlcMapDataList_.makeImmutable();
           result.rewardDlcMapDataList_ = rewardDlcMapDataList_;
         } else {
-          result.rewardDlcMapDataList_ = rewardDlcMapDataListBuilder_.buildProtobufList();
+          result.rewardDlcMapDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rewardDlcMapDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -1573,11 +1573,11 @@ public final class BeyondLocalLevelObjectiveConfigDataOuterClass extends com.goo
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalLevelObjectiveConfigDataOuterClass.BeyondLocalLevelObjectiveConfigData.RewardDlcMapDataEntry> rewardDlcMapDataList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalLevelObjectiveConfigDataOuterClass.BeyondLocalLevelObjectiveConfigData.RewardDlcMapDataEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalLevelObjectiveConfigDataOuterClass.BeyondLocalLevelObjectiveConfigData.RewardDlcMapDataEntry> rewardDlcMapDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalLevelObjectiveConfigDataOuterClass.BeyondLocalLevelObjectiveConfigData.RewardDlcMapDataEntry.class);
       private void ensureRewardDlcMapDataListIsMutable() {
         if (!rewardDlcMapDataList_.isModifiable()) {
-          rewardDlcMapDataList_ = makeMutableCopy(rewardDlcMapDataList_);
+          rewardDlcMapDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(rewardDlcMapDataList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1695,7 +1695,7 @@ public final class BeyondLocalLevelObjectiveConfigDataOuterClass extends com.goo
       public Builder addAllRewardDlcMapDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalLevelObjectiveConfigDataOuterClass.BeyondLocalLevelObjectiveConfigData.RewardDlcMapDataEntry> values) {
         if (rewardDlcMapDataListBuilder_ == null) {
-          rewardDlcMapDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          rewardDlcMapDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               rewardDlcMapDataList_, values);
         } else {
           rewardDlcMapDataListBuilder_.addAllMessages(values);
@@ -1711,7 +1711,7 @@ public final class BeyondLocalLevelObjectiveConfigDataOuterClass extends com.goo
        */
       public Builder clearRewardDlcMapDataList() {
         if (rewardDlcMapDataListBuilder_ == null) {
-          rewardDlcMapDataList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalLevelObjectiveConfigDataOuterClass.BeyondLocalLevelObjectiveConfigData.RewardDlcMapDataEntry.class);
+          rewardDlcMapDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalLevelObjectiveConfigDataOuterClass.BeyondLocalLevelObjectiveConfigData.RewardDlcMapDataEntry.class);
         } else {
           rewardDlcMapDataListBuilder_.clear();
         }

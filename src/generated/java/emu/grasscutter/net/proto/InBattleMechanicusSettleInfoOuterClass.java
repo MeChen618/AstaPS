@@ -118,7 +118,7 @@ public final class InBattleMechanicusSettleInfoOuterClass extends com.google.pro
       super(builder);
     }
     private InBattleMechanicusSettleInfo() {
-      watcherList_ = emptyList(emu.grasscutter.net.proto.MultistageSettleWatcherInfoOuterClass.MultistageSettleWatcherInfo.class);
+      watcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MultistageSettleWatcherInfoOuterClass.MultistageSettleWatcherInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -141,8 +141,8 @@ public final class InBattleMechanicusSettleInfoOuterClass extends com.google.pro
 
     private int bitField0_;
     public static final int WATCHER_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MultistageSettleWatcherInfoOuterClass.MultistageSettleWatcherInfo> watcherList_ =
-        emptyList(emu.grasscutter.net.proto.MultistageSettleWatcherInfoOuterClass.MultistageSettleWatcherInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MultistageSettleWatcherInfoOuterClass.MultistageSettleWatcherInfo> watcherList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MultistageSettleWatcherInfoOuterClass.MultistageSettleWatcherInfo.class);
     /**
      * <code>repeated .MultistageSettleWatcherInfo watcher_list = 1;</code>
      */
@@ -548,7 +548,7 @@ public final class InBattleMechanicusSettleInfoOuterClass extends com.google.pro
         super.clear();
         bitField0_ = 0;
         if (watcherListBuilder_ == null) {
-          watcherList_ = emptyList(emu.grasscutter.net.proto.MultistageSettleWatcherInfoOuterClass.MultistageSettleWatcherInfo.class);
+          watcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MultistageSettleWatcherInfoOuterClass.MultistageSettleWatcherInfo.class);
         } else {
           watcherList_ = null;
           watcherListBuilder_.clear();
@@ -600,7 +600,7 @@ public final class InBattleMechanicusSettleInfoOuterClass extends com.google.pro
           watcherList_.makeImmutable();
           result.watcherList_ = watcherList_;
         } else {
-          result.watcherList_ = watcherListBuilder_.buildProtobufList();
+          result.watcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(watcherListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -785,11 +785,11 @@ public final class InBattleMechanicusSettleInfoOuterClass extends com.google.pro
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MultistageSettleWatcherInfoOuterClass.MultistageSettleWatcherInfo> watcherList_ =
-          emptyList(emu.grasscutter.net.proto.MultistageSettleWatcherInfoOuterClass.MultistageSettleWatcherInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MultistageSettleWatcherInfoOuterClass.MultistageSettleWatcherInfo> watcherList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MultistageSettleWatcherInfoOuterClass.MultistageSettleWatcherInfo.class);
       private void ensureWatcherListIsMutable() {
         if (!watcherList_.isModifiable()) {
-          watcherList_ = makeMutableCopy(watcherList_);
+          watcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(watcherList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -907,7 +907,7 @@ public final class InBattleMechanicusSettleInfoOuterClass extends com.google.pro
       public Builder addAllWatcherList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MultistageSettleWatcherInfoOuterClass.MultistageSettleWatcherInfo> values) {
         if (watcherListBuilder_ == null) {
-          watcherList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          watcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               watcherList_, values);
         } else {
           watcherListBuilder_.addAllMessages(values);
@@ -923,7 +923,7 @@ public final class InBattleMechanicusSettleInfoOuterClass extends com.google.pro
        */
       public Builder clearWatcherList() {
         if (watcherListBuilder_ == null) {
-          watcherList_ = emptyList(emu.grasscutter.net.proto.MultistageSettleWatcherInfoOuterClass.MultistageSettleWatcherInfo.class);
+          watcherList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MultistageSettleWatcherInfoOuterClass.MultistageSettleWatcherInfo.class);
         } else {
           watcherListBuilder_.clear();
         }

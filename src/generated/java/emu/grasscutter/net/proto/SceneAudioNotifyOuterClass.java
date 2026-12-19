@@ -138,10 +138,10 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private SceneAudioNotify() {
-      param1_ = emptyIntList();
+      param1_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       param3_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      param2_ = emptyFloatList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+      param2_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
       businessType_ = 0;
     }
 
@@ -282,9 +282,8 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
 
     private int bitField0_;
     public static final int PARAM1_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList param1_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList param1_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 param1 = 2;</code>
      * @return A list containing the param1.
@@ -336,7 +335,7 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
     public static final int PARAM3_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList param3_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
     /**
      * <code>repeated string param3 = 8;</code>
      * @return A list containing the param3.
@@ -371,9 +370,8 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int PARAM2_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.FloatList param2_ =
-        emptyFloatList();
+    private emu.grasscutter.tools.protocol.SerializableFloatList param2_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
     /**
      * <code>repeated float param2 = 10;</code>
      * @return A list containing the param2.
@@ -707,12 +705,12 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        param1_ = emptyIntList();
+        param1_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         sourceUid_ = 0;
         type_ = 0;
         param3_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
-        param2_ = emptyFloatList();
+            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        param2_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
         businessType_ = 0;
         return this;
       }
@@ -923,10 +921,10 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList param1_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList param1_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureParam1IsMutable(int capacity) {
         if (!param1_.isModifiable()) {
-          param1_ = makeMutableCopy(param1_, capacity);
+          param1_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(param1_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -1001,7 +999,7 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearParam1() {
-        param1_ = emptyIntList();
+        param1_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -1072,7 +1070,7 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
       }
 
       private com.google.protobuf.LazyStringArrayList param3_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
       private void ensureParam3IsMutable() {
         if (!param3_.isModifiable()) {
           param3_ = new com.google.protobuf.LazyStringArrayList(param3_);
@@ -1161,7 +1159,7 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearParam3() {
         param3_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000008);;
         onChanged();
         return this;
@@ -1182,10 +1180,10 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.FloatList param2_ = emptyFloatList();
+      private emu.grasscutter.tools.protocol.SerializableFloatList param2_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
       private void ensureParam2IsMutable(int capacity) {
         if (!param2_.isModifiable()) {
-          param2_ = makeMutableCopy(param2_, capacity);
+          param2_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(param2_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1260,7 +1258,7 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearParam2() {
-        param2_ = emptyFloatList();
+        param2_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;

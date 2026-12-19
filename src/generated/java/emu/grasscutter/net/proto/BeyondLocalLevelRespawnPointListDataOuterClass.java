@@ -76,7 +76,7 @@ public final class BeyondLocalLevelRespawnPointListDataOuterClass extends com.go
       super(builder);
     }
     private BeyondLocalLevelRespawnPointListData() {
-      lGOLHIJNOMB_ = emptyList(emu.grasscutter.net.proto.BeyondLocalRevivePointConfigDataOuterClass.BeyondLocalRevivePointConfigData.class);
+      lGOLHIJNOMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRevivePointConfigDataOuterClass.BeyondLocalRevivePointConfigData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalLevelRespawnPointListDataOuterClass extends com.go
 
     private int bitField0_;
     public static final int LGOLHIJNOMB_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalRevivePointConfigDataOuterClass.BeyondLocalRevivePointConfigData> lGOLHIJNOMB_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalRevivePointConfigDataOuterClass.BeyondLocalRevivePointConfigData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalRevivePointConfigDataOuterClass.BeyondLocalRevivePointConfigData> lGOLHIJNOMB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRevivePointConfigDataOuterClass.BeyondLocalRevivePointConfigData.class);
     /**
      * <code>repeated .BeyondLocalRevivePointConfigData LGOLHIJNOMB = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalLevelRespawnPointListDataOuterClass extends com.go
         super.clear();
         bitField0_ = 0;
         if (lGOLHIJNOMBBuilder_ == null) {
-          lGOLHIJNOMB_ = emptyList(emu.grasscutter.net.proto.BeyondLocalRevivePointConfigDataOuterClass.BeyondLocalRevivePointConfigData.class);
+          lGOLHIJNOMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRevivePointConfigDataOuterClass.BeyondLocalRevivePointConfigData.class);
         } else {
           lGOLHIJNOMB_ = null;
           lGOLHIJNOMBBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalLevelRespawnPointListDataOuterClass extends com.go
           lGOLHIJNOMB_.makeImmutable();
           result.lGOLHIJNOMB_ = lGOLHIJNOMB_;
         } else {
-          result.lGOLHIJNOMB_ = lGOLHIJNOMBBuilder_.buildProtobufList();
+          result.lGOLHIJNOMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lGOLHIJNOMBBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalLevelRespawnPointListDataOuterClass extends com.go
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalRevivePointConfigDataOuterClass.BeyondLocalRevivePointConfigData> lGOLHIJNOMB_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalRevivePointConfigDataOuterClass.BeyondLocalRevivePointConfigData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalRevivePointConfigDataOuterClass.BeyondLocalRevivePointConfigData> lGOLHIJNOMB_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRevivePointConfigDataOuterClass.BeyondLocalRevivePointConfigData.class);
       private void ensureLGOLHIJNOMBIsMutable() {
         if (!lGOLHIJNOMB_.isModifiable()) {
-          lGOLHIJNOMB_ = makeMutableCopy(lGOLHIJNOMB_);
+          lGOLHIJNOMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lGOLHIJNOMB_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalLevelRespawnPointListDataOuterClass extends com.go
       public Builder addAllLGOLHIJNOMB(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalRevivePointConfigDataOuterClass.BeyondLocalRevivePointConfigData> values) {
         if (lGOLHIJNOMBBuilder_ == null) {
-          lGOLHIJNOMB_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          lGOLHIJNOMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               lGOLHIJNOMB_, values);
         } else {
           lGOLHIJNOMBBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalLevelRespawnPointListDataOuterClass extends com.go
        */
       public Builder clearLGOLHIJNOMB() {
         if (lGOLHIJNOMBBuilder_ == null) {
-          lGOLHIJNOMB_ = emptyList(emu.grasscutter.net.proto.BeyondLocalRevivePointConfigDataOuterClass.BeyondLocalRevivePointConfigData.class);
+          lGOLHIJNOMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRevivePointConfigDataOuterClass.BeyondLocalRevivePointConfigData.class);
         } else {
           lGOLHIJNOMBBuilder_.clear();
         }

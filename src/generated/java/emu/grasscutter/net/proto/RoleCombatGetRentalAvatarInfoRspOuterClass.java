@@ -109,8 +109,8 @@ public final class RoleCombatGetRentalAvatarInfoRspOuterClass extends com.google
       super(builder);
     }
     private RoleCombatGetRentalAvatarInfoRsp() {
-      rentAvatarIdList_ = emptyIntList();
-      showAvatarInfoList_ = emptyList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.class);
+      rentAvatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -144,9 +144,8 @@ public final class RoleCombatGetRentalAvatarInfoRspOuterClass extends com.google
     }
 
     public static final int RENT_AVATAR_ID_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList rentAvatarIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList rentAvatarIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 rent_avatar_id_list = 8;</code>
      * @return A list containing the rentAvatarIdList.
@@ -174,8 +173,8 @@ public final class RoleCombatGetRentalAvatarInfoRspOuterClass extends com.google
     private int rentAvatarIdListMemoizedSerializedSize = -1;
 
     public static final int SHOW_AVATAR_INFO_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> showAvatarInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> showAvatarInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.class);
     /**
      * <code>repeated .ShowAvatarInfo show_avatar_info_list = 9;</code>
      */
@@ -491,9 +490,9 @@ public final class RoleCombatGetRentalAvatarInfoRspOuterClass extends com.google
         super.clear();
         bitField0_ = 0;
         retcode_ = 0;
-        rentAvatarIdList_ = emptyIntList();
+        rentAvatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (showAvatarInfoListBuilder_ == null) {
-          showAvatarInfoList_ = emptyList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.class);
+          showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.class);
         } else {
           showAvatarInfoList_ = null;
           showAvatarInfoListBuilder_.clear();
@@ -547,7 +546,7 @@ public final class RoleCombatGetRentalAvatarInfoRspOuterClass extends com.google
           showAvatarInfoList_.makeImmutable();
           result.showAvatarInfoList_ = showAvatarInfoList_;
         } else {
-          result.showAvatarInfoList_ = showAvatarInfoListBuilder_.buildProtobufList();
+          result.showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(showAvatarInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -728,10 +727,10 @@ public final class RoleCombatGetRentalAvatarInfoRspOuterClass extends com.google
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList rentAvatarIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList rentAvatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureRentAvatarIdListIsMutable(int capacity) {
         if (!rentAvatarIdList_.isModifiable()) {
-          rentAvatarIdList_ = makeMutableCopy(rentAvatarIdList_, capacity);
+          rentAvatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(rentAvatarIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -806,17 +805,17 @@ public final class RoleCombatGetRentalAvatarInfoRspOuterClass extends com.google
        * @return This builder for chaining.
        */
       public Builder clearRentAvatarIdList() {
-        rentAvatarIdList_ = emptyIntList();
+        rentAvatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> showAvatarInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> showAvatarInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.class);
       private void ensureShowAvatarInfoListIsMutable() {
         if (!showAvatarInfoList_.isModifiable()) {
-          showAvatarInfoList_ = makeMutableCopy(showAvatarInfoList_);
+          showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(showAvatarInfoList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -934,7 +933,7 @@ public final class RoleCombatGetRentalAvatarInfoRspOuterClass extends com.google
       public Builder addAllShowAvatarInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> values) {
         if (showAvatarInfoListBuilder_ == null) {
-          showAvatarInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               showAvatarInfoList_, values);
         } else {
           showAvatarInfoListBuilder_.addAllMessages(values);
@@ -950,7 +949,7 @@ public final class RoleCombatGetRentalAvatarInfoRspOuterClass extends com.google
        */
       public Builder clearShowAvatarInfoList() {
         if (showAvatarInfoListBuilder_ == null) {
-          showAvatarInfoList_ = emptyList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.class);
+          showAvatarInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.class);
         } else {
           showAvatarInfoListBuilder_.clear();
         }

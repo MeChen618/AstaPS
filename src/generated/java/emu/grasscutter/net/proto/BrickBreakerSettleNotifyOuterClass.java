@@ -171,8 +171,8 @@ public final class BrickBreakerSettleNotifyOuterClass extends com.google.protobu
     }
     private BrickBreakerSettleNotify() {
       reason_ = 0;
-      updateSkillList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
-      eMHJPLOAMGK_ = emptyIntList();
+      updateSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      eMHJPLOAMGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -436,8 +436,8 @@ public final class BrickBreakerSettleNotifyOuterClass extends com.google.protobu
     }
 
     public static final int UPDATE_SKILL_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> updateSkillList_ =
-        emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> updateSkillList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     /**
      * <code>repeated .Uint32Pair update_skill_list = 10;</code>
      */
@@ -487,9 +487,8 @@ public final class BrickBreakerSettleNotifyOuterClass extends com.google.protobu
     }
 
     public static final int EMHJPLOAMGK_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList eMHJPLOAMGK_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList eMHJPLOAMGK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 EMHJPLOAMGK = 11;</code>
      * @return A list containing the eMHJPLOAMGK.
@@ -921,13 +920,13 @@ public final class BrickBreakerSettleNotifyOuterClass extends com.google.protobu
         levelId_ = 0;
         isDungeon_ = false;
         if (updateSkillListBuilder_ == null) {
-          updateSkillList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          updateSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           updateSkillList_ = null;
           updateSkillListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000200);;
-        eMHJPLOAMGK_ = emptyIntList();
+        eMHJPLOAMGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         jPMCEDDPEBC_ = 0;
         TimeScore_ = 0;
         lCCGHCMHGOD_ = 0;
@@ -1006,7 +1005,7 @@ public final class BrickBreakerSettleNotifyOuterClass extends com.google.protobu
           updateSkillList_.makeImmutable();
           result.updateSkillList_ = updateSkillList_;
         } else {
-          result.updateSkillList_ = updateSkillListBuilder_.buildProtobufList();
+          result.updateSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(updateSkillListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
@@ -1555,11 +1554,11 @@ public final class BrickBreakerSettleNotifyOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> updateSkillList_ =
-          emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> updateSkillList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       private void ensureUpdateSkillListIsMutable() {
         if (!updateSkillList_.isModifiable()) {
-          updateSkillList_ = makeMutableCopy(updateSkillList_);
+          updateSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(updateSkillList_);
         }
         bitField0_ |= 0x00000200;
       }
@@ -1677,7 +1676,7 @@ public final class BrickBreakerSettleNotifyOuterClass extends com.google.protobu
       public Builder addAllUpdateSkillList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
         if (updateSkillListBuilder_ == null) {
-          updateSkillList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          updateSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               updateSkillList_, values);
         } else {
           updateSkillListBuilder_.addAllMessages(values);
@@ -1693,7 +1692,7 @@ public final class BrickBreakerSettleNotifyOuterClass extends com.google.protobu
        */
       public Builder clearUpdateSkillList() {
         if (updateSkillListBuilder_ == null) {
-          updateSkillList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          updateSkillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           updateSkillListBuilder_.clear();
         }
@@ -1789,10 +1788,10 @@ public final class BrickBreakerSettleNotifyOuterClass extends com.google.protobu
         return updateSkillListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList eMHJPLOAMGK_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList eMHJPLOAMGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEMHJPLOAMGKIsMutable(int capacity) {
         if (!eMHJPLOAMGK_.isModifiable()) {
-          eMHJPLOAMGK_ = makeMutableCopy(eMHJPLOAMGK_, capacity);
+          eMHJPLOAMGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eMHJPLOAMGK_, capacity);
         }
         bitField0_ |= 0x00000400;
       }
@@ -1867,7 +1866,7 @@ public final class BrickBreakerSettleNotifyOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearEMHJPLOAMGK() {
-        eMHJPLOAMGK_ = emptyIntList();
+        eMHJPLOAMGK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;

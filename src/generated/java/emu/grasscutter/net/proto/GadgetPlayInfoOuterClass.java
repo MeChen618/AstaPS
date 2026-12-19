@@ -116,7 +116,7 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
       super(builder);
     }
     private GadgetPlayInfo() {
-      progressStageList_ = emptyIntList();
+      progressStageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -201,9 +201,8 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
     }
 
     public static final int PROGRESS_STAGE_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList progressStageList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList progressStageList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 progress_stage_list = 3;</code>
      * @return A list containing the progressStageList.
@@ -595,7 +594,7 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
         bitField0_ = 0;
         playType_ = 0;
         duration_ = 0;
-        progressStageList_ = emptyIntList();
+        progressStageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         startCd_ = 0;
         startTime_ = 0;
         progress_ = 0;
@@ -892,10 +891,10 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList progressStageList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList progressStageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureProgressStageListIsMutable(int capacity) {
         if (!progressStageList_.isModifiable()) {
-          progressStageList_ = makeMutableCopy(progressStageList_, capacity);
+          progressStageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(progressStageList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -970,7 +969,7 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearProgressStageList() {
-        progressStageList_ = emptyIntList();
+        progressStageList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

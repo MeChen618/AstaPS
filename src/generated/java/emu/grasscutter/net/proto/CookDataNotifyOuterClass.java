@@ -86,7 +86,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
       super(builder);
     }
     private CookDataNotify() {
-      recipeDataList_ = emptyList(emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.class);
+      recipeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,8 +109,8 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
 
     private int bitField0_;
     public static final int RECIPE_DATA_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData> recipeDataList_ =
-        emptyList(emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData> recipeDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.class);
     /**
      * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
      */
@@ -386,7 +386,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
         super.clear();
         bitField0_ = 0;
         if (recipeDataListBuilder_ == null) {
-          recipeDataList_ = emptyList(emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.class);
+          recipeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.class);
         } else {
           recipeDataList_ = null;
           recipeDataListBuilder_.clear();
@@ -432,7 +432,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
           recipeDataList_.makeImmutable();
           result.recipeDataList_ = recipeDataList_;
         } else {
-          result.recipeDataList_ = recipeDataListBuilder_.buildProtobufList();
+          result.recipeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recipeDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -545,11 +545,11 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData> recipeDataList_ =
-          emptyList(emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData> recipeDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.class);
       private void ensureRecipeDataListIsMutable() {
         if (!recipeDataList_.isModifiable()) {
-          recipeDataList_ = makeMutableCopy(recipeDataList_);
+          recipeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(recipeDataList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -667,7 +667,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
       public Builder addAllRecipeDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData> values) {
         if (recipeDataListBuilder_ == null) {
-          recipeDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          recipeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               recipeDataList_, values);
         } else {
           recipeDataListBuilder_.addAllMessages(values);
@@ -683,7 +683,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
        */
       public Builder clearRecipeDataList() {
         if (recipeDataListBuilder_ == null) {
-          recipeDataList_ = emptyList(emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.class);
+          recipeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.class);
         } else {
           recipeDataListBuilder_.clear();
         }

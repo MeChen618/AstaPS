@@ -82,7 +82,7 @@ public final class BeyondLocalMonsterPatrolRouteBehaviourDataOuterClass extends 
       super(builder);
     }
     private BeyondLocalMonsterPatrolRouteBehaviourData() {
-      dDBPHFLEMMB_ = emptyList(emu.grasscutter.net.proto.BeyondLocalMonsterPatrolRouteDataOuterClass.BeyondLocalMonsterPatrolRouteData.class);
+      dDBPHFLEMMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMonsterPatrolRouteDataOuterClass.BeyondLocalMonsterPatrolRouteData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class BeyondLocalMonsterPatrolRouteBehaviourDataOuterClass extends 
     }
 
     public static final int DDBPHFLEMMB_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalMonsterPatrolRouteDataOuterClass.BeyondLocalMonsterPatrolRouteData> dDBPHFLEMMB_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalMonsterPatrolRouteDataOuterClass.BeyondLocalMonsterPatrolRouteData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalMonsterPatrolRouteDataOuterClass.BeyondLocalMonsterPatrolRouteData> dDBPHFLEMMB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMonsterPatrolRouteDataOuterClass.BeyondLocalMonsterPatrolRouteData.class);
     /**
      * <code>repeated .BeyondLocalMonsterPatrolRouteData DDBPHFLEMMB = 2;</code>
      */
@@ -379,7 +379,7 @@ public final class BeyondLocalMonsterPatrolRouteBehaviourDataOuterClass extends 
         bitField0_ = 0;
         initRouteId_ = 0;
         if (dDBPHFLEMMBBuilder_ == null) {
-          dDBPHFLEMMB_ = emptyList(emu.grasscutter.net.proto.BeyondLocalMonsterPatrolRouteDataOuterClass.BeyondLocalMonsterPatrolRouteData.class);
+          dDBPHFLEMMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMonsterPatrolRouteDataOuterClass.BeyondLocalMonsterPatrolRouteData.class);
         } else {
           dDBPHFLEMMB_ = null;
           dDBPHFLEMMBBuilder_.clear();
@@ -428,7 +428,7 @@ public final class BeyondLocalMonsterPatrolRouteBehaviourDataOuterClass extends 
           dDBPHFLEMMB_.makeImmutable();
           result.dDBPHFLEMMB_ = dDBPHFLEMMB_;
         } else {
-          result.dDBPHFLEMMB_ = dDBPHFLEMMBBuilder_.buildProtobufList();
+          result.dDBPHFLEMMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dDBPHFLEMMBBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -569,11 +569,11 @@ public final class BeyondLocalMonsterPatrolRouteBehaviourDataOuterClass extends 
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalMonsterPatrolRouteDataOuterClass.BeyondLocalMonsterPatrolRouteData> dDBPHFLEMMB_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalMonsterPatrolRouteDataOuterClass.BeyondLocalMonsterPatrolRouteData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalMonsterPatrolRouteDataOuterClass.BeyondLocalMonsterPatrolRouteData> dDBPHFLEMMB_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMonsterPatrolRouteDataOuterClass.BeyondLocalMonsterPatrolRouteData.class);
       private void ensureDDBPHFLEMMBIsMutable() {
         if (!dDBPHFLEMMB_.isModifiable()) {
-          dDBPHFLEMMB_ = makeMutableCopy(dDBPHFLEMMB_);
+          dDBPHFLEMMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dDBPHFLEMMB_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -691,7 +691,7 @@ public final class BeyondLocalMonsterPatrolRouteBehaviourDataOuterClass extends 
       public Builder addAllDDBPHFLEMMB(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalMonsterPatrolRouteDataOuterClass.BeyondLocalMonsterPatrolRouteData> values) {
         if (dDBPHFLEMMBBuilder_ == null) {
-          dDBPHFLEMMB_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dDBPHFLEMMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dDBPHFLEMMB_, values);
         } else {
           dDBPHFLEMMBBuilder_.addAllMessages(values);
@@ -707,7 +707,7 @@ public final class BeyondLocalMonsterPatrolRouteBehaviourDataOuterClass extends 
        */
       public Builder clearDDBPHFLEMMB() {
         if (dDBPHFLEMMBBuilder_ == null) {
-          dDBPHFLEMMB_ = emptyList(emu.grasscutter.net.proto.BeyondLocalMonsterPatrolRouteDataOuterClass.BeyondLocalMonsterPatrolRouteData.class);
+          dDBPHFLEMMB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMonsterPatrolRouteDataOuterClass.BeyondLocalMonsterPatrolRouteData.class);
         } else {
           dDBPHFLEMMBBuilder_.clear();
         }

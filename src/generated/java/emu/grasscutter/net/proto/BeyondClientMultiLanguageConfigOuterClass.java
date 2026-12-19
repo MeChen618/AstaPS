@@ -101,7 +101,7 @@ public final class BeyondClientMultiLanguageConfigOuterClass extends com.google.
     }
     private BeyondClientMultiLanguageConfig() {
       originalString_ = "";
-      infoList_ = emptyList(emu.grasscutter.net.proto.BeyondClientMultiLanguageSubInfoConfigOuterClass.BeyondClientMultiLanguageSubInfoConfig.class);
+      infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondClientMultiLanguageSubInfoConfigOuterClass.BeyondClientMultiLanguageSubInfoConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -174,8 +174,8 @@ public final class BeyondClientMultiLanguageConfigOuterClass extends com.google.
     }
 
     public static final int INFO_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondClientMultiLanguageSubInfoConfigOuterClass.BeyondClientMultiLanguageSubInfoConfig> infoList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondClientMultiLanguageSubInfoConfigOuterClass.BeyondClientMultiLanguageSubInfoConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondClientMultiLanguageSubInfoConfigOuterClass.BeyondClientMultiLanguageSubInfoConfig> infoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondClientMultiLanguageSubInfoConfigOuterClass.BeyondClientMultiLanguageSubInfoConfig.class);
     /**
      * <code>repeated .BeyondClientMultiLanguageSubInfoConfig info_list = 3;</code>
      */
@@ -471,7 +471,7 @@ public final class BeyondClientMultiLanguageConfigOuterClass extends com.google.
         originalString_ = "";
         hashCode_ = 0;
         if (infoListBuilder_ == null) {
-          infoList_ = emptyList(emu.grasscutter.net.proto.BeyondClientMultiLanguageSubInfoConfigOuterClass.BeyondClientMultiLanguageSubInfoConfig.class);
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondClientMultiLanguageSubInfoConfigOuterClass.BeyondClientMultiLanguageSubInfoConfig.class);
         } else {
           infoList_ = null;
           infoListBuilder_.clear();
@@ -525,7 +525,7 @@ public final class BeyondClientMultiLanguageConfigOuterClass extends com.google.
           infoList_.makeImmutable();
           result.infoList_ = infoList_;
         } else {
-          result.infoList_ = infoListBuilder_.buildProtobufList();
+          result.infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(infoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -760,11 +760,11 @@ public final class BeyondClientMultiLanguageConfigOuterClass extends com.google.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondClientMultiLanguageSubInfoConfigOuterClass.BeyondClientMultiLanguageSubInfoConfig> infoList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondClientMultiLanguageSubInfoConfigOuterClass.BeyondClientMultiLanguageSubInfoConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondClientMultiLanguageSubInfoConfigOuterClass.BeyondClientMultiLanguageSubInfoConfig> infoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondClientMultiLanguageSubInfoConfigOuterClass.BeyondClientMultiLanguageSubInfoConfig.class);
       private void ensureInfoListIsMutable() {
         if (!infoList_.isModifiable()) {
-          infoList_ = makeMutableCopy(infoList_);
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(infoList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -882,7 +882,7 @@ public final class BeyondClientMultiLanguageConfigOuterClass extends com.google.
       public Builder addAllInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondClientMultiLanguageSubInfoConfigOuterClass.BeyondClientMultiLanguageSubInfoConfig> values) {
         if (infoListBuilder_ == null) {
-          infoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               infoList_, values);
         } else {
           infoListBuilder_.addAllMessages(values);
@@ -898,7 +898,7 @@ public final class BeyondClientMultiLanguageConfigOuterClass extends com.google.
        */
       public Builder clearInfoList() {
         if (infoListBuilder_ == null) {
-          infoList_ = emptyList(emu.grasscutter.net.proto.BeyondClientMultiLanguageSubInfoConfigOuterClass.BeyondClientMultiLanguageSubInfoConfig.class);
+          infoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondClientMultiLanguageSubInfoConfigOuterClass.BeyondClientMultiLanguageSubInfoConfig.class);
         } else {
           infoListBuilder_.clear();
         }

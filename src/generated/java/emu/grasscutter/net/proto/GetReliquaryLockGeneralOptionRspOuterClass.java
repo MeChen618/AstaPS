@@ -96,8 +96,8 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
       super(builder);
     }
     private GetReliquaryLockGeneralOptionRsp() {
-      disabledReliquarySetIdList_ = emptyIntList();
-      enabledOptionIdList_ = emptyIntList();
+      disabledReliquarySetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      enabledOptionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,9 +120,8 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
 
     private int bitField0_;
     public static final int DISABLED_RELIQUARY_SET_ID_LIST_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList disabledReliquarySetIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList disabledReliquarySetIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 disabled_reliquary_set_id_list = 10;</code>
      * @return A list containing the disabledReliquarySetIdList.
@@ -150,9 +149,8 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
     private int disabledReliquarySetIdListMemoizedSerializedSize = -1;
 
     public static final int ENABLED_OPTION_ID_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList enabledOptionIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList enabledOptionIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 enabled_option_id_list = 11;</code>
      * @return A list containing the enabledOptionIdList.
@@ -444,8 +442,8 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        disabledReliquarySetIdList_ = emptyIntList();
-        enabledOptionIdList_ = emptyIntList();
+        disabledReliquarySetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        enabledOptionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         retcode_ = 0;
         return this;
       }
@@ -613,10 +611,10 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList disabledReliquarySetIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList disabledReliquarySetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDisabledReliquarySetIdListIsMutable(int capacity) {
         if (!disabledReliquarySetIdList_.isModifiable()) {
-          disabledReliquarySetIdList_ = makeMutableCopy(disabledReliquarySetIdList_, capacity);
+          disabledReliquarySetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(disabledReliquarySetIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -691,16 +689,16 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
        * @return This builder for chaining.
        */
       public Builder clearDisabledReliquarySetIdList() {
-        disabledReliquarySetIdList_ = emptyIntList();
+        disabledReliquarySetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList enabledOptionIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList enabledOptionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEnabledOptionIdListIsMutable(int capacity) {
         if (!enabledOptionIdList_.isModifiable()) {
-          enabledOptionIdList_ = makeMutableCopy(enabledOptionIdList_, capacity);
+          enabledOptionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(enabledOptionIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -775,7 +773,7 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
        * @return This builder for chaining.
        */
       public Builder clearEnabledOptionIdList() {
-        enabledOptionIdList_ = emptyIntList();
+        enabledOptionIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

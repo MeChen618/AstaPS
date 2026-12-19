@@ -86,7 +86,7 @@ public final class GetMapAreaRspOuterClass extends com.google.protobuf.Generated
       super(builder);
     }
     private GetMapAreaRsp() {
-      mapAreaInfoList_ = emptyList(emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.class);
+      mapAreaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,8 +109,8 @@ public final class GetMapAreaRspOuterClass extends com.google.protobuf.Generated
 
     private int bitField0_;
     public static final int MAP_AREA_INFO_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo> mapAreaInfoList_ =
-        emptyList(emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo> mapAreaInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.class);
     /**
      * <code>repeated .MapAreaInfo map_area_info_list = 9;</code>
      */
@@ -386,7 +386,7 @@ public final class GetMapAreaRspOuterClass extends com.google.protobuf.Generated
         super.clear();
         bitField0_ = 0;
         if (mapAreaInfoListBuilder_ == null) {
-          mapAreaInfoList_ = emptyList(emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.class);
+          mapAreaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.class);
         } else {
           mapAreaInfoList_ = null;
           mapAreaInfoListBuilder_.clear();
@@ -432,7 +432,7 @@ public final class GetMapAreaRspOuterClass extends com.google.protobuf.Generated
           mapAreaInfoList_.makeImmutable();
           result.mapAreaInfoList_ = mapAreaInfoList_;
         } else {
-          result.mapAreaInfoList_ = mapAreaInfoListBuilder_.buildProtobufList();
+          result.mapAreaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mapAreaInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -545,11 +545,11 @@ public final class GetMapAreaRspOuterClass extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo> mapAreaInfoList_ =
-          emptyList(emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo> mapAreaInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.class);
       private void ensureMapAreaInfoListIsMutable() {
         if (!mapAreaInfoList_.isModifiable()) {
-          mapAreaInfoList_ = makeMutableCopy(mapAreaInfoList_);
+          mapAreaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mapAreaInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -667,7 +667,7 @@ public final class GetMapAreaRspOuterClass extends com.google.protobuf.Generated
       public Builder addAllMapAreaInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo> values) {
         if (mapAreaInfoListBuilder_ == null) {
-          mapAreaInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          mapAreaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               mapAreaInfoList_, values);
         } else {
           mapAreaInfoListBuilder_.addAllMessages(values);
@@ -683,7 +683,7 @@ public final class GetMapAreaRspOuterClass extends com.google.protobuf.Generated
        */
       public Builder clearMapAreaInfoList() {
         if (mapAreaInfoListBuilder_ == null) {
-          mapAreaInfoList_ = emptyList(emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.class);
+          mapAreaInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.class);
         } else {
           mapAreaInfoListBuilder_.clear();
         }

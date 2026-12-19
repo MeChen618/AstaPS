@@ -82,7 +82,7 @@ public final class BeyondLocalUiNodeDataOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private BeyondLocalUiNodeData() {
-      lONHPGJLKFJ_ = emptyList(emu.grasscutter.net.proto.BeyondLocalScriptRefDetailDataOuterClass.BeyondLocalScriptRefDetailData.class);
+      lONHPGJLKFJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalScriptRefDetailDataOuterClass.BeyondLocalScriptRefDetailData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class BeyondLocalUiNodeDataOuterClass extends com.google.protobuf.G
     }
 
     public static final int LONHPGJLKFJ_FIELD_NUMBER = 502;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalScriptRefDetailDataOuterClass.BeyondLocalScriptRefDetailData> lONHPGJLKFJ_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalScriptRefDetailDataOuterClass.BeyondLocalScriptRefDetailData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalScriptRefDetailDataOuterClass.BeyondLocalScriptRefDetailData> lONHPGJLKFJ_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalScriptRefDetailDataOuterClass.BeyondLocalScriptRefDetailData.class);
     /**
      * <code>repeated .BeyondLocalScriptRefDetailData LONHPGJLKFJ = 502;</code>
      */
@@ -380,7 +380,7 @@ public final class BeyondLocalUiNodeDataOuterClass extends com.google.protobuf.G
         bitField0_ = 0;
         fLBIJLHCNFN_ = false;
         if (lONHPGJLKFJBuilder_ == null) {
-          lONHPGJLKFJ_ = emptyList(emu.grasscutter.net.proto.BeyondLocalScriptRefDetailDataOuterClass.BeyondLocalScriptRefDetailData.class);
+          lONHPGJLKFJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalScriptRefDetailDataOuterClass.BeyondLocalScriptRefDetailData.class);
         } else {
           lONHPGJLKFJ_ = null;
           lONHPGJLKFJBuilder_.clear();
@@ -429,7 +429,7 @@ public final class BeyondLocalUiNodeDataOuterClass extends com.google.protobuf.G
           lONHPGJLKFJ_.makeImmutable();
           result.lONHPGJLKFJ_ = lONHPGJLKFJ_;
         } else {
-          result.lONHPGJLKFJ_ = lONHPGJLKFJBuilder_.buildProtobufList();
+          result.lONHPGJLKFJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lONHPGJLKFJBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -570,11 +570,11 @@ public final class BeyondLocalUiNodeDataOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalScriptRefDetailDataOuterClass.BeyondLocalScriptRefDetailData> lONHPGJLKFJ_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalScriptRefDetailDataOuterClass.BeyondLocalScriptRefDetailData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalScriptRefDetailDataOuterClass.BeyondLocalScriptRefDetailData> lONHPGJLKFJ_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalScriptRefDetailDataOuterClass.BeyondLocalScriptRefDetailData.class);
       private void ensureLONHPGJLKFJIsMutable() {
         if (!lONHPGJLKFJ_.isModifiable()) {
-          lONHPGJLKFJ_ = makeMutableCopy(lONHPGJLKFJ_);
+          lONHPGJLKFJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lONHPGJLKFJ_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -692,7 +692,7 @@ public final class BeyondLocalUiNodeDataOuterClass extends com.google.protobuf.G
       public Builder addAllLONHPGJLKFJ(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalScriptRefDetailDataOuterClass.BeyondLocalScriptRefDetailData> values) {
         if (lONHPGJLKFJBuilder_ == null) {
-          lONHPGJLKFJ_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          lONHPGJLKFJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               lONHPGJLKFJ_, values);
         } else {
           lONHPGJLKFJBuilder_.addAllMessages(values);
@@ -708,7 +708,7 @@ public final class BeyondLocalUiNodeDataOuterClass extends com.google.protobuf.G
        */
       public Builder clearLONHPGJLKFJ() {
         if (lONHPGJLKFJBuilder_ == null) {
-          lONHPGJLKFJ_ = emptyList(emu.grasscutter.net.proto.BeyondLocalScriptRefDetailDataOuterClass.BeyondLocalScriptRefDetailData.class);
+          lONHPGJLKFJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalScriptRefDetailDataOuterClass.BeyondLocalScriptRefDetailData.class);
         } else {
           lONHPGJLKFJBuilder_.clear();
         }

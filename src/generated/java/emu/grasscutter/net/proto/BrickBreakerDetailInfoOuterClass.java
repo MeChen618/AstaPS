@@ -156,9 +156,9 @@ public final class BrickBreakerDetailInfoOuterClass extends com.google.protobuf.
       super(builder);
     }
     private BrickBreakerDetailInfo() {
-      stageInfoList_ = emptyList(emu.grasscutter.net.proto.BrickBreakerActivityStageInfoOuterClass.BrickBreakerActivityStageInfo.class);
-      gKLPANPHPML_ = emptyList(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class);
-      aHGAFEADHMH_ = emptyList(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class);
+      stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BrickBreakerActivityStageInfoOuterClass.BrickBreakerActivityStageInfo.class);
+      gKLPANPHPML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class);
+      aHGAFEADHMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -193,8 +193,8 @@ public final class BrickBreakerDetailInfoOuterClass extends com.google.protobuf.
 
     private int bitField0_;
     public static final int STAGE_INFO_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BrickBreakerActivityStageInfoOuterClass.BrickBreakerActivityStageInfo> stageInfoList_ =
-        emptyList(emu.grasscutter.net.proto.BrickBreakerActivityStageInfoOuterClass.BrickBreakerActivityStageInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BrickBreakerActivityStageInfoOuterClass.BrickBreakerActivityStageInfo> stageInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BrickBreakerActivityStageInfoOuterClass.BrickBreakerActivityStageInfo.class);
     /**
      * <code>repeated .BrickBreakerActivityStageInfo stage_info_list = 1;</code>
      */
@@ -244,8 +244,8 @@ public final class BrickBreakerDetailInfoOuterClass extends com.google.protobuf.
     }
 
     public static final int GKLPANPHPML_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo> gKLPANPHPML_ =
-        emptyList(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo> gKLPANPHPML_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class);
     /**
      * <code>repeated .BrickBreakerLevelInfo GKLPANPHPML = 2;</code>
      */
@@ -295,8 +295,8 @@ public final class BrickBreakerDetailInfoOuterClass extends com.google.protobuf.
     }
 
     public static final int AHGAFEADHMH_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo> aHGAFEADHMH_ =
-        emptyList(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo> aHGAFEADHMH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class);
     /**
      * <code>repeated .BrickBreakerLevelInfo AHGAFEADHMH = 3;</code>
      */
@@ -704,21 +704,21 @@ public final class BrickBreakerDetailInfoOuterClass extends com.google.protobuf.
         super.clear();
         bitField0_ = 0;
         if (stageInfoListBuilder_ == null) {
-          stageInfoList_ = emptyList(emu.grasscutter.net.proto.BrickBreakerActivityStageInfoOuterClass.BrickBreakerActivityStageInfo.class);
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BrickBreakerActivityStageInfoOuterClass.BrickBreakerActivityStageInfo.class);
         } else {
           stageInfoList_ = null;
           stageInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         if (gKLPANPHPMLBuilder_ == null) {
-          gKLPANPHPML_ = emptyList(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class);
+          gKLPANPHPML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class);
         } else {
           gKLPANPHPML_ = null;
           gKLPANPHPMLBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
         if (aHGAFEADHMHBuilder_ == null) {
-          aHGAFEADHMH_ = emptyList(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class);
+          aHGAFEADHMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class);
         } else {
           aHGAFEADHMH_ = null;
           aHGAFEADHMHBuilder_.clear();
@@ -764,7 +764,7 @@ public final class BrickBreakerDetailInfoOuterClass extends com.google.protobuf.
           stageInfoList_.makeImmutable();
           result.stageInfoList_ = stageInfoList_;
         } else {
-          result.stageInfoList_ = stageInfoListBuilder_.buildProtobufList();
+          result.stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(stageInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -772,7 +772,7 @@ public final class BrickBreakerDetailInfoOuterClass extends com.google.protobuf.
           gKLPANPHPML_.makeImmutable();
           result.gKLPANPHPML_ = gKLPANPHPML_;
         } else {
-          result.gKLPANPHPML_ = gKLPANPHPMLBuilder_.buildProtobufList();
+          result.gKLPANPHPML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gKLPANPHPMLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -780,7 +780,7 @@ public final class BrickBreakerDetailInfoOuterClass extends com.google.protobuf.
           aHGAFEADHMH_.makeImmutable();
           result.aHGAFEADHMH_ = aHGAFEADHMH_;
         } else {
-          result.aHGAFEADHMH_ = aHGAFEADHMHBuilder_.buildProtobufList();
+          result.aHGAFEADHMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aHGAFEADHMHBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -983,11 +983,11 @@ public final class BrickBreakerDetailInfoOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BrickBreakerActivityStageInfoOuterClass.BrickBreakerActivityStageInfo> stageInfoList_ =
-          emptyList(emu.grasscutter.net.proto.BrickBreakerActivityStageInfoOuterClass.BrickBreakerActivityStageInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BrickBreakerActivityStageInfoOuterClass.BrickBreakerActivityStageInfo> stageInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BrickBreakerActivityStageInfoOuterClass.BrickBreakerActivityStageInfo.class);
       private void ensureStageInfoListIsMutable() {
         if (!stageInfoList_.isModifiable()) {
-          stageInfoList_ = makeMutableCopy(stageInfoList_);
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(stageInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -1105,7 +1105,7 @@ public final class BrickBreakerDetailInfoOuterClass extends com.google.protobuf.
       public Builder addAllStageInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BrickBreakerActivityStageInfoOuterClass.BrickBreakerActivityStageInfo> values) {
         if (stageInfoListBuilder_ == null) {
-          stageInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               stageInfoList_, values);
         } else {
           stageInfoListBuilder_.addAllMessages(values);
@@ -1121,7 +1121,7 @@ public final class BrickBreakerDetailInfoOuterClass extends com.google.protobuf.
        */
       public Builder clearStageInfoList() {
         if (stageInfoListBuilder_ == null) {
-          stageInfoList_ = emptyList(emu.grasscutter.net.proto.BrickBreakerActivityStageInfoOuterClass.BrickBreakerActivityStageInfo.class);
+          stageInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BrickBreakerActivityStageInfoOuterClass.BrickBreakerActivityStageInfo.class);
         } else {
           stageInfoListBuilder_.clear();
         }
@@ -1217,11 +1217,11 @@ public final class BrickBreakerDetailInfoOuterClass extends com.google.protobuf.
         return stageInfoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo> gKLPANPHPML_ =
-          emptyList(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo> gKLPANPHPML_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class);
       private void ensureGKLPANPHPMLIsMutable() {
         if (!gKLPANPHPML_.isModifiable()) {
-          gKLPANPHPML_ = makeMutableCopy(gKLPANPHPML_);
+          gKLPANPHPML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gKLPANPHPML_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1339,7 +1339,7 @@ public final class BrickBreakerDetailInfoOuterClass extends com.google.protobuf.
       public Builder addAllGKLPANPHPML(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo> values) {
         if (gKLPANPHPMLBuilder_ == null) {
-          gKLPANPHPML_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          gKLPANPHPML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               gKLPANPHPML_, values);
         } else {
           gKLPANPHPMLBuilder_.addAllMessages(values);
@@ -1355,7 +1355,7 @@ public final class BrickBreakerDetailInfoOuterClass extends com.google.protobuf.
        */
       public Builder clearGKLPANPHPML() {
         if (gKLPANPHPMLBuilder_ == null) {
-          gKLPANPHPML_ = emptyList(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class);
+          gKLPANPHPML_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class);
         } else {
           gKLPANPHPMLBuilder_.clear();
         }
@@ -1451,11 +1451,11 @@ public final class BrickBreakerDetailInfoOuterClass extends com.google.protobuf.
         return gKLPANPHPMLBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo> aHGAFEADHMH_ =
-          emptyList(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo> aHGAFEADHMH_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class);
       private void ensureAHGAFEADHMHIsMutable() {
         if (!aHGAFEADHMH_.isModifiable()) {
-          aHGAFEADHMH_ = makeMutableCopy(aHGAFEADHMH_);
+          aHGAFEADHMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aHGAFEADHMH_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1573,7 +1573,7 @@ public final class BrickBreakerDetailInfoOuterClass extends com.google.protobuf.
       public Builder addAllAHGAFEADHMH(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo> values) {
         if (aHGAFEADHMHBuilder_ == null) {
-          aHGAFEADHMH_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          aHGAFEADHMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               aHGAFEADHMH_, values);
         } else {
           aHGAFEADHMHBuilder_.addAllMessages(values);
@@ -1589,7 +1589,7 @@ public final class BrickBreakerDetailInfoOuterClass extends com.google.protobuf.
        */
       public Builder clearAHGAFEADHMH() {
         if (aHGAFEADHMHBuilder_ == null) {
-          aHGAFEADHMH_ = emptyList(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class);
+          aHGAFEADHMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class);
         } else {
           aHGAFEADHMHBuilder_.clear();
         }

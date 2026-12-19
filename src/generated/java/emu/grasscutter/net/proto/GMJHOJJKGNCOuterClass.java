@@ -75,7 +75,7 @@ public final class GMJHOJJKGNCOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private GMJHOJJKGNC() {
-      pIHCGADOEJD_ = emptyIntList();
+      pIHCGADOEJD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -98,9 +98,8 @@ public final class GMJHOJJKGNCOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int PIHCGADOEJD_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pIHCGADOEJD_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList pIHCGADOEJD_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 PIHCGADOEJD = 1;</code>
      * @return A list containing the pIHCGADOEJD.
@@ -361,7 +360,7 @@ public final class GMJHOJJKGNCOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        pIHCGADOEJD_ = emptyIntList();
+        pIHCGADOEJD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         count_ = 0;
         return this;
       }
@@ -497,10 +496,10 @@ public final class GMJHOJJKGNCOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList pIHCGADOEJD_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList pIHCGADOEJD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePIHCGADOEJDIsMutable(int capacity) {
         if (!pIHCGADOEJD_.isModifiable()) {
-          pIHCGADOEJD_ = makeMutableCopy(pIHCGADOEJD_, capacity);
+          pIHCGADOEJD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pIHCGADOEJD_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -575,7 +574,7 @@ public final class GMJHOJJKGNCOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearPIHCGADOEJD() {
-        pIHCGADOEJD_ = emptyIntList();
+        pIHCGADOEJD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

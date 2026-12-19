@@ -73,7 +73,7 @@ public final class AvatarExpeditionCallBackReqOuterClass extends com.google.prot
       super(builder);
     }
     private AvatarExpeditionCallBackReq() {
-      avatarGuid_ = emptyLongList();
+      avatarGuid_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class AvatarExpeditionCallBackReqOuterClass extends com.google.prot
 
     private int bitField0_;
     public static final int AVATAR_GUID_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList avatarGuid_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList avatarGuid_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 avatar_guid = 10;</code>
      * @return A list containing the avatarGuid.
@@ -341,7 +340,7 @@ public final class AvatarExpeditionCallBackReqOuterClass extends com.google.prot
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        avatarGuid_ = emptyLongList();
+        avatarGuid_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class AvatarExpeditionCallBackReqOuterClass extends com.google.prot
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.LongList avatarGuid_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList avatarGuid_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureAvatarGuidIsMutable(int capacity) {
         if (!avatarGuid_.isModifiable()) {
-          avatarGuid_ = makeMutableCopy(avatarGuid_, capacity);
+          avatarGuid_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarGuid_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class AvatarExpeditionCallBackReqOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
-        avatarGuid_ = emptyLongList();
+        avatarGuid_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

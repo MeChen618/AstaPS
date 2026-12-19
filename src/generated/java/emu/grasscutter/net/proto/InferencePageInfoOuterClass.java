@@ -82,7 +82,7 @@ public final class InferencePageInfoOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private InferencePageInfo() {
-      unlockWordList_ = emptyList(emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo.class);
+      unlockWordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -105,8 +105,8 @@ public final class InferencePageInfoOuterClass extends com.google.protobuf.Gener
 
     private int bitField0_;
     public static final int UNLOCK_WORD_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo> unlockWordList_ =
-        emptyList(emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo> unlockWordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo.class);
     /**
      * <code>repeated .InfernceWordInfo unlock_word_list = 10;</code>
      */
@@ -378,7 +378,7 @@ public final class InferencePageInfoOuterClass extends com.google.protobuf.Gener
         super.clear();
         bitField0_ = 0;
         if (unlockWordListBuilder_ == null) {
-          unlockWordList_ = emptyList(emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo.class);
+          unlockWordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo.class);
         } else {
           unlockWordList_ = null;
           unlockWordListBuilder_.clear();
@@ -424,7 +424,7 @@ public final class InferencePageInfoOuterClass extends com.google.protobuf.Gener
           unlockWordList_.makeImmutable();
           result.unlockWordList_ = unlockWordList_;
         } else {
-          result.unlockWordList_ = unlockWordListBuilder_.buildProtobufList();
+          result.unlockWordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(unlockWordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -537,11 +537,11 @@ public final class InferencePageInfoOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo> unlockWordList_ =
-          emptyList(emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo> unlockWordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo.class);
       private void ensureUnlockWordListIsMutable() {
         if (!unlockWordList_.isModifiable()) {
-          unlockWordList_ = makeMutableCopy(unlockWordList_);
+          unlockWordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(unlockWordList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -659,7 +659,7 @@ public final class InferencePageInfoOuterClass extends com.google.protobuf.Gener
       public Builder addAllUnlockWordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo> values) {
         if (unlockWordListBuilder_ == null) {
-          unlockWordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          unlockWordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               unlockWordList_, values);
         } else {
           unlockWordListBuilder_.addAllMessages(values);
@@ -675,7 +675,7 @@ public final class InferencePageInfoOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearUnlockWordList() {
         if (unlockWordListBuilder_ == null) {
-          unlockWordList_ = emptyList(emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo.class);
+          unlockWordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo.class);
         } else {
           unlockWordListBuilder_.clear();
         }

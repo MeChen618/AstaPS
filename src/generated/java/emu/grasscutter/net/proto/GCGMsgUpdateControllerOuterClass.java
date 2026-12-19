@@ -76,7 +76,7 @@ public final class GCGMsgUpdateControllerOuterClass extends com.google.protobuf.
       super(builder);
     }
     private GCGMsgUpdateController() {
-      allowControllerList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      allowControllerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class GCGMsgUpdateControllerOuterClass extends com.google.protobuf.
 
     private int bitField0_;
     public static final int ALLOW_CONTROLLER_LIST_FIELD_NUMBER = 14;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> allowControllerList_ =
-        emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> allowControllerList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     /**
      * <code>repeated .Uint32Pair allow_controller_list = 14;</code>
      */
@@ -350,7 +350,7 @@ public final class GCGMsgUpdateControllerOuterClass extends com.google.protobuf.
         super.clear();
         bitField0_ = 0;
         if (allowControllerListBuilder_ == null) {
-          allowControllerList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          allowControllerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           allowControllerList_ = null;
           allowControllerListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class GCGMsgUpdateControllerOuterClass extends com.google.protobuf.
           allowControllerList_.makeImmutable();
           result.allowControllerList_ = allowControllerList_;
         } else {
-          result.allowControllerList_ = allowControllerListBuilder_.buildProtobufList();
+          result.allowControllerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(allowControllerListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class GCGMsgUpdateControllerOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> allowControllerList_ =
-          emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> allowControllerList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       private void ensureAllowControllerListIsMutable() {
         if (!allowControllerList_.isModifiable()) {
-          allowControllerList_ = makeMutableCopy(allowControllerList_);
+          allowControllerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(allowControllerList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class GCGMsgUpdateControllerOuterClass extends com.google.protobuf.
       public Builder addAllAllowControllerList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
         if (allowControllerListBuilder_ == null) {
-          allowControllerList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          allowControllerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               allowControllerList_, values);
         } else {
           allowControllerListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class GCGMsgUpdateControllerOuterClass extends com.google.protobuf.
        */
       public Builder clearAllowControllerList() {
         if (allowControllerListBuilder_ == null) {
-          allowControllerList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          allowControllerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           allowControllerListBuilder_.clear();
         }

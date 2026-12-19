@@ -82,7 +82,7 @@ public final class BeyondLocalUiTextSpriteFrameDataOuterClass extends com.google
       super(builder);
     }
     private BeyondLocalUiTextSpriteFrameData() {
-      spritesInText_ = emptyList(emu.grasscutter.net.proto.BeyondLocalUiSpriteInTextDataOuterClass.BeyondLocalUiSpriteInTextData.class);
+      spritesInText_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalUiSpriteInTextDataOuterClass.BeyondLocalUiSpriteInTextData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -105,8 +105,8 @@ public final class BeyondLocalUiTextSpriteFrameDataOuterClass extends com.google
 
     private int bitField0_;
     public static final int SPRITES_IN_TEXT_FIELD_NUMBER = 501;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalUiSpriteInTextDataOuterClass.BeyondLocalUiSpriteInTextData> spritesInText_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalUiSpriteInTextDataOuterClass.BeyondLocalUiSpriteInTextData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalUiSpriteInTextDataOuterClass.BeyondLocalUiSpriteInTextData> spritesInText_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalUiSpriteInTextDataOuterClass.BeyondLocalUiSpriteInTextData.class);
     /**
      * <code>repeated .BeyondLocalUiSpriteInTextData sprites_in_text = 501;</code>
      */
@@ -380,7 +380,7 @@ public final class BeyondLocalUiTextSpriteFrameDataOuterClass extends com.google
         super.clear();
         bitField0_ = 0;
         if (spritesInTextBuilder_ == null) {
-          spritesInText_ = emptyList(emu.grasscutter.net.proto.BeyondLocalUiSpriteInTextDataOuterClass.BeyondLocalUiSpriteInTextData.class);
+          spritesInText_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalUiSpriteInTextDataOuterClass.BeyondLocalUiSpriteInTextData.class);
         } else {
           spritesInText_ = null;
           spritesInTextBuilder_.clear();
@@ -426,7 +426,7 @@ public final class BeyondLocalUiTextSpriteFrameDataOuterClass extends com.google
           spritesInText_.makeImmutable();
           result.spritesInText_ = spritesInText_;
         } else {
-          result.spritesInText_ = spritesInTextBuilder_.buildProtobufList();
+          result.spritesInText_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(spritesInTextBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -539,11 +539,11 @@ public final class BeyondLocalUiTextSpriteFrameDataOuterClass extends com.google
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalUiSpriteInTextDataOuterClass.BeyondLocalUiSpriteInTextData> spritesInText_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalUiSpriteInTextDataOuterClass.BeyondLocalUiSpriteInTextData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalUiSpriteInTextDataOuterClass.BeyondLocalUiSpriteInTextData> spritesInText_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalUiSpriteInTextDataOuterClass.BeyondLocalUiSpriteInTextData.class);
       private void ensureSpritesInTextIsMutable() {
         if (!spritesInText_.isModifiable()) {
-          spritesInText_ = makeMutableCopy(spritesInText_);
+          spritesInText_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(spritesInText_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -661,7 +661,7 @@ public final class BeyondLocalUiTextSpriteFrameDataOuterClass extends com.google
       public Builder addAllSpritesInText(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalUiSpriteInTextDataOuterClass.BeyondLocalUiSpriteInTextData> values) {
         if (spritesInTextBuilder_ == null) {
-          spritesInText_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          spritesInText_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               spritesInText_, values);
         } else {
           spritesInTextBuilder_.addAllMessages(values);
@@ -677,7 +677,7 @@ public final class BeyondLocalUiTextSpriteFrameDataOuterClass extends com.google
        */
       public Builder clearSpritesInText() {
         if (spritesInTextBuilder_ == null) {
-          spritesInText_ = emptyList(emu.grasscutter.net.proto.BeyondLocalUiSpriteInTextDataOuterClass.BeyondLocalUiSpriteInTextData.class);
+          spritesInText_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalUiSpriteInTextDataOuterClass.BeyondLocalUiSpriteInTextData.class);
         } else {
           spritesInTextBuilder_.clear();
         }

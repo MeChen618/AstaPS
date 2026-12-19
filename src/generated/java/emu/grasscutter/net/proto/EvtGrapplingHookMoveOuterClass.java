@@ -138,7 +138,7 @@ public final class EvtGrapplingHookMoveOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private EvtGrapplingHookMove() {
-      animatorStateIdList_ = emptyIntList();
+      animatorStateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       overrideCollider_ = "";
     }
 
@@ -184,9 +184,8 @@ public final class EvtGrapplingHookMoveOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int ANIMATOR_STATE_ID_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList animatorStateIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList animatorStateIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 animator_state_id_list = 5;</code>
      * @return A list containing the animatorStateIdList.
@@ -672,7 +671,7 @@ public final class EvtGrapplingHookMoveOuterClass extends com.google.protobuf.Ge
         bitField0_ = 0;
         hJDECELJHFP_ = false;
         paramIndex_ = 0;
-        animatorStateIdList_ = emptyIntList();
+        animatorStateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         overrideCollider_ = "";
         acceleration_ = 0F;
         maxSpeed_ = 0F;
@@ -981,10 +980,10 @@ public final class EvtGrapplingHookMoveOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList animatorStateIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList animatorStateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAnimatorStateIdListIsMutable(int capacity) {
         if (!animatorStateIdList_.isModifiable()) {
-          animatorStateIdList_ = makeMutableCopy(animatorStateIdList_, capacity);
+          animatorStateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(animatorStateIdList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1059,7 +1058,7 @@ public final class EvtGrapplingHookMoveOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearAnimatorStateIdList() {
-        animatorStateIdList_ = emptyIntList();
+        animatorStateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

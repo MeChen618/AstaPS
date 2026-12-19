@@ -94,7 +94,7 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private DuelHeartLevelInfo() {
-      difficultyInfoList_ = emptyList(emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo.class);
+      difficultyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -128,8 +128,8 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int DIFFICULTY_INFO_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo> difficultyInfoList_ =
-        emptyList(emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo> difficultyInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo.class);
     /**
      * <code>repeated .DuelHeartLevelDifficultyInfo difficulty_info_list = 2;</code>
      */
@@ -437,7 +437,7 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
         bitField0_ = 0;
         levelId_ = 0;
         if (difficultyInfoListBuilder_ == null) {
-          difficultyInfoList_ = emptyList(emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo.class);
+          difficultyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo.class);
         } else {
           difficultyInfoList_ = null;
           difficultyInfoListBuilder_.clear();
@@ -488,7 +488,7 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
           difficultyInfoList_.makeImmutable();
           result.difficultyInfoList_ = difficultyInfoList_;
         } else {
-          result.difficultyInfoList_ = difficultyInfoListBuilder_.buildProtobufList();
+          result.difficultyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(difficultyInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -653,11 +653,11 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo> difficultyInfoList_ =
-          emptyList(emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo> difficultyInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo.class);
       private void ensureDifficultyInfoListIsMutable() {
         if (!difficultyInfoList_.isModifiable()) {
-          difficultyInfoList_ = makeMutableCopy(difficultyInfoList_);
+          difficultyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(difficultyInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -775,7 +775,7 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
       public Builder addAllDifficultyInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo> values) {
         if (difficultyInfoListBuilder_ == null) {
-          difficultyInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          difficultyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               difficultyInfoList_, values);
         } else {
           difficultyInfoListBuilder_.addAllMessages(values);
@@ -791,7 +791,7 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearDifficultyInfoList() {
         if (difficultyInfoListBuilder_ == null) {
-          difficultyInfoList_ = emptyList(emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo.class);
+          difficultyInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo.class);
         } else {
           difficultyInfoListBuilder_.clear();
         }

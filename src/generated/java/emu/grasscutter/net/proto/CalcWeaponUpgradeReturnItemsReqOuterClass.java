@@ -103,8 +103,8 @@ public final class CalcWeaponUpgradeReturnItemsReqOuterClass extends com.google.
       super(builder);
     }
     private CalcWeaponUpgradeReturnItemsReq() {
-      itemParamList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
-      foodWeaponGuidList_ = emptyLongList();
+      itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      foodWeaponGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -127,8 +127,8 @@ public final class CalcWeaponUpgradeReturnItemsReqOuterClass extends com.google.
 
     private int bitField0_;
     public static final int ITEM_PARAM_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam item_param_list = 4;</code>
      */
@@ -189,9 +189,8 @@ public final class CalcWeaponUpgradeReturnItemsReqOuterClass extends com.google.
     }
 
     public static final int FOOD_WEAPON_GUID_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList foodWeaponGuidList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList foodWeaponGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 food_weapon_guid_list = 11;</code>
      * @return A list containing the foodWeaponGuidList.
@@ -463,14 +462,14 @@ public final class CalcWeaponUpgradeReturnItemsReqOuterClass extends com.google.
         super.clear();
         bitField0_ = 0;
         if (itemParamListBuilder_ == null) {
-          itemParamList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemParamList_ = null;
           itemParamListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         targetWeaponGuid_ = 0L;
-        foodWeaponGuidList_ = emptyLongList();
+        foodWeaponGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         return this;
       }
 
@@ -510,7 +509,7 @@ public final class CalcWeaponUpgradeReturnItemsReqOuterClass extends com.google.
           itemParamList_.makeImmutable();
           result.itemParamList_ = itemParamList_;
         } else {
-          result.itemParamList_ = itemParamListBuilder_.buildProtobufList();
+          result.itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemParamListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -655,11 +654,11 @@ public final class CalcWeaponUpgradeReturnItemsReqOuterClass extends com.google.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureItemParamListIsMutable() {
         if (!itemParamList_.isModifiable()) {
-          itemParamList_ = makeMutableCopy(itemParamList_);
+          itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(itemParamList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -777,7 +776,7 @@ public final class CalcWeaponUpgradeReturnItemsReqOuterClass extends com.google.
       public Builder addAllItemParamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (itemParamListBuilder_ == null) {
-          itemParamList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               itemParamList_, values);
         } else {
           itemParamListBuilder_.addAllMessages(values);
@@ -793,7 +792,7 @@ public final class CalcWeaponUpgradeReturnItemsReqOuterClass extends com.google.
        */
       public Builder clearItemParamList() {
         if (itemParamListBuilder_ == null) {
-          itemParamList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemParamListBuilder_.clear();
         }
@@ -921,10 +920,10 @@ public final class CalcWeaponUpgradeReturnItemsReqOuterClass extends com.google.
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList foodWeaponGuidList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList foodWeaponGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureFoodWeaponGuidListIsMutable(int capacity) {
         if (!foodWeaponGuidList_.isModifiable()) {
-          foodWeaponGuidList_ = makeMutableCopy(foodWeaponGuidList_, capacity);
+          foodWeaponGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(foodWeaponGuidList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -999,7 +998,7 @@ public final class CalcWeaponUpgradeReturnItemsReqOuterClass extends com.google.
        * @return This builder for chaining.
        */
       public Builder clearFoodWeaponGuidList() {
-        foodWeaponGuidList_ = emptyLongList();
+        foodWeaponGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

@@ -91,7 +91,7 @@ public final class SceneEntityDisappearNotifyOuterClass extends com.google.proto
     }
     private SceneEntityDisappearNotify() {
       disappearType_ = 0;
-      entityList_ = emptyIntList();
+      entityList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -132,9 +132,8 @@ public final class SceneEntityDisappearNotifyOuterClass extends com.google.proto
     }
 
     public static final int ENTITY_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList entityList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList entityList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 entity_list = 11;</code>
      * @return A list containing the entityList.
@@ -410,7 +409,7 @@ public final class SceneEntityDisappearNotifyOuterClass extends com.google.proto
         super.clear();
         bitField0_ = 0;
         disappearType_ = 0;
-        entityList_ = emptyIntList();
+        entityList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         param_ = 0;
         return this;
       }
@@ -610,10 +609,10 @@ public final class SceneEntityDisappearNotifyOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList entityList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList entityList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEntityListIsMutable(int capacity) {
         if (!entityList_.isModifiable()) {
-          entityList_ = makeMutableCopy(entityList_, capacity);
+          entityList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(entityList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -688,7 +687,7 @@ public final class SceneEntityDisappearNotifyOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearEntityList() {
-        entityList_ = emptyIntList();
+        entityList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

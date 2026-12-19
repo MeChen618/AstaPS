@@ -94,7 +94,7 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private AsterMidDetailInfo() {
-      campList_ = emptyList(emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo.class);
+      campList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -128,8 +128,8 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int CAMP_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo> campList_ =
-        emptyList(emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo> campList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo.class);
     /**
      * <code>repeated .AsterMidCampInfo camp_list = 2;</code>
      */
@@ -436,7 +436,7 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
         bitField0_ = 0;
         isOpen_ = false;
         if (campListBuilder_ == null) {
-          campList_ = emptyList(emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo.class);
+          campList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo.class);
         } else {
           campList_ = null;
           campListBuilder_.clear();
@@ -487,7 +487,7 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
           campList_.makeImmutable();
           result.campList_ = campList_;
         } else {
-          result.campList_ = campListBuilder_.buildProtobufList();
+          result.campList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(campListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -652,11 +652,11 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo> campList_ =
-          emptyList(emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo> campList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo.class);
       private void ensureCampListIsMutable() {
         if (!campList_.isModifiable()) {
-          campList_ = makeMutableCopy(campList_);
+          campList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(campList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -774,7 +774,7 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
       public Builder addAllCampList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo> values) {
         if (campListBuilder_ == null) {
-          campList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          campList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               campList_, values);
         } else {
           campListBuilder_.addAllMessages(values);
@@ -790,7 +790,7 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearCampList() {
         if (campListBuilder_ == null) {
-          campList_ = emptyList(emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo.class);
+          campList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo.class);
         } else {
           campListBuilder_.clear();
         }

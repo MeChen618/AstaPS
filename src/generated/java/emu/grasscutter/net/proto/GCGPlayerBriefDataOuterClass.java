@@ -178,7 +178,7 @@ public final class GCGPlayerBriefDataOuterClass extends com.google.protobuf.Gene
     private GCGPlayerBriefData() {
       nickName_ = "";
       XboxGamertag_ = "";
-      cardIdList_ = emptyIntList();
+      cardIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       psnId_ = "";
       onlineId_ = "";
     }
@@ -382,9 +382,8 @@ public final class GCGPlayerBriefDataOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int CARD_ID_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cardIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList cardIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 card_id_list = 8;</code>
      * @return A list containing the cardIdList.
@@ -882,7 +881,7 @@ public final class GCGPlayerBriefDataOuterClass extends com.google.protobuf.Gene
         XboxGamertag_ = "";
         controllerId_ = 0;
         internalGetMutableCardFaceMap().clear();
-        cardIdList_ = emptyIntList();
+        cardIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         psnId_ = "";
         profilePicture_ = null;
         if (profilePictureBuilder_ != null) {
@@ -1426,10 +1425,10 @@ public final class GCGPlayerBriefDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList cardIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList cardIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCardIdListIsMutable(int capacity) {
         if (!cardIdList_.isModifiable()) {
-          cardIdList_ = makeMutableCopy(cardIdList_, capacity);
+          cardIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cardIdList_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1504,7 +1503,7 @@ public final class GCGPlayerBriefDataOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearCardIdList() {
-        cardIdList_ = emptyIntList();
+        cardIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;

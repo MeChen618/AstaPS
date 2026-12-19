@@ -76,7 +76,7 @@ public final class BeyondLocalLevelDummyPointListDataOuterClass extends com.goog
       super(builder);
     }
     private BeyondLocalLevelDummyPointListData() {
-      dummyPoints_ = emptyList(emu.grasscutter.net.proto.BeyondLocalPointConfigDataOuterClass.BeyondLocalPointConfigData.class);
+      dummyPoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPointConfigDataOuterClass.BeyondLocalPointConfigData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalLevelDummyPointListDataOuterClass extends com.goog
 
     private int bitField0_;
     public static final int DUMMY_POINTS_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalPointConfigDataOuterClass.BeyondLocalPointConfigData> dummyPoints_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalPointConfigDataOuterClass.BeyondLocalPointConfigData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalPointConfigDataOuterClass.BeyondLocalPointConfigData> dummyPoints_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPointConfigDataOuterClass.BeyondLocalPointConfigData.class);
     /**
      * <code>repeated .BeyondLocalPointConfigData dummy_points = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalLevelDummyPointListDataOuterClass extends com.goog
         super.clear();
         bitField0_ = 0;
         if (dummyPointsBuilder_ == null) {
-          dummyPoints_ = emptyList(emu.grasscutter.net.proto.BeyondLocalPointConfigDataOuterClass.BeyondLocalPointConfigData.class);
+          dummyPoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPointConfigDataOuterClass.BeyondLocalPointConfigData.class);
         } else {
           dummyPoints_ = null;
           dummyPointsBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalLevelDummyPointListDataOuterClass extends com.goog
           dummyPoints_.makeImmutable();
           result.dummyPoints_ = dummyPoints_;
         } else {
-          result.dummyPoints_ = dummyPointsBuilder_.buildProtobufList();
+          result.dummyPoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dummyPointsBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalLevelDummyPointListDataOuterClass extends com.goog
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalPointConfigDataOuterClass.BeyondLocalPointConfigData> dummyPoints_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalPointConfigDataOuterClass.BeyondLocalPointConfigData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalPointConfigDataOuterClass.BeyondLocalPointConfigData> dummyPoints_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPointConfigDataOuterClass.BeyondLocalPointConfigData.class);
       private void ensureDummyPointsIsMutable() {
         if (!dummyPoints_.isModifiable()) {
-          dummyPoints_ = makeMutableCopy(dummyPoints_);
+          dummyPoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dummyPoints_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalLevelDummyPointListDataOuterClass extends com.goog
       public Builder addAllDummyPoints(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalPointConfigDataOuterClass.BeyondLocalPointConfigData> values) {
         if (dummyPointsBuilder_ == null) {
-          dummyPoints_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dummyPoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dummyPoints_, values);
         } else {
           dummyPointsBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalLevelDummyPointListDataOuterClass extends com.goog
        */
       public Builder clearDummyPoints() {
         if (dummyPointsBuilder_ == null) {
-          dummyPoints_ = emptyList(emu.grasscutter.net.proto.BeyondLocalPointConfigDataOuterClass.BeyondLocalPointConfigData.class);
+          dummyPoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPointConfigDataOuterClass.BeyondLocalPointConfigData.class);
         } else {
           dummyPointsBuilder_.clear();
         }

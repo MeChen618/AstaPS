@@ -138,10 +138,10 @@ public final class ECPMPDEBFGJOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private ECPMPDEBFGJ() {
-      gGAKBDADKMN_ = emptyIntList();
-      mINJLOALJJM_ = emptyIntList();
-      gJCEAGHNOHM_ = emptyIntList();
-      nHMLPOKADLG_ = emptyIntList();
+      gGAKBDADKMN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      mINJLOALJJM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      gJCEAGHNOHM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      nHMLPOKADLG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -197,9 +197,8 @@ public final class ECPMPDEBFGJOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int GGAKBDADKMN_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gGAKBDADKMN_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gGAKBDADKMN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 GGAKBDADKMN = 4;</code>
      * @return A list containing the gGAKBDADKMN.
@@ -227,9 +226,8 @@ public final class ECPMPDEBFGJOuterClass extends com.google.protobuf.GeneratedFi
     private int gGAKBDADKMNMemoizedSerializedSize = -1;
 
     public static final int MINJLOALJJM_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mINJLOALJJM_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mINJLOALJJM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 MINJLOALJJM = 5;</code>
      * @return A list containing the mINJLOALJJM.
@@ -257,9 +255,8 @@ public final class ECPMPDEBFGJOuterClass extends com.google.protobuf.GeneratedFi
     private int mINJLOALJJMMemoizedSerializedSize = -1;
 
     public static final int GJCEAGHNOHM_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gJCEAGHNOHM_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gJCEAGHNOHM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 GJCEAGHNOHM = 6;</code>
      * @return A list containing the gJCEAGHNOHM.
@@ -287,9 +284,8 @@ public final class ECPMPDEBFGJOuterClass extends com.google.protobuf.GeneratedFi
     private int gJCEAGHNOHMMemoizedSerializedSize = -1;
 
     public static final int NHMLPOKADLG_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList nHMLPOKADLG_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList nHMLPOKADLG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 NHMLPOKADLG = 7;</code>
      * @return A list containing the nHMLPOKADLG.
@@ -646,10 +642,10 @@ public final class ECPMPDEBFGJOuterClass extends com.google.protobuf.GeneratedFi
         jCLHKKDGNCD_ = 0;
         isActive_ = false;
         factorId_ = 0;
-        gGAKBDADKMN_ = emptyIntList();
-        mINJLOALJJM_ = emptyIntList();
-        gJCEAGHNOHM_ = emptyIntList();
-        nHMLPOKADLG_ = emptyIntList();
+        gGAKBDADKMN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        mINJLOALJJM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        gJCEAGHNOHM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        nHMLPOKADLG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -1000,10 +996,10 @@ public final class ECPMPDEBFGJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList gGAKBDADKMN_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gGAKBDADKMN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGGAKBDADKMNIsMutable(int capacity) {
         if (!gGAKBDADKMN_.isModifiable()) {
-          gGAKBDADKMN_ = makeMutableCopy(gGAKBDADKMN_, capacity);
+          gGAKBDADKMN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gGAKBDADKMN_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1078,16 +1074,16 @@ public final class ECPMPDEBFGJOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearGGAKBDADKMN() {
-        gGAKBDADKMN_ = emptyIntList();
+        gGAKBDADKMN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList mINJLOALJJM_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mINJLOALJJM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMINJLOALJJMIsMutable(int capacity) {
         if (!mINJLOALJJM_.isModifiable()) {
-          mINJLOALJJM_ = makeMutableCopy(mINJLOALJJM_, capacity);
+          mINJLOALJJM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mINJLOALJJM_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1162,16 +1158,16 @@ public final class ECPMPDEBFGJOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearMINJLOALJJM() {
-        mINJLOALJJM_ = emptyIntList();
+        mINJLOALJJM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList gJCEAGHNOHM_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gJCEAGHNOHM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGJCEAGHNOHMIsMutable(int capacity) {
         if (!gJCEAGHNOHM_.isModifiable()) {
-          gJCEAGHNOHM_ = makeMutableCopy(gJCEAGHNOHM_, capacity);
+          gJCEAGHNOHM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gJCEAGHNOHM_, capacity);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1246,16 +1242,16 @@ public final class ECPMPDEBFGJOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearGJCEAGHNOHM() {
-        gJCEAGHNOHM_ = emptyIntList();
+        gJCEAGHNOHM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList nHMLPOKADLG_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList nHMLPOKADLG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureNHMLPOKADLGIsMutable(int capacity) {
         if (!nHMLPOKADLG_.isModifiable()) {
-          nHMLPOKADLG_ = makeMutableCopy(nHMLPOKADLG_, capacity);
+          nHMLPOKADLG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nHMLPOKADLG_, capacity);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1330,7 +1326,7 @@ public final class ECPMPDEBFGJOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearNHMLPOKADLG() {
-        nHMLPOKADLG_ = emptyIntList();
+        nHMLPOKADLG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;

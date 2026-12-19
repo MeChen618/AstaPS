@@ -116,7 +116,7 @@ public final class OpActivityInfoOuterClass extends com.google.protobuf.Generate
       super(builder);
     }
     private OpActivityInfo() {
-      jAGELOEMENC_ = emptyIntList();
+      jAGELOEMENC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -223,9 +223,8 @@ public final class OpActivityInfoOuterClass extends com.google.protobuf.Generate
     }
 
     public static final int JAGELOEMENC_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList jAGELOEMENC_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList jAGELOEMENC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 JAGELOEMENC = 14;</code>
      * @return A list containing the jAGELOEMENC.
@@ -598,7 +597,7 @@ public final class OpActivityInfoOuterClass extends com.google.protobuf.Generate
         activityId_ = 0;
         isHasChange_ = false;
         beginTime_ = 0;
-        jAGELOEMENC_ = emptyIntList();
+        jAGELOEMENC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         scheduleId_ = 0;
         if (bonusInfoBuilder_ != null) {
           bonusInfoBuilder_.clear();
@@ -957,10 +956,10 @@ public final class OpActivityInfoOuterClass extends com.google.protobuf.Generate
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList jAGELOEMENC_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList jAGELOEMENC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureJAGELOEMENCIsMutable(int capacity) {
         if (!jAGELOEMENC_.isModifiable()) {
-          jAGELOEMENC_ = makeMutableCopy(jAGELOEMENC_, capacity);
+          jAGELOEMENC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(jAGELOEMENC_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1035,7 +1034,7 @@ public final class OpActivityInfoOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearJAGELOEMENC() {
-        jAGELOEMENC_ = emptyIntList();
+        jAGELOEMENC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;

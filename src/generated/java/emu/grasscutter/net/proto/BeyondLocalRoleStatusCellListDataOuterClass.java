@@ -93,8 +93,8 @@ public final class BeyondLocalRoleStatusCellListDataOuterClass extends com.googl
       super(builder);
     }
     private BeyondLocalRoleStatusCellListData() {
-      editData_ = emptyList(emu.grasscutter.net.proto.BeyondLocalRoleStatusCellDataOuterClass.BeyondLocalRoleStatusCellData.class);
-      targetTypeList_ = emptyIntList();
+      editData_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRoleStatusCellDataOuterClass.BeyondLocalRoleStatusCellData.class);
+      targetTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -117,8 +117,8 @@ public final class BeyondLocalRoleStatusCellListDataOuterClass extends com.googl
 
     private int bitField0_;
     public static final int EDIT_DATA_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalRoleStatusCellDataOuterClass.BeyondLocalRoleStatusCellData> editData_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalRoleStatusCellDataOuterClass.BeyondLocalRoleStatusCellData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalRoleStatusCellDataOuterClass.BeyondLocalRoleStatusCellData> editData_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRoleStatusCellDataOuterClass.BeyondLocalRoleStatusCellData.class);
     /**
      * <code>repeated .BeyondLocalRoleStatusCellData edit_data = 1;</code>
      */
@@ -168,9 +168,8 @@ public final class BeyondLocalRoleStatusCellListDataOuterClass extends com.googl
     }
 
     public static final int TARGET_TYPE_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList targetTypeList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList targetTypeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 target_type_list = 2;</code>
      * @return A list containing the targetTypeList.
@@ -426,13 +425,13 @@ public final class BeyondLocalRoleStatusCellListDataOuterClass extends com.googl
         super.clear();
         bitField0_ = 0;
         if (editDataBuilder_ == null) {
-          editData_ = emptyList(emu.grasscutter.net.proto.BeyondLocalRoleStatusCellDataOuterClass.BeyondLocalRoleStatusCellData.class);
+          editData_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRoleStatusCellDataOuterClass.BeyondLocalRoleStatusCellData.class);
         } else {
           editData_ = null;
           editDataBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
-        targetTypeList_ = emptyIntList();
+        targetTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -472,7 +471,7 @@ public final class BeyondLocalRoleStatusCellListDataOuterClass extends com.googl
           editData_.makeImmutable();
           result.editData_ = editData_;
         } else {
-          result.editData_ = editDataBuilder_.buildProtobufList();
+          result.editData_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(editDataBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -605,11 +604,11 @@ public final class BeyondLocalRoleStatusCellListDataOuterClass extends com.googl
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalRoleStatusCellDataOuterClass.BeyondLocalRoleStatusCellData> editData_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalRoleStatusCellDataOuterClass.BeyondLocalRoleStatusCellData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalRoleStatusCellDataOuterClass.BeyondLocalRoleStatusCellData> editData_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRoleStatusCellDataOuterClass.BeyondLocalRoleStatusCellData.class);
       private void ensureEditDataIsMutable() {
         if (!editData_.isModifiable()) {
-          editData_ = makeMutableCopy(editData_);
+          editData_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(editData_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -727,7 +726,7 @@ public final class BeyondLocalRoleStatusCellListDataOuterClass extends com.googl
       public Builder addAllEditData(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalRoleStatusCellDataOuterClass.BeyondLocalRoleStatusCellData> values) {
         if (editDataBuilder_ == null) {
-          editData_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          editData_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               editData_, values);
         } else {
           editDataBuilder_.addAllMessages(values);
@@ -743,7 +742,7 @@ public final class BeyondLocalRoleStatusCellListDataOuterClass extends com.googl
        */
       public Builder clearEditData() {
         if (editDataBuilder_ == null) {
-          editData_ = emptyList(emu.grasscutter.net.proto.BeyondLocalRoleStatusCellDataOuterClass.BeyondLocalRoleStatusCellData.class);
+          editData_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalRoleStatusCellDataOuterClass.BeyondLocalRoleStatusCellData.class);
         } else {
           editDataBuilder_.clear();
         }
@@ -839,10 +838,10 @@ public final class BeyondLocalRoleStatusCellListDataOuterClass extends com.googl
         return editDataBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList targetTypeList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList targetTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTargetTypeListIsMutable(int capacity) {
         if (!targetTypeList_.isModifiable()) {
-          targetTypeList_ = makeMutableCopy(targetTypeList_, capacity);
+          targetTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(targetTypeList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -917,7 +916,7 @@ public final class BeyondLocalRoleStatusCellListDataOuterClass extends com.googl
        * @return This builder for chaining.
        */
       public Builder clearTargetTypeList() {
-        targetTypeList_ = emptyIntList();
+        targetTypeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

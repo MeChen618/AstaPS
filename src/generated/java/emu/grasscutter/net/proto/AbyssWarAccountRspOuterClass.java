@@ -86,7 +86,7 @@ public final class AbyssWarAccountRspOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private AbyssWarAccountRsp() {
-      mINPDJOEMAN_ = emptyList(emu.grasscutter.net.proto.NBBNPNFIFKJOuterClass.NBBNPNFIFKJ.class);
+      mINPDJOEMAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NBBNPNFIFKJOuterClass.NBBNPNFIFKJ.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,8 +109,8 @@ public final class AbyssWarAccountRspOuterClass extends com.google.protobuf.Gene
 
     private int bitField0_;
     public static final int MINPDJOEMAN_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.NBBNPNFIFKJOuterClass.NBBNPNFIFKJ> mINPDJOEMAN_ =
-        emptyList(emu.grasscutter.net.proto.NBBNPNFIFKJOuterClass.NBBNPNFIFKJ.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.NBBNPNFIFKJOuterClass.NBBNPNFIFKJ> mINPDJOEMAN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NBBNPNFIFKJOuterClass.NBBNPNFIFKJ.class);
     /**
      * <code>repeated .NBBNPNFIFKJ MINPDJOEMAN = 1;</code>
      */
@@ -386,7 +386,7 @@ public final class AbyssWarAccountRspOuterClass extends com.google.protobuf.Gene
         super.clear();
         bitField0_ = 0;
         if (mINPDJOEMANBuilder_ == null) {
-          mINPDJOEMAN_ = emptyList(emu.grasscutter.net.proto.NBBNPNFIFKJOuterClass.NBBNPNFIFKJ.class);
+          mINPDJOEMAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NBBNPNFIFKJOuterClass.NBBNPNFIFKJ.class);
         } else {
           mINPDJOEMAN_ = null;
           mINPDJOEMANBuilder_.clear();
@@ -432,7 +432,7 @@ public final class AbyssWarAccountRspOuterClass extends com.google.protobuf.Gene
           mINPDJOEMAN_.makeImmutable();
           result.mINPDJOEMAN_ = mINPDJOEMAN_;
         } else {
-          result.mINPDJOEMAN_ = mINPDJOEMANBuilder_.buildProtobufList();
+          result.mINPDJOEMAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mINPDJOEMANBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -545,11 +545,11 @@ public final class AbyssWarAccountRspOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.NBBNPNFIFKJOuterClass.NBBNPNFIFKJ> mINPDJOEMAN_ =
-          emptyList(emu.grasscutter.net.proto.NBBNPNFIFKJOuterClass.NBBNPNFIFKJ.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.NBBNPNFIFKJOuterClass.NBBNPNFIFKJ> mINPDJOEMAN_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NBBNPNFIFKJOuterClass.NBBNPNFIFKJ.class);
       private void ensureMINPDJOEMANIsMutable() {
         if (!mINPDJOEMAN_.isModifiable()) {
-          mINPDJOEMAN_ = makeMutableCopy(mINPDJOEMAN_);
+          mINPDJOEMAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mINPDJOEMAN_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -667,7 +667,7 @@ public final class AbyssWarAccountRspOuterClass extends com.google.protobuf.Gene
       public Builder addAllMINPDJOEMAN(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.NBBNPNFIFKJOuterClass.NBBNPNFIFKJ> values) {
         if (mINPDJOEMANBuilder_ == null) {
-          mINPDJOEMAN_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          mINPDJOEMAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               mINPDJOEMAN_, values);
         } else {
           mINPDJOEMANBuilder_.addAllMessages(values);
@@ -683,7 +683,7 @@ public final class AbyssWarAccountRspOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearMINPDJOEMAN() {
         if (mINPDJOEMANBuilder_ == null) {
-          mINPDJOEMAN_ = emptyList(emu.grasscutter.net.proto.NBBNPNFIFKJOuterClass.NBBNPNFIFKJ.class);
+          mINPDJOEMAN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.NBBNPNFIFKJOuterClass.NBBNPNFIFKJ.class);
         } else {
           mINPDJOEMANBuilder_.clear();
         }

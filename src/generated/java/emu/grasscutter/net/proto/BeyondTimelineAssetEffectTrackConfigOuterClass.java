@@ -132,7 +132,7 @@ public final class BeyondTimelineAssetEffectTrackConfigOuterClass extends com.go
       super(builder);
     }
     private BeyondTimelineAssetEffectTrackConfig() {
-      iJKPKIKOHDM_ = emptyIntList();
+      iJKPKIKOHDM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -155,9 +155,8 @@ public final class BeyondTimelineAssetEffectTrackConfigOuterClass extends com.go
 
     private int bitField0_;
     public static final int IJKPKIKOHDM_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList iJKPKIKOHDM_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList iJKPKIKOHDM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
         emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType> iJKPKIKOHDM_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
@@ -618,7 +617,7 @@ public final class BeyondTimelineAssetEffectTrackConfigOuterClass extends com.go
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        iJKPKIKOHDM_ = emptyIntList();
+        iJKPKIKOHDM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         filterType_ = 0;
         filter_ = null;
         if (filterBuilder_ != null) {
@@ -837,10 +836,10 @@ public final class BeyondTimelineAssetEffectTrackConfigOuterClass extends com.go
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList iJKPKIKOHDM_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList iJKPKIKOHDM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureIJKPKIKOHDMIsMutable(int capacity) {
         if (!iJKPKIKOHDM_.isModifiable()) {
-          iJKPKIKOHDM_ = makeMutableCopy(iJKPKIKOHDM_, capacity);
+          iJKPKIKOHDM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(iJKPKIKOHDM_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -914,7 +913,7 @@ public final class BeyondTimelineAssetEffectTrackConfigOuterClass extends com.go
        * @return This builder for chaining.
        */
       public Builder clearIJKPKIKOHDM() {
-        iJKPKIKOHDM_ = emptyIntList();
+        iJKPKIKOHDM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

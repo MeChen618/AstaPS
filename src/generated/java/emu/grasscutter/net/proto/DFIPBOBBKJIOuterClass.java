@@ -160,7 +160,7 @@ public final class DFIPBOBBKJIOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private DFIPBOBBKJI() {
-      ePHHJBOJBCK_ = emptyList(emu.grasscutter.net.proto.TemplatePotionInfo._TemplatePotionInfo.class);
+      ePHHJBOJBCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TemplatePotionInfo._TemplatePotionInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -183,8 +183,8 @@ public final class DFIPBOBBKJIOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int EPHHJBOJBCK_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.TemplatePotionInfo._TemplatePotionInfo> ePHHJBOJBCK_ =
-        emptyList(emu.grasscutter.net.proto.TemplatePotionInfo._TemplatePotionInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.TemplatePotionInfo._TemplatePotionInfo> ePHHJBOJBCK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TemplatePotionInfo._TemplatePotionInfo.class);
     /**
      * <code>repeated ._TemplatePotionInfo EPHHJBOJBCK = 1;</code>
      */
@@ -741,7 +741,7 @@ public final class DFIPBOBBKJIOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         if (ePHHJBOJBCKBuilder_ == null) {
-          ePHHJBOJBCK_ = emptyList(emu.grasscutter.net.proto.TemplatePotionInfo._TemplatePotionInfo.class);
+          ePHHJBOJBCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TemplatePotionInfo._TemplatePotionInfo.class);
         } else {
           ePHHJBOJBCK_ = null;
           ePHHJBOJBCKBuilder_.clear();
@@ -817,7 +817,7 @@ public final class DFIPBOBBKJIOuterClass extends com.google.protobuf.GeneratedFi
           ePHHJBOJBCK_.makeImmutable();
           result.ePHHJBOJBCK_ = ePHHJBOJBCK_;
         } else {
-          result.ePHHJBOJBCK_ = ePHHJBOJBCKBuilder_.buildProtobufList();
+          result.ePHHJBOJBCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ePHHJBOJBCKBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -1040,11 +1040,11 @@ public final class DFIPBOBBKJIOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.TemplatePotionInfo._TemplatePotionInfo> ePHHJBOJBCK_ =
-          emptyList(emu.grasscutter.net.proto.TemplatePotionInfo._TemplatePotionInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.TemplatePotionInfo._TemplatePotionInfo> ePHHJBOJBCK_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TemplatePotionInfo._TemplatePotionInfo.class);
       private void ensureEPHHJBOJBCKIsMutable() {
         if (!ePHHJBOJBCK_.isModifiable()) {
-          ePHHJBOJBCK_ = makeMutableCopy(ePHHJBOJBCK_);
+          ePHHJBOJBCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(ePHHJBOJBCK_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1162,7 +1162,7 @@ public final class DFIPBOBBKJIOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllEPHHJBOJBCK(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.TemplatePotionInfo._TemplatePotionInfo> values) {
         if (ePHHJBOJBCKBuilder_ == null) {
-          ePHHJBOJBCK_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          ePHHJBOJBCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               ePHHJBOJBCK_, values);
         } else {
           ePHHJBOJBCKBuilder_.addAllMessages(values);
@@ -1178,7 +1178,7 @@ public final class DFIPBOBBKJIOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearEPHHJBOJBCK() {
         if (ePHHJBOJBCKBuilder_ == null) {
-          ePHHJBOJBCK_ = emptyList(emu.grasscutter.net.proto.TemplatePotionInfo._TemplatePotionInfo.class);
+          ePHHJBOJBCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TemplatePotionInfo._TemplatePotionInfo.class);
         } else {
           ePHHJBOJBCKBuilder_.clear();
         }

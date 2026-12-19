@@ -100,8 +100,8 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
       super(builder);
     }
     private OptionComp() {
-      colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
-      optionList_ = emptyList(emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.class);
+      colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+      optionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -124,8 +124,8 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
 
     private int bitField0_;
     public static final int COLLIDER_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> colliderList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> colliderList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
     /**
      * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
      */
@@ -175,8 +175,8 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
     }
 
     public static final int OPTION_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig> optionList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig> optionList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.class);
     /**
      * <code>repeated .BeyondOptionConfig option_list = 2;</code>
      */
@@ -442,14 +442,14 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         super.clear();
         bitField0_ = 0;
         if (colliderListBuilder_ == null) {
-          colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
         } else {
           colliderList_ = null;
           colliderListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         if (optionListBuilder_ == null) {
-          optionList_ = emptyList(emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.class);
+          optionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.class);
         } else {
           optionList_ = null;
           optionListBuilder_.clear();
@@ -494,7 +494,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
           colliderList_.makeImmutable();
           result.colliderList_ = colliderList_;
         } else {
-          result.colliderList_ = colliderListBuilder_.buildProtobufList();
+          result.colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(colliderListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
           optionList_.makeImmutable();
           result.optionList_ = optionList_;
         } else {
-          result.optionList_ = optionListBuilder_.buildProtobufList();
+          result.optionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(optionListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -645,11 +645,11 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> colliderList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> colliderList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
       private void ensureColliderListIsMutable() {
         if (!colliderList_.isModifiable()) {
-          colliderList_ = makeMutableCopy(colliderList_);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(colliderList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -767,7 +767,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
       public Builder addAllColliderList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> values) {
         if (colliderListBuilder_ == null) {
-          colliderList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               colliderList_, values);
         } else {
           colliderListBuilder_.addAllMessages(values);
@@ -783,7 +783,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder clearColliderList() {
         if (colliderListBuilder_ == null) {
-          colliderList_ = emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+          colliderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
         } else {
           colliderListBuilder_.clear();
         }
@@ -879,11 +879,11 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         return colliderListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig> optionList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig> optionList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.class);
       private void ensureOptionListIsMutable() {
         if (!optionList_.isModifiable()) {
-          optionList_ = makeMutableCopy(optionList_);
+          optionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(optionList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1001,7 +1001,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
       public Builder addAllOptionList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig> values) {
         if (optionListBuilder_ == null) {
-          optionList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          optionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               optionList_, values);
         } else {
           optionListBuilder_.addAllMessages(values);
@@ -1017,7 +1017,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder clearOptionList() {
         if (optionListBuilder_ == null) {
-          optionList_ = emptyList(emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.class);
+          optionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.class);
         } else {
           optionListBuilder_.clear();
         }

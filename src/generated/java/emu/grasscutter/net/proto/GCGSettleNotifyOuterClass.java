@@ -232,10 +232,10 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
     }
     private GCGSettleNotify() {
       businessType_ = 0;
-      forbidFinishChallengeList_ = emptyIntList();
-      rewardItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      forbidFinishChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       reason_ = 0;
-      finishedChallengeIdList_ = emptyIntList();
+      finishedChallengeIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -367,9 +367,8 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int FORBID_FINISH_CHALLENGE_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList forbidFinishChallengeList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList forbidFinishChallengeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 forbid_finish_challenge_list = 6;</code>
      * @return A list containing the forbidFinishChallengeList.
@@ -397,8 +396,8 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
     private int forbidFinishChallengeListMemoizedSerializedSize = -1;
 
     public static final int REWARD_ITEM_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> rewardItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> rewardItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam reward_item_list = 7;</code>
      */
@@ -477,9 +476,8 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int FINISHED_CHALLENGE_ID_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList finishedChallengeIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList finishedChallengeIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 finished_challenge_id_list = 12;</code>
      * @return A list containing the finishedChallengeIdList.
@@ -1085,9 +1083,9 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         }
         businessType_ = 0;
         gameId_ = 0;
-        forbidFinishChallengeList_ = emptyIntList();
+        forbidFinishChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (rewardItemListBuilder_ == null) {
-          rewardItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           rewardItemList_ = null;
           rewardItemListBuilder_.clear();
@@ -1095,7 +1093,7 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         bitField0_ = (bitField0_ & ~0x00000010);;
         winControllerId_ = 0;
         reason_ = 0;
-        finishedChallengeIdList_ = emptyIntList();
+        finishedChallengeIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         isWin_ = false;
         if (pveActivitySettleBuilder_ != null) {
           pveActivitySettleBuilder_.clear();
@@ -1169,7 +1167,7 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
           rewardItemList_.makeImmutable();
           result.rewardItemList_ = rewardItemList_;
         } else {
-          result.rewardItemList_ = rewardItemListBuilder_.buildProtobufList();
+          result.rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rewardItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -1687,10 +1685,10 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList forbidFinishChallengeList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList forbidFinishChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureForbidFinishChallengeListIsMutable(int capacity) {
         if (!forbidFinishChallengeList_.isModifiable()) {
-          forbidFinishChallengeList_ = makeMutableCopy(forbidFinishChallengeList_, capacity);
+          forbidFinishChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(forbidFinishChallengeList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1765,17 +1763,17 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearForbidFinishChallengeList() {
-        forbidFinishChallengeList_ = emptyIntList();
+        forbidFinishChallengeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> rewardItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> rewardItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureRewardItemListIsMutable() {
         if (!rewardItemList_.isModifiable()) {
-          rewardItemList_ = makeMutableCopy(rewardItemList_);
+          rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(rewardItemList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1893,7 +1891,7 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
       public Builder addAllRewardItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (rewardItemListBuilder_ == null) {
-          rewardItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               rewardItemList_, values);
         } else {
           rewardItemListBuilder_.addAllMessages(values);
@@ -1909,7 +1907,7 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearRewardItemList() {
         if (rewardItemListBuilder_ == null) {
-          rewardItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           rewardItemListBuilder_.clear();
         }
@@ -2089,10 +2087,10 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList finishedChallengeIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList finishedChallengeIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFinishedChallengeIdListIsMutable(int capacity) {
         if (!finishedChallengeIdList_.isModifiable()) {
-          finishedChallengeIdList_ = makeMutableCopy(finishedChallengeIdList_, capacity);
+          finishedChallengeIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(finishedChallengeIdList_, capacity);
         }
         bitField0_ |= 0x00000080;
       }
@@ -2167,7 +2165,7 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearFinishedChallengeIdList() {
-        finishedChallengeIdList_ = emptyIntList();
+        finishedChallengeIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;

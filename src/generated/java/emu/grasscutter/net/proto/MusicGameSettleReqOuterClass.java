@@ -120,8 +120,8 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private MusicGameSettleReq() {
-      buriedPointNoteList_ = emptyIntList();
-      judgmentCountList_ = emptyIntList();
+      buriedPointNoteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      judgmentCountList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -155,9 +155,8 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int BURIED_POINT_NOTE_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList buriedPointNoteList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList buriedPointNoteList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 buried_point_note_list = 2;</code>
      * @return A list containing the buriedPointNoteList.
@@ -185,9 +184,8 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
     private int buriedPointNoteListMemoizedSerializedSize = -1;
 
     public static final int JUDGMENT_COUNT_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList judgmentCountList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList judgmentCountList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 judgment_count_list = 4;</code>
      * @return A list containing the judgmentCountList.
@@ -561,8 +559,8 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
         super.clear();
         bitField0_ = 0;
         keyAudioVolume_ = 0;
-        buriedPointNoteList_ = emptyIntList();
-        judgmentCountList_ = emptyIntList();
+        buriedPointNoteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        judgmentCountList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         hasSetDropSpeed_ = false;
         hasSetBeatmapDelay_ = false;
         beatmapDelay_ = 0;
@@ -813,10 +811,10 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList buriedPointNoteList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList buriedPointNoteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureBuriedPointNoteListIsMutable(int capacity) {
         if (!buriedPointNoteList_.isModifiable()) {
-          buriedPointNoteList_ = makeMutableCopy(buriedPointNoteList_, capacity);
+          buriedPointNoteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(buriedPointNoteList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -891,16 +889,16 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearBuriedPointNoteList() {
-        buriedPointNoteList_ = emptyIntList();
+        buriedPointNoteList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList judgmentCountList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList judgmentCountList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureJudgmentCountListIsMutable(int capacity) {
         if (!judgmentCountList_.isModifiable()) {
-          judgmentCountList_ = makeMutableCopy(judgmentCountList_, capacity);
+          judgmentCountList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(judgmentCountList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -975,7 +973,7 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearJudgmentCountList() {
-        judgmentCountList_ = emptyIntList();
+        judgmentCountList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

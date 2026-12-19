@@ -98,7 +98,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
       super(builder);
     }
     private QuestUpdateQuestVarReq() {
-      questVarOpList_ = emptyList(emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.class);
+      questVarOpList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -143,8 +143,8 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
     }
 
     public static final int QUEST_VAR_OP_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp> questVarOpList_ =
-        emptyList(emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp> questVarOpList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.class);
     /**
      * <code>repeated .QuestVarOp quest_var_op_list = 5;</code>
      */
@@ -444,7 +444,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         parentQuestId_ = 0;
         questId_ = 0;
         if (questVarOpListBuilder_ == null) {
-          questVarOpList_ = emptyList(emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.class);
+          questVarOpList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.class);
         } else {
           questVarOpList_ = null;
           questVarOpListBuilder_.clear();
@@ -498,7 +498,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
           questVarOpList_.makeImmutable();
           result.questVarOpList_ = questVarOpList_;
         } else {
-          result.questVarOpList_ = questVarOpListBuilder_.buildProtobufList();
+          result.questVarOpList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(questVarOpListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -691,11 +691,11 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp> questVarOpList_ =
-          emptyList(emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp> questVarOpList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.class);
       private void ensureQuestVarOpListIsMutable() {
         if (!questVarOpList_.isModifiable()) {
-          questVarOpList_ = makeMutableCopy(questVarOpList_);
+          questVarOpList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(questVarOpList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -813,7 +813,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
       public Builder addAllQuestVarOpList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp> values) {
         if (questVarOpListBuilder_ == null) {
-          questVarOpList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          questVarOpList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               questVarOpList_, values);
         } else {
           questVarOpListBuilder_.addAllMessages(values);
@@ -829,7 +829,7 @@ public final class QuestUpdateQuestVarReqOuterClass extends com.google.protobuf.
        */
       public Builder clearQuestVarOpList() {
         if (questVarOpListBuilder_ == null) {
-          questVarOpList_ = emptyList(emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.class);
+          questVarOpList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.QuestVarOpOuterClass.QuestVarOp.class);
         } else {
           questVarOpListBuilder_.clear();
         }

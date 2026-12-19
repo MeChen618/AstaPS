@@ -99,7 +99,7 @@ public final class OAMLOHLJCEJOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private OAMLOHLJCEJ() {
-      oIDOCIJODFJ_ = emptyIntList();
+      oIDOCIJODFJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -155,9 +155,8 @@ public final class OAMLOHLJCEJOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int OIDOCIJODFJ_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList oIDOCIJODFJ_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList oIDOCIJODFJ_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 OIDOCIJODFJ = 4;</code>
      * @return A list containing the oIDOCIJODFJ.
@@ -478,7 +477,7 @@ public final class OAMLOHLJCEJOuterClass extends com.google.protobuf.GeneratedFi
         levelId_ = 0;
         isOpen_ = false;
         isFinish_ = false;
-        oIDOCIJODFJ_ = emptyIntList();
+        oIDOCIJODFJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bestScore_ = 0;
         jFJKLLGCAFN_ = 0;
         return this;
@@ -759,10 +758,10 @@ public final class OAMLOHLJCEJOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList oIDOCIJODFJ_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList oIDOCIJODFJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureOIDOCIJODFJIsMutable(int capacity) {
         if (!oIDOCIJODFJ_.isModifiable()) {
-          oIDOCIJODFJ_ = makeMutableCopy(oIDOCIJODFJ_, capacity);
+          oIDOCIJODFJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oIDOCIJODFJ_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -837,7 +836,7 @@ public final class OAMLOHLJCEJOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearOIDOCIJODFJ() {
-        oIDOCIJODFJ_ = emptyIntList();
+        oIDOCIJODFJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

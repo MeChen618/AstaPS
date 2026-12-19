@@ -119,8 +119,8 @@ public final class GCGStartChallengeByCheckRewardRspOuterClass extends com.googl
       super(builder);
     }
     private GCGStartChallengeByCheckRewardRsp() {
-      fBNGBNEGKDL_ = emptyIntList();
-      bMOJCJKAAFE_ = emptyIntList();
+      fBNGBNEGKDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      bMOJCJKAAFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       levelType_ = 0;
     }
 
@@ -166,9 +166,8 @@ public final class GCGStartChallengeByCheckRewardRspOuterClass extends com.googl
     }
 
     public static final int FBNGBNEGKDL_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fBNGBNEGKDL_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fBNGBNEGKDL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 FBNGBNEGKDL = 9;</code>
      * @return A list containing the fBNGBNEGKDL.
@@ -196,9 +195,8 @@ public final class GCGStartChallengeByCheckRewardRspOuterClass extends com.googl
     private int fBNGBNEGKDLMemoizedSerializedSize = -1;
 
     public static final int BMOJCJKAAFE_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList bMOJCJKAAFE_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList bMOJCJKAAFE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 BMOJCJKAAFE = 11;</code>
      * @return A list containing the bMOJCJKAAFE.
@@ -542,8 +540,8 @@ public final class GCGStartChallengeByCheckRewardRspOuterClass extends com.googl
         bitField0_ = 0;
         configId_ = 0;
         levelId_ = 0;
-        fBNGBNEGKDL_ = emptyIntList();
-        bMOJCJKAAFE_ = emptyIntList();
+        fBNGBNEGKDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        bMOJCJKAAFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         levelType_ = 0;
         retcode_ = 0;
         return this;
@@ -812,10 +810,10 @@ public final class GCGStartChallengeByCheckRewardRspOuterClass extends com.googl
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList fBNGBNEGKDL_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fBNGBNEGKDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFBNGBNEGKDLIsMutable(int capacity) {
         if (!fBNGBNEGKDL_.isModifiable()) {
-          fBNGBNEGKDL_ = makeMutableCopy(fBNGBNEGKDL_, capacity);
+          fBNGBNEGKDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fBNGBNEGKDL_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -890,16 +888,16 @@ public final class GCGStartChallengeByCheckRewardRspOuterClass extends com.googl
        * @return This builder for chaining.
        */
       public Builder clearFBNGBNEGKDL() {
-        fBNGBNEGKDL_ = emptyIntList();
+        fBNGBNEGKDL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList bMOJCJKAAFE_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList bMOJCJKAAFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureBMOJCJKAAFEIsMutable(int capacity) {
         if (!bMOJCJKAAFE_.isModifiable()) {
-          bMOJCJKAAFE_ = makeMutableCopy(bMOJCJKAAFE_, capacity);
+          bMOJCJKAAFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bMOJCJKAAFE_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -974,7 +972,7 @@ public final class GCGStartChallengeByCheckRewardRspOuterClass extends com.googl
        * @return This builder for chaining.
        */
       public Builder clearBMOJCJKAAFE() {
-        bMOJCJKAAFE_ = emptyIntList();
+        bMOJCJKAAFE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

@@ -152,10 +152,10 @@ public final class HideAndSeekSettleNotifyOuterClass extends com.google.protobuf
       super(builder);
     }
     private HideAndSeekSettleNotify() {
-      winnerList_ = emptyIntList();
+      winnerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       reason_ = 0;
-      scoreList_ = emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
-      settleInfoList_ = emptyList(emu.grasscutter.net.proto.HideAndSeekSettleInfoOuterClass.HideAndSeekSettleInfo.class);
+      scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
+      settleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HideAndSeekSettleInfoOuterClass.HideAndSeekSettleInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -337,9 +337,8 @@ public final class HideAndSeekSettleNotifyOuterClass extends com.google.protobuf
     }
 
     public static final int WINNER_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList winnerList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList winnerList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 winner_list = 4;</code>
      * @return A list containing the winnerList.
@@ -385,8 +384,8 @@ public final class HideAndSeekSettleNotifyOuterClass extends com.google.protobuf
     }
 
     public static final int SCORE_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> scoreList_ =
-        emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> scoreList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
     /**
      * <code>repeated .ExhibitionDisplayInfo score_list = 6;</code>
      */
@@ -436,8 +435,8 @@ public final class HideAndSeekSettleNotifyOuterClass extends com.google.protobuf
     }
 
     public static final int SETTLE_INFO_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HideAndSeekSettleInfoOuterClass.HideAndSeekSettleInfo> settleInfoList_ =
-        emptyList(emu.grasscutter.net.proto.HideAndSeekSettleInfoOuterClass.HideAndSeekSettleInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HideAndSeekSettleInfoOuterClass.HideAndSeekSettleInfo> settleInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HideAndSeekSettleInfoOuterClass.HideAndSeekSettleInfo.class);
     /**
      * <code>repeated .HideAndSeekSettleInfo settle_info_list = 7;</code>
      */
@@ -799,17 +798,17 @@ public final class HideAndSeekSettleNotifyOuterClass extends com.google.protobuf
         playIndex_ = 0;
         stageType_ = 0;
         costTime_ = 0;
-        winnerList_ = emptyIntList();
+        winnerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         reason_ = 0;
         if (scoreListBuilder_ == null) {
-          scoreList_ = emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
+          scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
         } else {
           scoreList_ = null;
           scoreListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000020);;
         if (settleInfoListBuilder_ == null) {
-          settleInfoList_ = emptyList(emu.grasscutter.net.proto.HideAndSeekSettleInfoOuterClass.HideAndSeekSettleInfo.class);
+          settleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HideAndSeekSettleInfoOuterClass.HideAndSeekSettleInfo.class);
         } else {
           settleInfoList_ = null;
           settleInfoListBuilder_.clear();
@@ -875,7 +874,7 @@ public final class HideAndSeekSettleNotifyOuterClass extends com.google.protobuf
           scoreList_.makeImmutable();
           result.scoreList_ = scoreList_;
         } else {
-          result.scoreList_ = scoreListBuilder_.buildProtobufList();
+          result.scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(scoreListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -883,7 +882,7 @@ public final class HideAndSeekSettleNotifyOuterClass extends com.google.protobuf
           settleInfoList_.makeImmutable();
           result.settleInfoList_ = settleInfoList_;
         } else {
-          result.settleInfoList_ = settleInfoListBuilder_.buildProtobufList();
+          result.settleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(settleInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -1194,10 +1193,10 @@ public final class HideAndSeekSettleNotifyOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList winnerList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList winnerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureWinnerListIsMutable(int capacity) {
         if (!winnerList_.isModifiable()) {
-          winnerList_ = makeMutableCopy(winnerList_, capacity);
+          winnerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(winnerList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1272,7 +1271,7 @@ public final class HideAndSeekSettleNotifyOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearWinnerList() {
-        winnerList_ = emptyIntList();
+        winnerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
@@ -1330,11 +1329,11 @@ public final class HideAndSeekSettleNotifyOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> scoreList_ =
-          emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> scoreList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
       private void ensureScoreListIsMutable() {
         if (!scoreList_.isModifiable()) {
-          scoreList_ = makeMutableCopy(scoreList_);
+          scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(scoreList_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1452,7 +1451,7 @@ public final class HideAndSeekSettleNotifyOuterClass extends com.google.protobuf
       public Builder addAllScoreList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> values) {
         if (scoreListBuilder_ == null) {
-          scoreList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               scoreList_, values);
         } else {
           scoreListBuilder_.addAllMessages(values);
@@ -1468,7 +1467,7 @@ public final class HideAndSeekSettleNotifyOuterClass extends com.google.protobuf
        */
       public Builder clearScoreList() {
         if (scoreListBuilder_ == null) {
-          scoreList_ = emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
+          scoreList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class);
         } else {
           scoreListBuilder_.clear();
         }
@@ -1564,11 +1563,11 @@ public final class HideAndSeekSettleNotifyOuterClass extends com.google.protobuf
         return scoreListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HideAndSeekSettleInfoOuterClass.HideAndSeekSettleInfo> settleInfoList_ =
-          emptyList(emu.grasscutter.net.proto.HideAndSeekSettleInfoOuterClass.HideAndSeekSettleInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HideAndSeekSettleInfoOuterClass.HideAndSeekSettleInfo> settleInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HideAndSeekSettleInfoOuterClass.HideAndSeekSettleInfo.class);
       private void ensureSettleInfoListIsMutable() {
         if (!settleInfoList_.isModifiable()) {
-          settleInfoList_ = makeMutableCopy(settleInfoList_);
+          settleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(settleInfoList_);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1686,7 +1685,7 @@ public final class HideAndSeekSettleNotifyOuterClass extends com.google.protobuf
       public Builder addAllSettleInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HideAndSeekSettleInfoOuterClass.HideAndSeekSettleInfo> values) {
         if (settleInfoListBuilder_ == null) {
-          settleInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          settleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               settleInfoList_, values);
         } else {
           settleInfoListBuilder_.addAllMessages(values);
@@ -1702,7 +1701,7 @@ public final class HideAndSeekSettleNotifyOuterClass extends com.google.protobuf
        */
       public Builder clearSettleInfoList() {
         if (settleInfoListBuilder_ == null) {
-          settleInfoList_ = emptyList(emu.grasscutter.net.proto.HideAndSeekSettleInfoOuterClass.HideAndSeekSettleInfo.class);
+          settleInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HideAndSeekSettleInfoOuterClass.HideAndSeekSettleInfo.class);
         } else {
           settleInfoListBuilder_.clear();
         }

@@ -112,7 +112,7 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
       super(builder);
     }
     private FindHilichurlDetailInfo() {
-      dayContentInfoList_ = emptyList(emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo.class);
+      dayContentInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -157,8 +157,8 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
     }
 
     public static final int DAY_CONTENT_INFO_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo> dayContentInfoList_ =
-        emptyList(emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo> dayContentInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo.class);
     /**
      * <code>repeated .FindHilichurlDayContentInfo day_content_info_list = 3;</code>
      */
@@ -522,7 +522,7 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
         dayIndex_ = 0;
         playerDayIndex_ = 0;
         if (dayContentInfoListBuilder_ == null) {
-          dayContentInfoList_ = emptyList(emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo.class);
+          dayContentInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo.class);
         } else {
           dayContentInfoList_ = null;
           dayContentInfoListBuilder_.clear();
@@ -579,7 +579,7 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
           dayContentInfoList_.makeImmutable();
           result.dayContentInfoList_ = dayContentInfoList_;
         } else {
-          result.dayContentInfoList_ = dayContentInfoListBuilder_.buildProtobufList();
+          result.dayContentInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dayContentInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -808,11 +808,11 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo> dayContentInfoList_ =
-          emptyList(emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo> dayContentInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo.class);
       private void ensureDayContentInfoListIsMutable() {
         if (!dayContentInfoList_.isModifiable()) {
-          dayContentInfoList_ = makeMutableCopy(dayContentInfoList_);
+          dayContentInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dayContentInfoList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -930,7 +930,7 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
       public Builder addAllDayContentInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo> values) {
         if (dayContentInfoListBuilder_ == null) {
-          dayContentInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dayContentInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dayContentInfoList_, values);
         } else {
           dayContentInfoListBuilder_.addAllMessages(values);
@@ -946,7 +946,7 @@ public final class FindHilichurlDetailInfoOuterClass extends com.google.protobuf
        */
       public Builder clearDayContentInfoList() {
         if (dayContentInfoListBuilder_ == null) {
-          dayContentInfoList_ = emptyList(emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo.class);
+          dayContentInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FindHilichurlDayContentInfoOuterClass.FindHilichurlDayContentInfo.class);
         } else {
           dayContentInfoListBuilder_.clear();
         }

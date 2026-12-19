@@ -80,7 +80,7 @@ public final class EntityAuthorityChangeNotifyOuterClass extends com.google.prot
       super(builder);
     }
     private EntityAuthorityChangeNotify() {
-      authorityChangeList_ = emptyList(emu.grasscutter.net.proto.AuthorityChangeOuterClass.AuthorityChange.class);
+      authorityChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AuthorityChangeOuterClass.AuthorityChange.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class EntityAuthorityChangeNotifyOuterClass extends com.google.prot
 
     private int bitField0_;
     public static final int AUTHORITY_CHANGE_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AuthorityChangeOuterClass.AuthorityChange> authorityChangeList_ =
-        emptyList(emu.grasscutter.net.proto.AuthorityChangeOuterClass.AuthorityChange.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AuthorityChangeOuterClass.AuthorityChange> authorityChangeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AuthorityChangeOuterClass.AuthorityChange.class);
     /**
      * <code>repeated .AuthorityChange authority_change_list = 9;</code>
      */
@@ -358,7 +358,7 @@ public final class EntityAuthorityChangeNotifyOuterClass extends com.google.prot
         super.clear();
         bitField0_ = 0;
         if (authorityChangeListBuilder_ == null) {
-          authorityChangeList_ = emptyList(emu.grasscutter.net.proto.AuthorityChangeOuterClass.AuthorityChange.class);
+          authorityChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AuthorityChangeOuterClass.AuthorityChange.class);
         } else {
           authorityChangeList_ = null;
           authorityChangeListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class EntityAuthorityChangeNotifyOuterClass extends com.google.prot
           authorityChangeList_.makeImmutable();
           result.authorityChangeList_ = authorityChangeList_;
         } else {
-          result.authorityChangeList_ = authorityChangeListBuilder_.buildProtobufList();
+          result.authorityChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(authorityChangeListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class EntityAuthorityChangeNotifyOuterClass extends com.google.prot
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AuthorityChangeOuterClass.AuthorityChange> authorityChangeList_ =
-          emptyList(emu.grasscutter.net.proto.AuthorityChangeOuterClass.AuthorityChange.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AuthorityChangeOuterClass.AuthorityChange> authorityChangeList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AuthorityChangeOuterClass.AuthorityChange.class);
       private void ensureAuthorityChangeListIsMutable() {
         if (!authorityChangeList_.isModifiable()) {
-          authorityChangeList_ = makeMutableCopy(authorityChangeList_);
+          authorityChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(authorityChangeList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class EntityAuthorityChangeNotifyOuterClass extends com.google.prot
       public Builder addAllAuthorityChangeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AuthorityChangeOuterClass.AuthorityChange> values) {
         if (authorityChangeListBuilder_ == null) {
-          authorityChangeList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          authorityChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               authorityChangeList_, values);
         } else {
           authorityChangeListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class EntityAuthorityChangeNotifyOuterClass extends com.google.prot
        */
       public Builder clearAuthorityChangeList() {
         if (authorityChangeListBuilder_ == null) {
-          authorityChangeList_ = emptyList(emu.grasscutter.net.proto.AuthorityChangeOuterClass.AuthorityChange.class);
+          authorityChangeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AuthorityChangeOuterClass.AuthorityChange.class);
         } else {
           authorityChangeListBuilder_.clear();
         }

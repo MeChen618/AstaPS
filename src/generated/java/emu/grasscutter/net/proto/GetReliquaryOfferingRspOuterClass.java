@@ -109,8 +109,8 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
       super(builder);
     }
     private GetReliquaryOfferingRsp() {
-      itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
-      reliquaryGuidList_ = emptyLongList();
+      itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      reliquaryGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,8 +133,8 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int ITEM_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam item_list = 1;</code>
      */
@@ -195,9 +195,8 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
     }
 
     public static final int RELIQUARY_GUID_LIST_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList reliquaryGuidList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList reliquaryGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 reliquary_guid_list = 9;</code>
      * @return A list containing the reliquaryGuidList.
@@ -490,14 +489,14 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemList_ = null;
           itemListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         retcode_ = 0;
-        reliquaryGuidList_ = emptyLongList();
+        reliquaryGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         scheduleId_ = 0;
         return this;
       }
@@ -538,7 +537,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
           itemList_.makeImmutable();
           result.itemList_ = itemList_;
         } else {
-          result.itemList_ = itemListBuilder_.buildProtobufList();
+          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -695,11 +694,11 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureItemListIsMutable() {
         if (!itemList_.isModifiable()) {
-          itemList_ = makeMutableCopy(itemList_);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(itemList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -817,7 +816,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (itemListBuilder_ == null) {
-          itemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               itemList_, values);
         } else {
           itemListBuilder_.addAllMessages(values);
@@ -833,7 +832,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemListBuilder_.clear();
         }
@@ -961,10 +960,10 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList reliquaryGuidList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList reliquaryGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureReliquaryGuidListIsMutable(int capacity) {
         if (!reliquaryGuidList_.isModifiable()) {
-          reliquaryGuidList_ = makeMutableCopy(reliquaryGuidList_, capacity);
+          reliquaryGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(reliquaryGuidList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1039,7 +1038,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearReliquaryGuidList() {
-        reliquaryGuidList_ = emptyLongList();
+        reliquaryGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

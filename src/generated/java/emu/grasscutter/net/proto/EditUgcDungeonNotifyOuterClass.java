@@ -94,7 +94,7 @@ public final class EditUgcDungeonNotifyOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private EditUgcDungeonNotify() {
-      hHHIKMGEELB_ = emptyIntList();
+      hHHIKMGEELB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -117,9 +117,8 @@ public final class EditUgcDungeonNotifyOuterClass extends com.google.protobuf.Ge
 
     private int bitField0_;
     public static final int HHHIKMGEELB_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList hHHIKMGEELB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList hHHIKMGEELB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 HHHIKMGEELB = 4;</code>
      * @return A list containing the hHHIKMGEELB.
@@ -440,7 +439,7 @@ public final class EditUgcDungeonNotifyOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        hHHIKMGEELB_ = emptyIntList();
+        hHHIKMGEELB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         aBDOLBFKOEM_ = 0;
         UgcDungeon_ = null;
         if (UgcDungeonBuilder_ != null) {
@@ -594,10 +593,10 @@ public final class EditUgcDungeonNotifyOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList hHHIKMGEELB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList hHHIKMGEELB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureHHHIKMGEELBIsMutable(int capacity) {
         if (!hHHIKMGEELB_.isModifiable()) {
-          hHHIKMGEELB_ = makeMutableCopy(hHHIKMGEELB_, capacity);
+          hHHIKMGEELB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hHHIKMGEELB_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -672,7 +671,7 @@ public final class EditUgcDungeonNotifyOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearHHHIKMGEELB() {
-        hHHIKMGEELB_ = emptyIntList();
+        hHHIKMGEELB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

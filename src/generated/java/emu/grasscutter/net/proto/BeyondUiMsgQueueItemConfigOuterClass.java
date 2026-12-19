@@ -158,7 +158,7 @@ public final class BeyondUiMsgQueueItemConfigOuterClass extends com.google.proto
         super(builder);
       }
       private ValueEditData() {
-        variableMappingList_ = emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
+        variableMappingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -181,8 +181,8 @@ public final class BeyondUiMsgQueueItemConfigOuterClass extends com.google.proto
 
       private int bitField0_;
       public static final int VARIABLE_MAPPING_LIST_FIELD_NUMBER = 1;
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN> variableMappingList_ =
-          emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN> variableMappingList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
       /**
        * <code>repeated .LIONJFINMPN variable_mapping_list = 1;</code>
        */
@@ -432,7 +432,7 @@ public final class BeyondUiMsgQueueItemConfigOuterClass extends com.google.proto
           super.clear();
           bitField0_ = 0;
           if (variableMappingListBuilder_ == null) {
-            variableMappingList_ = emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
+            variableMappingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
           } else {
             variableMappingList_ = null;
             variableMappingListBuilder_.clear();
@@ -477,7 +477,7 @@ public final class BeyondUiMsgQueueItemConfigOuterClass extends com.google.proto
             variableMappingList_.makeImmutable();
             result.variableMappingList_ = variableMappingList_;
           } else {
-            result.variableMappingList_ = variableMappingListBuilder_.buildProtobufList();
+            result.variableMappingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(variableMappingListBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -578,11 +578,11 @@ public final class BeyondUiMsgQueueItemConfigOuterClass extends com.google.proto
         }
         private int bitField0_;
 
-        private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN> variableMappingList_ =
-            emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
+        private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN> variableMappingList_ =
+            emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
         private void ensureVariableMappingListIsMutable() {
           if (!variableMappingList_.isModifiable()) {
-            variableMappingList_ = makeMutableCopy(variableMappingList_);
+            variableMappingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(variableMappingList_);
           }
           bitField0_ |= 0x00000001;
         }
@@ -700,7 +700,7 @@ public final class BeyondUiMsgQueueItemConfigOuterClass extends com.google.proto
         public Builder addAllVariableMappingList(
             java.lang.Iterable<? extends emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN> values) {
           if (variableMappingListBuilder_ == null) {
-            variableMappingList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+            variableMappingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
                 variableMappingList_, values);
           } else {
             variableMappingListBuilder_.addAllMessages(values);
@@ -716,7 +716,7 @@ public final class BeyondUiMsgQueueItemConfigOuterClass extends com.google.proto
          */
         public Builder clearVariableMappingList() {
           if (variableMappingListBuilder_ == null) {
-            variableMappingList_ = emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
+            variableMappingList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
           } else {
             variableMappingListBuilder_.clear();
           }

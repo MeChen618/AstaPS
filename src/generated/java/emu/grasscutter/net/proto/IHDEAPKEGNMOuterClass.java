@@ -75,7 +75,7 @@ public final class IHDEAPKEGNMOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private IHDEAPKEGNM() {
-      gLNDGFNHKPN_ = emptyIntList();
+      gLNDGFNHKPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,9 +109,8 @@ public final class IHDEAPKEGNMOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int GLNDGFNHKPN_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gLNDGFNHKPN_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gLNDGFNHKPN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 GLNDGFNHKPN = 10;</code>
      * @return A list containing the gLNDGFNHKPN.
@@ -362,7 +361,7 @@ public final class IHDEAPKEGNMOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         sceneId_ = 0;
-        gLNDGFNHKPN_ = emptyIntList();
+        gLNDGFNHKPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -529,10 +528,10 @@ public final class IHDEAPKEGNMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList gLNDGFNHKPN_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gLNDGFNHKPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGLNDGFNHKPNIsMutable(int capacity) {
         if (!gLNDGFNHKPN_.isModifiable()) {
-          gLNDGFNHKPN_ = makeMutableCopy(gLNDGFNHKPN_, capacity);
+          gLNDGFNHKPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gLNDGFNHKPN_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -607,7 +606,7 @@ public final class IHDEAPKEGNMOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearGLNDGFNHKPN() {
-        gLNDGFNHKPN_ = emptyIntList();
+        gLNDGFNHKPN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

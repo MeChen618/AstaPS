@@ -125,10 +125,10 @@ public final class GCGMsgMoveCardOuterClass extends com.google.protobuf.Generate
       super(builder);
     }
     private GCGMsgMoveCard() {
-      cardGuidList_ = emptyIntList();
+      cardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       reason_ = 0;
       gFEBHFLIMIC_ = 0;
-      failGuidList_ = emptyIntList();
+      failGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       jFGGELCFGAP_ = 0;
     }
 
@@ -152,9 +152,8 @@ public final class GCGMsgMoveCardOuterClass extends com.google.protobuf.Generate
 
     private int bitField0_;
     public static final int CARD_GUID_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cardGuidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList cardGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 card_guid_list = 2;</code>
      * @return A list containing the cardGuidList.
@@ -218,9 +217,8 @@ public final class GCGMsgMoveCardOuterClass extends com.google.protobuf.Generate
     }
 
     public static final int FAIL_GUID_LIST_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList failGuidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList failGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 fail_guid_list = 9;</code>
      * @return A list containing the failGuidList.
@@ -556,10 +554,10 @@ public final class GCGMsgMoveCardOuterClass extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        cardGuidList_ = emptyIntList();
+        cardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         reason_ = 0;
         gFEBHFLIMIC_ = 0;
-        failGuidList_ = emptyIntList();
+        failGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         controllerId_ = 0;
         jFGGELCFGAP_ = 0;
         return this;
@@ -764,10 +762,10 @@ public final class GCGMsgMoveCardOuterClass extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList cardGuidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList cardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCardGuidListIsMutable(int capacity) {
         if (!cardGuidList_.isModifiable()) {
-          cardGuidList_ = makeMutableCopy(cardGuidList_, capacity);
+          cardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cardGuidList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -842,7 +840,7 @@ public final class GCGMsgMoveCardOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearCardGuidList() {
-        cardGuidList_ = emptyIntList();
+        cardGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -952,10 +950,10 @@ public final class GCGMsgMoveCardOuterClass extends com.google.protobuf.Generate
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList failGuidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList failGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFailGuidListIsMutable(int capacity) {
         if (!failGuidList_.isModifiable()) {
-          failGuidList_ = makeMutableCopy(failGuidList_, capacity);
+          failGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(failGuidList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1030,7 +1028,7 @@ public final class GCGMsgMoveCardOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearFailGuidList() {
-        failGuidList_ = emptyIntList();
+        failGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

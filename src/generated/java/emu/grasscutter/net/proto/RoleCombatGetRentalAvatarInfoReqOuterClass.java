@@ -86,7 +86,7 @@ public final class RoleCombatGetRentalAvatarInfoReqOuterClass extends com.google
       super(builder);
     }
     private RoleCombatGetRentalAvatarInfoReq() {
-      rentalAvatarQueryList_ = emptyList(emu.grasscutter.net.proto.RoleCombatRentalAvatarQueryOuterClass.RoleCombatRentalAvatarQuery.class);
+      rentalAvatarQueryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatRentalAvatarQueryOuterClass.RoleCombatRentalAvatarQuery.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,8 +120,8 @@ public final class RoleCombatGetRentalAvatarInfoReqOuterClass extends com.google
     }
 
     public static final int RENTAL_AVATAR_QUERY_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatRentalAvatarQueryOuterClass.RoleCombatRentalAvatarQuery> rentalAvatarQueryList_ =
-        emptyList(emu.grasscutter.net.proto.RoleCombatRentalAvatarQueryOuterClass.RoleCombatRentalAvatarQuery.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatRentalAvatarQueryOuterClass.RoleCombatRentalAvatarQuery> rentalAvatarQueryList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatRentalAvatarQueryOuterClass.RoleCombatRentalAvatarQuery.class);
     /**
      * <code>repeated .RoleCombatRentalAvatarQuery rental_avatar_query_list = 5;</code>
      */
@@ -388,7 +388,7 @@ public final class RoleCombatGetRentalAvatarInfoReqOuterClass extends com.google
         bitField0_ = 0;
         isForSelection_ = false;
         if (rentalAvatarQueryListBuilder_ == null) {
-          rentalAvatarQueryList_ = emptyList(emu.grasscutter.net.proto.RoleCombatRentalAvatarQueryOuterClass.RoleCombatRentalAvatarQuery.class);
+          rentalAvatarQueryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatRentalAvatarQueryOuterClass.RoleCombatRentalAvatarQuery.class);
         } else {
           rentalAvatarQueryList_ = null;
           rentalAvatarQueryListBuilder_.clear();
@@ -437,7 +437,7 @@ public final class RoleCombatGetRentalAvatarInfoReqOuterClass extends com.google
           rentalAvatarQueryList_.makeImmutable();
           result.rentalAvatarQueryList_ = rentalAvatarQueryList_;
         } else {
-          result.rentalAvatarQueryList_ = rentalAvatarQueryListBuilder_.buildProtobufList();
+          result.rentalAvatarQueryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rentalAvatarQueryListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -578,11 +578,11 @@ public final class RoleCombatGetRentalAvatarInfoReqOuterClass extends com.google
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RoleCombatRentalAvatarQueryOuterClass.RoleCombatRentalAvatarQuery> rentalAvatarQueryList_ =
-          emptyList(emu.grasscutter.net.proto.RoleCombatRentalAvatarQueryOuterClass.RoleCombatRentalAvatarQuery.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RoleCombatRentalAvatarQueryOuterClass.RoleCombatRentalAvatarQuery> rentalAvatarQueryList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatRentalAvatarQueryOuterClass.RoleCombatRentalAvatarQuery.class);
       private void ensureRentalAvatarQueryListIsMutable() {
         if (!rentalAvatarQueryList_.isModifiable()) {
-          rentalAvatarQueryList_ = makeMutableCopy(rentalAvatarQueryList_);
+          rentalAvatarQueryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(rentalAvatarQueryList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -700,7 +700,7 @@ public final class RoleCombatGetRentalAvatarInfoReqOuterClass extends com.google
       public Builder addAllRentalAvatarQueryList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RoleCombatRentalAvatarQueryOuterClass.RoleCombatRentalAvatarQuery> values) {
         if (rentalAvatarQueryListBuilder_ == null) {
-          rentalAvatarQueryList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          rentalAvatarQueryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               rentalAvatarQueryList_, values);
         } else {
           rentalAvatarQueryListBuilder_.addAllMessages(values);
@@ -716,7 +716,7 @@ public final class RoleCombatGetRentalAvatarInfoReqOuterClass extends com.google
        */
       public Builder clearRentalAvatarQueryList() {
         if (rentalAvatarQueryListBuilder_ == null) {
-          rentalAvatarQueryList_ = emptyList(emu.grasscutter.net.proto.RoleCombatRentalAvatarQueryOuterClass.RoleCombatRentalAvatarQuery.class);
+          rentalAvatarQueryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RoleCombatRentalAvatarQueryOuterClass.RoleCombatRentalAvatarQuery.class);
         } else {
           rentalAvatarQueryListBuilder_.clear();
         }

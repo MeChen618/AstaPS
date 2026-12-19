@@ -116,7 +116,7 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
       super(builder);
     }
     private GetAllMailResultNotify() {
-      mailList_ = emptyList(emu.grasscutter.net.proto.MailDataOuterClass.MailData.class);
+      mailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MailDataOuterClass.MailData.class);
       transaction_ = "";
     }
 
@@ -173,8 +173,8 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
     }
 
     public static final int MAIL_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MailDataOuterClass.MailData> mailList_ =
-        emptyList(emu.grasscutter.net.proto.MailDataOuterClass.MailData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MailDataOuterClass.MailData> mailList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MailDataOuterClass.MailData.class);
     /**
      * <code>repeated .MailData mail_list = 5;</code>
      */
@@ -536,7 +536,7 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
         isCollected_ = false;
         totalPageCount_ = 0;
         if (mailListBuilder_ == null) {
-          mailList_ = emptyList(emu.grasscutter.net.proto.MailDataOuterClass.MailData.class);
+          mailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MailDataOuterClass.MailData.class);
         } else {
           mailList_ = null;
           mailListBuilder_.clear();
@@ -595,7 +595,7 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
           mailList_.makeImmutable();
           result.mailList_ = mailList_;
         } else {
-          result.mailList_ = mailListBuilder_.buildProtobufList();
+          result.mailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mailListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -842,11 +842,11 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MailDataOuterClass.MailData> mailList_ =
-          emptyList(emu.grasscutter.net.proto.MailDataOuterClass.MailData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MailDataOuterClass.MailData> mailList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MailDataOuterClass.MailData.class);
       private void ensureMailListIsMutable() {
         if (!mailList_.isModifiable()) {
-          mailList_ = makeMutableCopy(mailList_);
+          mailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mailList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -964,7 +964,7 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
       public Builder addAllMailList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MailDataOuterClass.MailData> values) {
         if (mailListBuilder_ == null) {
-          mailList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          mailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               mailList_, values);
         } else {
           mailListBuilder_.addAllMessages(values);
@@ -980,7 +980,7 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
        */
       public Builder clearMailList() {
         if (mailListBuilder_ == null) {
-          mailList_ = emptyList(emu.grasscutter.net.proto.MailDataOuterClass.MailData.class);
+          mailList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MailDataOuterClass.MailData.class);
         } else {
           mailListBuilder_.clear();
         }

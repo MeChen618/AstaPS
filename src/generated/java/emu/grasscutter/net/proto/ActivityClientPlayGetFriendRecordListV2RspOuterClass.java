@@ -139,9 +139,9 @@ public final class ActivityClientPlayGetFriendRecordListV2RspOuterClass extends 
       super(builder);
     }
     private ActivityClientPlayGetFriendRecordListV2Rsp() {
-      extraBriefList_ = emptyList(emu.grasscutter.net.proto.IFKPGEDANAEOuterClass.IFKPGEDANAE.class);
-      friendRecordList_ = emptyList(emu.grasscutter.net.proto.FriendRecordInfoOuterClass.FriendRecordInfo.class);
-      levelIdList_ = emptyIntList();
+      extraBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IFKPGEDANAEOuterClass.IFKPGEDANAE.class);
+      friendRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendRecordInfoOuterClass.FriendRecordInfo.class);
+      levelIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -164,8 +164,8 @@ public final class ActivityClientPlayGetFriendRecordListV2RspOuterClass extends 
 
     private int bitField0_;
     public static final int EXTRA_BRIEF_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.IFKPGEDANAEOuterClass.IFKPGEDANAE> extraBriefList_ =
-        emptyList(emu.grasscutter.net.proto.IFKPGEDANAEOuterClass.IFKPGEDANAE.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.IFKPGEDANAEOuterClass.IFKPGEDANAE> extraBriefList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IFKPGEDANAEOuterClass.IFKPGEDANAE.class);
     /**
      * <code>repeated .IFKPGEDANAE extra_brief_list = 1;</code>
      */
@@ -215,8 +215,8 @@ public final class ActivityClientPlayGetFriendRecordListV2RspOuterClass extends 
     }
 
     public static final int FRIEND_RECORD_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FriendRecordInfoOuterClass.FriendRecordInfo> friendRecordList_ =
-        emptyList(emu.grasscutter.net.proto.FriendRecordInfoOuterClass.FriendRecordInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FriendRecordInfoOuterClass.FriendRecordInfo> friendRecordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendRecordInfoOuterClass.FriendRecordInfo.class);
     /**
      * <code>repeated .FriendRecordInfo friend_record_list = 7;</code>
      */
@@ -277,9 +277,8 @@ public final class ActivityClientPlayGetFriendRecordListV2RspOuterClass extends 
     }
 
     public static final int LEVEL_ID_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList levelIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList levelIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 level_id_list = 12;</code>
      * @return A list containing the levelIdList.
@@ -610,21 +609,21 @@ public final class ActivityClientPlayGetFriendRecordListV2RspOuterClass extends 
         super.clear();
         bitField0_ = 0;
         if (extraBriefListBuilder_ == null) {
-          extraBriefList_ = emptyList(emu.grasscutter.net.proto.IFKPGEDANAEOuterClass.IFKPGEDANAE.class);
+          extraBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IFKPGEDANAEOuterClass.IFKPGEDANAE.class);
         } else {
           extraBriefList_ = null;
           extraBriefListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         if (friendRecordListBuilder_ == null) {
-          friendRecordList_ = emptyList(emu.grasscutter.net.proto.FriendRecordInfoOuterClass.FriendRecordInfo.class);
+          friendRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendRecordInfoOuterClass.FriendRecordInfo.class);
         } else {
           friendRecordList_ = null;
           friendRecordListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
         retcode_ = 0;
-        levelIdList_ = emptyIntList();
+        levelIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         scheduleId_ = 0;
         playType_ = 0;
         return this;
@@ -666,7 +665,7 @@ public final class ActivityClientPlayGetFriendRecordListV2RspOuterClass extends 
           extraBriefList_.makeImmutable();
           result.extraBriefList_ = extraBriefList_;
         } else {
-          result.extraBriefList_ = extraBriefListBuilder_.buildProtobufList();
+          result.extraBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(extraBriefListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -674,7 +673,7 @@ public final class ActivityClientPlayGetFriendRecordListV2RspOuterClass extends 
           friendRecordList_.makeImmutable();
           result.friendRecordList_ = friendRecordList_;
         } else {
-          result.friendRecordList_ = friendRecordListBuilder_.buildProtobufList();
+          result.friendRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(friendRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -885,11 +884,11 @@ public final class ActivityClientPlayGetFriendRecordListV2RspOuterClass extends 
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.IFKPGEDANAEOuterClass.IFKPGEDANAE> extraBriefList_ =
-          emptyList(emu.grasscutter.net.proto.IFKPGEDANAEOuterClass.IFKPGEDANAE.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.IFKPGEDANAEOuterClass.IFKPGEDANAE> extraBriefList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IFKPGEDANAEOuterClass.IFKPGEDANAE.class);
       private void ensureExtraBriefListIsMutable() {
         if (!extraBriefList_.isModifiable()) {
-          extraBriefList_ = makeMutableCopy(extraBriefList_);
+          extraBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(extraBriefList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -1007,7 +1006,7 @@ public final class ActivityClientPlayGetFriendRecordListV2RspOuterClass extends 
       public Builder addAllExtraBriefList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.IFKPGEDANAEOuterClass.IFKPGEDANAE> values) {
         if (extraBriefListBuilder_ == null) {
-          extraBriefList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          extraBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               extraBriefList_, values);
         } else {
           extraBriefListBuilder_.addAllMessages(values);
@@ -1023,7 +1022,7 @@ public final class ActivityClientPlayGetFriendRecordListV2RspOuterClass extends 
        */
       public Builder clearExtraBriefList() {
         if (extraBriefListBuilder_ == null) {
-          extraBriefList_ = emptyList(emu.grasscutter.net.proto.IFKPGEDANAEOuterClass.IFKPGEDANAE.class);
+          extraBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IFKPGEDANAEOuterClass.IFKPGEDANAE.class);
         } else {
           extraBriefListBuilder_.clear();
         }
@@ -1119,11 +1118,11 @@ public final class ActivityClientPlayGetFriendRecordListV2RspOuterClass extends 
         return extraBriefListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FriendRecordInfoOuterClass.FriendRecordInfo> friendRecordList_ =
-          emptyList(emu.grasscutter.net.proto.FriendRecordInfoOuterClass.FriendRecordInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FriendRecordInfoOuterClass.FriendRecordInfo> friendRecordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendRecordInfoOuterClass.FriendRecordInfo.class);
       private void ensureFriendRecordListIsMutable() {
         if (!friendRecordList_.isModifiable()) {
-          friendRecordList_ = makeMutableCopy(friendRecordList_);
+          friendRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(friendRecordList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1241,7 +1240,7 @@ public final class ActivityClientPlayGetFriendRecordListV2RspOuterClass extends 
       public Builder addAllFriendRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FriendRecordInfoOuterClass.FriendRecordInfo> values) {
         if (friendRecordListBuilder_ == null) {
-          friendRecordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          friendRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               friendRecordList_, values);
         } else {
           friendRecordListBuilder_.addAllMessages(values);
@@ -1257,7 +1256,7 @@ public final class ActivityClientPlayGetFriendRecordListV2RspOuterClass extends 
        */
       public Builder clearFriendRecordList() {
         if (friendRecordListBuilder_ == null) {
-          friendRecordList_ = emptyList(emu.grasscutter.net.proto.FriendRecordInfoOuterClass.FriendRecordInfo.class);
+          friendRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendRecordInfoOuterClass.FriendRecordInfo.class);
         } else {
           friendRecordListBuilder_.clear();
         }
@@ -1385,10 +1384,10 @@ public final class ActivityClientPlayGetFriendRecordListV2RspOuterClass extends 
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList levelIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList levelIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLevelIdListIsMutable(int capacity) {
         if (!levelIdList_.isModifiable()) {
-          levelIdList_ = makeMutableCopy(levelIdList_, capacity);
+          levelIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(levelIdList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1463,7 +1462,7 @@ public final class ActivityClientPlayGetFriendRecordListV2RspOuterClass extends 
        * @return This builder for chaining.
        */
       public Builder clearLevelIdList() {
-        levelIdList_ = emptyIntList();
+        levelIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

@@ -123,7 +123,7 @@ public final class BeyondLocalPointConfigDataOuterClass extends com.google.proto
       super(builder);
     }
     private BeyondLocalPointConfigData() {
-      tagList_ = emptyIntList();
+      tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       dummyPointName_ = "";
     }
 
@@ -226,9 +226,8 @@ public final class BeyondLocalPointConfigDataOuterClass extends com.google.proto
     }
 
     public static final int TAG_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList tagList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList tagList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 tag_list = 4;</code>
      * @return A list containing the tagList.
@@ -600,7 +599,7 @@ public final class BeyondLocalPointConfigDataOuterClass extends com.google.proto
           rotBuilder_.dispose();
           rotBuilder_ = null;
         }
-        tagList_ = emptyIntList();
+        tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         dummyPointName_ = "";
         isShowEditorVisual_ = false;
         return this;
@@ -1077,10 +1076,10 @@ public final class BeyondLocalPointConfigDataOuterClass extends com.google.proto
         bitField0_ |= 0x00000002;
       }
 
-      private com.google.protobuf.Internal.IntList tagList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTagListIsMutable(int capacity) {
         if (!tagList_.isModifiable()) {
-          tagList_ = makeMutableCopy(tagList_, capacity);
+          tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(tagList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1155,7 +1154,7 @@ public final class BeyondLocalPointConfigDataOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearTagList() {
-        tagList_ = emptyIntList();
+        tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

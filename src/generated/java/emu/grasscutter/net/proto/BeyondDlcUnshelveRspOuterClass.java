@@ -85,7 +85,7 @@ public final class BeyondDlcUnshelveRspOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private BeyondDlcUnshelveRsp() {
-      eHLIGKLLPDD_ = emptyLongList();
+      eHLIGKLLPDD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -130,9 +130,8 @@ public final class BeyondDlcUnshelveRspOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int EHLIGKLLPDD_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList eHLIGKLLPDD_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList eHLIGKLLPDD_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 EHLIGKLLPDD = 14;</code>
      * @return A list containing the eHLIGKLLPDD.
@@ -399,7 +398,7 @@ public final class BeyondDlcUnshelveRspOuterClass extends com.google.protobuf.Ge
         bitField0_ = 0;
         fCOMDBDBPIC_ = 0;
         retcode_ = 0;
-        eHLIGKLLPDD_ = emptyLongList();
+        eHLIGKLLPDD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         return this;
       }
 
@@ -610,10 +609,10 @@ public final class BeyondDlcUnshelveRspOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList eHLIGKLLPDD_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList eHLIGKLLPDD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureEHLIGKLLPDDIsMutable(int capacity) {
         if (!eHLIGKLLPDD_.isModifiable()) {
-          eHLIGKLLPDD_ = makeMutableCopy(eHLIGKLLPDD_, capacity);
+          eHLIGKLLPDD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eHLIGKLLPDD_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -688,7 +687,7 @@ public final class BeyondDlcUnshelveRspOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearEHLIGKLLPDD() {
-        eHLIGKLLPDD_ = emptyLongList();
+        eHLIGKLLPDD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

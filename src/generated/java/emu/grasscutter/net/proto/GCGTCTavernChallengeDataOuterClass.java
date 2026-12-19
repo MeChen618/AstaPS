@@ -75,7 +75,7 @@ public final class GCGTCTavernChallengeDataOuterClass extends com.google.protobu
       super(builder);
     }
     private GCGTCTavernChallengeData() {
-      unlockLevelIdList_ = emptyIntList();
+      unlockLevelIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -98,9 +98,8 @@ public final class GCGTCTavernChallengeDataOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int UNLOCK_LEVEL_ID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList unlockLevelIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList unlockLevelIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 unlock_level_id_list = 3;</code>
      * @return A list containing the unlockLevelIdList.
@@ -361,7 +360,7 @@ public final class GCGTCTavernChallengeDataOuterClass extends com.google.protobu
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        unlockLevelIdList_ = emptyIntList();
+        unlockLevelIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         characterId_ = 0;
         return this;
       }
@@ -497,10 +496,10 @@ public final class GCGTCTavernChallengeDataOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList unlockLevelIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList unlockLevelIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUnlockLevelIdListIsMutable(int capacity) {
         if (!unlockLevelIdList_.isModifiable()) {
-          unlockLevelIdList_ = makeMutableCopy(unlockLevelIdList_, capacity);
+          unlockLevelIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(unlockLevelIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -575,7 +574,7 @@ public final class GCGTCTavernChallengeDataOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearUnlockLevelIdList() {
-        unlockLevelIdList_ = emptyIntList();
+        unlockLevelIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

@@ -88,7 +88,7 @@ public final class BeyondSubHitboxConfigOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private BeyondSubHitboxConfig() {
-      hitboxsList_ = emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+      hitboxsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,8 +133,8 @@ public final class BeyondSubHitboxConfigOuterClass extends com.google.protobuf.G
     }
 
     public static final int HITBOXS_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> hitboxsList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> hitboxsList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
     /**
      * <code>repeated .BeyondBaseColliderConfig hitboxs_list = 3;</code>
      */
@@ -409,7 +409,7 @@ public final class BeyondSubHitboxConfigOuterClass extends com.google.protobuf.G
         id_ = 0;
         isActive_ = false;
         if (hitboxsListBuilder_ == null) {
-          hitboxsList_ = emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+          hitboxsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
         } else {
           hitboxsList_ = null;
           hitboxsListBuilder_.clear();
@@ -462,7 +462,7 @@ public final class BeyondSubHitboxConfigOuterClass extends com.google.protobuf.G
           hitboxsList_.makeImmutable();
           result.hitboxsList_ = hitboxsList_;
         } else {
-          result.hitboxsList_ = hitboxsListBuilder_.buildProtobufList();
+          result.hitboxsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hitboxsListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -643,11 +643,11 @@ public final class BeyondSubHitboxConfigOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> hitboxsList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> hitboxsList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
       private void ensureHitboxsListIsMutable() {
         if (!hitboxsList_.isModifiable()) {
-          hitboxsList_ = makeMutableCopy(hitboxsList_);
+          hitboxsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hitboxsList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -765,7 +765,7 @@ public final class BeyondSubHitboxConfigOuterClass extends com.google.protobuf.G
       public Builder addAllHitboxsList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> values) {
         if (hitboxsListBuilder_ == null) {
-          hitboxsList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          hitboxsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               hitboxsList_, values);
         } else {
           hitboxsListBuilder_.addAllMessages(values);
@@ -781,7 +781,7 @@ public final class BeyondSubHitboxConfigOuterClass extends com.google.protobuf.G
        */
       public Builder clearHitboxsList() {
         if (hitboxsListBuilder_ == null) {
-          hitboxsList_ = emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
+          hitboxsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.class);
         } else {
           hitboxsListBuilder_.clear();
         }

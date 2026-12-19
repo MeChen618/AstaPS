@@ -98,7 +98,7 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private LanV6LikeHintNotify() {
-      recordList_ = emptyList(emu.grasscutter.net.proto.LanV6LikeHintNotifyOuterClass.LanV6LikeHintNotify.RecordEntry.class);
+      recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanV6LikeHintNotifyOuterClass.LanV6LikeHintNotify.RecordEntry.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -2211,8 +2211,8 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int RECORD_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LanV6LikeHintNotifyOuterClass.LanV6LikeHintNotify.RecordEntry> recordList_ =
-        emptyList(emu.grasscutter.net.proto.LanV6LikeHintNotifyOuterClass.LanV6LikeHintNotify.RecordEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LanV6LikeHintNotifyOuterClass.LanV6LikeHintNotify.RecordEntry> recordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanV6LikeHintNotifyOuterClass.LanV6LikeHintNotify.RecordEntry.class);
     /**
      * <code>repeated .LanV6LikeHintNotify.RecordEntry record_list = 6;</code>
      */
@@ -2522,7 +2522,7 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
         bitField0_ = 0;
         mHBKHAOLCLB_ = 0;
         if (recordListBuilder_ == null) {
-          recordList_ = emptyList(emu.grasscutter.net.proto.LanV6LikeHintNotifyOuterClass.LanV6LikeHintNotify.RecordEntry.class);
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanV6LikeHintNotifyOuterClass.LanV6LikeHintNotify.RecordEntry.class);
         } else {
           recordList_ = null;
           recordListBuilder_.clear();
@@ -2573,7 +2573,7 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
           recordList_.makeImmutable();
           result.recordList_ = recordList_;
         } else {
-          result.recordList_ = recordListBuilder_.buildProtobufList();
+          result.recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(recordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -2738,11 +2738,11 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LanV6LikeHintNotifyOuterClass.LanV6LikeHintNotify.RecordEntry> recordList_ =
-          emptyList(emu.grasscutter.net.proto.LanV6LikeHintNotifyOuterClass.LanV6LikeHintNotify.RecordEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LanV6LikeHintNotifyOuterClass.LanV6LikeHintNotify.RecordEntry> recordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanV6LikeHintNotifyOuterClass.LanV6LikeHintNotify.RecordEntry.class);
       private void ensureRecordListIsMutable() {
         if (!recordList_.isModifiable()) {
-          recordList_ = makeMutableCopy(recordList_);
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(recordList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -2860,7 +2860,7 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
       public Builder addAllRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LanV6LikeHintNotifyOuterClass.LanV6LikeHintNotify.RecordEntry> values) {
         if (recordListBuilder_ == null) {
-          recordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               recordList_, values);
         } else {
           recordListBuilder_.addAllMessages(values);
@@ -2876,7 +2876,7 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearRecordList() {
         if (recordListBuilder_ == null) {
-          recordList_ = emptyList(emu.grasscutter.net.proto.LanV6LikeHintNotifyOuterClass.LanV6LikeHintNotify.RecordEntry.class);
+          recordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanV6LikeHintNotifyOuterClass.LanV6LikeHintNotify.RecordEntry.class);
         } else {
           recordListBuilder_.clear();
         }

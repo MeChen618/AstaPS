@@ -76,7 +76,7 @@ public final class BeyondLocalArchiveGlobalTimerCollectionOuterClass extends com
       super(builder);
     }
     private BeyondLocalArchiveGlobalTimerCollection() {
-      countdownList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalCountdownDataOuterClass.BeyondLocalCountdownData.class);
+      countdownList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalCountdownDataOuterClass.BeyondLocalCountdownData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalArchiveGlobalTimerCollectionOuterClass extends com
 
     private int bitField0_;
     public static final int COUNTDOWN_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalCountdownDataOuterClass.BeyondLocalCountdownData> countdownList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalCountdownDataOuterClass.BeyondLocalCountdownData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalCountdownDataOuterClass.BeyondLocalCountdownData> countdownList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalCountdownDataOuterClass.BeyondLocalCountdownData.class);
     /**
      * <code>repeated .BeyondLocalCountdownData countdown_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalArchiveGlobalTimerCollectionOuterClass extends com
         super.clear();
         bitField0_ = 0;
         if (countdownListBuilder_ == null) {
-          countdownList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalCountdownDataOuterClass.BeyondLocalCountdownData.class);
+          countdownList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalCountdownDataOuterClass.BeyondLocalCountdownData.class);
         } else {
           countdownList_ = null;
           countdownListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveGlobalTimerCollectionOuterClass extends com
           countdownList_.makeImmutable();
           result.countdownList_ = countdownList_;
         } else {
-          result.countdownList_ = countdownListBuilder_.buildProtobufList();
+          result.countdownList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(countdownListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalArchiveGlobalTimerCollectionOuterClass extends com
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalCountdownDataOuterClass.BeyondLocalCountdownData> countdownList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalCountdownDataOuterClass.BeyondLocalCountdownData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalCountdownDataOuterClass.BeyondLocalCountdownData> countdownList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalCountdownDataOuterClass.BeyondLocalCountdownData.class);
       private void ensureCountdownListIsMutable() {
         if (!countdownList_.isModifiable()) {
-          countdownList_ = makeMutableCopy(countdownList_);
+          countdownList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(countdownList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalArchiveGlobalTimerCollectionOuterClass extends com
       public Builder addAllCountdownList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalCountdownDataOuterClass.BeyondLocalCountdownData> values) {
         if (countdownListBuilder_ == null) {
-          countdownList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          countdownList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               countdownList_, values);
         } else {
           countdownListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalArchiveGlobalTimerCollectionOuterClass extends com
        */
       public Builder clearCountdownList() {
         if (countdownListBuilder_ == null) {
-          countdownList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalCountdownDataOuterClass.BeyondLocalCountdownData.class);
+          countdownList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalCountdownDataOuterClass.BeyondLocalCountdownData.class);
         } else {
           countdownListBuilder_.clear();
         }

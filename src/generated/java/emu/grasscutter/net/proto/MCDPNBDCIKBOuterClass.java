@@ -191,7 +191,7 @@ public final class MCDPNBDCIKBOuterClass extends com.google.protobuf.GeneratedFi
     }
     private MCDPNBDCIKB() {
       signalName_ = "";
-      paramList_ = emptyList(emu.grasscutter.net.proto.ECDHFEKKKONOuterClass.ECDHFEKKKON.class);
+      paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ECDHFEKKKONOuterClass.ECDHFEKKKON.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -321,8 +321,8 @@ public final class MCDPNBDCIKBOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int PARAM_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ECDHFEKKKONOuterClass.ECDHFEKKKON> paramList_ =
-        emptyList(emu.grasscutter.net.proto.ECDHFEKKKONOuterClass.ECDHFEKKKON.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ECDHFEKKKONOuterClass.ECDHFEKKKON> paramList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ECDHFEKKKONOuterClass.ECDHFEKKKON.class);
     /**
      * <code>repeated .ECDHFEKKKON param_list = 4;</code>
      */
@@ -882,7 +882,7 @@ public final class MCDPNBDCIKBOuterClass extends com.google.protobuf.GeneratedFi
         }
         signalName_ = "";
         if (paramListBuilder_ == null) {
-          paramList_ = emptyList(emu.grasscutter.net.proto.ECDHFEKKKONOuterClass.ECDHFEKKKON.class);
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ECDHFEKKKONOuterClass.ECDHFEKKKON.class);
         } else {
           paramList_ = null;
           paramListBuilder_.clear();
@@ -989,7 +989,7 @@ public final class MCDPNBDCIKBOuterClass extends com.google.protobuf.GeneratedFi
           paramList_.makeImmutable();
           result.paramList_ = paramList_;
         } else {
-          result.paramList_ = paramListBuilder_.buildProtobufList();
+          result.paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(paramListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -1494,11 +1494,11 @@ public final class MCDPNBDCIKBOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ECDHFEKKKONOuterClass.ECDHFEKKKON> paramList_ =
-          emptyList(emu.grasscutter.net.proto.ECDHFEKKKONOuterClass.ECDHFEKKKON.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ECDHFEKKKONOuterClass.ECDHFEKKKON> paramList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ECDHFEKKKONOuterClass.ECDHFEKKKON.class);
       private void ensureParamListIsMutable() {
         if (!paramList_.isModifiable()) {
-          paramList_ = makeMutableCopy(paramList_);
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(paramList_);
         }
         bitField0_ |= 0x00000080;
       }
@@ -1616,7 +1616,7 @@ public final class MCDPNBDCIKBOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllParamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ECDHFEKKKONOuterClass.ECDHFEKKKON> values) {
         if (paramListBuilder_ == null) {
-          paramList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               paramList_, values);
         } else {
           paramListBuilder_.addAllMessages(values);
@@ -1632,7 +1632,7 @@ public final class MCDPNBDCIKBOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearParamList() {
         if (paramListBuilder_ == null) {
-          paramList_ = emptyList(emu.grasscutter.net.proto.ECDHFEKKKONOuterClass.ECDHFEKKKON.class);
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ECDHFEKKKONOuterClass.ECDHFEKKKON.class);
         } else {
           paramListBuilder_.clear();
         }

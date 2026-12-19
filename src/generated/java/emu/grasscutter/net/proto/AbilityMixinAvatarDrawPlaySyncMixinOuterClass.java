@@ -92,8 +92,8 @@ public final class AbilityMixinAvatarDrawPlaySyncMixinOuterClass extends com.goo
       super(builder);
     }
     private AbilityMixinAvatarDrawPlaySyncMixin() {
-      oDGOPJMGPOP_ = emptyIntList();
-      gJDHJDOKIKE_ = emptyIntList();
+      oDGOPJMGPOP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      gJDHJDOKIKE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,9 +116,8 @@ public final class AbilityMixinAvatarDrawPlaySyncMixinOuterClass extends com.goo
 
     private int bitField0_;
     public static final int ODGOPJMGPOP_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList oDGOPJMGPOP_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList oDGOPJMGPOP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 ODGOPJMGPOP = 3;</code>
      * @return A list containing the oDGOPJMGPOP.
@@ -157,9 +156,8 @@ public final class AbilityMixinAvatarDrawPlaySyncMixinOuterClass extends com.goo
     }
 
     public static final int GJDHJDOKIKE_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gJDHJDOKIKE_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gJDHJDOKIKE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 GJDHJDOKIKE = 15;</code>
      * @return A list containing the gJDHJDOKIKE.
@@ -437,9 +435,9 @@ public final class AbilityMixinAvatarDrawPlaySyncMixinOuterClass extends com.goo
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        oDGOPJMGPOP_ = emptyIntList();
+        oDGOPJMGPOP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         isHost_ = false;
-        gJDHJDOKIKE_ = emptyIntList();
+        gJDHJDOKIKE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -606,10 +604,10 @@ public final class AbilityMixinAvatarDrawPlaySyncMixinOuterClass extends com.goo
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList oDGOPJMGPOP_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList oDGOPJMGPOP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureODGOPJMGPOPIsMutable(int capacity) {
         if (!oDGOPJMGPOP_.isModifiable()) {
-          oDGOPJMGPOP_ = makeMutableCopy(oDGOPJMGPOP_, capacity);
+          oDGOPJMGPOP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(oDGOPJMGPOP_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -684,7 +682,7 @@ public final class AbilityMixinAvatarDrawPlaySyncMixinOuterClass extends com.goo
        * @return This builder for chaining.
        */
       public Builder clearODGOPJMGPOP() {
-        oDGOPJMGPOP_ = emptyIntList();
+        oDGOPJMGPOP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -722,10 +720,10 @@ public final class AbilityMixinAvatarDrawPlaySyncMixinOuterClass extends com.goo
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList gJDHJDOKIKE_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gJDHJDOKIKE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGJDHJDOKIKEIsMutable(int capacity) {
         if (!gJDHJDOKIKE_.isModifiable()) {
-          gJDHJDOKIKE_ = makeMutableCopy(gJDHJDOKIKE_, capacity);
+          gJDHJDOKIKE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gJDHJDOKIKE_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -800,7 +798,7 @@ public final class AbilityMixinAvatarDrawPlaySyncMixinOuterClass extends com.goo
        * @return This builder for chaining.
        */
       public Builder clearGJDHJDOKIKE() {
-        gJDHJDOKIKE_ = emptyIntList();
+        gJDHJDOKIKE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

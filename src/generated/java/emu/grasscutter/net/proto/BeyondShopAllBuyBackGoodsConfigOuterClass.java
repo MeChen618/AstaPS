@@ -76,7 +76,7 @@ public final class BeyondShopAllBuyBackGoodsConfigOuterClass extends com.google.
       super(builder);
     }
     private BeyondShopAllBuyBackGoodsConfig() {
-      fNFIPMMCIPM_ = emptyList(emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig.class);
+      fNFIPMMCIPM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondShopAllBuyBackGoodsConfigOuterClass extends com.google.
 
     private int bitField0_;
     public static final int FNFIPMMCIPM_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig> fNFIPMMCIPM_ =
-        emptyList(emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig> fNFIPMMCIPM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig.class);
     /**
      * <code>repeated .BeyondShopBuyBackGoodConfig FNFIPMMCIPM = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondShopAllBuyBackGoodsConfigOuterClass extends com.google.
         super.clear();
         bitField0_ = 0;
         if (fNFIPMMCIPMBuilder_ == null) {
-          fNFIPMMCIPM_ = emptyList(emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig.class);
+          fNFIPMMCIPM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig.class);
         } else {
           fNFIPMMCIPM_ = null;
           fNFIPMMCIPMBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondShopAllBuyBackGoodsConfigOuterClass extends com.google.
           fNFIPMMCIPM_.makeImmutable();
           result.fNFIPMMCIPM_ = fNFIPMMCIPM_;
         } else {
-          result.fNFIPMMCIPM_ = fNFIPMMCIPMBuilder_.buildProtobufList();
+          result.fNFIPMMCIPM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(fNFIPMMCIPMBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondShopAllBuyBackGoodsConfigOuterClass extends com.google.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig> fNFIPMMCIPM_ =
-          emptyList(emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig> fNFIPMMCIPM_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig.class);
       private void ensureFNFIPMMCIPMIsMutable() {
         if (!fNFIPMMCIPM_.isModifiable()) {
-          fNFIPMMCIPM_ = makeMutableCopy(fNFIPMMCIPM_);
+          fNFIPMMCIPM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fNFIPMMCIPM_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondShopAllBuyBackGoodsConfigOuterClass extends com.google.
       public Builder addAllFNFIPMMCIPM(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig> values) {
         if (fNFIPMMCIPMBuilder_ == null) {
-          fNFIPMMCIPM_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          fNFIPMMCIPM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               fNFIPMMCIPM_, values);
         } else {
           fNFIPMMCIPMBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondShopAllBuyBackGoodsConfigOuterClass extends com.google.
        */
       public Builder clearFNFIPMMCIPM() {
         if (fNFIPMMCIPMBuilder_ == null) {
-          fNFIPMMCIPM_ = emptyList(emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig.class);
+          fNFIPMMCIPM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopBuyBackGoodConfigOuterClass.BeyondShopBuyBackGoodConfig.class);
         } else {
           fNFIPMMCIPMBuilder_.clear();
         }

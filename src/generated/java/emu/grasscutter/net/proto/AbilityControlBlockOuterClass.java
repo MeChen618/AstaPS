@@ -76,7 +76,7 @@ public final class AbilityControlBlockOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private AbilityControlBlock() {
-      abilityEmbryoList_ = emptyList(emu.grasscutter.net.proto.AbilityEmbryoOuterClass.AbilityEmbryo.class);
+      abilityEmbryoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityEmbryoOuterClass.AbilityEmbryo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class AbilityControlBlockOuterClass extends com.google.protobuf.Gen
 
     private int bitField0_;
     public static final int ABILITY_EMBRYO_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityEmbryoOuterClass.AbilityEmbryo> abilityEmbryoList_ =
-        emptyList(emu.grasscutter.net.proto.AbilityEmbryoOuterClass.AbilityEmbryo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityEmbryoOuterClass.AbilityEmbryo> abilityEmbryoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityEmbryoOuterClass.AbilityEmbryo.class);
     /**
      * <code>repeated .AbilityEmbryo ability_embryo_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class AbilityControlBlockOuterClass extends com.google.protobuf.Gen
         super.clear();
         bitField0_ = 0;
         if (abilityEmbryoListBuilder_ == null) {
-          abilityEmbryoList_ = emptyList(emu.grasscutter.net.proto.AbilityEmbryoOuterClass.AbilityEmbryo.class);
+          abilityEmbryoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityEmbryoOuterClass.AbilityEmbryo.class);
         } else {
           abilityEmbryoList_ = null;
           abilityEmbryoListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class AbilityControlBlockOuterClass extends com.google.protobuf.Gen
           abilityEmbryoList_.makeImmutable();
           result.abilityEmbryoList_ = abilityEmbryoList_;
         } else {
-          result.abilityEmbryoList_ = abilityEmbryoListBuilder_.buildProtobufList();
+          result.abilityEmbryoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(abilityEmbryoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class AbilityControlBlockOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityEmbryoOuterClass.AbilityEmbryo> abilityEmbryoList_ =
-          emptyList(emu.grasscutter.net.proto.AbilityEmbryoOuterClass.AbilityEmbryo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityEmbryoOuterClass.AbilityEmbryo> abilityEmbryoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityEmbryoOuterClass.AbilityEmbryo.class);
       private void ensureAbilityEmbryoListIsMutable() {
         if (!abilityEmbryoList_.isModifiable()) {
-          abilityEmbryoList_ = makeMutableCopy(abilityEmbryoList_);
+          abilityEmbryoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(abilityEmbryoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class AbilityControlBlockOuterClass extends com.google.protobuf.Gen
       public Builder addAllAbilityEmbryoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityEmbryoOuterClass.AbilityEmbryo> values) {
         if (abilityEmbryoListBuilder_ == null) {
-          abilityEmbryoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          abilityEmbryoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               abilityEmbryoList_, values);
         } else {
           abilityEmbryoListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class AbilityControlBlockOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearAbilityEmbryoList() {
         if (abilityEmbryoListBuilder_ == null) {
-          abilityEmbryoList_ = emptyList(emu.grasscutter.net.proto.AbilityEmbryoOuterClass.AbilityEmbryo.class);
+          abilityEmbryoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityEmbryoOuterClass.AbilityEmbryo.class);
         } else {
           abilityEmbryoListBuilder_.clear();
         }

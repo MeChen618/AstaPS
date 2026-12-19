@@ -96,8 +96,8 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
       super(builder);
     }
     private GetAreaExplorePointRsp() {
-      explorePointList_ = emptyIntList();
-      areaIdList_ = emptyIntList();
+      explorePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      areaIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -131,9 +131,8 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
     }
 
     public static final int EXPLORE_POINT_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList explorePointList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList explorePointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 explore_point_list = 13;</code>
      * @return A list containing the explorePointList.
@@ -161,9 +160,8 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
     private int explorePointListMemoizedSerializedSize = -1;
 
     public static final int AREA_ID_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList areaIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList areaIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 area_id_list = 15;</code>
      * @return A list containing the areaIdList.
@@ -445,8 +443,8 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
         super.clear();
         bitField0_ = 0;
         retcode_ = 0;
-        explorePointList_ = emptyIntList();
-        areaIdList_ = emptyIntList();
+        explorePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        areaIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -645,10 +643,10 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList explorePointList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList explorePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureExplorePointListIsMutable(int capacity) {
         if (!explorePointList_.isModifiable()) {
-          explorePointList_ = makeMutableCopy(explorePointList_, capacity);
+          explorePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(explorePointList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -723,16 +721,16 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearExplorePointList() {
-        explorePointList_ = emptyIntList();
+        explorePointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList areaIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList areaIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAreaIdListIsMutable(int capacity) {
         if (!areaIdList_.isModifiable()) {
-          areaIdList_ = makeMutableCopy(areaIdList_, capacity);
+          areaIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(areaIdList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -807,7 +805,7 @@ public final class GetAreaExplorePointRspOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearAreaIdList() {
-        areaIdList_ = emptyIntList();
+        areaIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

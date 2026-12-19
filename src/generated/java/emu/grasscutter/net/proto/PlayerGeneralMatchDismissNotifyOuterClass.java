@@ -90,7 +90,7 @@ public final class PlayerGeneralMatchDismissNotifyOuterClass extends com.google.
       super(builder);
     }
     private PlayerGeneralMatchDismissNotify() {
-      uidList_ = emptyIntList();
+      uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       reason_ = 0;
     }
 
@@ -114,9 +114,8 @@ public final class PlayerGeneralMatchDismissNotifyOuterClass extends com.google.
 
     private int bitField0_;
     public static final int UID_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList uidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList uidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 uid_list = 6;</code>
      * @return A list containing the uidList.
@@ -409,7 +408,7 @@ public final class PlayerGeneralMatchDismissNotifyOuterClass extends com.google.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        uidList_ = emptyIntList();
+        uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         matchId_ = 0;
         reason_ = 0;
         return this;
@@ -558,10 +557,10 @@ public final class PlayerGeneralMatchDismissNotifyOuterClass extends com.google.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList uidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUidListIsMutable(int capacity) {
         if (!uidList_.isModifiable()) {
-          uidList_ = makeMutableCopy(uidList_, capacity);
+          uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(uidList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -636,7 +635,7 @@ public final class PlayerGeneralMatchDismissNotifyOuterClass extends com.google.
        * @return This builder for chaining.
        */
       public Builder clearUidList() {
-        uidList_ = emptyIntList();
+        uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

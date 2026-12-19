@@ -86,8 +86,8 @@ public final class SceneGalleryHideAndSeekInfoOuterClass extends com.google.prot
       super(builder);
     }
     private SceneGalleryHideAndSeekInfo() {
-      pHPKAIHHGMK_ = emptyIntList();
-      nCCGMMAKOJB_ = emptyIntList();
+      pHPKAIHHGMK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      nCCGMMAKOJB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -110,9 +110,8 @@ public final class SceneGalleryHideAndSeekInfoOuterClass extends com.google.prot
 
     private int bitField0_;
     public static final int PHPKAIHHGMK_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pHPKAIHHGMK_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList pHPKAIHHGMK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 PHPKAIHHGMK = 1;</code>
      * @return A list containing the pHPKAIHHGMK.
@@ -140,9 +139,8 @@ public final class SceneGalleryHideAndSeekInfoOuterClass extends com.google.prot
     private int pHPKAIHHGMKMemoizedSerializedSize = -1;
 
     public static final int NCCGMMAKOJB_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList nCCGMMAKOJB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList nCCGMMAKOJB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 NCCGMMAKOJB = 2;</code>
      * @return A list containing the nCCGMMAKOJB.
@@ -408,8 +406,8 @@ public final class SceneGalleryHideAndSeekInfoOuterClass extends com.google.prot
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        pHPKAIHHGMK_ = emptyIntList();
-        nCCGMMAKOJB_ = emptyIntList();
+        pHPKAIHHGMK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        nCCGMMAKOJB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -564,10 +562,10 @@ public final class SceneGalleryHideAndSeekInfoOuterClass extends com.google.prot
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList pHPKAIHHGMK_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList pHPKAIHHGMK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePHPKAIHHGMKIsMutable(int capacity) {
         if (!pHPKAIHHGMK_.isModifiable()) {
-          pHPKAIHHGMK_ = makeMutableCopy(pHPKAIHHGMK_, capacity);
+          pHPKAIHHGMK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pHPKAIHHGMK_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -642,16 +640,16 @@ public final class SceneGalleryHideAndSeekInfoOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearPHPKAIHHGMK() {
-        pHPKAIHHGMK_ = emptyIntList();
+        pHPKAIHHGMK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList nCCGMMAKOJB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList nCCGMMAKOJB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureNCCGMMAKOJBIsMutable(int capacity) {
         if (!nCCGMMAKOJB_.isModifiable()) {
-          nCCGMMAKOJB_ = makeMutableCopy(nCCGMMAKOJB_, capacity);
+          nCCGMMAKOJB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nCCGMMAKOJB_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -726,7 +724,7 @@ public final class SceneGalleryHideAndSeekInfoOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearNCCGMMAKOJB() {
-        nCCGMMAKOJB_ = emptyIntList();
+        nCCGMMAKOJB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

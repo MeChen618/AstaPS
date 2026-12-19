@@ -69,7 +69,7 @@ public final class ChannellerSlabOneOffDungeonInfoNotifyOuterClass extends com.g
       super(builder);
     }
     private ChannellerSlabOneOffDungeonInfoNotify() {
-      schemeBuffIdList_ = emptyIntList();
+      schemeBuffIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -92,9 +92,8 @@ public final class ChannellerSlabOneOffDungeonInfoNotifyOuterClass extends com.g
 
     private int bitField0_;
     public static final int SCHEME_BUFF_ID_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList schemeBuffIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList schemeBuffIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 scheme_buff_id_list = 1;</code>
      * @return A list containing the schemeBuffIdList.
@@ -333,7 +332,7 @@ public final class ChannellerSlabOneOffDungeonInfoNotifyOuterClass extends com.g
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        schemeBuffIdList_ = emptyIntList();
+        schemeBuffIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -456,10 +455,10 @@ public final class ChannellerSlabOneOffDungeonInfoNotifyOuterClass extends com.g
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList schemeBuffIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList schemeBuffIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSchemeBuffIdListIsMutable(int capacity) {
         if (!schemeBuffIdList_.isModifiable()) {
-          schemeBuffIdList_ = makeMutableCopy(schemeBuffIdList_, capacity);
+          schemeBuffIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(schemeBuffIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -534,7 +533,7 @@ public final class ChannellerSlabOneOffDungeonInfoNotifyOuterClass extends com.g
        * @return This builder for chaining.
        */
       public Builder clearSchemeBuffIdList() {
-        schemeBuffIdList_ = emptyIntList();
+        schemeBuffIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

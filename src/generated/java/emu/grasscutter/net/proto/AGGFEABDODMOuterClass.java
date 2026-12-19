@@ -144,7 +144,7 @@ public final class AGGFEABDODMOuterClass extends com.google.protobuf.GeneratedFi
     }
     private AGGFEABDODM() {
       eJIEAAHJCCG_ = 0;
-      fIBJCLHALEA_ = emptyIntList();
+      fIBJCLHALEA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -307,9 +307,8 @@ public final class AGGFEABDODMOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int FIBJCLHALEA_FIELD_NUMBER = 18;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fIBJCLHALEA_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fIBJCLHALEA_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 FIBJCLHALEA = 18;</code>
      * @return A list containing the fIBJCLHALEA.
@@ -693,7 +692,7 @@ public final class AGGFEABDODMOuterClass extends com.google.protobuf.GeneratedFi
         cLBEODAGCEM_ = 0F;
         oIHJOENIAEC_ = 0F;
         eJIEAAHJCCG_ = 0;
-        fIBJCLHALEA_ = emptyIntList();
+        fIBJCLHALEA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -1373,10 +1372,10 @@ public final class AGGFEABDODMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList fIBJCLHALEA_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fIBJCLHALEA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFIBJCLHALEAIsMutable(int capacity) {
         if (!fIBJCLHALEA_.isModifiable()) {
-          fIBJCLHALEA_ = makeMutableCopy(fIBJCLHALEA_, capacity);
+          fIBJCLHALEA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fIBJCLHALEA_, capacity);
         }
         bitField0_ |= 0x00000400;
       }
@@ -1451,7 +1450,7 @@ public final class AGGFEABDODMOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearFIBJCLHALEA() {
-        fIBJCLHALEA_ = emptyIntList();
+        fIBJCLHALEA_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;

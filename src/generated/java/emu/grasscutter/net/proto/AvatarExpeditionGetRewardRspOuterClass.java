@@ -137,8 +137,8 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       super(builder);
     }
     private AvatarExpeditionGetRewardRsp() {
-      ExpeditionRewardList_ = emptyList(emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.class);
-      unknownList_ = emptyIntList();
+      ExpeditionRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.class);
+      unknownList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -264,8 +264,8 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
     }
 
     public static final int _EXPEDITION_REWARD_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo> ExpeditionRewardList_ =
-        emptyList(emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo> ExpeditionRewardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.class);
     /**
      * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
      */
@@ -315,9 +315,8 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
     }
 
     public static final int UNKNOWN_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList unknownList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList unknownList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 unknown_list = 15;</code>
      * @return A list containing the unknownList.
@@ -638,13 +637,13 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         internalGetMutableExpeditionInfoMap().clear();
         retcode_ = 0;
         if (ExpeditionRewardListBuilder_ == null) {
-          ExpeditionRewardList_ = emptyList(emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.class);
+          ExpeditionRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.class);
         } else {
           ExpeditionRewardList_ = null;
           ExpeditionRewardListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);;
-        unknownList_ = emptyIntList();
+        unknownList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -691,7 +690,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
           ExpeditionRewardList_.makeImmutable();
           result.ExpeditionRewardList_ = ExpeditionRewardList_;
         } else {
-          result.ExpeditionRewardList_ = ExpeditionRewardListBuilder_.buildProtobufList();
+          result.ExpeditionRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ExpeditionRewardListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -1033,11 +1032,11 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo> ExpeditionRewardList_ =
-          emptyList(emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo> ExpeditionRewardList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.class);
       private void ensureExpeditionRewardListIsMutable() {
         if (!ExpeditionRewardList_.isModifiable()) {
-          ExpeditionRewardList_ = makeMutableCopy(ExpeditionRewardList_);
+          ExpeditionRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(ExpeditionRewardList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1155,7 +1154,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       public Builder addAllExpeditionRewardList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo> values) {
         if (ExpeditionRewardListBuilder_ == null) {
-          ExpeditionRewardList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          ExpeditionRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               ExpeditionRewardList_, values);
         } else {
           ExpeditionRewardListBuilder_.addAllMessages(values);
@@ -1171,7 +1170,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
        */
       public Builder clearExpeditionRewardList() {
         if (ExpeditionRewardListBuilder_ == null) {
-          ExpeditionRewardList_ = emptyList(emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.class);
+          ExpeditionRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.class);
         } else {
           ExpeditionRewardListBuilder_.clear();
         }
@@ -1267,10 +1266,10 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         return ExpeditionRewardListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList unknownList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList unknownList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUnknownListIsMutable(int capacity) {
         if (!unknownList_.isModifiable()) {
-          unknownList_ = makeMutableCopy(unknownList_, capacity);
+          unknownList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(unknownList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1345,7 +1344,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
        * @return This builder for chaining.
        */
       public Builder clearUnknownList() {
-        unknownList_ = emptyIntList();
+        unknownList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

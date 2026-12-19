@@ -112,7 +112,7 @@ public final class DAFLBGOJCHAOuterClass extends com.google.protobuf.GeneratedFi
     }
     private DAFLBGOJCHA() {
       aHGFEDNBEEN_ = 0;
-      routePoints_ = emptyList(emu.grasscutter.net.proto.BeyondMonsterPatrolRoutePointConfigOuterClass.BeyondMonsterPatrolRoutePointConfig.class);
+      routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMonsterPatrolRoutePointConfigOuterClass.BeyondMonsterPatrolRoutePointConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -197,8 +197,8 @@ public final class DAFLBGOJCHAOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int ROUTE_POINTS_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondMonsterPatrolRoutePointConfigOuterClass.BeyondMonsterPatrolRoutePointConfig> routePoints_ =
-        emptyList(emu.grasscutter.net.proto.BeyondMonsterPatrolRoutePointConfigOuterClass.BeyondMonsterPatrolRoutePointConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondMonsterPatrolRoutePointConfigOuterClass.BeyondMonsterPatrolRoutePointConfig> routePoints_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMonsterPatrolRoutePointConfigOuterClass.BeyondMonsterPatrolRoutePointConfig.class);
     /**
      * <code>repeated .BeyondMonsterPatrolRoutePointConfig route_points = 7;</code>
      */
@@ -509,7 +509,7 @@ public final class DAFLBGOJCHAOuterClass extends com.google.protobuf.GeneratedFi
         lJFPEJNCHJG_ = false;
         dJEIJBMOJHG_ = false;
         if (routePointsBuilder_ == null) {
-          routePoints_ = emptyList(emu.grasscutter.net.proto.BeyondMonsterPatrolRoutePointConfigOuterClass.BeyondMonsterPatrolRoutePointConfig.class);
+          routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMonsterPatrolRoutePointConfigOuterClass.BeyondMonsterPatrolRoutePointConfig.class);
         } else {
           routePoints_ = null;
           routePointsBuilder_.clear();
@@ -574,7 +574,7 @@ public final class DAFLBGOJCHAOuterClass extends com.google.protobuf.GeneratedFi
           routePoints_.makeImmutable();
           result.routePoints_ = routePoints_;
         } else {
-          result.routePoints_ = routePointsBuilder_.buildProtobufList();
+          result.routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(routePointsBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -895,11 +895,11 @@ public final class DAFLBGOJCHAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondMonsterPatrolRoutePointConfigOuterClass.BeyondMonsterPatrolRoutePointConfig> routePoints_ =
-          emptyList(emu.grasscutter.net.proto.BeyondMonsterPatrolRoutePointConfigOuterClass.BeyondMonsterPatrolRoutePointConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondMonsterPatrolRoutePointConfigOuterClass.BeyondMonsterPatrolRoutePointConfig> routePoints_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMonsterPatrolRoutePointConfigOuterClass.BeyondMonsterPatrolRoutePointConfig.class);
       private void ensureRoutePointsIsMutable() {
         if (!routePoints_.isModifiable()) {
-          routePoints_ = makeMutableCopy(routePoints_);
+          routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(routePoints_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1017,7 +1017,7 @@ public final class DAFLBGOJCHAOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllRoutePoints(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondMonsterPatrolRoutePointConfigOuterClass.BeyondMonsterPatrolRoutePointConfig> values) {
         if (routePointsBuilder_ == null) {
-          routePoints_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               routePoints_, values);
         } else {
           routePointsBuilder_.addAllMessages(values);
@@ -1033,7 +1033,7 @@ public final class DAFLBGOJCHAOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearRoutePoints() {
         if (routePointsBuilder_ == null) {
-          routePoints_ = emptyList(emu.grasscutter.net.proto.BeyondMonsterPatrolRoutePointConfigOuterClass.BeyondMonsterPatrolRoutePointConfig.class);
+          routePoints_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondMonsterPatrolRoutePointConfigOuterClass.BeyondMonsterPatrolRoutePointConfig.class);
         } else {
           routePointsBuilder_.clear();
         }

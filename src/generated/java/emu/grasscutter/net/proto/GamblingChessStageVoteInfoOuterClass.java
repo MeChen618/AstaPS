@@ -88,7 +88,7 @@ public final class GamblingChessStageVoteInfoOuterClass extends com.google.proto
       super(builder);
     }
     private GamblingChessStageVoteInfo() {
-      voteRecordList_ = emptyList(emu.grasscutter.net.proto.GamblingChessVoteRecordOuterClass.GamblingChessVoteRecord.class);
+      voteRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessVoteRecordOuterClass.GamblingChessVoteRecord.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -111,8 +111,8 @@ public final class GamblingChessStageVoteInfoOuterClass extends com.google.proto
 
     private int bitField0_;
     public static final int VOTE_RECORD_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GamblingChessVoteRecordOuterClass.GamblingChessVoteRecord> voteRecordList_ =
-        emptyList(emu.grasscutter.net.proto.GamblingChessVoteRecordOuterClass.GamblingChessVoteRecord.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GamblingChessVoteRecordOuterClass.GamblingChessVoteRecord> voteRecordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessVoteRecordOuterClass.GamblingChessVoteRecord.class);
     /**
      * <code>repeated .GamblingChessVoteRecord vote_record_list = 3;</code>
      */
@@ -407,7 +407,7 @@ public final class GamblingChessStageVoteInfoOuterClass extends com.google.proto
         super.clear();
         bitField0_ = 0;
         if (voteRecordListBuilder_ == null) {
-          voteRecordList_ = emptyList(emu.grasscutter.net.proto.GamblingChessVoteRecordOuterClass.GamblingChessVoteRecord.class);
+          voteRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessVoteRecordOuterClass.GamblingChessVoteRecord.class);
         } else {
           voteRecordList_ = null;
           voteRecordListBuilder_.clear();
@@ -454,7 +454,7 @@ public final class GamblingChessStageVoteInfoOuterClass extends com.google.proto
           voteRecordList_.makeImmutable();
           result.voteRecordList_ = voteRecordList_;
         } else {
-          result.voteRecordList_ = voteRecordListBuilder_.buildProtobufList();
+          result.voteRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(voteRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -579,11 +579,11 @@ public final class GamblingChessStageVoteInfoOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GamblingChessVoteRecordOuterClass.GamblingChessVoteRecord> voteRecordList_ =
-          emptyList(emu.grasscutter.net.proto.GamblingChessVoteRecordOuterClass.GamblingChessVoteRecord.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GamblingChessVoteRecordOuterClass.GamblingChessVoteRecord> voteRecordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessVoteRecordOuterClass.GamblingChessVoteRecord.class);
       private void ensureVoteRecordListIsMutable() {
         if (!voteRecordList_.isModifiable()) {
-          voteRecordList_ = makeMutableCopy(voteRecordList_);
+          voteRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(voteRecordList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -701,7 +701,7 @@ public final class GamblingChessStageVoteInfoOuterClass extends com.google.proto
       public Builder addAllVoteRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GamblingChessVoteRecordOuterClass.GamblingChessVoteRecord> values) {
         if (voteRecordListBuilder_ == null) {
-          voteRecordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          voteRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               voteRecordList_, values);
         } else {
           voteRecordListBuilder_.addAllMessages(values);
@@ -717,7 +717,7 @@ public final class GamblingChessStageVoteInfoOuterClass extends com.google.proto
        */
       public Builder clearVoteRecordList() {
         if (voteRecordListBuilder_ == null) {
-          voteRecordList_ = emptyList(emu.grasscutter.net.proto.GamblingChessVoteRecordOuterClass.GamblingChessVoteRecord.class);
+          voteRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GamblingChessVoteRecordOuterClass.GamblingChessVoteRecord.class);
         } else {
           voteRecordListBuilder_.clear();
         }

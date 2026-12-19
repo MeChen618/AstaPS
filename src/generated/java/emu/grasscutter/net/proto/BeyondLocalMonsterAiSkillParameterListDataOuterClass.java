@@ -76,7 +76,7 @@ public final class BeyondLocalMonsterAiSkillParameterListDataOuterClass extends 
       super(builder);
     }
     private BeyondLocalMonsterAiSkillParameterListData() {
-      skillList_ = emptyList(emu.grasscutter.net.proto.BeyondClientSkillParameterOuterClass.BeyondClientSkillParameter.class);
+      skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondClientSkillParameterOuterClass.BeyondClientSkillParameter.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalMonsterAiSkillParameterListDataOuterClass extends 
 
     private int bitField0_;
     public static final int SKILL_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondClientSkillParameterOuterClass.BeyondClientSkillParameter> skillList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondClientSkillParameterOuterClass.BeyondClientSkillParameter.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondClientSkillParameterOuterClass.BeyondClientSkillParameter> skillList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondClientSkillParameterOuterClass.BeyondClientSkillParameter.class);
     /**
      * <code>repeated .BeyondClientSkillParameter skill_list = 2;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalMonsterAiSkillParameterListDataOuterClass extends 
         super.clear();
         bitField0_ = 0;
         if (skillListBuilder_ == null) {
-          skillList_ = emptyList(emu.grasscutter.net.proto.BeyondClientSkillParameterOuterClass.BeyondClientSkillParameter.class);
+          skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondClientSkillParameterOuterClass.BeyondClientSkillParameter.class);
         } else {
           skillList_ = null;
           skillListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalMonsterAiSkillParameterListDataOuterClass extends 
           skillList_.makeImmutable();
           result.skillList_ = skillList_;
         } else {
-          result.skillList_ = skillListBuilder_.buildProtobufList();
+          result.skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(skillListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalMonsterAiSkillParameterListDataOuterClass extends 
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondClientSkillParameterOuterClass.BeyondClientSkillParameter> skillList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondClientSkillParameterOuterClass.BeyondClientSkillParameter.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondClientSkillParameterOuterClass.BeyondClientSkillParameter> skillList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondClientSkillParameterOuterClass.BeyondClientSkillParameter.class);
       private void ensureSkillListIsMutable() {
         if (!skillList_.isModifiable()) {
-          skillList_ = makeMutableCopy(skillList_);
+          skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(skillList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalMonsterAiSkillParameterListDataOuterClass extends 
       public Builder addAllSkillList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondClientSkillParameterOuterClass.BeyondClientSkillParameter> values) {
         if (skillListBuilder_ == null) {
-          skillList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               skillList_, values);
         } else {
           skillListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalMonsterAiSkillParameterListDataOuterClass extends 
        */
       public Builder clearSkillList() {
         if (skillListBuilder_ == null) {
-          skillList_ = emptyList(emu.grasscutter.net.proto.BeyondClientSkillParameterOuterClass.BeyondClientSkillParameter.class);
+          skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondClientSkillParameterOuterClass.BeyondClientSkillParameter.class);
         } else {
           skillListBuilder_.clear();
         }

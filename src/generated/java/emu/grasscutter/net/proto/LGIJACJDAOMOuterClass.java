@@ -69,7 +69,7 @@ public final class LGIJACJDAOMOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private LGIJACJDAOM() {
-      mBJFEMLELKF_ = emptyIntList();
+      mBJFEMLELKF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -92,9 +92,8 @@ public final class LGIJACJDAOMOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int MBJFEMLELKF_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mBJFEMLELKF_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mBJFEMLELKF_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 MBJFEMLELKF = 1;</code>
      * @return A list containing the mBJFEMLELKF.
@@ -333,7 +332,7 @@ public final class LGIJACJDAOMOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        mBJFEMLELKF_ = emptyIntList();
+        mBJFEMLELKF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -456,10 +455,10 @@ public final class LGIJACJDAOMOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList mBJFEMLELKF_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mBJFEMLELKF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMBJFEMLELKFIsMutable(int capacity) {
         if (!mBJFEMLELKF_.isModifiable()) {
-          mBJFEMLELKF_ = makeMutableCopy(mBJFEMLELKF_, capacity);
+          mBJFEMLELKF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mBJFEMLELKF_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -534,7 +533,7 @@ public final class LGIJACJDAOMOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearMBJFEMLELKF() {
-        mBJFEMLELKF_ = emptyIntList();
+        mBJFEMLELKF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

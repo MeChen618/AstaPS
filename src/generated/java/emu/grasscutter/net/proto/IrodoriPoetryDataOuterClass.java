@@ -82,7 +82,7 @@ public final class IrodoriPoetryDataOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private IrodoriPoetryData() {
-      themeDataList_ = emptyList(emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData.class);
+      themeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -105,8 +105,8 @@ public final class IrodoriPoetryDataOuterClass extends com.google.protobuf.Gener
 
     private int bitField0_;
     public static final int THEME_DATA_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData> themeDataList_ =
-        emptyList(emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData> themeDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData.class);
     /**
      * <code>repeated .IrodoriPoetryThemeData theme_data_list = 1;</code>
      */
@@ -378,7 +378,7 @@ public final class IrodoriPoetryDataOuterClass extends com.google.protobuf.Gener
         super.clear();
         bitField0_ = 0;
         if (themeDataListBuilder_ == null) {
-          themeDataList_ = emptyList(emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData.class);
+          themeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData.class);
         } else {
           themeDataList_ = null;
           themeDataListBuilder_.clear();
@@ -424,7 +424,7 @@ public final class IrodoriPoetryDataOuterClass extends com.google.protobuf.Gener
           themeDataList_.makeImmutable();
           result.themeDataList_ = themeDataList_;
         } else {
-          result.themeDataList_ = themeDataListBuilder_.buildProtobufList();
+          result.themeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(themeDataListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -537,11 +537,11 @@ public final class IrodoriPoetryDataOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData> themeDataList_ =
-          emptyList(emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData> themeDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData.class);
       private void ensureThemeDataListIsMutable() {
         if (!themeDataList_.isModifiable()) {
-          themeDataList_ = makeMutableCopy(themeDataList_);
+          themeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(themeDataList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -659,7 +659,7 @@ public final class IrodoriPoetryDataOuterClass extends com.google.protobuf.Gener
       public Builder addAllThemeDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData> values) {
         if (themeDataListBuilder_ == null) {
-          themeDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          themeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               themeDataList_, values);
         } else {
           themeDataListBuilder_.addAllMessages(values);
@@ -675,7 +675,7 @@ public final class IrodoriPoetryDataOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearThemeDataList() {
         if (themeDataListBuilder_ == null) {
-          themeDataList_ = emptyList(emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData.class);
+          themeDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData.class);
         } else {
           themeDataListBuilder_.clear();
         }

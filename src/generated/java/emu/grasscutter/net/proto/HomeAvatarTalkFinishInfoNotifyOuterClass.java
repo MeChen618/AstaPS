@@ -80,7 +80,7 @@ public final class HomeAvatarTalkFinishInfoNotifyOuterClass extends com.google.p
       super(builder);
     }
     private HomeAvatarTalkFinishInfoNotify() {
-      avatarTalkInfoList_ = emptyList(emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo.class);
+      avatarTalkInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class HomeAvatarTalkFinishInfoNotifyOuterClass extends com.google.p
 
     private int bitField0_;
     public static final int AVATAR_TALK_INFO_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo> avatarTalkInfoList_ =
-        emptyList(emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo> avatarTalkInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo.class);
     /**
      * <code>repeated .HomeAvatarTalkFinishInfo avatar_talk_info_list = 4;</code>
      */
@@ -358,7 +358,7 @@ public final class HomeAvatarTalkFinishInfoNotifyOuterClass extends com.google.p
         super.clear();
         bitField0_ = 0;
         if (avatarTalkInfoListBuilder_ == null) {
-          avatarTalkInfoList_ = emptyList(emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo.class);
+          avatarTalkInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo.class);
         } else {
           avatarTalkInfoList_ = null;
           avatarTalkInfoListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class HomeAvatarTalkFinishInfoNotifyOuterClass extends com.google.p
           avatarTalkInfoList_.makeImmutable();
           result.avatarTalkInfoList_ = avatarTalkInfoList_;
         } else {
-          result.avatarTalkInfoList_ = avatarTalkInfoListBuilder_.buildProtobufList();
+          result.avatarTalkInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarTalkInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class HomeAvatarTalkFinishInfoNotifyOuterClass extends com.google.p
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo> avatarTalkInfoList_ =
-          emptyList(emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo> avatarTalkInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo.class);
       private void ensureAvatarTalkInfoListIsMutable() {
         if (!avatarTalkInfoList_.isModifiable()) {
-          avatarTalkInfoList_ = makeMutableCopy(avatarTalkInfoList_);
+          avatarTalkInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarTalkInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class HomeAvatarTalkFinishInfoNotifyOuterClass extends com.google.p
       public Builder addAllAvatarTalkInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo> values) {
         if (avatarTalkInfoListBuilder_ == null) {
-          avatarTalkInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          avatarTalkInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               avatarTalkInfoList_, values);
         } else {
           avatarTalkInfoListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class HomeAvatarTalkFinishInfoNotifyOuterClass extends com.google.p
        */
       public Builder clearAvatarTalkInfoList() {
         if (avatarTalkInfoListBuilder_ == null) {
-          avatarTalkInfoList_ = emptyList(emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo.class);
+          avatarTalkInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeAvatarTalkFinishInfoOuterClass.HomeAvatarTalkFinishInfo.class);
         } else {
           avatarTalkInfoListBuilder_.clear();
         }

@@ -103,8 +103,8 @@ public final class TakeAchievementGoalRewardRspOuterClass extends com.google.pro
       super(builder);
     }
     private TakeAchievementGoalRewardRsp() {
-      idList_ = emptyIntList();
-      itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      idList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -127,9 +127,8 @@ public final class TakeAchievementGoalRewardRspOuterClass extends com.google.pro
 
     private int bitField0_;
     public static final int ID_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList idList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList idList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 id_list = 2;</code>
      * @return A list containing the idList.
@@ -157,8 +156,8 @@ public final class TakeAchievementGoalRewardRspOuterClass extends com.google.pro
     private int idListMemoizedSerializedSize = -1;
 
     public static final int ITEM_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam item_list = 4;</code>
      */
@@ -461,9 +460,9 @@ public final class TakeAchievementGoalRewardRspOuterClass extends com.google.pro
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        idList_ = emptyIntList();
+        idList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemList_ = null;
           itemListBuilder_.clear();
@@ -513,7 +512,7 @@ public final class TakeAchievementGoalRewardRspOuterClass extends com.google.pro
           itemList_.makeImmutable();
           result.itemList_ = itemList_;
         } else {
-          result.itemList_ = itemListBuilder_.buildProtobufList();
+          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -654,10 +653,10 @@ public final class TakeAchievementGoalRewardRspOuterClass extends com.google.pro
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList idList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList idList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureIdListIsMutable(int capacity) {
         if (!idList_.isModifiable()) {
-          idList_ = makeMutableCopy(idList_, capacity);
+          idList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(idList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -732,17 +731,17 @@ public final class TakeAchievementGoalRewardRspOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearIdList() {
-        idList_ = emptyIntList();
+        idList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureItemListIsMutable() {
         if (!itemList_.isModifiable()) {
-          itemList_ = makeMutableCopy(itemList_);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(itemList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -860,7 +859,7 @@ public final class TakeAchievementGoalRewardRspOuterClass extends com.google.pro
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (itemListBuilder_ == null) {
-          itemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               itemList_, values);
         } else {
           itemListBuilder_.addAllMessages(values);
@@ -876,7 +875,7 @@ public final class TakeAchievementGoalRewardRspOuterClass extends com.google.pro
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemListBuilder_.clear();
         }

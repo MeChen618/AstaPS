@@ -99,8 +99,8 @@ public final class FLHEBMPPDNKOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private FLHEBMPPDNK() {
-      levelInfoList_ = emptyList(emu.grasscutter.net.proto.BHFFEKOLAFFOuterClass.BHFFEKOLAFF.class);
-      kNIOKKHMBIE_ = emptyIntList();
+      levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BHFFEKOLAFFOuterClass.BHFFEKOLAFF.class);
+      kNIOKKHMBIE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -134,8 +134,8 @@ public final class FLHEBMPPDNKOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BHFFEKOLAFFOuterClass.BHFFEKOLAFF> levelInfoList_ =
-        emptyList(emu.grasscutter.net.proto.BHFFEKOLAFFOuterClass.BHFFEKOLAFF.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BHFFEKOLAFFOuterClass.BHFFEKOLAFF> levelInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BHFFEKOLAFFOuterClass.BHFFEKOLAFF.class);
     /**
      * <code>repeated .BHFFEKOLAFF level_info_list = 13;</code>
      */
@@ -185,9 +185,8 @@ public final class FLHEBMPPDNKOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int KNIOKKHMBIE_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList kNIOKKHMBIE_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList kNIOKKHMBIE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 KNIOKKHMBIE = 15;</code>
      * @return A list containing the kNIOKKHMBIE.
@@ -455,13 +454,13 @@ public final class FLHEBMPPDNKOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ = 0;
         difficulty_ = 0;
         if (levelInfoListBuilder_ == null) {
-          levelInfoList_ = emptyList(emu.grasscutter.net.proto.BHFFEKOLAFFOuterClass.BHFFEKOLAFF.class);
+          levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BHFFEKOLAFFOuterClass.BHFFEKOLAFF.class);
         } else {
           levelInfoList_ = null;
           levelInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
-        kNIOKKHMBIE_ = emptyIntList();
+        kNIOKKHMBIE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -505,7 +504,7 @@ public final class FLHEBMPPDNKOuterClass extends com.google.protobuf.GeneratedFi
           levelInfoList_.makeImmutable();
           result.levelInfoList_ = levelInfoList_;
         } else {
-          result.levelInfoList_ = levelInfoListBuilder_.buildProtobufList();
+          result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -678,11 +677,11 @@ public final class FLHEBMPPDNKOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BHFFEKOLAFFOuterClass.BHFFEKOLAFF> levelInfoList_ =
-          emptyList(emu.grasscutter.net.proto.BHFFEKOLAFFOuterClass.BHFFEKOLAFF.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BHFFEKOLAFFOuterClass.BHFFEKOLAFF> levelInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BHFFEKOLAFFOuterClass.BHFFEKOLAFF.class);
       private void ensureLevelInfoListIsMutable() {
         if (!levelInfoList_.isModifiable()) {
-          levelInfoList_ = makeMutableCopy(levelInfoList_);
+          levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(levelInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -800,7 +799,7 @@ public final class FLHEBMPPDNKOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BHFFEKOLAFFOuterClass.BHFFEKOLAFF> values) {
         if (levelInfoListBuilder_ == null) {
-          levelInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               levelInfoList_, values);
         } else {
           levelInfoListBuilder_.addAllMessages(values);
@@ -816,7 +815,7 @@ public final class FLHEBMPPDNKOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
-          levelInfoList_ = emptyList(emu.grasscutter.net.proto.BHFFEKOLAFFOuterClass.BHFFEKOLAFF.class);
+          levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BHFFEKOLAFFOuterClass.BHFFEKOLAFF.class);
         } else {
           levelInfoListBuilder_.clear();
         }
@@ -912,10 +911,10 @@ public final class FLHEBMPPDNKOuterClass extends com.google.protobuf.GeneratedFi
         return levelInfoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList kNIOKKHMBIE_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList kNIOKKHMBIE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureKNIOKKHMBIEIsMutable(int capacity) {
         if (!kNIOKKHMBIE_.isModifiable()) {
-          kNIOKKHMBIE_ = makeMutableCopy(kNIOKKHMBIE_, capacity);
+          kNIOKKHMBIE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kNIOKKHMBIE_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -990,7 +989,7 @@ public final class FLHEBMPPDNKOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearKNIOKKHMBIE() {
-        kNIOKKHMBIE_ = emptyIntList();
+        kNIOKKHMBIE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

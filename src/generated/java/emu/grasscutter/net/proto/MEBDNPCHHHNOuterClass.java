@@ -69,7 +69,7 @@ public final class MEBDNPCHHHNOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private MEBDNPCHHHN() {
-      mAGBHKOOGEK_ = emptyIntList();
+      mAGBHKOOGEK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -92,9 +92,8 @@ public final class MEBDNPCHHHNOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int MAGBHKOOGEK_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mAGBHKOOGEK_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mAGBHKOOGEK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 MAGBHKOOGEK = 4;</code>
      * @return A list containing the mAGBHKOOGEK.
@@ -333,7 +332,7 @@ public final class MEBDNPCHHHNOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        mAGBHKOOGEK_ = emptyIntList();
+        mAGBHKOOGEK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -456,10 +455,10 @@ public final class MEBDNPCHHHNOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList mAGBHKOOGEK_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mAGBHKOOGEK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMAGBHKOOGEKIsMutable(int capacity) {
         if (!mAGBHKOOGEK_.isModifiable()) {
-          mAGBHKOOGEK_ = makeMutableCopy(mAGBHKOOGEK_, capacity);
+          mAGBHKOOGEK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mAGBHKOOGEK_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -534,7 +533,7 @@ public final class MEBDNPCHHHNOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearMAGBHKOOGEK() {
-        mAGBHKOOGEK_ = emptyIntList();
+        mAGBHKOOGEK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

@@ -121,7 +121,7 @@ public final class BeyondOptionConfigOuterClass extends com.google.protobuf.Gene
     }
     private BeyondOptionConfig() {
       text_ = "";
-      fFLBFKCEKNC_ = emptyIntList();
+      fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -261,9 +261,8 @@ public final class BeyondOptionConfigOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int FFLBFKCEKNC_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fFLBFKCEKNC_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fFLBFKCEKNC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 FFLBFKCEKNC = 8;</code>
      * @return A list containing the fFLBFKCEKNC.
@@ -589,7 +588,7 @@ public final class BeyondOptionConfigOuterClass extends com.google.protobuf.Gene
           clientFrogprintReferenceBuilder_.dispose();
           clientFrogprintReferenceBuilder_ = null;
         }
-        fFLBFKCEKNC_ = emptyIntList();
+        fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -1115,10 +1114,10 @@ public final class BeyondOptionConfigOuterClass extends com.google.protobuf.Gene
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.IntList fFLBFKCEKNC_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFFLBFKCEKNCIsMutable(int capacity) {
         if (!fFLBFKCEKNC_.isModifiable()) {
-          fFLBFKCEKNC_ = makeMutableCopy(fFLBFKCEKNC_, capacity);
+          fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fFLBFKCEKNC_, capacity);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1193,7 +1192,7 @@ public final class BeyondOptionConfigOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearFFLBFKCEKNC() {
-        fFLBFKCEKNC_ = emptyIntList();
+        fFLBFKCEKNC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;

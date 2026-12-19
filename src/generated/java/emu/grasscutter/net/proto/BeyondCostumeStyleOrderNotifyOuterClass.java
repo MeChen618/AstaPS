@@ -86,7 +86,7 @@ public final class BeyondCostumeStyleOrderNotifyOuterClass extends com.google.pr
       super(builder);
     }
     private BeyondCostumeStyleOrderNotify() {
-      styleOrderList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      styleOrderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,8 +120,8 @@ public final class BeyondCostumeStyleOrderNotifyOuterClass extends com.google.pr
     }
 
     public static final int STYLE_ORDER_LIST_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> styleOrderList_ =
-        emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> styleOrderList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     /**
      * <code>repeated .Uint32Pair style_order_list = 15;</code>
      */
@@ -388,7 +388,7 @@ public final class BeyondCostumeStyleOrderNotifyOuterClass extends com.google.pr
         bitField0_ = 0;
         avatarGuid_ = 0L;
         if (styleOrderListBuilder_ == null) {
-          styleOrderList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          styleOrderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           styleOrderList_ = null;
           styleOrderListBuilder_.clear();
@@ -437,7 +437,7 @@ public final class BeyondCostumeStyleOrderNotifyOuterClass extends com.google.pr
           styleOrderList_.makeImmutable();
           result.styleOrderList_ = styleOrderList_;
         } else {
-          result.styleOrderList_ = styleOrderListBuilder_.buildProtobufList();
+          result.styleOrderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(styleOrderListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -578,11 +578,11 @@ public final class BeyondCostumeStyleOrderNotifyOuterClass extends com.google.pr
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> styleOrderList_ =
-          emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> styleOrderList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       private void ensureStyleOrderListIsMutable() {
         if (!styleOrderList_.isModifiable()) {
-          styleOrderList_ = makeMutableCopy(styleOrderList_);
+          styleOrderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(styleOrderList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -700,7 +700,7 @@ public final class BeyondCostumeStyleOrderNotifyOuterClass extends com.google.pr
       public Builder addAllStyleOrderList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
         if (styleOrderListBuilder_ == null) {
-          styleOrderList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          styleOrderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               styleOrderList_, values);
         } else {
           styleOrderListBuilder_.addAllMessages(values);
@@ -716,7 +716,7 @@ public final class BeyondCostumeStyleOrderNotifyOuterClass extends com.google.pr
        */
       public Builder clearStyleOrderList() {
         if (styleOrderListBuilder_ == null) {
-          styleOrderList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          styleOrderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           styleOrderListBuilder_.clear();
         }

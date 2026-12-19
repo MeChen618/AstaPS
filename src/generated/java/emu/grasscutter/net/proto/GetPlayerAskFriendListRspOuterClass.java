@@ -86,7 +86,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
       super(builder);
     }
     private GetPlayerAskFriendListRsp() {
-      askFriendList_ = emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+      askFriendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,8 +109,8 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
 
     private int bitField0_;
     public static final int ASK_FRIEND_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> askFriendList_ =
-        emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> askFriendList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
     /**
      * <code>repeated .FriendBrief ask_friend_list = 4;</code>
      */
@@ -386,7 +386,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
         super.clear();
         bitField0_ = 0;
         if (askFriendListBuilder_ == null) {
-          askFriendList_ = emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+          askFriendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
         } else {
           askFriendList_ = null;
           askFriendListBuilder_.clear();
@@ -432,7 +432,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
           askFriendList_.makeImmutable();
           result.askFriendList_ = askFriendList_;
         } else {
-          result.askFriendList_ = askFriendListBuilder_.buildProtobufList();
+          result.askFriendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(askFriendListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -545,11 +545,11 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> askFriendList_ =
-          emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> askFriendList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
       private void ensureAskFriendListIsMutable() {
         if (!askFriendList_.isModifiable()) {
-          askFriendList_ = makeMutableCopy(askFriendList_);
+          askFriendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(askFriendList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -667,7 +667,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
       public Builder addAllAskFriendList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> values) {
         if (askFriendListBuilder_ == null) {
-          askFriendList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          askFriendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               askFriendList_, values);
         } else {
           askFriendListBuilder_.addAllMessages(values);
@@ -683,7 +683,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
        */
       public Builder clearAskFriendList() {
         if (askFriendListBuilder_ == null) {
-          askFriendList_ = emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
+          askFriendList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.class);
         } else {
           askFriendListBuilder_.clear();
         }

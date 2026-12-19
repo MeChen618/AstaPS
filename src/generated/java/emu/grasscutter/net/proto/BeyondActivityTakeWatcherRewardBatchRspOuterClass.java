@@ -109,8 +109,8 @@ public final class BeyondActivityTakeWatcherRewardBatchRspOuterClass extends com
       super(builder);
     }
     private BeyondActivityTakeWatcherRewardBatchRsp() {
-      watcherIdList_ = emptyIntList();
-      itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      watcherIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -144,9 +144,8 @@ public final class BeyondActivityTakeWatcherRewardBatchRspOuterClass extends com
     }
 
     public static final int WATCHER_ID_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList watcherIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList watcherIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 watcher_id_list = 5;</code>
      * @return A list containing the watcherIdList.
@@ -174,8 +173,8 @@ public final class BeyondActivityTakeWatcherRewardBatchRspOuterClass extends com
     private int watcherIdListMemoizedSerializedSize = -1;
 
     public static final int ITEM_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam item_list = 10;</code>
      */
@@ -490,9 +489,9 @@ public final class BeyondActivityTakeWatcherRewardBatchRspOuterClass extends com
         super.clear();
         bitField0_ = 0;
         activityId_ = 0;
-        watcherIdList_ = emptyIntList();
+        watcherIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemList_ = null;
           itemListBuilder_.clear();
@@ -546,7 +545,7 @@ public final class BeyondActivityTakeWatcherRewardBatchRspOuterClass extends com
           itemList_.makeImmutable();
           result.itemList_ = itemList_;
         } else {
-          result.itemList_ = itemListBuilder_.buildProtobufList();
+          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -727,10 +726,10 @@ public final class BeyondActivityTakeWatcherRewardBatchRspOuterClass extends com
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList watcherIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList watcherIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureWatcherIdListIsMutable(int capacity) {
         if (!watcherIdList_.isModifiable()) {
-          watcherIdList_ = makeMutableCopy(watcherIdList_, capacity);
+          watcherIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(watcherIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -805,17 +804,17 @@ public final class BeyondActivityTakeWatcherRewardBatchRspOuterClass extends com
        * @return This builder for chaining.
        */
       public Builder clearWatcherIdList() {
-        watcherIdList_ = emptyIntList();
+        watcherIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureItemListIsMutable() {
         if (!itemList_.isModifiable()) {
-          itemList_ = makeMutableCopy(itemList_);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(itemList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -933,7 +932,7 @@ public final class BeyondActivityTakeWatcherRewardBatchRspOuterClass extends com
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (itemListBuilder_ == null) {
-          itemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               itemList_, values);
         } else {
           itemListBuilder_.addAllMessages(values);
@@ -949,7 +948,7 @@ public final class BeyondActivityTakeWatcherRewardBatchRspOuterClass extends com
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemListBuilder_.clear();
         }

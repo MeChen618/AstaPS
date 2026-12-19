@@ -90,7 +90,7 @@ public final class BeyondScanEntityConditionCollisionConfigOuterClass extends co
     }
     private BeyondScanEntityConditionCollisionConfig() {
       aimPointList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -126,7 +126,7 @@ public final class BeyondScanEntityConditionCollisionConfigOuterClass extends co
     public static final int AIM_POINT_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList aimPointList_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
     /**
      * <code>repeated string aim_point_list = 2;</code>
      * @return A list containing the aimPointList.
@@ -398,7 +398,7 @@ public final class BeyondScanEntityConditionCollisionConfigOuterClass extends co
         bitField0_ = 0;
         mJBGNDKNCPI_ = false;
         aimPointList_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         hEMMMNMCCFJ_ = false;
         return this;
       }
@@ -566,7 +566,7 @@ public final class BeyondScanEntityConditionCollisionConfigOuterClass extends co
       }
 
       private com.google.protobuf.LazyStringArrayList aimPointList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
       private void ensureAimPointListIsMutable() {
         if (!aimPointList_.isModifiable()) {
           aimPointList_ = new com.google.protobuf.LazyStringArrayList(aimPointList_);
@@ -655,7 +655,7 @@ public final class BeyondScanEntityConditionCollisionConfigOuterClass extends co
        */
       public Builder clearAimPointList() {
         aimPointList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000002);;
         onChanged();
         return this;

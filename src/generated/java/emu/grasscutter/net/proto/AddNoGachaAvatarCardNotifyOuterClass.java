@@ -116,7 +116,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
       super(builder);
     }
     private AddNoGachaAvatarCardNotify() {
-      transferItemList_ = emptyList(emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.class);
+      transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -172,8 +172,8 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
     }
 
     public static final int TRANSFER_ITEM_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem> transferItemList_ =
-        emptyList(emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem> transferItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.class);
     /**
      * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
      */
@@ -530,7 +530,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         initialLevel_ = 0;
         itemId_ = 0;
         if (transferItemListBuilder_ == null) {
-          transferItemList_ = emptyList(emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.class);
+          transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.class);
         } else {
           transferItemList_ = null;
           transferItemListBuilder_.clear();
@@ -590,7 +590,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
           transferItemList_.makeImmutable();
           result.transferItemList_ = transferItemList_;
         } else {
-          result.transferItemList_ = transferItemListBuilder_.buildProtobufList();
+          result.transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(transferItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -847,11 +847,11 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem> transferItemList_ =
-          emptyList(emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem> transferItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.class);
       private void ensureTransferItemListIsMutable() {
         if (!transferItemList_.isModifiable()) {
-          transferItemList_ = makeMutableCopy(transferItemList_);
+          transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(transferItemList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -969,7 +969,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
       public Builder addAllTransferItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem> values) {
         if (transferItemListBuilder_ == null) {
-          transferItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               transferItemList_, values);
         } else {
           transferItemListBuilder_.addAllMessages(values);
@@ -985,7 +985,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
        */
       public Builder clearTransferItemList() {
         if (transferItemListBuilder_ == null) {
-          transferItemList_ = emptyList(emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.class);
+          transferItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.class);
         } else {
           transferItemListBuilder_.clear();
         }

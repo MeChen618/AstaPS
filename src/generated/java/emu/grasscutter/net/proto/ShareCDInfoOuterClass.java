@@ -82,7 +82,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private ShareCDInfo() {
-      ShareCdList_ = emptyList(emu.grasscutter.net.proto.ShareCD._ShareCD.class);
+      ShareCdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShareCD._ShareCD.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int _SHARE_CD_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShareCD._ShareCD> ShareCdList_ =
-        emptyList(emu.grasscutter.net.proto.ShareCD._ShareCD.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShareCD._ShareCD> ShareCdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShareCD._ShareCD.class);
     /**
      * <code>repeated ._ShareCD _share_cd_list = 7;</code>
      */
@@ -379,7 +379,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ = 0;
         shareCdId_ = 0;
         if (ShareCdListBuilder_ == null) {
-          ShareCdList_ = emptyList(emu.grasscutter.net.proto.ShareCD._ShareCD.class);
+          ShareCdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShareCD._ShareCD.class);
         } else {
           ShareCdList_ = null;
           ShareCdListBuilder_.clear();
@@ -428,7 +428,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
           ShareCdList_.makeImmutable();
           result.ShareCdList_ = ShareCdList_;
         } else {
-          result.ShareCdList_ = ShareCdListBuilder_.buildProtobufList();
+          result.ShareCdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ShareCdListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -569,11 +569,11 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ShareCD._ShareCD> ShareCdList_ =
-          emptyList(emu.grasscutter.net.proto.ShareCD._ShareCD.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ShareCD._ShareCD> ShareCdList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShareCD._ShareCD.class);
       private void ensureShareCdListIsMutable() {
         if (!ShareCdList_.isModifiable()) {
-          ShareCdList_ = makeMutableCopy(ShareCdList_);
+          ShareCdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(ShareCdList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -691,7 +691,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllShareCdList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShareCD._ShareCD> values) {
         if (ShareCdListBuilder_ == null) {
-          ShareCdList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          ShareCdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               ShareCdList_, values);
         } else {
           ShareCdListBuilder_.addAllMessages(values);
@@ -707,7 +707,7 @@ public final class ShareCDInfoOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearShareCdList() {
         if (ShareCdListBuilder_ == null) {
-          ShareCdList_ = emptyList(emu.grasscutter.net.proto.ShareCD._ShareCD.class);
+          ShareCdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ShareCD._ShareCD.class);
         } else {
           ShareCdListBuilder_.clear();
         }

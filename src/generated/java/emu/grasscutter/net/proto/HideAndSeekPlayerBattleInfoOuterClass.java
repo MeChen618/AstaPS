@@ -87,7 +87,7 @@ public final class HideAndSeekPlayerBattleInfoOuterClass extends com.google.prot
       super(builder);
     }
     private HideAndSeekPlayerBattleInfo() {
-      skillList_ = emptyIntList();
+      skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -121,9 +121,8 @@ public final class HideAndSeekPlayerBattleInfoOuterClass extends com.google.prot
     }
 
     public static final int SKILL_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList skillList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList skillList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 skill_list = 2;</code>
      * @return A list containing the skillList.
@@ -419,7 +418,7 @@ public final class HideAndSeekPlayerBattleInfoOuterClass extends com.google.prot
         super.clear();
         bitField0_ = 0;
         avatarId_ = 0;
-        skillList_ = emptyIntList();
+        skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         isReady_ = false;
         costumeId_ = 0;
         return this;
@@ -612,10 +611,10 @@ public final class HideAndSeekPlayerBattleInfoOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList skillList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureSkillListIsMutable(int capacity) {
         if (!skillList_.isModifiable()) {
-          skillList_ = makeMutableCopy(skillList_, capacity);
+          skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(skillList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -690,7 +689,7 @@ public final class HideAndSeekPlayerBattleInfoOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearSkillList() {
-        skillList_ = emptyIntList();
+        skillList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

@@ -75,7 +75,7 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private GachaUpInfo() {
-      itemIdList_ = emptyIntList();
+      itemIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,9 +109,8 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int ITEM_ID_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList itemIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList itemIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 item_id_list = 13;</code>
      * @return A list containing the itemIdList.
@@ -362,7 +361,7 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         itemParentType_ = 0;
-        itemIdList_ = emptyIntList();
+        itemIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -529,10 +528,10 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList itemIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList itemIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureItemIdListIsMutable(int capacity) {
         if (!itemIdList_.isModifiable()) {
-          itemIdList_ = makeMutableCopy(itemIdList_, capacity);
+          itemIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(itemIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -607,7 +606,7 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearItemIdList() {
-        itemIdList_ = emptyIntList();
+        itemIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

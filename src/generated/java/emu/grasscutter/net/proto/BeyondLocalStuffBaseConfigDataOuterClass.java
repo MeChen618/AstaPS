@@ -176,7 +176,7 @@ public final class BeyondLocalStuffBaseConfigDataOuterClass extends com.google.p
       super(builder);
     }
     private BeyondLocalStuffBaseConfigData() {
-      valueList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData.class);
+      valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData.class);
       rarity_ = 0;
       category_ = 0;
       jMOAGEAJIEM_ = "";
@@ -214,8 +214,8 @@ public final class BeyondLocalStuffBaseConfigDataOuterClass extends com.google.p
     }
 
     public static final int VALUE_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData> valueList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData> valueList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData.class);
     /**
      * <code>repeated .BeyondLocalStuffValueConfigData value_list = 2;</code>
      */
@@ -808,7 +808,7 @@ public final class BeyondLocalStuffBaseConfigDataOuterClass extends com.google.p
         bitField0_ = 0;
         iconId_ = 0;
         if (valueListBuilder_ == null) {
-          valueList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData.class);
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData.class);
         } else {
           valueList_ = null;
           valueListBuilder_.clear();
@@ -886,7 +886,7 @@ public final class BeyondLocalStuffBaseConfigDataOuterClass extends com.google.p
           valueList_.makeImmutable();
           result.valueList_ = valueList_;
         } else {
-          result.valueList_ = valueListBuilder_.buildProtobufList();
+          result.valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(valueListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -1129,11 +1129,11 @@ public final class BeyondLocalStuffBaseConfigDataOuterClass extends com.google.p
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData> valueList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData> valueList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData.class);
       private void ensureValueListIsMutable() {
         if (!valueList_.isModifiable()) {
-          valueList_ = makeMutableCopy(valueList_);
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(valueList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1251,7 +1251,7 @@ public final class BeyondLocalStuffBaseConfigDataOuterClass extends com.google.p
       public Builder addAllValueList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData> values) {
         if (valueListBuilder_ == null) {
-          valueList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               valueList_, values);
         } else {
           valueListBuilder_.addAllMessages(values);
@@ -1267,7 +1267,7 @@ public final class BeyondLocalStuffBaseConfigDataOuterClass extends com.google.p
        */
       public Builder clearValueList() {
         if (valueListBuilder_ == null) {
-          valueList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData.class);
+          valueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalStuffValueConfigDataOuterClass.BeyondLocalStuffValueConfigData.class);
         } else {
           valueListBuilder_.clear();
         }

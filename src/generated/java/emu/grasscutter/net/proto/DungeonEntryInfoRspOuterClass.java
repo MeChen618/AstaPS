@@ -134,8 +134,8 @@ public final class DungeonEntryInfoRspOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private DungeonEntryInfoRsp() {
-      dungeonEntryList_ = emptyList(emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.class);
-      dungeonEntryPointList_ = emptyList(emu.grasscutter.net.proto.DungeonEntryPointInfoOuterClass.DungeonEntryPointInfo.class);
+      dungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.class);
+      dungeonEntryPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonEntryPointInfoOuterClass.DungeonEntryPointInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -180,8 +180,8 @@ public final class DungeonEntryInfoRspOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int DUNGEON_ENTRY_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo> dungeonEntryList_ =
-        emptyList(emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo> dungeonEntryList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.class);
     /**
      * <code>repeated .DungeonEntryInfo dungeon_entry_list = 5;</code>
      */
@@ -231,8 +231,8 @@ public final class DungeonEntryInfoRspOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int DUNGEON_ENTRY_POINT_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DungeonEntryPointInfoOuterClass.DungeonEntryPointInfo> dungeonEntryPointList_ =
-        emptyList(emu.grasscutter.net.proto.DungeonEntryPointInfoOuterClass.DungeonEntryPointInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DungeonEntryPointInfoOuterClass.DungeonEntryPointInfo> dungeonEntryPointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonEntryPointInfoOuterClass.DungeonEntryPointInfo.class);
     /**
      * <code>repeated .DungeonEntryPointInfo dungeon_entry_point_list = 8;</code>
      */
@@ -593,14 +593,14 @@ public final class DungeonEntryInfoRspOuterClass extends com.google.protobuf.Gen
         FirstPassRewardStatus_ = 0;
         pointId_ = 0;
         if (dungeonEntryListBuilder_ == null) {
-          dungeonEntryList_ = emptyList(emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.class);
+          dungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.class);
         } else {
           dungeonEntryList_ = null;
           dungeonEntryListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);;
         if (dungeonEntryPointListBuilder_ == null) {
-          dungeonEntryPointList_ = emptyList(emu.grasscutter.net.proto.DungeonEntryPointInfoOuterClass.DungeonEntryPointInfo.class);
+          dungeonEntryPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonEntryPointInfoOuterClass.DungeonEntryPointInfo.class);
         } else {
           dungeonEntryPointList_ = null;
           dungeonEntryPointListBuilder_.clear();
@@ -656,7 +656,7 @@ public final class DungeonEntryInfoRspOuterClass extends com.google.protobuf.Gen
           dungeonEntryList_.makeImmutable();
           result.dungeonEntryList_ = dungeonEntryList_;
         } else {
-          result.dungeonEntryList_ = dungeonEntryListBuilder_.buildProtobufList();
+          result.dungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dungeonEntryListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -664,7 +664,7 @@ public final class DungeonEntryInfoRspOuterClass extends com.google.protobuf.Gen
           dungeonEntryPointList_.makeImmutable();
           result.dungeonEntryPointList_ = dungeonEntryPointList_;
         } else {
-          result.dungeonEntryPointList_ = dungeonEntryPointListBuilder_.buildProtobufList();
+          result.dungeonEntryPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dungeonEntryPointListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -923,11 +923,11 @@ public final class DungeonEntryInfoRspOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo> dungeonEntryList_ =
-          emptyList(emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo> dungeonEntryList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.class);
       private void ensureDungeonEntryListIsMutable() {
         if (!dungeonEntryList_.isModifiable()) {
-          dungeonEntryList_ = makeMutableCopy(dungeonEntryList_);
+          dungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dungeonEntryList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1045,7 +1045,7 @@ public final class DungeonEntryInfoRspOuterClass extends com.google.protobuf.Gen
       public Builder addAllDungeonEntryList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo> values) {
         if (dungeonEntryListBuilder_ == null) {
-          dungeonEntryList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dungeonEntryList_, values);
         } else {
           dungeonEntryListBuilder_.addAllMessages(values);
@@ -1061,7 +1061,7 @@ public final class DungeonEntryInfoRspOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearDungeonEntryList() {
         if (dungeonEntryListBuilder_ == null) {
-          dungeonEntryList_ = emptyList(emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.class);
+          dungeonEntryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonEntryInfoOuterClass.DungeonEntryInfo.class);
         } else {
           dungeonEntryListBuilder_.clear();
         }
@@ -1157,11 +1157,11 @@ public final class DungeonEntryInfoRspOuterClass extends com.google.protobuf.Gen
         return dungeonEntryListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DungeonEntryPointInfoOuterClass.DungeonEntryPointInfo> dungeonEntryPointList_ =
-          emptyList(emu.grasscutter.net.proto.DungeonEntryPointInfoOuterClass.DungeonEntryPointInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DungeonEntryPointInfoOuterClass.DungeonEntryPointInfo> dungeonEntryPointList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonEntryPointInfoOuterClass.DungeonEntryPointInfo.class);
       private void ensureDungeonEntryPointListIsMutable() {
         if (!dungeonEntryPointList_.isModifiable()) {
-          dungeonEntryPointList_ = makeMutableCopy(dungeonEntryPointList_);
+          dungeonEntryPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dungeonEntryPointList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1279,7 +1279,7 @@ public final class DungeonEntryInfoRspOuterClass extends com.google.protobuf.Gen
       public Builder addAllDungeonEntryPointList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DungeonEntryPointInfoOuterClass.DungeonEntryPointInfo> values) {
         if (dungeonEntryPointListBuilder_ == null) {
-          dungeonEntryPointList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dungeonEntryPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dungeonEntryPointList_, values);
         } else {
           dungeonEntryPointListBuilder_.addAllMessages(values);
@@ -1295,7 +1295,7 @@ public final class DungeonEntryInfoRspOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearDungeonEntryPointList() {
         if (dungeonEntryPointListBuilder_ == null) {
-          dungeonEntryPointList_ = emptyList(emu.grasscutter.net.proto.DungeonEntryPointInfoOuterClass.DungeonEntryPointInfo.class);
+          dungeonEntryPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DungeonEntryPointInfoOuterClass.DungeonEntryPointInfo.class);
         } else {
           dungeonEntryPointListBuilder_.clear();
         }

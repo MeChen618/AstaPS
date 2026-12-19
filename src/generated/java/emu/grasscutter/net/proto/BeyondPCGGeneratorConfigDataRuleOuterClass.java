@@ -100,7 +100,7 @@ public final class BeyondPCGGeneratorConfigDataRuleOuterClass extends com.google
       super(builder);
     }
     private BeyondPCGGeneratorConfigDataRule() {
-      aHNNGLDCBND_ = emptyList(emu.grasscutter.net.proto.BeyondLocalPCGGeneratorSeedPresetConfigDataOuterClass.BeyondLocalPCGGeneratorSeedPresetConfigData.class);
+      aHNNGLDCBND_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPCGGeneratorSeedPresetConfigDataOuterClass.BeyondLocalPCGGeneratorSeedPresetConfigData.class);
       name_ = "";
     }
 
@@ -146,8 +146,8 @@ public final class BeyondPCGGeneratorConfigDataRuleOuterClass extends com.google
     }
 
     public static final int AHNNGLDCBND_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalPCGGeneratorSeedPresetConfigDataOuterClass.BeyondLocalPCGGeneratorSeedPresetConfigData> aHNNGLDCBND_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalPCGGeneratorSeedPresetConfigDataOuterClass.BeyondLocalPCGGeneratorSeedPresetConfigData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalPCGGeneratorSeedPresetConfigDataOuterClass.BeyondLocalPCGGeneratorSeedPresetConfigData> aHNNGLDCBND_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPCGGeneratorSeedPresetConfigDataOuterClass.BeyondLocalPCGGeneratorSeedPresetConfigData.class);
     /**
      * <code>repeated .BeyondLocalPCGGeneratorSeedPresetConfigData AHNNGLDCBND = 3;</code>
      */
@@ -471,7 +471,7 @@ public final class BeyondPCGGeneratorConfigDataRuleOuterClass extends com.google
         seed_ = 0;
         useSeedPreset_ = false;
         if (aHNNGLDCBNDBuilder_ == null) {
-          aHNNGLDCBND_ = emptyList(emu.grasscutter.net.proto.BeyondLocalPCGGeneratorSeedPresetConfigDataOuterClass.BeyondLocalPCGGeneratorSeedPresetConfigData.class);
+          aHNNGLDCBND_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPCGGeneratorSeedPresetConfigDataOuterClass.BeyondLocalPCGGeneratorSeedPresetConfigData.class);
         } else {
           aHNNGLDCBND_ = null;
           aHNNGLDCBNDBuilder_.clear();
@@ -525,7 +525,7 @@ public final class BeyondPCGGeneratorConfigDataRuleOuterClass extends com.google
           aHNNGLDCBND_.makeImmutable();
           result.aHNNGLDCBND_ = aHNNGLDCBND_;
         } else {
-          result.aHNNGLDCBND_ = aHNNGLDCBNDBuilder_.buildProtobufList();
+          result.aHNNGLDCBND_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(aHNNGLDCBNDBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -720,11 +720,11 @@ public final class BeyondPCGGeneratorConfigDataRuleOuterClass extends com.google
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalPCGGeneratorSeedPresetConfigDataOuterClass.BeyondLocalPCGGeneratorSeedPresetConfigData> aHNNGLDCBND_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalPCGGeneratorSeedPresetConfigDataOuterClass.BeyondLocalPCGGeneratorSeedPresetConfigData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalPCGGeneratorSeedPresetConfigDataOuterClass.BeyondLocalPCGGeneratorSeedPresetConfigData> aHNNGLDCBND_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPCGGeneratorSeedPresetConfigDataOuterClass.BeyondLocalPCGGeneratorSeedPresetConfigData.class);
       private void ensureAHNNGLDCBNDIsMutable() {
         if (!aHNNGLDCBND_.isModifiable()) {
-          aHNNGLDCBND_ = makeMutableCopy(aHNNGLDCBND_);
+          aHNNGLDCBND_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aHNNGLDCBND_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -842,7 +842,7 @@ public final class BeyondPCGGeneratorConfigDataRuleOuterClass extends com.google
       public Builder addAllAHNNGLDCBND(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalPCGGeneratorSeedPresetConfigDataOuterClass.BeyondLocalPCGGeneratorSeedPresetConfigData> values) {
         if (aHNNGLDCBNDBuilder_ == null) {
-          aHNNGLDCBND_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          aHNNGLDCBND_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               aHNNGLDCBND_, values);
         } else {
           aHNNGLDCBNDBuilder_.addAllMessages(values);
@@ -858,7 +858,7 @@ public final class BeyondPCGGeneratorConfigDataRuleOuterClass extends com.google
        */
       public Builder clearAHNNGLDCBND() {
         if (aHNNGLDCBNDBuilder_ == null) {
-          aHNNGLDCBND_ = emptyList(emu.grasscutter.net.proto.BeyondLocalPCGGeneratorSeedPresetConfigDataOuterClass.BeyondLocalPCGGeneratorSeedPresetConfigData.class);
+          aHNNGLDCBND_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPCGGeneratorSeedPresetConfigDataOuterClass.BeyondLocalPCGGeneratorSeedPresetConfigData.class);
         } else {
           aHNNGLDCBNDBuilder_.clear();
         }

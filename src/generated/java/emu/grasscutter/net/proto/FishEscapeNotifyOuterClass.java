@@ -106,7 +106,7 @@ public final class FishEscapeNotifyOuterClass extends com.google.protobuf.Genera
     }
     private FishEscapeNotify() {
       reason_ = 0;
-      fishIdList_ = emptyIntList();
+      fishIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -147,9 +147,8 @@ public final class FishEscapeNotifyOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int FISH_ID_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fishIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fishIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 fish_id_list = 6;</code>
      * @return A list containing the fishIdList.
@@ -481,7 +480,7 @@ public final class FishEscapeNotifyOuterClass extends com.google.protobuf.Genera
         super.clear();
         bitField0_ = 0;
         reason_ = 0;
-        fishIdList_ = emptyIntList();
+        fishIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         uid_ = 0;
         pos_ = null;
         if (posBuilder_ != null) {
@@ -699,10 +698,10 @@ public final class FishEscapeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList fishIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fishIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFishIdListIsMutable(int capacity) {
         if (!fishIdList_.isModifiable()) {
-          fishIdList_ = makeMutableCopy(fishIdList_, capacity);
+          fishIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fishIdList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -777,7 +776,7 @@ public final class FishEscapeNotifyOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearFishIdList() {
-        fishIdList_ = emptyIntList();
+        fishIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

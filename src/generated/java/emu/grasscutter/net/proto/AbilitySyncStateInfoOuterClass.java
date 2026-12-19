@@ -178,11 +178,11 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private AbilitySyncStateInfo() {
-      dynamicValueMap_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
-      appliedAbilities_ = emptyList(emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility.class);
-      appliedModifiers_ = emptyList(emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.class);
-      mixinRecoverInfos_ = emptyList(emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.class);
-      sgvDynamicValueMap_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+      dynamicValueMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+      appliedAbilities_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility.class);
+      appliedModifiers_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.class);
+      mixinRecoverInfos_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.class);
+      sgvDynamicValueMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -216,8 +216,8 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int DYNAMIC_VALUE_MAP_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> dynamicValueMap_ =
-        emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> dynamicValueMap_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
     /**
      * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 2;</code>
      */
@@ -267,8 +267,8 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int APPLIED_ABILITIES_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility> appliedAbilities_ =
-        emptyList(emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility> appliedAbilities_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility.class);
     /**
      * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
      */
@@ -318,8 +318,8 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int APPLIED_MODIFIERS_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier> appliedModifiers_ =
-        emptyList(emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier> appliedModifiers_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.class);
     /**
      * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
      */
@@ -369,8 +369,8 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int MIXIN_RECOVER_INFOS_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo> mixinRecoverInfos_ =
-        emptyList(emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo> mixinRecoverInfos_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.class);
     /**
      * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
      */
@@ -420,8 +420,8 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int SGV_DYNAMIC_VALUE_MAP_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> sgvDynamicValueMap_ =
-        emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> sgvDynamicValueMap_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
     /**
      * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
      */
@@ -748,35 +748,35 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
         bitField0_ = 0;
         isInited_ = false;
         if (dynamicValueMapBuilder_ == null) {
-          dynamicValueMap_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+          dynamicValueMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
         } else {
           dynamicValueMap_ = null;
           dynamicValueMapBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
         if (appliedAbilitiesBuilder_ == null) {
-          appliedAbilities_ = emptyList(emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility.class);
+          appliedAbilities_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility.class);
         } else {
           appliedAbilities_ = null;
           appliedAbilitiesBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);;
         if (appliedModifiersBuilder_ == null) {
-          appliedModifiers_ = emptyList(emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.class);
+          appliedModifiers_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.class);
         } else {
           appliedModifiers_ = null;
           appliedModifiersBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000008);;
         if (mixinRecoverInfosBuilder_ == null) {
-          mixinRecoverInfos_ = emptyList(emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.class);
+          mixinRecoverInfos_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.class);
         } else {
           mixinRecoverInfos_ = null;
           mixinRecoverInfosBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000010);;
         if (sgvDynamicValueMapBuilder_ == null) {
-          sgvDynamicValueMap_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+          sgvDynamicValueMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
         } else {
           sgvDynamicValueMap_ = null;
           sgvDynamicValueMapBuilder_.clear();
@@ -825,7 +825,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
           dynamicValueMap_.makeImmutable();
           result.dynamicValueMap_ = dynamicValueMap_;
         } else {
-          result.dynamicValueMap_ = dynamicValueMapBuilder_.buildProtobufList();
+          result.dynamicValueMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dynamicValueMapBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -833,7 +833,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
           appliedAbilities_.makeImmutable();
           result.appliedAbilities_ = appliedAbilities_;
         } else {
-          result.appliedAbilities_ = appliedAbilitiesBuilder_.buildProtobufList();
+          result.appliedAbilities_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(appliedAbilitiesBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -841,7 +841,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
           appliedModifiers_.makeImmutable();
           result.appliedModifiers_ = appliedModifiers_;
         } else {
-          result.appliedModifiers_ = appliedModifiersBuilder_.buildProtobufList();
+          result.appliedModifiers_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(appliedModifiersBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -849,7 +849,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
           mixinRecoverInfos_.makeImmutable();
           result.mixinRecoverInfos_ = mixinRecoverInfos_;
         } else {
-          result.mixinRecoverInfos_ = mixinRecoverInfosBuilder_.buildProtobufList();
+          result.mixinRecoverInfos_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(mixinRecoverInfosBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -857,7 +857,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
           sgvDynamicValueMap_.makeImmutable();
           result.sgvDynamicValueMap_ = sgvDynamicValueMap_;
         } else {
-          result.sgvDynamicValueMap_ = sgvDynamicValueMapBuilder_.buildProtobufList();
+          result.sgvDynamicValueMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(sgvDynamicValueMapBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -1166,11 +1166,11 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> dynamicValueMap_ =
-          emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> dynamicValueMap_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
       private void ensureDynamicValueMapIsMutable() {
         if (!dynamicValueMap_.isModifiable()) {
-          dynamicValueMap_ = makeMutableCopy(dynamicValueMap_);
+          dynamicValueMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dynamicValueMap_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1288,7 +1288,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
       public Builder addAllDynamicValueMap(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> values) {
         if (dynamicValueMapBuilder_ == null) {
-          dynamicValueMap_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dynamicValueMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dynamicValueMap_, values);
         } else {
           dynamicValueMapBuilder_.addAllMessages(values);
@@ -1304,7 +1304,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearDynamicValueMap() {
         if (dynamicValueMapBuilder_ == null) {
-          dynamicValueMap_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+          dynamicValueMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
         } else {
           dynamicValueMapBuilder_.clear();
         }
@@ -1400,11 +1400,11 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
         return dynamicValueMapBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility> appliedAbilities_ =
-          emptyList(emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility> appliedAbilities_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility.class);
       private void ensureAppliedAbilitiesIsMutable() {
         if (!appliedAbilities_.isModifiable()) {
-          appliedAbilities_ = makeMutableCopy(appliedAbilities_);
+          appliedAbilities_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(appliedAbilities_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1522,7 +1522,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
       public Builder addAllAppliedAbilities(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility> values) {
         if (appliedAbilitiesBuilder_ == null) {
-          appliedAbilities_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          appliedAbilities_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               appliedAbilities_, values);
         } else {
           appliedAbilitiesBuilder_.addAllMessages(values);
@@ -1538,7 +1538,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearAppliedAbilities() {
         if (appliedAbilitiesBuilder_ == null) {
-          appliedAbilities_ = emptyList(emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility.class);
+          appliedAbilities_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility.class);
         } else {
           appliedAbilitiesBuilder_.clear();
         }
@@ -1634,11 +1634,11 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
         return appliedAbilitiesBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier> appliedModifiers_ =
-          emptyList(emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier> appliedModifiers_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.class);
       private void ensureAppliedModifiersIsMutable() {
         if (!appliedModifiers_.isModifiable()) {
-          appliedModifiers_ = makeMutableCopy(appliedModifiers_);
+          appliedModifiers_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(appliedModifiers_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1756,7 +1756,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
       public Builder addAllAppliedModifiers(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier> values) {
         if (appliedModifiersBuilder_ == null) {
-          appliedModifiers_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          appliedModifiers_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               appliedModifiers_, values);
         } else {
           appliedModifiersBuilder_.addAllMessages(values);
@@ -1772,7 +1772,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearAppliedModifiers() {
         if (appliedModifiersBuilder_ == null) {
-          appliedModifiers_ = emptyList(emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.class);
+          appliedModifiers_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.class);
         } else {
           appliedModifiersBuilder_.clear();
         }
@@ -1868,11 +1868,11 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
         return appliedModifiersBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo> mixinRecoverInfos_ =
-          emptyList(emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo> mixinRecoverInfos_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.class);
       private void ensureMixinRecoverInfosIsMutable() {
         if (!mixinRecoverInfos_.isModifiable()) {
-          mixinRecoverInfos_ = makeMutableCopy(mixinRecoverInfos_);
+          mixinRecoverInfos_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mixinRecoverInfos_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -1990,7 +1990,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
       public Builder addAllMixinRecoverInfos(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo> values) {
         if (mixinRecoverInfosBuilder_ == null) {
-          mixinRecoverInfos_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          mixinRecoverInfos_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               mixinRecoverInfos_, values);
         } else {
           mixinRecoverInfosBuilder_.addAllMessages(values);
@@ -2006,7 +2006,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearMixinRecoverInfos() {
         if (mixinRecoverInfosBuilder_ == null) {
-          mixinRecoverInfos_ = emptyList(emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.class);
+          mixinRecoverInfos_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.class);
         } else {
           mixinRecoverInfosBuilder_.clear();
         }
@@ -2102,11 +2102,11 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
         return mixinRecoverInfosBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> sgvDynamicValueMap_ =
-          emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> sgvDynamicValueMap_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
       private void ensureSgvDynamicValueMapIsMutable() {
         if (!sgvDynamicValueMap_.isModifiable()) {
-          sgvDynamicValueMap_ = makeMutableCopy(sgvDynamicValueMap_);
+          sgvDynamicValueMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(sgvDynamicValueMap_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -2224,7 +2224,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
       public Builder addAllSgvDynamicValueMap(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> values) {
         if (sgvDynamicValueMapBuilder_ == null) {
-          sgvDynamicValueMap_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          sgvDynamicValueMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               sgvDynamicValueMap_, values);
         } else {
           sgvDynamicValueMapBuilder_.addAllMessages(values);
@@ -2240,7 +2240,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearSgvDynamicValueMap() {
         if (sgvDynamicValueMapBuilder_ == null) {
-          sgvDynamicValueMap_ = emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
+          sgvDynamicValueMap_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.class);
         } else {
           sgvDynamicValueMapBuilder_.clear();
         }

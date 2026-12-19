@@ -76,7 +76,7 @@ public final class BeyondLocalArchiveDummyAvatarCollectionOuterClass extends com
       super(builder);
     }
     private BeyondLocalArchiveDummyAvatarCollection() {
-      dCHIFFKLBFL_ = emptyList(emu.grasscutter.net.proto.BeyondLocalDummyAvatarDataOuterClass.BeyondLocalDummyAvatarData.class);
+      dCHIFFKLBFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDummyAvatarDataOuterClass.BeyondLocalDummyAvatarData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalArchiveDummyAvatarCollectionOuterClass extends com
 
     private int bitField0_;
     public static final int DCHIFFKLBFL_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalDummyAvatarDataOuterClass.BeyondLocalDummyAvatarData> dCHIFFKLBFL_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalDummyAvatarDataOuterClass.BeyondLocalDummyAvatarData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalDummyAvatarDataOuterClass.BeyondLocalDummyAvatarData> dCHIFFKLBFL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDummyAvatarDataOuterClass.BeyondLocalDummyAvatarData.class);
     /**
      * <code>repeated .BeyondLocalDummyAvatarData DCHIFFKLBFL = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalArchiveDummyAvatarCollectionOuterClass extends com
         super.clear();
         bitField0_ = 0;
         if (dCHIFFKLBFLBuilder_ == null) {
-          dCHIFFKLBFL_ = emptyList(emu.grasscutter.net.proto.BeyondLocalDummyAvatarDataOuterClass.BeyondLocalDummyAvatarData.class);
+          dCHIFFKLBFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDummyAvatarDataOuterClass.BeyondLocalDummyAvatarData.class);
         } else {
           dCHIFFKLBFL_ = null;
           dCHIFFKLBFLBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalArchiveDummyAvatarCollectionOuterClass extends com
           dCHIFFKLBFL_.makeImmutable();
           result.dCHIFFKLBFL_ = dCHIFFKLBFL_;
         } else {
-          result.dCHIFFKLBFL_ = dCHIFFKLBFLBuilder_.buildProtobufList();
+          result.dCHIFFKLBFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dCHIFFKLBFLBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalArchiveDummyAvatarCollectionOuterClass extends com
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalDummyAvatarDataOuterClass.BeyondLocalDummyAvatarData> dCHIFFKLBFL_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalDummyAvatarDataOuterClass.BeyondLocalDummyAvatarData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalDummyAvatarDataOuterClass.BeyondLocalDummyAvatarData> dCHIFFKLBFL_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDummyAvatarDataOuterClass.BeyondLocalDummyAvatarData.class);
       private void ensureDCHIFFKLBFLIsMutable() {
         if (!dCHIFFKLBFL_.isModifiable()) {
-          dCHIFFKLBFL_ = makeMutableCopy(dCHIFFKLBFL_);
+          dCHIFFKLBFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dCHIFFKLBFL_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalArchiveDummyAvatarCollectionOuterClass extends com
       public Builder addAllDCHIFFKLBFL(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalDummyAvatarDataOuterClass.BeyondLocalDummyAvatarData> values) {
         if (dCHIFFKLBFLBuilder_ == null) {
-          dCHIFFKLBFL_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dCHIFFKLBFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dCHIFFKLBFL_, values);
         } else {
           dCHIFFKLBFLBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalArchiveDummyAvatarCollectionOuterClass extends com
        */
       public Builder clearDCHIFFKLBFL() {
         if (dCHIFFKLBFLBuilder_ == null) {
-          dCHIFFKLBFL_ = emptyList(emu.grasscutter.net.proto.BeyondLocalDummyAvatarDataOuterClass.BeyondLocalDummyAvatarData.class);
+          dCHIFFKLBFL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalDummyAvatarDataOuterClass.BeyondLocalDummyAvatarData.class);
         } else {
           dCHIFFKLBFLBuilder_.clear();
         }

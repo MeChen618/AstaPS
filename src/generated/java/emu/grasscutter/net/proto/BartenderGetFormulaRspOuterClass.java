@@ -87,7 +87,7 @@ public final class BartenderGetFormulaRspOuterClass extends com.google.protobuf.
       super(builder);
     }
     private BartenderGetFormulaRsp() {
-      affixList_ = emptyIntList();
+      affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -132,9 +132,8 @@ public final class BartenderGetFormulaRspOuterClass extends com.google.protobuf.
     }
 
     public static final int AFFIX_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList affixList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList affixList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 affix_list = 3;</code>
      * @return A list containing the affixList.
@@ -420,7 +419,7 @@ public final class BartenderGetFormulaRspOuterClass extends com.google.protobuf.
         bitField0_ = 0;
         retcode_ = 0;
         formulaId_ = 0;
-        affixList_ = emptyIntList();
+        affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         isNew_ = false;
         return this;
       }
@@ -644,10 +643,10 @@ public final class BartenderGetFormulaRspOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList affixList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAffixListIsMutable(int capacity) {
         if (!affixList_.isModifiable()) {
-          affixList_ = makeMutableCopy(affixList_, capacity);
+          affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(affixList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -722,7 +721,7 @@ public final class BartenderGetFormulaRspOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearAffixList() {
-        affixList_ = emptyIntList();
+        affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

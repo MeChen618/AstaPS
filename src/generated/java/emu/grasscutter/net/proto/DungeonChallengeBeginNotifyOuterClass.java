@@ -114,8 +114,8 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
       super(builder);
     }
     private DungeonChallengeBeginNotify() {
-      paramList_ = emptyIntList();
-      uidList_ = emptyIntList();
+      paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -149,9 +149,8 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
     }
 
     public static final int PARAM_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList paramList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList paramList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 param_list = 3;</code>
      * @return A list containing the paramList.
@@ -179,9 +178,8 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
     private int paramListMemoizedSerializedSize = -1;
 
     public static final int UID_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList uidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList uidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 uid_list = 6;</code>
      * @return A list containing the uidList.
@@ -529,8 +527,8 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
         super.clear();
         bitField0_ = 0;
         challengeId_ = 0;
-        paramList_ = emptyIntList();
-        uidList_ = emptyIntList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         challengeIndex_ = 0;
         groupId_ = 0;
         fatherIndex_ = 0;
@@ -768,10 +766,10 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList paramList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureParamListIsMutable(int capacity) {
         if (!paramList_.isModifiable()) {
-          paramList_ = makeMutableCopy(paramList_, capacity);
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(paramList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -846,16 +844,16 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearParamList() {
-        paramList_ = emptyIntList();
+        paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList uidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureUidListIsMutable(int capacity) {
         if (!uidList_.isModifiable()) {
-          uidList_ = makeMutableCopy(uidList_, capacity);
+          uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(uidList_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -930,7 +928,7 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearUidList() {
-        uidList_ = emptyIntList();
+        uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

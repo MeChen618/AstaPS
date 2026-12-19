@@ -88,7 +88,7 @@ public final class RegionSearchInfoOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private RegionSearchInfo() {
-      regionSearchList_ = emptyList(emu.grasscutter.net.proto.RegionSearchOuterClass.RegionSearch.class);
+      regionSearchList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RegionSearchOuterClass.RegionSearch.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -111,8 +111,8 @@ public final class RegionSearchInfoOuterClass extends com.google.protobuf.Genera
 
     private int bitField0_;
     public static final int REGION_SEARCH_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RegionSearchOuterClass.RegionSearch> regionSearchList_ =
-        emptyList(emu.grasscutter.net.proto.RegionSearchOuterClass.RegionSearch.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RegionSearchOuterClass.RegionSearch> regionSearchList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RegionSearchOuterClass.RegionSearch.class);
     /**
      * <code>repeated .RegionSearch region_search_list = 6;</code>
      */
@@ -407,7 +407,7 @@ public final class RegionSearchInfoOuterClass extends com.google.protobuf.Genera
         super.clear();
         bitField0_ = 0;
         if (regionSearchListBuilder_ == null) {
-          regionSearchList_ = emptyList(emu.grasscutter.net.proto.RegionSearchOuterClass.RegionSearch.class);
+          regionSearchList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RegionSearchOuterClass.RegionSearch.class);
         } else {
           regionSearchList_ = null;
           regionSearchListBuilder_.clear();
@@ -454,7 +454,7 @@ public final class RegionSearchInfoOuterClass extends com.google.protobuf.Genera
           regionSearchList_.makeImmutable();
           result.regionSearchList_ = regionSearchList_;
         } else {
-          result.regionSearchList_ = regionSearchListBuilder_.buildProtobufList();
+          result.regionSearchList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(regionSearchListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -579,11 +579,11 @@ public final class RegionSearchInfoOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RegionSearchOuterClass.RegionSearch> regionSearchList_ =
-          emptyList(emu.grasscutter.net.proto.RegionSearchOuterClass.RegionSearch.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RegionSearchOuterClass.RegionSearch> regionSearchList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RegionSearchOuterClass.RegionSearch.class);
       private void ensureRegionSearchListIsMutable() {
         if (!regionSearchList_.isModifiable()) {
-          regionSearchList_ = makeMutableCopy(regionSearchList_);
+          regionSearchList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(regionSearchList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -701,7 +701,7 @@ public final class RegionSearchInfoOuterClass extends com.google.protobuf.Genera
       public Builder addAllRegionSearchList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RegionSearchOuterClass.RegionSearch> values) {
         if (regionSearchListBuilder_ == null) {
-          regionSearchList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          regionSearchList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               regionSearchList_, values);
         } else {
           regionSearchListBuilder_.addAllMessages(values);
@@ -717,7 +717,7 @@ public final class RegionSearchInfoOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearRegionSearchList() {
         if (regionSearchListBuilder_ == null) {
-          regionSearchList_ = emptyList(emu.grasscutter.net.proto.RegionSearchOuterClass.RegionSearch.class);
+          regionSearchList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RegionSearchOuterClass.RegionSearch.class);
         } else {
           regionSearchListBuilder_.clear();
         }

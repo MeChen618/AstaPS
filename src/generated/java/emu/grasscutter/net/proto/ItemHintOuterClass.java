@@ -100,7 +100,7 @@ public final class ItemHintOuterClass extends com.google.protobuf.GeneratedFile 
       super(builder);
     }
     private ItemHint() {
-      hILDIJBEGAF_ = emptyList(emu.grasscutter.net.proto.GKPPPILNBPFOuterClass.GKPPPILNBPF.class);
+      hILDIJBEGAF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GKPPPILNBPFOuterClass.GKPPPILNBPF.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -167,8 +167,8 @@ public final class ItemHintOuterClass extends com.google.protobuf.GeneratedFile 
     }
 
     public static final int HILDIJBEGAF_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GKPPPILNBPFOuterClass.GKPPPILNBPF> hILDIJBEGAF_ =
-        emptyList(emu.grasscutter.net.proto.GKPPPILNBPFOuterClass.GKPPPILNBPF.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GKPPPILNBPFOuterClass.GKPPPILNBPF> hILDIJBEGAF_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GKPPPILNBPFOuterClass.GKPPPILNBPF.class);
     /**
      * <code>repeated .GKPPPILNBPF HILDIJBEGAF = 5;</code>
      */
@@ -468,7 +468,7 @@ public final class ItemHintOuterClass extends com.google.protobuf.GeneratedFile 
         isNew_ = false;
         guid_ = 0L;
         if (hILDIJBEGAFBuilder_ == null) {
-          hILDIJBEGAF_ = emptyList(emu.grasscutter.net.proto.GKPPPILNBPFOuterClass.GKPPPILNBPF.class);
+          hILDIJBEGAF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GKPPPILNBPFOuterClass.GKPPPILNBPF.class);
         } else {
           hILDIJBEGAF_ = null;
           hILDIJBEGAFBuilder_.clear();
@@ -529,7 +529,7 @@ public final class ItemHintOuterClass extends com.google.protobuf.GeneratedFile 
           hILDIJBEGAF_.makeImmutable();
           result.hILDIJBEGAF_ = hILDIJBEGAF_;
         } else {
-          result.hILDIJBEGAF_ = hILDIJBEGAFBuilder_.buildProtobufList();
+          result.hILDIJBEGAF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(hILDIJBEGAFBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -790,11 +790,11 @@ public final class ItemHintOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GKPPPILNBPFOuterClass.GKPPPILNBPF> hILDIJBEGAF_ =
-          emptyList(emu.grasscutter.net.proto.GKPPPILNBPFOuterClass.GKPPPILNBPF.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GKPPPILNBPFOuterClass.GKPPPILNBPF> hILDIJBEGAF_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GKPPPILNBPFOuterClass.GKPPPILNBPF.class);
       private void ensureHILDIJBEGAFIsMutable() {
         if (!hILDIJBEGAF_.isModifiable()) {
-          hILDIJBEGAF_ = makeMutableCopy(hILDIJBEGAF_);
+          hILDIJBEGAF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hILDIJBEGAF_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -912,7 +912,7 @@ public final class ItemHintOuterClass extends com.google.protobuf.GeneratedFile 
       public Builder addAllHILDIJBEGAF(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GKPPPILNBPFOuterClass.GKPPPILNBPF> values) {
         if (hILDIJBEGAFBuilder_ == null) {
-          hILDIJBEGAF_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          hILDIJBEGAF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               hILDIJBEGAF_, values);
         } else {
           hILDIJBEGAFBuilder_.addAllMessages(values);
@@ -928,7 +928,7 @@ public final class ItemHintOuterClass extends com.google.protobuf.GeneratedFile 
        */
       public Builder clearHILDIJBEGAF() {
         if (hILDIJBEGAFBuilder_ == null) {
-          hILDIJBEGAF_ = emptyList(emu.grasscutter.net.proto.GKPPPILNBPFOuterClass.GKPPPILNBPF.class);
+          hILDIJBEGAF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GKPPPILNBPFOuterClass.GKPPPILNBPF.class);
         } else {
           hILDIJBEGAFBuilder_.clear();
         }

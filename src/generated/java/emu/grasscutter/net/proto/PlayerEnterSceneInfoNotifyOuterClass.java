@@ -122,7 +122,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
       super(builder);
     }
     private PlayerEnterSceneInfoNotify() {
-      avatarEnterInfo_ = emptyList(emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.class);
+      avatarEnterInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -145,8 +145,8 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
 
     private int bitField0_;
     public static final int AVATAR_ENTER_INFO_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo> avatarEnterInfo_ =
-        emptyList(emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo> avatarEnterInfo_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.class);
     /**
      * <code>repeated .AvatarEnterSceneInfo avatar_enter_info = 4;</code>
      */
@@ -552,7 +552,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
         super.clear();
         bitField0_ = 0;
         if (avatarEnterInfoBuilder_ == null) {
-          avatarEnterInfo_ = emptyList(emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.class);
+          avatarEnterInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.class);
         } else {
           avatarEnterInfo_ = null;
           avatarEnterInfoBuilder_.clear();
@@ -621,7 +621,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
           avatarEnterInfo_.makeImmutable();
           result.avatarEnterInfo_ = avatarEnterInfo_;
         } else {
-          result.avatarEnterInfo_ = avatarEnterInfoBuilder_.buildProtobufList();
+          result.avatarEnterInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(avatarEnterInfoBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -760,11 +760,11 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo> avatarEnterInfo_ =
-          emptyList(emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo> avatarEnterInfo_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.class);
       private void ensureAvatarEnterInfoIsMutable() {
         if (!avatarEnterInfo_.isModifiable()) {
-          avatarEnterInfo_ = makeMutableCopy(avatarEnterInfo_);
+          avatarEnterInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(avatarEnterInfo_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -882,7 +882,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
       public Builder addAllAvatarEnterInfo(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo> values) {
         if (avatarEnterInfoBuilder_ == null) {
-          avatarEnterInfo_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          avatarEnterInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               avatarEnterInfo_, values);
         } else {
           avatarEnterInfoBuilder_.addAllMessages(values);
@@ -898,7 +898,7 @@ public final class PlayerEnterSceneInfoNotifyOuterClass extends com.google.proto
        */
       public Builder clearAvatarEnterInfo() {
         if (avatarEnterInfoBuilder_ == null) {
-          avatarEnterInfo_ = emptyList(emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.class);
+          avatarEnterInfo_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo.class);
         } else {
           avatarEnterInfoBuilder_.clear();
         }

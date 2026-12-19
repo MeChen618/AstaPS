@@ -97,7 +97,7 @@ public final class BeyondLocalUiBuffListItemListDataOuterClass extends com.googl
       super(builder);
     }
     private BeyondLocalUiBuffListItemListData() {
-      itemList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalUiBuffListItemDataOuterClass.BeyondLocalUiBuffListItemData.class);
+      itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalUiBuffListItemDataOuterClass.BeyondLocalUiBuffListItemData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,8 +120,8 @@ public final class BeyondLocalUiBuffListItemListDataOuterClass extends com.googl
 
     private int bitField0_;
     public static final int ITEM_LIST_FIELD_NUMBER = 501;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalUiBuffListItemDataOuterClass.BeyondLocalUiBuffListItemData> itemList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalUiBuffListItemDataOuterClass.BeyondLocalUiBuffListItemData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalUiBuffListItemDataOuterClass.BeyondLocalUiBuffListItemData> itemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalUiBuffListItemDataOuterClass.BeyondLocalUiBuffListItemData.class);
     /**
      * <code>repeated .BeyondLocalUiBuffListItemData item_list = 501;</code>
      */
@@ -450,7 +450,7 @@ public final class BeyondLocalUiBuffListItemListDataOuterClass extends com.googl
         super.clear();
         bitField0_ = 0;
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalUiBuffListItemDataOuterClass.BeyondLocalUiBuffListItemData.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalUiBuffListItemDataOuterClass.BeyondLocalUiBuffListItemData.class);
         } else {
           itemList_ = null;
           itemListBuilder_.clear();
@@ -507,7 +507,7 @@ public final class BeyondLocalUiBuffListItemListDataOuterClass extends com.googl
           itemList_.makeImmutable();
           result.itemList_ = itemList_;
         } else {
-          result.itemList_ = itemListBuilder_.buildProtobufList();
+          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -627,11 +627,11 @@ public final class BeyondLocalUiBuffListItemListDataOuterClass extends com.googl
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalUiBuffListItemDataOuterClass.BeyondLocalUiBuffListItemData> itemList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalUiBuffListItemDataOuterClass.BeyondLocalUiBuffListItemData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalUiBuffListItemDataOuterClass.BeyondLocalUiBuffListItemData> itemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalUiBuffListItemDataOuterClass.BeyondLocalUiBuffListItemData.class);
       private void ensureItemListIsMutable() {
         if (!itemList_.isModifiable()) {
-          itemList_ = makeMutableCopy(itemList_);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(itemList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -749,7 +749,7 @@ public final class BeyondLocalUiBuffListItemListDataOuterClass extends com.googl
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalUiBuffListItemDataOuterClass.BeyondLocalUiBuffListItemData> values) {
         if (itemListBuilder_ == null) {
-          itemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               itemList_, values);
         } else {
           itemListBuilder_.addAllMessages(values);
@@ -765,7 +765,7 @@ public final class BeyondLocalUiBuffListItemListDataOuterClass extends com.googl
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalUiBuffListItemDataOuterClass.BeyondLocalUiBuffListItemData.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalUiBuffListItemDataOuterClass.BeyondLocalUiBuffListItemData.class);
         } else {
           itemListBuilder_.clear();
         }

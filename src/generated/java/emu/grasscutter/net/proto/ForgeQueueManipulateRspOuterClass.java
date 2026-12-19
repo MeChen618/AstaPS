@@ -145,9 +145,9 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
       super(builder);
     }
     private ForgeQueueManipulateRsp() {
-      returnItemList_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
-      extraOutputItemList_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
-      outputItemList_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+      returnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+      extraOutputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+      outputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
       manipulateType_ = 0;
     }
 
@@ -171,8 +171,8 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int RETURN_ITEM_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> returnItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> returnItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
     /**
      * <code>repeated .ItemHint return_item_list = 2;</code>
      */
@@ -222,8 +222,8 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
     }
 
     public static final int EXTRA_OUTPUT_ITEM_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> extraOutputItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> extraOutputItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
     /**
      * <code>repeated .ItemHint extra_output_item_list = 3;</code>
      */
@@ -273,8 +273,8 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
     }
 
     public static final int OUTPUT_ITEM_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> outputItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> outputItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
     /**
      * <code>repeated .ItemHint output_item_list = 9;</code>
      */
@@ -610,21 +610,21 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         if (returnItemListBuilder_ == null) {
-          returnItemList_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+          returnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
         } else {
           returnItemList_ = null;
           returnItemListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         if (extraOutputItemListBuilder_ == null) {
-          extraOutputItemList_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+          extraOutputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
         } else {
           extraOutputItemList_ = null;
           extraOutputItemListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
         if (outputItemListBuilder_ == null) {
-          outputItemList_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+          outputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
         } else {
           outputItemList_ = null;
           outputItemListBuilder_.clear();
@@ -671,7 +671,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
           returnItemList_.makeImmutable();
           result.returnItemList_ = returnItemList_;
         } else {
-          result.returnItemList_ = returnItemListBuilder_.buildProtobufList();
+          result.returnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(returnItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -679,7 +679,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
           extraOutputItemList_.makeImmutable();
           result.extraOutputItemList_ = extraOutputItemList_;
         } else {
-          result.extraOutputItemList_ = extraOutputItemListBuilder_.buildProtobufList();
+          result.extraOutputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(extraOutputItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -687,7 +687,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
           outputItemList_.makeImmutable();
           result.outputItemList_ = outputItemList_;
         } else {
-          result.outputItemList_ = outputItemListBuilder_.buildProtobufList();
+          result.outputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(outputItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -896,11 +896,11 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> returnItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> returnItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
       private void ensureReturnItemListIsMutable() {
         if (!returnItemList_.isModifiable()) {
-          returnItemList_ = makeMutableCopy(returnItemList_);
+          returnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(returnItemList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -1018,7 +1018,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
       public Builder addAllReturnItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> values) {
         if (returnItemListBuilder_ == null) {
-          returnItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          returnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               returnItemList_, values);
         } else {
           returnItemListBuilder_.addAllMessages(values);
@@ -1034,7 +1034,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
        */
       public Builder clearReturnItemList() {
         if (returnItemListBuilder_ == null) {
-          returnItemList_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+          returnItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
         } else {
           returnItemListBuilder_.clear();
         }
@@ -1130,11 +1130,11 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return returnItemListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> extraOutputItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> extraOutputItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
       private void ensureExtraOutputItemListIsMutable() {
         if (!extraOutputItemList_.isModifiable()) {
-          extraOutputItemList_ = makeMutableCopy(extraOutputItemList_);
+          extraOutputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(extraOutputItemList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1252,7 +1252,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
       public Builder addAllExtraOutputItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> values) {
         if (extraOutputItemListBuilder_ == null) {
-          extraOutputItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          extraOutputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               extraOutputItemList_, values);
         } else {
           extraOutputItemListBuilder_.addAllMessages(values);
@@ -1268,7 +1268,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
        */
       public Builder clearExtraOutputItemList() {
         if (extraOutputItemListBuilder_ == null) {
-          extraOutputItemList_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+          extraOutputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
         } else {
           extraOutputItemListBuilder_.clear();
         }
@@ -1364,11 +1364,11 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
         return extraOutputItemListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> outputItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> outputItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
       private void ensureOutputItemListIsMutable() {
         if (!outputItemList_.isModifiable()) {
-          outputItemList_ = makeMutableCopy(outputItemList_);
+          outputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(outputItemList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1486,7 +1486,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
       public Builder addAllOutputItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> values) {
         if (outputItemListBuilder_ == null) {
-          outputItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          outputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               outputItemList_, values);
         } else {
           outputItemListBuilder_.addAllMessages(values);
@@ -1502,7 +1502,7 @@ public final class ForgeQueueManipulateRspOuterClass extends com.google.protobuf
        */
       public Builder clearOutputItemList() {
         if (outputItemListBuilder_ == null) {
-          outputItemList_ = emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
+          outputItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.class);
         } else {
           outputItemListBuilder_.clear();
         }

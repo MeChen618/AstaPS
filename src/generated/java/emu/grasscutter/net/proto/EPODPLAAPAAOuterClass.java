@@ -75,7 +75,7 @@ public final class EPODPLAAPAAOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private EPODPLAAPAA() {
-      gBDDKPPBHEF_ = emptyIntList();
+      gBDDKPPBHEF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,9 +109,8 @@ public final class EPODPLAAPAAOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int GBDDKPPBHEF_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gBDDKPPBHEF_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gBDDKPPBHEF_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 GBDDKPPBHEF = 9;</code>
      * @return A list containing the gBDDKPPBHEF.
@@ -362,7 +361,7 @@ public final class EPODPLAAPAAOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         mINEAPAFEFE_ = 0;
-        gBDDKPPBHEF_ = emptyIntList();
+        gBDDKPPBHEF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -529,10 +528,10 @@ public final class EPODPLAAPAAOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList gBDDKPPBHEF_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gBDDKPPBHEF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGBDDKPPBHEFIsMutable(int capacity) {
         if (!gBDDKPPBHEF_.isModifiable()) {
-          gBDDKPPBHEF_ = makeMutableCopy(gBDDKPPBHEF_, capacity);
+          gBDDKPPBHEF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gBDDKPPBHEF_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -607,7 +606,7 @@ public final class EPODPLAAPAAOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearGBDDKPPBHEF() {
-        gBDDKPPBHEF_ = emptyIntList();
+        gBDDKPPBHEF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

@@ -76,7 +76,7 @@ public final class MuqadasPotionActivityDetailInfoOuterClass extends com.google.
       super(builder);
     }
     private MuqadasPotionActivityDetailInfo() {
-      muqadasPotionLevelDataList_ = emptyList(emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData.class);
+      muqadasPotionLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class MuqadasPotionActivityDetailInfoOuterClass extends com.google.
 
     private int bitField0_;
     public static final int MUQADAS_POTION_LEVEL_DATA_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData> muqadasPotionLevelDataList_ =
-        emptyList(emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData> muqadasPotionLevelDataList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData.class);
     /**
      * <code>repeated .MuqadasPotionLevelData muqadas_potion_level_data_list = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class MuqadasPotionActivityDetailInfoOuterClass extends com.google.
         super.clear();
         bitField0_ = 0;
         if (muqadasPotionLevelDataListBuilder_ == null) {
-          muqadasPotionLevelDataList_ = emptyList(emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData.class);
+          muqadasPotionLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData.class);
         } else {
           muqadasPotionLevelDataList_ = null;
           muqadasPotionLevelDataListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class MuqadasPotionActivityDetailInfoOuterClass extends com.google.
           muqadasPotionLevelDataList_.makeImmutable();
           result.muqadasPotionLevelDataList_ = muqadasPotionLevelDataList_;
         } else {
-          result.muqadasPotionLevelDataList_ = muqadasPotionLevelDataListBuilder_.buildProtobufList();
+          result.muqadasPotionLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(muqadasPotionLevelDataListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class MuqadasPotionActivityDetailInfoOuterClass extends com.google.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData> muqadasPotionLevelDataList_ =
-          emptyList(emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData> muqadasPotionLevelDataList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData.class);
       private void ensureMuqadasPotionLevelDataListIsMutable() {
         if (!muqadasPotionLevelDataList_.isModifiable()) {
-          muqadasPotionLevelDataList_ = makeMutableCopy(muqadasPotionLevelDataList_);
+          muqadasPotionLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(muqadasPotionLevelDataList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class MuqadasPotionActivityDetailInfoOuterClass extends com.google.
       public Builder addAllMuqadasPotionLevelDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData> values) {
         if (muqadasPotionLevelDataListBuilder_ == null) {
-          muqadasPotionLevelDataList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          muqadasPotionLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               muqadasPotionLevelDataList_, values);
         } else {
           muqadasPotionLevelDataListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class MuqadasPotionActivityDetailInfoOuterClass extends com.google.
        */
       public Builder clearMuqadasPotionLevelDataList() {
         if (muqadasPotionLevelDataListBuilder_ == null) {
-          muqadasPotionLevelDataList_ = emptyList(emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData.class);
+          muqadasPotionLevelDataList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData.class);
         } else {
           muqadasPotionLevelDataListBuilder_.clear();
         }

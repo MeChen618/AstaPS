@@ -76,7 +76,7 @@ public final class RefreshSeedOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private RefreshSeed() {
-      posList_ = emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+      posList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class RefreshSeedOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int POS_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.VectorOuterClass.Vector> posList_ =
-        emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.VectorOuterClass.Vector> posList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
     /**
      * <code>repeated .Vector pos_list = 10;</code>
      */
@@ -350,7 +350,7 @@ public final class RefreshSeedOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         if (posListBuilder_ == null) {
-          posList_ = emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+          posList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
         } else {
           posList_ = null;
           posListBuilder_.clear();
@@ -395,7 +395,7 @@ public final class RefreshSeedOuterClass extends com.google.protobuf.GeneratedFi
           posList_.makeImmutable();
           result.posList_ = posList_;
         } else {
-          result.posList_ = posListBuilder_.buildProtobufList();
+          result.posList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(posListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class RefreshSeedOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.VectorOuterClass.Vector> posList_ =
-          emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.VectorOuterClass.Vector> posList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
       private void ensurePosListIsMutable() {
         if (!posList_.isModifiable()) {
-          posList_ = makeMutableCopy(posList_);
+          posList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(posList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class RefreshSeedOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllPosList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.VectorOuterClass.Vector> values) {
         if (posListBuilder_ == null) {
-          posList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          posList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               posList_, values);
         } else {
           posListBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class RefreshSeedOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearPosList() {
         if (posListBuilder_ == null) {
-          posList_ = emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
+          posList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VectorOuterClass.Vector.class);
         } else {
           posListBuilder_.clear();
         }

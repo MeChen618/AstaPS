@@ -92,7 +92,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
       super(builder);
     }
     private GetActivityShopSheetInfoRsp() {
-      sheetInfoList_ = emptyList(emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.class);
+      sheetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -115,8 +115,8 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
 
     private int bitField0_;
     public static final int SHEET_INFO_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo> sheetInfoList_ =
-        emptyList(emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo> sheetInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.class);
     /**
      * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
      */
@@ -414,7 +414,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
         super.clear();
         bitField0_ = 0;
         if (sheetInfoListBuilder_ == null) {
-          sheetInfoList_ = emptyList(emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.class);
+          sheetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.class);
         } else {
           sheetInfoList_ = null;
           sheetInfoListBuilder_.clear();
@@ -461,7 +461,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
           sheetInfoList_.makeImmutable();
           result.sheetInfoList_ = sheetInfoList_;
         } else {
-          result.sheetInfoList_ = sheetInfoListBuilder_.buildProtobufList();
+          result.sheetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(sheetInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -586,11 +586,11 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo> sheetInfoList_ =
-          emptyList(emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo> sheetInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.class);
       private void ensureSheetInfoListIsMutable() {
         if (!sheetInfoList_.isModifiable()) {
-          sheetInfoList_ = makeMutableCopy(sheetInfoList_);
+          sheetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(sheetInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -708,7 +708,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
       public Builder addAllSheetInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo> values) {
         if (sheetInfoListBuilder_ == null) {
-          sheetInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          sheetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               sheetInfoList_, values);
         } else {
           sheetInfoListBuilder_.addAllMessages(values);
@@ -724,7 +724,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
        */
       public Builder clearSheetInfoList() {
         if (sheetInfoListBuilder_ == null) {
-          sheetInfoList_ = emptyList(emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.class);
+          sheetInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.class);
         } else {
           sheetInfoListBuilder_.clear();
         }

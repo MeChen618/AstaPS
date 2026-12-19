@@ -105,7 +105,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private PlayerLocationInfo() {
-      bLEFGMPMANK_ = emptyIntList();
+      bLEFGMPMANK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -128,9 +128,8 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
 
     private int bitField0_;
     public static final int BLEFGMPMANK_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList bLEFGMPMANK_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList bLEFGMPMANK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 BLEFGMPMANK = 3;</code>
      * @return A list containing the bLEFGMPMANK.
@@ -498,7 +497,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        bLEFGMPMANK_ = emptyIntList();
+        bLEFGMPMANK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
@@ -670,10 +669,10 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList bLEFGMPMANK_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList bLEFGMPMANK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureBLEFGMPMANKIsMutable(int capacity) {
         if (!bLEFGMPMANK_.isModifiable()) {
-          bLEFGMPMANK_ = makeMutableCopy(bLEFGMPMANK_, capacity);
+          bLEFGMPMANK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bLEFGMPMANK_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -748,7 +747,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearBLEFGMPMANK() {
-        bLEFGMPMANK_ = emptyIntList();
+        bLEFGMPMANK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

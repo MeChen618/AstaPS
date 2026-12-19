@@ -104,8 +104,8 @@ public final class InBattleFleurFairInfoOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private InBattleFleurFairInfo() {
-      iOKNBNKCNIE_ = emptyIntList();
-      lOLCDJHNKHK_ = emptyIntList();
+      iOKNBNKCNIE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      lOLCDJHNKHK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -128,9 +128,8 @@ public final class InBattleFleurFairInfoOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int IOKNBNKCNIE_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList iOKNBNKCNIE_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList iOKNBNKCNIE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 IOKNBNKCNIE = 1;</code>
      * @return A list containing the iOKNBNKCNIE.
@@ -158,9 +157,8 @@ public final class InBattleFleurFairInfoOuterClass extends com.google.protobuf.G
     private int iOKNBNKCNIEMemoizedSerializedSize = -1;
 
     public static final int LOLCDJHNKHK_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lOLCDJHNKHK_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList lOLCDJHNKHK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 LOLCDJHNKHK = 2;</code>
      * @return A list containing the lOLCDJHNKHK.
@@ -492,8 +490,8 @@ public final class InBattleFleurFairInfoOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        iOKNBNKCNIE_ = emptyIntList();
-        lOLCDJHNKHK_ = emptyIntList();
+        iOKNBNKCNIE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        lOLCDJHNKHK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         previewStageIndex_ = 0;
         mLAPGDLLJHF_ = 0;
         kDOGACFPBHJ_ = 0;
@@ -687,10 +685,10 @@ public final class InBattleFleurFairInfoOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList iOKNBNKCNIE_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList iOKNBNKCNIE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureIOKNBNKCNIEIsMutable(int capacity) {
         if (!iOKNBNKCNIE_.isModifiable()) {
-          iOKNBNKCNIE_ = makeMutableCopy(iOKNBNKCNIE_, capacity);
+          iOKNBNKCNIE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(iOKNBNKCNIE_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -765,16 +763,16 @@ public final class InBattleFleurFairInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearIOKNBNKCNIE() {
-        iOKNBNKCNIE_ = emptyIntList();
+        iOKNBNKCNIE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList lOLCDJHNKHK_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList lOLCDJHNKHK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLOLCDJHNKHKIsMutable(int capacity) {
         if (!lOLCDJHNKHK_.isModifiable()) {
-          lOLCDJHNKHK_ = makeMutableCopy(lOLCDJHNKHK_, capacity);
+          lOLCDJHNKHK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lOLCDJHNKHK_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -849,7 +847,7 @@ public final class InBattleFleurFairInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearLOLCDJHNKHK() {
-        lOLCDJHNKHK_ = emptyIntList();
+        lOLCDJHNKHK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

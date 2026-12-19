@@ -98,7 +98,7 @@ public final class BeyondRefreshSettleLikeCntNotifyOuterClass extends com.google
       super(builder);
     }
     private BeyondRefreshSettleLikeCntNotify() {
-      gBABPHOCCAC_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      gBABPHOCCAC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -132,8 +132,8 @@ public final class BeyondRefreshSettleLikeCntNotifyOuterClass extends com.google
     }
 
     public static final int GBABPHOCCAC_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> gBABPHOCCAC_ =
-        emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> gBABPHOCCAC_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     /**
      * <code>repeated .Uint32Pair GBABPHOCCAC = 4;</code>
      */
@@ -443,7 +443,7 @@ public final class BeyondRefreshSettleLikeCntNotifyOuterClass extends com.google
         bitField0_ = 0;
         playerUid_ = 0;
         if (gBABPHOCCACBuilder_ == null) {
-          gBABPHOCCAC_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          gBABPHOCCAC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           gBABPHOCCAC_ = null;
           gBABPHOCCACBuilder_.clear();
@@ -494,7 +494,7 @@ public final class BeyondRefreshSettleLikeCntNotifyOuterClass extends com.google
           gBABPHOCCAC_.makeImmutable();
           result.gBABPHOCCAC_ = gBABPHOCCAC_;
         } else {
-          result.gBABPHOCCAC_ = gBABPHOCCACBuilder_.buildProtobufList();
+          result.gBABPHOCCAC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gBABPHOCCACBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -659,11 +659,11 @@ public final class BeyondRefreshSettleLikeCntNotifyOuterClass extends com.google
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> gBABPHOCCAC_ =
-          emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> gBABPHOCCAC_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       private void ensureGBABPHOCCACIsMutable() {
         if (!gBABPHOCCAC_.isModifiable()) {
-          gBABPHOCCAC_ = makeMutableCopy(gBABPHOCCAC_);
+          gBABPHOCCAC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gBABPHOCCAC_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -781,7 +781,7 @@ public final class BeyondRefreshSettleLikeCntNotifyOuterClass extends com.google
       public Builder addAllGBABPHOCCAC(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
         if (gBABPHOCCACBuilder_ == null) {
-          gBABPHOCCAC_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          gBABPHOCCAC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               gBABPHOCCAC_, values);
         } else {
           gBABPHOCCACBuilder_.addAllMessages(values);
@@ -797,7 +797,7 @@ public final class BeyondRefreshSettleLikeCntNotifyOuterClass extends com.google
        */
       public Builder clearGBABPHOCCAC() {
         if (gBABPHOCCACBuilder_ == null) {
-          gBABPHOCCAC_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          gBABPHOCCAC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           gBABPHOCCACBuilder_.clear();
         }

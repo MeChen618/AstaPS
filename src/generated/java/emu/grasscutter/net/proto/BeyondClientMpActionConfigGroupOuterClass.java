@@ -88,7 +88,7 @@ public final class BeyondClientMpActionConfigGroupOuterClass extends com.google.
       super(builder);
     }
     private BeyondClientMpActionConfigGroup() {
-      lLDGHKCIMPM_ = emptyList(emu.grasscutter.net.proto.BeyondLocalMPActionConfigDataOuterClass.BeyondLocalMPActionConfigData.class);
+      lLDGHKCIMPM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMPActionConfigDataOuterClass.BeyondLocalMPActionConfigData.class);
       groupName_ = "";
     }
 
@@ -112,8 +112,8 @@ public final class BeyondClientMpActionConfigGroupOuterClass extends com.google.
 
     private int bitField0_;
     public static final int LLDGHKCIMPM_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalMPActionConfigDataOuterClass.BeyondLocalMPActionConfigData> lLDGHKCIMPM_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalMPActionConfigDataOuterClass.BeyondLocalMPActionConfigData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalMPActionConfigDataOuterClass.BeyondLocalMPActionConfigData> lLDGHKCIMPM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMPActionConfigDataOuterClass.BeyondLocalMPActionConfigData.class);
     /**
      * <code>repeated .BeyondLocalMPActionConfigData LLDGHKCIMPM = 1;</code>
      */
@@ -412,7 +412,7 @@ public final class BeyondClientMpActionConfigGroupOuterClass extends com.google.
         super.clear();
         bitField0_ = 0;
         if (lLDGHKCIMPMBuilder_ == null) {
-          lLDGHKCIMPM_ = emptyList(emu.grasscutter.net.proto.BeyondLocalMPActionConfigDataOuterClass.BeyondLocalMPActionConfigData.class);
+          lLDGHKCIMPM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMPActionConfigDataOuterClass.BeyondLocalMPActionConfigData.class);
         } else {
           lLDGHKCIMPM_ = null;
           lLDGHKCIMPMBuilder_.clear();
@@ -458,7 +458,7 @@ public final class BeyondClientMpActionConfigGroupOuterClass extends com.google.
           lLDGHKCIMPM_.makeImmutable();
           result.lLDGHKCIMPM_ = lLDGHKCIMPM_;
         } else {
-          result.lLDGHKCIMPM_ = lLDGHKCIMPMBuilder_.buildProtobufList();
+          result.lLDGHKCIMPM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lLDGHKCIMPMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -573,11 +573,11 @@ public final class BeyondClientMpActionConfigGroupOuterClass extends com.google.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalMPActionConfigDataOuterClass.BeyondLocalMPActionConfigData> lLDGHKCIMPM_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalMPActionConfigDataOuterClass.BeyondLocalMPActionConfigData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalMPActionConfigDataOuterClass.BeyondLocalMPActionConfigData> lLDGHKCIMPM_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMPActionConfigDataOuterClass.BeyondLocalMPActionConfigData.class);
       private void ensureLLDGHKCIMPMIsMutable() {
         if (!lLDGHKCIMPM_.isModifiable()) {
-          lLDGHKCIMPM_ = makeMutableCopy(lLDGHKCIMPM_);
+          lLDGHKCIMPM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lLDGHKCIMPM_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -695,7 +695,7 @@ public final class BeyondClientMpActionConfigGroupOuterClass extends com.google.
       public Builder addAllLLDGHKCIMPM(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalMPActionConfigDataOuterClass.BeyondLocalMPActionConfigData> values) {
         if (lLDGHKCIMPMBuilder_ == null) {
-          lLDGHKCIMPM_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          lLDGHKCIMPM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               lLDGHKCIMPM_, values);
         } else {
           lLDGHKCIMPMBuilder_.addAllMessages(values);
@@ -711,7 +711,7 @@ public final class BeyondClientMpActionConfigGroupOuterClass extends com.google.
        */
       public Builder clearLLDGHKCIMPM() {
         if (lLDGHKCIMPMBuilder_ == null) {
-          lLDGHKCIMPM_ = emptyList(emu.grasscutter.net.proto.BeyondLocalMPActionConfigDataOuterClass.BeyondLocalMPActionConfigData.class);
+          lLDGHKCIMPM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalMPActionConfigDataOuterClass.BeyondLocalMPActionConfigData.class);
         } else {
           lLDGHKCIMPMBuilder_.clear();
         }

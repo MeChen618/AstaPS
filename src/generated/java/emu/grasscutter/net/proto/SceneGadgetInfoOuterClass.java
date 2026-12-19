@@ -646,8 +646,8 @@ public final class SceneGadgetInfoOuterClass extends com.google.protobuf.Generat
     }
     private SceneGadgetInfo() {
       bornType_ = 0;
-      interactUidList_ = emptyIntList();
-      affixList_ = emptyIntList();
+      interactUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -937,9 +937,8 @@ public final class SceneGadgetInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int INTERACT_UID_LIST_FIELD_NUMBER = 24;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList interactUidList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList interactUidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 interact_uid_list = 24;</code>
      * @return A list containing the interactUidList.
@@ -1034,9 +1033,8 @@ public final class SceneGadgetInfoOuterClass extends com.google.protobuf.Generat
     }
 
     public static final int AFFIX_LIST_FIELD_NUMBER = 29;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList affixList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList affixList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 affix_list = 29;</code>
      * @return A list containing the affixList.
@@ -3068,7 +3066,7 @@ public final class SceneGadgetInfoOuterClass extends com.google.protobuf.Generat
           platformBuilder_.dispose();
           platformBuilder_ = null;
         }
-        interactUidList_ = emptyIntList();
+        interactUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         draftId_ = 0;
         gadgetTalkState_ = 0;
         vineManRunPlatform_ = null;
@@ -3077,7 +3075,7 @@ public final class SceneGadgetInfoOuterClass extends com.google.protobuf.Generat
           vineManRunPlatformBuilder_ = null;
         }
         initPoseId_ = 0;
-        affixList_ = emptyIntList();
+        affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         playInfo_ = null;
         if (playInfoBuilder_ != null) {
           playInfoBuilder_.dispose();
@@ -4571,10 +4569,10 @@ public final class SceneGadgetInfoOuterClass extends com.google.protobuf.Generat
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.IntList interactUidList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList interactUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureInteractUidListIsMutable(int capacity) {
         if (!interactUidList_.isModifiable()) {
-          interactUidList_ = makeMutableCopy(interactUidList_, capacity);
+          interactUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(interactUidList_, capacity);
         }
         bitField0_ |= 0x00200000;
       }
@@ -4649,7 +4647,7 @@ public final class SceneGadgetInfoOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearInteractUidList() {
-        interactUidList_ = emptyIntList();
+        interactUidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00200000);
         onChanged();
         return this;
@@ -4879,10 +4877,10 @@ public final class SceneGadgetInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList affixList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAffixListIsMutable(int capacity) {
         if (!affixList_.isModifiable()) {
-          affixList_ = makeMutableCopy(affixList_, capacity);
+          affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(affixList_, capacity);
         }
         bitField0_ |= 0x02000000;
       }
@@ -4957,7 +4955,7 @@ public final class SceneGadgetInfoOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearAffixList() {
-        affixList_ = emptyIntList();
+        affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x02000000);
         onChanged();
         return this;

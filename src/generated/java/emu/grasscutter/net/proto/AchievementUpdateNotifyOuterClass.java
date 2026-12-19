@@ -80,7 +80,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
       super(builder);
     }
     private AchievementUpdateNotify() {
-      achievementList_ = emptyList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement.class);
+      achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int ACHIEVEMENT_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AchievementOuterClass.Achievement> achievementList_ =
-        emptyList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AchievementOuterClass.Achievement> achievementList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement.class);
     /**
      * <code>repeated .Achievement achievement_list = 4;</code>
      */
@@ -358,7 +358,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         if (achievementListBuilder_ == null) {
-          achievementList_ = emptyList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement.class);
+          achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement.class);
         } else {
           achievementList_ = null;
           achievementListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
           achievementList_.makeImmutable();
           result.achievementList_ = achievementList_;
         } else {
-          result.achievementList_ = achievementListBuilder_.buildProtobufList();
+          result.achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(achievementListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AchievementOuterClass.Achievement> achievementList_ =
-          emptyList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AchievementOuterClass.Achievement> achievementList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement.class);
       private void ensureAchievementListIsMutable() {
         if (!achievementList_.isModifiable()) {
-          achievementList_ = makeMutableCopy(achievementList_);
+          achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(achievementList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
       public Builder addAllAchievementList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AchievementOuterClass.Achievement> values) {
         if (achievementListBuilder_ == null) {
-          achievementList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               achievementList_, values);
         } else {
           achievementListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class AchievementUpdateNotifyOuterClass extends com.google.protobuf
        */
       public Builder clearAchievementList() {
         if (achievementListBuilder_ == null) {
-          achievementList_ = emptyList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement.class);
+          achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement.class);
         } else {
           achievementListBuilder_.clear();
         }

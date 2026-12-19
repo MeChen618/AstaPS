@@ -154,8 +154,8 @@ public final class GCGReplayListEntryOuterClass extends com.google.protobuf.Gene
     }
     private GCGReplayListEntry() {
       businessType_ = 0;
-      playerBriefList_ = emptyList(emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData.class);
-      dAAGNNHJPHL_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      playerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData.class);
+      dAAGNNHJPHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -218,8 +218,8 @@ public final class GCGReplayListEntryOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int PLAYER_BRIEF_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData> playerBriefList_ =
-        emptyList(emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData> playerBriefList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData.class);
     /**
      * <code>repeated .GCGPlayerBriefData player_brief_list = 6;</code>
      */
@@ -302,8 +302,8 @@ public final class GCGReplayListEntryOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int DAAGNNHJPHL_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> dAAGNNHJPHL_ =
-        emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> dAAGNNHJPHL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     /**
      * <code>repeated .Uint32Pair DAAGNNHJPHL = 11;</code>
      */
@@ -682,7 +682,7 @@ public final class GCGReplayListEntryOuterClass extends com.google.protobuf.Gene
         gameId_ = 0;
         businessType_ = 0;
         if (playerBriefListBuilder_ == null) {
-          playerBriefList_ = emptyList(emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData.class);
+          playerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData.class);
         } else {
           playerBriefList_ = null;
           playerBriefListBuilder_.clear();
@@ -692,7 +692,7 @@ public final class GCGReplayListEntryOuterClass extends com.google.protobuf.Gene
         winControllerId_ = 0;
         expireTime_ = 0;
         if (dAAGNNHJPHLBuilder_ == null) {
-          dAAGNNHJPHL_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          dAAGNNHJPHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           dAAGNNHJPHL_ = null;
           dAAGNNHJPHLBuilder_.clear();
@@ -751,7 +751,7 @@ public final class GCGReplayListEntryOuterClass extends com.google.protobuf.Gene
           playerBriefList_.makeImmutable();
           result.playerBriefList_ = playerBriefList_;
         } else {
-          result.playerBriefList_ = playerBriefListBuilder_.buildProtobufList();
+          result.playerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerBriefListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -771,7 +771,7 @@ public final class GCGReplayListEntryOuterClass extends com.google.protobuf.Gene
           dAAGNNHJPHL_.makeImmutable();
           result.dAAGNNHJPHL_ = dAAGNNHJPHL_;
         } else {
-          result.dAAGNNHJPHL_ = dAAGNNHJPHLBuilder_.buildProtobufList();
+          result.dAAGNNHJPHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dAAGNNHJPHLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -1102,11 +1102,11 @@ public final class GCGReplayListEntryOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData> playerBriefList_ =
-          emptyList(emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData> playerBriefList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData.class);
       private void ensurePlayerBriefListIsMutable() {
         if (!playerBriefList_.isModifiable()) {
-          playerBriefList_ = makeMutableCopy(playerBriefList_);
+          playerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(playerBriefList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1224,7 +1224,7 @@ public final class GCGReplayListEntryOuterClass extends com.google.protobuf.Gene
       public Builder addAllPlayerBriefList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData> values) {
         if (playerBriefListBuilder_ == null) {
-          playerBriefList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          playerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               playerBriefList_, values);
         } else {
           playerBriefListBuilder_.addAllMessages(values);
@@ -1240,7 +1240,7 @@ public final class GCGReplayListEntryOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearPlayerBriefList() {
         if (playerBriefListBuilder_ == null) {
-          playerBriefList_ = emptyList(emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData.class);
+          playerBriefList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGPlayerBriefDataOuterClass.GCGPlayerBriefData.class);
         } else {
           playerBriefListBuilder_.clear();
         }
@@ -1432,11 +1432,11 @@ public final class GCGReplayListEntryOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> dAAGNNHJPHL_ =
-          emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> dAAGNNHJPHL_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       private void ensureDAAGNNHJPHLIsMutable() {
         if (!dAAGNNHJPHL_.isModifiable()) {
-          dAAGNNHJPHL_ = makeMutableCopy(dAAGNNHJPHL_);
+          dAAGNNHJPHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dAAGNNHJPHL_);
         }
         bitField0_ |= 0x00000080;
       }
@@ -1554,7 +1554,7 @@ public final class GCGReplayListEntryOuterClass extends com.google.protobuf.Gene
       public Builder addAllDAAGNNHJPHL(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
         if (dAAGNNHJPHLBuilder_ == null) {
-          dAAGNNHJPHL_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dAAGNNHJPHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dAAGNNHJPHL_, values);
         } else {
           dAAGNNHJPHLBuilder_.addAllMessages(values);
@@ -1570,7 +1570,7 @@ public final class GCGReplayListEntryOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearDAAGNNHJPHL() {
         if (dAAGNNHJPHLBuilder_ == null) {
-          dAAGNNHJPHL_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          dAAGNNHJPHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           dAAGNNHJPHLBuilder_.clear();
         }

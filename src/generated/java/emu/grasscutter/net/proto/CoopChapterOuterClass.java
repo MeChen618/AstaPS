@@ -236,13 +236,13 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private CoopChapter() {
-      coopPointList_ = emptyList(emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint.class);
+      coopPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint.class);
       state_ = 0;
-      coopRewardList_ = emptyList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.class);
-      cEIGGKOIFAE_ = emptyIntList();
-      coopCgList_ = emptyList(emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.class);
-      lockReasonList_ = emptyIntList();
-      mMPDKGEKFBD_ = emptyIntList();
+      coopRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.class);
+      cEIGGKOIFAE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      coopCgList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.class);
+      lockReasonList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      mMPDKGEKFBD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -423,8 +423,8 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int COOP_POINT_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint> coopPointList_ =
-        emptyList(emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint> coopPointList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint.class);
     /**
      * <code>repeated .CoopPoint coop_point_list = 4;</code>
      */
@@ -492,8 +492,8 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int COOP_REWARD_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward> coopRewardList_ =
-        emptyList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward> coopRewardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.class);
     /**
      * <code>repeated .CoopReward coop_reward_list = 7;</code>
      */
@@ -543,9 +543,8 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int CEIGGKOIFAE_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cEIGGKOIFAE_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList cEIGGKOIFAE_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 CEIGGKOIFAE = 8;</code>
      * @return A list containing the cEIGGKOIFAE.
@@ -573,8 +572,8 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
     private int cEIGGKOIFAEMemoizedSerializedSize = -1;
 
     public static final int COOP_CG_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg> coopCgList_ =
-        emptyList(emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg> coopCgList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.class);
     /**
      * <code>repeated .CoopCg coop_cg_list = 10;</code>
      */
@@ -635,9 +634,8 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int LOCK_REASON_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lockReasonList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList lockReasonList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 lock_reason_list = 12;</code>
      * @return A list containing the lockReasonList.
@@ -743,9 +741,8 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int MMPDKGEKFBD_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mMPDKGEKFBD_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mMPDKGEKFBD_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 MMPDKGEKFBD = 14;</code>
      * @return A list containing the mMPDKGEKFBD.
@@ -1190,7 +1187,7 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ = 0;
         totalEndCount_ = 0;
         if (coopPointListBuilder_ == null) {
-          coopPointList_ = emptyList(emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint.class);
+          coopPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint.class);
         } else {
           coopPointList_ = null;
           coopPointListBuilder_.clear();
@@ -1198,24 +1195,24 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ = (bitField0_ & ~0x00000002);;
         state_ = 0;
         if (coopRewardListBuilder_ == null) {
-          coopRewardList_ = emptyList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.class);
+          coopRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.class);
         } else {
           coopRewardList_ = null;
           coopRewardListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000008);;
-        cEIGGKOIFAE_ = emptyIntList();
+        cEIGGKOIFAE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (coopCgListBuilder_ == null) {
-          coopCgList_ = emptyList(emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.class);
+          coopCgList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.class);
         } else {
           coopCgList_ = null;
           coopCgListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000020);;
         finishedEndCount_ = 0;
-        lockReasonList_ = emptyIntList();
+        lockReasonList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         internalGetMutableSeenEndingMap().clear();
-        mMPDKGEKFBD_ = emptyIntList();
+        mMPDKGEKFBD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         id_ = 0;
         return this;
       }
@@ -1260,7 +1257,7 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
           coopPointList_.makeImmutable();
           result.coopPointList_ = coopPointList_;
         } else {
-          result.coopPointList_ = coopPointListBuilder_.buildProtobufList();
+          result.coopPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(coopPointListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -1272,7 +1269,7 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
           coopRewardList_.makeImmutable();
           result.coopRewardList_ = coopRewardList_;
         } else {
-          result.coopRewardList_ = coopRewardListBuilder_.buildProtobufList();
+          result.coopRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(coopRewardListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -1284,7 +1281,7 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
           coopCgList_.makeImmutable();
           result.coopCgList_ = coopCgList_;
         } else {
-          result.coopCgList_ = coopCgListBuilder_.buildProtobufList();
+          result.coopCgList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(coopCgListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -1651,11 +1648,11 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint> coopPointList_ =
-          emptyList(emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint> coopPointList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint.class);
       private void ensureCoopPointListIsMutable() {
         if (!coopPointList_.isModifiable()) {
-          coopPointList_ = makeMutableCopy(coopPointList_);
+          coopPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(coopPointList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1773,7 +1770,7 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllCoopPointList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint> values) {
         if (coopPointListBuilder_ == null) {
-          coopPointList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          coopPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               coopPointList_, values);
         } else {
           coopPointListBuilder_.addAllMessages(values);
@@ -1789,7 +1786,7 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearCoopPointList() {
         if (coopPointListBuilder_ == null) {
-          coopPointList_ = emptyList(emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint.class);
+          coopPointList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint.class);
         } else {
           coopPointListBuilder_.clear();
         }
@@ -1937,11 +1934,11 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward> coopRewardList_ =
-          emptyList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward> coopRewardList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.class);
       private void ensureCoopRewardListIsMutable() {
         if (!coopRewardList_.isModifiable()) {
-          coopRewardList_ = makeMutableCopy(coopRewardList_);
+          coopRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(coopRewardList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -2059,7 +2056,7 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllCoopRewardList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward> values) {
         if (coopRewardListBuilder_ == null) {
-          coopRewardList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          coopRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               coopRewardList_, values);
         } else {
           coopRewardListBuilder_.addAllMessages(values);
@@ -2075,7 +2072,7 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearCoopRewardList() {
         if (coopRewardListBuilder_ == null) {
-          coopRewardList_ = emptyList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.class);
+          coopRewardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.class);
         } else {
           coopRewardListBuilder_.clear();
         }
@@ -2171,10 +2168,10 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
         return coopRewardListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList cEIGGKOIFAE_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList cEIGGKOIFAE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCEIGGKOIFAEIsMutable(int capacity) {
         if (!cEIGGKOIFAE_.isModifiable()) {
-          cEIGGKOIFAE_ = makeMutableCopy(cEIGGKOIFAE_, capacity);
+          cEIGGKOIFAE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cEIGGKOIFAE_, capacity);
         }
         bitField0_ |= 0x00000010;
       }
@@ -2249,17 +2246,17 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearCEIGGKOIFAE() {
-        cEIGGKOIFAE_ = emptyIntList();
+        cEIGGKOIFAE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg> coopCgList_ =
-          emptyList(emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg> coopCgList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.class);
       private void ensureCoopCgListIsMutable() {
         if (!coopCgList_.isModifiable()) {
-          coopCgList_ = makeMutableCopy(coopCgList_);
+          coopCgList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(coopCgList_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -2377,7 +2374,7 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllCoopCgList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg> values) {
         if (coopCgListBuilder_ == null) {
-          coopCgList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          coopCgList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               coopCgList_, values);
         } else {
           coopCgListBuilder_.addAllMessages(values);
@@ -2393,7 +2390,7 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearCoopCgList() {
         if (coopCgListBuilder_ == null) {
-          coopCgList_ = emptyList(emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.class);
+          coopCgList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CoopCgOuterClass.CoopCg.class);
         } else {
           coopCgListBuilder_.clear();
         }
@@ -2521,10 +2518,10 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList lockReasonList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList lockReasonList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLockReasonListIsMutable(int capacity) {
         if (!lockReasonList_.isModifiable()) {
-          lockReasonList_ = makeMutableCopy(lockReasonList_, capacity);
+          lockReasonList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lockReasonList_, capacity);
         }
         bitField0_ |= 0x00000080;
       }
@@ -2599,7 +2596,7 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearLockReasonList() {
-        lockReasonList_ = emptyIntList();
+        lockReasonList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
@@ -2731,10 +2728,10 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList mMPDKGEKFBD_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mMPDKGEKFBD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMMPDKGEKFBDIsMutable(int capacity) {
         if (!mMPDKGEKFBD_.isModifiable()) {
-          mMPDKGEKFBD_ = makeMutableCopy(mMPDKGEKFBD_, capacity);
+          mMPDKGEKFBD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mMPDKGEKFBD_, capacity);
         }
         bitField0_ |= 0x00000200;
       }
@@ -2809,7 +2806,7 @@ public final class CoopChapterOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearMMPDKGEKFBD() {
-        mMPDKGEKFBD_ = emptyIntList();
+        mMPDKGEKFBD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;

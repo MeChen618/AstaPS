@@ -99,8 +99,8 @@ public final class BeyondLocalArchiveCustomUiCollectionOuterClass extends com.go
       super(builder);
     }
     private BeyondLocalArchiveCustomUiCollection() {
-      aICJCNMFOIP_ = emptyIntList();
-      nodeList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalCustomUiNodeDataOuterClass.BeyondLocalCustomUiNodeData.class);
+      aICJCNMFOIP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalCustomUiNodeDataOuterClass.BeyondLocalCustomUiNodeData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -123,9 +123,8 @@ public final class BeyondLocalArchiveCustomUiCollectionOuterClass extends com.go
 
     private int bitField0_;
     public static final int AICJCNMFOIP_FIELD_NUMBER = 501;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aICJCNMFOIP_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList aICJCNMFOIP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 AICJCNMFOIP = 501;</code>
      * @return A list containing the aICJCNMFOIP.
@@ -153,8 +152,8 @@ public final class BeyondLocalArchiveCustomUiCollectionOuterClass extends com.go
     private int aICJCNMFOIPMemoizedSerializedSize = -1;
 
     public static final int NODE_LIST_FIELD_NUMBER = 502;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalCustomUiNodeDataOuterClass.BeyondLocalCustomUiNodeData> nodeList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalCustomUiNodeDataOuterClass.BeyondLocalCustomUiNodeData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalCustomUiNodeDataOuterClass.BeyondLocalCustomUiNodeData> nodeList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalCustomUiNodeDataOuterClass.BeyondLocalCustomUiNodeData.class);
     /**
      * <code>repeated .BeyondLocalCustomUiNodeData node_list = 502;</code>
      */
@@ -453,9 +452,9 @@ public final class BeyondLocalArchiveCustomUiCollectionOuterClass extends com.go
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        aICJCNMFOIP_ = emptyIntList();
+        aICJCNMFOIP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (nodeListBuilder_ == null) {
-          nodeList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalCustomUiNodeDataOuterClass.BeyondLocalCustomUiNodeData.class);
+          nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalCustomUiNodeDataOuterClass.BeyondLocalCustomUiNodeData.class);
         } else {
           nodeList_ = null;
           nodeListBuilder_.clear();
@@ -505,7 +504,7 @@ public final class BeyondLocalArchiveCustomUiCollectionOuterClass extends com.go
           nodeList_.makeImmutable();
           result.nodeList_ = nodeList_;
         } else {
-          result.nodeList_ = nodeListBuilder_.buildProtobufList();
+          result.nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nodeListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -646,10 +645,10 @@ public final class BeyondLocalArchiveCustomUiCollectionOuterClass extends com.go
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList aICJCNMFOIP_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList aICJCNMFOIP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAICJCNMFOIPIsMutable(int capacity) {
         if (!aICJCNMFOIP_.isModifiable()) {
-          aICJCNMFOIP_ = makeMutableCopy(aICJCNMFOIP_, capacity);
+          aICJCNMFOIP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(aICJCNMFOIP_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -724,17 +723,17 @@ public final class BeyondLocalArchiveCustomUiCollectionOuterClass extends com.go
        * @return This builder for chaining.
        */
       public Builder clearAICJCNMFOIP() {
-        aICJCNMFOIP_ = emptyIntList();
+        aICJCNMFOIP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalCustomUiNodeDataOuterClass.BeyondLocalCustomUiNodeData> nodeList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalCustomUiNodeDataOuterClass.BeyondLocalCustomUiNodeData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalCustomUiNodeDataOuterClass.BeyondLocalCustomUiNodeData> nodeList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalCustomUiNodeDataOuterClass.BeyondLocalCustomUiNodeData.class);
       private void ensureNodeListIsMutable() {
         if (!nodeList_.isModifiable()) {
-          nodeList_ = makeMutableCopy(nodeList_);
+          nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nodeList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -852,7 +851,7 @@ public final class BeyondLocalArchiveCustomUiCollectionOuterClass extends com.go
       public Builder addAllNodeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalCustomUiNodeDataOuterClass.BeyondLocalCustomUiNodeData> values) {
         if (nodeListBuilder_ == null) {
-          nodeList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               nodeList_, values);
         } else {
           nodeListBuilder_.addAllMessages(values);
@@ -868,7 +867,7 @@ public final class BeyondLocalArchiveCustomUiCollectionOuterClass extends com.go
        */
       public Builder clearNodeList() {
         if (nodeListBuilder_ == null) {
-          nodeList_ = emptyList(emu.grasscutter.net.proto.BeyondLocalCustomUiNodeDataOuterClass.BeyondLocalCustomUiNodeData.class);
+          nodeList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalCustomUiNodeDataOuterClass.BeyondLocalCustomUiNodeData.class);
         } else {
           nodeListBuilder_.clear();
         }

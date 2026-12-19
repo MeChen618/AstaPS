@@ -100,7 +100,7 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
       super(builder);
     }
     private QueryRegionListHttpRsp() {
-      regionList_ = emptyList(emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo.class);
+      regionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo.class);
       clientSecretKey_ = com.google.protobuf.ByteString.EMPTY;
       clientCustomConfigEncrypted_ = com.google.protobuf.ByteString.EMPTY;
     }
@@ -136,8 +136,8 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
     }
 
     public static final int REGION_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo> regionList_ =
-        emptyList(emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo> regionList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo.class);
     /**
      * <code>repeated .RegionSimpleInfo region_list = 2;</code>
      */
@@ -466,7 +466,7 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
         bitField0_ = 0;
         retcode_ = 0;
         if (regionListBuilder_ == null) {
-          regionList_ = emptyList(emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo.class);
+          regionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo.class);
         } else {
           regionList_ = null;
           regionListBuilder_.clear();
@@ -518,7 +518,7 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
           regionList_.makeImmutable();
           result.regionList_ = regionList_;
         } else {
-          result.regionList_ = regionListBuilder_.buildProtobufList();
+          result.regionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(regionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -695,11 +695,11 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo> regionList_ =
-          emptyList(emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo> regionList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo.class);
       private void ensureRegionListIsMutable() {
         if (!regionList_.isModifiable()) {
-          regionList_ = makeMutableCopy(regionList_);
+          regionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(regionList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -817,7 +817,7 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
       public Builder addAllRegionList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo> values) {
         if (regionListBuilder_ == null) {
-          regionList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          regionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               regionList_, values);
         } else {
           regionListBuilder_.addAllMessages(values);
@@ -833,7 +833,7 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
        */
       public Builder clearRegionList() {
         if (regionListBuilder_ == null) {
-          regionList_ = emptyList(emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo.class);
+          regionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo.class);
         } else {
           regionListBuilder_.clear();
         }

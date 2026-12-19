@@ -82,7 +82,7 @@ public final class CrystalLinkActivityDetailInfoOuterClass extends com.google.pr
       super(builder);
     }
     private CrystalLinkActivityDetailInfo() {
-      levelInfoList_ = emptyList(emu.grasscutter.net.proto.CrystalLinkLevelInfoOuterClass.CrystalLinkLevelInfo.class);
+      levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkLevelInfoOuterClass.CrystalLinkLevelInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -105,8 +105,8 @@ public final class CrystalLinkActivityDetailInfoOuterClass extends com.google.pr
 
     private int bitField0_;
     public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CrystalLinkLevelInfoOuterClass.CrystalLinkLevelInfo> levelInfoList_ =
-        emptyList(emu.grasscutter.net.proto.CrystalLinkLevelInfoOuterClass.CrystalLinkLevelInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CrystalLinkLevelInfoOuterClass.CrystalLinkLevelInfo> levelInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkLevelInfoOuterClass.CrystalLinkLevelInfo.class);
     /**
      * <code>repeated .CrystalLinkLevelInfo level_info_list = 1;</code>
      */
@@ -378,7 +378,7 @@ public final class CrystalLinkActivityDetailInfoOuterClass extends com.google.pr
         super.clear();
         bitField0_ = 0;
         if (levelInfoListBuilder_ == null) {
-          levelInfoList_ = emptyList(emu.grasscutter.net.proto.CrystalLinkLevelInfoOuterClass.CrystalLinkLevelInfo.class);
+          levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkLevelInfoOuterClass.CrystalLinkLevelInfo.class);
         } else {
           levelInfoList_ = null;
           levelInfoListBuilder_.clear();
@@ -424,7 +424,7 @@ public final class CrystalLinkActivityDetailInfoOuterClass extends com.google.pr
           levelInfoList_.makeImmutable();
           result.levelInfoList_ = levelInfoList_;
         } else {
-          result.levelInfoList_ = levelInfoListBuilder_.buildProtobufList();
+          result.levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(levelInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -537,11 +537,11 @@ public final class CrystalLinkActivityDetailInfoOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CrystalLinkLevelInfoOuterClass.CrystalLinkLevelInfo> levelInfoList_ =
-          emptyList(emu.grasscutter.net.proto.CrystalLinkLevelInfoOuterClass.CrystalLinkLevelInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CrystalLinkLevelInfoOuterClass.CrystalLinkLevelInfo> levelInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkLevelInfoOuterClass.CrystalLinkLevelInfo.class);
       private void ensureLevelInfoListIsMutable() {
         if (!levelInfoList_.isModifiable()) {
-          levelInfoList_ = makeMutableCopy(levelInfoList_);
+          levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(levelInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -659,7 +659,7 @@ public final class CrystalLinkActivityDetailInfoOuterClass extends com.google.pr
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CrystalLinkLevelInfoOuterClass.CrystalLinkLevelInfo> values) {
         if (levelInfoListBuilder_ == null) {
-          levelInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               levelInfoList_, values);
         } else {
           levelInfoListBuilder_.addAllMessages(values);
@@ -675,7 +675,7 @@ public final class CrystalLinkActivityDetailInfoOuterClass extends com.google.pr
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
-          levelInfoList_ = emptyList(emu.grasscutter.net.proto.CrystalLinkLevelInfoOuterClass.CrystalLinkLevelInfo.class);
+          levelInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CrystalLinkLevelInfoOuterClass.CrystalLinkLevelInfo.class);
         } else {
           levelInfoListBuilder_.clear();
         }

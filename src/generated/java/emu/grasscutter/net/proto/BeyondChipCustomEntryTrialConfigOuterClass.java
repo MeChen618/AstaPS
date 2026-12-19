@@ -82,7 +82,7 @@ public final class BeyondChipCustomEntryTrialConfigOuterClass extends com.google
       super(builder);
     }
     private BeyondChipCustomEntryTrialConfig() {
-      structList_ = emptyList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.class);
+      structList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class BeyondChipCustomEntryTrialConfigOuterClass extends com.google
     }
 
     public static final int STRUCT_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> structList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> structList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.class);
     /**
      * <code>repeated .BeyondServerParamValue struct_list = 2;</code>
      */
@@ -379,7 +379,7 @@ public final class BeyondChipCustomEntryTrialConfigOuterClass extends com.google
         bitField0_ = 0;
         entryIndex_ = 0;
         if (structListBuilder_ == null) {
-          structList_ = emptyList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.class);
+          structList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.class);
         } else {
           structList_ = null;
           structListBuilder_.clear();
@@ -428,7 +428,7 @@ public final class BeyondChipCustomEntryTrialConfigOuterClass extends com.google
           structList_.makeImmutable();
           result.structList_ = structList_;
         } else {
-          result.structList_ = structListBuilder_.buildProtobufList();
+          result.structList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(structListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -569,11 +569,11 @@ public final class BeyondChipCustomEntryTrialConfigOuterClass extends com.google
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> structList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> structList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.class);
       private void ensureStructListIsMutable() {
         if (!structList_.isModifiable()) {
-          structList_ = makeMutableCopy(structList_);
+          structList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(structList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -691,7 +691,7 @@ public final class BeyondChipCustomEntryTrialConfigOuterClass extends com.google
       public Builder addAllStructList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue> values) {
         if (structListBuilder_ == null) {
-          structList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          structList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               structList_, values);
         } else {
           structListBuilder_.addAllMessages(values);
@@ -707,7 +707,7 @@ public final class BeyondChipCustomEntryTrialConfigOuterClass extends com.google
        */
       public Builder clearStructList() {
         if (structListBuilder_ == null) {
-          structList_ = emptyList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.class);
+          structList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondParamValueDictConstOuterClass.BeyondServerParamValue.class);
         } else {
           structListBuilder_.clear();
         }

@@ -115,7 +115,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private MistTrialLevelData() {
-      bestAvatarList_ = emptyList(emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.class);
+      bestAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -194,8 +194,8 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int BEST_AVATAR_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar> bestAvatarList_ =
-        emptyList(emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar> bestAvatarList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.class);
     /**
      * <code>repeated .MistTrialBestAvatar best_avatar_list = 6;</code>
      */
@@ -542,7 +542,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
           bestHitAvatarBuilder_ = null;
         }
         if (bestAvatarListBuilder_ == null) {
-          bestAvatarList_ = emptyList(emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.class);
+          bestAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.class);
         } else {
           bestAvatarList_ = null;
           bestAvatarListBuilder_.clear();
@@ -603,7 +603,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
           bestAvatarList_.makeImmutable();
           result.bestAvatarList_ = bestAvatarList_;
         } else {
-          result.bestAvatarList_ = bestAvatarListBuilder_.buildProtobufList();
+          result.bestAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(bestAvatarListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -943,11 +943,11 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar> bestAvatarList_ =
-          emptyList(emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar> bestAvatarList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.class);
       private void ensureBestAvatarListIsMutable() {
         if (!bestAvatarList_.isModifiable()) {
-          bestAvatarList_ = makeMutableCopy(bestAvatarList_);
+          bestAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(bestAvatarList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1065,7 +1065,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
       public Builder addAllBestAvatarList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar> values) {
         if (bestAvatarListBuilder_ == null) {
-          bestAvatarList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          bestAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               bestAvatarList_, values);
         } else {
           bestAvatarListBuilder_.addAllMessages(values);
@@ -1081,7 +1081,7 @@ public final class MistTrialLevelDataOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearBestAvatarList() {
         if (bestAvatarListBuilder_ == null) {
-          bestAvatarList_ = emptyList(emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.class);
+          bestAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MistTrialBestAvatarOuterClass.MistTrialBestAvatar.class);
         } else {
           bestAvatarListBuilder_.clear();
         }

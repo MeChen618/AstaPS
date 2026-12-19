@@ -91,7 +91,7 @@ public final class BeyondScriptRefDetailConfigOuterClass extends com.google.prot
       super(builder);
     }
     private BeyondScriptRefDetailConfig() {
-      nDFMJBBAGOG_ = emptyList(emu.grasscutter.net.proto.BeyondClientScriptVariableConfigOuterClass.BeyondClientScriptVariableConfig.class);
+      nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondClientScriptVariableConfigOuterClass.BeyondClientScriptVariableConfig.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -148,8 +148,8 @@ public final class BeyondScriptRefDetailConfigOuterClass extends com.google.prot
     }
 
     public static final int NDFMJBBAGOG_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondClientScriptVariableConfigOuterClass.BeyondClientScriptVariableConfig> nDFMJBBAGOG_ =
-        emptyList(emu.grasscutter.net.proto.BeyondClientScriptVariableConfigOuterClass.BeyondClientScriptVariableConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondClientScriptVariableConfigOuterClass.BeyondClientScriptVariableConfig> nDFMJBBAGOG_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondClientScriptVariableConfigOuterClass.BeyondClientScriptVariableConfig.class);
     /**
      * <code>repeated .BeyondClientScriptVariableConfig NDFMJBBAGOG = 3;</code>
      */
@@ -427,7 +427,7 @@ public final class BeyondScriptRefDetailConfigOuterClass extends com.google.prot
           scriptReferenceBuilder_ = null;
         }
         if (nDFMJBBAGOGBuilder_ == null) {
-          nDFMJBBAGOG_ = emptyList(emu.grasscutter.net.proto.BeyondClientScriptVariableConfigOuterClass.BeyondClientScriptVariableConfig.class);
+          nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondClientScriptVariableConfigOuterClass.BeyondClientScriptVariableConfig.class);
         } else {
           nDFMJBBAGOG_ = null;
           nDFMJBBAGOGBuilder_.clear();
@@ -478,7 +478,7 @@ public final class BeyondScriptRefDetailConfigOuterClass extends com.google.prot
           nDFMJBBAGOG_.makeImmutable();
           result.nDFMJBBAGOG_ = nDFMJBBAGOG_;
         } else {
-          result.nDFMJBBAGOG_ = nDFMJBBAGOGBuilder_.buildProtobufList();
+          result.nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(nDFMJBBAGOGBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -714,11 +714,11 @@ public final class BeyondScriptRefDetailConfigOuterClass extends com.google.prot
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondClientScriptVariableConfigOuterClass.BeyondClientScriptVariableConfig> nDFMJBBAGOG_ =
-          emptyList(emu.grasscutter.net.proto.BeyondClientScriptVariableConfigOuterClass.BeyondClientScriptVariableConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondClientScriptVariableConfigOuterClass.BeyondClientScriptVariableConfig> nDFMJBBAGOG_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondClientScriptVariableConfigOuterClass.BeyondClientScriptVariableConfig.class);
       private void ensureNDFMJBBAGOGIsMutable() {
         if (!nDFMJBBAGOG_.isModifiable()) {
-          nDFMJBBAGOG_ = makeMutableCopy(nDFMJBBAGOG_);
+          nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nDFMJBBAGOG_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -836,7 +836,7 @@ public final class BeyondScriptRefDetailConfigOuterClass extends com.google.prot
       public Builder addAllNDFMJBBAGOG(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondClientScriptVariableConfigOuterClass.BeyondClientScriptVariableConfig> values) {
         if (nDFMJBBAGOGBuilder_ == null) {
-          nDFMJBBAGOG_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               nDFMJBBAGOG_, values);
         } else {
           nDFMJBBAGOGBuilder_.addAllMessages(values);
@@ -852,7 +852,7 @@ public final class BeyondScriptRefDetailConfigOuterClass extends com.google.prot
        */
       public Builder clearNDFMJBBAGOG() {
         if (nDFMJBBAGOGBuilder_ == null) {
-          nDFMJBBAGOG_ = emptyList(emu.grasscutter.net.proto.BeyondClientScriptVariableConfigOuterClass.BeyondClientScriptVariableConfig.class);
+          nDFMJBBAGOG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondClientScriptVariableConfigOuterClass.BeyondClientScriptVariableConfig.class);
         } else {
           nDFMJBBAGOGBuilder_.clear();
         }

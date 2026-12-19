@@ -254,12 +254,12 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
     }
     private InBattleMechanicusInfo() {
       stage_ = 0;
-      monsterList_ = emptyList(emu.grasscutter.net.proto.InBattleMechanicusMonsterInfoOuterClass.InBattleMechanicusMonsterInfo.class);
-      playerList_ = emptyList(emu.grasscutter.net.proto.InBattleMechanicusPlayerInfoOuterClass.InBattleMechanicusPlayerInfo.class);
-      pickCardList_ = emptyList(emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo.class);
-      historyCardList_ = emptyList(emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo.class);
-      jIBGNGOLHLJ_ = emptyIntList();
-      mILFCCADLHL_ = emptyIntList();
+      monsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusMonsterInfoOuterClass.InBattleMechanicusMonsterInfo.class);
+      playerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusPlayerInfoOuterClass.InBattleMechanicusPlayerInfo.class);
+      pickCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo.class);
+      historyCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo.class);
+      jIBGNGOLHLJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      mILFCCADLHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -355,8 +355,8 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
     }
 
     public static final int MONSTER_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InBattleMechanicusMonsterInfoOuterClass.InBattleMechanicusMonsterInfo> monsterList_ =
-        emptyList(emu.grasscutter.net.proto.InBattleMechanicusMonsterInfoOuterClass.InBattleMechanicusMonsterInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InBattleMechanicusMonsterInfoOuterClass.InBattleMechanicusMonsterInfo> monsterList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusMonsterInfoOuterClass.InBattleMechanicusMonsterInfo.class);
     /**
      * <code>repeated .InBattleMechanicusMonsterInfo monster_list = 7;</code>
      */
@@ -406,8 +406,8 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
     }
 
     public static final int PLAYER_LIST_FIELD_NUMBER = 8;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InBattleMechanicusPlayerInfoOuterClass.InBattleMechanicusPlayerInfo> playerList_ =
-        emptyList(emu.grasscutter.net.proto.InBattleMechanicusPlayerInfoOuterClass.InBattleMechanicusPlayerInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InBattleMechanicusPlayerInfoOuterClass.InBattleMechanicusPlayerInfo> playerList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusPlayerInfoOuterClass.InBattleMechanicusPlayerInfo.class);
     /**
      * <code>repeated .InBattleMechanicusPlayerInfo player_list = 8;</code>
      */
@@ -490,8 +490,8 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
     }
 
     public static final int PICK_CARD_LIST_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo> pickCardList_ =
-        emptyList(emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo> pickCardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo.class);
     /**
      * <code>repeated .InBattleMechanicusCardInfo pick_card_list = 12;</code>
      */
@@ -541,8 +541,8 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
     }
 
     public static final int HISTORY_CARD_LIST_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo> historyCardList_ =
-        emptyList(emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo> historyCardList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo.class);
     /**
      * <code>repeated .InBattleMechanicusCardInfo history_card_list = 13;</code>
      */
@@ -614,9 +614,8 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
     }
 
     public static final int JIBGNGOLHLJ_FIELD_NUMBER = 16;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList jIBGNGOLHLJ_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList jIBGNGOLHLJ_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 JIBGNGOLHLJ = 16;</code>
      * @return A list containing the jIBGNGOLHLJ.
@@ -644,9 +643,8 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
     private int jIBGNGOLHLJMemoizedSerializedSize = -1;
 
     public static final int MILFCCADLHL_FIELD_NUMBER = 17;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mILFCCADLHL_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList mILFCCADLHL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 MILFCCADLHL = 17;</code>
      * @return A list containing the mILFCCADLHL.
@@ -1106,14 +1104,14 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
         totalRound_ = 0;
         oFEMAKLJMGP_ = 0;
         if (monsterListBuilder_ == null) {
-          monsterList_ = emptyList(emu.grasscutter.net.proto.InBattleMechanicusMonsterInfoOuterClass.InBattleMechanicusMonsterInfo.class);
+          monsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusMonsterInfoOuterClass.InBattleMechanicusMonsterInfo.class);
         } else {
           monsterList_ = null;
           monsterListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000040);;
         if (playerListBuilder_ == null) {
-          playerList_ = emptyList(emu.grasscutter.net.proto.InBattleMechanicusPlayerInfoOuterClass.InBattleMechanicusPlayerInfo.class);
+          playerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusPlayerInfoOuterClass.InBattleMechanicusPlayerInfo.class);
         } else {
           playerList_ = null;
           playerListBuilder_.clear();
@@ -1123,14 +1121,14 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
         aDHAPPNGLHI_ = 0;
         gFCEHIFHGHO_ = 0;
         if (pickCardListBuilder_ == null) {
-          pickCardList_ = emptyList(emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo.class);
+          pickCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo.class);
         } else {
           pickCardList_ = null;
           pickCardListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000800);;
         if (historyCardListBuilder_ == null) {
-          historyCardList_ = emptyList(emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo.class);
+          historyCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo.class);
         } else {
           historyCardList_ = null;
           historyCardListBuilder_.clear();
@@ -1138,8 +1136,8 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
         bitField0_ = (bitField0_ & ~0x00001000);;
         waitBeginTimeUs_ = 0L;
         waitSeconds_ = 0;
-        jIBGNGOLHLJ_ = emptyIntList();
-        mILFCCADLHL_ = emptyIntList();
+        jIBGNGOLHLJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        mILFCCADLHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -1203,7 +1201,7 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
           monsterList_.makeImmutable();
           result.monsterList_ = monsterList_;
         } else {
-          result.monsterList_ = monsterListBuilder_.buildProtobufList();
+          result.monsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(monsterListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -1211,7 +1209,7 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
           playerList_.makeImmutable();
           result.playerList_ = playerList_;
         } else {
-          result.playerList_ = playerListBuilder_.buildProtobufList();
+          result.playerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
@@ -1231,7 +1229,7 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
           pickCardList_.makeImmutable();
           result.pickCardList_ = pickCardList_;
         } else {
-          result.pickCardList_ = pickCardListBuilder_.buildProtobufList();
+          result.pickCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(pickCardListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
@@ -1239,7 +1237,7 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
           historyCardList_.makeImmutable();
           result.historyCardList_ = historyCardList_;
         } else {
-          result.historyCardList_ = historyCardListBuilder_.buildProtobufList();
+          result.historyCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(historyCardListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
@@ -1838,11 +1836,11 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InBattleMechanicusMonsterInfoOuterClass.InBattleMechanicusMonsterInfo> monsterList_ =
-          emptyList(emu.grasscutter.net.proto.InBattleMechanicusMonsterInfoOuterClass.InBattleMechanicusMonsterInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InBattleMechanicusMonsterInfoOuterClass.InBattleMechanicusMonsterInfo> monsterList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusMonsterInfoOuterClass.InBattleMechanicusMonsterInfo.class);
       private void ensureMonsterListIsMutable() {
         if (!monsterList_.isModifiable()) {
-          monsterList_ = makeMutableCopy(monsterList_);
+          monsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(monsterList_);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1960,7 +1958,7 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
       public Builder addAllMonsterList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InBattleMechanicusMonsterInfoOuterClass.InBattleMechanicusMonsterInfo> values) {
         if (monsterListBuilder_ == null) {
-          monsterList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          monsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               monsterList_, values);
         } else {
           monsterListBuilder_.addAllMessages(values);
@@ -1976,7 +1974,7 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
        */
       public Builder clearMonsterList() {
         if (monsterListBuilder_ == null) {
-          monsterList_ = emptyList(emu.grasscutter.net.proto.InBattleMechanicusMonsterInfoOuterClass.InBattleMechanicusMonsterInfo.class);
+          monsterList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusMonsterInfoOuterClass.InBattleMechanicusMonsterInfo.class);
         } else {
           monsterListBuilder_.clear();
         }
@@ -2072,11 +2070,11 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
         return monsterListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InBattleMechanicusPlayerInfoOuterClass.InBattleMechanicusPlayerInfo> playerList_ =
-          emptyList(emu.grasscutter.net.proto.InBattleMechanicusPlayerInfoOuterClass.InBattleMechanicusPlayerInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InBattleMechanicusPlayerInfoOuterClass.InBattleMechanicusPlayerInfo> playerList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusPlayerInfoOuterClass.InBattleMechanicusPlayerInfo.class);
       private void ensurePlayerListIsMutable() {
         if (!playerList_.isModifiable()) {
-          playerList_ = makeMutableCopy(playerList_);
+          playerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(playerList_);
         }
         bitField0_ |= 0x00000080;
       }
@@ -2194,7 +2192,7 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
       public Builder addAllPlayerList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InBattleMechanicusPlayerInfoOuterClass.InBattleMechanicusPlayerInfo> values) {
         if (playerListBuilder_ == null) {
-          playerList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          playerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               playerList_, values);
         } else {
           playerListBuilder_.addAllMessages(values);
@@ -2210,7 +2208,7 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
        */
       public Builder clearPlayerList() {
         if (playerListBuilder_ == null) {
-          playerList_ = emptyList(emu.grasscutter.net.proto.InBattleMechanicusPlayerInfoOuterClass.InBattleMechanicusPlayerInfo.class);
+          playerList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusPlayerInfoOuterClass.InBattleMechanicusPlayerInfo.class);
         } else {
           playerListBuilder_.clear();
         }
@@ -2402,11 +2400,11 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo> pickCardList_ =
-          emptyList(emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo> pickCardList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo.class);
       private void ensurePickCardListIsMutable() {
         if (!pickCardList_.isModifiable()) {
-          pickCardList_ = makeMutableCopy(pickCardList_);
+          pickCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(pickCardList_);
         }
         bitField0_ |= 0x00000800;
       }
@@ -2524,7 +2522,7 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
       public Builder addAllPickCardList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo> values) {
         if (pickCardListBuilder_ == null) {
-          pickCardList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          pickCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               pickCardList_, values);
         } else {
           pickCardListBuilder_.addAllMessages(values);
@@ -2540,7 +2538,7 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
        */
       public Builder clearPickCardList() {
         if (pickCardListBuilder_ == null) {
-          pickCardList_ = emptyList(emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo.class);
+          pickCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo.class);
         } else {
           pickCardListBuilder_.clear();
         }
@@ -2636,11 +2634,11 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
         return pickCardListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo> historyCardList_ =
-          emptyList(emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo> historyCardList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo.class);
       private void ensureHistoryCardListIsMutable() {
         if (!historyCardList_.isModifiable()) {
-          historyCardList_ = makeMutableCopy(historyCardList_);
+          historyCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(historyCardList_);
         }
         bitField0_ |= 0x00001000;
       }
@@ -2758,7 +2756,7 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
       public Builder addAllHistoryCardList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo> values) {
         if (historyCardListBuilder_ == null) {
-          historyCardList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          historyCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               historyCardList_, values);
         } else {
           historyCardListBuilder_.addAllMessages(values);
@@ -2774,7 +2772,7 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
        */
       public Builder clearHistoryCardList() {
         if (historyCardListBuilder_ == null) {
-          historyCardList_ = emptyList(emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo.class);
+          historyCardList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InBattleMechanicusCardInfoOuterClass.InBattleMechanicusCardInfo.class);
         } else {
           historyCardListBuilder_.clear();
         }
@@ -2934,10 +2932,10 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList jIBGNGOLHLJ_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList jIBGNGOLHLJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureJIBGNGOLHLJIsMutable(int capacity) {
         if (!jIBGNGOLHLJ_.isModifiable()) {
-          jIBGNGOLHLJ_ = makeMutableCopy(jIBGNGOLHLJ_, capacity);
+          jIBGNGOLHLJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(jIBGNGOLHLJ_, capacity);
         }
         bitField0_ |= 0x00008000;
       }
@@ -3012,16 +3010,16 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearJIBGNGOLHLJ() {
-        jIBGNGOLHLJ_ = emptyIntList();
+        jIBGNGOLHLJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00008000);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList mILFCCADLHL_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList mILFCCADLHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureMILFCCADLHLIsMutable(int capacity) {
         if (!mILFCCADLHL_.isModifiable()) {
-          mILFCCADLHL_ = makeMutableCopy(mILFCCADLHL_, capacity);
+          mILFCCADLHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(mILFCCADLHL_, capacity);
         }
         bitField0_ |= 0x00010000;
       }
@@ -3096,7 +3094,7 @@ public final class InBattleMechanicusInfoOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearMILFCCADLHL() {
-        mILFCCADLHL_ = emptyIntList();
+        mILFCCADLHL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00010000);
         onChanged();
         return this;

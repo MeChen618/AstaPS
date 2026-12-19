@@ -100,7 +100,7 @@ public final class PotionEnterDungeonNotifyOuterClass extends com.google.protobu
       super(builder);
     }
     private PotionEnterDungeonNotify() {
-      dungeonAvatarList_ = emptyList(emu.grasscutter.net.proto.PotionDungeonAvatarOuterClass.PotionDungeonAvatar.class);
+      dungeonAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PotionDungeonAvatarOuterClass.PotionDungeonAvatar.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -167,8 +167,8 @@ public final class PotionEnterDungeonNotifyOuterClass extends com.google.protobu
     }
 
     public static final int DUNGEON_AVATAR_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PotionDungeonAvatarOuterClass.PotionDungeonAvatar> dungeonAvatarList_ =
-        emptyList(emu.grasscutter.net.proto.PotionDungeonAvatarOuterClass.PotionDungeonAvatar.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PotionDungeonAvatarOuterClass.PotionDungeonAvatar> dungeonAvatarList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PotionDungeonAvatarOuterClass.PotionDungeonAvatar.class);
     /**
      * <code>repeated .PotionDungeonAvatar dungeon_avatar_list = 5;</code>
      */
@@ -466,7 +466,7 @@ public final class PotionEnterDungeonNotifyOuterClass extends com.google.protobu
         difficultyLevel_ = 0;
         modeId_ = 0;
         if (dungeonAvatarListBuilder_ == null) {
-          dungeonAvatarList_ = emptyList(emu.grasscutter.net.proto.PotionDungeonAvatarOuterClass.PotionDungeonAvatar.class);
+          dungeonAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PotionDungeonAvatarOuterClass.PotionDungeonAvatar.class);
         } else {
           dungeonAvatarList_ = null;
           dungeonAvatarListBuilder_.clear();
@@ -527,7 +527,7 @@ public final class PotionEnterDungeonNotifyOuterClass extends com.google.protobu
           dungeonAvatarList_.makeImmutable();
           result.dungeonAvatarList_ = dungeonAvatarList_;
         } else {
-          result.dungeonAvatarList_ = dungeonAvatarListBuilder_.buildProtobufList();
+          result.dungeonAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dungeonAvatarListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -788,11 +788,11 @@ public final class PotionEnterDungeonNotifyOuterClass extends com.google.protobu
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PotionDungeonAvatarOuterClass.PotionDungeonAvatar> dungeonAvatarList_ =
-          emptyList(emu.grasscutter.net.proto.PotionDungeonAvatarOuterClass.PotionDungeonAvatar.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PotionDungeonAvatarOuterClass.PotionDungeonAvatar> dungeonAvatarList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PotionDungeonAvatarOuterClass.PotionDungeonAvatar.class);
       private void ensureDungeonAvatarListIsMutable() {
         if (!dungeonAvatarList_.isModifiable()) {
-          dungeonAvatarList_ = makeMutableCopy(dungeonAvatarList_);
+          dungeonAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dungeonAvatarList_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -910,7 +910,7 @@ public final class PotionEnterDungeonNotifyOuterClass extends com.google.protobu
       public Builder addAllDungeonAvatarList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PotionDungeonAvatarOuterClass.PotionDungeonAvatar> values) {
         if (dungeonAvatarListBuilder_ == null) {
-          dungeonAvatarList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dungeonAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dungeonAvatarList_, values);
         } else {
           dungeonAvatarListBuilder_.addAllMessages(values);
@@ -926,7 +926,7 @@ public final class PotionEnterDungeonNotifyOuterClass extends com.google.protobu
        */
       public Builder clearDungeonAvatarList() {
         if (dungeonAvatarListBuilder_ == null) {
-          dungeonAvatarList_ = emptyList(emu.grasscutter.net.proto.PotionDungeonAvatarOuterClass.PotionDungeonAvatar.class);
+          dungeonAvatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PotionDungeonAvatarOuterClass.PotionDungeonAvatar.class);
         } else {
           dungeonAvatarListBuilder_.clear();
         }

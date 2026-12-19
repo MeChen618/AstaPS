@@ -111,8 +111,8 @@ public final class BeyondHandbookTaskOuterClass extends com.google.protobuf.Gene
     }
     private BeyondHandbookTask() {
       status_ = 0;
-      watcherInfoList_ = emptyList(emu.grasscutter.net.proto.BeyondHandbookWatcherInfo._BeyondHandbookWatcherInfo.class);
-      FinishedWatcherIdList_ = emptyIntList();
+      watcherInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondHandbookWatcherInfo._BeyondHandbookWatcherInfo.class);
+      FinishedWatcherIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -164,8 +164,8 @@ public final class BeyondHandbookTaskOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int WATCHER_INFO_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondHandbookWatcherInfo._BeyondHandbookWatcherInfo> watcherInfoList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondHandbookWatcherInfo._BeyondHandbookWatcherInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondHandbookWatcherInfo._BeyondHandbookWatcherInfo> watcherInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondHandbookWatcherInfo._BeyondHandbookWatcherInfo.class);
     /**
      * <code>repeated ._BeyondHandbookWatcherInfo watcher_info_list = 3;</code>
      */
@@ -215,9 +215,8 @@ public final class BeyondHandbookTaskOuterClass extends com.google.protobuf.Gene
     }
 
     public static final int _FINISHED_WATCHER_ID_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList FinishedWatcherIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList FinishedWatcherIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 _finished_watcher_id_list = 4;</code>
      * @return A list containing the finishedWatcherIdList.
@@ -496,13 +495,13 @@ public final class BeyondHandbookTaskOuterClass extends com.google.protobuf.Gene
         taskId_ = 0;
         status_ = 0;
         if (watcherInfoListBuilder_ == null) {
-          watcherInfoList_ = emptyList(emu.grasscutter.net.proto.BeyondHandbookWatcherInfo._BeyondHandbookWatcherInfo.class);
+          watcherInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondHandbookWatcherInfo._BeyondHandbookWatcherInfo.class);
         } else {
           watcherInfoList_ = null;
           watcherInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);;
-        FinishedWatcherIdList_ = emptyIntList();
+        FinishedWatcherIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -550,7 +549,7 @@ public final class BeyondHandbookTaskOuterClass extends com.google.protobuf.Gene
           watcherInfoList_.makeImmutable();
           result.watcherInfoList_ = watcherInfoList_;
         } else {
-          result.watcherInfoList_ = watcherInfoListBuilder_.buildProtobufList();
+          result.watcherInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(watcherInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -783,11 +782,11 @@ public final class BeyondHandbookTaskOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondHandbookWatcherInfo._BeyondHandbookWatcherInfo> watcherInfoList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondHandbookWatcherInfo._BeyondHandbookWatcherInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondHandbookWatcherInfo._BeyondHandbookWatcherInfo> watcherInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondHandbookWatcherInfo._BeyondHandbookWatcherInfo.class);
       private void ensureWatcherInfoListIsMutable() {
         if (!watcherInfoList_.isModifiable()) {
-          watcherInfoList_ = makeMutableCopy(watcherInfoList_);
+          watcherInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(watcherInfoList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -905,7 +904,7 @@ public final class BeyondHandbookTaskOuterClass extends com.google.protobuf.Gene
       public Builder addAllWatcherInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondHandbookWatcherInfo._BeyondHandbookWatcherInfo> values) {
         if (watcherInfoListBuilder_ == null) {
-          watcherInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          watcherInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               watcherInfoList_, values);
         } else {
           watcherInfoListBuilder_.addAllMessages(values);
@@ -921,7 +920,7 @@ public final class BeyondHandbookTaskOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearWatcherInfoList() {
         if (watcherInfoListBuilder_ == null) {
-          watcherInfoList_ = emptyList(emu.grasscutter.net.proto.BeyondHandbookWatcherInfo._BeyondHandbookWatcherInfo.class);
+          watcherInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondHandbookWatcherInfo._BeyondHandbookWatcherInfo.class);
         } else {
           watcherInfoListBuilder_.clear();
         }
@@ -1017,10 +1016,10 @@ public final class BeyondHandbookTaskOuterClass extends com.google.protobuf.Gene
         return watcherInfoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList FinishedWatcherIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList FinishedWatcherIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFinishedWatcherIdListIsMutable(int capacity) {
         if (!FinishedWatcherIdList_.isModifiable()) {
-          FinishedWatcherIdList_ = makeMutableCopy(FinishedWatcherIdList_, capacity);
+          FinishedWatcherIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(FinishedWatcherIdList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1095,7 +1094,7 @@ public final class BeyondHandbookTaskOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearFinishedWatcherIdList() {
-        FinishedWatcherIdList_ = emptyIntList();
+        FinishedWatcherIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

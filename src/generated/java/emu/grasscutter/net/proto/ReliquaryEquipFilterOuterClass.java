@@ -81,7 +81,7 @@ public final class ReliquaryEquipFilterOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private ReliquaryEquipFilter() {
-      affixList_ = emptyIntList();
+      affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -104,9 +104,8 @@ public final class ReliquaryEquipFilterOuterClass extends com.google.protobuf.Ge
 
     private int bitField0_;
     public static final int AFFIX_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList affixList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList affixList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 affix_list = 5;</code>
      * @return A list containing the affixList.
@@ -389,7 +388,7 @@ public final class ReliquaryEquipFilterOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        affixList_ = emptyIntList();
+        affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         equipType_ = 0;
         mainAffixId_ = 0;
         return this;
@@ -538,10 +537,10 @@ public final class ReliquaryEquipFilterOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList affixList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureAffixListIsMutable(int capacity) {
         if (!affixList_.isModifiable()) {
-          affixList_ = makeMutableCopy(affixList_, capacity);
+          affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(affixList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -616,7 +615,7 @@ public final class ReliquaryEquipFilterOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearAffixList() {
-        affixList_ = emptyIntList();
+        affixList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

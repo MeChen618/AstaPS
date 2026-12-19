@@ -123,8 +123,8 @@ public final class BartenderCompleteOrderReqOuterClass extends com.google.protob
       super(builder);
     }
     private BartenderCompleteOrderReq() {
-      itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
-      optionalOrderList_ = emptyIntList();
+      itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      optionalOrderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -147,8 +147,8 @@ public final class BartenderCompleteOrderReqOuterClass extends com.google.protob
 
     private int bitField0_;
     public static final int ITEM_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam item_list = 1;</code>
      */
@@ -220,9 +220,8 @@ public final class BartenderCompleteOrderReqOuterClass extends com.google.protob
     }
 
     public static final int OPTIONAL_ORDER_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList optionalOrderList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList optionalOrderList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 optional_order_list = 4;</code>
      * @return A list containing the optionalOrderList.
@@ -567,7 +566,7 @@ public final class BartenderCompleteOrderReqOuterClass extends com.google.protob
         super.clear();
         bitField0_ = 0;
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemList_ = null;
           itemListBuilder_.clear();
@@ -575,7 +574,7 @@ public final class BartenderCompleteOrderReqOuterClass extends com.google.protob
         bitField0_ = (bitField0_ & ~0x00000001);;
         eOHAGNGGFJN_ = 0;
         questId_ = 0;
-        optionalOrderList_ = emptyIntList();
+        optionalOrderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         qteCount_ = 0;
         gOKKDHJDHHF_ = 0;
         isViewFormula_ = false;
@@ -618,7 +617,7 @@ public final class BartenderCompleteOrderReqOuterClass extends com.google.protob
           itemList_.makeImmutable();
           result.itemList_ = itemList_;
         } else {
-          result.itemList_ = itemListBuilder_.buildProtobufList();
+          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -811,11 +810,11 @@ public final class BartenderCompleteOrderReqOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureItemListIsMutable() {
         if (!itemList_.isModifiable()) {
-          itemList_ = makeMutableCopy(itemList_);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(itemList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -933,7 +932,7 @@ public final class BartenderCompleteOrderReqOuterClass extends com.google.protob
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (itemListBuilder_ == null) {
-          itemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               itemList_, values);
         } else {
           itemListBuilder_.addAllMessages(values);
@@ -949,7 +948,7 @@ public final class BartenderCompleteOrderReqOuterClass extends com.google.protob
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemListBuilder_.clear();
         }
@@ -1109,10 +1108,10 @@ public final class BartenderCompleteOrderReqOuterClass extends com.google.protob
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList optionalOrderList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList optionalOrderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureOptionalOrderListIsMutable(int capacity) {
         if (!optionalOrderList_.isModifiable()) {
-          optionalOrderList_ = makeMutableCopy(optionalOrderList_, capacity);
+          optionalOrderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(optionalOrderList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1187,7 +1186,7 @@ public final class BartenderCompleteOrderReqOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearOptionalOrderList() {
-        optionalOrderList_ = emptyIntList();
+        optionalOrderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

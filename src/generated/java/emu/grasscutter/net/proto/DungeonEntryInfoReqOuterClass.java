@@ -98,7 +98,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private DungeonEntryInfoReq() {
-      scenePointIdList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      scenePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -154,8 +154,8 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
     }
 
     public static final int SCENE_POINT_ID_LIST_FIELD_NUMBER = 13;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> scenePointIdList_ =
-        emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> scenePointIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     /**
      * <code>repeated .Uint32Pair scene_point_id_list = 13;</code>
      */
@@ -446,7 +446,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         isFromMap_ = false;
         sceneId_ = 0;
         if (scenePointIdListBuilder_ == null) {
-          scenePointIdList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          scenePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           scenePointIdList_ = null;
           scenePointIdListBuilder_.clear();
@@ -503,7 +503,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
           scenePointIdList_.makeImmutable();
           result.scenePointIdList_ = scenePointIdList_;
         } else {
-          result.scenePointIdList_ = scenePointIdListBuilder_.buildProtobufList();
+          result.scenePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(scenePointIdListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -724,11 +724,11 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> scenePointIdList_ =
-          emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> scenePointIdList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       private void ensureScenePointIdListIsMutable() {
         if (!scenePointIdList_.isModifiable()) {
-          scenePointIdList_ = makeMutableCopy(scenePointIdList_);
+          scenePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(scenePointIdList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -846,7 +846,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
       public Builder addAllScenePointIdList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
         if (scenePointIdListBuilder_ == null) {
-          scenePointIdList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          scenePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               scenePointIdList_, values);
         } else {
           scenePointIdListBuilder_.addAllMessages(values);
@@ -862,7 +862,7 @@ public final class DungeonEntryInfoReqOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearScenePointIdList() {
         if (scenePointIdListBuilder_ == null) {
-          scenePointIdList_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          scenePointIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           scenePointIdListBuilder_.clear();
         }

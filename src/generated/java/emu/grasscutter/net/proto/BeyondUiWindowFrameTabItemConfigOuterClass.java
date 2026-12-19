@@ -966,9 +966,9 @@ public final class BeyondUiWindowFrameTabItemConfigOuterClass extends com.google
         super(builder);
       }
       private ValueEditData() {
-        kAJHGJHFNJN_ = emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
-        nHHNDFENLPC_ = emptyIntList();
-        cNBMNGDIKKK_ = emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
+        kAJHGJHFNJN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
+        nHHNDFENLPC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        cNBMNGDIKKK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
@@ -991,8 +991,8 @@ public final class BeyondUiWindowFrameTabItemConfigOuterClass extends com.google
 
       private int bitField0_;
       public static final int KAJHGJHFNJN_FIELD_NUMBER = 1;
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN> kAJHGJHFNJN_ =
-          emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN> kAJHGJHFNJN_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
       /**
        * <code>repeated .LIONJFINMPN KAJHGJHFNJN = 1;</code>
        */
@@ -1042,9 +1042,8 @@ public final class BeyondUiWindowFrameTabItemConfigOuterClass extends com.google
       }
 
       public static final int NHHNDFENLPC_FIELD_NUMBER = 2;
-      @SuppressWarnings("serial")
-      private com.google.protobuf.Internal.IntList nHHNDFENLPC_ =
-          emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList nHHNDFENLPC_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       /**
        * <code>repeated uint32 NHHNDFENLPC = 2;</code>
        * @return A list containing the nHHNDFENLPC.
@@ -1072,8 +1071,8 @@ public final class BeyondUiWindowFrameTabItemConfigOuterClass extends com.google
       private int nHHNDFENLPCMemoizedSerializedSize = -1;
 
       public static final int CNBMNGDIKKK_FIELD_NUMBER = 3;
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN> cNBMNGDIKKK_ =
-          emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN> cNBMNGDIKKK_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
       /**
        * <code>repeated .LIONJFINMPN CNBMNGDIKKK = 3;</code>
        */
@@ -1367,15 +1366,15 @@ public final class BeyondUiWindowFrameTabItemConfigOuterClass extends com.google
           super.clear();
           bitField0_ = 0;
           if (kAJHGJHFNJNBuilder_ == null) {
-            kAJHGJHFNJN_ = emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
+            kAJHGJHFNJN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
           } else {
             kAJHGJHFNJN_ = null;
             kAJHGJHFNJNBuilder_.clear();
           }
           bitField0_ = (bitField0_ & ~0x00000001);;
-          nHHNDFENLPC_ = emptyIntList();
+          nHHNDFENLPC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
           if (cNBMNGDIKKKBuilder_ == null) {
-            cNBMNGDIKKK_ = emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
+            cNBMNGDIKKK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
           } else {
             cNBMNGDIKKK_ = null;
             cNBMNGDIKKKBuilder_.clear();
@@ -1420,7 +1419,7 @@ public final class BeyondUiWindowFrameTabItemConfigOuterClass extends com.google
             kAJHGJHFNJN_.makeImmutable();
             result.kAJHGJHFNJN_ = kAJHGJHFNJN_;
           } else {
-            result.kAJHGJHFNJN_ = kAJHGJHFNJNBuilder_.buildProtobufList();
+            result.kAJHGJHFNJN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(kAJHGJHFNJNBuilder_.buildProtobufList());
           }
           }
           if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -1432,7 +1431,7 @@ public final class BeyondUiWindowFrameTabItemConfigOuterClass extends com.google
             cNBMNGDIKKK_.makeImmutable();
             result.cNBMNGDIKKK_ = cNBMNGDIKKK_;
           } else {
-            result.cNBMNGDIKKK_ = cNBMNGDIKKKBuilder_.buildProtobufList();
+            result.cNBMNGDIKKK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(cNBMNGDIKKKBuilder_.buildProtobufList());
           }
           }
           result.bitField0_ |= to_bitField0_;
@@ -1603,11 +1602,11 @@ public final class BeyondUiWindowFrameTabItemConfigOuterClass extends com.google
         }
         private int bitField0_;
 
-        private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN> kAJHGJHFNJN_ =
-            emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
+        private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN> kAJHGJHFNJN_ =
+            emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
         private void ensureKAJHGJHFNJNIsMutable() {
           if (!kAJHGJHFNJN_.isModifiable()) {
-            kAJHGJHFNJN_ = makeMutableCopy(kAJHGJHFNJN_);
+            kAJHGJHFNJN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(kAJHGJHFNJN_);
           }
           bitField0_ |= 0x00000001;
         }
@@ -1725,7 +1724,7 @@ public final class BeyondUiWindowFrameTabItemConfigOuterClass extends com.google
         public Builder addAllKAJHGJHFNJN(
             java.lang.Iterable<? extends emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN> values) {
           if (kAJHGJHFNJNBuilder_ == null) {
-            kAJHGJHFNJN_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+            kAJHGJHFNJN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
                 kAJHGJHFNJN_, values);
           } else {
             kAJHGJHFNJNBuilder_.addAllMessages(values);
@@ -1741,7 +1740,7 @@ public final class BeyondUiWindowFrameTabItemConfigOuterClass extends com.google
          */
         public Builder clearKAJHGJHFNJN() {
           if (kAJHGJHFNJNBuilder_ == null) {
-            kAJHGJHFNJN_ = emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
+            kAJHGJHFNJN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
           } else {
             kAJHGJHFNJNBuilder_.clear();
           }
@@ -1837,10 +1836,10 @@ public final class BeyondUiWindowFrameTabItemConfigOuterClass extends com.google
           return kAJHGJHFNJNBuilder_;
         }
 
-        private com.google.protobuf.Internal.IntList nHHNDFENLPC_ = emptyIntList();
+        private emu.grasscutter.tools.protocol.SerializableIntList nHHNDFENLPC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         private void ensureNHHNDFENLPCIsMutable(int capacity) {
           if (!nHHNDFENLPC_.isModifiable()) {
-            nHHNDFENLPC_ = makeMutableCopy(nHHNDFENLPC_, capacity);
+            nHHNDFENLPC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nHHNDFENLPC_, capacity);
           }
           bitField0_ |= 0x00000002;
         }
@@ -1915,17 +1914,17 @@ public final class BeyondUiWindowFrameTabItemConfigOuterClass extends com.google
          * @return This builder for chaining.
          */
         public Builder clearNHHNDFENLPC() {
-          nHHNDFENLPC_ = emptyIntList();
+          nHHNDFENLPC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
           bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
           return this;
         }
 
-        private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN> cNBMNGDIKKK_ =
-            emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
+        private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN> cNBMNGDIKKK_ =
+            emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
         private void ensureCNBMNGDIKKKIsMutable() {
           if (!cNBMNGDIKKK_.isModifiable()) {
-            cNBMNGDIKKK_ = makeMutableCopy(cNBMNGDIKKK_);
+            cNBMNGDIKKK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cNBMNGDIKKK_);
           }
           bitField0_ |= 0x00000004;
         }
@@ -2043,7 +2042,7 @@ public final class BeyondUiWindowFrameTabItemConfigOuterClass extends com.google
         public Builder addAllCNBMNGDIKKK(
             java.lang.Iterable<? extends emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN> values) {
           if (cNBMNGDIKKKBuilder_ == null) {
-            cNBMNGDIKKK_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+            cNBMNGDIKKK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
                 cNBMNGDIKKK_, values);
           } else {
             cNBMNGDIKKKBuilder_.addAllMessages(values);
@@ -2059,7 +2058,7 @@ public final class BeyondUiWindowFrameTabItemConfigOuterClass extends com.google
          */
         public Builder clearCNBMNGDIKKK() {
           if (cNBMNGDIKKKBuilder_ == null) {
-            cNBMNGDIKKK_ = emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
+            cNBMNGDIKKK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LIONJFINMPNOuterClass.LIONJFINMPN.class);
           } else {
             cNBMNGDIKKKBuilder_.clear();
           }

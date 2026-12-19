@@ -93,8 +93,8 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
       super(builder);
     }
     private NameplateComp() {
-      jBMNAEGHBMF_ = emptyIntList();
-      gJDAFMEEKOO_ = emptyList(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class);
+      jBMNAEGHBMF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      gJDAFMEEKOO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -117,9 +117,8 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
 
     private int bitField0_;
     public static final int JBMNAEGHBMF_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList jBMNAEGHBMF_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList jBMNAEGHBMF_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 JBMNAEGHBMF = 1;</code>
      * @return A list containing the jBMNAEGHBMF.
@@ -147,8 +146,8 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
     private int jBMNAEGHBMFMemoizedSerializedSize = -1;
 
     public static final int GJDAFMEEKOO_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CurrentPhase._CurrentPhase> gJDAFMEEKOO_ =
-        emptyList(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CurrentPhase._CurrentPhase> gJDAFMEEKOO_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class);
     /**
      * <code>repeated ._CurrentPhase GJDAFMEEKOO = 2;</code>
      */
@@ -425,9 +424,9 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        jBMNAEGHBMF_ = emptyIntList();
+        jBMNAEGHBMF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (gJDAFMEEKOOBuilder_ == null) {
-          gJDAFMEEKOO_ = emptyList(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class);
+          gJDAFMEEKOO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class);
         } else {
           gJDAFMEEKOO_ = null;
           gJDAFMEEKOOBuilder_.clear();
@@ -476,7 +475,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
           gJDAFMEEKOO_.makeImmutable();
           result.gJDAFMEEKOO_ = gJDAFMEEKOO_;
         } else {
-          result.gJDAFMEEKOO_ = gJDAFMEEKOOBuilder_.buildProtobufList();
+          result.gJDAFMEEKOO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(gJDAFMEEKOOBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -605,10 +604,10 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList jBMNAEGHBMF_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList jBMNAEGHBMF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureJBMNAEGHBMFIsMutable(int capacity) {
         if (!jBMNAEGHBMF_.isModifiable()) {
-          jBMNAEGHBMF_ = makeMutableCopy(jBMNAEGHBMF_, capacity);
+          jBMNAEGHBMF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(jBMNAEGHBMF_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -683,17 +682,17 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
        * @return This builder for chaining.
        */
       public Builder clearJBMNAEGHBMF() {
-        jBMNAEGHBMF_ = emptyIntList();
+        jBMNAEGHBMF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.CurrentPhase._CurrentPhase> gJDAFMEEKOO_ =
-          emptyList(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.CurrentPhase._CurrentPhase> gJDAFMEEKOO_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class);
       private void ensureGJDAFMEEKOOIsMutable() {
         if (!gJDAFMEEKOO_.isModifiable()) {
-          gJDAFMEEKOO_ = makeMutableCopy(gJDAFMEEKOO_);
+          gJDAFMEEKOO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gJDAFMEEKOO_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -811,7 +810,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
       public Builder addAllGJDAFMEEKOO(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CurrentPhase._CurrentPhase> values) {
         if (gJDAFMEEKOOBuilder_ == null) {
-          gJDAFMEEKOO_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          gJDAFMEEKOO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               gJDAFMEEKOO_, values);
         } else {
           gJDAFMEEKOOBuilder_.addAllMessages(values);
@@ -827,7 +826,7 @@ public final class NameplateCompOuterClass extends com.google.protobuf.Generated
        */
       public Builder clearGJDAFMEEKOO() {
         if (gJDAFMEEKOOBuilder_ == null) {
-          gJDAFMEEKOO_ = emptyList(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class);
+          gJDAFMEEKOO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class);
         } else {
           gJDAFMEEKOOBuilder_.clear();
         }

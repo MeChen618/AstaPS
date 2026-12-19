@@ -92,8 +92,8 @@ public final class LGFGPANDPCLOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private LGFGPANDPCL() {
-      nHEDELLFIIK_ = emptyIntList();
-      cOLBDFKBLDH_ = emptyIntList();
+      nHEDELLFIIK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      cOLBDFKBLDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,9 +116,8 @@ public final class LGFGPANDPCLOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int NHEDELLFIIK_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList nHEDELLFIIK_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList nHEDELLFIIK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 NHEDELLFIIK = 10;</code>
      * @return A list containing the nHEDELLFIIK.
@@ -146,9 +145,8 @@ public final class LGFGPANDPCLOuterClass extends com.google.protobuf.GeneratedFi
     private int nHEDELLFIIKMemoizedSerializedSize = -1;
 
     public static final int COLBDFKBLDH_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cOLBDFKBLDH_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList cOLBDFKBLDH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 COLBDFKBLDH = 11;</code>
      * @return A list containing the cOLBDFKBLDH.
@@ -436,8 +434,8 @@ public final class LGFGPANDPCLOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        nHEDELLFIIK_ = emptyIntList();
-        cOLBDFKBLDH_ = emptyIntList();
+        nHEDELLFIIK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        cOLBDFKBLDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         uid_ = 0;
         return this;
       }
@@ -605,10 +603,10 @@ public final class LGFGPANDPCLOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList nHEDELLFIIK_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList nHEDELLFIIK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureNHEDELLFIIKIsMutable(int capacity) {
         if (!nHEDELLFIIK_.isModifiable()) {
-          nHEDELLFIIK_ = makeMutableCopy(nHEDELLFIIK_, capacity);
+          nHEDELLFIIK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(nHEDELLFIIK_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -683,16 +681,16 @@ public final class LGFGPANDPCLOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearNHEDELLFIIK() {
-        nHEDELLFIIK_ = emptyIntList();
+        nHEDELLFIIK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList cOLBDFKBLDH_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList cOLBDFKBLDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCOLBDFKBLDHIsMutable(int capacity) {
         if (!cOLBDFKBLDH_.isModifiable()) {
-          cOLBDFKBLDH_ = makeMutableCopy(cOLBDFKBLDH_, capacity);
+          cOLBDFKBLDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cOLBDFKBLDH_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -767,7 +765,7 @@ public final class LGFGPANDPCLOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearCOLBDFKBLDH() {
-        cOLBDFKBLDH_ = emptyIntList();
+        cOLBDFKBLDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

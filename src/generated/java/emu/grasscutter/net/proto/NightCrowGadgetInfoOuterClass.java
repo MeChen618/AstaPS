@@ -69,7 +69,7 @@ public final class NightCrowGadgetInfoOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private NightCrowGadgetInfo() {
-      argumentList_ = emptyIntList();
+      argumentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -92,9 +92,8 @@ public final class NightCrowGadgetInfoOuterClass extends com.google.protobuf.Gen
 
     private int bitField0_;
     public static final int ARGUMENT_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList argumentList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList argumentList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 argument_list = 1;</code>
      * @return A list containing the argumentList.
@@ -333,7 +332,7 @@ public final class NightCrowGadgetInfoOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        argumentList_ = emptyIntList();
+        argumentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -456,10 +455,10 @@ public final class NightCrowGadgetInfoOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList argumentList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList argumentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureArgumentListIsMutable(int capacity) {
         if (!argumentList_.isModifiable()) {
-          argumentList_ = makeMutableCopy(argumentList_, capacity);
+          argumentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(argumentList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -534,7 +533,7 @@ public final class NightCrowGadgetInfoOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearArgumentList() {
-        argumentList_ = emptyIntList();
+        argumentList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

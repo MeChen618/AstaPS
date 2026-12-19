@@ -100,8 +100,8 @@ public final class AttackResultCreateCountOuterClass extends com.google.protobuf
       super(builder);
     }
     private AttackResultCreateCount() {
-      eNPGDICKPLM_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
-      lMFPNENOCGH_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      eNPGDICKPLM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      lMFPNENOCGH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -124,8 +124,8 @@ public final class AttackResultCreateCountOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int ENPGDICKPLM_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> eNPGDICKPLM_ =
-        emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> eNPGDICKPLM_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     /**
      * <code>repeated .Uint32Pair ENPGDICKPLM = 12;</code>
      */
@@ -175,8 +175,8 @@ public final class AttackResultCreateCountOuterClass extends com.google.protobuf
     }
 
     public static final int LMFPNENOCGH_FIELD_NUMBER = 14;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> lMFPNENOCGH_ =
-        emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> lMFPNENOCGH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
     /**
      * <code>repeated .Uint32Pair LMFPNENOCGH = 14;</code>
      */
@@ -442,14 +442,14 @@ public final class AttackResultCreateCountOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         if (eNPGDICKPLMBuilder_ == null) {
-          eNPGDICKPLM_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          eNPGDICKPLM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           eNPGDICKPLM_ = null;
           eNPGDICKPLMBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         if (lMFPNENOCGHBuilder_ == null) {
-          lMFPNENOCGH_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          lMFPNENOCGH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           lMFPNENOCGH_ = null;
           lMFPNENOCGHBuilder_.clear();
@@ -494,7 +494,7 @@ public final class AttackResultCreateCountOuterClass extends com.google.protobuf
           eNPGDICKPLM_.makeImmutable();
           result.eNPGDICKPLM_ = eNPGDICKPLM_;
         } else {
-          result.eNPGDICKPLM_ = eNPGDICKPLMBuilder_.buildProtobufList();
+          result.eNPGDICKPLM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eNPGDICKPLMBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -502,7 +502,7 @@ public final class AttackResultCreateCountOuterClass extends com.google.protobuf
           lMFPNENOCGH_.makeImmutable();
           result.lMFPNENOCGH_ = lMFPNENOCGH_;
         } else {
-          result.lMFPNENOCGH_ = lMFPNENOCGHBuilder_.buildProtobufList();
+          result.lMFPNENOCGH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lMFPNENOCGHBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -645,11 +645,11 @@ public final class AttackResultCreateCountOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> eNPGDICKPLM_ =
-          emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> eNPGDICKPLM_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       private void ensureENPGDICKPLMIsMutable() {
         if (!eNPGDICKPLM_.isModifiable()) {
-          eNPGDICKPLM_ = makeMutableCopy(eNPGDICKPLM_);
+          eNPGDICKPLM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eNPGDICKPLM_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -767,7 +767,7 @@ public final class AttackResultCreateCountOuterClass extends com.google.protobuf
       public Builder addAllENPGDICKPLM(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
         if (eNPGDICKPLMBuilder_ == null) {
-          eNPGDICKPLM_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          eNPGDICKPLM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               eNPGDICKPLM_, values);
         } else {
           eNPGDICKPLMBuilder_.addAllMessages(values);
@@ -783,7 +783,7 @@ public final class AttackResultCreateCountOuterClass extends com.google.protobuf
        */
       public Builder clearENPGDICKPLM() {
         if (eNPGDICKPLMBuilder_ == null) {
-          eNPGDICKPLM_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          eNPGDICKPLM_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           eNPGDICKPLMBuilder_.clear();
         }
@@ -879,11 +879,11 @@ public final class AttackResultCreateCountOuterClass extends com.google.protobuf
         return eNPGDICKPLMBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> lMFPNENOCGH_ =
-          emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> lMFPNENOCGH_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
       private void ensureLMFPNENOCGHIsMutable() {
         if (!lMFPNENOCGH_.isModifiable()) {
-          lMFPNENOCGH_ = makeMutableCopy(lMFPNENOCGH_);
+          lMFPNENOCGH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lMFPNENOCGH_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1001,7 +1001,7 @@ public final class AttackResultCreateCountOuterClass extends com.google.protobuf
       public Builder addAllLMFPNENOCGH(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
         if (lMFPNENOCGHBuilder_ == null) {
-          lMFPNENOCGH_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          lMFPNENOCGH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               lMFPNENOCGH_, values);
         } else {
           lMFPNENOCGHBuilder_.addAllMessages(values);
@@ -1017,7 +1017,7 @@ public final class AttackResultCreateCountOuterClass extends com.google.protobuf
        */
       public Builder clearLMFPNENOCGH() {
         if (lMFPNENOCGHBuilder_ == null) {
-          lMFPNENOCGH_ = emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
+          lMFPNENOCGH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.class);
         } else {
           lMFPNENOCGHBuilder_.clear();
         }

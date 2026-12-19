@@ -90,8 +90,8 @@ public final class CraftingAvatarDataNotifyOuterClass extends com.google.protobu
       super(builder);
     }
     private CraftingAvatarDataNotify() {
-      gFDHMHNAKFB_ = emptyIntList();
-      gDIFHGEMKGP_ = emptyIntList();
+      gFDHMHNAKFB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      gDIFHGEMKGP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -114,9 +114,8 @@ public final class CraftingAvatarDataNotifyOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int GFDHMHNAKFB_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gFDHMHNAKFB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gFDHMHNAKFB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 GFDHMHNAKFB = 2;</code>
      * @return A list containing the gFDHMHNAKFB.
@@ -144,9 +143,8 @@ public final class CraftingAvatarDataNotifyOuterClass extends com.google.protobu
     private int gFDHMHNAKFBMemoizedSerializedSize = -1;
 
     public static final int GDIFHGEMKGP_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gDIFHGEMKGP_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList gDIFHGEMKGP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 GDIFHGEMKGP = 5;</code>
      * @return A list containing the gDIFHGEMKGP.
@@ -416,8 +414,8 @@ public final class CraftingAvatarDataNotifyOuterClass extends com.google.protobu
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        gFDHMHNAKFB_ = emptyIntList();
-        gDIFHGEMKGP_ = emptyIntList();
+        gFDHMHNAKFB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        gDIFHGEMKGP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -572,10 +570,10 @@ public final class CraftingAvatarDataNotifyOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList gFDHMHNAKFB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gFDHMHNAKFB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGFDHMHNAKFBIsMutable(int capacity) {
         if (!gFDHMHNAKFB_.isModifiable()) {
-          gFDHMHNAKFB_ = makeMutableCopy(gFDHMHNAKFB_, capacity);
+          gFDHMHNAKFB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gFDHMHNAKFB_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -650,16 +648,16 @@ public final class CraftingAvatarDataNotifyOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearGFDHMHNAKFB() {
-        gFDHMHNAKFB_ = emptyIntList();
+        gFDHMHNAKFB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList gDIFHGEMKGP_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList gDIFHGEMKGP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureGDIFHGEMKGPIsMutable(int capacity) {
         if (!gDIFHGEMKGP_.isModifiable()) {
-          gDIFHGEMKGP_ = makeMutableCopy(gDIFHGEMKGP_, capacity);
+          gDIFHGEMKGP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(gDIFHGEMKGP_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -734,7 +732,7 @@ public final class CraftingAvatarDataNotifyOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearGDIFHGEMKGP() {
-        gDIFHGEMKGP_ = emptyIntList();
+        gDIFHGEMKGP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

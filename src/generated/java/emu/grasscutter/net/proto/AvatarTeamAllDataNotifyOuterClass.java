@@ -130,8 +130,8 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue);
       super(builder);
     }
     private AvatarTeamAllDataNotify() {
-      backupAvatarTeamOrderList_ = emptyIntList();
-      tempAvatarGuidList_ = emptyLongList();
+      backupAvatarTeamOrderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      tempAvatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -177,9 +177,8 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue);
     }
 
     public static final int BACKUP_AVATAR_TEAM_ORDER_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList backupAvatarTeamOrderList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList backupAvatarTeamOrderList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 backup_avatar_team_order_list = 6;</code>
      * @return A list containing the backupAvatarTeamOrderList.
@@ -287,9 +286,8 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
     }
 
     public static final int TEMP_AVATAR_GUID_LIST_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList tempAvatarGuidList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList tempAvatarGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 temp_avatar_guid_list = 9;</code>
      * @return A list containing the tempAvatarGuidList.
@@ -619,9 +617,9 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         super.clear();
         bitField0_ = 0;
         curAvatarTeamId_ = 0;
-        backupAvatarTeamOrderList_ = emptyIntList();
+        backupAvatarTeamOrderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         internalGetMutableAvatarTeamMap().clear();
-        tempAvatarGuidList_ = emptyLongList();
+        tempAvatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         return this;
       }
 
@@ -837,10 +835,10 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList backupAvatarTeamOrderList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList backupAvatarTeamOrderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureBackupAvatarTeamOrderListIsMutable(int capacity) {
         if (!backupAvatarTeamOrderList_.isModifiable()) {
-          backupAvatarTeamOrderList_ = makeMutableCopy(backupAvatarTeamOrderList_, capacity);
+          backupAvatarTeamOrderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(backupAvatarTeamOrderList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -915,7 +913,7 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
        * @return This builder for chaining.
        */
       public Builder clearBackupAvatarTeamOrderList() {
-        backupAvatarTeamOrderList_ = emptyIntList();
+        backupAvatarTeamOrderList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -1076,10 +1074,10 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         return (emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam.Builder) entry;
       }
 
-      private com.google.protobuf.Internal.LongList tempAvatarGuidList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList tempAvatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureTempAvatarGuidListIsMutable(int capacity) {
         if (!tempAvatarGuidList_.isModifiable()) {
-          tempAvatarGuidList_ = makeMutableCopy(tempAvatarGuidList_, capacity);
+          tempAvatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(tempAvatarGuidList_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1154,7 +1152,7 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
        * @return This builder for chaining.
        */
       public Builder clearTempAvatarGuidList() {
-        tempAvatarGuidList_ = emptyLongList();
+        tempAvatarGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;

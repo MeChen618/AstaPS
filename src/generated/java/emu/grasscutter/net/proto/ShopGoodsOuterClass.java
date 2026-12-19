@@ -304,11 +304,11 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       super(builder);
     }
     private ShopGoods() {
-      costItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
-      preGoodsIdList_ = emptyIntList();
-      cDBEANABFEB_ = emptyIntList();
-      discountInfoList_ = emptyList(emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo.class);
-      jJNALPADFAB_ = emptyIntList();
+      costItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      preGoodsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      cDBEANABFEB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      discountInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo.class);
+      jJNALPADFAB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -331,8 +331,8 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
 
     private int bitField0_;
     public static final int COST_ITEM_LIST_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> costItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> costItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam cost_item_list = 1;</code>
      */
@@ -515,9 +515,8 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
     }
 
     public static final int PRE_GOODS_ID_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList preGoodsIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList preGoodsIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 pre_goods_id_list = 12;</code>
      * @return A list containing the preGoodsIdList.
@@ -633,9 +632,8 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
     }
 
     public static final int CDBEANABFEB_FIELD_NUMBER = 706;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cDBEANABFEB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList cDBEANABFEB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 CDBEANABFEB = 706;</code>
      * @return A list containing the cDBEANABFEB.
@@ -696,8 +694,8 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
     }
 
     public static final int DISCOUNT_INFO_LIST_FIELD_NUMBER = 1131;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo> discountInfoList_ =
-        emptyList(emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo> discountInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo.class);
     /**
      * <code>repeated .BeyondShopGoodsDiscountInfo discount_info_list = 1131;</code>
      */
@@ -758,9 +756,8 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
     }
 
     public static final int JJNALPADFAB_FIELD_NUMBER = 1622;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList jJNALPADFAB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList jJNALPADFAB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 JJNALPADFAB = 1622;</code>
      * @return A list containing the jJNALPADFAB.
@@ -1388,7 +1385,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         super.clear();
         bitField0_ = 0;
         if (costItemListBuilder_ == null) {
-          costItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          costItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           costItemList_ = null;
           costItemListBuilder_.clear();
@@ -1408,7 +1405,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         }
         boughtNum_ = 0;
         endTime_ = 0;
-        preGoodsIdList_ = emptyIntList();
+        preGoodsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         beginTime_ = 0;
         singleLimit_ = 0;
         nextRefreshTime_ = 0;
@@ -1417,19 +1414,19 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         bMLIJGJODDJ_ = false;
         cPDEHHNNDME_ = 0;
         nMLFJJOGOEA_ = false;
-        cDBEANABFEB_ = emptyIntList();
+        cDBEANABFEB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bFOHNHCFKOG_ = 0;
         hJKIKNEADPD_ = 0;
         iDLCNJOBGEP_ = 0;
         if (discountInfoListBuilder_ == null) {
-          discountInfoList_ = emptyList(emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo.class);
+          discountInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo.class);
         } else {
           discountInfoList_ = null;
           discountInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x01000000);;
         discountBeginTime_ = 0;
-        jJNALPADFAB_ = emptyIntList();
+        jJNALPADFAB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bGPCLBGFJLM_ = false;
         hCBHAANFBGP_ = 0;
         return this;
@@ -1477,7 +1474,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
           costItemList_.makeImmutable();
           result.costItemList_ = costItemList_;
         } else {
-          result.costItemList_ = costItemListBuilder_.buildProtobufList();
+          result.costItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(costItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -1573,7 +1570,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
           discountInfoList_.makeImmutable();
           result.discountInfoList_ = discountInfoList_;
         } else {
-          result.discountInfoList_ = discountInfoListBuilder_.buildProtobufList();
+          result.discountInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(discountInfoListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x02000000) != 0)) {
@@ -2007,11 +2004,11 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> costItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> costItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureCostItemListIsMutable() {
         if (!costItemList_.isModifiable()) {
-          costItemList_ = makeMutableCopy(costItemList_);
+          costItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(costItemList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -2129,7 +2126,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       public Builder addAllCostItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (costItemListBuilder_ == null) {
-          costItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          costItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               costItemList_, values);
         } else {
           costItemListBuilder_.addAllMessages(values);
@@ -2145,7 +2142,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
        */
       public Builder clearCostItemList() {
         if (costItemListBuilder_ == null) {
-          costItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          costItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           costItemListBuilder_.clear();
         }
@@ -2657,10 +2654,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList preGoodsIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList preGoodsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensurePreGoodsIdListIsMutable(int capacity) {
         if (!preGoodsIdList_.isModifiable()) {
-          preGoodsIdList_ = makeMutableCopy(preGoodsIdList_, capacity);
+          preGoodsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(preGoodsIdList_, capacity);
         }
         bitField0_ |= 0x00000800;
       }
@@ -2735,7 +2732,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
        * @return This builder for chaining.
        */
       public Builder clearPreGoodsIdList() {
-        preGoodsIdList_ = emptyIntList();
+        preGoodsIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000800);
         onChanged();
         return this;
@@ -2997,10 +2994,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList cDBEANABFEB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList cDBEANABFEB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureCDBEANABFEBIsMutable(int capacity) {
         if (!cDBEANABFEB_.isModifiable()) {
-          cDBEANABFEB_ = makeMutableCopy(cDBEANABFEB_, capacity);
+          cDBEANABFEB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(cDBEANABFEB_, capacity);
         }
         bitField0_ |= 0x00100000;
       }
@@ -3075,7 +3072,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
        * @return This builder for chaining.
        */
       public Builder clearCDBEANABFEB() {
-        cDBEANABFEB_ = emptyIntList();
+        cDBEANABFEB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00100000);
         onChanged();
         return this;
@@ -3177,11 +3174,11 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo> discountInfoList_ =
-          emptyList(emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo> discountInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo.class);
       private void ensureDiscountInfoListIsMutable() {
         if (!discountInfoList_.isModifiable()) {
-          discountInfoList_ = makeMutableCopy(discountInfoList_);
+          discountInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(discountInfoList_);
         }
         bitField0_ |= 0x01000000;
       }
@@ -3299,7 +3296,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
       public Builder addAllDiscountInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo> values) {
         if (discountInfoListBuilder_ == null) {
-          discountInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          discountInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               discountInfoList_, values);
         } else {
           discountInfoListBuilder_.addAllMessages(values);
@@ -3315,7 +3312,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
        */
       public Builder clearDiscountInfoList() {
         if (discountInfoListBuilder_ == null) {
-          discountInfoList_ = emptyList(emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo.class);
+          discountInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondShopGoodsDiscountInfoOuterClass.BeyondShopGoodsDiscountInfo.class);
         } else {
           discountInfoListBuilder_.clear();
         }
@@ -3443,10 +3440,10 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList jJNALPADFAB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList jJNALPADFAB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureJJNALPADFABIsMutable(int capacity) {
         if (!jJNALPADFAB_.isModifiable()) {
-          jJNALPADFAB_ = makeMutableCopy(jJNALPADFAB_, capacity);
+          jJNALPADFAB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(jJNALPADFAB_, capacity);
         }
         bitField0_ |= 0x04000000;
       }
@@ -3521,7 +3518,7 @@ public final class ShopGoodsOuterClass extends com.google.protobuf.GeneratedFile
        * @return This builder for chaining.
        */
       public Builder clearJJNALPADFAB() {
-        jJNALPADFAB_ = emptyIntList();
+        jJNALPADFAB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x04000000);
         onChanged();
         return this;

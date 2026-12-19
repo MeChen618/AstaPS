@@ -315,8 +315,8 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
     }
     private InstructionParamValue() {
       valueType_ = 0;
-      tagList_ = emptyList(emu.grasscutter.net.proto.InstructionParamTypeTagConfigOuterClass.InstructionParamTypeTagConfig.class);
-      eMLEIEHEFPD_ = emptyList(emu.grasscutter.net.proto.InstructionStructInstanceTagOuterClass.InstructionStructInstanceTag.class);
+      tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamTypeTagConfigOuterClass.InstructionParamTypeTagConfig.class);
+      eMLEIEHEFPD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionStructInstanceTagOuterClass.InstructionStructInstanceTag.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -430,8 +430,8 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
     }
 
     public static final int TAG_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionParamTypeTagConfigOuterClass.InstructionParamTypeTagConfig> tagList_ =
-        emptyList(emu.grasscutter.net.proto.InstructionParamTypeTagConfigOuterClass.InstructionParamTypeTagConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionParamTypeTagConfigOuterClass.InstructionParamTypeTagConfig> tagList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamTypeTagConfigOuterClass.InstructionParamTypeTagConfig.class);
     /**
      * <code>repeated .InstructionParamTypeTagConfig tag_list = 3;</code>
      */
@@ -515,8 +515,8 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
     }
 
     public static final int EMLEIEHEFPD_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionStructInstanceTagOuterClass.InstructionStructInstanceTag> eMLEIEHEFPD_ =
-        emptyList(emu.grasscutter.net.proto.InstructionStructInstanceTagOuterClass.InstructionStructInstanceTag.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionStructInstanceTagOuterClass.InstructionStructInstanceTag> eMLEIEHEFPD_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionStructInstanceTagOuterClass.InstructionStructInstanceTag.class);
     /**
      * <code>repeated .InstructionStructInstanceTag EMLEIEHEFPD = 5;</code>
      */
@@ -1487,7 +1487,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         valueType_ = 0;
         isDirty_ = false;
         if (tagListBuilder_ == null) {
-          tagList_ = emptyList(emu.grasscutter.net.proto.InstructionParamTypeTagConfigOuterClass.InstructionParamTypeTagConfig.class);
+          tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamTypeTagConfigOuterClass.InstructionParamTypeTagConfig.class);
         } else {
           tagList_ = null;
           tagListBuilder_.clear();
@@ -1499,7 +1499,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
           iIOEJOEBKIMBuilder_ = null;
         }
         if (eMLEIEHEFPDBuilder_ == null) {
-          eMLEIEHEFPD_ = emptyList(emu.grasscutter.net.proto.InstructionStructInstanceTagOuterClass.InstructionStructInstanceTag.class);
+          eMLEIEHEFPD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionStructInstanceTagOuterClass.InstructionStructInstanceTag.class);
         } else {
           eMLEIEHEFPD_ = null;
           eMLEIEHEFPDBuilder_.clear();
@@ -1597,7 +1597,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
           tagList_.makeImmutable();
           result.tagList_ = tagList_;
         } else {
-          result.tagList_ = tagListBuilder_.buildProtobufList();
+          result.tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tagListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -1605,7 +1605,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
           eMLEIEHEFPD_.makeImmutable();
           result.eMLEIEHEFPD_ = eMLEIEHEFPD_;
         } else {
-          result.eMLEIEHEFPD_ = eMLEIEHEFPDBuilder_.buildProtobufList();
+          result.eMLEIEHEFPD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eMLEIEHEFPDBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -2061,11 +2061,11 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionParamTypeTagConfigOuterClass.InstructionParamTypeTagConfig> tagList_ =
-          emptyList(emu.grasscutter.net.proto.InstructionParamTypeTagConfigOuterClass.InstructionParamTypeTagConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionParamTypeTagConfigOuterClass.InstructionParamTypeTagConfig> tagList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamTypeTagConfigOuterClass.InstructionParamTypeTagConfig.class);
       private void ensureTagListIsMutable() {
         if (!tagList_.isModifiable()) {
-          tagList_ = makeMutableCopy(tagList_);
+          tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(tagList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -2183,7 +2183,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
       public Builder addAllTagList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InstructionParamTypeTagConfigOuterClass.InstructionParamTypeTagConfig> values) {
         if (tagListBuilder_ == null) {
-          tagList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               tagList_, values);
         } else {
           tagListBuilder_.addAllMessages(values);
@@ -2199,7 +2199,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
        */
       public Builder clearTagList() {
         if (tagListBuilder_ == null) {
-          tagList_ = emptyList(emu.grasscutter.net.proto.InstructionParamTypeTagConfigOuterClass.InstructionParamTypeTagConfig.class);
+          tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamTypeTagConfigOuterClass.InstructionParamTypeTagConfig.class);
         } else {
           tagListBuilder_.clear();
         }
@@ -2423,11 +2423,11 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         bitField0_ |= 0x00000001;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionStructInstanceTagOuterClass.InstructionStructInstanceTag> eMLEIEHEFPD_ =
-          emptyList(emu.grasscutter.net.proto.InstructionStructInstanceTagOuterClass.InstructionStructInstanceTag.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionStructInstanceTagOuterClass.InstructionStructInstanceTag> eMLEIEHEFPD_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionStructInstanceTagOuterClass.InstructionStructInstanceTag.class);
       private void ensureEMLEIEHEFPDIsMutable() {
         if (!eMLEIEHEFPD_.isModifiable()) {
-          eMLEIEHEFPD_ = makeMutableCopy(eMLEIEHEFPD_);
+          eMLEIEHEFPD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eMLEIEHEFPD_);
         }
         bitField0_ |= 0x00000010;
       }
@@ -2545,7 +2545,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
       public Builder addAllEMLEIEHEFPD(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InstructionStructInstanceTagOuterClass.InstructionStructInstanceTag> values) {
         if (eMLEIEHEFPDBuilder_ == null) {
-          eMLEIEHEFPD_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          eMLEIEHEFPD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               eMLEIEHEFPD_, values);
         } else {
           eMLEIEHEFPDBuilder_.addAllMessages(values);
@@ -2561,7 +2561,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
        */
       public Builder clearEMLEIEHEFPD() {
         if (eMLEIEHEFPDBuilder_ == null) {
-          eMLEIEHEFPD_ = emptyList(emu.grasscutter.net.proto.InstructionStructInstanceTagOuterClass.InstructionStructInstanceTag.class);
+          eMLEIEHEFPD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionStructInstanceTagOuterClass.InstructionStructInstanceTag.class);
         } else {
           eMLEIEHEFPDBuilder_.clear();
         }
@@ -5746,7 +5746,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private _ValueList() {
-      value_ = emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
+      value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -5769,8 +5769,8 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int VALUE_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue> value_ =
-        emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue> value_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
     /**
      * <code>repeated .InstructionParamValue value = 1;</code>
      */
@@ -6020,7 +6020,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         if (valueBuilder_ == null) {
-          value_ = emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
+          value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
         } else {
           value_ = null;
           valueBuilder_.clear();
@@ -6065,7 +6065,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
           value_.makeImmutable();
           result.value_ = value_;
         } else {
-          result.value_ = valueBuilder_.buildProtobufList();
+          result.value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(valueBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -6166,11 +6166,11 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue> value_ =
-          emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue> value_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
       private void ensureValueIsMutable() {
         if (!value_.isModifiable()) {
-          value_ = makeMutableCopy(value_);
+          value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(value_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -6288,7 +6288,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
       public Builder addAllValue(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue> values) {
         if (valueBuilder_ == null) {
-          value_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               value_, values);
         } else {
           valueBuilder_.addAllMessages(values);
@@ -6304,7 +6304,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
        */
       public Builder clearValue() {
         if (valueBuilder_ == null) {
-          value_ = emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
+          value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
         } else {
           valueBuilder_.clear();
         }
@@ -6496,7 +6496,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private _ValueServerParamDictionary() {
-      value_ = emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
+      value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -6519,8 +6519,8 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int VALUE_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue> value_ =
-        emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue> value_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
     /**
      * <code>repeated .InstructionParamValue value = 1;</code>
      */
@@ -6770,7 +6770,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         if (valueBuilder_ == null) {
-          value_ = emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
+          value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
         } else {
           value_ = null;
           valueBuilder_.clear();
@@ -6815,7 +6815,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
           value_.makeImmutable();
           result.value_ = value_;
         } else {
-          result.value_ = valueBuilder_.buildProtobufList();
+          result.value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(valueBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -6916,11 +6916,11 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue> value_ =
-          emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue> value_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
       private void ensureValueIsMutable() {
         if (!value_.isModifiable()) {
-          value_ = makeMutableCopy(value_);
+          value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(value_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -7038,7 +7038,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
       public Builder addAllValue(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue> values) {
         if (valueBuilder_ == null) {
-          value_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               value_, values);
         } else {
           valueBuilder_.addAllMessages(values);
@@ -7054,7 +7054,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
        */
       public Builder clearValue() {
         if (valueBuilder_ == null) {
-          value_ = emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
+          value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
         } else {
           valueBuilder_.clear();
         }
@@ -8042,7 +8042,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private _ValueStruct() {
-      value_ = emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
+      value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -8065,8 +8065,8 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
 
     private int bitField0_;
     public static final int VALUE_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue> value_ =
-        emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue> value_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
     /**
      * <code>repeated .InstructionParamValue value = 1;</code>
      */
@@ -8316,7 +8316,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         if (valueBuilder_ == null) {
-          value_ = emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
+          value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
         } else {
           value_ = null;
           valueBuilder_.clear();
@@ -8361,7 +8361,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
           value_.makeImmutable();
           result.value_ = value_;
         } else {
-          result.value_ = valueBuilder_.buildProtobufList();
+          result.value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(valueBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -8462,11 +8462,11 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue> value_ =
-          emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue> value_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
       private void ensureValueIsMutable() {
         if (!value_.isModifiable()) {
-          value_ = makeMutableCopy(value_);
+          value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(value_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -8584,7 +8584,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
       public Builder addAllValue(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue> values) {
         if (valueBuilder_ == null) {
-          value_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               value_, values);
         } else {
           valueBuilder_.addAllMessages(values);
@@ -8600,7 +8600,7 @@ public final class InstructionParamValueOuterClass extends com.google.protobuf.G
        */
       public Builder clearValue() {
         if (valueBuilder_ == null) {
-          value_ = emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
+          value_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionParamValueOuterClass.InstructionParamValue.class);
         } else {
           valueBuilder_.clear();
         }

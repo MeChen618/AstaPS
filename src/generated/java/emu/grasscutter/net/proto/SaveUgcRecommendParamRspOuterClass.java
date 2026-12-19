@@ -97,7 +97,7 @@ public final class SaveUgcRecommendParamRspOuterClass extends com.google.protobu
       super(builder);
     }
     private SaveUgcRecommendParamRsp() {
-      paramList_ = emptyList(emu.grasscutter.net.proto.UgcFilterParam._UgcFilterParam.class);
+      paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.UgcFilterParam._UgcFilterParam.class);
       ugcType_ = 0;
     }
 
@@ -121,8 +121,8 @@ public final class SaveUgcRecommendParamRspOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int PARAM_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.UgcFilterParam._UgcFilterParam> paramList_ =
-        emptyList(emu.grasscutter.net.proto.UgcFilterParam._UgcFilterParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.UgcFilterParam._UgcFilterParam> paramList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.UgcFilterParam._UgcFilterParam.class);
     /**
      * <code>repeated ._UgcFilterParam param_list = 4;</code>
      */
@@ -426,7 +426,7 @@ public final class SaveUgcRecommendParamRspOuterClass extends com.google.protobu
         super.clear();
         bitField0_ = 0;
         if (paramListBuilder_ == null) {
-          paramList_ = emptyList(emu.grasscutter.net.proto.UgcFilterParam._UgcFilterParam.class);
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.UgcFilterParam._UgcFilterParam.class);
         } else {
           paramList_ = null;
           paramListBuilder_.clear();
@@ -473,7 +473,7 @@ public final class SaveUgcRecommendParamRspOuterClass extends com.google.protobu
           paramList_.makeImmutable();
           result.paramList_ = paramList_;
         } else {
-          result.paramList_ = paramListBuilder_.buildProtobufList();
+          result.paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(paramListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -598,11 +598,11 @@ public final class SaveUgcRecommendParamRspOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.UgcFilterParam._UgcFilterParam> paramList_ =
-          emptyList(emu.grasscutter.net.proto.UgcFilterParam._UgcFilterParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.UgcFilterParam._UgcFilterParam> paramList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.UgcFilterParam._UgcFilterParam.class);
       private void ensureParamListIsMutable() {
         if (!paramList_.isModifiable()) {
-          paramList_ = makeMutableCopy(paramList_);
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(paramList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -720,7 +720,7 @@ public final class SaveUgcRecommendParamRspOuterClass extends com.google.protobu
       public Builder addAllParamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.UgcFilterParam._UgcFilterParam> values) {
         if (paramListBuilder_ == null) {
-          paramList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               paramList_, values);
         } else {
           paramListBuilder_.addAllMessages(values);
@@ -736,7 +736,7 @@ public final class SaveUgcRecommendParamRspOuterClass extends com.google.protobu
        */
       public Builder clearParamList() {
         if (paramListBuilder_ == null) {
-          paramList_ = emptyList(emu.grasscutter.net.proto.UgcFilterParam._UgcFilterParam.class);
+          paramList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.UgcFilterParam._UgcFilterParam.class);
         } else {
           paramListBuilder_.clear();
         }

@@ -88,7 +88,7 @@ public final class LanternRiteFireworksStageInfoOuterClass extends com.google.pr
       super(builder);
     }
     private LanternRiteFireworksStageInfo() {
-      challengeInfoList_ = emptyList(emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo.class);
+      challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,8 +133,8 @@ public final class LanternRiteFireworksStageInfoOuterClass extends com.google.pr
     }
 
     public static final int CHALLENGE_INFO_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo> challengeInfoList_ =
-        emptyList(emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo> challengeInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo.class);
     /**
      * <code>repeated .LanternRiteFireworksChallengeInfo challenge_info_list = 3;</code>
      */
@@ -409,7 +409,7 @@ public final class LanternRiteFireworksStageInfoOuterClass extends com.google.pr
         stageId_ = 0;
         isOpen_ = false;
         if (challengeInfoListBuilder_ == null) {
-          challengeInfoList_ = emptyList(emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo.class);
+          challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo.class);
         } else {
           challengeInfoList_ = null;
           challengeInfoListBuilder_.clear();
@@ -462,7 +462,7 @@ public final class LanternRiteFireworksStageInfoOuterClass extends com.google.pr
           challengeInfoList_.makeImmutable();
           result.challengeInfoList_ = challengeInfoList_;
         } else {
-          result.challengeInfoList_ = challengeInfoListBuilder_.buildProtobufList();
+          result.challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(challengeInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -643,11 +643,11 @@ public final class LanternRiteFireworksStageInfoOuterClass extends com.google.pr
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo> challengeInfoList_ =
-          emptyList(emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo> challengeInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo.class);
       private void ensureChallengeInfoListIsMutable() {
         if (!challengeInfoList_.isModifiable()) {
-          challengeInfoList_ = makeMutableCopy(challengeInfoList_);
+          challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(challengeInfoList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -765,7 +765,7 @@ public final class LanternRiteFireworksStageInfoOuterClass extends com.google.pr
       public Builder addAllChallengeInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo> values) {
         if (challengeInfoListBuilder_ == null) {
-          challengeInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               challengeInfoList_, values);
         } else {
           challengeInfoListBuilder_.addAllMessages(values);
@@ -781,7 +781,7 @@ public final class LanternRiteFireworksStageInfoOuterClass extends com.google.pr
        */
       public Builder clearChallengeInfoList() {
         if (challengeInfoListBuilder_ == null) {
-          challengeInfoList_ = emptyList(emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo.class);
+          challengeInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo.class);
         } else {
           challengeInfoListBuilder_.clear();
         }

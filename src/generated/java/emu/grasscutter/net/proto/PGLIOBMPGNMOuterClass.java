@@ -82,7 +82,7 @@ public final class PGLIOBMPGNMOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private PGLIOBMPGNM() {
-      eAODHOFBLAI_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      eAODHOFBLAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class PGLIOBMPGNMOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int EAODHOFBLAI_FIELD_NUMBER = 14;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> eAODHOFBLAI_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> eAODHOFBLAI_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam EAODHOFBLAI = 14;</code>
      */
@@ -379,7 +379,7 @@ public final class PGLIOBMPGNMOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ = 0;
         jCALLMMKMDK_ = 0;
         if (eAODHOFBLAIBuilder_ == null) {
-          eAODHOFBLAI_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          eAODHOFBLAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           eAODHOFBLAI_ = null;
           eAODHOFBLAIBuilder_.clear();
@@ -428,7 +428,7 @@ public final class PGLIOBMPGNMOuterClass extends com.google.protobuf.GeneratedFi
           eAODHOFBLAI_.makeImmutable();
           result.eAODHOFBLAI_ = eAODHOFBLAI_;
         } else {
-          result.eAODHOFBLAI_ = eAODHOFBLAIBuilder_.buildProtobufList();
+          result.eAODHOFBLAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eAODHOFBLAIBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -569,11 +569,11 @@ public final class PGLIOBMPGNMOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> eAODHOFBLAI_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> eAODHOFBLAI_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureEAODHOFBLAIIsMutable() {
         if (!eAODHOFBLAI_.isModifiable()) {
-          eAODHOFBLAI_ = makeMutableCopy(eAODHOFBLAI_);
+          eAODHOFBLAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eAODHOFBLAI_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -691,7 +691,7 @@ public final class PGLIOBMPGNMOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllEAODHOFBLAI(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (eAODHOFBLAIBuilder_ == null) {
-          eAODHOFBLAI_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          eAODHOFBLAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               eAODHOFBLAI_, values);
         } else {
           eAODHOFBLAIBuilder_.addAllMessages(values);
@@ -707,7 +707,7 @@ public final class PGLIOBMPGNMOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearEAODHOFBLAI() {
         if (eAODHOFBLAIBuilder_ == null) {
-          eAODHOFBLAI_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          eAODHOFBLAI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           eAODHOFBLAIBuilder_.clear();
         }

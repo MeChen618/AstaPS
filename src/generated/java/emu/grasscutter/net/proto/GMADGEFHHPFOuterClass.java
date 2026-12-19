@@ -99,8 +99,8 @@ public final class GMADGEFHHPFOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private GMADGEFHHPF() {
-      lPCHGEAGKCL_ = emptyList(emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry.class);
-      lCCOBCPKKLP_ = emptyIntList();
+      lPCHGEAGKCL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry.class);
+      lCCOBCPKKLP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -123,8 +123,8 @@ public final class GMADGEFHHPFOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int LPCHGEAGKCL_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry> lPCHGEAGKCL_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry> lPCHGEAGKCL_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry.class);
     /**
      * <code>repeated .BeyondLevelObjectiveRewardDlcEntry LPCHGEAGKCL = 1;</code>
      */
@@ -185,9 +185,8 @@ public final class GMADGEFHHPFOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     public static final int LCCOBCPKKLP_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lCCOBCPKKLP_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList lCCOBCPKKLP_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 LCCOBCPKKLP = 3;</code>
      * @return A list containing the lCCOBCPKKLP.
@@ -455,14 +454,14 @@ public final class GMADGEFHHPFOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         if (lPCHGEAGKCLBuilder_ == null) {
-          lPCHGEAGKCL_ = emptyList(emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry.class);
+          lPCHGEAGKCL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry.class);
         } else {
           lPCHGEAGKCL_ = null;
           lPCHGEAGKCLBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         useSpecifiedAvatars_ = false;
-        lCCOBCPKKLP_ = emptyIntList();
+        lCCOBCPKKLP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -502,7 +501,7 @@ public final class GMADGEFHHPFOuterClass extends com.google.protobuf.GeneratedFi
           lPCHGEAGKCL_.makeImmutable();
           result.lPCHGEAGKCL_ = lPCHGEAGKCL_;
         } else {
-          result.lPCHGEAGKCL_ = lPCHGEAGKCLBuilder_.buildProtobufList();
+          result.lPCHGEAGKCL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(lPCHGEAGKCLBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -647,11 +646,11 @@ public final class GMADGEFHHPFOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry> lPCHGEAGKCL_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry> lPCHGEAGKCL_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry.class);
       private void ensureLPCHGEAGKCLIsMutable() {
         if (!lPCHGEAGKCL_.isModifiable()) {
-          lPCHGEAGKCL_ = makeMutableCopy(lPCHGEAGKCL_);
+          lPCHGEAGKCL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lPCHGEAGKCL_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -769,7 +768,7 @@ public final class GMADGEFHHPFOuterClass extends com.google.protobuf.GeneratedFi
       public Builder addAllLPCHGEAGKCL(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry> values) {
         if (lPCHGEAGKCLBuilder_ == null) {
-          lPCHGEAGKCL_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          lPCHGEAGKCL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               lPCHGEAGKCL_, values);
         } else {
           lPCHGEAGKCLBuilder_.addAllMessages(values);
@@ -785,7 +784,7 @@ public final class GMADGEFHHPFOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearLPCHGEAGKCL() {
         if (lPCHGEAGKCLBuilder_ == null) {
-          lPCHGEAGKCL_ = emptyList(emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry.class);
+          lPCHGEAGKCL_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLevelObjectiveRewardDlcEntryOuterClass.BeyondLevelObjectiveRewardDlcEntry.class);
         } else {
           lPCHGEAGKCLBuilder_.clear();
         }
@@ -913,10 +912,10 @@ public final class GMADGEFHHPFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList lCCOBCPKKLP_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList lCCOBCPKKLP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLCCOBCPKKLPIsMutable(int capacity) {
         if (!lCCOBCPKKLP_.isModifiable()) {
-          lCCOBCPKKLP_ = makeMutableCopy(lCCOBCPKKLP_, capacity);
+          lCCOBCPKKLP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(lCCOBCPKKLP_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -991,7 +990,7 @@ public final class GMADGEFHHPFOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearLCCOBCPKKLP() {
-        lCCOBCPKKLP_ = emptyIntList();
+        lCCOBCPKKLP_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;

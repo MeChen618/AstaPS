@@ -101,7 +101,7 @@ public final class ALKFHFDHCLAOuterClass extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private ALKFHFDHCLA() {
-      iEMDAMOHDIB_ = emptyIntList();
+      iEMDAMOHDIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -136,9 +136,8 @@ public final class ALKFHFDHCLAOuterClass extends com.google.protobuf.GeneratedFi
 
     private int bitField0_;
     public static final int IEMDAMOHDIB_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList iEMDAMOHDIB_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList iEMDAMOHDIB_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 IEMDAMOHDIB = 1;</code>
      * @return A list containing the iEMDAMOHDIB.
@@ -503,7 +502,7 @@ public final class ALKFHFDHCLAOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        iEMDAMOHDIB_ = emptyIntList();
+        iEMDAMOHDIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         internalGetMutablePGFEGDFEJFD().clear();
         return this;
       }
@@ -645,10 +644,10 @@ public final class ALKFHFDHCLAOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList iEMDAMOHDIB_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList iEMDAMOHDIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureIEMDAMOHDIBIsMutable(int capacity) {
         if (!iEMDAMOHDIB_.isModifiable()) {
-          iEMDAMOHDIB_ = makeMutableCopy(iEMDAMOHDIB_, capacity);
+          iEMDAMOHDIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(iEMDAMOHDIB_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -723,7 +722,7 @@ public final class ALKFHFDHCLAOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearIEMDAMOHDIB() {
-        iEMDAMOHDIB_ = emptyIntList();
+        iEMDAMOHDIB_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

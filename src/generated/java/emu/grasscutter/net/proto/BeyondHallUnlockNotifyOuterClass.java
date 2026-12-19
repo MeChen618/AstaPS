@@ -73,7 +73,7 @@ public final class BeyondHallUnlockNotifyOuterClass extends com.google.protobuf.
       super(builder);
     }
     private BeyondHallUnlockNotify() {
-      templateIdList_ = emptyIntList();
+      templateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class BeyondHallUnlockNotifyOuterClass extends com.google.protobuf.
 
     private int bitField0_;
     public static final int TEMPLATE_ID_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList templateIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList templateIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 template_id_list = 13;</code>
      * @return A list containing the templateIdList.
@@ -341,7 +340,7 @@ public final class BeyondHallUnlockNotifyOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        templateIdList_ = emptyIntList();
+        templateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class BeyondHallUnlockNotifyOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList templateIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList templateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureTemplateIdListIsMutable(int capacity) {
         if (!templateIdList_.isModifiable()) {
-          templateIdList_ = makeMutableCopy(templateIdList_, capacity);
+          templateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(templateIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class BeyondHallUnlockNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearTemplateIdList() {
-        templateIdList_ = emptyIntList();
+        templateIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

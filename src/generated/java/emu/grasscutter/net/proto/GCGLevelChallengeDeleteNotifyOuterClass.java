@@ -73,7 +73,7 @@ public final class GCGLevelChallengeDeleteNotifyOuterClass extends com.google.pr
       super(builder);
     }
     private GCGLevelChallengeDeleteNotify() {
-      levelIdList_ = emptyIntList();
+      levelIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,9 +96,8 @@ public final class GCGLevelChallengeDeleteNotifyOuterClass extends com.google.pr
 
     private int bitField0_;
     public static final int LEVEL_ID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList levelIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList levelIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 level_id_list = 3;</code>
      * @return A list containing the levelIdList.
@@ -341,7 +340,7 @@ public final class GCGLevelChallengeDeleteNotifyOuterClass extends com.google.pr
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        levelIdList_ = emptyIntList();
+        levelIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -464,10 +463,10 @@ public final class GCGLevelChallengeDeleteNotifyOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList levelIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList levelIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureLevelIdListIsMutable(int capacity) {
         if (!levelIdList_.isModifiable()) {
-          levelIdList_ = makeMutableCopy(levelIdList_, capacity);
+          levelIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(levelIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -542,7 +541,7 @@ public final class GCGLevelChallengeDeleteNotifyOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearLevelIdList() {
-        levelIdList_ = emptyIntList();
+        levelIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;

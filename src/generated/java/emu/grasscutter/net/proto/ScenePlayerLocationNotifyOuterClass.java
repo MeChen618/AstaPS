@@ -110,8 +110,8 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
       super(builder);
     }
     private ScenePlayerLocationNotify() {
-      playerLocList_ = emptyList(emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.class);
-      vehicleLocList_ = emptyList(emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.class);
+      playerLocList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.class);
+      vehicleLocList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -134,8 +134,8 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
 
     private int bitField0_;
     public static final int PLAYER_LOC_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo> playerLocList_ =
-        emptyList(emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo> playerLocList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.class);
     /**
      * <code>repeated .PlayerLocationInfo player_loc_list = 3;</code>
      */
@@ -185,8 +185,8 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
     }
 
     public static final int VEHICLE_LOC_LIST_FIELD_NUMBER = 7;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo> vehicleLocList_ =
-        emptyList(emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo> vehicleLocList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.class);
     /**
      * <code>repeated .VehicleLocationInfo vehicle_loc_list = 7;</code>
      */
@@ -478,14 +478,14 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         super.clear();
         bitField0_ = 0;
         if (playerLocListBuilder_ == null) {
-          playerLocList_ = emptyList(emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.class);
+          playerLocList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.class);
         } else {
           playerLocList_ = null;
           playerLocListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         if (vehicleLocListBuilder_ == null) {
-          vehicleLocList_ = emptyList(emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.class);
+          vehicleLocList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.class);
         } else {
           vehicleLocList_ = null;
           vehicleLocListBuilder_.clear();
@@ -531,7 +531,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
           playerLocList_.makeImmutable();
           result.playerLocList_ = playerLocList_;
         } else {
-          result.playerLocList_ = playerLocListBuilder_.buildProtobufList();
+          result.playerLocList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(playerLocListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -539,7 +539,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
           vehicleLocList_.makeImmutable();
           result.vehicleLocList_ = vehicleLocList_;
         } else {
-          result.vehicleLocList_ = vehicleLocListBuilder_.buildProtobufList();
+          result.vehicleLocList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(vehicleLocListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -694,11 +694,11 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo> playerLocList_ =
-          emptyList(emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo> playerLocList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.class);
       private void ensurePlayerLocListIsMutable() {
         if (!playerLocList_.isModifiable()) {
-          playerLocList_ = makeMutableCopy(playerLocList_);
+          playerLocList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(playerLocList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -816,7 +816,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
       public Builder addAllPlayerLocList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo> values) {
         if (playerLocListBuilder_ == null) {
-          playerLocList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          playerLocList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               playerLocList_, values);
         } else {
           playerLocListBuilder_.addAllMessages(values);
@@ -832,7 +832,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
        */
       public Builder clearPlayerLocList() {
         if (playerLocListBuilder_ == null) {
-          playerLocList_ = emptyList(emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.class);
+          playerLocList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.class);
         } else {
           playerLocListBuilder_.clear();
         }
@@ -928,11 +928,11 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
         return playerLocListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo> vehicleLocList_ =
-          emptyList(emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo> vehicleLocList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.class);
       private void ensureVehicleLocListIsMutable() {
         if (!vehicleLocList_.isModifiable()) {
-          vehicleLocList_ = makeMutableCopy(vehicleLocList_);
+          vehicleLocList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(vehicleLocList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -1050,7 +1050,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
       public Builder addAllVehicleLocList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo> values) {
         if (vehicleLocListBuilder_ == null) {
-          vehicleLocList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          vehicleLocList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               vehicleLocList_, values);
         } else {
           vehicleLocListBuilder_.addAllMessages(values);
@@ -1066,7 +1066,7 @@ public final class ScenePlayerLocationNotifyOuterClass extends com.google.protob
        */
       public Builder clearVehicleLocList() {
         if (vehicleLocListBuilder_ == null) {
-          vehicleLocList_ = emptyList(emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.class);
+          vehicleLocList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.VehicleLocationInfoOuterClass.VehicleLocationInfo.class);
         } else {
           vehicleLocListBuilder_.clear();
         }

@@ -92,7 +92,7 @@ public final class EvtBeingHitsCombineNotifyOuterClass extends com.google.protob
     }
     private EvtBeingHitsCombineNotify() {
       forwardType_ = 0;
-      evtBeingHitInfoList_ = emptyList(emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo.class);
+      evtBeingHitInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,8 +133,8 @@ public final class EvtBeingHitsCombineNotifyOuterClass extends com.google.protob
     }
 
     public static final int EVT_BEING_HIT_INFO_LIST_FIELD_NUMBER = 9;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo> evtBeingHitInfoList_ =
-        emptyList(emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo> evtBeingHitInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo.class);
     /**
      * <code>repeated .EvtBeingHitInfo evt_being_hit_info_list = 9;</code>
      */
@@ -399,7 +399,7 @@ public final class EvtBeingHitsCombineNotifyOuterClass extends com.google.protob
         bitField0_ = 0;
         forwardType_ = 0;
         if (evtBeingHitInfoListBuilder_ == null) {
-          evtBeingHitInfoList_ = emptyList(emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo.class);
+          evtBeingHitInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo.class);
         } else {
           evtBeingHitInfoList_ = null;
           evtBeingHitInfoListBuilder_.clear();
@@ -448,7 +448,7 @@ public final class EvtBeingHitsCombineNotifyOuterClass extends com.google.protob
           evtBeingHitInfoList_.makeImmutable();
           result.evtBeingHitInfoList_ = evtBeingHitInfoList_;
         } else {
-          result.evtBeingHitInfoList_ = evtBeingHitInfoListBuilder_.buildProtobufList();
+          result.evtBeingHitInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(evtBeingHitInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -609,11 +609,11 @@ public final class EvtBeingHitsCombineNotifyOuterClass extends com.google.protob
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo> evtBeingHitInfoList_ =
-          emptyList(emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo> evtBeingHitInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo.class);
       private void ensureEvtBeingHitInfoListIsMutable() {
         if (!evtBeingHitInfoList_.isModifiable()) {
-          evtBeingHitInfoList_ = makeMutableCopy(evtBeingHitInfoList_);
+          evtBeingHitInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(evtBeingHitInfoList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -731,7 +731,7 @@ public final class EvtBeingHitsCombineNotifyOuterClass extends com.google.protob
       public Builder addAllEvtBeingHitInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo> values) {
         if (evtBeingHitInfoListBuilder_ == null) {
-          evtBeingHitInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          evtBeingHitInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               evtBeingHitInfoList_, values);
         } else {
           evtBeingHitInfoListBuilder_.addAllMessages(values);
@@ -747,7 +747,7 @@ public final class EvtBeingHitsCombineNotifyOuterClass extends com.google.protob
        */
       public Builder clearEvtBeingHitInfoList() {
         if (evtBeingHitInfoListBuilder_ == null) {
-          evtBeingHitInfoList_ = emptyList(emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo.class);
+          evtBeingHitInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo.class);
         } else {
           evtBeingHitInfoListBuilder_.clear();
         }

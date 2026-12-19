@@ -163,10 +163,10 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
     }
     private FishBattleEndRsp() {
       noRewardReason_ = 0;
-      dropItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
-      rewardItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      dropItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       battleResult_ = 0;
-      talentItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      talentItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -218,8 +218,8 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int DROP_ITEM_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> dropItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> dropItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam drop_item_list = 5;</code>
      */
@@ -269,8 +269,8 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int REWARD_ITEM_LIST_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> rewardItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> rewardItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam reward_item_list = 6;</code>
      */
@@ -338,8 +338,8 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
     }
 
     public static final int TALENT_ITEM_LIST_FIELD_NUMBER = 12;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> talentItemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> talentItemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam talent_item_list = 12;</code>
      */
@@ -681,14 +681,14 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
         noRewardReason_ = 0;
         isGotReward_ = false;
         if (dropItemListBuilder_ == null) {
-          dropItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          dropItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           dropItemList_ = null;
           dropItemListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);;
         if (rewardItemListBuilder_ == null) {
-          rewardItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           rewardItemList_ = null;
           rewardItemListBuilder_.clear();
@@ -696,7 +696,7 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
         bitField0_ = (bitField0_ & ~0x00000008);;
         battleResult_ = 0;
         if (talentItemListBuilder_ == null) {
-          talentItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          talentItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           talentItemList_ = null;
           talentItemListBuilder_.clear();
@@ -750,7 +750,7 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
           dropItemList_.makeImmutable();
           result.dropItemList_ = dropItemList_;
         } else {
-          result.dropItemList_ = dropItemListBuilder_.buildProtobufList();
+          result.dropItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dropItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -758,7 +758,7 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
           rewardItemList_.makeImmutable();
           result.rewardItemList_ = rewardItemList_;
         } else {
-          result.rewardItemList_ = rewardItemListBuilder_.buildProtobufList();
+          result.rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(rewardItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -770,7 +770,7 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
           talentItemList_.makeImmutable();
           result.talentItemList_ = talentItemList_;
         } else {
-          result.talentItemList_ = talentItemListBuilder_.buildProtobufList();
+          result.talentItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(talentItemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -1075,11 +1075,11 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> dropItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> dropItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureDropItemListIsMutable() {
         if (!dropItemList_.isModifiable()) {
-          dropItemList_ = makeMutableCopy(dropItemList_);
+          dropItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dropItemList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1197,7 +1197,7 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
       public Builder addAllDropItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (dropItemListBuilder_ == null) {
-          dropItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dropItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dropItemList_, values);
         } else {
           dropItemListBuilder_.addAllMessages(values);
@@ -1213,7 +1213,7 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearDropItemList() {
         if (dropItemListBuilder_ == null) {
-          dropItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          dropItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           dropItemListBuilder_.clear();
         }
@@ -1309,11 +1309,11 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
         return dropItemListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> rewardItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> rewardItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureRewardItemListIsMutable() {
         if (!rewardItemList_.isModifiable()) {
-          rewardItemList_ = makeMutableCopy(rewardItemList_);
+          rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(rewardItemList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1431,7 +1431,7 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
       public Builder addAllRewardItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (rewardItemListBuilder_ == null) {
-          rewardItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               rewardItemList_, values);
         } else {
           rewardItemListBuilder_.addAllMessages(values);
@@ -1447,7 +1447,7 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearRewardItemList() {
         if (rewardItemListBuilder_ == null) {
-          rewardItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          rewardItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           rewardItemListBuilder_.clear();
         }
@@ -1595,11 +1595,11 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> talentItemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> talentItemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureTalentItemListIsMutable() {
         if (!talentItemList_.isModifiable()) {
-          talentItemList_ = makeMutableCopy(talentItemList_);
+          talentItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(talentItemList_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1717,7 +1717,7 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
       public Builder addAllTalentItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (talentItemListBuilder_ == null) {
-          talentItemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          talentItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               talentItemList_, values);
         } else {
           talentItemListBuilder_.addAllMessages(values);
@@ -1733,7 +1733,7 @@ public final class FishBattleEndRspOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearTalentItemList() {
         if (talentItemListBuilder_ == null) {
-          talentItemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          talentItemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           talentItemListBuilder_.clear();
         }

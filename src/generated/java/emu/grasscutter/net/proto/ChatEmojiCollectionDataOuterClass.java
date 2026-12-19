@@ -86,8 +86,8 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
       super(builder);
     }
     private ChatEmojiCollectionData() {
-      emojiIdList_ = emptyIntList();
-      EmojiSetIdList_ = emptyIntList();
+      emojiIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      EmojiSetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -110,9 +110,8 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
 
     private int bitField0_;
     public static final int EMOJI_ID_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList emojiIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList emojiIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 emoji_id_list = 1;</code>
      * @return A list containing the emojiIdList.
@@ -140,9 +139,8 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
     private int emojiIdListMemoizedSerializedSize = -1;
 
     public static final int _EMOJI_SET_ID_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList EmojiSetIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList EmojiSetIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 _emoji_set_id_list = 2;</code>
      * @return A list containing the emojiSetIdList.
@@ -408,8 +406,8 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        emojiIdList_ = emptyIntList();
-        EmojiSetIdList_ = emptyIntList();
+        emojiIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        EmojiSetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -564,10 +562,10 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList emojiIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList emojiIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEmojiIdListIsMutable(int capacity) {
         if (!emojiIdList_.isModifiable()) {
-          emojiIdList_ = makeMutableCopy(emojiIdList_, capacity);
+          emojiIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(emojiIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -642,16 +640,16 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearEmojiIdList() {
-        emojiIdList_ = emptyIntList();
+        emojiIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList EmojiSetIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList EmojiSetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEmojiSetIdListIsMutable(int capacity) {
         if (!EmojiSetIdList_.isModifiable()) {
-          EmojiSetIdList_ = makeMutableCopy(EmojiSetIdList_, capacity);
+          EmojiSetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(EmojiSetIdList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -726,7 +724,7 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearEmojiSetIdList() {
-        EmojiSetIdList_ = emptyIntList();
+        EmojiSetIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

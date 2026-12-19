@@ -82,7 +82,7 @@ public final class GCGCardSkillLimitsInfoOuterClass extends com.google.protobuf.
       super(builder);
     }
     private GCGCardSkillLimitsInfo() {
-      skillLimitsList_ = emptyList(emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo.class);
+      skillLimitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,8 +116,8 @@ public final class GCGCardSkillLimitsInfoOuterClass extends com.google.protobuf.
     }
 
     public static final int SKILL_LIMITS_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo> skillLimitsList_ =
-        emptyList(emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo> skillLimitsList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo.class);
     /**
      * <code>repeated .GCGSkillLimitsInfo skill_limits_list = 3;</code>
      */
@@ -379,7 +379,7 @@ public final class GCGCardSkillLimitsInfoOuterClass extends com.google.protobuf.
         bitField0_ = 0;
         cardGuid_ = 0;
         if (skillLimitsListBuilder_ == null) {
-          skillLimitsList_ = emptyList(emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo.class);
+          skillLimitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo.class);
         } else {
           skillLimitsList_ = null;
           skillLimitsListBuilder_.clear();
@@ -428,7 +428,7 @@ public final class GCGCardSkillLimitsInfoOuterClass extends com.google.protobuf.
           skillLimitsList_.makeImmutable();
           result.skillLimitsList_ = skillLimitsList_;
         } else {
-          result.skillLimitsList_ = skillLimitsListBuilder_.buildProtobufList();
+          result.skillLimitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(skillLimitsListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -569,11 +569,11 @@ public final class GCGCardSkillLimitsInfoOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo> skillLimitsList_ =
-          emptyList(emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo> skillLimitsList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo.class);
       private void ensureSkillLimitsListIsMutable() {
         if (!skillLimitsList_.isModifiable()) {
-          skillLimitsList_ = makeMutableCopy(skillLimitsList_);
+          skillLimitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(skillLimitsList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -691,7 +691,7 @@ public final class GCGCardSkillLimitsInfoOuterClass extends com.google.protobuf.
       public Builder addAllSkillLimitsList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo> values) {
         if (skillLimitsListBuilder_ == null) {
-          skillLimitsList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          skillLimitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               skillLimitsList_, values);
         } else {
           skillLimitsListBuilder_.addAllMessages(values);
@@ -707,7 +707,7 @@ public final class GCGCardSkillLimitsInfoOuterClass extends com.google.protobuf.
        */
       public Builder clearSkillLimitsList() {
         if (skillLimitsListBuilder_ == null) {
-          skillLimitsList_ = emptyList(emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo.class);
+          skillLimitsList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.GCGSkillLimitsInfoOuterClass.GCGSkillLimitsInfo.class);
         } else {
           skillLimitsListBuilder_.clear();
         }

@@ -87,7 +87,7 @@ public final class BeyondHallAccessInfoOuterClass extends com.google.protobuf.Ge
     }
     private BeyondHallAccessInfo() {
       AuthMode_ = 0;
-      eKLGEEEBMLN_ = emptyIntList();
+      eKLGEEEBMLN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -128,9 +128,8 @@ public final class BeyondHallAccessInfoOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int EKLGEEEBMLN_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList eKLGEEEBMLN_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList eKLGEEEBMLN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 EKLGEEEBMLN = 11;</code>
      * @return A list containing the eKLGEEEBMLN.
@@ -403,7 +402,7 @@ public final class BeyondHallAccessInfoOuterClass extends com.google.protobuf.Ge
         super.clear();
         bitField0_ = 0;
         AuthMode_ = 0;
-        eKLGEEEBMLN_ = emptyIntList();
+        eKLGEEEBMLN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         HallPasscode_ = 0L;
         return this;
       }
@@ -603,10 +602,10 @@ public final class BeyondHallAccessInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList eKLGEEEBMLN_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList eKLGEEEBMLN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureEKLGEEEBMLNIsMutable(int capacity) {
         if (!eKLGEEEBMLN_.isModifiable()) {
-          eKLGEEEBMLN_ = makeMutableCopy(eKLGEEEBMLN_, capacity);
+          eKLGEEEBMLN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eKLGEEEBMLN_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -681,7 +680,7 @@ public final class BeyondHallAccessInfoOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearEKLGEEEBMLN() {
-        eKLGEEEBMLN_ = emptyIntList();
+        eKLGEEEBMLN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

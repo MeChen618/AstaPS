@@ -115,8 +115,8 @@ public final class LeyLineChallengeFriendDataOuterClass extends com.google.proto
       super(builder);
     }
     private LeyLineChallengeFriendData() {
-      scheduleAvatarRecordList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeScheduleAvatarsOuterClass.LeyLineChallengeScheduleAvatars.class);
-      scheduleRecordList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.class);
+      scheduleAvatarRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeScheduleAvatarsOuterClass.LeyLineChallengeScheduleAvatars.class);
+      scheduleRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -139,8 +139,8 @@ public final class LeyLineChallengeFriendDataOuterClass extends com.google.proto
 
     private int bitField0_;
     public static final int SCHEDULE_AVATAR_RECORD_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LeyLineChallengeScheduleAvatarsOuterClass.LeyLineChallengeScheduleAvatars> scheduleAvatarRecordList_ =
-        emptyList(emu.grasscutter.net.proto.LeyLineChallengeScheduleAvatarsOuterClass.LeyLineChallengeScheduleAvatars.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LeyLineChallengeScheduleAvatarsOuterClass.LeyLineChallengeScheduleAvatars> scheduleAvatarRecordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeScheduleAvatarsOuterClass.LeyLineChallengeScheduleAvatars.class);
     /**
      * <code>repeated .LeyLineChallengeScheduleAvatars schedule_avatar_record_list = 4;</code>
      */
@@ -190,8 +190,8 @@ public final class LeyLineChallengeFriendDataOuterClass extends com.google.proto
     }
 
     public static final int SCHEDULE_RECORD_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord> scheduleRecordList_ =
-        emptyList(emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord> scheduleRecordList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.class);
     /**
      * <code>repeated .LeyLineChallengeScheduleRecord schedule_record_list = 5;</code>
      */
@@ -515,14 +515,14 @@ public final class LeyLineChallengeFriendDataOuterClass extends com.google.proto
         super.clear();
         bitField0_ = 0;
         if (scheduleAvatarRecordListBuilder_ == null) {
-          scheduleAvatarRecordList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeScheduleAvatarsOuterClass.LeyLineChallengeScheduleAvatars.class);
+          scheduleAvatarRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeScheduleAvatarsOuterClass.LeyLineChallengeScheduleAvatars.class);
         } else {
           scheduleAvatarRecordList_ = null;
           scheduleAvatarRecordListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);;
         if (scheduleRecordListBuilder_ == null) {
-          scheduleRecordList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.class);
+          scheduleRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.class);
         } else {
           scheduleRecordList_ = null;
           scheduleRecordListBuilder_.clear();
@@ -578,7 +578,7 @@ public final class LeyLineChallengeFriendDataOuterClass extends com.google.proto
           scheduleAvatarRecordList_.makeImmutable();
           result.scheduleAvatarRecordList_ = scheduleAvatarRecordList_;
         } else {
-          result.scheduleAvatarRecordList_ = scheduleAvatarRecordListBuilder_.buildProtobufList();
+          result.scheduleAvatarRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(scheduleAvatarRecordListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -586,7 +586,7 @@ public final class LeyLineChallengeFriendDataOuterClass extends com.google.proto
           scheduleRecordList_.makeImmutable();
           result.scheduleRecordList_ = scheduleRecordList_;
         } else {
-          result.scheduleRecordList_ = scheduleRecordListBuilder_.buildProtobufList();
+          result.scheduleRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(scheduleRecordListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -736,11 +736,11 @@ public final class LeyLineChallengeFriendDataOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LeyLineChallengeScheduleAvatarsOuterClass.LeyLineChallengeScheduleAvatars> scheduleAvatarRecordList_ =
-          emptyList(emu.grasscutter.net.proto.LeyLineChallengeScheduleAvatarsOuterClass.LeyLineChallengeScheduleAvatars.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LeyLineChallengeScheduleAvatarsOuterClass.LeyLineChallengeScheduleAvatars> scheduleAvatarRecordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeScheduleAvatarsOuterClass.LeyLineChallengeScheduleAvatars.class);
       private void ensureScheduleAvatarRecordListIsMutable() {
         if (!scheduleAvatarRecordList_.isModifiable()) {
-          scheduleAvatarRecordList_ = makeMutableCopy(scheduleAvatarRecordList_);
+          scheduleAvatarRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(scheduleAvatarRecordList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -858,7 +858,7 @@ public final class LeyLineChallengeFriendDataOuterClass extends com.google.proto
       public Builder addAllScheduleAvatarRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LeyLineChallengeScheduleAvatarsOuterClass.LeyLineChallengeScheduleAvatars> values) {
         if (scheduleAvatarRecordListBuilder_ == null) {
-          scheduleAvatarRecordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          scheduleAvatarRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               scheduleAvatarRecordList_, values);
         } else {
           scheduleAvatarRecordListBuilder_.addAllMessages(values);
@@ -874,7 +874,7 @@ public final class LeyLineChallengeFriendDataOuterClass extends com.google.proto
        */
       public Builder clearScheduleAvatarRecordList() {
         if (scheduleAvatarRecordListBuilder_ == null) {
-          scheduleAvatarRecordList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeScheduleAvatarsOuterClass.LeyLineChallengeScheduleAvatars.class);
+          scheduleAvatarRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeScheduleAvatarsOuterClass.LeyLineChallengeScheduleAvatars.class);
         } else {
           scheduleAvatarRecordListBuilder_.clear();
         }
@@ -970,11 +970,11 @@ public final class LeyLineChallengeFriendDataOuterClass extends com.google.proto
         return scheduleAvatarRecordListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord> scheduleRecordList_ =
-          emptyList(emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord> scheduleRecordList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.class);
       private void ensureScheduleRecordListIsMutable() {
         if (!scheduleRecordList_.isModifiable()) {
-          scheduleRecordList_ = makeMutableCopy(scheduleRecordList_);
+          scheduleRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(scheduleRecordList_);
         }
         bitField0_ |= 0x00000004;
       }
@@ -1092,7 +1092,7 @@ public final class LeyLineChallengeFriendDataOuterClass extends com.google.proto
       public Builder addAllScheduleRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord> values) {
         if (scheduleRecordListBuilder_ == null) {
-          scheduleRecordList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          scheduleRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               scheduleRecordList_, values);
         } else {
           scheduleRecordListBuilder_.addAllMessages(values);
@@ -1108,7 +1108,7 @@ public final class LeyLineChallengeFriendDataOuterClass extends com.google.proto
        */
       public Builder clearScheduleRecordList() {
         if (scheduleRecordListBuilder_ == null) {
-          scheduleRecordList_ = emptyList(emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.class);
+          scheduleRecordList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.class);
         } else {
           scheduleRecordListBuilder_.clear();
         }

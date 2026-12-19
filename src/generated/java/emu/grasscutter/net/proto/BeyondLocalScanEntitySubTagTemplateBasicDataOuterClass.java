@@ -174,7 +174,7 @@ public final class BeyondLocalScanEntitySubTagTemplateBasicDataOuterClass extend
       checkCollisionAttachPointName_ = "";
       checkDistanceAttachPointName_ = "";
       checkSightAttachPointName_ = "";
-      validIntParamList_ = emptyIntList();
+      validIntParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -437,9 +437,8 @@ public final class BeyondLocalScanEntitySubTagTemplateBasicDataOuterClass extend
     }
 
     public static final int VALID_INT_PARAM_LIST_FIELD_NUMBER = 511;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList validIntParamList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList validIntParamList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated int32 valid_int_param_list = 511;</code>
      * @return A list containing the validIntParamList.
@@ -847,7 +846,7 @@ public final class BeyondLocalScanEntitySubTagTemplateBasicDataOuterClass extend
         checkSightAttachPointName_ = "";
         pIEEOFPCMBI_ = false;
         cPKFOGHCPEG_ = false;
-        validIntParamList_ = emptyIntList();
+        validIntParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         filterType_ = 0;
         return this;
       }
@@ -1743,10 +1742,10 @@ public final class BeyondLocalScanEntitySubTagTemplateBasicDataOuterClass extend
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList validIntParamList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList validIntParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureValidIntParamListIsMutable(int capacity) {
         if (!validIntParamList_.isModifiable()) {
-          validIntParamList_ = makeMutableCopy(validIntParamList_, capacity);
+          validIntParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(validIntParamList_, capacity);
         }
         bitField0_ |= 0x00000400;
       }
@@ -1821,7 +1820,7 @@ public final class BeyondLocalScanEntitySubTagTemplateBasicDataOuterClass extend
        * @return This builder for chaining.
        */
       public Builder clearValidIntParamList() {
-        validIntParamList_ = emptyIntList();
+        validIntParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;

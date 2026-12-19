@@ -80,7 +80,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
       super(builder);
     }
     private HomeAvatarSummonAllEventNotify() {
-      summonEventList_ = emptyList(emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.class);
+      summonEventList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
 
     private int bitField0_;
     public static final int SUMMON_EVENT_LIST_FIELD_NUMBER = 2;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo> summonEventList_ =
-        emptyList(emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo> summonEventList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.class);
     /**
      * <code>repeated .HomeAvatarSummonEventInfo summon_event_list = 2;</code>
      */
@@ -358,7 +358,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
         super.clear();
         bitField0_ = 0;
         if (summonEventListBuilder_ == null) {
-          summonEventList_ = emptyList(emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.class);
+          summonEventList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.class);
         } else {
           summonEventList_ = null;
           summonEventListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
           summonEventList_.makeImmutable();
           result.summonEventList_ = summonEventList_;
         } else {
-          result.summonEventList_ = summonEventListBuilder_.buildProtobufList();
+          result.summonEventList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(summonEventListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo> summonEventList_ =
-          emptyList(emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo> summonEventList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.class);
       private void ensureSummonEventListIsMutable() {
         if (!summonEventList_.isModifiable()) {
-          summonEventList_ = makeMutableCopy(summonEventList_);
+          summonEventList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(summonEventList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
       public Builder addAllSummonEventList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo> values) {
         if (summonEventListBuilder_ == null) {
-          summonEventList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          summonEventList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               summonEventList_, values);
         } else {
           summonEventListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class HomeAvatarSummonAllEventNotifyOuterClass extends com.google.p
        */
       public Builder clearSummonEventList() {
         if (summonEventListBuilder_ == null) {
-          summonEventList_ = emptyList(emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.class);
+          summonEventList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.HomeAvatarSummonEventInfoOuterClass.HomeAvatarSummonEventInfo.class);
         } else {
           summonEventListBuilder_.clear();
         }

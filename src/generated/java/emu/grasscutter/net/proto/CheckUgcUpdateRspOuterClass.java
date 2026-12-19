@@ -90,7 +90,7 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private CheckUgcUpdateRsp() {
-      updateUgcGuidList_ = emptyLongList();
+      updateUgcGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       ugcType_ = 0;
     }
 
@@ -125,9 +125,8 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
     }
 
     public static final int UPDATE_UGC_GUID_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList updateUgcGuidList_ =
-        emptyLongList();
+    private emu.grasscutter.tools.protocol.SerializableLongList updateUgcGuidList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
     /**
      * <code>repeated uint64 update_ugc_guid_list = 7;</code>
      * @return A list containing the updateUgcGuidList.
@@ -410,7 +409,7 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
         super.clear();
         bitField0_ = 0;
         retcode_ = 0;
-        updateUgcGuidList_ = emptyLongList();
+        updateUgcGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         ugcType_ = 0;
         return this;
       }
@@ -590,10 +589,10 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList updateUgcGuidList_ = emptyLongList();
+      private emu.grasscutter.tools.protocol.SerializableLongList updateUgcGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
       private void ensureUpdateUgcGuidListIsMutable(int capacity) {
         if (!updateUgcGuidList_.isModifiable()) {
-          updateUgcGuidList_ = makeMutableCopy(updateUgcGuidList_, capacity);
+          updateUgcGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(updateUgcGuidList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -668,7 +667,7 @@ public final class CheckUgcUpdateRspOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearUpdateUgcGuidList() {
-        updateUgcGuidList_ = emptyLongList();
+        updateUgcGuidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

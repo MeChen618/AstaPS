@@ -117,9 +117,9 @@ public final class AbilityMetaUpdateTpsWeaponAmmunitionOuterClass extends com.go
       super(builder);
     }
     private AbilityMetaUpdateTpsWeaponAmmunition() {
-      ammunitionList_ = emptyList(emu.grasscutter.net.proto.TpsAmmunitionChangeOuterClass.TpsAmmunitionChange.class);
+      ammunitionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TpsAmmunitionChangeOuterClass.TpsAmmunitionChange.class);
       updateType_ = 0;
-      accessoryList_ = emptyList(emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo.class);
+      accessoryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -153,8 +153,8 @@ public final class AbilityMetaUpdateTpsWeaponAmmunitionOuterClass extends com.go
     }
 
     public static final int AMMUNITION_LIST_FIELD_NUMBER = 11;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.TpsAmmunitionChangeOuterClass.TpsAmmunitionChange> ammunitionList_ =
-        emptyList(emu.grasscutter.net.proto.TpsAmmunitionChangeOuterClass.TpsAmmunitionChange.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.TpsAmmunitionChangeOuterClass.TpsAmmunitionChange> ammunitionList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TpsAmmunitionChangeOuterClass.TpsAmmunitionChange.class);
     /**
      * <code>repeated .TpsAmmunitionChange ammunition_list = 11;</code>
      */
@@ -222,8 +222,8 @@ public final class AbilityMetaUpdateTpsWeaponAmmunitionOuterClass extends com.go
     }
 
     public static final int ACCESSORY_LIST_FIELD_NUMBER = 15;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo> accessoryList_ =
-        emptyList(emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo> accessoryList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo.class);
     /**
      * <code>repeated .TpsWeaponAccessoryInfo accessory_list = 15;</code>
      */
@@ -512,7 +512,7 @@ public final class AbilityMetaUpdateTpsWeaponAmmunitionOuterClass extends com.go
         bitField0_ = 0;
         lICKDABHPMO_ = false;
         if (ammunitionListBuilder_ == null) {
-          ammunitionList_ = emptyList(emu.grasscutter.net.proto.TpsAmmunitionChangeOuterClass.TpsAmmunitionChange.class);
+          ammunitionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TpsAmmunitionChangeOuterClass.TpsAmmunitionChange.class);
         } else {
           ammunitionList_ = null;
           ammunitionListBuilder_.clear();
@@ -520,7 +520,7 @@ public final class AbilityMetaUpdateTpsWeaponAmmunitionOuterClass extends com.go
         bitField0_ = (bitField0_ & ~0x00000002);;
         updateType_ = 0;
         if (accessoryListBuilder_ == null) {
-          accessoryList_ = emptyList(emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo.class);
+          accessoryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo.class);
         } else {
           accessoryList_ = null;
           accessoryListBuilder_.clear();
@@ -569,7 +569,7 @@ public final class AbilityMetaUpdateTpsWeaponAmmunitionOuterClass extends com.go
           ammunitionList_.makeImmutable();
           result.ammunitionList_ = ammunitionList_;
         } else {
-          result.ammunitionList_ = ammunitionListBuilder_.buildProtobufList();
+          result.ammunitionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(ammunitionListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -581,7 +581,7 @@ public final class AbilityMetaUpdateTpsWeaponAmmunitionOuterClass extends com.go
           accessoryList_.makeImmutable();
           result.accessoryList_ = accessoryList_;
         } else {
-          result.accessoryList_ = accessoryListBuilder_.buildProtobufList();
+          result.accessoryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(accessoryListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -772,11 +772,11 @@ public final class AbilityMetaUpdateTpsWeaponAmmunitionOuterClass extends com.go
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.TpsAmmunitionChangeOuterClass.TpsAmmunitionChange> ammunitionList_ =
-          emptyList(emu.grasscutter.net.proto.TpsAmmunitionChangeOuterClass.TpsAmmunitionChange.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.TpsAmmunitionChangeOuterClass.TpsAmmunitionChange> ammunitionList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TpsAmmunitionChangeOuterClass.TpsAmmunitionChange.class);
       private void ensureAmmunitionListIsMutable() {
         if (!ammunitionList_.isModifiable()) {
-          ammunitionList_ = makeMutableCopy(ammunitionList_);
+          ammunitionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(ammunitionList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -894,7 +894,7 @@ public final class AbilityMetaUpdateTpsWeaponAmmunitionOuterClass extends com.go
       public Builder addAllAmmunitionList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.TpsAmmunitionChangeOuterClass.TpsAmmunitionChange> values) {
         if (ammunitionListBuilder_ == null) {
-          ammunitionList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          ammunitionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               ammunitionList_, values);
         } else {
           ammunitionListBuilder_.addAllMessages(values);
@@ -910,7 +910,7 @@ public final class AbilityMetaUpdateTpsWeaponAmmunitionOuterClass extends com.go
        */
       public Builder clearAmmunitionList() {
         if (ammunitionListBuilder_ == null) {
-          ammunitionList_ = emptyList(emu.grasscutter.net.proto.TpsAmmunitionChangeOuterClass.TpsAmmunitionChange.class);
+          ammunitionList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TpsAmmunitionChangeOuterClass.TpsAmmunitionChange.class);
         } else {
           ammunitionListBuilder_.clear();
         }
@@ -1058,11 +1058,11 @@ public final class AbilityMetaUpdateTpsWeaponAmmunitionOuterClass extends com.go
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo> accessoryList_ =
-          emptyList(emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo> accessoryList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo.class);
       private void ensureAccessoryListIsMutable() {
         if (!accessoryList_.isModifiable()) {
-          accessoryList_ = makeMutableCopy(accessoryList_);
+          accessoryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(accessoryList_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1180,7 +1180,7 @@ public final class AbilityMetaUpdateTpsWeaponAmmunitionOuterClass extends com.go
       public Builder addAllAccessoryList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo> values) {
         if (accessoryListBuilder_ == null) {
-          accessoryList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          accessoryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               accessoryList_, values);
         } else {
           accessoryListBuilder_.addAllMessages(values);
@@ -1196,7 +1196,7 @@ public final class AbilityMetaUpdateTpsWeaponAmmunitionOuterClass extends com.go
        */
       public Builder clearAccessoryList() {
         if (accessoryListBuilder_ == null) {
-          accessoryList_ = emptyList(emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo.class);
+          accessoryList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo.class);
         } else {
           accessoryListBuilder_.clear();
         }

@@ -81,7 +81,7 @@ public final class HomeModuleComfortInfoOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private HomeModuleComfortInfo() {
-      worldSceneBlockComfortValueList_ = emptyIntList();
+      worldSceneBlockComfortValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -115,9 +115,8 @@ public final class HomeModuleComfortInfoOuterClass extends com.google.protobuf.G
     }
 
     public static final int WORLD_SCENE_BLOCK_COMFORT_VALUE_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList worldSceneBlockComfortValueList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList worldSceneBlockComfortValueList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 world_scene_block_comfort_value_list = 7;</code>
      * @return A list containing the worldSceneBlockComfortValueList.
@@ -390,7 +389,7 @@ public final class HomeModuleComfortInfoOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         moduleId_ = 0;
-        worldSceneBlockComfortValueList_ = emptyIntList();
+        worldSceneBlockComfortValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         roomSceneComfortValue_ = 0;
         return this;
       }
@@ -570,10 +569,10 @@ public final class HomeModuleComfortInfoOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList worldSceneBlockComfortValueList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList worldSceneBlockComfortValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureWorldSceneBlockComfortValueListIsMutable(int capacity) {
         if (!worldSceneBlockComfortValueList_.isModifiable()) {
-          worldSceneBlockComfortValueList_ = makeMutableCopy(worldSceneBlockComfortValueList_, capacity);
+          worldSceneBlockComfortValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(worldSceneBlockComfortValueList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -648,7 +647,7 @@ public final class HomeModuleComfortInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearWorldSceneBlockComfortValueList() {
-        worldSceneBlockComfortValueList_ = emptyIntList();
+        worldSceneBlockComfortValueList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

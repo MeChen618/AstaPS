@@ -182,8 +182,8 @@ public final class InstructionPinConfigOuterClass extends com.google.protobuf.Ge
     }
     private InstructionPinConfig() {
       name_ = "";
-      tagList_ = emptyList(emu.grasscutter.net.proto.InstructionPinTagConfigOuterClass.InstructionPinTagConfig.class);
-      dAFKBCJFIFD_ = emptyList(emu.grasscutter.net.proto.MCPGJKJPLGGOuterClass.MCPGJKJPLGG.class);
+      tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionPinTagConfigOuterClass.InstructionPinTagConfig.class);
+      dAFKBCJFIFD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MCPGJKJPLGGOuterClass.MCPGJKJPLGG.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -324,8 +324,8 @@ public final class InstructionPinConfigOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int TAG_LIST_FIELD_NUMBER = 5;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionPinTagConfigOuterClass.InstructionPinTagConfig> tagList_ =
-        emptyList(emu.grasscutter.net.proto.InstructionPinTagConfigOuterClass.InstructionPinTagConfig.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionPinTagConfigOuterClass.InstructionPinTagConfig> tagList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionPinTagConfigOuterClass.InstructionPinTagConfig.class);
     /**
      * <code>repeated .InstructionPinTagConfig tag_list = 5;</code>
      */
@@ -375,8 +375,8 @@ public final class InstructionPinConfigOuterClass extends com.google.protobuf.Ge
     }
 
     public static final int DAFKBCJFIFD_FIELD_NUMBER = 6;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MCPGJKJPLGGOuterClass.MCPGJKJPLGG> dAFKBCJFIFD_ =
-        emptyList(emu.grasscutter.net.proto.MCPGJKJPLGGOuterClass.MCPGJKJPLGG.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MCPGJKJPLGGOuterClass.MCPGJKJPLGG> dAFKBCJFIFD_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MCPGJKJPLGGOuterClass.MCPGJKJPLGG.class);
     /**
      * <code>repeated .MCPGJKJPLGG DAFKBCJFIFD = 6;</code>
      */
@@ -834,14 +834,14 @@ public final class InstructionPinConfigOuterClass extends com.google.protobuf.Ge
           aHMHMPLGDPEBuilder_ = null;
         }
         if (tagListBuilder_ == null) {
-          tagList_ = emptyList(emu.grasscutter.net.proto.InstructionPinTagConfigOuterClass.InstructionPinTagConfig.class);
+          tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionPinTagConfigOuterClass.InstructionPinTagConfig.class);
         } else {
           tagList_ = null;
           tagListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000020);;
         if (dAFKBCJFIFDBuilder_ == null) {
-          dAFKBCJFIFD_ = emptyList(emu.grasscutter.net.proto.MCPGJKJPLGGOuterClass.MCPGJKJPLGG.class);
+          dAFKBCJFIFD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MCPGJKJPLGGOuterClass.MCPGJKJPLGG.class);
         } else {
           dAFKBCJFIFD_ = null;
           dAFKBCJFIFDBuilder_.clear();
@@ -920,7 +920,7 @@ public final class InstructionPinConfigOuterClass extends com.google.protobuf.Ge
           tagList_.makeImmutable();
           result.tagList_ = tagList_;
         } else {
-          result.tagList_ = tagListBuilder_.buildProtobufList();
+          result.tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(tagListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
@@ -928,7 +928,7 @@ public final class InstructionPinConfigOuterClass extends com.google.protobuf.Ge
           dAFKBCJFIFD_.makeImmutable();
           result.dAFKBCJFIFD_ = dAFKBCJFIFD_;
         } else {
-          result.dAFKBCJFIFD_ = dAFKBCJFIFDBuilder_.buildProtobufList();
+          result.dAFKBCJFIFD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(dAFKBCJFIFDBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
@@ -1506,11 +1506,11 @@ public final class InstructionPinConfigOuterClass extends com.google.protobuf.Ge
         bitField0_ |= 0x00000002;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.InstructionPinTagConfigOuterClass.InstructionPinTagConfig> tagList_ =
-          emptyList(emu.grasscutter.net.proto.InstructionPinTagConfigOuterClass.InstructionPinTagConfig.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.InstructionPinTagConfigOuterClass.InstructionPinTagConfig> tagList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionPinTagConfigOuterClass.InstructionPinTagConfig.class);
       private void ensureTagListIsMutable() {
         if (!tagList_.isModifiable()) {
-          tagList_ = makeMutableCopy(tagList_);
+          tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(tagList_);
         }
         bitField0_ |= 0x00000020;
       }
@@ -1628,7 +1628,7 @@ public final class InstructionPinConfigOuterClass extends com.google.protobuf.Ge
       public Builder addAllTagList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InstructionPinTagConfigOuterClass.InstructionPinTagConfig> values) {
         if (tagListBuilder_ == null) {
-          tagList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               tagList_, values);
         } else {
           tagListBuilder_.addAllMessages(values);
@@ -1644,7 +1644,7 @@ public final class InstructionPinConfigOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearTagList() {
         if (tagListBuilder_ == null) {
-          tagList_ = emptyList(emu.grasscutter.net.proto.InstructionPinTagConfigOuterClass.InstructionPinTagConfig.class);
+          tagList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.InstructionPinTagConfigOuterClass.InstructionPinTagConfig.class);
         } else {
           tagListBuilder_.clear();
         }
@@ -1740,11 +1740,11 @@ public final class InstructionPinConfigOuterClass extends com.google.protobuf.Ge
         return tagListBuilder_;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.MCPGJKJPLGGOuterClass.MCPGJKJPLGG> dAFKBCJFIFD_ =
-          emptyList(emu.grasscutter.net.proto.MCPGJKJPLGGOuterClass.MCPGJKJPLGG.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.MCPGJKJPLGGOuterClass.MCPGJKJPLGG> dAFKBCJFIFD_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MCPGJKJPLGGOuterClass.MCPGJKJPLGG.class);
       private void ensureDAFKBCJFIFDIsMutable() {
         if (!dAFKBCJFIFD_.isModifiable()) {
-          dAFKBCJFIFD_ = makeMutableCopy(dAFKBCJFIFD_);
+          dAFKBCJFIFD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dAFKBCJFIFD_);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1862,7 +1862,7 @@ public final class InstructionPinConfigOuterClass extends com.google.protobuf.Ge
       public Builder addAllDAFKBCJFIFD(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MCPGJKJPLGGOuterClass.MCPGJKJPLGG> values) {
         if (dAFKBCJFIFDBuilder_ == null) {
-          dAFKBCJFIFD_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          dAFKBCJFIFD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               dAFKBCJFIFD_, values);
         } else {
           dAFKBCJFIFDBuilder_.addAllMessages(values);
@@ -1878,7 +1878,7 @@ public final class InstructionPinConfigOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearDAFKBCJFIFD() {
         if (dAFKBCJFIFDBuilder_ == null) {
-          dAFKBCJFIFD_ = emptyList(emu.grasscutter.net.proto.MCPGJKJPLGGOuterClass.MCPGJKJPLGG.class);
+          dAFKBCJFIFD_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MCPGJKJPLGGOuterClass.MCPGJKJPLGG.class);
         } else {
           dAFKBCJFIFDBuilder_.clear();
         }

@@ -81,7 +81,7 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
       super(builder);
     }
     private FishPoolInfo() {
-      fishAreaList_ = emptyIntList();
+      fishAreaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -115,9 +115,8 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
     }
 
     public static final int FISH_AREA_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fishAreaList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList fishAreaList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 fish_area_list = 2;</code>
      * @return A list containing the fishAreaList.
@@ -390,7 +389,7 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
         super.clear();
         bitField0_ = 0;
         poolId_ = 0;
-        fishAreaList_ = emptyIntList();
+        fishAreaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         todayFishNum_ = 0;
         return this;
       }
@@ -570,10 +569,10 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList fishAreaList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList fishAreaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureFishAreaListIsMutable(int capacity) {
         if (!fishAreaList_.isModifiable()) {
-          fishAreaList_ = makeMutableCopy(fishAreaList_, capacity);
+          fishAreaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(fishAreaList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -648,7 +647,7 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearFishAreaList() {
-        fishAreaList_ = emptyIntList();
+        fishAreaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

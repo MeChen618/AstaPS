@@ -127,9 +127,9 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private BrickBreakerLevelInfo() {
-      hLKOMBLCIDH_ = emptyIntList();
-      hNLHJKAIJMH_ = emptyIntList();
-      dAOEBJPMJCK_ = emptyIntList();
+      hLKOMBLCIDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      hNLHJKAIJMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      dAOEBJPMJCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -174,9 +174,8 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
     }
 
     public static final int HLKOMBLCIDH_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList hLKOMBLCIDH_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList hLKOMBLCIDH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 HLKOMBLCIDH = 3;</code>
      * @return A list containing the hLKOMBLCIDH.
@@ -204,9 +203,8 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
     private int hLKOMBLCIDHMemoizedSerializedSize = -1;
 
     public static final int HNLHJKAIJMH_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList hNLHJKAIJMH_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList hNLHJKAIJMH_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 HNLHJKAIJMH = 4;</code>
      * @return A list containing the hNLHJKAIJMH.
@@ -256,9 +254,8 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
     }
 
     public static final int DAOEBJPMJCK_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList dAOEBJPMJCK_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList dAOEBJPMJCK_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 DAOEBJPMJCK = 7;</code>
      * @return A list containing the dAOEBJPMJCK.
@@ -599,11 +596,11 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
         bitField0_ = 0;
         levelId_ = 0;
         isFinish_ = false;
-        hLKOMBLCIDH_ = emptyIntList();
-        hNLHJKAIJMH_ = emptyIntList();
+        hLKOMBLCIDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+        hNLHJKAIJMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         maxScore_ = 0;
         isCanStart_ = false;
-        dAOEBJPMJCK_ = emptyIntList();
+        dAOEBJPMJCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
 
@@ -902,10 +899,10 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList hLKOMBLCIDH_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList hLKOMBLCIDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureHLKOMBLCIDHIsMutable(int capacity) {
         if (!hLKOMBLCIDH_.isModifiable()) {
-          hLKOMBLCIDH_ = makeMutableCopy(hLKOMBLCIDH_, capacity);
+          hLKOMBLCIDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hLKOMBLCIDH_, capacity);
         }
         bitField0_ |= 0x00000004;
       }
@@ -980,16 +977,16 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearHLKOMBLCIDH() {
-        hLKOMBLCIDH_ = emptyIntList();
+        hLKOMBLCIDH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList hNLHJKAIJMH_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList hNLHJKAIJMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureHNLHJKAIJMHIsMutable(int capacity) {
         if (!hNLHJKAIJMH_.isModifiable()) {
-          hNLHJKAIJMH_ = makeMutableCopy(hNLHJKAIJMH_, capacity);
+          hNLHJKAIJMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(hNLHJKAIJMH_, capacity);
         }
         bitField0_ |= 0x00000008;
       }
@@ -1064,7 +1061,7 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearHNLHJKAIJMH() {
-        hNLHJKAIJMH_ = emptyIntList();
+        hNLHJKAIJMH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
@@ -1134,10 +1131,10 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList dAOEBJPMJCK_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList dAOEBJPMJCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureDAOEBJPMJCKIsMutable(int capacity) {
         if (!dAOEBJPMJCK_.isModifiable()) {
-          dAOEBJPMJCK_ = makeMutableCopy(dAOEBJPMJCK_, capacity);
+          dAOEBJPMJCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(dAOEBJPMJCK_, capacity);
         }
         bitField0_ |= 0x00000040;
       }
@@ -1212,7 +1209,7 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearDAOEBJPMJCK() {
-        dAOEBJPMJCK_ = emptyIntList();
+        dAOEBJPMJCK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;

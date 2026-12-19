@@ -103,8 +103,8 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
       super(builder);
     }
     private TakeAchievementRewardRsp() {
-      itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
-      idList_ = emptyIntList();
+      itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      idList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -127,8 +127,8 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int ITEM_LIST_FIELD_NUMBER = 3;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
-        emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
     /**
      * <code>repeated .ItemParam item_list = 3;</code>
      */
@@ -178,9 +178,8 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
     }
 
     public static final int ID_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList idList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList idList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 id_list = 12;</code>
      * @return A list containing the idList.
@@ -462,13 +461,13 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         super.clear();
         bitField0_ = 0;
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemList_ = null;
           itemListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
-        idList_ = emptyIntList();
+        idList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         retcode_ = 0;
         return this;
       }
@@ -509,7 +508,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
           itemList_.makeImmutable();
           result.itemList_ = itemList_;
         } else {
-          result.itemList_ = itemListBuilder_.buildProtobufList();
+          result.itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(itemListBuilder_.buildProtobufList());
         }
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -654,11 +653,11 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
-          emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
       private void ensureItemListIsMutable() {
         if (!itemList_.isModifiable()) {
-          itemList_ = makeMutableCopy(itemList_);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(itemList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -776,7 +775,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
         if (itemListBuilder_ == null) {
-          itemList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               itemList_, values);
         } else {
           itemListBuilder_.addAllMessages(values);
@@ -792,7 +791,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
-          itemList_ = emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
+          itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.class);
         } else {
           itemListBuilder_.clear();
         }
@@ -888,10 +887,10 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
         return itemListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList idList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList idList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureIdListIsMutable(int capacity) {
         if (!idList_.isModifiable()) {
-          idList_ = makeMutableCopy(idList_, capacity);
+          idList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(idList_, capacity);
         }
         bitField0_ |= 0x00000002;
       }
@@ -966,7 +965,7 @@ public final class TakeAchievementRewardRspOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearIdList() {
-        idList_ = emptyIntList();
+        idList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;

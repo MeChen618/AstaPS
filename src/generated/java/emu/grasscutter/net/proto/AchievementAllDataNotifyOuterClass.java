@@ -97,8 +97,8 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
       super(builder);
     }
     private AchievementAllDataNotify() {
-      rewardTakenGoalIdList_ = emptyIntList();
-      achievementList_ = emptyList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement.class);
+      rewardTakenGoalIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
+      achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -121,9 +121,8 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
 
     private int bitField0_;
     public static final int REWARD_TAKEN_GOAL_ID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList rewardTakenGoalIdList_ =
-        emptyIntList();
+    private emu.grasscutter.tools.protocol.SerializableIntList rewardTakenGoalIdList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     /**
      * <code>repeated uint32 reward_taken_goal_id_list = 3;</code>
      * @return A list containing the rewardTakenGoalIdList.
@@ -151,8 +150,8 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
     private int rewardTakenGoalIdListMemoizedSerializedSize = -1;
 
     public static final int ACHIEVEMENT_LIST_FIELD_NUMBER = 10;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AchievementOuterClass.Achievement> achievementList_ =
-        emptyList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AchievementOuterClass.Achievement> achievementList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement.class);
     /**
      * <code>repeated .Achievement achievement_list = 10;</code>
      */
@@ -433,9 +432,9 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        rewardTakenGoalIdList_ = emptyIntList();
+        rewardTakenGoalIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         if (achievementListBuilder_ == null) {
-          achievementList_ = emptyList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement.class);
+          achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement.class);
         } else {
           achievementList_ = null;
           achievementListBuilder_.clear();
@@ -484,7 +483,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
           achievementList_.makeImmutable();
           result.achievementList_ = achievementList_;
         } else {
-          result.achievementList_ = achievementListBuilder_.buildProtobufList();
+          result.achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(achievementListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -613,10 +612,10 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList rewardTakenGoalIdList_ = emptyIntList();
+      private emu.grasscutter.tools.protocol.SerializableIntList rewardTakenGoalIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       private void ensureRewardTakenGoalIdListIsMutable(int capacity) {
         if (!rewardTakenGoalIdList_.isModifiable()) {
-          rewardTakenGoalIdList_ = makeMutableCopy(rewardTakenGoalIdList_, capacity);
+          rewardTakenGoalIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(rewardTakenGoalIdList_, capacity);
         }
         bitField0_ |= 0x00000001;
       }
@@ -691,17 +690,17 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearRewardTakenGoalIdList() {
-        rewardTakenGoalIdList_ = emptyIntList();
+        rewardTakenGoalIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.AchievementOuterClass.Achievement> achievementList_ =
-          emptyList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.AchievementOuterClass.Achievement> achievementList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement.class);
       private void ensureAchievementListIsMutable() {
         if (!achievementList_.isModifiable()) {
-          achievementList_ = makeMutableCopy(achievementList_);
+          achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(achievementList_);
         }
         bitField0_ |= 0x00000002;
       }
@@ -819,7 +818,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
       public Builder addAllAchievementList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AchievementOuterClass.Achievement> values) {
         if (achievementListBuilder_ == null) {
-          achievementList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               achievementList_, values);
         } else {
           achievementListBuilder_.addAllMessages(values);
@@ -835,7 +834,7 @@ public final class AchievementAllDataNotifyOuterClass extends com.google.protobu
        */
       public Builder clearAchievementList() {
         if (achievementListBuilder_ == null) {
-          achievementList_ = emptyList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement.class);
+          achievementList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AchievementOuterClass.Achievement.class);
         } else {
           achievementListBuilder_.clear();
         }

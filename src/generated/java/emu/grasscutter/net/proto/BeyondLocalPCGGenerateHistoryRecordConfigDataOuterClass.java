@@ -76,7 +76,7 @@ public final class BeyondLocalPCGGenerateHistoryRecordConfigDataOuterClass exten
       super(builder);
     }
     private BeyondLocalPCGGenerateHistoryRecordConfigData() {
-      eJLDONAKOBN_ = emptyList(emu.grasscutter.net.proto.BeyondLocalPCGUnitInfoConfigDataOuterClass.BeyondLocalPCGUnitInfoConfigData.class);
+      eJLDONAKOBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPCGUnitInfoConfigDataOuterClass.BeyondLocalPCGUnitInfoConfigData.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -99,8 +99,8 @@ public final class BeyondLocalPCGGenerateHistoryRecordConfigDataOuterClass exten
 
     private int bitField0_;
     public static final int EJLDONAKOBN_FIELD_NUMBER = 1;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalPCGUnitInfoConfigDataOuterClass.BeyondLocalPCGUnitInfoConfigData> eJLDONAKOBN_ =
-        emptyList(emu.grasscutter.net.proto.BeyondLocalPCGUnitInfoConfigDataOuterClass.BeyondLocalPCGUnitInfoConfigData.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalPCGUnitInfoConfigDataOuterClass.BeyondLocalPCGUnitInfoConfigData> eJLDONAKOBN_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPCGUnitInfoConfigDataOuterClass.BeyondLocalPCGUnitInfoConfigData.class);
     /**
      * <code>repeated .BeyondLocalPCGUnitInfoConfigData EJLDONAKOBN = 1;</code>
      */
@@ -350,7 +350,7 @@ public final class BeyondLocalPCGGenerateHistoryRecordConfigDataOuterClass exten
         super.clear();
         bitField0_ = 0;
         if (eJLDONAKOBNBuilder_ == null) {
-          eJLDONAKOBN_ = emptyList(emu.grasscutter.net.proto.BeyondLocalPCGUnitInfoConfigDataOuterClass.BeyondLocalPCGUnitInfoConfigData.class);
+          eJLDONAKOBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPCGUnitInfoConfigDataOuterClass.BeyondLocalPCGUnitInfoConfigData.class);
         } else {
           eJLDONAKOBN_ = null;
           eJLDONAKOBNBuilder_.clear();
@@ -395,7 +395,7 @@ public final class BeyondLocalPCGGenerateHistoryRecordConfigDataOuterClass exten
           eJLDONAKOBN_.makeImmutable();
           result.eJLDONAKOBN_ = eJLDONAKOBN_;
         } else {
-          result.eJLDONAKOBN_ = eJLDONAKOBNBuilder_.buildProtobufList();
+          result.eJLDONAKOBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(eJLDONAKOBNBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -496,11 +496,11 @@ public final class BeyondLocalPCGGenerateHistoryRecordConfigDataOuterClass exten
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.BeyondLocalPCGUnitInfoConfigDataOuterClass.BeyondLocalPCGUnitInfoConfigData> eJLDONAKOBN_ =
-          emptyList(emu.grasscutter.net.proto.BeyondLocalPCGUnitInfoConfigDataOuterClass.BeyondLocalPCGUnitInfoConfigData.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.BeyondLocalPCGUnitInfoConfigDataOuterClass.BeyondLocalPCGUnitInfoConfigData> eJLDONAKOBN_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPCGUnitInfoConfigDataOuterClass.BeyondLocalPCGUnitInfoConfigData.class);
       private void ensureEJLDONAKOBNIsMutable() {
         if (!eJLDONAKOBN_.isModifiable()) {
-          eJLDONAKOBN_ = makeMutableCopy(eJLDONAKOBN_);
+          eJLDONAKOBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(eJLDONAKOBN_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -618,7 +618,7 @@ public final class BeyondLocalPCGGenerateHistoryRecordConfigDataOuterClass exten
       public Builder addAllEJLDONAKOBN(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondLocalPCGUnitInfoConfigDataOuterClass.BeyondLocalPCGUnitInfoConfigData> values) {
         if (eJLDONAKOBNBuilder_ == null) {
-          eJLDONAKOBN_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          eJLDONAKOBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               eJLDONAKOBN_, values);
         } else {
           eJLDONAKOBNBuilder_.addAllMessages(values);
@@ -634,7 +634,7 @@ public final class BeyondLocalPCGGenerateHistoryRecordConfigDataOuterClass exten
        */
       public Builder clearEJLDONAKOBN() {
         if (eJLDONAKOBNBuilder_ == null) {
-          eJLDONAKOBN_ = emptyList(emu.grasscutter.net.proto.BeyondLocalPCGUnitInfoConfigDataOuterClass.BeyondLocalPCGUnitInfoConfigData.class);
+          eJLDONAKOBN_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondLocalPCGUnitInfoConfigDataOuterClass.BeyondLocalPCGUnitInfoConfigData.class);
         } else {
           eJLDONAKOBNBuilder_.clear();
         }

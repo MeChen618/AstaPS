@@ -80,7 +80,7 @@ public final class DeshretObeliskChestInfoNotifyOuterClass extends com.google.pr
       super(builder);
     }
     private DeshretObeliskChestInfoNotify() {
-      chestInfoList_ = emptyList(emu.grasscutter.net.proto.DeshretObeliskChestInfoOuterClass.DeshretObeliskChestInfo.class);
+      chestInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DeshretObeliskChestInfoOuterClass.DeshretObeliskChestInfo.class);
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,8 +103,8 @@ public final class DeshretObeliskChestInfoNotifyOuterClass extends com.google.pr
 
     private int bitField0_;
     public static final int CHEST_INFO_LIST_FIELD_NUMBER = 4;
-    private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DeshretObeliskChestInfoOuterClass.DeshretObeliskChestInfo> chestInfoList_ =
-        emptyList(emu.grasscutter.net.proto.DeshretObeliskChestInfoOuterClass.DeshretObeliskChestInfo.class);
+    private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DeshretObeliskChestInfoOuterClass.DeshretObeliskChestInfo> chestInfoList_ =
+        emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DeshretObeliskChestInfoOuterClass.DeshretObeliskChestInfo.class);
     /**
      * <code>repeated .DeshretObeliskChestInfo chest_info_list = 4;</code>
      */
@@ -358,7 +358,7 @@ public final class DeshretObeliskChestInfoNotifyOuterClass extends com.google.pr
         super.clear();
         bitField0_ = 0;
         if (chestInfoListBuilder_ == null) {
-          chestInfoList_ = emptyList(emu.grasscutter.net.proto.DeshretObeliskChestInfoOuterClass.DeshretObeliskChestInfo.class);
+          chestInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DeshretObeliskChestInfoOuterClass.DeshretObeliskChestInfo.class);
         } else {
           chestInfoList_ = null;
           chestInfoListBuilder_.clear();
@@ -403,7 +403,7 @@ public final class DeshretObeliskChestInfoNotifyOuterClass extends com.google.pr
           chestInfoList_.makeImmutable();
           result.chestInfoList_ = chestInfoList_;
         } else {
-          result.chestInfoList_ = chestInfoListBuilder_.buildProtobufList();
+          result.chestInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.from(chestInfoListBuilder_.buildProtobufList());
         }
         }
         result.bitField0_ |= to_bitField0_;
@@ -504,11 +504,11 @@ public final class DeshretObeliskChestInfoNotifyOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.ProtobufList<emu.grasscutter.net.proto.DeshretObeliskChestInfoOuterClass.DeshretObeliskChestInfo> chestInfoList_ =
-          emptyList(emu.grasscutter.net.proto.DeshretObeliskChestInfoOuterClass.DeshretObeliskChestInfo.class);
+      private emu.grasscutter.tools.protocol.SerializableProtobufList<emu.grasscutter.net.proto.DeshretObeliskChestInfoOuterClass.DeshretObeliskChestInfo> chestInfoList_ =
+          emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DeshretObeliskChestInfoOuterClass.DeshretObeliskChestInfo.class);
       private void ensureChestInfoListIsMutable() {
         if (!chestInfoList_.isModifiable()) {
-          chestInfoList_ = makeMutableCopy(chestInfoList_);
+          chestInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(chestInfoList_);
         }
         bitField0_ |= 0x00000001;
       }
@@ -626,7 +626,7 @@ public final class DeshretObeliskChestInfoNotifyOuterClass extends com.google.pr
       public Builder addAllChestInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.DeshretObeliskChestInfoOuterClass.DeshretObeliskChestInfo> values) {
         if (chestInfoListBuilder_ == null) {
-          chestInfoList_ = com.google.protobuf.Internal.ProtobufList.concatenate(
+          chestInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(
               chestInfoList_, values);
         } else {
           chestInfoListBuilder_.addAllMessages(values);
@@ -642,7 +642,7 @@ public final class DeshretObeliskChestInfoNotifyOuterClass extends com.google.pr
        */
       public Builder clearChestInfoList() {
         if (chestInfoListBuilder_ == null) {
-          chestInfoList_ = emptyList(emu.grasscutter.net.proto.DeshretObeliskChestInfoOuterClass.DeshretObeliskChestInfo.class);
+          chestInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.DeshretObeliskChestInfoOuterClass.DeshretObeliskChestInfo.class);
         } else {
           chestInfoListBuilder_.clear();
         }
