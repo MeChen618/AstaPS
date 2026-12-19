@@ -67,6 +67,8 @@ public final class ProtocolJavaGenerator {
             }
         }
 
+        prepareSerializableGeneratedFields(javaOut);
+
         long javaFiles;
         try (Stream<Path> files = Files.walk(javaOut)) {
             javaFiles = files.filter(path -> path.toString().endsWith(".java")).count();
@@ -87,6 +89,78 @@ public final class ProtocolJavaGenerator {
         try (Stream<Path> paths = Files.walk(directory)) {
             for (var path : paths.sorted(Comparator.reverseOrder()).toList()) {
                 Files.delete(path);
+            }
+        }
+    }
+
+    private static void prepareSerializableGeneratedFields(Path javaOut) throws IOException {
+        try (Stream<Path> files = Files.walk(javaOut)) {
+            for (var javaFile : files.filter(path -> path.toString().endsWith(".java")).toList()) {
+                var source = Files.readString(javaFile, StandardCharsets.UTF_8);
+                var updated =
+                        source.replace(
+                                        "@SuppressWarnings(\"serial\")",
+                                        "")
+                                .replace(
+                                        "com.google.protobuf.Internal.ProtobufList<",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList<")
+                                .replace(
+                                        "com.google.protobuf.Internal.IntList",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList<java.lang.Integer>")
+                                .replace(
+                                        "com.google.protobuf.Internal.LongList",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList<java.lang.Long>")
+                                .replace(
+                                        "com.google.protobuf.Internal.FloatList",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList<java.lang.Float>")
+                                .replace(
+                                        "com.google.protobuf.Internal.DoubleList",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList<java.lang.Double>")
+                                .replace(
+                                        "com.google.protobuf.Internal.BooleanList",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList<java.lang.Boolean>")
+                                .replace(
+                                        "com.google.protobuf.Internal.StringList",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList<java.lang.String>")
+                                .replace(
+                                        "com.google.protobuf.MapField<",
+                                        "emu.grasscutter.tools.protocol.SerializableMapField<")
+                                .replace(
+                                        "com.google.protobuf.MapField.emptyMapField(",
+                                        "emu.grasscutter.tools.protocol.SerializableMapField.emptyMapField(")
+                                .replace(
+                                        "com.google.protobuf.MapField.newMapField(",
+                                        "emu.grasscutter.tools.protocol.SerializableMapField.newMapField(")
+                                .replace(
+                                        "com.google.protobuf.Internal.ProtobufList.concatenate(",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(")
+                                .replace(
+                                        "emptyIntList()",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList()")
+                                .replace(
+                                        "emptyLongList()",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList()")
+                                .replace(
+                                        "emptyFloatList()",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList()")
+                                .replace(
+                                        "emptyDoubleList()",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyDoubleList()")
+                                .replace(
+                                        "emptyBooleanList()",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList()")
+                                .replace(
+                                        "emptyStringList()",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyStringList()")
+                                .replace(
+                                        "emptyList(",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(")
+                                .replace(
+                                        "makeMutableCopy(",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(");
+                if (!updated.equals(source)) {
+                    Files.writeString(javaFile, updated, StandardCharsets.UTF_8);
+                }
             }
         }
     }
