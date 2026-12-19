@@ -152,11 +152,12 @@ public final class ProtocolJavaGenerator {
                                 .replace(
                                         "emptyStringList()",
                                         "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyStringList()")
+                                .replace("// fallthrough", "// fall through")
                                 .replaceAll(
-                                        "(?<![A-Za-z0-9_$])emptyList\\(",
+                                        "(?<![A-Za-z0-9_$.])emptyList\\(",
                                         "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(")
                                 .replaceAll(
-                                        "(?<![A-Za-z0-9_$])makeMutableCopy\\(",
+                                        "(?<![A-Za-z0-9_$.])makeMutableCopy\\(",
                                         "emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(")
                                 .replaceAll(
                                         "(?<![A-Za-z0-9_$])([A-Za-z_$][A-Za-z0-9_$]*)\\.buildProtobufList\\(\\)",
