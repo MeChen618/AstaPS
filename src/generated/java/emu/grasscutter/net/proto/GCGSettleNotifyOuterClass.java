@@ -2244,10 +2244,10 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 580;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 580:
           break;
         }
@@ -2283,10 +2283,10 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 580;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 580:
           break;
         }
@@ -2352,10 +2352,10 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 580;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 580:
           break;
         }
@@ -2371,10 +2371,10 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 580;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 580:
           break;
         }
@@ -2421,10 +2421,10 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1013;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 1013:
           break;
         }
@@ -2460,10 +2460,10 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1013;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 1013:
           break;
         }
@@ -2529,10 +2529,10 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1013;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 1013:
           break;
         }
@@ -2548,10 +2548,10 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1013;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 1013:
           break;
         }
@@ -2598,10 +2598,10 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1746;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 1746:
           break;
         }
@@ -2637,10 +2637,10 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1746;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 1746:
           break;
         }
@@ -2706,10 +2706,10 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1746;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 1746:
           break;
         }
@@ -2725,10 +2725,10 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1746;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 1746:
           break;
         }
@@ -2775,10 +2775,10 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1807;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 1807:
           break;
         }
@@ -2814,10 +2814,10 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1807;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 1807:
           break;
         }
@@ -2883,10 +2883,10 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1807;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 1807:
           break;
         }
@@ -2902,10 +2902,10 @@ public final class GCGSettleNotifyOuterClass extends com.google.protobuf.Generat
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1807;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 1807:
           break;
         }

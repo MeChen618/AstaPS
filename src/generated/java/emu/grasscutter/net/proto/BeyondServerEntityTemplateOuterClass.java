@@ -1887,10 +1887,10 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 21;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 21:
           break;
         }
@@ -1926,10 +1926,10 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 21;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 21:
           break;
         }
@@ -1995,10 +1995,10 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 21;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 21:
           break;
         }
@@ -2014,10 +2014,10 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 21;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 21:
           break;
         }
@@ -2064,10 +2064,10 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 22;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 22:
           break;
         }
@@ -2103,10 +2103,10 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 22;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 22:
           break;
         }
@@ -2172,10 +2172,10 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 22;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 22:
           break;
         }
@@ -2191,10 +2191,10 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 22;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 22:
           break;
         }
@@ -2241,10 +2241,10 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 23;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 23:
           break;
         }
@@ -2280,10 +2280,10 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 23;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 23:
           break;
         }
@@ -2349,10 +2349,10 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 23;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 23:
           break;
         }
@@ -2368,10 +2368,10 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 23;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 23:
           break;
         }
@@ -2418,10 +2418,10 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 24;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 24:
           break;
         }
@@ -2457,10 +2457,10 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 24;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 24:
           break;
         }
@@ -2526,10 +2526,10 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 24;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 24:
           break;
         }
@@ -2545,10 +2545,10 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 24;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 24:
           break;
         }
@@ -2595,10 +2595,10 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 25;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 25:
           break;
         }
@@ -2634,10 +2634,10 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 25;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 25:
           break;
         }
@@ -2703,10 +2703,10 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 25;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 25:
           break;
         }
@@ -2722,10 +2722,10 @@ public final class BeyondServerEntityTemplateOuterClass extends com.google.proto
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 25;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 25:
           break;
         }

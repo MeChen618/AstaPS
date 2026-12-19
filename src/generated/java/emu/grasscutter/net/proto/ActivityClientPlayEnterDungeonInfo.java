@@ -2068,10 +2068,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3093;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 3093:
           break;
         }
@@ -2107,10 +2107,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3093;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 3093:
           break;
         }
@@ -2176,10 +2176,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3093;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 3093:
           break;
         }
@@ -2195,10 +2195,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3093;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 3093:
           break;
         }
@@ -2245,10 +2245,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3243;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 3243:
           break;
         }
@@ -2284,10 +2284,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3243;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 3243:
           break;
         }
@@ -2353,10 +2353,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3243;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 3243:
           break;
         }
@@ -2372,10 +2372,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3243;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 3243:
           break;
         }
@@ -2422,10 +2422,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5428;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 5428:
           break;
         }
@@ -2461,10 +2461,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5428;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 5428:
           break;
         }
@@ -2530,10 +2530,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5428;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 5428:
           break;
         }
@@ -2549,10 +2549,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5428;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 5428:
           break;
         }
@@ -2599,10 +2599,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5751;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 5751:
           break;
         }
@@ -2638,10 +2638,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5751;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 5751:
           break;
         }
@@ -2707,10 +2707,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5751;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 5751:
           break;
         }
@@ -2726,10 +2726,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5751;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 5751:
           break;
         }
@@ -2776,10 +2776,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5839;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 5839:
           break;
         }
@@ -2815,10 +2815,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5839;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 5839:
           break;
         }
@@ -2884,10 +2884,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5839;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 5839:
           break;
         }
@@ -2903,10 +2903,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5839;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 5839:
           break;
         }
@@ -2953,10 +2953,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6356;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 6356:
           break;
         }
@@ -2992,10 +2992,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6356;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 6356:
           break;
         }
@@ -3061,10 +3061,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6356;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 6356:
           break;
         }
@@ -3080,10 +3080,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6356;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 6356:
           break;
         }
@@ -3130,10 +3130,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6550;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 6550:
           break;
         }
@@ -3169,10 +3169,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6550;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 6550:
           break;
         }
@@ -3238,10 +3238,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6550;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 6550:
           break;
         }
@@ -3257,10 +3257,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6550;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 6550:
           break;
         }
@@ -3307,10 +3307,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6586;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 6586:
           break;
         }
@@ -3346,10 +3346,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6586;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 6586:
           break;
         }
@@ -3415,10 +3415,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6586;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 6586:
           break;
         }
@@ -3434,10 +3434,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6586;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 6586:
           break;
         }
@@ -3484,10 +3484,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 7096;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 7096:
           break;
         }
@@ -3523,10 +3523,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 7096;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 7096:
           break;
         }
@@ -3592,10 +3592,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 7096;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 7096:
           break;
         }
@@ -3611,10 +3611,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 7096;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 7096:
           break;
         }
@@ -3661,10 +3661,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 7142;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 7142:
           break;
         }
@@ -3700,10 +3700,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 7142;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 7142:
           break;
         }
@@ -3769,10 +3769,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 7142;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 7142:
           break;
         }
@@ -3788,10 +3788,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 7142;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 7142:
           break;
         }
@@ -3838,10 +3838,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 8377;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 8377:
           break;
         }
@@ -3877,10 +3877,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 8377;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 8377:
           break;
         }
@@ -3946,10 +3946,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 8377;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 8377:
           break;
         }
@@ -3965,10 +3965,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 8377;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 8377:
           break;
         }
@@ -4015,10 +4015,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 9183;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 9183:
           break;
         }
@@ -4054,10 +4054,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 9183;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 9183:
           break;
         }
@@ -4123,10 +4123,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 9183;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 9183:
           break;
         }
@@ -4142,10 +4142,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 9183;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 9183:
           break;
         }
@@ -4192,10 +4192,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 10440;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 10440:
           break;
         }
@@ -4231,10 +4231,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 10440;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 10440:
           break;
         }
@@ -4300,10 +4300,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 10440;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 10440:
           break;
         }
@@ -4319,10 +4319,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 10440;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 10440:
           break;
         }
@@ -4369,10 +4369,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12612;
-          bitField0_ |= 0x00002000; // fallthrough
+          bitField0_ |= 0x00002000; // fall through
         case 12612:
           break;
         }
@@ -4408,10 +4408,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12612;
-          bitField0_ |= 0x00002000; // fallthrough
+          bitField0_ |= 0x00002000; // fall through
         case 12612:
           break;
         }
@@ -4477,10 +4477,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12612;
-          bitField0_ |= 0x00002000; // fallthrough
+          bitField0_ |= 0x00002000; // fall through
         case 12612:
           break;
         }
@@ -4496,10 +4496,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12612;
-          bitField0_ |= 0x00002000; // fallthrough
+          bitField0_ |= 0x00002000; // fall through
         case 12612:
           break;
         }
@@ -4546,10 +4546,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13830;
-          bitField0_ |= 0x00004000; // fallthrough
+          bitField0_ |= 0x00004000; // fall through
         case 13830:
           break;
         }
@@ -4585,10 +4585,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13830;
-          bitField0_ |= 0x00004000; // fallthrough
+          bitField0_ |= 0x00004000; // fall through
         case 13830:
           break;
         }
@@ -4654,10 +4654,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13830;
-          bitField0_ |= 0x00004000; // fallthrough
+          bitField0_ |= 0x00004000; // fall through
         case 13830:
           break;
         }
@@ -4673,10 +4673,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13830;
-          bitField0_ |= 0x00004000; // fallthrough
+          bitField0_ |= 0x00004000; // fall through
         case 13830:
           break;
         }
@@ -4723,10 +4723,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 14285;
-          bitField0_ |= 0x00008000; // fallthrough
+          bitField0_ |= 0x00008000; // fall through
         case 14285:
           break;
         }
@@ -4762,10 +4762,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 14285;
-          bitField0_ |= 0x00008000; // fallthrough
+          bitField0_ |= 0x00008000; // fall through
         case 14285:
           break;
         }
@@ -4831,10 +4831,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 14285;
-          bitField0_ |= 0x00008000; // fallthrough
+          bitField0_ |= 0x00008000; // fall through
         case 14285:
           break;
         }
@@ -4850,10 +4850,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 14285;
-          bitField0_ |= 0x00008000; // fallthrough
+          bitField0_ |= 0x00008000; // fall through
         case 14285:
           break;
         }
@@ -4900,10 +4900,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15146;
-          bitField0_ |= 0x00010000; // fallthrough
+          bitField0_ |= 0x00010000; // fall through
         case 15146:
           break;
         }
@@ -4939,10 +4939,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15146;
-          bitField0_ |= 0x00010000; // fallthrough
+          bitField0_ |= 0x00010000; // fall through
         case 15146:
           break;
         }
@@ -5008,10 +5008,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15146;
-          bitField0_ |= 0x00010000; // fallthrough
+          bitField0_ |= 0x00010000; // fall through
         case 15146:
           break;
         }
@@ -5027,10 +5027,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15146;
-          bitField0_ |= 0x00010000; // fallthrough
+          bitField0_ |= 0x00010000; // fall through
         case 15146:
           break;
         }
@@ -5077,10 +5077,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 16081;
-          bitField0_ |= 0x00020000; // fallthrough
+          bitField0_ |= 0x00020000; // fall through
         case 16081:
           break;
         }
@@ -5116,10 +5116,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 16081;
-          bitField0_ |= 0x00020000; // fallthrough
+          bitField0_ |= 0x00020000; // fall through
         case 16081:
           break;
         }
@@ -5185,10 +5185,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 16081;
-          bitField0_ |= 0x00020000; // fallthrough
+          bitField0_ |= 0x00020000; // fall through
         case 16081:
           break;
         }
@@ -5204,10 +5204,10 @@ public final class ActivityClientPlayEnterDungeonInfo extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 16081;
-          bitField0_ |= 0x00020000; // fallthrough
+          bitField0_ |= 0x00020000; // fall through
         case 16081:
           break;
         }

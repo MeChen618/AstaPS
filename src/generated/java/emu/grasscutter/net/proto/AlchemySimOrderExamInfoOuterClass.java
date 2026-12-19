@@ -836,10 +836,10 @@ public final class AlchemySimOrderExamInfoOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 4:
           break;
         }
@@ -875,10 +875,10 @@ public final class AlchemySimOrderExamInfoOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 4:
           break;
         }
@@ -944,10 +944,10 @@ public final class AlchemySimOrderExamInfoOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 4:
           break;
         }
@@ -963,10 +963,10 @@ public final class AlchemySimOrderExamInfoOuterClass extends com.google.protobuf
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 4:
           break;
         }
@@ -1013,10 +1013,10 @@ public final class AlchemySimOrderExamInfoOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 12:
           break;
         }
@@ -1052,10 +1052,10 @@ public final class AlchemySimOrderExamInfoOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 12:
           break;
         }
@@ -1121,10 +1121,10 @@ public final class AlchemySimOrderExamInfoOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 12:
           break;
         }
@@ -1140,10 +1140,10 @@ public final class AlchemySimOrderExamInfoOuterClass extends com.google.protobuf
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 12:
           break;
         }

@@ -2324,10 +2324,10 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
 
         switch (sourceCase_) {
         default:
-          clearSourceHasBits(); // fallthrough
+          clearSourceHasBits(); // fall through
         case 0:
           sourceCase_ = 1;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 1:
           break;
         }
@@ -2354,10 +2354,10 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         source_ = input.readUInt32();
         switch (sourceCase_) {
         default:
-          clearSourceHasBits(); // fallthrough
+          clearSourceHasBits(); // fall through
         case 0:
           sourceCase_ = 1;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 1:
           break;
         }
@@ -2389,10 +2389,10 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
 
         switch (sourceCase_) {
         default:
-          clearSourceHasBits(); // fallthrough
+          clearSourceHasBits(); // fall through
         case 0:
           sourceCase_ = 2;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 2:
           break;
         }
@@ -2419,10 +2419,10 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         source_ = input.readUInt32();
         switch (sourceCase_) {
         default:
-          clearSourceHasBits(); // fallthrough
+          clearSourceHasBits(); // fall through
         case 0:
           sourceCase_ = 2;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 2:
           break;
         }
@@ -2469,10 +2469,10 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         }
         switch (infoCase_) {
         default:
-          clearInfoHasBits(); // fallthrough
+          clearInfoHasBits(); // fall through
         case 0:
           infoCase_ = 100;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 100:
           break;
         }
@@ -2508,10 +2508,10 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         }
         switch (infoCase_) {
         default:
-          clearInfoHasBits(); // fallthrough
+          clearInfoHasBits(); // fall through
         case 0:
           infoCase_ = 100;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 100:
           break;
         }
@@ -2577,10 +2577,10 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         }
         switch (infoCase_) {
         default:
-          clearInfoHasBits(); // fallthrough
+          clearInfoHasBits(); // fall through
         case 0:
           infoCase_ = 100;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 100:
           break;
         }
@@ -2596,10 +2596,10 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
             extensionRegistry);
         switch (infoCase_) {
         default:
-          clearInfoHasBits(); // fallthrough
+          clearInfoHasBits(); // fall through
         case 0:
           infoCase_ = 100;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 100:
           break;
         }

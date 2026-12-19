@@ -1723,10 +1723,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 3:
           break;
         }
@@ -1762,10 +1762,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 3:
           break;
         }
@@ -1831,10 +1831,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 3:
           break;
         }
@@ -1850,10 +1850,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 3:
           break;
         }
@@ -1900,10 +1900,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 5:
           break;
         }
@@ -1939,10 +1939,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 5:
           break;
         }
@@ -2008,10 +2008,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 5:
           break;
         }
@@ -2027,10 +2027,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 5:
           break;
         }
@@ -2077,10 +2077,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 9:
           break;
         }
@@ -2116,10 +2116,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 9:
           break;
         }
@@ -2185,10 +2185,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 9:
           break;
         }
@@ -2204,10 +2204,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 9:
           break;
         }
@@ -2254,10 +2254,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 12:
           break;
         }
@@ -2293,10 +2293,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 12:
           break;
         }
@@ -2362,10 +2362,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 12:
           break;
         }
@@ -2381,10 +2381,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 12:
           break;
         }
@@ -2431,10 +2431,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 15:
           break;
         }
@@ -2470,10 +2470,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 15:
           break;
         }
@@ -2539,10 +2539,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 15:
           break;
         }
@@ -2558,10 +2558,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 15:
           break;
         }
@@ -2608,10 +2608,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 303;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 303:
           break;
         }
@@ -2647,10 +2647,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 303;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 303:
           break;
         }
@@ -2716,10 +2716,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 303;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 303:
           break;
         }
@@ -2735,10 +2735,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 303;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 303:
           break;
         }
@@ -2785,10 +2785,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 601;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 601:
           break;
         }
@@ -2824,10 +2824,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 601;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 601:
           break;
         }
@@ -2893,10 +2893,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 601;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 601:
           break;
         }
@@ -2912,10 +2912,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 601;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 601:
           break;
         }
@@ -2962,10 +2962,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1574;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 1574:
           break;
         }
@@ -3001,10 +3001,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1574;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 1574:
           break;
         }
@@ -3070,10 +3070,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1574;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 1574:
           break;
         }
@@ -3089,10 +3089,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1574;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 1574:
           break;
         }
@@ -3139,10 +3139,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1872;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 1872:
           break;
         }
@@ -3178,10 +3178,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1872;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 1872:
           break;
         }
@@ -3247,10 +3247,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1872;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 1872:
           break;
         }
@@ -3266,10 +3266,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1872;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 1872:
           break;
         }
@@ -3316,10 +3316,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1957;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 1957:
           break;
         }
@@ -3355,10 +3355,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1957;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 1957:
           break;
         }
@@ -3424,10 +3424,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1957;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 1957:
           break;
         }
@@ -3443,10 +3443,10 @@ public final class BeyondPlayerReportReq extends com.google.protobuf.GeneratedFi
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1957;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 1957:
           break;
         }

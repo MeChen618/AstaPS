@@ -1049,10 +1049,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         }
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fallthrough
+          clearParamHasBits(); // fall through
         case 0:
           paramCase_ = 10;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 10:
           break;
         }
@@ -1088,10 +1088,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         }
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fallthrough
+          clearParamHasBits(); // fall through
         case 0:
           paramCase_ = 10;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 10:
           break;
         }
@@ -1157,10 +1157,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         }
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fallthrough
+          clearParamHasBits(); // fall through
         case 0:
           paramCase_ = 10;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 10:
           break;
         }
@@ -1176,10 +1176,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fallthrough
+          clearParamHasBits(); // fall through
         case 0:
           paramCase_ = 10;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 10:
           break;
         }
@@ -1226,10 +1226,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         }
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fallthrough
+          clearParamHasBits(); // fall through
         case 0:
           paramCase_ = 15;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 15:
           break;
         }
@@ -1265,10 +1265,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         }
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fallthrough
+          clearParamHasBits(); // fall through
         case 0:
           paramCase_ = 15;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 15:
           break;
         }
@@ -1334,10 +1334,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         }
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fallthrough
+          clearParamHasBits(); // fall through
         case 0:
           paramCase_ = 15;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 15:
           break;
         }
@@ -1353,10 +1353,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fallthrough
+          clearParamHasBits(); // fall through
         case 0:
           paramCase_ = 15;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 15:
           break;
         }
@@ -1403,10 +1403,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         }
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fallthrough
+          clearParamHasBits(); // fall through
         case 0:
           paramCase_ = 6380;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 6380:
           break;
         }
@@ -1442,10 +1442,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         }
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fallthrough
+          clearParamHasBits(); // fall through
         case 0:
           paramCase_ = 6380;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 6380:
           break;
         }
@@ -1511,10 +1511,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         }
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fallthrough
+          clearParamHasBits(); // fall through
         case 0:
           paramCase_ = 6380;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 6380:
           break;
         }
@@ -1530,10 +1530,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fallthrough
+          clearParamHasBits(); // fall through
         case 0:
           paramCase_ = 6380;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 6380:
           break;
         }
@@ -1580,10 +1580,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         }
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fallthrough
+          clearParamHasBits(); // fall through
         case 0:
           paramCase_ = 17587;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 17587:
           break;
         }
@@ -1619,10 +1619,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         }
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fallthrough
+          clearParamHasBits(); // fall through
         case 0:
           paramCase_ = 17587;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 17587:
           break;
         }
@@ -1688,10 +1688,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
         }
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fallthrough
+          clearParamHasBits(); // fall through
         case 0:
           paramCase_ = 17587;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 17587:
           break;
         }
@@ -1707,10 +1707,10 @@ public final class QuickUseWidgetRspOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fallthrough
+          clearParamHasBits(); // fall through
         case 0:
           paramCase_ = 17587;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 17587:
           break;
         }

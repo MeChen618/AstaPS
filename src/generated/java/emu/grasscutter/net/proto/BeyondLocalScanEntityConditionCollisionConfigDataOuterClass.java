@@ -84,7 +84,7 @@ public final class BeyondLocalScanEntityConditionCollisionConfigDataOuterClass e
     }
     private BeyondLocalScanEntityConditionCollisionConfigData() {
       aimPointList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,7 +120,7 @@ public final class BeyondLocalScanEntityConditionCollisionConfigDataOuterClass e
     public static final int AIM_POINT_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList aimPointList_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string aim_point_list = 2;</code>
      * @return A list containing the aimPointList.
@@ -369,7 +369,7 @@ public final class BeyondLocalScanEntityConditionCollisionConfigDataOuterClass e
         bitField0_ = 0;
         mJBGNDKNCPI_ = false;
         aimPointList_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         return this;
       }
 
@@ -524,7 +524,7 @@ public final class BeyondLocalScanEntityConditionCollisionConfigDataOuterClass e
       }
 
       private com.google.protobuf.LazyStringArrayList aimPointList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureAimPointListIsMutable() {
         if (!aimPointList_.isModifiable()) {
           aimPointList_ = new com.google.protobuf.LazyStringArrayList(aimPointList_);
@@ -613,7 +613,7 @@ public final class BeyondLocalScanEntityConditionCollisionConfigDataOuterClass e
        */
       public Builder clearAimPointList() {
         aimPointList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000002);;
         onChanged();
         return this;

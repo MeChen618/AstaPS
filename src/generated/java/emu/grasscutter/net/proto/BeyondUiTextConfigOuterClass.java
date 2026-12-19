@@ -1650,10 +1650,10 @@ public final class BeyondUiTextConfigOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 62;
-          bitField0_ |= 0x00002000; // fallthrough
+          bitField0_ |= 0x00002000; // fall through
         case 62:
           break;
         }
@@ -1689,10 +1689,10 @@ public final class BeyondUiTextConfigOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 62;
-          bitField0_ |= 0x00002000; // fallthrough
+          bitField0_ |= 0x00002000; // fall through
         case 62:
           break;
         }
@@ -1758,10 +1758,10 @@ public final class BeyondUiTextConfigOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 62;
-          bitField0_ |= 0x00002000; // fallthrough
+          bitField0_ |= 0x00002000; // fall through
         case 62:
           break;
         }
@@ -1777,10 +1777,10 @@ public final class BeyondUiTextConfigOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 62;
-          bitField0_ |= 0x00002000; // fallthrough
+          bitField0_ |= 0x00002000; // fall through
         case 62:
           break;
         }

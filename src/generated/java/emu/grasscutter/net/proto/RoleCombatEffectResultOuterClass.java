@@ -1131,10 +1131,10 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 364;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 364:
           break;
         }
@@ -1170,10 +1170,10 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 364;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 364:
           break;
         }
@@ -1239,10 +1239,10 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 364;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 364:
           break;
         }
@@ -1258,10 +1258,10 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 364;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 364:
           break;
         }
@@ -1308,10 +1308,10 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 483;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 483:
           break;
         }
@@ -1347,10 +1347,10 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 483;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 483:
           break;
         }
@@ -1416,10 +1416,10 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 483;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 483:
           break;
         }
@@ -1435,10 +1435,10 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 483;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 483:
           break;
         }
@@ -1485,10 +1485,10 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 902;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 902:
           break;
         }
@@ -1524,10 +1524,10 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 902;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 902:
           break;
         }
@@ -1593,10 +1593,10 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 902;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 902:
           break;
         }
@@ -1612,10 +1612,10 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 902;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 902:
           break;
         }
@@ -1662,10 +1662,10 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1842;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 1842:
           break;
         }
@@ -1701,10 +1701,10 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1842;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 1842:
           break;
         }
@@ -1770,10 +1770,10 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1842;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 1842:
           break;
         }
@@ -1789,10 +1789,10 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1842;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 1842:
           break;
         }
@@ -1839,10 +1839,10 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1892;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 1892:
           break;
         }
@@ -1878,10 +1878,10 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1892;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 1892:
           break;
         }
@@ -1947,10 +1947,10 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1892;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 1892:
           break;
         }
@@ -1966,10 +1966,10 @@ public final class RoleCombatEffectResultOuterClass extends com.google.protobuf.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1892;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 1892:
           break;
         }

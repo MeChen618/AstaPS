@@ -1857,10 +1857,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5257;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 5257:
           break;
         }
@@ -1896,10 +1896,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5257;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 5257:
           break;
         }
@@ -1965,10 +1965,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5257;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 5257:
           break;
         }
@@ -1984,10 +1984,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5257;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 5257:
           break;
         }
@@ -2034,10 +2034,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5693;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 5693:
           break;
         }
@@ -2073,10 +2073,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5693;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 5693:
           break;
         }
@@ -2142,10 +2142,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5693;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 5693:
           break;
         }
@@ -2161,10 +2161,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5693;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 5693:
           break;
         }
@@ -2211,10 +2211,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5793;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 5793:
           break;
         }
@@ -2250,10 +2250,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5793;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 5793:
           break;
         }
@@ -2319,10 +2319,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5793;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 5793:
           break;
         }
@@ -2338,10 +2338,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5793;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 5793:
           break;
         }
@@ -2388,10 +2388,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6212;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 6212:
           break;
         }
@@ -2427,10 +2427,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6212;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 6212:
           break;
         }
@@ -2496,10 +2496,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6212;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 6212:
           break;
         }
@@ -2515,10 +2515,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6212;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 6212:
           break;
         }
@@ -2565,10 +2565,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 7686;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 7686:
           break;
         }
@@ -2604,10 +2604,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 7686;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 7686:
           break;
         }
@@ -2673,10 +2673,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 7686;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 7686:
           break;
         }
@@ -2692,10 +2692,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 7686;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 7686:
           break;
         }
@@ -2742,10 +2742,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13342;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 13342:
           break;
         }
@@ -2781,10 +2781,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13342;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 13342:
           break;
         }
@@ -2850,10 +2850,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13342;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 13342:
           break;
         }
@@ -2869,10 +2869,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13342;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 13342:
           break;
         }
@@ -2919,10 +2919,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13472;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 13472:
           break;
         }
@@ -2958,10 +2958,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13472;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 13472:
           break;
         }
@@ -3027,10 +3027,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13472;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 13472:
           break;
         }
@@ -3046,10 +3046,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13472;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 13472:
           break;
         }
@@ -3096,10 +3096,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 14822;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 14822:
           break;
         }
@@ -3135,10 +3135,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 14822;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 14822:
           break;
         }
@@ -3204,10 +3204,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 14822;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 14822:
           break;
         }
@@ -3223,10 +3223,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 14822;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 14822:
           break;
         }
@@ -3273,10 +3273,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15621;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 15621:
           break;
         }
@@ -3312,10 +3312,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15621;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 15621:
           break;
         }
@@ -3381,10 +3381,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15621;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 15621:
           break;
         }
@@ -3400,10 +3400,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15621;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 15621:
           break;
         }
@@ -3450,10 +3450,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15754;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 15754:
           break;
         }
@@ -3489,10 +3489,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15754;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 15754:
           break;
         }
@@ -3558,10 +3558,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15754;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 15754:
           break;
         }
@@ -3577,10 +3577,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15754;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 15754:
           break;
         }
@@ -3627,10 +3627,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 17170;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 17170:
           break;
         }
@@ -3666,10 +3666,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 17170;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 17170:
           break;
         }
@@ -3735,10 +3735,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 17170;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 17170:
           break;
         }
@@ -3754,10 +3754,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 17170;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 17170:
           break;
         }
@@ -3804,10 +3804,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 17753;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 17753:
           break;
         }
@@ -3843,10 +3843,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 17753;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 17753:
           break;
         }
@@ -3912,10 +3912,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 17753;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 17753:
           break;
         }
@@ -3931,10 +3931,10 @@ public final class DungeonDataNotifyOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 17753;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 17753:
           break;
         }

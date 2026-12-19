@@ -806,10 +806,10 @@ public final class BeyondLocalTimelineAssetClipDetailDataOuterClass extends com.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 11:
           break;
         }
@@ -845,10 +845,10 @@ public final class BeyondLocalTimelineAssetClipDetailDataOuterClass extends com.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 11:
           break;
         }
@@ -914,10 +914,10 @@ public final class BeyondLocalTimelineAssetClipDetailDataOuterClass extends com.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 11:
           break;
         }
@@ -933,10 +933,10 @@ public final class BeyondLocalTimelineAssetClipDetailDataOuterClass extends com.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 11:
           break;
         }
@@ -983,10 +983,10 @@ public final class BeyondLocalTimelineAssetClipDetailDataOuterClass extends com.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 12:
           break;
         }
@@ -1022,10 +1022,10 @@ public final class BeyondLocalTimelineAssetClipDetailDataOuterClass extends com.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 12:
           break;
         }
@@ -1091,10 +1091,10 @@ public final class BeyondLocalTimelineAssetClipDetailDataOuterClass extends com.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 12:
           break;
         }
@@ -1110,10 +1110,10 @@ public final class BeyondLocalTimelineAssetClipDetailDataOuterClass extends com.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 12:
           break;
         }
@@ -1160,10 +1160,10 @@ public final class BeyondLocalTimelineAssetClipDetailDataOuterClass extends com.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 13:
           break;
         }
@@ -1199,10 +1199,10 @@ public final class BeyondLocalTimelineAssetClipDetailDataOuterClass extends com.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 13:
           break;
         }
@@ -1268,10 +1268,10 @@ public final class BeyondLocalTimelineAssetClipDetailDataOuterClass extends com.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 13:
           break;
         }
@@ -1287,10 +1287,10 @@ public final class BeyondLocalTimelineAssetClipDetailDataOuterClass extends com.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 13:
           break;
         }

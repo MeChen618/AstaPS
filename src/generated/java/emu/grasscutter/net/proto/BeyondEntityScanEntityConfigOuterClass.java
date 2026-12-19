@@ -322,9 +322,9 @@ public final class BeyondEntityScanEntityConfigOuterClass extends com.google.pro
       effectFollowPath_ = "";
       viewPoint_ = "";
       oHBNKKNKPNF_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       bCNHAIMLDGF_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -820,7 +820,7 @@ public final class BeyondEntityScanEntityConfigOuterClass extends com.google.pro
     public static final int OHBNKKNKPNF_FIELD_NUMBER = 103;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList oHBNKKNKPNF_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string OHBNKKNKPNF = 103;</code>
      * @return A list containing the oHBNKKNKPNF.
@@ -868,7 +868,7 @@ public final class BeyondEntityScanEntityConfigOuterClass extends com.google.pro
     public static final int BCNHAIMLDGF_FIELD_NUMBER = 141;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList bCNHAIMLDGF_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string BCNHAIMLDGF = 141;</code>
      * @return A list containing the bCNHAIMLDGF.
@@ -1473,10 +1473,10 @@ public final class BeyondEntityScanEntityConfigOuterClass extends com.google.pro
         viewPoint_ = "";
         hKEEEBNIHDJ_ = false;
         oHBNKKNKPNF_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         aFKKKFLODEK_ = false;
         bCNHAIMLDGF_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         return this;
       }
 
@@ -3322,7 +3322,7 @@ public final class BeyondEntityScanEntityConfigOuterClass extends com.google.pro
       }
 
       private com.google.protobuf.LazyStringArrayList oHBNKKNKPNF_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureOHBNKKNKPNFIsMutable() {
         if (!oHBNKKNKPNF_.isModifiable()) {
           oHBNKKNKPNF_ = new com.google.protobuf.LazyStringArrayList(oHBNKKNKPNF_);
@@ -3411,7 +3411,7 @@ public final class BeyondEntityScanEntityConfigOuterClass extends com.google.pro
        */
       public Builder clearOHBNKKNKPNF() {
         oHBNKKNKPNF_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00200000);;
         onChanged();
         return this;
@@ -3465,7 +3465,7 @@ public final class BeyondEntityScanEntityConfigOuterClass extends com.google.pro
       }
 
       private com.google.protobuf.LazyStringArrayList bCNHAIMLDGF_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureBCNHAIMLDGFIsMutable() {
         if (!bCNHAIMLDGF_.isModifiable()) {
           bCNHAIMLDGF_ = new com.google.protobuf.LazyStringArrayList(bCNHAIMLDGF_);
@@ -3554,7 +3554,7 @@ public final class BeyondEntityScanEntityConfigOuterClass extends com.google.pro
        */
       public Builder clearBCNHAIMLDGF() {
         bCNHAIMLDGF_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00800000);;
         onChanged();
         return this;

@@ -575,10 +575,10 @@ public final class SelectAvatarIndexOuterClass extends com.google.protobuf.Gener
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 4:
           break;
         }
@@ -605,10 +605,10 @@ public final class SelectAvatarIndexOuterClass extends com.google.protobuf.Gener
         detail_ = input.readUInt64();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 4:
           break;
         }
@@ -640,10 +640,10 @@ public final class SelectAvatarIndexOuterClass extends com.google.protobuf.Gener
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 6:
           break;
         }
@@ -670,10 +670,10 @@ public final class SelectAvatarIndexOuterClass extends com.google.protobuf.Gener
         detail_ = input.readUInt32();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 6:
           break;
         }

@@ -660,10 +660,10 @@ public final class InstructionNodeTypeEditOperationOuterClass extends com.google
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 101;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 101:
           break;
         }
@@ -699,10 +699,10 @@ public final class InstructionNodeTypeEditOperationOuterClass extends com.google
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 101;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 101:
           break;
         }
@@ -768,10 +768,10 @@ public final class InstructionNodeTypeEditOperationOuterClass extends com.google
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 101;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 101:
           break;
         }
@@ -787,10 +787,10 @@ public final class InstructionNodeTypeEditOperationOuterClass extends com.google
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 101;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 101:
           break;
         }

@@ -3034,10 +3034,10 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 29;
-          bitField0_ |= 0x00008000; // fallthrough
+          bitField0_ |= 0x00008000; // fall through
         case 29:
           break;
         }
@@ -3073,10 +3073,10 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 29;
-          bitField0_ |= 0x00008000; // fallthrough
+          bitField0_ |= 0x00008000; // fall through
         case 29:
           break;
         }
@@ -3142,10 +3142,10 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 29;
-          bitField0_ |= 0x00008000; // fallthrough
+          bitField0_ |= 0x00008000; // fall through
         case 29:
           break;
         }
@@ -3161,10 +3161,10 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 29;
-          bitField0_ |= 0x00008000; // fallthrough
+          bitField0_ |= 0x00008000; // fall through
         case 29:
           break;
         }
@@ -3211,10 +3211,10 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 244;
-          bitField0_ |= 0x00010000; // fallthrough
+          bitField0_ |= 0x00010000; // fall through
         case 244:
           break;
         }
@@ -3250,10 +3250,10 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 244;
-          bitField0_ |= 0x00010000; // fallthrough
+          bitField0_ |= 0x00010000; // fall through
         case 244:
           break;
         }
@@ -3319,10 +3319,10 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 244;
-          bitField0_ |= 0x00010000; // fallthrough
+          bitField0_ |= 0x00010000; // fall through
         case 244:
           break;
         }
@@ -3338,10 +3338,10 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 244;
-          bitField0_ |= 0x00010000; // fallthrough
+          bitField0_ |= 0x00010000; // fall through
         case 244:
           break;
         }
@@ -3388,10 +3388,10 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1023;
-          bitField0_ |= 0x00020000; // fallthrough
+          bitField0_ |= 0x00020000; // fall through
         case 1023:
           break;
         }
@@ -3427,10 +3427,10 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1023;
-          bitField0_ |= 0x00020000; // fallthrough
+          bitField0_ |= 0x00020000; // fall through
         case 1023:
           break;
         }
@@ -3496,10 +3496,10 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1023;
-          bitField0_ |= 0x00020000; // fallthrough
+          bitField0_ |= 0x00020000; // fall through
         case 1023:
           break;
         }
@@ -3515,10 +3515,10 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1023;
-          bitField0_ |= 0x00020000; // fallthrough
+          bitField0_ |= 0x00020000; // fall through
         case 1023:
           break;
         }
@@ -3565,10 +3565,10 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1844;
-          bitField0_ |= 0x00040000; // fallthrough
+          bitField0_ |= 0x00040000; // fall through
         case 1844:
           break;
         }
@@ -3604,10 +3604,10 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1844;
-          bitField0_ |= 0x00040000; // fallthrough
+          bitField0_ |= 0x00040000; // fall through
         case 1844:
           break;
         }
@@ -3673,10 +3673,10 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1844;
-          bitField0_ |= 0x00040000; // fallthrough
+          bitField0_ |= 0x00040000; // fall through
         case 1844:
           break;
         }
@@ -3692,10 +3692,10 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1844;
-          bitField0_ |= 0x00040000; // fallthrough
+          bitField0_ |= 0x00040000; // fall through
         case 1844:
           break;
         }
@@ -3742,10 +3742,10 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 2009;
-          bitField0_ |= 0x00080000; // fallthrough
+          bitField0_ |= 0x00080000; // fall through
         case 2009:
           break;
         }
@@ -3781,10 +3781,10 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 2009;
-          bitField0_ |= 0x00080000; // fallthrough
+          bitField0_ |= 0x00080000; // fall through
         case 2009:
           break;
         }
@@ -3850,10 +3850,10 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 2009;
-          bitField0_ |= 0x00080000; // fallthrough
+          bitField0_ |= 0x00080000; // fall through
         case 2009:
           break;
         }
@@ -3869,10 +3869,10 @@ public final class BeyondActivityInfo extends com.google.protobuf.GeneratedFile 
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 2009;
-          bitField0_ |= 0x00080000; // fallthrough
+          bitField0_ |= 0x00080000; // fall through
         case 2009:
           break;
         }

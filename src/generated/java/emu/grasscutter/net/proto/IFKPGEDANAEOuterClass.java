@@ -701,10 +701,10 @@ public final class IFKPGEDANAEOuterClass extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 958;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 958:
           break;
         }
@@ -740,10 +740,10 @@ public final class IFKPGEDANAEOuterClass extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 958;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 958:
           break;
         }
@@ -809,10 +809,10 @@ public final class IFKPGEDANAEOuterClass extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 958;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 958:
           break;
         }
@@ -828,10 +828,10 @@ public final class IFKPGEDANAEOuterClass extends com.google.protobuf.GeneratedFi
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 958;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 958:
           break;
         }

@@ -1670,10 +1670,10 @@ public final class AbilityMixinMixedMagnetOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 5:
           break;
         }
@@ -1709,10 +1709,10 @@ public final class AbilityMixinMixedMagnetOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 5:
           break;
         }
@@ -1778,10 +1778,10 @@ public final class AbilityMixinMixedMagnetOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 5:
           break;
         }
@@ -1797,10 +1797,10 @@ public final class AbilityMixinMixedMagnetOuterClass extends com.google.protobuf
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 5:
           break;
         }
@@ -1847,10 +1847,10 @@ public final class AbilityMixinMixedMagnetOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 9:
           break;
         }
@@ -1886,10 +1886,10 @@ public final class AbilityMixinMixedMagnetOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 9:
           break;
         }
@@ -1955,10 +1955,10 @@ public final class AbilityMixinMixedMagnetOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 9:
           break;
         }
@@ -1974,10 +1974,10 @@ public final class AbilityMixinMixedMagnetOuterClass extends com.google.protobuf
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 9:
           break;
         }

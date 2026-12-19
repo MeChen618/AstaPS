@@ -953,10 +953,10 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 3:
           break;
         }
@@ -992,10 +992,10 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 3:
           break;
         }
@@ -1061,10 +1061,10 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 3:
           break;
         }
@@ -1080,10 +1080,10 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 3:
           break;
         }
@@ -1130,10 +1130,10 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 4:
           break;
         }
@@ -1169,10 +1169,10 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 4:
           break;
         }
@@ -1238,10 +1238,10 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 4:
           break;
         }
@@ -1257,10 +1257,10 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 4:
           break;
         }
@@ -1307,10 +1307,10 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 14:
           break;
         }
@@ -1346,10 +1346,10 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 14:
           break;
         }
@@ -1415,10 +1415,10 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 14:
           break;
         }
@@ -1434,10 +1434,10 @@ public final class MonsterDisturberSyncInfo extends com.google.protobuf.Generate
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 14:
           break;
         }

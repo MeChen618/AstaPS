@@ -1101,10 +1101,10 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1379;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 1379:
           break;
         }
@@ -1140,10 +1140,10 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1379;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 1379:
           break;
         }
@@ -1209,10 +1209,10 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1379;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 1379:
           break;
         }
@@ -1228,10 +1228,10 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1379;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 1379:
           break;
         }
@@ -1278,10 +1278,10 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1794;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 1794:
           break;
         }
@@ -1317,10 +1317,10 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1794;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 1794:
           break;
         }
@@ -1386,10 +1386,10 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1794;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 1794:
           break;
         }
@@ -1405,10 +1405,10 @@ public final class ActivitySocialRecordPayloadOuterClass extends com.google.prot
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1794;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 1794:
           break;
         }

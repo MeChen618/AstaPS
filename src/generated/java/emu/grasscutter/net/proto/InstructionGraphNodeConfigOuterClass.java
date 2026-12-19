@@ -5577,10 +5577,10 @@ public final class InstructionGraphNodeConfigOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1000;
-          bitField0_ |= 0x00040000; // fallthrough
+          bitField0_ |= 0x00040000; // fall through
         case 1000:
           break;
         }
@@ -5616,10 +5616,10 @@ public final class InstructionGraphNodeConfigOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1000;
-          bitField0_ |= 0x00040000; // fallthrough
+          bitField0_ |= 0x00040000; // fall through
         case 1000:
           break;
         }
@@ -5685,10 +5685,10 @@ public final class InstructionGraphNodeConfigOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1000;
-          bitField0_ |= 0x00040000; // fallthrough
+          bitField0_ |= 0x00040000; // fall through
         case 1000:
           break;
         }
@@ -5704,10 +5704,10 @@ public final class InstructionGraphNodeConfigOuterClass extends com.google.proto
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1000;
-          bitField0_ |= 0x00040000; // fallthrough
+          bitField0_ |= 0x00040000; // fall through
         case 1000:
           break;
         }

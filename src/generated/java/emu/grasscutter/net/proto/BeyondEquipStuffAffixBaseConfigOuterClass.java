@@ -838,10 +838,10 @@ public final class BeyondEquipStuffAffixBaseConfigOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 51;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 51:
           break;
         }
@@ -877,10 +877,10 @@ public final class BeyondEquipStuffAffixBaseConfigOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 51;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 51:
           break;
         }
@@ -946,10 +946,10 @@ public final class BeyondEquipStuffAffixBaseConfigOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 51;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 51:
           break;
         }
@@ -965,10 +965,10 @@ public final class BeyondEquipStuffAffixBaseConfigOuterClass extends com.google.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 51;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 51:
           break;
         }
@@ -1015,10 +1015,10 @@ public final class BeyondEquipStuffAffixBaseConfigOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 52;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 52:
           break;
         }
@@ -1054,10 +1054,10 @@ public final class BeyondEquipStuffAffixBaseConfigOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 52;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 52:
           break;
         }
@@ -1123,10 +1123,10 @@ public final class BeyondEquipStuffAffixBaseConfigOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 52;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 52:
           break;
         }
@@ -1142,10 +1142,10 @@ public final class BeyondEquipStuffAffixBaseConfigOuterClass extends com.google.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 52;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 52:
           break;
         }
@@ -1192,10 +1192,10 @@ public final class BeyondEquipStuffAffixBaseConfigOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 53;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 53:
           break;
         }
@@ -1231,10 +1231,10 @@ public final class BeyondEquipStuffAffixBaseConfigOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 53;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 53:
           break;
         }
@@ -1300,10 +1300,10 @@ public final class BeyondEquipStuffAffixBaseConfigOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 53;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 53:
           break;
         }
@@ -1319,10 +1319,10 @@ public final class BeyondEquipStuffAffixBaseConfigOuterClass extends com.google.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 53;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 53:
           break;
         }

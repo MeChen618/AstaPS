@@ -125,7 +125,7 @@ public final class ShortVideoEnterInfo extends com.google.protobuf.GeneratedFile
     }
     private _ShortVideoEnterInfo() {
       ReplayConfigNameList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
       avatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
@@ -152,7 +152,7 @@ public final class ShortVideoEnterInfo extends com.google.protobuf.GeneratedFile
     public static final int _REPLAY_CONFIG_NAME_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList ReplayConfigNameList_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string _replay_config_name_list = 1;</code>
      * @return A list containing the replayConfigNameList.
@@ -535,7 +535,7 @@ public final class ShortVideoEnterInfo extends com.google.protobuf.GeneratedFile
         super.clear();
         bitField0_ = 0;
         ReplayConfigNameList_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         if (avatarListBuilder_ == null) {
           avatarList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.class);
         } else {
@@ -749,7 +749,7 @@ public final class ShortVideoEnterInfo extends com.google.protobuf.GeneratedFile
       private int bitField0_;
 
       private com.google.protobuf.LazyStringArrayList ReplayConfigNameList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureReplayConfigNameListIsMutable() {
         if (!ReplayConfigNameList_.isModifiable()) {
           ReplayConfigNameList_ = new com.google.protobuf.LazyStringArrayList(ReplayConfigNameList_);
@@ -838,7 +838,7 @@ public final class ShortVideoEnterInfo extends com.google.protobuf.GeneratedFile
        */
       public Builder clearReplayConfigNameList() {
         ReplayConfigNameList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000001);;
         onChanged();
         return this;

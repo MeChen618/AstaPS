@@ -1815,10 +1815,10 @@ public final class ALIFDJAMMGPOuterClass extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 100;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 100:
           break;
         }
@@ -1854,10 +1854,10 @@ public final class ALIFDJAMMGPOuterClass extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 100;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 100:
           break;
         }
@@ -1923,10 +1923,10 @@ public final class ALIFDJAMMGPOuterClass extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 100;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 100:
           break;
         }
@@ -1942,10 +1942,10 @@ public final class ALIFDJAMMGPOuterClass extends com.google.protobuf.GeneratedFi
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 100;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 100:
           break;
         }

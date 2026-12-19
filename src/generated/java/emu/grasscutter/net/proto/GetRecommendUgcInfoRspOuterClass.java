@@ -1213,10 +1213,10 @@ public final class GetRecommendUgcInfoRspOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 10:
           break;
         }
@@ -1252,10 +1252,10 @@ public final class GetRecommendUgcInfoRspOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 10:
           break;
         }
@@ -1321,10 +1321,10 @@ public final class GetRecommendUgcInfoRspOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 10:
           break;
         }
@@ -1340,10 +1340,10 @@ public final class GetRecommendUgcInfoRspOuterClass extends com.google.protobuf.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 10:
           break;
         }
@@ -1390,10 +1390,10 @@ public final class GetRecommendUgcInfoRspOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 12:
           break;
         }
@@ -1429,10 +1429,10 @@ public final class GetRecommendUgcInfoRspOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 12:
           break;
         }
@@ -1498,10 +1498,10 @@ public final class GetRecommendUgcInfoRspOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 12:
           break;
         }
@@ -1517,10 +1517,10 @@ public final class GetRecommendUgcInfoRspOuterClass extends com.google.protobuf.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 12:
           break;
         }

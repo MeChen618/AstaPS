@@ -78,7 +78,7 @@ public final class BeyondParamValueStringList extends com.google.protobuf.Genera
     }
     private _BeyondParamValueStringList() {
       valueList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,7 +103,7 @@ public final class BeyondParamValueStringList extends com.google.protobuf.Genera
     public static final int VALUE_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList valueList_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string value_list = 1;</code>
      * @return A list containing the valueList.
@@ -339,7 +339,7 @@ public final class BeyondParamValueStringList extends com.google.protobuf.Genera
         super.clear();
         bitField0_ = 0;
         valueList_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         return this;
       }
 
@@ -450,7 +450,7 @@ public final class BeyondParamValueStringList extends com.google.protobuf.Genera
       private int bitField0_;
 
       private com.google.protobuf.LazyStringArrayList valueList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureValueListIsMutable() {
         if (!valueList_.isModifiable()) {
           valueList_ = new com.google.protobuf.LazyStringArrayList(valueList_);
@@ -539,7 +539,7 @@ public final class BeyondParamValueStringList extends com.google.protobuf.Genera
        */
       public Builder clearValueList() {
         valueList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000001);;
         onChanged();
         return this;

@@ -821,10 +821,10 @@ public final class BeyondTypedPropertyValueOuterClass extends com.google.protobu
           case STRING_VALUE: {
             switch (detailCase_) {
             default:
-              clearDetailHasBits(); // fallthrough
+              clearDetailHasBits(); // fall through
             case 0:
               detailCase_ = 15;
-              bitField0_ |= 0x00000020; // fallthrough
+              bitField0_ |= 0x00000020; // fall through
             case 15:
               break;
             }
@@ -1017,10 +1017,10 @@ public final class BeyondTypedPropertyValueOuterClass extends com.google.protobu
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 11:
           break;
         }
@@ -1047,10 +1047,10 @@ public final class BeyondTypedPropertyValueOuterClass extends com.google.protobu
         detail_ = input.readBool();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 11:
           break;
         }
@@ -1082,10 +1082,10 @@ public final class BeyondTypedPropertyValueOuterClass extends com.google.protobu
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 12:
           break;
         }
@@ -1112,10 +1112,10 @@ public final class BeyondTypedPropertyValueOuterClass extends com.google.protobu
         detail_ = input.readUInt32();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 12:
           break;
         }
@@ -1147,10 +1147,10 @@ public final class BeyondTypedPropertyValueOuterClass extends com.google.protobu
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 13:
           break;
         }
@@ -1177,10 +1177,10 @@ public final class BeyondTypedPropertyValueOuterClass extends com.google.protobu
         detail_ = input.readInt32();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 13:
           break;
         }
@@ -1212,10 +1212,10 @@ public final class BeyondTypedPropertyValueOuterClass extends com.google.protobu
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 14:
           break;
         }
@@ -1242,10 +1242,10 @@ public final class BeyondTypedPropertyValueOuterClass extends com.google.protobu
         detail_ = input.readFloat();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 14:
           break;
         }
@@ -1310,10 +1310,10 @@ public final class BeyondTypedPropertyValueOuterClass extends com.google.protobu
         java.util.Objects.requireNonNull(value);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 15:
           break;
         }
@@ -1345,10 +1345,10 @@ public final class BeyondTypedPropertyValueOuterClass extends com.google.protobu
         checkByteStringIsUtf8(value);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 15:
           break;
         }
@@ -1361,10 +1361,10 @@ public final class BeyondTypedPropertyValueOuterClass extends com.google.protobu
           throws java.io.IOException {
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 15:
           break;
         }
@@ -1397,10 +1397,10 @@ public final class BeyondTypedPropertyValueOuterClass extends com.google.protobu
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 16;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 16:
           break;
         }
@@ -1427,10 +1427,10 @@ public final class BeyondTypedPropertyValueOuterClass extends com.google.protobu
         detail_ = input.readUInt32();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 16;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 16:
           break;
         }
@@ -1462,10 +1462,10 @@ public final class BeyondTypedPropertyValueOuterClass extends com.google.protobu
         java.util.Objects.requireNonNull(value);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 17;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 17:
           break;
         }
@@ -1492,10 +1492,10 @@ public final class BeyondTypedPropertyValueOuterClass extends com.google.protobu
         detail_ = input.readBytes();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 17;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 17:
           break;
         }

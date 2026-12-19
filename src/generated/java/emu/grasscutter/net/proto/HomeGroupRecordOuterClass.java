@@ -984,10 +984,10 @@ public final class HomeGroupRecordOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 253;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 253:
           break;
         }
@@ -1023,10 +1023,10 @@ public final class HomeGroupRecordOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 253;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 253:
           break;
         }
@@ -1092,10 +1092,10 @@ public final class HomeGroupRecordOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 253;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 253:
           break;
         }
@@ -1111,10 +1111,10 @@ public final class HomeGroupRecordOuterClass extends com.google.protobuf.Generat
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 253;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 253:
           break;
         }
@@ -1161,10 +1161,10 @@ public final class HomeGroupRecordOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 562;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 562:
           break;
         }
@@ -1200,10 +1200,10 @@ public final class HomeGroupRecordOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 562;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 562:
           break;
         }
@@ -1269,10 +1269,10 @@ public final class HomeGroupRecordOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 562;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 562:
           break;
         }
@@ -1288,10 +1288,10 @@ public final class HomeGroupRecordOuterClass extends com.google.protobuf.Generat
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 562;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 562:
           break;
         }
@@ -1338,10 +1338,10 @@ public final class HomeGroupRecordOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 936;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 936:
           break;
         }
@@ -1377,10 +1377,10 @@ public final class HomeGroupRecordOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 936;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 936:
           break;
         }
@@ -1446,10 +1446,10 @@ public final class HomeGroupRecordOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 936;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 936:
           break;
         }
@@ -1465,10 +1465,10 @@ public final class HomeGroupRecordOuterClass extends com.google.protobuf.Generat
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 936;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 936:
           break;
         }
@@ -1515,10 +1515,10 @@ public final class HomeGroupRecordOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1126;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 1126:
           break;
         }
@@ -1554,10 +1554,10 @@ public final class HomeGroupRecordOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1126;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 1126:
           break;
         }
@@ -1623,10 +1623,10 @@ public final class HomeGroupRecordOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1126;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 1126:
           break;
         }
@@ -1642,10 +1642,10 @@ public final class HomeGroupRecordOuterClass extends com.google.protobuf.Generat
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1126;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 1126:
           break;
         }
@@ -1692,10 +1692,10 @@ public final class HomeGroupRecordOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1571;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 1571:
           break;
         }
@@ -1731,10 +1731,10 @@ public final class HomeGroupRecordOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1571;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 1571:
           break;
         }
@@ -1800,10 +1800,10 @@ public final class HomeGroupRecordOuterClass extends com.google.protobuf.Generat
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1571;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 1571:
           break;
         }
@@ -1819,10 +1819,10 @@ public final class HomeGroupRecordOuterClass extends com.google.protobuf.Generat
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1571;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 1571:
           break;
         }

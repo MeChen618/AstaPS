@@ -243,7 +243,7 @@ public final class BeyondChatChannelConfigOuterClass extends com.google.protobuf
       fGOENONHCJJ_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.BeyondEntityReferenceConfigOuterClass.BeyondEntityReferenceConfig.class);
       clientVersion_ = "";
       cOKGKOEFOIM_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       aGMGADJLACG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       pGCDKPIJJDI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
@@ -500,7 +500,7 @@ public final class BeyondChatChannelConfigOuterClass extends com.google.protobuf
     public static final int COKGKOEFOIM_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList cOKGKOEFOIM_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string COKGKOEFOIM = 14;</code>
      * @return A list containing the cOKGKOEFOIM.
@@ -1092,7 +1092,7 @@ public final class BeyondChatChannelConfigOuterClass extends com.google.protobuf
         receiveRange_ = 0F;
         iBNIHABCFNI_ = false;
         cOKGKOEFOIM_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         iODIFDODMKJ_ = 0;
         armyId_ = 0;
         aGMGADJLACG_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
@@ -2235,7 +2235,7 @@ public final class BeyondChatChannelConfigOuterClass extends com.google.protobuf
       }
 
       private com.google.protobuf.LazyStringArrayList cOKGKOEFOIM_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureCOKGKOEFOIMIsMutable() {
         if (!cOKGKOEFOIM_.isModifiable()) {
           cOKGKOEFOIM_ = new com.google.protobuf.LazyStringArrayList(cOKGKOEFOIM_);
@@ -2324,7 +2324,7 @@ public final class BeyondChatChannelConfigOuterClass extends com.google.protobuf
        */
       public Builder clearCOKGKOEFOIM() {
         cOKGKOEFOIM_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00001000);;
         onChanged();
         return this;

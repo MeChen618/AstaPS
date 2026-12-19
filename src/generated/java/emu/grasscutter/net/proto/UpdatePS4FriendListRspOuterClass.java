@@ -88,7 +88,7 @@ public final class UpdatePS4FriendListRspOuterClass extends com.google.protobuf.
     }
     private UpdatePS4FriendListRsp() {
       psnIdList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -113,7 +113,7 @@ public final class UpdatePS4FriendListRspOuterClass extends com.google.protobuf.
     public static final int PSN_ID_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList psnIdList_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string psn_id_list = 5;</code>
      * @return A list containing the psnIdList.
@@ -375,7 +375,7 @@ public final class UpdatePS4FriendListRspOuterClass extends com.google.protobuf.
         super.clear();
         bitField0_ = 0;
         psnIdList_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         retcode_ = 0;
         return this;
       }
@@ -499,7 +499,7 @@ public final class UpdatePS4FriendListRspOuterClass extends com.google.protobuf.
       private int bitField0_;
 
       private com.google.protobuf.LazyStringArrayList psnIdList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensurePsnIdListIsMutable() {
         if (!psnIdList_.isModifiable()) {
           psnIdList_ = new com.google.protobuf.LazyStringArrayList(psnIdList_);
@@ -588,7 +588,7 @@ public final class UpdatePS4FriendListRspOuterClass extends com.google.protobuf.
        */
       public Builder clearPsnIdList() {
         psnIdList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000001);;
         onChanged();
         return this;

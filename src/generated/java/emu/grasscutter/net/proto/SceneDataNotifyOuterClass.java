@@ -135,7 +135,7 @@ public final class SceneDataNotifyOuterClass extends com.google.protobuf.Generat
     }
     private SceneDataNotify() {
       levelConfigNameList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       sceneTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
@@ -161,7 +161,7 @@ public final class SceneDataNotifyOuterClass extends com.google.protobuf.Generat
     public static final int LEVEL_CONFIG_NAME_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList levelConfigNameList_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string level_config_name_list = 1;</code>
      * @return A list containing the levelConfigNameList.
@@ -587,7 +587,7 @@ public final class SceneDataNotifyOuterClass extends com.google.protobuf.Generat
         super.clear();
         bitField0_ = 0;
         levelConfigNameList_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         sceneTagIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         MapLayerInfo_ = null;
         if (MapLayerInfoBuilder_ != null) {
@@ -780,7 +780,7 @@ public final class SceneDataNotifyOuterClass extends com.google.protobuf.Generat
       private int bitField0_;
 
       private com.google.protobuf.LazyStringArrayList levelConfigNameList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureLevelConfigNameListIsMutable() {
         if (!levelConfigNameList_.isModifiable()) {
           levelConfigNameList_ = new com.google.protobuf.LazyStringArrayList(levelConfigNameList_);
@@ -869,7 +869,7 @@ public final class SceneDataNotifyOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearLevelConfigNameList() {
         levelConfigNameList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000004);;
         onChanged();
         return this;

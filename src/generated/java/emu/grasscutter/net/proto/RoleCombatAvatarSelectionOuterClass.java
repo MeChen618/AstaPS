@@ -707,10 +707,10 @@ public final class RoleCombatAvatarSelectionOuterClass extends com.google.protob
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 1:
           break;
         }
@@ -737,10 +737,10 @@ public final class RoleCombatAvatarSelectionOuterClass extends com.google.protob
         detail_ = input.readUInt32();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 1:
           break;
         }
@@ -772,10 +772,10 @@ public final class RoleCombatAvatarSelectionOuterClass extends com.google.protob
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 3:
           break;
         }
@@ -802,10 +802,10 @@ public final class RoleCombatAvatarSelectionOuterClass extends com.google.protob
         detail_ = input.readUInt32();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 3:
           break;
         }
@@ -837,10 +837,10 @@ public final class RoleCombatAvatarSelectionOuterClass extends com.google.protob
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 6:
           break;
         }
@@ -867,10 +867,10 @@ public final class RoleCombatAvatarSelectionOuterClass extends com.google.protob
         detail_ = input.readUInt32();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 6:
           break;
         }

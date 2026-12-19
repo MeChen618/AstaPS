@@ -95,7 +95,7 @@ public final class SceneGalleryAsyncPerformanceInfo extends com.google.protobuf.
     }
     private _SceneGalleryAsyncPerformanceInfo() {
       cDELJFOEDHI_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       fGBHIBLNNLE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
@@ -121,7 +121,7 @@ public final class SceneGalleryAsyncPerformanceInfo extends com.google.protobuf.
     public static final int CDELJFOEDHI_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList cDELJFOEDHI_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string CDELJFOEDHI = 7;</code>
      * @return A list containing the cDELJFOEDHI.
@@ -414,7 +414,7 @@ public final class SceneGalleryAsyncPerformanceInfo extends com.google.protobuf.
         super.clear();
         bitField0_ = 0;
         cDELJFOEDHI_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         fGBHIBLNNLE_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
       }
@@ -558,7 +558,7 @@ public final class SceneGalleryAsyncPerformanceInfo extends com.google.protobuf.
       private int bitField0_;
 
       private com.google.protobuf.LazyStringArrayList cDELJFOEDHI_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureCDELJFOEDHIIsMutable() {
         if (!cDELJFOEDHI_.isModifiable()) {
           cDELJFOEDHI_ = new com.google.protobuf.LazyStringArrayList(cDELJFOEDHI_);
@@ -647,7 +647,7 @@ public final class SceneGalleryAsyncPerformanceInfo extends com.google.protobuf.
        */
       public Builder clearCDELJFOEDHI() {
         cDELJFOEDHI_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000001);;
         onChanged();
         return this;

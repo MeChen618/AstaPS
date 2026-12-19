@@ -1580,10 +1580,10 @@ public final class GetStoreUgcInfoRspOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 9:
           break;
         }
@@ -1619,10 +1619,10 @@ public final class GetStoreUgcInfoRspOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 9:
           break;
         }
@@ -1688,10 +1688,10 @@ public final class GetStoreUgcInfoRspOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 9:
           break;
         }
@@ -1707,10 +1707,10 @@ public final class GetStoreUgcInfoRspOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 9:
           break;
         }
@@ -1757,10 +1757,10 @@ public final class GetStoreUgcInfoRspOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 12:
           break;
         }
@@ -1796,10 +1796,10 @@ public final class GetStoreUgcInfoRspOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 12:
           break;
         }
@@ -1865,10 +1865,10 @@ public final class GetStoreUgcInfoRspOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 12:
           break;
         }
@@ -1884,10 +1884,10 @@ public final class GetStoreUgcInfoRspOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 12:
           break;
         }

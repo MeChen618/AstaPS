@@ -140,7 +140,7 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
     private SceneAudioNotify() {
       param1_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       param3_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       param2_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
       businessType_ = 0;
     }
@@ -335,7 +335,7 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
     public static final int PARAM3_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList param3_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string param3 = 8;</code>
      * @return A list containing the param3.
@@ -709,7 +709,7 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
         sourceUid_ = 0;
         type_ = 0;
         param3_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         param2_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList();
         businessType_ = 0;
         return this;
@@ -1070,7 +1070,7 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
       }
 
       private com.google.protobuf.LazyStringArrayList param3_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureParam3IsMutable() {
         if (!param3_.isModifiable()) {
           param3_ = new com.google.protobuf.LazyStringArrayList(param3_);
@@ -1159,7 +1159,7 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearParam3() {
         param3_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000008);;
         onChanged();
         return this;

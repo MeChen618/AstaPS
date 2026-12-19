@@ -251,9 +251,9 @@ public final class WebLevelSearchReqOuterClass extends com.google.protobuf.Gener
       sortType_ = 0;
       filterGroupList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.WebLevelSearchFilterGroupOuterClass.WebLevelSearchFilterGroup.class);
       cJHCGHPHCKC_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       eAPJFDNKIMH_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       requestId_ = "";
       jHCIDMDGNJM_ = com.google.protobuf.ByteString.EMPTY;
     }
@@ -495,7 +495,7 @@ public final class WebLevelSearchReqOuterClass extends com.google.protobuf.Gener
     public static final int CJHCGHPHCKC_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList cJHCGHPHCKC_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string CJHCGHPHCKC = 8;</code>
      * @return A list containing the cJHCGHPHCKC.
@@ -532,7 +532,7 @@ public final class WebLevelSearchReqOuterClass extends com.google.protobuf.Gener
     public static final int EAPJFDNKIMH_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList eAPJFDNKIMH_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string EAPJFDNKIMH = 9;</code>
      * @return A list containing the eAPJFDNKIMH.
@@ -1084,9 +1084,9 @@ public final class WebLevelSearchReqOuterClass extends com.google.protobuf.Gener
         }
         bitField0_ = (bitField0_ & ~0x00000040);;
         cJHCGHPHCKC_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         eAPJFDNKIMH_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         requestId_ = "";
         jHCIDMDGNJM_ = com.google.protobuf.ByteString.EMPTY;
         CreatorUid_ = 0L;
@@ -2036,7 +2036,7 @@ public final class WebLevelSearchReqOuterClass extends com.google.protobuf.Gener
       }
 
       private com.google.protobuf.LazyStringArrayList cJHCGHPHCKC_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureCJHCGHPHCKCIsMutable() {
         if (!cJHCGHPHCKC_.isModifiable()) {
           cJHCGHPHCKC_ = new com.google.protobuf.LazyStringArrayList(cJHCGHPHCKC_);
@@ -2125,7 +2125,7 @@ public final class WebLevelSearchReqOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearCJHCGHPHCKC() {
         cJHCGHPHCKC_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000080);;
         onChanged();
         return this;
@@ -2147,7 +2147,7 @@ public final class WebLevelSearchReqOuterClass extends com.google.protobuf.Gener
       }
 
       private com.google.protobuf.LazyStringArrayList eAPJFDNKIMH_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureEAPJFDNKIMHIsMutable() {
         if (!eAPJFDNKIMH_.isModifiable()) {
           eAPJFDNKIMH_ = new com.google.protobuf.LazyStringArrayList(eAPJFDNKIMH_);
@@ -2236,7 +2236,7 @@ public final class WebLevelSearchReqOuterClass extends com.google.protobuf.Gener
        */
       public Builder clearEAPJFDNKIMH() {
         eAPJFDNKIMH_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000100);;
         onChanged();
         return this;

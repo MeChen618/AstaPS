@@ -1196,10 +1196,10 @@ public final class GetBeyondGiftFriendDetailInfoRspOuterClass extends com.google
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 401;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 401:
           break;
         }
@@ -1235,10 +1235,10 @@ public final class GetBeyondGiftFriendDetailInfoRspOuterClass extends com.google
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 401;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 401:
           break;
         }
@@ -1304,10 +1304,10 @@ public final class GetBeyondGiftFriendDetailInfoRspOuterClass extends com.google
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 401;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 401:
           break;
         }
@@ -1323,10 +1323,10 @@ public final class GetBeyondGiftFriendDetailInfoRspOuterClass extends com.google
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 401;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 401:
           break;
         }
@@ -1373,10 +1373,10 @@ public final class GetBeyondGiftFriendDetailInfoRspOuterClass extends com.google
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1359;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 1359:
           break;
         }
@@ -1412,10 +1412,10 @@ public final class GetBeyondGiftFriendDetailInfoRspOuterClass extends com.google
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1359;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 1359:
           break;
         }
@@ -1481,10 +1481,10 @@ public final class GetBeyondGiftFriendDetailInfoRspOuterClass extends com.google
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1359;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 1359:
           break;
         }
@@ -1500,10 +1500,10 @@ public final class GetBeyondGiftFriendDetailInfoRspOuterClass extends com.google
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1359;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 1359:
           break;
         }

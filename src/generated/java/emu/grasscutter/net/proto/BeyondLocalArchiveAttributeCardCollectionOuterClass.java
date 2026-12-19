@@ -95,7 +95,7 @@ public final class BeyondLocalArchiveAttributeCardCollectionOuterClass extends c
     }
     private BeyondLocalArchiveAttributeCardCollection() {
       eFNINDELMLL_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       pJLFDJKFGBF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
     }
 
@@ -121,7 +121,7 @@ public final class BeyondLocalArchiveAttributeCardCollectionOuterClass extends c
     public static final int EFNINDELMLL_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList eFNINDELMLL_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string EFNINDELMLL = 1;</code>
      * @return A list containing the eFNINDELMLL.
@@ -411,7 +411,7 @@ public final class BeyondLocalArchiveAttributeCardCollectionOuterClass extends c
         super.clear();
         bitField0_ = 0;
         eFNINDELMLL_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         pJLFDJKFGBF_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList();
         return this;
       }
@@ -555,7 +555,7 @@ public final class BeyondLocalArchiveAttributeCardCollectionOuterClass extends c
       private int bitField0_;
 
       private com.google.protobuf.LazyStringArrayList eFNINDELMLL_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureEFNINDELMLLIsMutable() {
         if (!eFNINDELMLL_.isModifiable()) {
           eFNINDELMLL_ = new com.google.protobuf.LazyStringArrayList(eFNINDELMLL_);
@@ -644,7 +644,7 @@ public final class BeyondLocalArchiveAttributeCardCollectionOuterClass extends c
        */
       public Builder clearEFNINDELMLL() {
         eFNINDELMLL_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000001);;
         onChanged();
         return this;

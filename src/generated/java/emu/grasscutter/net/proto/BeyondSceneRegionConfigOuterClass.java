@@ -1220,10 +1220,10 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 730;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 730:
           break;
         }
@@ -1250,10 +1250,10 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
         detail_ = input.readFloat();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 730;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 730:
           break;
         }
@@ -1300,10 +1300,10 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 849;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 849:
           break;
         }
@@ -1339,10 +1339,10 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 849;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 849:
           break;
         }
@@ -1408,10 +1408,10 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 849;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 849:
           break;
         }
@@ -1427,10 +1427,10 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 849;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 849:
           break;
         }
@@ -1477,10 +1477,10 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1051;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 1051:
           break;
         }
@@ -1516,10 +1516,10 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1051;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 1051:
           break;
         }
@@ -1585,10 +1585,10 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1051;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 1051:
           break;
         }
@@ -1604,10 +1604,10 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1051;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 1051:
           break;
         }
@@ -1654,10 +1654,10 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1910;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 1910:
           break;
         }
@@ -1693,10 +1693,10 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1910;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 1910:
           break;
         }
@@ -1762,10 +1762,10 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1910;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 1910:
           break;
         }
@@ -1781,10 +1781,10 @@ public final class BeyondSceneRegionConfigOuterClass extends com.google.protobuf
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1910;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 1910:
           break;
         }

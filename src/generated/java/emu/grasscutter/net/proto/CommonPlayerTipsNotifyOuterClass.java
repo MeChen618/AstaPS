@@ -88,7 +88,7 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
     }
     private CommonPlayerTipsNotify() {
       textMapIdList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -124,7 +124,7 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
     public static final int TEXT_MAP_ID_LIST_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList textMapIdList_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string text_map_id_list = 11;</code>
      * @return A list containing the textMapIdList.
@@ -376,7 +376,7 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
         bitField0_ = 0;
         notifyType_ = 0;
         textMapIdList_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         return this;
       }
 
@@ -531,7 +531,7 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
       }
 
       private com.google.protobuf.LazyStringArrayList textMapIdList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureTextMapIdListIsMutable() {
         if (!textMapIdList_.isModifiable()) {
           textMapIdList_ = new com.google.protobuf.LazyStringArrayList(textMapIdList_);
@@ -620,7 +620,7 @@ public final class CommonPlayerTipsNotifyOuterClass extends com.google.protobuf.
        */
       public Builder clearTextMapIdList() {
         textMapIdList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000002);;
         onChanged();
         return this;

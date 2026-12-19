@@ -1537,10 +1537,10 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1327;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 1327:
           break;
         }
@@ -1576,10 +1576,10 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1327;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 1327:
           break;
         }
@@ -1645,10 +1645,10 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1327;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 1327:
           break;
         }
@@ -1664,10 +1664,10 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1327;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 1327:
           break;
         }
@@ -1714,10 +1714,10 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1563;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 1563:
           break;
         }
@@ -1753,10 +1753,10 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1563;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 1563:
           break;
         }
@@ -1822,10 +1822,10 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1563;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 1563:
           break;
         }
@@ -1841,10 +1841,10 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1563;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 1563:
           break;
         }
@@ -1891,10 +1891,10 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1621;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 1621:
           break;
         }
@@ -1930,10 +1930,10 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1621;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 1621:
           break;
         }
@@ -1999,10 +1999,10 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1621;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 1621:
           break;
         }
@@ -2018,10 +2018,10 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1621;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 1621:
           break;
         }
@@ -2053,10 +2053,10 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1793;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 1793:
           break;
         }
@@ -2083,10 +2083,10 @@ public final class PlayerEyePointStateNotifyOuterClass extends com.google.protob
         detail_ = input.readFloat();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1793;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 1793:
           break;
         }

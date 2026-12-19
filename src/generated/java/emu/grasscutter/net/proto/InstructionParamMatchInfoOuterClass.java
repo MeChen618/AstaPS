@@ -950,10 +950,10 @@ public final class InstructionParamMatchInfoOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 100;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 100:
           break;
         }
@@ -989,10 +989,10 @@ public final class InstructionParamMatchInfoOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 100;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 100:
           break;
         }
@@ -1058,10 +1058,10 @@ public final class InstructionParamMatchInfoOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 100;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 100:
           break;
         }
@@ -1077,10 +1077,10 @@ public final class InstructionParamMatchInfoOuterClass extends com.google.protob
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 100;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 100:
           break;
         }

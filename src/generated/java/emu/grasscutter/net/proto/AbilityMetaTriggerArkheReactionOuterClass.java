@@ -136,7 +136,7 @@ public final class AbilityMetaTriggerArkheReactionOuterClass extends com.google.
     private AbilityMetaTriggerArkheReaction() {
       attackTag_ = "";
       iDPMHGPFMIG_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -267,7 +267,7 @@ public final class AbilityMetaTriggerArkheReactionOuterClass extends com.google.
     public static final int IDPMHGPFMIG_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList iDPMHGPFMIG_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string IDPMHGPFMIG = 10;</code>
      * @return A list containing the iDPMHGPFMIG.
@@ -621,7 +621,7 @@ public final class AbilityMetaTriggerArkheReactionOuterClass extends com.google.
         sourceCasterId_ = 0;
         dAJKEJDONJD_ = 0;
         iDPMHGPFMIG_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         mFFDNOMHBFB_ = 0;
         aHMHGGOIGLM_ = 0;
         return this;
@@ -1117,7 +1117,7 @@ public final class AbilityMetaTriggerArkheReactionOuterClass extends com.google.
       }
 
       private com.google.protobuf.LazyStringArrayList iDPMHGPFMIG_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureIDPMHGPFMIGIsMutable() {
         if (!iDPMHGPFMIG_.isModifiable()) {
           iDPMHGPFMIG_ = new com.google.protobuf.LazyStringArrayList(iDPMHGPFMIG_);
@@ -1206,7 +1206,7 @@ public final class AbilityMetaTriggerArkheReactionOuterClass extends com.google.
        */
       public Builder clearIDPMHGPFMIG() {
         iDPMHGPFMIG_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000020);;
         onChanged();
         return this;

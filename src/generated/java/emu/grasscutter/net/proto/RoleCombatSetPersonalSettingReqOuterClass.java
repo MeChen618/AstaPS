@@ -762,10 +762,10 @@ public final class RoleCombatSetPersonalSettingReqOuterClass extends com.google.
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 81;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 81:
           break;
         }
@@ -792,10 +792,10 @@ public final class RoleCombatSetPersonalSettingReqOuterClass extends com.google.
         detail_ = input.readUInt32();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 81;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 81:
           break;
         }
@@ -827,10 +827,10 @@ public final class RoleCombatSetPersonalSettingReqOuterClass extends com.google.
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 170;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 170:
           break;
         }
@@ -857,10 +857,10 @@ public final class RoleCombatSetPersonalSettingReqOuterClass extends com.google.
         detail_ = input.readBool();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 170;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 170:
           break;
         }
@@ -892,10 +892,10 @@ public final class RoleCombatSetPersonalSettingReqOuterClass extends com.google.
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 911;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 911:
           break;
         }
@@ -922,10 +922,10 @@ public final class RoleCombatSetPersonalSettingReqOuterClass extends com.google.
         detail_ = input.readBool();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 911;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 911:
           break;
         }
@@ -957,10 +957,10 @@ public final class RoleCombatSetPersonalSettingReqOuterClass extends com.google.
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 958;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 958:
           break;
         }
@@ -987,10 +987,10 @@ public final class RoleCombatSetPersonalSettingReqOuterClass extends com.google.
         detail_ = input.readBool();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 958;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 958:
           break;
         }
@@ -1022,10 +1022,10 @@ public final class RoleCombatSetPersonalSettingReqOuterClass extends com.google.
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1896;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 1896:
           break;
         }
@@ -1052,10 +1052,10 @@ public final class RoleCombatSetPersonalSettingReqOuterClass extends com.google.
         detail_ = input.readUInt32();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1896;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 1896:
           break;
         }

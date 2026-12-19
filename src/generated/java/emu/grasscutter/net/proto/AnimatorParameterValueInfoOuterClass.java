@@ -709,10 +709,10 @@ public final class AnimatorParameterValueInfoOuterClass extends com.google.proto
 
         switch (paraValCase_) {
         default:
-          clearParaValHasBits(); // fallthrough
+          clearParaValHasBits(); // fall through
         case 0:
           paraValCase_ = 2;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 2:
           break;
         }
@@ -739,10 +739,10 @@ public final class AnimatorParameterValueInfoOuterClass extends com.google.proto
         paraVal_ = input.readInt32();
         switch (paraValCase_) {
         default:
-          clearParaValHasBits(); // fallthrough
+          clearParaValHasBits(); // fall through
         case 0:
           paraValCase_ = 2;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 2:
           break;
         }
@@ -774,10 +774,10 @@ public final class AnimatorParameterValueInfoOuterClass extends com.google.proto
 
         switch (paraValCase_) {
         default:
-          clearParaValHasBits(); // fallthrough
+          clearParaValHasBits(); // fall through
         case 0:
           paraValCase_ = 3;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 3:
           break;
         }
@@ -804,10 +804,10 @@ public final class AnimatorParameterValueInfoOuterClass extends com.google.proto
         paraVal_ = input.readFloat();
         switch (paraValCase_) {
         default:
-          clearParaValHasBits(); // fallthrough
+          clearParaValHasBits(); // fall through
         case 0:
           paraValCase_ = 3;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 3:
           break;
         }
@@ -839,10 +839,10 @@ public final class AnimatorParameterValueInfoOuterClass extends com.google.proto
 
         switch (paraValCase_) {
         default:
-          clearParaValHasBits(); // fallthrough
+          clearParaValHasBits(); // fall through
         case 0:
           paraValCase_ = 4;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 4:
           break;
         }
@@ -869,10 +869,10 @@ public final class AnimatorParameterValueInfoOuterClass extends com.google.proto
         paraVal_ = input.readBool();
         switch (paraValCase_) {
         default:
-          clearParaValHasBits(); // fallthrough
+          clearParaValHasBits(); // fall through
         case 0:
           paraValCase_ = 4;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 4:
           break;
         }

@@ -2830,10 +2830,10 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (deleteInfoCase_) {
         default:
-          clearDeleteInfoHasBits(); // fallthrough
+          clearDeleteInfoHasBits(); // fall through
         case 0:
           deleteInfoCase_ = 2;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 2:
           break;
         }
@@ -2869,10 +2869,10 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (deleteInfoCase_) {
         default:
-          clearDeleteInfoHasBits(); // fallthrough
+          clearDeleteInfoHasBits(); // fall through
         case 0:
           deleteInfoCase_ = 2;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 2:
           break;
         }
@@ -2938,10 +2938,10 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (deleteInfoCase_) {
         default:
-          clearDeleteInfoHasBits(); // fallthrough
+          clearDeleteInfoHasBits(); // fall through
         case 0:
           deleteInfoCase_ = 2;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 2:
           break;
         }
@@ -2957,10 +2957,10 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (deleteInfoCase_) {
         default:
-          clearDeleteInfoHasBits(); // fallthrough
+          clearDeleteInfoHasBits(); // fall through
         case 0:
           deleteInfoCase_ = 2;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 2:
           break;
         }
@@ -3007,10 +3007,10 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (deleteInfoCase_) {
         default:
-          clearDeleteInfoHasBits(); // fallthrough
+          clearDeleteInfoHasBits(); // fall through
         case 0:
           deleteInfoCase_ = 3;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 3:
           break;
         }
@@ -3046,10 +3046,10 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (deleteInfoCase_) {
         default:
-          clearDeleteInfoHasBits(); // fallthrough
+          clearDeleteInfoHasBits(); // fall through
         case 0:
           deleteInfoCase_ = 3;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 3:
           break;
         }
@@ -3115,10 +3115,10 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (deleteInfoCase_) {
         default:
-          clearDeleteInfoHasBits(); // fallthrough
+          clearDeleteInfoHasBits(); // fall through
         case 0:
           deleteInfoCase_ = 3;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 3:
           break;
         }
@@ -3134,10 +3134,10 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (deleteInfoCase_) {
         default:
-          clearDeleteInfoHasBits(); // fallthrough
+          clearDeleteInfoHasBits(); // fall through
         case 0:
           deleteInfoCase_ = 3;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 3:
           break;
         }
@@ -3184,10 +3184,10 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (deleteInfoCase_) {
         default:
-          clearDeleteInfoHasBits(); // fallthrough
+          clearDeleteInfoHasBits(); // fall through
         case 0:
           deleteInfoCase_ = 4;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 4:
           break;
         }
@@ -3223,10 +3223,10 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (deleteInfoCase_) {
         default:
-          clearDeleteInfoHasBits(); // fallthrough
+          clearDeleteInfoHasBits(); // fall through
         case 0:
           deleteInfoCase_ = 4;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 4:
           break;
         }
@@ -3292,10 +3292,10 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (deleteInfoCase_) {
         default:
-          clearDeleteInfoHasBits(); // fallthrough
+          clearDeleteInfoHasBits(); // fall through
         case 0:
           deleteInfoCase_ = 4;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 4:
           break;
         }
@@ -3311,10 +3311,10 @@ public final class MaterialDeleteInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (deleteInfoCase_) {
         default:
-          clearDeleteInfoHasBits(); // fallthrough
+          clearDeleteInfoHasBits(); // fall through
         case 0:
           deleteInfoCase_ = 4;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 4:
           break;
         }

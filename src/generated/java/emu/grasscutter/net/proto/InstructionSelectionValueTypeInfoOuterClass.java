@@ -1032,10 +1032,10 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 100;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 100:
           break;
         }
@@ -1071,10 +1071,10 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 100;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 100:
           break;
         }
@@ -1140,10 +1140,10 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 100;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 100:
           break;
         }
@@ -1159,10 +1159,10 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 100;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 100:
           break;
         }
@@ -1209,10 +1209,10 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 101;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 101:
           break;
         }
@@ -1248,10 +1248,10 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 101;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 101:
           break;
         }
@@ -1317,10 +1317,10 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 101;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 101:
           break;
         }
@@ -1336,10 +1336,10 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 101;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 101:
           break;
         }
@@ -1386,10 +1386,10 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 102;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 102:
           break;
         }
@@ -1425,10 +1425,10 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 102;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 102:
           break;
         }
@@ -1494,10 +1494,10 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 102;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 102:
           break;
         }
@@ -1513,10 +1513,10 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 102;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 102:
           break;
         }
@@ -1563,10 +1563,10 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 103;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 103:
           break;
         }
@@ -1602,10 +1602,10 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 103;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 103:
           break;
         }
@@ -1671,10 +1671,10 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 103;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 103:
           break;
         }
@@ -1690,10 +1690,10 @@ public final class InstructionSelectionValueTypeInfoOuterClass extends com.googl
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 103;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 103:
           break;
         }

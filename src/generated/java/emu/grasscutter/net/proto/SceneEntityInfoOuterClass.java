@@ -409,7 +409,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       animatorParaList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.class);
       entityEnvironmentInfoList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo.class);
       tagList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
     }
 
@@ -888,7 +888,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
     public static final int TAG_LIST_FIELD_NUMBER = 22;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList tagList_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string tag_list = 22;</code>
      * @return A list containing the tagList.
@@ -1829,7 +1829,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
           entityAuthorityInfoBuilder_ = null;
         }
         tagList_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         if (serverBuffListBuilder_ == null) {
           serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
         } else {
@@ -4050,7 +4050,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
       }
 
       private com.google.protobuf.LazyStringArrayList tagList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureTagListIsMutable() {
         if (!tagList_.isModifiable()) {
           tagList_ = new com.google.protobuf.LazyStringArrayList(tagList_);
@@ -4139,7 +4139,7 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearTagList() {
         tagList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00010000);;
         onChanged();
         return this;
@@ -4851,10 +4851,10 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         }
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fallthrough
+          clearEntityHasBits(); // fall through
         case 0:
           entityCase_ = 10;
-          bitField0_ |= 0x00080000; // fallthrough
+          bitField0_ |= 0x00080000; // fall through
         case 10:
           break;
         }
@@ -4890,10 +4890,10 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         }
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fallthrough
+          clearEntityHasBits(); // fall through
         case 0:
           entityCase_ = 10;
-          bitField0_ |= 0x00080000; // fallthrough
+          bitField0_ |= 0x00080000; // fall through
         case 10:
           break;
         }
@@ -4959,10 +4959,10 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         }
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fallthrough
+          clearEntityHasBits(); // fall through
         case 0:
           entityCase_ = 10;
-          bitField0_ |= 0x00080000; // fallthrough
+          bitField0_ |= 0x00080000; // fall through
         case 10:
           break;
         }
@@ -4978,10 +4978,10 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
             extensionRegistry);
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fallthrough
+          clearEntityHasBits(); // fall through
         case 0:
           entityCase_ = 10;
-          bitField0_ |= 0x00080000; // fallthrough
+          bitField0_ |= 0x00080000; // fall through
         case 10:
           break;
         }
@@ -5028,10 +5028,10 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         }
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fallthrough
+          clearEntityHasBits(); // fall through
         case 0:
           entityCase_ = 11;
-          bitField0_ |= 0x00100000; // fallthrough
+          bitField0_ |= 0x00100000; // fall through
         case 11:
           break;
         }
@@ -5067,10 +5067,10 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         }
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fallthrough
+          clearEntityHasBits(); // fall through
         case 0:
           entityCase_ = 11;
-          bitField0_ |= 0x00100000; // fallthrough
+          bitField0_ |= 0x00100000; // fall through
         case 11:
           break;
         }
@@ -5136,10 +5136,10 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         }
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fallthrough
+          clearEntityHasBits(); // fall through
         case 0:
           entityCase_ = 11;
-          bitField0_ |= 0x00100000; // fallthrough
+          bitField0_ |= 0x00100000; // fall through
         case 11:
           break;
         }
@@ -5155,10 +5155,10 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
             extensionRegistry);
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fallthrough
+          clearEntityHasBits(); // fall through
         case 0:
           entityCase_ = 11;
-          bitField0_ |= 0x00100000; // fallthrough
+          bitField0_ |= 0x00100000; // fall through
         case 11:
           break;
         }
@@ -5205,10 +5205,10 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         }
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fallthrough
+          clearEntityHasBits(); // fall through
         case 0:
           entityCase_ = 12;
-          bitField0_ |= 0x00200000; // fallthrough
+          bitField0_ |= 0x00200000; // fall through
         case 12:
           break;
         }
@@ -5244,10 +5244,10 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         }
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fallthrough
+          clearEntityHasBits(); // fall through
         case 0:
           entityCase_ = 12;
-          bitField0_ |= 0x00200000; // fallthrough
+          bitField0_ |= 0x00200000; // fall through
         case 12:
           break;
         }
@@ -5313,10 +5313,10 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         }
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fallthrough
+          clearEntityHasBits(); // fall through
         case 0:
           entityCase_ = 12;
-          bitField0_ |= 0x00200000; // fallthrough
+          bitField0_ |= 0x00200000; // fall through
         case 12:
           break;
         }
@@ -5332,10 +5332,10 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
             extensionRegistry);
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fallthrough
+          clearEntityHasBits(); // fall through
         case 0:
           entityCase_ = 12;
-          bitField0_ |= 0x00200000; // fallthrough
+          bitField0_ |= 0x00200000; // fall through
         case 12:
           break;
         }
@@ -5382,10 +5382,10 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         }
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fallthrough
+          clearEntityHasBits(); // fall through
         case 0:
           entityCase_ = 13;
-          bitField0_ |= 0x00400000; // fallthrough
+          bitField0_ |= 0x00400000; // fall through
         case 13:
           break;
         }
@@ -5421,10 +5421,10 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         }
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fallthrough
+          clearEntityHasBits(); // fall through
         case 0:
           entityCase_ = 13;
-          bitField0_ |= 0x00400000; // fallthrough
+          bitField0_ |= 0x00400000; // fall through
         case 13:
           break;
         }
@@ -5490,10 +5490,10 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
         }
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fallthrough
+          clearEntityHasBits(); // fall through
         case 0:
           entityCase_ = 13;
-          bitField0_ |= 0x00400000; // fallthrough
+          bitField0_ |= 0x00400000; // fall through
         case 13:
           break;
         }
@@ -5509,10 +5509,10 @@ public final class SceneEntityInfoOuterClass extends com.google.protobuf.Generat
             extensionRegistry);
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fallthrough
+          clearEntityHasBits(); // fall through
         case 0:
           entityCase_ = 13;
-          bitField0_ |= 0x00400000; // fallthrough
+          bitField0_ |= 0x00400000; // fall through
         case 13:
           break;
         }

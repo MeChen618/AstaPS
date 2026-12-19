@@ -1112,10 +1112,10 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
         }
         switch (playInfoCase_) {
         default:
-          clearPlayInfoHasBits(); // fallthrough
+          clearPlayInfoHasBits(); // fall through
         case 0:
           playInfoCase_ = 21;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 21:
           break;
         }
@@ -1151,10 +1151,10 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
         }
         switch (playInfoCase_) {
         default:
-          clearPlayInfoHasBits(); // fallthrough
+          clearPlayInfoHasBits(); // fall through
         case 0:
           playInfoCase_ = 21;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 21:
           break;
         }
@@ -1220,10 +1220,10 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
         }
         switch (playInfoCase_) {
         default:
-          clearPlayInfoHasBits(); // fallthrough
+          clearPlayInfoHasBits(); // fall through
         case 0:
           playInfoCase_ = 21;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 21:
           break;
         }
@@ -1239,10 +1239,10 @@ public final class GadgetPlayInfoOuterClass extends com.google.protobuf.Generate
             extensionRegistry);
         switch (playInfoCase_) {
         default:
-          clearPlayInfoHasBits(); // fallthrough
+          clearPlayInfoHasBits(); // fall through
         case 0:
           playInfoCase_ = 21;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 21:
           break;
         }

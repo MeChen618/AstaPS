@@ -619,10 +619,10 @@ public final class Beacon extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 1:
           break;
         }
@@ -658,10 +658,10 @@ public final class Beacon extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 1:
           break;
         }
@@ -727,10 +727,10 @@ public final class Beacon extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 1:
           break;
         }
@@ -746,10 +746,10 @@ public final class Beacon extends com.google.protobuf.GeneratedFile {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 1:
           break;
         }
@@ -781,10 +781,10 @@ public final class Beacon extends com.google.protobuf.GeneratedFile {
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 2:
           break;
         }
@@ -811,10 +811,10 @@ public final class Beacon extends com.google.protobuf.GeneratedFile {
         detail_ = input.readUInt32();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 2:
           break;
         }

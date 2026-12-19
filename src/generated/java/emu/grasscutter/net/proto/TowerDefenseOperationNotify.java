@@ -992,10 +992,10 @@ public final class TowerDefenseOperationNotify extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 318;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 318:
           break;
         }
@@ -1031,10 +1031,10 @@ public final class TowerDefenseOperationNotify extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 318;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 318:
           break;
         }
@@ -1100,10 +1100,10 @@ public final class TowerDefenseOperationNotify extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 318;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 318:
           break;
         }
@@ -1119,10 +1119,10 @@ public final class TowerDefenseOperationNotify extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 318;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 318:
           break;
         }
@@ -1169,10 +1169,10 @@ public final class TowerDefenseOperationNotify extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 701;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 701:
           break;
         }
@@ -1208,10 +1208,10 @@ public final class TowerDefenseOperationNotify extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 701;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 701:
           break;
         }
@@ -1277,10 +1277,10 @@ public final class TowerDefenseOperationNotify extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 701;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 701:
           break;
         }
@@ -1296,10 +1296,10 @@ public final class TowerDefenseOperationNotify extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 701;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 701:
           break;
         }
@@ -1346,10 +1346,10 @@ public final class TowerDefenseOperationNotify extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1171;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 1171:
           break;
         }
@@ -1385,10 +1385,10 @@ public final class TowerDefenseOperationNotify extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1171;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 1171:
           break;
         }
@@ -1454,10 +1454,10 @@ public final class TowerDefenseOperationNotify extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1171;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 1171:
           break;
         }
@@ -1473,10 +1473,10 @@ public final class TowerDefenseOperationNotify extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1171;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 1171:
           break;
         }
@@ -1523,10 +1523,10 @@ public final class TowerDefenseOperationNotify extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1672;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 1672:
           break;
         }
@@ -1562,10 +1562,10 @@ public final class TowerDefenseOperationNotify extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1672;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 1672:
           break;
         }
@@ -1631,10 +1631,10 @@ public final class TowerDefenseOperationNotify extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1672;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 1672:
           break;
         }
@@ -1650,10 +1650,10 @@ public final class TowerDefenseOperationNotify extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1672;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 1672:
           break;
         }
@@ -1700,10 +1700,10 @@ public final class TowerDefenseOperationNotify extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1768;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 1768:
           break;
         }
@@ -1739,10 +1739,10 @@ public final class TowerDefenseOperationNotify extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1768;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 1768:
           break;
         }
@@ -1808,10 +1808,10 @@ public final class TowerDefenseOperationNotify extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1768;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 1768:
           break;
         }
@@ -1827,10 +1827,10 @@ public final class TowerDefenseOperationNotify extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1768;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 1768:
           break;
         }

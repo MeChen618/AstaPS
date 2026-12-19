@@ -956,10 +956,10 @@ public final class BeyondLocalClientEnvironmentWeatherConfigDataOuterClass exten
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 51;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 51:
           break;
         }
@@ -995,10 +995,10 @@ public final class BeyondLocalClientEnvironmentWeatherConfigDataOuterClass exten
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 51;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 51:
           break;
         }
@@ -1064,10 +1064,10 @@ public final class BeyondLocalClientEnvironmentWeatherConfigDataOuterClass exten
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 51;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 51:
           break;
         }
@@ -1083,10 +1083,10 @@ public final class BeyondLocalClientEnvironmentWeatherConfigDataOuterClass exten
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 51;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 51:
           break;
         }

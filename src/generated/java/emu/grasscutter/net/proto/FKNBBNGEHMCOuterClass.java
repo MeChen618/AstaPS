@@ -427,24 +427,24 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
       LevelName_ = "";
       aPKAJJJPOOE_ = "";
       nMMMBODMCEB_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       oCGIAHMJHAJ_ = "";
       ePNMBDHCHAP_ = 0;
       iGKFJLPHCNO_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ACLCJNBHIBKOuterClass.ACLCJNBHIBK.class);
       iOBOIAHJHCE_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       cCGEMJEGCGO_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       pIBJNIGDFHO_ = 0;
       lKNFDPCBFOH_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       kAFKJPPHNEN_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       kNCMLBHIMII_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       lKBDBDOFBKE_ = "";
       oNEHCMCPMJB_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       iKIHJPMEAHO_ = 0;
       oLPBAKDOFMA_ = 0;
       jCECIICJAJE_ = "";
@@ -595,7 +595,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
     public static final int NMMMBODMCEB_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList nMMMBODMCEB_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string NMMMBODMCEB = 6;</code>
      * @return A list containing the nMMMBODMCEB.
@@ -774,7 +774,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
     public static final int IOBOIAHJHCE_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList iOBOIAHJHCE_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string IOBOIAHJHCE = 11;</code>
      * @return A list containing the iOBOIAHJHCE.
@@ -811,7 +811,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
     public static final int CCGEMJEGCGO_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList cCGEMJEGCGO_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string CCGEMJEGCGO = 12;</code>
      * @return A list containing the cCGEMJEGCGO.
@@ -866,7 +866,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
     public static final int LKNFDPCBFOH_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList lKNFDPCBFOH_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string LKNFDPCBFOH = 14;</code>
      * @return A list containing the lKNFDPCBFOH.
@@ -903,7 +903,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
     public static final int KAFKJPPHNEN_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList kAFKJPPHNEN_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string KAFKJPPHNEN = 15;</code>
      * @return A list containing the kAFKJPPHNEN.
@@ -940,7 +940,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
     public static final int KNCMLBHIMII_FIELD_NUMBER = 16;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList kNCMLBHIMII_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string KNCMLBHIMII = 16;</code>
      * @return A list containing the kNCMLBHIMII.
@@ -1016,7 +1016,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
     public static final int ONEHCMCPMJB_FIELD_NUMBER = 18;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList oNEHCMCPMJB_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string ONEHCMCPMJB = 18;</code>
      * @return A list containing the oNEHCMCPMJB.
@@ -1715,7 +1715,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
         }
         aPKAJJJPOOE_ = "";
         nMMMBODMCEB_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         oCGIAHMJHAJ_ = "";
         ePNMBDHCHAP_ = 0;
         if (iGKFJLPHCNOBuilder_ == null) {
@@ -1731,19 +1731,19 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
           VideoInfoBuilder_ = null;
         }
         iOBOIAHJHCE_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         cCGEMJEGCGO_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         pIBJNIGDFHO_ = 0;
         lKNFDPCBFOH_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         kAFKJPPHNEN_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         kNCMLBHIMII_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         lKBDBDOFBKE_ = "";
         oNEHCMCPMJB_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         iKIHJPMEAHO_ = 0;
         gIFKPHIDMKC_ = false;
         mJIJOPCNMDJ_ = null;
@@ -2538,7 +2538,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
       }
 
       private com.google.protobuf.LazyStringArrayList nMMMBODMCEB_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureNMMMBODMCEBIsMutable() {
         if (!nMMMBODMCEB_.isModifiable()) {
           nMMMBODMCEB_ = new com.google.protobuf.LazyStringArrayList(nMMMBODMCEB_);
@@ -2627,7 +2627,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearNMMMBODMCEB() {
         nMMMBODMCEB_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000040);;
         onChanged();
         return this;
@@ -3135,7 +3135,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
       }
 
       private com.google.protobuf.LazyStringArrayList iOBOIAHJHCE_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureIOBOIAHJHCEIsMutable() {
         if (!iOBOIAHJHCE_.isModifiable()) {
           iOBOIAHJHCE_ = new com.google.protobuf.LazyStringArrayList(iOBOIAHJHCE_);
@@ -3224,7 +3224,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearIOBOIAHJHCE() {
         iOBOIAHJHCE_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000400);;
         onChanged();
         return this;
@@ -3246,7 +3246,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
       }
 
       private com.google.protobuf.LazyStringArrayList cCGEMJEGCGO_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureCCGEMJEGCGOIsMutable() {
         if (!cCGEMJEGCGO_.isModifiable()) {
           cCGEMJEGCGO_ = new com.google.protobuf.LazyStringArrayList(cCGEMJEGCGO_);
@@ -3335,7 +3335,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearCCGEMJEGCGO() {
         cCGEMJEGCGO_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000800);;
         onChanged();
         return this;
@@ -3409,7 +3409,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
       }
 
       private com.google.protobuf.LazyStringArrayList lKNFDPCBFOH_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureLKNFDPCBFOHIsMutable() {
         if (!lKNFDPCBFOH_.isModifiable()) {
           lKNFDPCBFOH_ = new com.google.protobuf.LazyStringArrayList(lKNFDPCBFOH_);
@@ -3498,7 +3498,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearLKNFDPCBFOH() {
         lKNFDPCBFOH_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00002000);;
         onChanged();
         return this;
@@ -3520,7 +3520,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
       }
 
       private com.google.protobuf.LazyStringArrayList kAFKJPPHNEN_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureKAFKJPPHNENIsMutable() {
         if (!kAFKJPPHNEN_.isModifiable()) {
           kAFKJPPHNEN_ = new com.google.protobuf.LazyStringArrayList(kAFKJPPHNEN_);
@@ -3609,7 +3609,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearKAFKJPPHNEN() {
         kAFKJPPHNEN_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00004000);;
         onChanged();
         return this;
@@ -3631,7 +3631,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
       }
 
       private com.google.protobuf.LazyStringArrayList kNCMLBHIMII_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureKNCMLBHIMIIIsMutable() {
         if (!kNCMLBHIMII_.isModifiable()) {
           kNCMLBHIMII_ = new com.google.protobuf.LazyStringArrayList(kNCMLBHIMII_);
@@ -3720,7 +3720,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearKNCMLBHIMII() {
         kNCMLBHIMII_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00008000);;
         onChanged();
         return this;
@@ -3814,7 +3814,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
       }
 
       private com.google.protobuf.LazyStringArrayList oNEHCMCPMJB_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureONEHCMCPMJBIsMutable() {
         if (!oNEHCMCPMJB_.isModifiable()) {
           oNEHCMCPMJB_ = new com.google.protobuf.LazyStringArrayList(oNEHCMCPMJB_);
@@ -3903,7 +3903,7 @@ public final class FKNBBNGEHMCOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearONEHCMCPMJB() {
         oNEHCMCPMJB_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00020000);;
         onChanged();
         return this;

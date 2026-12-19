@@ -878,10 +878,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
           }
           switch (detailCase_) {
           default:
-            clearDetailHasBits(); // fallthrough
+            clearDetailHasBits(); // fall through
           case 0:
             detailCase_ = 11;
-            bitField0_ |= 0x00000002; // fallthrough
+            bitField0_ |= 0x00000002; // fall through
           case 11:
             break;
           }
@@ -917,10 +917,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
           }
           switch (detailCase_) {
           default:
-            clearDetailHasBits(); // fallthrough
+            clearDetailHasBits(); // fall through
           case 0:
             detailCase_ = 11;
-            bitField0_ |= 0x00000002; // fallthrough
+            bitField0_ |= 0x00000002; // fall through
           case 11:
             break;
           }
@@ -986,10 +986,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
           }
           switch (detailCase_) {
           default:
-            clearDetailHasBits(); // fallthrough
+            clearDetailHasBits(); // fall through
           case 0:
             detailCase_ = 11;
-            bitField0_ |= 0x00000002; // fallthrough
+            bitField0_ |= 0x00000002; // fall through
           case 11:
             break;
           }
@@ -1005,10 +1005,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
               extensionRegistry);
           switch (detailCase_) {
           default:
-            clearDetailHasBits(); // fallthrough
+            clearDetailHasBits(); // fall through
           case 0:
             detailCase_ = 11;
-            bitField0_ |= 0x00000002; // fallthrough
+            bitField0_ |= 0x00000002; // fall through
           case 11:
             break;
           }
@@ -4637,10 +4637,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 11:
           break;
         }
@@ -4676,10 +4676,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 11:
           break;
         }
@@ -4745,10 +4745,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 11:
           break;
         }
@@ -4764,10 +4764,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 11:
           break;
         }
@@ -4814,10 +4814,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 12:
           break;
         }
@@ -4853,10 +4853,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 12:
           break;
         }
@@ -4922,10 +4922,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 12:
           break;
         }
@@ -4941,10 +4941,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 12:
           break;
         }
@@ -4991,10 +4991,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 13:
           break;
         }
@@ -5030,10 +5030,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 13:
           break;
         }
@@ -5099,10 +5099,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 13:
           break;
         }
@@ -5118,10 +5118,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 13:
           break;
         }
@@ -5168,10 +5168,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 14:
           break;
         }
@@ -5207,10 +5207,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 14:
           break;
         }
@@ -5276,10 +5276,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 14:
           break;
         }
@@ -5295,10 +5295,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 14:
           break;
         }
@@ -5345,10 +5345,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 15:
           break;
         }
@@ -5384,10 +5384,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 15:
           break;
         }
@@ -5453,10 +5453,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 15:
           break;
         }
@@ -5472,10 +5472,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 15:
           break;
         }
@@ -5522,10 +5522,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 16;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 16:
           break;
         }
@@ -5561,10 +5561,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 16;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 16:
           break;
         }
@@ -5630,10 +5630,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 16;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 16:
           break;
         }
@@ -5649,10 +5649,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 16;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 16:
           break;
         }
@@ -5699,10 +5699,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 17;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 17:
           break;
         }
@@ -5738,10 +5738,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 17;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 17:
           break;
         }
@@ -5807,10 +5807,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 17;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 17:
           break;
         }
@@ -5826,10 +5826,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 17;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 17:
           break;
         }
@@ -5876,10 +5876,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 18;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 18:
           break;
         }
@@ -5915,10 +5915,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 18;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 18:
           break;
         }
@@ -5984,10 +5984,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 18;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 18:
           break;
         }
@@ -6003,10 +6003,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 18;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 18:
           break;
         }
@@ -6053,10 +6053,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 19;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 19:
           break;
         }
@@ -6092,10 +6092,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 19;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 19:
           break;
         }
@@ -6161,10 +6161,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 19;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 19:
           break;
         }
@@ -6180,10 +6180,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 19;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 19:
           break;
         }
@@ -6230,10 +6230,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 20;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 20:
           break;
         }
@@ -6269,10 +6269,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 20;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 20:
           break;
         }
@@ -6338,10 +6338,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 20;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 20:
           break;
         }
@@ -6357,10 +6357,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 20;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 20:
           break;
         }
@@ -6407,10 +6407,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 21;
-          bitField0_ |= 0x00002000; // fallthrough
+          bitField0_ |= 0x00002000; // fall through
         case 21:
           break;
         }
@@ -6446,10 +6446,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 21;
-          bitField0_ |= 0x00002000; // fallthrough
+          bitField0_ |= 0x00002000; // fall through
         case 21:
           break;
         }
@@ -6515,10 +6515,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 21;
-          bitField0_ |= 0x00002000; // fallthrough
+          bitField0_ |= 0x00002000; // fall through
         case 21:
           break;
         }
@@ -6534,10 +6534,10 @@ public final class BeyondLocalUiHierarchyComponentDataOuterClass extends com.goo
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 21;
-          bitField0_ |= 0x00002000; // fallthrough
+          bitField0_ |= 0x00002000; // fall through
         case 21:
           break;
         }

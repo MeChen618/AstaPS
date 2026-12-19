@@ -724,10 +724,10 @@ public final class PropValueOuterClass extends com.google.protobuf.GeneratedFile
 
         switch (valueCase_) {
         default:
-          clearValueHasBits(); // fallthrough
+          clearValueHasBits(); // fall through
         case 0:
           valueCase_ = 2;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 2:
           break;
         }
@@ -754,10 +754,10 @@ public final class PropValueOuterClass extends com.google.protobuf.GeneratedFile
         value_ = input.readInt64();
         switch (valueCase_) {
         default:
-          clearValueHasBits(); // fallthrough
+          clearValueHasBits(); // fall through
         case 0:
           valueCase_ = 2;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 2:
           break;
         }
@@ -789,10 +789,10 @@ public final class PropValueOuterClass extends com.google.protobuf.GeneratedFile
 
         switch (valueCase_) {
         default:
-          clearValueHasBits(); // fallthrough
+          clearValueHasBits(); // fall through
         case 0:
           valueCase_ = 3;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 3:
           break;
         }
@@ -819,10 +819,10 @@ public final class PropValueOuterClass extends com.google.protobuf.GeneratedFile
         value_ = input.readFloat();
         switch (valueCase_) {
         default:
-          clearValueHasBits(); // fallthrough
+          clearValueHasBits(); // fall through
         case 0:
           valueCase_ = 3;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 3:
           break;
         }

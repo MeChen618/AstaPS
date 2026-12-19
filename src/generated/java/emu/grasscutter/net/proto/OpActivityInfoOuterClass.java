@@ -1113,10 +1113,10 @@ public final class OpActivityInfoOuterClass extends com.google.protobuf.Generate
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 2:
           break;
         }
@@ -1152,10 +1152,10 @@ public final class OpActivityInfoOuterClass extends com.google.protobuf.Generate
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 2:
           break;
         }
@@ -1221,10 +1221,10 @@ public final class OpActivityInfoOuterClass extends com.google.protobuf.Generate
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 2:
           break;
         }
@@ -1240,10 +1240,10 @@ public final class OpActivityInfoOuterClass extends com.google.protobuf.Generate
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 2:
           break;
         }

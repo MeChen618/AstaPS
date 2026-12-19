@@ -1298,10 +1298,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 3:
           break;
         }
@@ -1337,10 +1337,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 3:
           break;
         }
@@ -1406,10 +1406,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 3:
           break;
         }
@@ -1425,10 +1425,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 3:
           break;
         }
@@ -1475,10 +1475,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 4:
           break;
         }
@@ -1514,10 +1514,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 4:
           break;
         }
@@ -1583,10 +1583,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 4:
           break;
         }
@@ -1602,10 +1602,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 4:
           break;
         }
@@ -1652,10 +1652,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 5:
           break;
         }
@@ -1691,10 +1691,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 5:
           break;
         }
@@ -1760,10 +1760,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 5:
           break;
         }
@@ -1779,10 +1779,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 5:
           break;
         }
@@ -1829,10 +1829,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 6:
           break;
         }
@@ -1868,10 +1868,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 6:
           break;
         }
@@ -1937,10 +1937,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 6:
           break;
         }
@@ -1956,10 +1956,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 6:
           break;
         }
@@ -1991,10 +1991,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 7;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 7:
           break;
         }
@@ -2021,10 +2021,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         detail_ = input.readBool();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 7;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 7:
           break;
         }
@@ -2071,10 +2071,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 8;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 8:
           break;
         }
@@ -2110,10 +2110,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 8;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 8:
           break;
         }
@@ -2179,10 +2179,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 8;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 8:
           break;
         }
@@ -2198,10 +2198,10 @@ public final class BeyondProgressEventPayloadOuterClass extends com.google.proto
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 8;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 8:
           break;
         }

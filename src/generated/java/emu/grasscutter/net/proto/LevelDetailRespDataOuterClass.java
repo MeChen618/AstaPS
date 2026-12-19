@@ -208,7 +208,7 @@ public final class LevelDetailRespDataOuterClass extends com.google.protobuf.Gen
     private LevelDetailRespData() {
       lAADIHMPGKI_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.OKNCKPDFLCHOuterClass.OKNCKPDFLCH.class);
       lOICBJJCFAK_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       iKKIKHGOBLK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.COMCDACCIKLOuterClass.COMCDACCIKL.class);
     }
 
@@ -466,7 +466,7 @@ public final class LevelDetailRespDataOuterClass extends com.google.protobuf.Gen
     public static final int LOICBJJCFAK_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList lOICBJJCFAK_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string LOICBJJCFAK = 10;</code>
      * @return A list containing the lOICBJJCFAK.
@@ -922,7 +922,7 @@ public final class LevelDetailRespDataOuterClass extends com.google.protobuf.Gen
           bHMOLPACHNDBuilder_ = null;
         }
         lOICBJJCFAK_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         if (iKKIKHGOBLKBuilder_ == null) {
           iKKIKHGOBLK_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.COMCDACCIKLOuterClass.COMCDACCIKL.class);
         } else {
@@ -2123,7 +2123,7 @@ public final class LevelDetailRespDataOuterClass extends com.google.protobuf.Gen
       }
 
       private com.google.protobuf.LazyStringArrayList lOICBJJCFAK_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureLOICBJJCFAKIsMutable() {
         if (!lOICBJJCFAK_.isModifiable()) {
           lOICBJJCFAK_ = new com.google.protobuf.LazyStringArrayList(lOICBJJCFAK_);
@@ -2212,7 +2212,7 @@ public final class LevelDetailRespDataOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearLOICBJJCFAK() {
         lOICBJJCFAK_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000080);;
         onChanged();
         return this;

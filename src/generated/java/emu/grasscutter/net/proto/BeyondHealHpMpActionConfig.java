@@ -143,7 +143,7 @@ public final class BeyondHealHpMpActionConfig extends com.google.protobuf.Genera
     }
     private _BeyondHealHpMpActionConfig() {
       fNJMKLLGHBL_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       lKOPHBFKJFF_ = 0;
     }
 
@@ -246,7 +246,7 @@ public final class BeyondHealHpMpActionConfig extends com.google.protobuf.Genera
     public static final int FNJMKLLGHBL_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList fNJMKLLGHBL_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string FNJMKLLGHBL = 8;</code>
      * @return A list containing the fNJMKLLGHBL.
@@ -652,7 +652,7 @@ public final class BeyondHealHpMpActionConfig extends com.google.protobuf.Genera
         dEIHCLPCDPD_ = false;
         aOHNKDLPGMD_ = false;
         fNJMKLLGHBL_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         cMAFKIHIPFE_ = 0F;
         lKOPHBFKJFF_ = 0;
         nINBEDKEJDJ_ = 0;
@@ -1110,7 +1110,7 @@ public final class BeyondHealHpMpActionConfig extends com.google.protobuf.Genera
       }
 
       private com.google.protobuf.LazyStringArrayList fNJMKLLGHBL_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureFNJMKLLGHBLIsMutable() {
         if (!fNJMKLLGHBL_.isModifiable()) {
           fNJMKLLGHBL_ = new com.google.protobuf.LazyStringArrayList(fNJMKLLGHBL_);
@@ -1199,7 +1199,7 @@ public final class BeyondHealHpMpActionConfig extends com.google.protobuf.Genera
        */
       public Builder clearFNJMKLLGHBL() {
         fNJMKLLGHBL_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000080);;
         onChanged();
         return this;

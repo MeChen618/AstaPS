@@ -166,7 +166,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
     private AvatarLifeStateChangeNotify() {
       serverBuffList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.class);
       iDPMHGPFMIG_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       dieType_ = 0;
       attackTag_ = "";
     }
@@ -244,7 +244,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
     public static final int IDPMHGPFMIG_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList iDPMHGPFMIG_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string IDPMHGPFMIG = 6;</code>
      * @return A list containing the iDPMHGPFMIG.
@@ -717,7 +717,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
         }
         bitField0_ = (bitField0_ & ~0x00000001);;
         iDPMHGPFMIG_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         jLOHONCHFPK_ = 0;
         dieType_ = 0;
         moveReliableSeq_ = 0;
@@ -1218,7 +1218,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
       }
 
       private com.google.protobuf.LazyStringArrayList iDPMHGPFMIG_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureIDPMHGPFMIGIsMutable() {
         if (!iDPMHGPFMIG_.isModifiable()) {
           iDPMHGPFMIG_ = new com.google.protobuf.LazyStringArrayList(iDPMHGPFMIG_);
@@ -1307,7 +1307,7 @@ public final class AvatarLifeStateChangeNotifyOuterClass extends com.google.prot
        */
       public Builder clearIDPMHGPFMIG() {
         iDPMHGPFMIG_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000002);;
         onChanged();
         return this;

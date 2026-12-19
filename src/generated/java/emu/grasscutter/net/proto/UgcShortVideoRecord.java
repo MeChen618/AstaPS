@@ -138,7 +138,7 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
     }
     private _UgcShortVideoRecord() {
       ReplayConfigNameList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -163,7 +163,7 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
     public static final int _REPLAY_CONFIG_NAME_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList ReplayConfigNameList_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string _replay_config_name_list = 1;</code>
      * @return A list containing the replayConfigNameList.
@@ -622,7 +622,7 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
         super.clear();
         bitField0_ = 0;
         ReplayConfigNameList_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         iMJBKCFFPJJ_ = false;
         mPBAHOLHCAH_ = false;
         CameraConfigId_ = 0;
@@ -834,7 +834,7 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
       private int bitField0_;
 
       private com.google.protobuf.LazyStringArrayList ReplayConfigNameList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureReplayConfigNameListIsMutable() {
         if (!ReplayConfigNameList_.isModifiable()) {
           ReplayConfigNameList_ = new com.google.protobuf.LazyStringArrayList(ReplayConfigNameList_);
@@ -923,7 +923,7 @@ public final class UgcShortVideoRecord extends com.google.protobuf.GeneratedFile
        */
       public Builder clearReplayConfigNameList() {
         ReplayConfigNameList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000004);;
         onChanged();
         return this;

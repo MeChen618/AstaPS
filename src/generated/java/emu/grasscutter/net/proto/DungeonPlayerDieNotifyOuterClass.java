@@ -1689,10 +1689,10 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
 
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fallthrough
+          clearEntityHasBits(); // fall through
         case 0:
           entityCase_ = 6;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 6:
           break;
         }
@@ -1719,10 +1719,10 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         entity_ = input.readUInt32();
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fallthrough
+          clearEntityHasBits(); // fall through
         case 0:
           entityCase_ = 6;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 6:
           break;
         }
@@ -1754,10 +1754,10 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
 
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fallthrough
+          clearEntityHasBits(); // fall through
         case 0:
           entityCase_ = 12;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 12:
           break;
         }
@@ -1784,10 +1784,10 @@ emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData defa
         entity_ = input.readUInt32();
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fallthrough
+          clearEntityHasBits(); // fall through
         case 0:
           entityCase_ = 12;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 12:
           break;
         }

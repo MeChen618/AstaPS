@@ -895,10 +895,10 @@ public final class UgcTriggerCondition extends com.google.protobuf.GeneratedFile
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 2:
           break;
         }
@@ -934,10 +934,10 @@ public final class UgcTriggerCondition extends com.google.protobuf.GeneratedFile
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 2:
           break;
         }
@@ -1003,10 +1003,10 @@ public final class UgcTriggerCondition extends com.google.protobuf.GeneratedFile
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 2:
           break;
         }
@@ -1022,10 +1022,10 @@ public final class UgcTriggerCondition extends com.google.protobuf.GeneratedFile
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 2:
           break;
         }
@@ -1072,10 +1072,10 @@ public final class UgcTriggerCondition extends com.google.protobuf.GeneratedFile
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 9:
           break;
         }
@@ -1111,10 +1111,10 @@ public final class UgcTriggerCondition extends com.google.protobuf.GeneratedFile
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 9:
           break;
         }
@@ -1180,10 +1180,10 @@ public final class UgcTriggerCondition extends com.google.protobuf.GeneratedFile
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 9:
           break;
         }
@@ -1199,10 +1199,10 @@ public final class UgcTriggerCondition extends com.google.protobuf.GeneratedFile
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 9:
           break;
         }
@@ -1249,10 +1249,10 @@ public final class UgcTriggerCondition extends com.google.protobuf.GeneratedFile
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 10:
           break;
         }
@@ -1288,10 +1288,10 @@ public final class UgcTriggerCondition extends com.google.protobuf.GeneratedFile
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 10:
           break;
         }
@@ -1357,10 +1357,10 @@ public final class UgcTriggerCondition extends com.google.protobuf.GeneratedFile
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 10:
           break;
         }
@@ -1376,10 +1376,10 @@ public final class UgcTriggerCondition extends com.google.protobuf.GeneratedFile
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 10:
           break;
         }
@@ -1426,10 +1426,10 @@ public final class UgcTriggerCondition extends com.google.protobuf.GeneratedFile
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 15:
           break;
         }
@@ -1465,10 +1465,10 @@ public final class UgcTriggerCondition extends com.google.protobuf.GeneratedFile
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 15:
           break;
         }
@@ -1534,10 +1534,10 @@ public final class UgcTriggerCondition extends com.google.protobuf.GeneratedFile
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 15:
           break;
         }
@@ -1553,10 +1553,10 @@ public final class UgcTriggerCondition extends com.google.protobuf.GeneratedFile
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 15:
           break;
         }

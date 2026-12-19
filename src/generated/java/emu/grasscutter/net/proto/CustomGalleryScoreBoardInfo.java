@@ -1325,10 +1325,10 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 40;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 40:
           break;
         }
@@ -1364,10 +1364,10 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 40;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 40:
           break;
         }
@@ -1433,10 +1433,10 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 40;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 40:
           break;
         }
@@ -1452,10 +1452,10 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 40;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 40:
           break;
         }
@@ -1502,10 +1502,10 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1296;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 1296:
           break;
         }
@@ -1541,10 +1541,10 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1296;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 1296:
           break;
         }
@@ -1610,10 +1610,10 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1296;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 1296:
           break;
         }
@@ -1629,10 +1629,10 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1296;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 1296:
           break;
         }
@@ -1679,10 +1679,10 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1955;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 1955:
           break;
         }
@@ -1718,10 +1718,10 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1955;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 1955:
           break;
         }
@@ -1787,10 +1787,10 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1955;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 1955:
           break;
         }
@@ -1806,10 +1806,10 @@ public final class CustomGalleryScoreBoardInfo extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1955;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 1955:
           break;
         }

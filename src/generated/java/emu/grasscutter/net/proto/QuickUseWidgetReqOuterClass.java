@@ -1244,10 +1244,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 164;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 164:
           break;
         }
@@ -1283,10 +1283,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 164;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 164:
           break;
         }
@@ -1352,10 +1352,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 164;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 164:
           break;
         }
@@ -1371,10 +1371,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 164;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 164:
           break;
         }
@@ -1421,10 +1421,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 523;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 523:
           break;
         }
@@ -1460,10 +1460,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 523;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 523:
           break;
         }
@@ -1529,10 +1529,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 523;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 523:
           break;
         }
@@ -1548,10 +1548,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 523;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 523:
           break;
         }
@@ -1598,10 +1598,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 812;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 812:
           break;
         }
@@ -1637,10 +1637,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 812;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 812:
           break;
         }
@@ -1706,10 +1706,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 812;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 812:
           break;
         }
@@ -1725,10 +1725,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 812;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 812:
           break;
         }
@@ -1775,10 +1775,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1015;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 1015:
           break;
         }
@@ -1814,10 +1814,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1015;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 1015:
           break;
         }
@@ -1883,10 +1883,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1015;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 1015:
           break;
         }
@@ -1902,10 +1902,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1015;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 1015:
           break;
         }
@@ -1952,10 +1952,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1788;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 1788:
           break;
         }
@@ -1991,10 +1991,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1788;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 1788:
           break;
         }
@@ -2060,10 +2060,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1788;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 1788:
           break;
         }
@@ -2079,10 +2079,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1788;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 1788:
           break;
         }
@@ -2129,10 +2129,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13150;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 13150:
           break;
         }
@@ -2168,10 +2168,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13150;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 13150:
           break;
         }
@@ -2237,10 +2237,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13150;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 13150:
           break;
         }
@@ -2256,10 +2256,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 13150;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 13150:
           break;
         }
@@ -2306,10 +2306,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 18933;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 18933:
           break;
         }
@@ -2345,10 +2345,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 18933;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 18933:
           break;
         }
@@ -2414,10 +2414,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 18933;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 18933:
           break;
         }
@@ -2433,10 +2433,10 @@ public final class QuickUseWidgetReqOuterClass extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 18933;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 18933:
           break;
         }

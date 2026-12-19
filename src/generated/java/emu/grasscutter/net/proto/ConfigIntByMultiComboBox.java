@@ -102,7 +102,7 @@ public final class ConfigIntByMultiComboBox extends com.google.protobuf.Generate
     }
     private _ConfigIntByMultiComboBox() {
       hBLIKGHCJAD_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       nPNDGNFPHHC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PGPMEDOFHPPOuterClass.PGPMEDOFHPP.class);
     }
 
@@ -128,7 +128,7 @@ public final class ConfigIntByMultiComboBox extends com.google.protobuf.Generate
     public static final int HBLIKGHCJAD_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList hBLIKGHCJAD_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string HBLIKGHCJAD = 1;</code>
      * @return A list containing the hBLIKGHCJAD.
@@ -431,7 +431,7 @@ public final class ConfigIntByMultiComboBox extends com.google.protobuf.Generate
         super.clear();
         bitField0_ = 0;
         hBLIKGHCJAD_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         if (nPNDGNFPHHCBuilder_ == null) {
           nPNDGNFPHHC_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.PGPMEDOFHPPOuterClass.PGPMEDOFHPP.class);
         } else {
@@ -599,7 +599,7 @@ public final class ConfigIntByMultiComboBox extends com.google.protobuf.Generate
       private int bitField0_;
 
       private com.google.protobuf.LazyStringArrayList hBLIKGHCJAD_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureHBLIKGHCJADIsMutable() {
         if (!hBLIKGHCJAD_.isModifiable()) {
           hBLIKGHCJAD_ = new com.google.protobuf.LazyStringArrayList(hBLIKGHCJAD_);
@@ -688,7 +688,7 @@ public final class ConfigIntByMultiComboBox extends com.google.protobuf.Generate
        */
       public Builder clearHBLIKGHCJAD() {
         hBLIKGHCJAD_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000001);;
         onChanged();
         return this;

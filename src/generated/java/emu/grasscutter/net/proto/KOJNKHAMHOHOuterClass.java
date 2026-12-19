@@ -214,7 +214,7 @@ public final class KOJNKHAMHOHOuterClass extends com.google.protobuf.GeneratedFi
     }
     private KOJNKHAMHOH() {
       iDPMHGPFMIG_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       elementType_ = 0;
       strikeType_ = 0;
       pOBONBNHEAI_ = 0;
@@ -244,7 +244,7 @@ public final class KOJNKHAMHOHOuterClass extends com.google.protobuf.GeneratedFi
     public static final int IDPMHGPFMIG_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList iDPMHGPFMIG_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string IDPMHGPFMIG = 1;</code>
      * @return A list containing the iDPMHGPFMIG.
@@ -935,7 +935,7 @@ public final class KOJNKHAMHOHOuterClass extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         iDPMHGPFMIG_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         cKPALJLCNEO_ = 0F;
         cMBNJMICLHP_ = 0F;
         elementType_ = 0;
@@ -1272,7 +1272,7 @@ public final class KOJNKHAMHOHOuterClass extends com.google.protobuf.GeneratedFi
       private int bitField0_;
 
       private com.google.protobuf.LazyStringArrayList iDPMHGPFMIG_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureIDPMHGPFMIGIsMutable() {
         if (!iDPMHGPFMIG_.isModifiable()) {
           iDPMHGPFMIG_ = new com.google.protobuf.LazyStringArrayList(iDPMHGPFMIG_);
@@ -1361,7 +1361,7 @@ public final class KOJNKHAMHOHOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearIDPMHGPFMIG() {
         iDPMHGPFMIG_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000002);;
         onChanged();
         return this;

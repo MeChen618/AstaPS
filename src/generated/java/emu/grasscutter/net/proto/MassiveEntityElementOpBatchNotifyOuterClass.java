@@ -1165,10 +1165,10 @@ public final class MassiveEntityElementOpBatchNotifyOuterClass extends com.googl
         }
         switch (checkShapeCase_) {
         default:
-          clearCheckShapeHasBits(); // fallthrough
+          clearCheckShapeHasBits(); // fall through
         case 0:
           checkShapeCase_ = 5;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 5:
           break;
         }
@@ -1204,10 +1204,10 @@ public final class MassiveEntityElementOpBatchNotifyOuterClass extends com.googl
         }
         switch (checkShapeCase_) {
         default:
-          clearCheckShapeHasBits(); // fallthrough
+          clearCheckShapeHasBits(); // fall through
         case 0:
           checkShapeCase_ = 5;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 5:
           break;
         }
@@ -1273,10 +1273,10 @@ public final class MassiveEntityElementOpBatchNotifyOuterClass extends com.googl
         }
         switch (checkShapeCase_) {
         default:
-          clearCheckShapeHasBits(); // fallthrough
+          clearCheckShapeHasBits(); // fall through
         case 0:
           checkShapeCase_ = 5;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 5:
           break;
         }
@@ -1292,10 +1292,10 @@ public final class MassiveEntityElementOpBatchNotifyOuterClass extends com.googl
             extensionRegistry);
         switch (checkShapeCase_) {
         default:
-          clearCheckShapeHasBits(); // fallthrough
+          clearCheckShapeHasBits(); // fall through
         case 0:
           checkShapeCase_ = 5;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 5:
           break;
         }
@@ -1342,10 +1342,10 @@ public final class MassiveEntityElementOpBatchNotifyOuterClass extends com.googl
         }
         switch (checkShapeCase_) {
         default:
-          clearCheckShapeHasBits(); // fallthrough
+          clearCheckShapeHasBits(); // fall through
         case 0:
           checkShapeCase_ = 8;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 8:
           break;
         }
@@ -1381,10 +1381,10 @@ public final class MassiveEntityElementOpBatchNotifyOuterClass extends com.googl
         }
         switch (checkShapeCase_) {
         default:
-          clearCheckShapeHasBits(); // fallthrough
+          clearCheckShapeHasBits(); // fall through
         case 0:
           checkShapeCase_ = 8;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 8:
           break;
         }
@@ -1450,10 +1450,10 @@ public final class MassiveEntityElementOpBatchNotifyOuterClass extends com.googl
         }
         switch (checkShapeCase_) {
         default:
-          clearCheckShapeHasBits(); // fallthrough
+          clearCheckShapeHasBits(); // fall through
         case 0:
           checkShapeCase_ = 8;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 8:
           break;
         }
@@ -1469,10 +1469,10 @@ public final class MassiveEntityElementOpBatchNotifyOuterClass extends com.googl
             extensionRegistry);
         switch (checkShapeCase_) {
         default:
-          clearCheckShapeHasBits(); // fallthrough
+          clearCheckShapeHasBits(); // fall through
         case 0:
           checkShapeCase_ = 8;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 8:
           break;
         }

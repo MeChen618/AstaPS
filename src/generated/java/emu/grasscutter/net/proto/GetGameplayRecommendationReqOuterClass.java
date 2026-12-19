@@ -1243,10 +1243,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 237;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 237:
           break;
         }
@@ -1282,10 +1282,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 237;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 237:
           break;
         }
@@ -1351,10 +1351,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 237;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 237:
           break;
         }
@@ -1370,10 +1370,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 237;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 237:
           break;
         }
@@ -1420,10 +1420,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 404;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 404:
           break;
         }
@@ -1459,10 +1459,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 404;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 404:
           break;
         }
@@ -1528,10 +1528,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 404;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 404:
           break;
         }
@@ -1547,10 +1547,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 404;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 404:
           break;
         }
@@ -1597,10 +1597,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 481;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 481:
           break;
         }
@@ -1636,10 +1636,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 481;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 481:
           break;
         }
@@ -1705,10 +1705,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 481;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 481:
           break;
         }
@@ -1724,10 +1724,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 481;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 481:
           break;
         }
@@ -1774,10 +1774,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 705;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 705:
           break;
         }
@@ -1813,10 +1813,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 705;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 705:
           break;
         }
@@ -1882,10 +1882,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 705;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 705:
           break;
         }
@@ -1901,10 +1901,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 705;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 705:
           break;
         }
@@ -1951,10 +1951,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 752;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 752:
           break;
         }
@@ -1990,10 +1990,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 752;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 752:
           break;
         }
@@ -2059,10 +2059,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 752;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 752:
           break;
         }
@@ -2078,10 +2078,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 752;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 752:
           break;
         }
@@ -2128,10 +2128,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 967;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 967:
           break;
         }
@@ -2167,10 +2167,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 967;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 967:
           break;
         }
@@ -2236,10 +2236,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 967;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 967:
           break;
         }
@@ -2255,10 +2255,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 967;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 967:
           break;
         }
@@ -2305,10 +2305,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1350;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 1350:
           break;
         }
@@ -2344,10 +2344,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1350;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 1350:
           break;
         }
@@ -2413,10 +2413,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1350;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 1350:
           break;
         }
@@ -2432,10 +2432,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1350;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 1350:
           break;
         }

@@ -2118,10 +2118,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 331;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 331:
           break;
         }
@@ -2157,10 +2157,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 331;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 331:
           break;
         }
@@ -2226,10 +2226,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 331;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 331:
           break;
         }
@@ -2245,10 +2245,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 331;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 331:
           break;
         }
@@ -2295,10 +2295,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 418;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 418:
           break;
         }
@@ -2334,10 +2334,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 418;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 418:
           break;
         }
@@ -2403,10 +2403,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 418;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 418:
           break;
         }
@@ -2422,10 +2422,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 418;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 418:
           break;
         }
@@ -2472,10 +2472,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 656;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 656:
           break;
         }
@@ -2511,10 +2511,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 656;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 656:
           break;
         }
@@ -2580,10 +2580,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 656;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 656:
           break;
         }
@@ -2599,10 +2599,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 656;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 656:
           break;
         }
@@ -2649,10 +2649,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 661;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 661:
           break;
         }
@@ -2688,10 +2688,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 661;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 661:
           break;
         }
@@ -2757,10 +2757,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 661;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 661:
           break;
         }
@@ -2776,10 +2776,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 661;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 661:
           break;
         }
@@ -2826,10 +2826,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 696;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 696:
           break;
         }
@@ -2865,10 +2865,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 696;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 696:
           break;
         }
@@ -2934,10 +2934,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 696;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 696:
           break;
         }
@@ -2953,10 +2953,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 696;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 696:
           break;
         }
@@ -3003,10 +3003,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 909;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 909:
           break;
         }
@@ -3042,10 +3042,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 909;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 909:
           break;
         }
@@ -3111,10 +3111,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 909;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 909:
           break;
         }
@@ -3130,10 +3130,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 909;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 909:
           break;
         }
@@ -3180,10 +3180,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 949;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 949:
           break;
         }
@@ -3219,10 +3219,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 949;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 949:
           break;
         }
@@ -3288,10 +3288,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 949;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 949:
           break;
         }
@@ -3307,10 +3307,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 949;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 949:
           break;
         }
@@ -3357,10 +3357,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1338;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 1338:
           break;
         }
@@ -3396,10 +3396,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1338;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 1338:
           break;
         }
@@ -3465,10 +3465,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1338;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 1338:
           break;
         }
@@ -3484,10 +3484,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1338;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 1338:
           break;
         }
@@ -3534,10 +3534,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1381;
-          bitField0_ |= 0x00002000; // fallthrough
+          bitField0_ |= 0x00002000; // fall through
         case 1381:
           break;
         }
@@ -3573,10 +3573,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1381;
-          bitField0_ |= 0x00002000; // fallthrough
+          bitField0_ |= 0x00002000; // fall through
         case 1381:
           break;
         }
@@ -3642,10 +3642,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1381;
-          bitField0_ |= 0x00002000; // fallthrough
+          bitField0_ |= 0x00002000; // fall through
         case 1381:
           break;
         }
@@ -3661,10 +3661,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1381;
-          bitField0_ |= 0x00002000; // fallthrough
+          bitField0_ |= 0x00002000; // fall through
         case 1381:
           break;
         }
@@ -3711,10 +3711,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1578;
-          bitField0_ |= 0x00004000; // fallthrough
+          bitField0_ |= 0x00004000; // fall through
         case 1578:
           break;
         }
@@ -3750,10 +3750,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1578;
-          bitField0_ |= 0x00004000; // fallthrough
+          bitField0_ |= 0x00004000; // fall through
         case 1578:
           break;
         }
@@ -3819,10 +3819,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1578;
-          bitField0_ |= 0x00004000; // fallthrough
+          bitField0_ |= 0x00004000; // fall through
         case 1578:
           break;
         }
@@ -3838,10 +3838,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1578;
-          bitField0_ |= 0x00004000; // fallthrough
+          bitField0_ |= 0x00004000; // fall through
         case 1578:
           break;
         }
@@ -3888,10 +3888,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1681;
-          bitField0_ |= 0x00008000; // fallthrough
+          bitField0_ |= 0x00008000; // fall through
         case 1681:
           break;
         }
@@ -3927,10 +3927,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1681;
-          bitField0_ |= 0x00008000; // fallthrough
+          bitField0_ |= 0x00008000; // fall through
         case 1681:
           break;
         }
@@ -3996,10 +3996,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1681;
-          bitField0_ |= 0x00008000; // fallthrough
+          bitField0_ |= 0x00008000; // fall through
         case 1681:
           break;
         }
@@ -4015,10 +4015,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1681;
-          bitField0_ |= 0x00008000; // fallthrough
+          bitField0_ |= 0x00008000; // fall through
         case 1681:
           break;
         }
@@ -4065,10 +4065,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1830;
-          bitField0_ |= 0x00010000; // fallthrough
+          bitField0_ |= 0x00010000; // fall through
         case 1830:
           break;
         }
@@ -4104,10 +4104,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1830;
-          bitField0_ |= 0x00010000; // fallthrough
+          bitField0_ |= 0x00010000; // fall through
         case 1830:
           break;
         }
@@ -4173,10 +4173,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1830;
-          bitField0_ |= 0x00010000; // fallthrough
+          bitField0_ |= 0x00010000; // fall through
         case 1830:
           break;
         }
@@ -4192,10 +4192,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1830;
-          bitField0_ |= 0x00010000; // fallthrough
+          bitField0_ |= 0x00010000; // fall through
         case 1830:
           break;
         }
@@ -4242,10 +4242,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1970;
-          bitField0_ |= 0x00020000; // fallthrough
+          bitField0_ |= 0x00020000; // fall through
         case 1970:
           break;
         }
@@ -4281,10 +4281,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1970;
-          bitField0_ |= 0x00020000; // fallthrough
+          bitField0_ |= 0x00020000; // fall through
         case 1970:
           break;
         }
@@ -4350,10 +4350,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1970;
-          bitField0_ |= 0x00020000; // fallthrough
+          bitField0_ |= 0x00020000; // fall through
         case 1970:
           break;
         }
@@ -4369,10 +4369,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1970;
-          bitField0_ |= 0x00020000; // fallthrough
+          bitField0_ |= 0x00020000; // fall through
         case 1970:
           break;
         }
@@ -4419,10 +4419,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 2002;
-          bitField0_ |= 0x00040000; // fallthrough
+          bitField0_ |= 0x00040000; // fall through
         case 2002:
           break;
         }
@@ -4458,10 +4458,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 2002;
-          bitField0_ |= 0x00040000; // fallthrough
+          bitField0_ |= 0x00040000; // fall through
         case 2002:
           break;
         }
@@ -4527,10 +4527,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 2002;
-          bitField0_ |= 0x00040000; // fallthrough
+          bitField0_ |= 0x00040000; // fall through
         case 2002:
           break;
         }
@@ -4546,10 +4546,10 @@ public final class ActivityClientPlayFinishReq extends com.google.protobuf.Gener
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 2002;
-          bitField0_ |= 0x00040000; // fallthrough
+          bitField0_ |= 0x00040000; // fall through
         case 2002:
           break;
         }

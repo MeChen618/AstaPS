@@ -1016,10 +1016,10 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 101;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 101:
           break;
         }
@@ -1055,10 +1055,10 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 101;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 101:
           break;
         }
@@ -1124,10 +1124,10 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 101;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 101:
           break;
         }
@@ -1143,10 +1143,10 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 101;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 101:
           break;
         }
@@ -1193,10 +1193,10 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 114;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 114:
           break;
         }
@@ -1232,10 +1232,10 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 114;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 114:
           break;
         }
@@ -1301,10 +1301,10 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 114;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 114:
           break;
         }
@@ -1320,10 +1320,10 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 114;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 114:
           break;
         }
@@ -1370,10 +1370,10 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 121;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 121:
           break;
         }
@@ -1409,10 +1409,10 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 121;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 121:
           break;
         }
@@ -1478,10 +1478,10 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 121;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 121:
           break;
         }
@@ -1497,10 +1497,10 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 121;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 121:
           break;
         }
@@ -1547,10 +1547,10 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 127;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 127:
           break;
         }
@@ -1586,10 +1586,10 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 127;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 127:
           break;
         }
@@ -1655,10 +1655,10 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 127;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 127:
           break;
         }
@@ -1674,10 +1674,10 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 127;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 127:
           break;
         }
@@ -1724,10 +1724,10 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 132;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 132:
           break;
         }
@@ -1763,10 +1763,10 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 132;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 132:
           break;
         }
@@ -1832,10 +1832,10 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 132;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 132:
           break;
         }
@@ -1851,10 +1851,10 @@ public final class BeyondDutyComponentExtraConfigOuterClass extends com.google.p
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 132;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 132:
           break;
         }

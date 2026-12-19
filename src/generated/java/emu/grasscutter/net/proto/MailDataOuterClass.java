@@ -171,7 +171,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
     private MailData() {
       itemList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(emu.grasscutter.net.proto.MailItemOuterClass.MailItem.class);
       argumentList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       collectState_ = 0;
     }
 
@@ -359,7 +359,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
     public static final int ARGUMENT_LIST_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList argumentList_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string argument_list = 14;</code>
      * @return A list containing the argumentList.
@@ -760,7 +760,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
         isAttachmentGot_ = false;
         configId_ = 0;
         argumentList_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         collectState_ = 0;
         return this;
       }
@@ -1617,7 +1617,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
       }
 
       private com.google.protobuf.LazyStringArrayList argumentList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureArgumentListIsMutable() {
         if (!argumentList_.isModifiable()) {
           argumentList_ = new com.google.protobuf.LazyStringArrayList(argumentList_);
@@ -1706,7 +1706,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
        */
       public Builder clearArgumentList() {
         argumentList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000200);;
         onChanged();
         return this;

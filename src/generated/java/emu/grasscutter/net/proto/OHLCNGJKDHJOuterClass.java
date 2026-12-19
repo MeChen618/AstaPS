@@ -90,7 +90,7 @@ public final class OHLCNGJKDHJOuterClass extends com.google.protobuf.GeneratedFi
     private OHLCNGJKDHJ() {
       aPHIHAPEPFF_ = 0;
       paramList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,7 +133,7 @@ public final class OHLCNGJKDHJOuterClass extends com.google.protobuf.GeneratedFi
     public static final int PARAM_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList paramList_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string param_list = 10;</code>
      * @return A list containing the paramList.
@@ -380,7 +380,7 @@ public final class OHLCNGJKDHJOuterClass extends com.google.protobuf.GeneratedFi
         bitField0_ = 0;
         aPHIHAPEPFF_ = 0;
         paramList_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         return this;
       }
 
@@ -555,7 +555,7 @@ public final class OHLCNGJKDHJOuterClass extends com.google.protobuf.GeneratedFi
       }
 
       private com.google.protobuf.LazyStringArrayList paramList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureParamListIsMutable() {
         if (!paramList_.isModifiable()) {
           paramList_ = new com.google.protobuf.LazyStringArrayList(paramList_);
@@ -644,7 +644,7 @@ public final class OHLCNGJKDHJOuterClass extends com.google.protobuf.GeneratedFi
        */
       public Builder clearParamList() {
         paramList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000002);;
         onChanged();
         return this;

@@ -225,7 +225,7 @@ public final class BeyondRoleStatusCellParamConfigOuterClass extends com.google.
       stringParam_ = "";
       aOENGNDDGBH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       stringParamList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       intParamList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
@@ -421,7 +421,7 @@ public final class BeyondRoleStatusCellParamConfigOuterClass extends com.google.
     public static final int STRING_PARAM_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList stringParamList_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string string_param_list = 9;</code>
      * @return A list containing the stringParamList.
@@ -984,7 +984,7 @@ public final class BeyondRoleStatusCellParamConfigOuterClass extends com.google.
         stringParam_ = "";
         aOENGNDDGBH_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         stringParamList_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         eCGLKGKNJPF_ = null;
         if (eCGLKGKNJPFBuilder_ != null) {
           eCGLKGKNJPFBuilder_.dispose();
@@ -1722,7 +1722,7 @@ public final class BeyondRoleStatusCellParamConfigOuterClass extends com.google.
       }
 
       private com.google.protobuf.LazyStringArrayList stringParamList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureStringParamListIsMutable() {
         if (!stringParamList_.isModifiable()) {
           stringParamList_ = new com.google.protobuf.LazyStringArrayList(stringParamList_);
@@ -1811,7 +1811,7 @@ public final class BeyondRoleStatusCellParamConfigOuterClass extends com.google.
        */
       public Builder clearStringParamList() {
         stringParamList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000800);;
         onChanged();
         return this;

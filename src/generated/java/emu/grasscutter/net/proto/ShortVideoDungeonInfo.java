@@ -120,7 +120,7 @@ public final class ShortVideoDungeonInfo extends com.google.protobuf.GeneratedFi
     private _ShortVideoDungeonInfo() {
       avatarIdList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
       ReplayConfigNameList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -207,7 +207,7 @@ public final class ShortVideoDungeonInfo extends com.google.protobuf.GeneratedFi
     public static final int _REPLAY_CONFIG_NAME_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList ReplayConfigNameList_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string _replay_config_name_list = 13;</code>
      * @return A list containing the replayConfigNameList.
@@ -533,7 +533,7 @@ public final class ShortVideoDungeonInfo extends com.google.protobuf.GeneratedFi
         VideoUgcGuid_ = 0L;
         IsRestart_ = false;
         ReplayConfigNameList_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         levelId_ = 0;
         return this;
       }
@@ -905,7 +905,7 @@ public final class ShortVideoDungeonInfo extends com.google.protobuf.GeneratedFi
       }
 
       private com.google.protobuf.LazyStringArrayList ReplayConfigNameList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureReplayConfigNameListIsMutable() {
         if (!ReplayConfigNameList_.isModifiable()) {
           ReplayConfigNameList_ = new com.google.protobuf.LazyStringArrayList(ReplayConfigNameList_);
@@ -994,7 +994,7 @@ public final class ShortVideoDungeonInfo extends com.google.protobuf.GeneratedFi
        */
       public Builder clearReplayConfigNameList() {
         ReplayConfigNameList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000010);;
         onChanged();
         return this;

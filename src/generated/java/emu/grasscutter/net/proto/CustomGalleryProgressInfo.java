@@ -113,7 +113,7 @@ public final class CustomGalleryProgressInfo extends com.google.protobuf.Generat
     }
     private _CustomGalleryProgressInfo() {
       ScoreBoardList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
     }
 
@@ -161,7 +161,7 @@ public final class CustomGalleryProgressInfo extends com.google.protobuf.Generat
     public static final int _SCORE_BOARD_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList ScoreBoardList_ =
-        com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <code>repeated string _score_board_list = 3;</code>
      * @return A list containing the scoreBoardList.
@@ -500,7 +500,7 @@ public final class CustomGalleryProgressInfo extends com.google.protobuf.Generat
         nNIOKMFIHEE_ = 0;
         themeId_ = 0;
         ScoreBoardList_ =
-            com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+            com.google.protobuf.LazyStringArrayList.emptyList();
         nPPPANOAJFL_ = 0;
         uidList_ = emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList();
         return this;
@@ -745,7 +745,7 @@ public final class CustomGalleryProgressInfo extends com.google.protobuf.Generat
       }
 
       private com.google.protobuf.LazyStringArrayList ScoreBoardList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensureScoreBoardListIsMutable() {
         if (!ScoreBoardList_.isModifiable()) {
           ScoreBoardList_ = new com.google.protobuf.LazyStringArrayList(ScoreBoardList_);
@@ -834,7 +834,7 @@ public final class CustomGalleryProgressInfo extends com.google.protobuf.Generat
        */
       public Builder clearScoreBoardList() {
         ScoreBoardList_ =
-          com.google.protobuf.LazyStringArrayList.emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList();
+          com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000004);;
         onChanged();
         return this;

@@ -619,10 +619,10 @@ public final class UgcShortVideoAvatarInfo extends com.google.protobuf.Generated
         }
         switch (avatarInfoCase_) {
         default:
-          clearAvatarInfoHasBits(); // fallthrough
+          clearAvatarInfoHasBits(); // fall through
         case 0:
           avatarInfoCase_ = 1;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 1:
           break;
         }
@@ -658,10 +658,10 @@ public final class UgcShortVideoAvatarInfo extends com.google.protobuf.Generated
         }
         switch (avatarInfoCase_) {
         default:
-          clearAvatarInfoHasBits(); // fallthrough
+          clearAvatarInfoHasBits(); // fall through
         case 0:
           avatarInfoCase_ = 1;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 1:
           break;
         }
@@ -727,10 +727,10 @@ public final class UgcShortVideoAvatarInfo extends com.google.protobuf.Generated
         }
         switch (avatarInfoCase_) {
         default:
-          clearAvatarInfoHasBits(); // fallthrough
+          clearAvatarInfoHasBits(); // fall through
         case 0:
           avatarInfoCase_ = 1;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 1:
           break;
         }
@@ -746,10 +746,10 @@ public final class UgcShortVideoAvatarInfo extends com.google.protobuf.Generated
             extensionRegistry);
         switch (avatarInfoCase_) {
         default:
-          clearAvatarInfoHasBits(); // fallthrough
+          clearAvatarInfoHasBits(); // fall through
         case 0:
           avatarInfoCase_ = 1;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 1:
           break;
         }
@@ -781,10 +781,10 @@ public final class UgcShortVideoAvatarInfo extends com.google.protobuf.Generated
 
         switch (avatarInfoCase_) {
         default:
-          clearAvatarInfoHasBits(); // fallthrough
+          clearAvatarInfoHasBits(); // fall through
         case 0:
           avatarInfoCase_ = 2;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 2:
           break;
         }
@@ -811,10 +811,10 @@ public final class UgcShortVideoAvatarInfo extends com.google.protobuf.Generated
         avatarInfo_ = input.readUInt32();
         switch (avatarInfoCase_) {
         default:
-          clearAvatarInfoHasBits(); // fallthrough
+          clearAvatarInfoHasBits(); // fall through
         case 0:
           avatarInfoCase_ = 2;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 2:
           break;
         }

@@ -970,10 +970,10 @@ public final class TpsMercenariesRecordBriefEntryOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1001;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 1001:
           break;
         }
@@ -1009,10 +1009,10 @@ public final class TpsMercenariesRecordBriefEntryOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1001;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 1001:
           break;
         }
@@ -1078,10 +1078,10 @@ public final class TpsMercenariesRecordBriefEntryOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1001;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 1001:
           break;
         }
@@ -1097,10 +1097,10 @@ public final class TpsMercenariesRecordBriefEntryOuterClass extends com.google.p
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 1001;
-          bitField0_ |= 0x00000008; // fallthrough
+          bitField0_ |= 0x00000008; // fall through
         case 1001:
           break;
         }

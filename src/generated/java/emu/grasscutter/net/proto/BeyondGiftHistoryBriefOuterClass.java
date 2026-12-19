@@ -956,10 +956,10 @@ public final class BeyondGiftHistoryBriefOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 805;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 805:
           break;
         }
@@ -995,10 +995,10 @@ public final class BeyondGiftHistoryBriefOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 805;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 805:
           break;
         }
@@ -1064,10 +1064,10 @@ public final class BeyondGiftHistoryBriefOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 805;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 805:
           break;
         }
@@ -1083,10 +1083,10 @@ public final class BeyondGiftHistoryBriefOuterClass extends com.google.protobuf.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 805;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 805:
           break;
         }

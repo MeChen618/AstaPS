@@ -11001,10 +11001,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           case TEXT: {
             switch (contentCase_) {
             default:
-              clearContentHasBits(); // fallthrough
+              clearContentHasBits(); // fall through
             case 0:
               contentCase_ = 1822;
-              bitField0_ |= 0x00400000; // fallthrough
+              bitField0_ |= 0x00400000; // fall through
             case 1822:
               break;
             }
@@ -11570,10 +11570,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         switch (mentionCase_) {
         default:
-          clearMentionHasBits(); // fallthrough
+          clearMentionHasBits(); // fall through
         case 0:
           mentionCase_ = 5;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 5:
           break;
         }
@@ -11600,10 +11600,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         mention_ = input.readUInt32();
         switch (mentionCase_) {
         default:
-          clearMentionHasBits(); // fallthrough
+          clearMentionHasBits(); // fall through
         case 0:
           mentionCase_ = 5;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 5:
           break;
         }
@@ -11635,10 +11635,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         switch (mentionCase_) {
         default:
-          clearMentionHasBits(); // fallthrough
+          clearMentionHasBits(); // fall through
         case 0:
           mentionCase_ = 7;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 7:
           break;
         }
@@ -11665,10 +11665,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         mention_ = input.readBool();
         switch (mentionCase_) {
         default:
-          clearMentionHasBits(); // fallthrough
+          clearMentionHasBits(); // fall through
         case 0:
           mentionCase_ = 7;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 7:
           break;
         }
@@ -11715,10 +11715,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 218;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 218:
           break;
         }
@@ -11754,10 +11754,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 218;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 218:
           break;
         }
@@ -11823,10 +11823,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 218;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 218:
           break;
         }
@@ -11842,10 +11842,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
             extensionRegistry);
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 218;
-          bitField0_ |= 0x00000800; // fallthrough
+          bitField0_ |= 0x00000800; // fall through
         case 218:
           break;
         }
@@ -11892,10 +11892,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 527;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 527:
           break;
         }
@@ -11931,10 +11931,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 527;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 527:
           break;
         }
@@ -12000,10 +12000,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 527;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 527:
           break;
         }
@@ -12019,10 +12019,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
             extensionRegistry);
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 527;
-          bitField0_ |= 0x00001000; // fallthrough
+          bitField0_ |= 0x00001000; // fall through
         case 527:
           break;
         }
@@ -12069,10 +12069,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 750;
-          bitField0_ |= 0x00002000; // fallthrough
+          bitField0_ |= 0x00002000; // fall through
         case 750:
           break;
         }
@@ -12108,10 +12108,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 750;
-          bitField0_ |= 0x00002000; // fallthrough
+          bitField0_ |= 0x00002000; // fall through
         case 750:
           break;
         }
@@ -12177,10 +12177,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 750;
-          bitField0_ |= 0x00002000; // fallthrough
+          bitField0_ |= 0x00002000; // fall through
         case 750:
           break;
         }
@@ -12196,10 +12196,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
             extensionRegistry);
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 750;
-          bitField0_ |= 0x00002000; // fallthrough
+          bitField0_ |= 0x00002000; // fall through
         case 750:
           break;
         }
@@ -12246,10 +12246,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 934;
-          bitField0_ |= 0x00004000; // fallthrough
+          bitField0_ |= 0x00004000; // fall through
         case 934:
           break;
         }
@@ -12285,10 +12285,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 934;
-          bitField0_ |= 0x00004000; // fallthrough
+          bitField0_ |= 0x00004000; // fall through
         case 934:
           break;
         }
@@ -12354,10 +12354,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 934;
-          bitField0_ |= 0x00004000; // fallthrough
+          bitField0_ |= 0x00004000; // fall through
         case 934:
           break;
         }
@@ -12373,10 +12373,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
             extensionRegistry);
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 934;
-          bitField0_ |= 0x00004000; // fallthrough
+          bitField0_ |= 0x00004000; // fall through
         case 934:
           break;
         }
@@ -12423,10 +12423,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1250;
-          bitField0_ |= 0x00008000; // fallthrough
+          bitField0_ |= 0x00008000; // fall through
         case 1250:
           break;
         }
@@ -12462,10 +12462,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1250;
-          bitField0_ |= 0x00008000; // fallthrough
+          bitField0_ |= 0x00008000; // fall through
         case 1250:
           break;
         }
@@ -12531,10 +12531,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1250;
-          bitField0_ |= 0x00008000; // fallthrough
+          bitField0_ |= 0x00008000; // fall through
         case 1250:
           break;
         }
@@ -12550,10 +12550,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
             extensionRegistry);
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1250;
-          bitField0_ |= 0x00008000; // fallthrough
+          bitField0_ |= 0x00008000; // fall through
         case 1250:
           break;
         }
@@ -12600,10 +12600,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1302;
-          bitField0_ |= 0x00010000; // fallthrough
+          bitField0_ |= 0x00010000; // fall through
         case 1302:
           break;
         }
@@ -12639,10 +12639,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1302;
-          bitField0_ |= 0x00010000; // fallthrough
+          bitField0_ |= 0x00010000; // fall through
         case 1302:
           break;
         }
@@ -12708,10 +12708,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1302;
-          bitField0_ |= 0x00010000; // fallthrough
+          bitField0_ |= 0x00010000; // fall through
         case 1302:
           break;
         }
@@ -12727,10 +12727,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
             extensionRegistry);
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1302;
-          bitField0_ |= 0x00010000; // fallthrough
+          bitField0_ |= 0x00010000; // fall through
         case 1302:
           break;
         }
@@ -12762,10 +12762,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
 
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1490;
-          bitField0_ |= 0x00020000; // fallthrough
+          bitField0_ |= 0x00020000; // fall through
         case 1490:
           break;
         }
@@ -12792,10 +12792,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         content_ = input.readUInt32();
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1490;
-          bitField0_ |= 0x00020000; // fallthrough
+          bitField0_ |= 0x00020000; // fall through
         case 1490:
           break;
         }
@@ -12842,10 +12842,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1534;
-          bitField0_ |= 0x00040000; // fallthrough
+          bitField0_ |= 0x00040000; // fall through
         case 1534:
           break;
         }
@@ -12881,10 +12881,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1534;
-          bitField0_ |= 0x00040000; // fallthrough
+          bitField0_ |= 0x00040000; // fall through
         case 1534:
           break;
         }
@@ -12950,10 +12950,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1534;
-          bitField0_ |= 0x00040000; // fallthrough
+          bitField0_ |= 0x00040000; // fall through
         case 1534:
           break;
         }
@@ -12969,10 +12969,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
             extensionRegistry);
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1534;
-          bitField0_ |= 0x00040000; // fallthrough
+          bitField0_ |= 0x00040000; // fall through
         case 1534:
           break;
         }
@@ -13019,10 +13019,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1629;
-          bitField0_ |= 0x00080000; // fallthrough
+          bitField0_ |= 0x00080000; // fall through
         case 1629:
           break;
         }
@@ -13058,10 +13058,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1629;
-          bitField0_ |= 0x00080000; // fallthrough
+          bitField0_ |= 0x00080000; // fall through
         case 1629:
           break;
         }
@@ -13127,10 +13127,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1629;
-          bitField0_ |= 0x00080000; // fallthrough
+          bitField0_ |= 0x00080000; // fall through
         case 1629:
           break;
         }
@@ -13146,10 +13146,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
             extensionRegistry);
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1629;
-          bitField0_ |= 0x00080000; // fallthrough
+          bitField0_ |= 0x00080000; // fall through
         case 1629:
           break;
         }
@@ -13196,10 +13196,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1676;
-          bitField0_ |= 0x00100000; // fallthrough
+          bitField0_ |= 0x00100000; // fall through
         case 1676:
           break;
         }
@@ -13235,10 +13235,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1676;
-          bitField0_ |= 0x00100000; // fallthrough
+          bitField0_ |= 0x00100000; // fall through
         case 1676:
           break;
         }
@@ -13304,10 +13304,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1676;
-          bitField0_ |= 0x00100000; // fallthrough
+          bitField0_ |= 0x00100000; // fall through
         case 1676:
           break;
         }
@@ -13323,10 +13323,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
             extensionRegistry);
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1676;
-          bitField0_ |= 0x00100000; // fallthrough
+          bitField0_ |= 0x00100000; // fall through
         case 1676:
           break;
         }
@@ -13373,10 +13373,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1783;
-          bitField0_ |= 0x00200000; // fallthrough
+          bitField0_ |= 0x00200000; // fall through
         case 1783:
           break;
         }
@@ -13412,10 +13412,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1783;
-          bitField0_ |= 0x00200000; // fallthrough
+          bitField0_ |= 0x00200000; // fall through
         case 1783:
           break;
         }
@@ -13481,10 +13481,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1783;
-          bitField0_ |= 0x00200000; // fallthrough
+          bitField0_ |= 0x00200000; // fall through
         case 1783:
           break;
         }
@@ -13500,10 +13500,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
             extensionRegistry);
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1783;
-          bitField0_ |= 0x00200000; // fallthrough
+          bitField0_ |= 0x00200000; // fall through
         case 1783:
           break;
         }
@@ -13568,10 +13568,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         java.util.Objects.requireNonNull(value);
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1822;
-          bitField0_ |= 0x00400000; // fallthrough
+          bitField0_ |= 0x00400000; // fall through
         case 1822:
           break;
         }
@@ -13603,10 +13603,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         checkByteStringIsUtf8(value);
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1822;
-          bitField0_ |= 0x00400000; // fallthrough
+          bitField0_ |= 0x00400000; // fall through
         case 1822:
           break;
         }
@@ -13619,10 +13619,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
           throws java.io.IOException {
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 1822;
-          bitField0_ |= 0x00400000; // fallthrough
+          bitField0_ |= 0x00400000; // fall through
         case 1822:
           break;
         }
@@ -13670,10 +13670,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 2018;
-          bitField0_ |= 0x00800000; // fallthrough
+          bitField0_ |= 0x00800000; // fall through
         case 2018:
           break;
         }
@@ -13709,10 +13709,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 2018;
-          bitField0_ |= 0x00800000; // fallthrough
+          bitField0_ |= 0x00800000; // fall through
         case 2018:
           break;
         }
@@ -13778,10 +13778,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 2018;
-          bitField0_ |= 0x00800000; // fallthrough
+          bitField0_ |= 0x00800000; // fall through
         case 2018:
           break;
         }
@@ -13797,10 +13797,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
             extensionRegistry);
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 2018;
-          bitField0_ |= 0x00800000; // fallthrough
+          bitField0_ |= 0x00800000; // fall through
         case 2018:
           break;
         }
@@ -13847,10 +13847,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 2024;
-          bitField0_ |= 0x01000000; // fallthrough
+          bitField0_ |= 0x01000000; // fall through
         case 2024:
           break;
         }
@@ -13886,10 +13886,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 2024;
-          bitField0_ |= 0x01000000; // fallthrough
+          bitField0_ |= 0x01000000; // fall through
         case 2024:
           break;
         }
@@ -13955,10 +13955,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 2024;
-          bitField0_ |= 0x01000000; // fallthrough
+          bitField0_ |= 0x01000000; // fall through
         case 2024:
           break;
         }
@@ -13974,10 +13974,10 @@ public final class ChatInfoOuterClass extends com.google.protobuf.GeneratedFile 
             extensionRegistry);
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fallthrough
+          clearContentHasBits(); // fall through
         case 0:
           contentCase_ = 2024;
-          bitField0_ |= 0x01000000; // fallthrough
+          bitField0_ |= 0x01000000; // fall through
         case 2024:
           break;
         }

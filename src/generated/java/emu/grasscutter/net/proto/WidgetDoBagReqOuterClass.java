@@ -725,10 +725,10 @@ public final class WidgetDoBagReqOuterClass extends com.google.protobuf.Generate
         }
         switch (opInfoCase_) {
         default:
-          clearOpInfoHasBits(); // fallthrough
+          clearOpInfoHasBits(); // fall through
         case 0:
           opInfoCase_ = 863;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 863:
           break;
         }
@@ -764,10 +764,10 @@ public final class WidgetDoBagReqOuterClass extends com.google.protobuf.Generate
         }
         switch (opInfoCase_) {
         default:
-          clearOpInfoHasBits(); // fallthrough
+          clearOpInfoHasBits(); // fall through
         case 0:
           opInfoCase_ = 863;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 863:
           break;
         }
@@ -833,10 +833,10 @@ public final class WidgetDoBagReqOuterClass extends com.google.protobuf.Generate
         }
         switch (opInfoCase_) {
         default:
-          clearOpInfoHasBits(); // fallthrough
+          clearOpInfoHasBits(); // fall through
         case 0:
           opInfoCase_ = 863;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 863:
           break;
         }
@@ -852,10 +852,10 @@ public final class WidgetDoBagReqOuterClass extends com.google.protobuf.Generate
             extensionRegistry);
         switch (opInfoCase_) {
         default:
-          clearOpInfoHasBits(); // fallthrough
+          clearOpInfoHasBits(); // fall through
         case 0:
           opInfoCase_ = 863;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 863:
           break;
         }
@@ -902,10 +902,10 @@ public final class WidgetDoBagReqOuterClass extends com.google.protobuf.Generate
         }
         switch (opInfoCase_) {
         default:
-          clearOpInfoHasBits(); // fallthrough
+          clearOpInfoHasBits(); // fall through
         case 0:
           opInfoCase_ = 1801;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 1801:
           break;
         }
@@ -941,10 +941,10 @@ public final class WidgetDoBagReqOuterClass extends com.google.protobuf.Generate
         }
         switch (opInfoCase_) {
         default:
-          clearOpInfoHasBits(); // fallthrough
+          clearOpInfoHasBits(); // fall through
         case 0:
           opInfoCase_ = 1801;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 1801:
           break;
         }
@@ -1010,10 +1010,10 @@ public final class WidgetDoBagReqOuterClass extends com.google.protobuf.Generate
         }
         switch (opInfoCase_) {
         default:
-          clearOpInfoHasBits(); // fallthrough
+          clearOpInfoHasBits(); // fall through
         case 0:
           opInfoCase_ = 1801;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 1801:
           break;
         }
@@ -1029,10 +1029,10 @@ public final class WidgetDoBagReqOuterClass extends com.google.protobuf.Generate
             extensionRegistry);
         switch (opInfoCase_) {
         default:
-          clearOpInfoHasBits(); // fallthrough
+          clearOpInfoHasBits(); // fall through
         case 0:
           opInfoCase_ = 1801;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 1801:
           break;
         }

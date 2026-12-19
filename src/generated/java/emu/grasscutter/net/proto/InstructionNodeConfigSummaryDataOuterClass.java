@@ -1604,10 +1604,10 @@ public final class InstructionNodeConfigSummaryDataOuterClass extends com.google
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 100;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 100:
           break;
         }
@@ -1643,10 +1643,10 @@ public final class InstructionNodeConfigSummaryDataOuterClass extends com.google
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 100;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 100:
           break;
         }
@@ -1712,10 +1712,10 @@ public final class InstructionNodeConfigSummaryDataOuterClass extends com.google
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 100;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 100:
           break;
         }
@@ -1731,10 +1731,10 @@ public final class InstructionNodeConfigSummaryDataOuterClass extends com.google
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 100;
-          bitField0_ |= 0x00000004; // fallthrough
+          bitField0_ |= 0x00000004; // fall through
         case 100:
           break;
         }

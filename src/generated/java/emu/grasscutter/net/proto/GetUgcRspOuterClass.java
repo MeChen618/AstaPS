@@ -1532,10 +1532,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (recordCase_) {
         default:
-          clearRecordHasBits(); // fallthrough
+          clearRecordHasBits(); // fall through
         case 0:
           recordCase_ = 1;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 1:
           break;
         }
@@ -1571,10 +1571,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (recordCase_) {
         default:
-          clearRecordHasBits(); // fallthrough
+          clearRecordHasBits(); // fall through
         case 0:
           recordCase_ = 1;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 1:
           break;
         }
@@ -1640,10 +1640,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (recordCase_) {
         default:
-          clearRecordHasBits(); // fallthrough
+          clearRecordHasBits(); // fall through
         case 0:
           recordCase_ = 1;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 1:
           break;
         }
@@ -1659,10 +1659,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
             extensionRegistry);
         switch (recordCase_) {
         default:
-          clearRecordHasBits(); // fallthrough
+          clearRecordHasBits(); // fall through
         case 0:
           recordCase_ = 1;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 1:
           break;
         }
@@ -1709,10 +1709,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (recordCase_) {
         default:
-          clearRecordHasBits(); // fallthrough
+          clearRecordHasBits(); // fall through
         case 0:
           recordCase_ = 5;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 5:
           break;
         }
@@ -1748,10 +1748,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (recordCase_) {
         default:
-          clearRecordHasBits(); // fallthrough
+          clearRecordHasBits(); // fall through
         case 0:
           recordCase_ = 5;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 5:
           break;
         }
@@ -1817,10 +1817,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (recordCase_) {
         default:
-          clearRecordHasBits(); // fallthrough
+          clearRecordHasBits(); // fall through
         case 0:
           recordCase_ = 5;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 5:
           break;
         }
@@ -1836,10 +1836,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
             extensionRegistry);
         switch (recordCase_) {
         default:
-          clearRecordHasBits(); // fallthrough
+          clearRecordHasBits(); // fall through
         case 0:
           recordCase_ = 5;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 5:
           break;
         }
@@ -1886,10 +1886,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (recordCase_) {
         default:
-          clearRecordHasBits(); // fallthrough
+          clearRecordHasBits(); // fall through
         case 0:
           recordCase_ = 8;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 8:
           break;
         }
@@ -1925,10 +1925,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (recordCase_) {
         default:
-          clearRecordHasBits(); // fallthrough
+          clearRecordHasBits(); // fall through
         case 0:
           recordCase_ = 8;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 8:
           break;
         }
@@ -1994,10 +1994,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (recordCase_) {
         default:
-          clearRecordHasBits(); // fallthrough
+          clearRecordHasBits(); // fall through
         case 0:
           recordCase_ = 8;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 8:
           break;
         }
@@ -2013,10 +2013,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
             extensionRegistry);
         switch (recordCase_) {
         default:
-          clearRecordHasBits(); // fallthrough
+          clearRecordHasBits(); // fall through
         case 0:
           recordCase_ = 8;
-          bitField0_ |= 0x00000040; // fallthrough
+          bitField0_ |= 0x00000040; // fall through
         case 8:
           break;
         }
@@ -2063,10 +2063,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (briefCase_) {
         default:
-          clearBriefHasBits(); // fallthrough
+          clearBriefHasBits(); // fall through
         case 0:
           briefCase_ = 674;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 674:
           break;
         }
@@ -2102,10 +2102,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (briefCase_) {
         default:
-          clearBriefHasBits(); // fallthrough
+          clearBriefHasBits(); // fall through
         case 0:
           briefCase_ = 674;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 674:
           break;
         }
@@ -2171,10 +2171,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (briefCase_) {
         default:
-          clearBriefHasBits(); // fallthrough
+          clearBriefHasBits(); // fall through
         case 0:
           briefCase_ = 674;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 674:
           break;
         }
@@ -2190,10 +2190,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
             extensionRegistry);
         switch (briefCase_) {
         default:
-          clearBriefHasBits(); // fallthrough
+          clearBriefHasBits(); // fall through
         case 0:
           briefCase_ = 674;
-          bitField0_ |= 0x00000080; // fallthrough
+          bitField0_ |= 0x00000080; // fall through
         case 674:
           break;
         }
@@ -2240,10 +2240,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (briefCase_) {
         default:
-          clearBriefHasBits(); // fallthrough
+          clearBriefHasBits(); // fall through
         case 0:
           briefCase_ = 1504;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 1504:
           break;
         }
@@ -2279,10 +2279,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (briefCase_) {
         default:
-          clearBriefHasBits(); // fallthrough
+          clearBriefHasBits(); // fall through
         case 0:
           briefCase_ = 1504;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 1504:
           break;
         }
@@ -2348,10 +2348,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (briefCase_) {
         default:
-          clearBriefHasBits(); // fallthrough
+          clearBriefHasBits(); // fall through
         case 0:
           briefCase_ = 1504;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 1504:
           break;
         }
@@ -2367,10 +2367,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
             extensionRegistry);
         switch (briefCase_) {
         default:
-          clearBriefHasBits(); // fallthrough
+          clearBriefHasBits(); // fall through
         case 0:
           briefCase_ = 1504;
-          bitField0_ |= 0x00000100; // fallthrough
+          bitField0_ |= 0x00000100; // fall through
         case 1504:
           break;
         }
@@ -2417,10 +2417,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (briefCase_) {
         default:
-          clearBriefHasBits(); // fallthrough
+          clearBriefHasBits(); // fall through
         case 0:
           briefCase_ = 1912;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 1912:
           break;
         }
@@ -2456,10 +2456,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (briefCase_) {
         default:
-          clearBriefHasBits(); // fallthrough
+          clearBriefHasBits(); // fall through
         case 0:
           briefCase_ = 1912;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 1912:
           break;
         }
@@ -2525,10 +2525,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (briefCase_) {
         default:
-          clearBriefHasBits(); // fallthrough
+          clearBriefHasBits(); // fall through
         case 0:
           briefCase_ = 1912;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 1912:
           break;
         }
@@ -2544,10 +2544,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
             extensionRegistry);
         switch (briefCase_) {
         default:
-          clearBriefHasBits(); // fallthrough
+          clearBriefHasBits(); // fall through
         case 0:
           briefCase_ = 1912;
-          bitField0_ |= 0x00000200; // fallthrough
+          bitField0_ |= 0x00000200; // fall through
         case 1912:
           break;
         }
@@ -2594,10 +2594,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (briefCase_) {
         default:
-          clearBriefHasBits(); // fallthrough
+          clearBriefHasBits(); // fall through
         case 0:
           briefCase_ = 2033;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 2033:
           break;
         }
@@ -2633,10 +2633,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (briefCase_) {
         default:
-          clearBriefHasBits(); // fallthrough
+          clearBriefHasBits(); // fall through
         case 0:
           briefCase_ = 2033;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 2033:
           break;
         }
@@ -2702,10 +2702,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (briefCase_) {
         default:
-          clearBriefHasBits(); // fallthrough
+          clearBriefHasBits(); // fall through
         case 0:
           briefCase_ = 2033;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 2033:
           break;
         }
@@ -2721,10 +2721,10 @@ public final class GetUgcRspOuterClass extends com.google.protobuf.GeneratedFile
             extensionRegistry);
         switch (briefCase_) {
         default:
-          clearBriefHasBits(); // fallthrough
+          clearBriefHasBits(); // fall through
         case 0:
           briefCase_ = 2033;
-          bitField0_ |= 0x00000400; // fallthrough
+          bitField0_ |= 0x00000400; // fall through
         case 2033:
           break;
         }

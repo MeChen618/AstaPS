@@ -1702,10 +1702,10 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 11:
           break;
         }
@@ -1741,10 +1741,10 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 11:
           break;
         }
@@ -1810,10 +1810,10 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 11:
           break;
         }
@@ -1829,10 +1829,10 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000010; // fallthrough
+          bitField0_ |= 0x00000010; // fall through
         case 11:
           break;
         }
@@ -1879,10 +1879,10 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 12:
           break;
         }
@@ -1918,10 +1918,10 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 12:
           break;
         }
@@ -1987,10 +1987,10 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 12:
           break;
         }
@@ -2006,10 +2006,10 @@ public final class BeyondSceneShopInfoOuterClass extends com.google.protobuf.Gen
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000020; // fallthrough
+          bitField0_ |= 0x00000020; // fall through
         case 12:
           break;
         }

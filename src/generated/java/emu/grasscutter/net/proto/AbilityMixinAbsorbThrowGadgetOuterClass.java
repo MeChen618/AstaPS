@@ -1157,10 +1157,10 @@ public final class AbilityMixinAbsorbThrowGadgetOuterClass extends com.google.pr
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 4:
           break;
         }
@@ -1196,10 +1196,10 @@ public final class AbilityMixinAbsorbThrowGadgetOuterClass extends com.google.pr
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 4:
           break;
         }
@@ -1265,10 +1265,10 @@ public final class AbilityMixinAbsorbThrowGadgetOuterClass extends com.google.pr
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 4:
           break;
         }
@@ -1284,10 +1284,10 @@ public final class AbilityMixinAbsorbThrowGadgetOuterClass extends com.google.pr
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000001; // fallthrough
+          bitField0_ |= 0x00000001; // fall through
         case 4:
           break;
         }
@@ -1334,10 +1334,10 @@ public final class AbilityMixinAbsorbThrowGadgetOuterClass extends com.google.pr
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 5:
           break;
         }
@@ -1373,10 +1373,10 @@ public final class AbilityMixinAbsorbThrowGadgetOuterClass extends com.google.pr
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 5:
           break;
         }
@@ -1442,10 +1442,10 @@ public final class AbilityMixinAbsorbThrowGadgetOuterClass extends com.google.pr
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 5:
           break;
         }
@@ -1461,10 +1461,10 @@ public final class AbilityMixinAbsorbThrowGadgetOuterClass extends com.google.pr
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fallthrough
+          clearDetailHasBits(); // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000002; // fallthrough
+          bitField0_ |= 0x00000002; // fall through
         case 5:
           break;
         }
