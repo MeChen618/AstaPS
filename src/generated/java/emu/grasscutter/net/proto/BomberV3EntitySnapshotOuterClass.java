@@ -1682,10 +1682,12 @@ public final class BomberV3EntitySnapshotOuterClass extends com.google.protobuf.
         }
         switch (detail1Case_) {
         default:
-          clearDetail1HasBits(); // fall through
+          clearDetail1HasBits();
+        // fall through
         case 0:
           detail1Case_ = 108;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 108:
           break;
         }
@@ -1721,10 +1723,12 @@ public final class BomberV3EntitySnapshotOuterClass extends com.google.protobuf.
         }
         switch (detail1Case_) {
         default:
-          clearDetail1HasBits(); // fall through
+          clearDetail1HasBits();
+        // fall through
         case 0:
           detail1Case_ = 108;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 108:
           break;
         }
@@ -1790,10 +1794,12 @@ public final class BomberV3EntitySnapshotOuterClass extends com.google.protobuf.
         }
         switch (detail1Case_) {
         default:
-          clearDetail1HasBits(); // fall through
+          clearDetail1HasBits();
+        // fall through
         case 0:
           detail1Case_ = 108;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 108:
           break;
         }
@@ -1809,10 +1815,12 @@ public final class BomberV3EntitySnapshotOuterClass extends com.google.protobuf.
             extensionRegistry);
         switch (detail1Case_) {
         default:
-          clearDetail1HasBits(); // fall through
+          clearDetail1HasBits();
+        // fall through
         case 0:
           detail1Case_ = 108;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 108:
           break;
         }
@@ -1859,10 +1867,12 @@ public final class BomberV3EntitySnapshotOuterClass extends com.google.protobuf.
         }
         switch (detail2Case_) {
         default:
-          clearDetail2HasBits(); // fall through
+          clearDetail2HasBits();
+        // fall through
         case 0:
           detail2Case_ = 239;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 239:
           break;
         }
@@ -1898,10 +1908,12 @@ public final class BomberV3EntitySnapshotOuterClass extends com.google.protobuf.
         }
         switch (detail2Case_) {
         default:
-          clearDetail2HasBits(); // fall through
+          clearDetail2HasBits();
+        // fall through
         case 0:
           detail2Case_ = 239;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 239:
           break;
         }
@@ -1967,10 +1979,12 @@ public final class BomberV3EntitySnapshotOuterClass extends com.google.protobuf.
         }
         switch (detail2Case_) {
         default:
-          clearDetail2HasBits(); // fall through
+          clearDetail2HasBits();
+        // fall through
         case 0:
           detail2Case_ = 239;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 239:
           break;
         }
@@ -1986,10 +2000,12 @@ public final class BomberV3EntitySnapshotOuterClass extends com.google.protobuf.
             extensionRegistry);
         switch (detail2Case_) {
         default:
-          clearDetail2HasBits(); // fall through
+          clearDetail2HasBits();
+        // fall through
         case 0:
           detail2Case_ = 239;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 239:
           break;
         }

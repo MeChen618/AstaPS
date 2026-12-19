@@ -555,10 +555,12 @@ public final class BomberV3SettleInfoPayloadOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 3:
           break;
         }
@@ -594,10 +596,12 @@ public final class BomberV3SettleInfoPayloadOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 3:
           break;
         }
@@ -663,10 +667,12 @@ public final class BomberV3SettleInfoPayloadOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 3:
           break;
         }
@@ -682,10 +688,12 @@ public final class BomberV3SettleInfoPayloadOuterClass extends com.google.protob
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 3:
           break;
         }

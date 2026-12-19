@@ -552,10 +552,12 @@ public final class MsgParamOuterClass extends com.google.protobuf.GeneratedFile 
           case STR_PARAM: {
             switch (detailCase_) {
             default:
-              clearDetailHasBits(); // fall through
+              clearDetailHasBits();
+            // fall through
             case 0:
               detailCase_ = 4;
-              bitField0_ |= 0x00000001; // fall through
+              bitField0_ |= 0x00000001;
+            // fall through
             case 4:
               break;
             }
@@ -708,10 +710,12 @@ public final class MsgParamOuterClass extends com.google.protobuf.GeneratedFile 
         java.util.Objects.requireNonNull(value);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 4:
           break;
         }
@@ -743,10 +747,12 @@ public final class MsgParamOuterClass extends com.google.protobuf.GeneratedFile 
         checkByteStringIsUtf8(value);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 4:
           break;
         }
@@ -759,10 +765,12 @@ public final class MsgParamOuterClass extends com.google.protobuf.GeneratedFile 
           throws java.io.IOException {
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 4:
           break;
         }
@@ -795,10 +803,12 @@ public final class MsgParamOuterClass extends com.google.protobuf.GeneratedFile 
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 9:
           break;
         }
@@ -825,10 +835,12 @@ public final class MsgParamOuterClass extends com.google.protobuf.GeneratedFile 
         detail_ = input.readFloat();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 9:
           break;
         }
@@ -860,10 +872,12 @@ public final class MsgParamOuterClass extends com.google.protobuf.GeneratedFile 
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 10:
           break;
         }
@@ -890,10 +904,12 @@ public final class MsgParamOuterClass extends com.google.protobuf.GeneratedFile 
         detail_ = input.readUInt32();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 10:
           break;
         }

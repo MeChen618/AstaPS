@@ -3041,10 +3041,12 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 9:
           break;
         }
@@ -3080,10 +3082,12 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 9:
           break;
         }
@@ -3149,10 +3153,12 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 9:
           break;
         }
@@ -3168,10 +3174,12 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 9:
           break;
         }
@@ -3218,10 +3226,12 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 10:
           break;
         }
@@ -3257,10 +3267,12 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 10:
           break;
         }
@@ -3326,10 +3338,12 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 10:
           break;
         }
@@ -3345,10 +3359,12 @@ public final class AbilityMetaMpActionOuterClass extends com.google.protobuf.Gen
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 10:
           break;
         }

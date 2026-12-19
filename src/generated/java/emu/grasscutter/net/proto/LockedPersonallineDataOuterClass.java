@@ -1486,10 +1486,12 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
         }
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fall through
+          clearParamHasBits();
+        // fall through
         case 0:
           paramCase_ = 5;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 5:
           break;
         }
@@ -1525,10 +1527,12 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
         }
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fall through
+          clearParamHasBits();
+        // fall through
         case 0:
           paramCase_ = 5;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 5:
           break;
         }
@@ -1594,10 +1598,12 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
         }
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fall through
+          clearParamHasBits();
+        // fall through
         case 0:
           paramCase_ = 5;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 5:
           break;
         }
@@ -1613,10 +1619,12 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
             extensionRegistry);
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fall through
+          clearParamHasBits();
+        // fall through
         case 0:
           paramCase_ = 5;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 5:
           break;
         }
@@ -1648,10 +1656,12 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
 
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fall through
+          clearParamHasBits();
+        // fall through
         case 0:
           paramCase_ = 13;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 13:
           break;
         }
@@ -1678,10 +1688,12 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
         param_ = input.readUInt32();
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fall through
+          clearParamHasBits();
+        // fall through
         case 0:
           paramCase_ = 13;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 13:
           break;
         }
@@ -1713,10 +1725,12 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
 
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fall through
+          clearParamHasBits();
+        // fall through
         case 0:
           paramCase_ = 15;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 15:
           break;
         }
@@ -1743,10 +1757,12 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
         param_ = input.readUInt32();
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fall through
+          clearParamHasBits();
+        // fall through
         case 0:
           paramCase_ = 15;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 15:
           break;
         }

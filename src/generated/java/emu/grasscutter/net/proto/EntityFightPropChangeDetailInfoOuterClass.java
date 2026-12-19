@@ -644,10 +644,12 @@ public final class EntityFightPropChangeDetailInfoOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 12:
           break;
         }
@@ -683,10 +685,12 @@ public final class EntityFightPropChangeDetailInfoOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 12:
           break;
         }
@@ -752,10 +756,12 @@ public final class EntityFightPropChangeDetailInfoOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 12:
           break;
         }
@@ -771,10 +777,12 @@ public final class EntityFightPropChangeDetailInfoOuterClass extends com.google.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 12:
           break;
         }
@@ -821,10 +829,12 @@ public final class EntityFightPropChangeDetailInfoOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 14:
           break;
         }
@@ -860,10 +870,12 @@ public final class EntityFightPropChangeDetailInfoOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 14:
           break;
         }
@@ -929,10 +941,12 @@ public final class EntityFightPropChangeDetailInfoOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 14:
           break;
         }
@@ -948,10 +962,12 @@ public final class EntityFightPropChangeDetailInfoOuterClass extends com.google.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 14:
           break;
         }

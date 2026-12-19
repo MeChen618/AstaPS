@@ -7361,10 +7361,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 2:
           break;
         }
@@ -7400,10 +7402,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 2:
           break;
         }
@@ -7469,10 +7473,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 2:
           break;
         }
@@ -7488,10 +7494,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 2:
           break;
         }
@@ -7538,10 +7546,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00001000; // fall through
+          bitField0_ |= 0x00001000;
+        // fall through
         case 5:
           break;
         }
@@ -7577,10 +7587,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00001000; // fall through
+          bitField0_ |= 0x00001000;
+        // fall through
         case 5:
           break;
         }
@@ -7646,10 +7658,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00001000; // fall through
+          bitField0_ |= 0x00001000;
+        // fall through
         case 5:
           break;
         }
@@ -7665,10 +7679,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00001000; // fall through
+          bitField0_ |= 0x00001000;
+        // fall through
         case 5:
           break;
         }
@@ -7715,10 +7731,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 7;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 7:
           break;
         }
@@ -7754,10 +7772,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 7;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 7:
           break;
         }
@@ -7823,10 +7843,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 7;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 7:
           break;
         }
@@ -7842,10 +7864,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 7;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 7:
           break;
         }
@@ -7892,10 +7916,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 9:
           break;
         }
@@ -7931,10 +7957,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 9:
           break;
         }
@@ -8000,10 +8028,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 9:
           break;
         }
@@ -8019,10 +8049,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 9:
           break;
         }
@@ -8069,10 +8101,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00008000; // fall through
+          bitField0_ |= 0x00008000;
+        // fall through
         case 10:
           break;
         }
@@ -8108,10 +8142,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00008000; // fall through
+          bitField0_ |= 0x00008000;
+        // fall through
         case 10:
           break;
         }
@@ -8177,10 +8213,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00008000; // fall through
+          bitField0_ |= 0x00008000;
+        // fall through
         case 10:
           break;
         }
@@ -8196,10 +8234,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00008000; // fall through
+          bitField0_ |= 0x00008000;
+        // fall through
         case 10:
           break;
         }
@@ -8246,10 +8286,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00010000; // fall through
+          bitField0_ |= 0x00010000;
+        // fall through
         case 11:
           break;
         }
@@ -8285,10 +8327,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00010000; // fall through
+          bitField0_ |= 0x00010000;
+        // fall through
         case 11:
           break;
         }
@@ -8354,10 +8398,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00010000; // fall through
+          bitField0_ |= 0x00010000;
+        // fall through
         case 11:
           break;
         }
@@ -8373,10 +8419,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00010000; // fall through
+          bitField0_ |= 0x00010000;
+        // fall through
         case 11:
           break;
         }
@@ -8423,10 +8471,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 98;
-          bitField0_ |= 0x00020000; // fall through
+          bitField0_ |= 0x00020000;
+        // fall through
         case 98:
           break;
         }
@@ -8462,10 +8512,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 98;
-          bitField0_ |= 0x00020000; // fall through
+          bitField0_ |= 0x00020000;
+        // fall through
         case 98:
           break;
         }
@@ -8531,10 +8583,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 98;
-          bitField0_ |= 0x00020000; // fall through
+          bitField0_ |= 0x00020000;
+        // fall through
         case 98:
           break;
         }
@@ -8550,10 +8604,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 98;
-          bitField0_ |= 0x00020000; // fall through
+          bitField0_ |= 0x00020000;
+        // fall through
         case 98:
           break;
         }
@@ -8600,10 +8656,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 101;
-          bitField0_ |= 0x00040000; // fall through
+          bitField0_ |= 0x00040000;
+        // fall through
         case 101:
           break;
         }
@@ -8639,10 +8697,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 101;
-          bitField0_ |= 0x00040000; // fall through
+          bitField0_ |= 0x00040000;
+        // fall through
         case 101:
           break;
         }
@@ -8708,10 +8768,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 101;
-          bitField0_ |= 0x00040000; // fall through
+          bitField0_ |= 0x00040000;
+        // fall through
         case 101:
           break;
         }
@@ -8727,10 +8789,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 101;
-          bitField0_ |= 0x00040000; // fall through
+          bitField0_ |= 0x00040000;
+        // fall through
         case 101:
           break;
         }
@@ -8777,10 +8841,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 142;
-          bitField0_ |= 0x00080000; // fall through
+          bitField0_ |= 0x00080000;
+        // fall through
         case 142:
           break;
         }
@@ -8816,10 +8882,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 142;
-          bitField0_ |= 0x00080000; // fall through
+          bitField0_ |= 0x00080000;
+        // fall through
         case 142:
           break;
         }
@@ -8885,10 +8953,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 142;
-          bitField0_ |= 0x00080000; // fall through
+          bitField0_ |= 0x00080000;
+        // fall through
         case 142:
           break;
         }
@@ -8904,10 +8974,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 142;
-          bitField0_ |= 0x00080000; // fall through
+          bitField0_ |= 0x00080000;
+        // fall through
         case 142:
           break;
         }
@@ -8954,10 +9026,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 167;
-          bitField0_ |= 0x00100000; // fall through
+          bitField0_ |= 0x00100000;
+        // fall through
         case 167:
           break;
         }
@@ -8993,10 +9067,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 167;
-          bitField0_ |= 0x00100000; // fall through
+          bitField0_ |= 0x00100000;
+        // fall through
         case 167:
           break;
         }
@@ -9062,10 +9138,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 167;
-          bitField0_ |= 0x00100000; // fall through
+          bitField0_ |= 0x00100000;
+        // fall through
         case 167:
           break;
         }
@@ -9081,10 +9159,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 167;
-          bitField0_ |= 0x00100000; // fall through
+          bitField0_ |= 0x00100000;
+        // fall through
         case 167:
           break;
         }
@@ -9131,10 +9211,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 210;
-          bitField0_ |= 0x00200000; // fall through
+          bitField0_ |= 0x00200000;
+        // fall through
         case 210:
           break;
         }
@@ -9170,10 +9252,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 210;
-          bitField0_ |= 0x00200000; // fall through
+          bitField0_ |= 0x00200000;
+        // fall through
         case 210:
           break;
         }
@@ -9239,10 +9323,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 210;
-          bitField0_ |= 0x00200000; // fall through
+          bitField0_ |= 0x00200000;
+        // fall through
         case 210:
           break;
         }
@@ -9258,10 +9344,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 210;
-          bitField0_ |= 0x00200000; // fall through
+          bitField0_ |= 0x00200000;
+        // fall through
         case 210:
           break;
         }
@@ -9308,10 +9396,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 245;
-          bitField0_ |= 0x00400000; // fall through
+          bitField0_ |= 0x00400000;
+        // fall through
         case 245:
           break;
         }
@@ -9347,10 +9437,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 245;
-          bitField0_ |= 0x00400000; // fall through
+          bitField0_ |= 0x00400000;
+        // fall through
         case 245:
           break;
         }
@@ -9416,10 +9508,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 245;
-          bitField0_ |= 0x00400000; // fall through
+          bitField0_ |= 0x00400000;
+        // fall through
         case 245:
           break;
         }
@@ -9435,10 +9529,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 245;
-          bitField0_ |= 0x00400000; // fall through
+          bitField0_ |= 0x00400000;
+        // fall through
         case 245:
           break;
         }
@@ -9485,10 +9581,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 289;
-          bitField0_ |= 0x00800000; // fall through
+          bitField0_ |= 0x00800000;
+        // fall through
         case 289:
           break;
         }
@@ -9524,10 +9622,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 289;
-          bitField0_ |= 0x00800000; // fall through
+          bitField0_ |= 0x00800000;
+        // fall through
         case 289:
           break;
         }
@@ -9593,10 +9693,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 289;
-          bitField0_ |= 0x00800000; // fall through
+          bitField0_ |= 0x00800000;
+        // fall through
         case 289:
           break;
         }
@@ -9612,10 +9714,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 289;
-          bitField0_ |= 0x00800000; // fall through
+          bitField0_ |= 0x00800000;
+        // fall through
         case 289:
           break;
         }
@@ -9662,10 +9766,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 300;
-          bitField0_ |= 0x01000000; // fall through
+          bitField0_ |= 0x01000000;
+        // fall through
         case 300:
           break;
         }
@@ -9701,10 +9807,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 300;
-          bitField0_ |= 0x01000000; // fall through
+          bitField0_ |= 0x01000000;
+        // fall through
         case 300:
           break;
         }
@@ -9770,10 +9878,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 300;
-          bitField0_ |= 0x01000000; // fall through
+          bitField0_ |= 0x01000000;
+        // fall through
         case 300:
           break;
         }
@@ -9789,10 +9899,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 300;
-          bitField0_ |= 0x01000000; // fall through
+          bitField0_ |= 0x01000000;
+        // fall through
         case 300:
           break;
         }
@@ -9839,10 +9951,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 318;
-          bitField0_ |= 0x02000000; // fall through
+          bitField0_ |= 0x02000000;
+        // fall through
         case 318:
           break;
         }
@@ -9878,10 +9992,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 318;
-          bitField0_ |= 0x02000000; // fall through
+          bitField0_ |= 0x02000000;
+        // fall through
         case 318:
           break;
         }
@@ -9947,10 +10063,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 318;
-          bitField0_ |= 0x02000000; // fall through
+          bitField0_ |= 0x02000000;
+        // fall through
         case 318:
           break;
         }
@@ -9966,10 +10084,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 318;
-          bitField0_ |= 0x02000000; // fall through
+          bitField0_ |= 0x02000000;
+        // fall through
         case 318:
           break;
         }
@@ -10016,10 +10136,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 372;
-          bitField0_ |= 0x04000000; // fall through
+          bitField0_ |= 0x04000000;
+        // fall through
         case 372:
           break;
         }
@@ -10055,10 +10177,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 372;
-          bitField0_ |= 0x04000000; // fall through
+          bitField0_ |= 0x04000000;
+        // fall through
         case 372:
           break;
         }
@@ -10124,10 +10248,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 372;
-          bitField0_ |= 0x04000000; // fall through
+          bitField0_ |= 0x04000000;
+        // fall through
         case 372:
           break;
         }
@@ -10143,10 +10269,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 372;
-          bitField0_ |= 0x04000000; // fall through
+          bitField0_ |= 0x04000000;
+        // fall through
         case 372:
           break;
         }
@@ -10193,10 +10321,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 380;
-          bitField0_ |= 0x08000000; // fall through
+          bitField0_ |= 0x08000000;
+        // fall through
         case 380:
           break;
         }
@@ -10232,10 +10362,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 380;
-          bitField0_ |= 0x08000000; // fall through
+          bitField0_ |= 0x08000000;
+        // fall through
         case 380:
           break;
         }
@@ -10301,10 +10433,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 380;
-          bitField0_ |= 0x08000000; // fall through
+          bitField0_ |= 0x08000000;
+        // fall through
         case 380:
           break;
         }
@@ -10320,10 +10454,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 380;
-          bitField0_ |= 0x08000000; // fall through
+          bitField0_ |= 0x08000000;
+        // fall through
         case 380:
           break;
         }
@@ -10370,10 +10506,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 443;
-          bitField0_ |= 0x10000000; // fall through
+          bitField0_ |= 0x10000000;
+        // fall through
         case 443:
           break;
         }
@@ -10409,10 +10547,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 443;
-          bitField0_ |= 0x10000000; // fall through
+          bitField0_ |= 0x10000000;
+        // fall through
         case 443:
           break;
         }
@@ -10478,10 +10618,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 443;
-          bitField0_ |= 0x10000000; // fall through
+          bitField0_ |= 0x10000000;
+        // fall through
         case 443:
           break;
         }
@@ -10497,10 +10639,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 443;
-          bitField0_ |= 0x10000000; // fall through
+          bitField0_ |= 0x10000000;
+        // fall through
         case 443:
           break;
         }
@@ -10547,10 +10691,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 447;
-          bitField0_ |= 0x20000000; // fall through
+          bitField0_ |= 0x20000000;
+        // fall through
         case 447:
           break;
         }
@@ -10586,10 +10732,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 447;
-          bitField0_ |= 0x20000000; // fall through
+          bitField0_ |= 0x20000000;
+        // fall through
         case 447:
           break;
         }
@@ -10655,10 +10803,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 447;
-          bitField0_ |= 0x20000000; // fall through
+          bitField0_ |= 0x20000000;
+        // fall through
         case 447:
           break;
         }
@@ -10674,10 +10824,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 447;
-          bitField0_ |= 0x20000000; // fall through
+          bitField0_ |= 0x20000000;
+        // fall through
         case 447:
           break;
         }
@@ -10724,10 +10876,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 478;
-          bitField0_ |= 0x40000000; // fall through
+          bitField0_ |= 0x40000000;
+        // fall through
         case 478:
           break;
         }
@@ -10763,10 +10917,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 478;
-          bitField0_ |= 0x40000000; // fall through
+          bitField0_ |= 0x40000000;
+        // fall through
         case 478:
           break;
         }
@@ -10832,10 +10988,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 478;
-          bitField0_ |= 0x40000000; // fall through
+          bitField0_ |= 0x40000000;
+        // fall through
         case 478:
           break;
         }
@@ -10851,10 +11009,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 478;
-          bitField0_ |= 0x40000000; // fall through
+          bitField0_ |= 0x40000000;
+        // fall through
         case 478:
           break;
         }
@@ -10901,10 +11061,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 535;
-          bitField0_ |= 0x80000000; // fall through
+          bitField0_ |= 0x80000000;
+        // fall through
         case 535:
           break;
         }
@@ -10940,10 +11102,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 535;
-          bitField0_ |= 0x80000000; // fall through
+          bitField0_ |= 0x80000000;
+        // fall through
         case 535:
           break;
         }
@@ -11009,10 +11173,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 535;
-          bitField0_ |= 0x80000000; // fall through
+          bitField0_ |= 0x80000000;
+        // fall through
         case 535:
           break;
         }
@@ -11028,10 +11194,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 535;
-          bitField0_ |= 0x80000000; // fall through
+          bitField0_ |= 0x80000000;
+        // fall through
         case 535:
           break;
         }
@@ -11078,10 +11246,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 558;
-          bitField1_ |= 0x00000001; // fall through
+          bitField1_ |= 0x00000001;
+        // fall through
         case 558:
           break;
         }
@@ -11117,10 +11287,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 558;
-          bitField1_ |= 0x00000001; // fall through
+          bitField1_ |= 0x00000001;
+        // fall through
         case 558:
           break;
         }
@@ -11186,10 +11358,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 558;
-          bitField1_ |= 0x00000001; // fall through
+          bitField1_ |= 0x00000001;
+        // fall through
         case 558:
           break;
         }
@@ -11205,10 +11379,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 558;
-          bitField1_ |= 0x00000001; // fall through
+          bitField1_ |= 0x00000001;
+        // fall through
         case 558:
           break;
         }
@@ -11255,10 +11431,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 560;
-          bitField1_ |= 0x00000002; // fall through
+          bitField1_ |= 0x00000002;
+        // fall through
         case 560:
           break;
         }
@@ -11294,10 +11472,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 560;
-          bitField1_ |= 0x00000002; // fall through
+          bitField1_ |= 0x00000002;
+        // fall through
         case 560:
           break;
         }
@@ -11363,10 +11543,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 560;
-          bitField1_ |= 0x00000002; // fall through
+          bitField1_ |= 0x00000002;
+        // fall through
         case 560:
           break;
         }
@@ -11382,10 +11564,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 560;
-          bitField1_ |= 0x00000002; // fall through
+          bitField1_ |= 0x00000002;
+        // fall through
         case 560:
           break;
         }
@@ -11432,10 +11616,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 581;
-          bitField1_ |= 0x00000004; // fall through
+          bitField1_ |= 0x00000004;
+        // fall through
         case 581:
           break;
         }
@@ -11471,10 +11657,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 581;
-          bitField1_ |= 0x00000004; // fall through
+          bitField1_ |= 0x00000004;
+        // fall through
         case 581:
           break;
         }
@@ -11540,10 +11728,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 581;
-          bitField1_ |= 0x00000004; // fall through
+          bitField1_ |= 0x00000004;
+        // fall through
         case 581:
           break;
         }
@@ -11559,10 +11749,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 581;
-          bitField1_ |= 0x00000004; // fall through
+          bitField1_ |= 0x00000004;
+        // fall through
         case 581:
           break;
         }
@@ -11609,10 +11801,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 620;
-          bitField1_ |= 0x00000008; // fall through
+          bitField1_ |= 0x00000008;
+        // fall through
         case 620:
           break;
         }
@@ -11648,10 +11842,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 620;
-          bitField1_ |= 0x00000008; // fall through
+          bitField1_ |= 0x00000008;
+        // fall through
         case 620:
           break;
         }
@@ -11717,10 +11913,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 620;
-          bitField1_ |= 0x00000008; // fall through
+          bitField1_ |= 0x00000008;
+        // fall through
         case 620:
           break;
         }
@@ -11736,10 +11934,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 620;
-          bitField1_ |= 0x00000008; // fall through
+          bitField1_ |= 0x00000008;
+        // fall through
         case 620:
           break;
         }
@@ -11786,10 +11986,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 628;
-          bitField1_ |= 0x00000010; // fall through
+          bitField1_ |= 0x00000010;
+        // fall through
         case 628:
           break;
         }
@@ -11825,10 +12027,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 628;
-          bitField1_ |= 0x00000010; // fall through
+          bitField1_ |= 0x00000010;
+        // fall through
         case 628:
           break;
         }
@@ -11894,10 +12098,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 628;
-          bitField1_ |= 0x00000010; // fall through
+          bitField1_ |= 0x00000010;
+        // fall through
         case 628:
           break;
         }
@@ -11913,10 +12119,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 628;
-          bitField1_ |= 0x00000010; // fall through
+          bitField1_ |= 0x00000010;
+        // fall through
         case 628:
           break;
         }
@@ -11963,10 +12171,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 677;
-          bitField1_ |= 0x00000020; // fall through
+          bitField1_ |= 0x00000020;
+        // fall through
         case 677:
           break;
         }
@@ -12002,10 +12212,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 677;
-          bitField1_ |= 0x00000020; // fall through
+          bitField1_ |= 0x00000020;
+        // fall through
         case 677:
           break;
         }
@@ -12071,10 +12283,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 677;
-          bitField1_ |= 0x00000020; // fall through
+          bitField1_ |= 0x00000020;
+        // fall through
         case 677:
           break;
         }
@@ -12090,10 +12304,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 677;
-          bitField1_ |= 0x00000020; // fall through
+          bitField1_ |= 0x00000020;
+        // fall through
         case 677:
           break;
         }
@@ -12140,10 +12356,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 712;
-          bitField1_ |= 0x00000040; // fall through
+          bitField1_ |= 0x00000040;
+        // fall through
         case 712:
           break;
         }
@@ -12179,10 +12397,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 712;
-          bitField1_ |= 0x00000040; // fall through
+          bitField1_ |= 0x00000040;
+        // fall through
         case 712:
           break;
         }
@@ -12248,10 +12468,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 712;
-          bitField1_ |= 0x00000040; // fall through
+          bitField1_ |= 0x00000040;
+        // fall through
         case 712:
           break;
         }
@@ -12267,10 +12489,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 712;
-          bitField1_ |= 0x00000040; // fall through
+          bitField1_ |= 0x00000040;
+        // fall through
         case 712:
           break;
         }
@@ -12317,10 +12541,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 718;
-          bitField1_ |= 0x00000080; // fall through
+          bitField1_ |= 0x00000080;
+        // fall through
         case 718:
           break;
         }
@@ -12356,10 +12582,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 718;
-          bitField1_ |= 0x00000080; // fall through
+          bitField1_ |= 0x00000080;
+        // fall through
         case 718:
           break;
         }
@@ -12425,10 +12653,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 718;
-          bitField1_ |= 0x00000080; // fall through
+          bitField1_ |= 0x00000080;
+        // fall through
         case 718:
           break;
         }
@@ -12444,10 +12674,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 718;
-          bitField1_ |= 0x00000080; // fall through
+          bitField1_ |= 0x00000080;
+        // fall through
         case 718:
           break;
         }
@@ -12494,10 +12726,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 793;
-          bitField1_ |= 0x00000100; // fall through
+          bitField1_ |= 0x00000100;
+        // fall through
         case 793:
           break;
         }
@@ -12533,10 +12767,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 793;
-          bitField1_ |= 0x00000100; // fall through
+          bitField1_ |= 0x00000100;
+        // fall through
         case 793:
           break;
         }
@@ -12602,10 +12838,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 793;
-          bitField1_ |= 0x00000100; // fall through
+          bitField1_ |= 0x00000100;
+        // fall through
         case 793:
           break;
         }
@@ -12621,10 +12859,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 793;
-          bitField1_ |= 0x00000100; // fall through
+          bitField1_ |= 0x00000100;
+        // fall through
         case 793:
           break;
         }
@@ -12671,10 +12911,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 818;
-          bitField1_ |= 0x00000200; // fall through
+          bitField1_ |= 0x00000200;
+        // fall through
         case 818:
           break;
         }
@@ -12710,10 +12952,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 818;
-          bitField1_ |= 0x00000200; // fall through
+          bitField1_ |= 0x00000200;
+        // fall through
         case 818:
           break;
         }
@@ -12779,10 +13023,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 818;
-          bitField1_ |= 0x00000200; // fall through
+          bitField1_ |= 0x00000200;
+        // fall through
         case 818:
           break;
         }
@@ -12798,10 +13044,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 818;
-          bitField1_ |= 0x00000200; // fall through
+          bitField1_ |= 0x00000200;
+        // fall through
         case 818:
           break;
         }
@@ -12848,10 +13096,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 841;
-          bitField1_ |= 0x00000400; // fall through
+          bitField1_ |= 0x00000400;
+        // fall through
         case 841:
           break;
         }
@@ -12887,10 +13137,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 841;
-          bitField1_ |= 0x00000400; // fall through
+          bitField1_ |= 0x00000400;
+        // fall through
         case 841:
           break;
         }
@@ -12956,10 +13208,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 841;
-          bitField1_ |= 0x00000400; // fall through
+          bitField1_ |= 0x00000400;
+        // fall through
         case 841:
           break;
         }
@@ -12975,10 +13229,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 841;
-          bitField1_ |= 0x00000400; // fall through
+          bitField1_ |= 0x00000400;
+        // fall through
         case 841:
           break;
         }
@@ -13025,10 +13281,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 846;
-          bitField1_ |= 0x00000800; // fall through
+          bitField1_ |= 0x00000800;
+        // fall through
         case 846:
           break;
         }
@@ -13064,10 +13322,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 846;
-          bitField1_ |= 0x00000800; // fall through
+          bitField1_ |= 0x00000800;
+        // fall through
         case 846:
           break;
         }
@@ -13133,10 +13393,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 846;
-          bitField1_ |= 0x00000800; // fall through
+          bitField1_ |= 0x00000800;
+        // fall through
         case 846:
           break;
         }
@@ -13152,10 +13414,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 846;
-          bitField1_ |= 0x00000800; // fall through
+          bitField1_ |= 0x00000800;
+        // fall through
         case 846:
           break;
         }
@@ -13202,10 +13466,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 890;
-          bitField1_ |= 0x00001000; // fall through
+          bitField1_ |= 0x00001000;
+        // fall through
         case 890:
           break;
         }
@@ -13241,10 +13507,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 890;
-          bitField1_ |= 0x00001000; // fall through
+          bitField1_ |= 0x00001000;
+        // fall through
         case 890:
           break;
         }
@@ -13310,10 +13578,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 890;
-          bitField1_ |= 0x00001000; // fall through
+          bitField1_ |= 0x00001000;
+        // fall through
         case 890:
           break;
         }
@@ -13329,10 +13599,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 890;
-          bitField1_ |= 0x00001000; // fall through
+          bitField1_ |= 0x00001000;
+        // fall through
         case 890:
           break;
         }
@@ -13379,10 +13651,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 946;
-          bitField1_ |= 0x00002000; // fall through
+          bitField1_ |= 0x00002000;
+        // fall through
         case 946:
           break;
         }
@@ -13418,10 +13692,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 946;
-          bitField1_ |= 0x00002000; // fall through
+          bitField1_ |= 0x00002000;
+        // fall through
         case 946:
           break;
         }
@@ -13487,10 +13763,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 946;
-          bitField1_ |= 0x00002000; // fall through
+          bitField1_ |= 0x00002000;
+        // fall through
         case 946:
           break;
         }
@@ -13506,10 +13784,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 946;
-          bitField1_ |= 0x00002000; // fall through
+          bitField1_ |= 0x00002000;
+        // fall through
         case 946:
           break;
         }
@@ -13556,10 +13836,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 983;
-          bitField1_ |= 0x00004000; // fall through
+          bitField1_ |= 0x00004000;
+        // fall through
         case 983:
           break;
         }
@@ -13595,10 +13877,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 983;
-          bitField1_ |= 0x00004000; // fall through
+          bitField1_ |= 0x00004000;
+        // fall through
         case 983:
           break;
         }
@@ -13664,10 +13948,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 983;
-          bitField1_ |= 0x00004000; // fall through
+          bitField1_ |= 0x00004000;
+        // fall through
         case 983:
           break;
         }
@@ -13683,10 +13969,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 983;
-          bitField1_ |= 0x00004000; // fall through
+          bitField1_ |= 0x00004000;
+        // fall through
         case 983:
           break;
         }
@@ -13733,10 +14021,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1104;
-          bitField1_ |= 0x00008000; // fall through
+          bitField1_ |= 0x00008000;
+        // fall through
         case 1104:
           break;
         }
@@ -13772,10 +14062,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1104;
-          bitField1_ |= 0x00008000; // fall through
+          bitField1_ |= 0x00008000;
+        // fall through
         case 1104:
           break;
         }
@@ -13841,10 +14133,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1104;
-          bitField1_ |= 0x00008000; // fall through
+          bitField1_ |= 0x00008000;
+        // fall through
         case 1104:
           break;
         }
@@ -13860,10 +14154,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1104;
-          bitField1_ |= 0x00008000; // fall through
+          bitField1_ |= 0x00008000;
+        // fall through
         case 1104:
           break;
         }
@@ -13910,10 +14206,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1116;
-          bitField1_ |= 0x00010000; // fall through
+          bitField1_ |= 0x00010000;
+        // fall through
         case 1116:
           break;
         }
@@ -13949,10 +14247,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1116;
-          bitField1_ |= 0x00010000; // fall through
+          bitField1_ |= 0x00010000;
+        // fall through
         case 1116:
           break;
         }
@@ -14018,10 +14318,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1116;
-          bitField1_ |= 0x00010000; // fall through
+          bitField1_ |= 0x00010000;
+        // fall through
         case 1116:
           break;
         }
@@ -14037,10 +14339,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1116;
-          bitField1_ |= 0x00010000; // fall through
+          bitField1_ |= 0x00010000;
+        // fall through
         case 1116:
           break;
         }
@@ -14087,10 +14391,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1139;
-          bitField1_ |= 0x00020000; // fall through
+          bitField1_ |= 0x00020000;
+        // fall through
         case 1139:
           break;
         }
@@ -14126,10 +14432,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1139;
-          bitField1_ |= 0x00020000; // fall through
+          bitField1_ |= 0x00020000;
+        // fall through
         case 1139:
           break;
         }
@@ -14195,10 +14503,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1139;
-          bitField1_ |= 0x00020000; // fall through
+          bitField1_ |= 0x00020000;
+        // fall through
         case 1139:
           break;
         }
@@ -14214,10 +14524,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1139;
-          bitField1_ |= 0x00020000; // fall through
+          bitField1_ |= 0x00020000;
+        // fall through
         case 1139:
           break;
         }
@@ -14264,10 +14576,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1151;
-          bitField1_ |= 0x00040000; // fall through
+          bitField1_ |= 0x00040000;
+        // fall through
         case 1151:
           break;
         }
@@ -14303,10 +14617,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1151;
-          bitField1_ |= 0x00040000; // fall through
+          bitField1_ |= 0x00040000;
+        // fall through
         case 1151:
           break;
         }
@@ -14372,10 +14688,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1151;
-          bitField1_ |= 0x00040000; // fall through
+          bitField1_ |= 0x00040000;
+        // fall through
         case 1151:
           break;
         }
@@ -14391,10 +14709,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1151;
-          bitField1_ |= 0x00040000; // fall through
+          bitField1_ |= 0x00040000;
+        // fall through
         case 1151:
           break;
         }
@@ -14441,10 +14761,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1162;
-          bitField1_ |= 0x00080000; // fall through
+          bitField1_ |= 0x00080000;
+        // fall through
         case 1162:
           break;
         }
@@ -14480,10 +14802,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1162;
-          bitField1_ |= 0x00080000; // fall through
+          bitField1_ |= 0x00080000;
+        // fall through
         case 1162:
           break;
         }
@@ -14549,10 +14873,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1162;
-          bitField1_ |= 0x00080000; // fall through
+          bitField1_ |= 0x00080000;
+        // fall through
         case 1162:
           break;
         }
@@ -14568,10 +14894,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1162;
-          bitField1_ |= 0x00080000; // fall through
+          bitField1_ |= 0x00080000;
+        // fall through
         case 1162:
           break;
         }
@@ -14618,10 +14946,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1200;
-          bitField1_ |= 0x00100000; // fall through
+          bitField1_ |= 0x00100000;
+        // fall through
         case 1200:
           break;
         }
@@ -14657,10 +14987,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1200;
-          bitField1_ |= 0x00100000; // fall through
+          bitField1_ |= 0x00100000;
+        // fall through
         case 1200:
           break;
         }
@@ -14726,10 +15058,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1200;
-          bitField1_ |= 0x00100000; // fall through
+          bitField1_ |= 0x00100000;
+        // fall through
         case 1200:
           break;
         }
@@ -14745,10 +15079,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1200;
-          bitField1_ |= 0x00100000; // fall through
+          bitField1_ |= 0x00100000;
+        // fall through
         case 1200:
           break;
         }
@@ -14795,10 +15131,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1389;
-          bitField1_ |= 0x00200000; // fall through
+          bitField1_ |= 0x00200000;
+        // fall through
         case 1389:
           break;
         }
@@ -14834,10 +15172,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1389;
-          bitField1_ |= 0x00200000; // fall through
+          bitField1_ |= 0x00200000;
+        // fall through
         case 1389:
           break;
         }
@@ -14903,10 +15243,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1389;
-          bitField1_ |= 0x00200000; // fall through
+          bitField1_ |= 0x00200000;
+        // fall through
         case 1389:
           break;
         }
@@ -14922,10 +15264,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1389;
-          bitField1_ |= 0x00200000; // fall through
+          bitField1_ |= 0x00200000;
+        // fall through
         case 1389:
           break;
         }
@@ -14972,10 +15316,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1421;
-          bitField1_ |= 0x00400000; // fall through
+          bitField1_ |= 0x00400000;
+        // fall through
         case 1421:
           break;
         }
@@ -15011,10 +15357,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1421;
-          bitField1_ |= 0x00400000; // fall through
+          bitField1_ |= 0x00400000;
+        // fall through
         case 1421:
           break;
         }
@@ -15080,10 +15428,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1421;
-          bitField1_ |= 0x00400000; // fall through
+          bitField1_ |= 0x00400000;
+        // fall through
         case 1421:
           break;
         }
@@ -15099,10 +15449,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1421;
-          bitField1_ |= 0x00400000; // fall through
+          bitField1_ |= 0x00400000;
+        // fall through
         case 1421:
           break;
         }
@@ -15149,10 +15501,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1456;
-          bitField1_ |= 0x00800000; // fall through
+          bitField1_ |= 0x00800000;
+        // fall through
         case 1456:
           break;
         }
@@ -15188,10 +15542,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1456;
-          bitField1_ |= 0x00800000; // fall through
+          bitField1_ |= 0x00800000;
+        // fall through
         case 1456:
           break;
         }
@@ -15257,10 +15613,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1456;
-          bitField1_ |= 0x00800000; // fall through
+          bitField1_ |= 0x00800000;
+        // fall through
         case 1456:
           break;
         }
@@ -15276,10 +15634,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1456;
-          bitField1_ |= 0x00800000; // fall through
+          bitField1_ |= 0x00800000;
+        // fall through
         case 1456:
           break;
         }
@@ -15326,10 +15686,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1494;
-          bitField1_ |= 0x01000000; // fall through
+          bitField1_ |= 0x01000000;
+        // fall through
         case 1494:
           break;
         }
@@ -15365,10 +15727,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1494;
-          bitField1_ |= 0x01000000; // fall through
+          bitField1_ |= 0x01000000;
+        // fall through
         case 1494:
           break;
         }
@@ -15434,10 +15798,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1494;
-          bitField1_ |= 0x01000000; // fall through
+          bitField1_ |= 0x01000000;
+        // fall through
         case 1494:
           break;
         }
@@ -15453,10 +15819,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1494;
-          bitField1_ |= 0x01000000; // fall through
+          bitField1_ |= 0x01000000;
+        // fall through
         case 1494:
           break;
         }
@@ -15503,10 +15871,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1590;
-          bitField1_ |= 0x02000000; // fall through
+          bitField1_ |= 0x02000000;
+        // fall through
         case 1590:
           break;
         }
@@ -15542,10 +15912,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1590;
-          bitField1_ |= 0x02000000; // fall through
+          bitField1_ |= 0x02000000;
+        // fall through
         case 1590:
           break;
         }
@@ -15611,10 +15983,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1590;
-          bitField1_ |= 0x02000000; // fall through
+          bitField1_ |= 0x02000000;
+        // fall through
         case 1590:
           break;
         }
@@ -15630,10 +16004,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1590;
-          bitField1_ |= 0x02000000; // fall through
+          bitField1_ |= 0x02000000;
+        // fall through
         case 1590:
           break;
         }
@@ -15680,10 +16056,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1609;
-          bitField1_ |= 0x04000000; // fall through
+          bitField1_ |= 0x04000000;
+        // fall through
         case 1609:
           break;
         }
@@ -15719,10 +16097,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1609;
-          bitField1_ |= 0x04000000; // fall through
+          bitField1_ |= 0x04000000;
+        // fall through
         case 1609:
           break;
         }
@@ -15788,10 +16168,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1609;
-          bitField1_ |= 0x04000000; // fall through
+          bitField1_ |= 0x04000000;
+        // fall through
         case 1609:
           break;
         }
@@ -15807,10 +16189,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1609;
-          bitField1_ |= 0x04000000; // fall through
+          bitField1_ |= 0x04000000;
+        // fall through
         case 1609:
           break;
         }
@@ -15857,10 +16241,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1615;
-          bitField1_ |= 0x08000000; // fall through
+          bitField1_ |= 0x08000000;
+        // fall through
         case 1615:
           break;
         }
@@ -15896,10 +16282,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1615;
-          bitField1_ |= 0x08000000; // fall through
+          bitField1_ |= 0x08000000;
+        // fall through
         case 1615:
           break;
         }
@@ -15965,10 +16353,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1615;
-          bitField1_ |= 0x08000000; // fall through
+          bitField1_ |= 0x08000000;
+        // fall through
         case 1615:
           break;
         }
@@ -15984,10 +16374,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1615;
-          bitField1_ |= 0x08000000; // fall through
+          bitField1_ |= 0x08000000;
+        // fall through
         case 1615:
           break;
         }
@@ -16034,10 +16426,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1626;
-          bitField1_ |= 0x10000000; // fall through
+          bitField1_ |= 0x10000000;
+        // fall through
         case 1626:
           break;
         }
@@ -16073,10 +16467,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1626;
-          bitField1_ |= 0x10000000; // fall through
+          bitField1_ |= 0x10000000;
+        // fall through
         case 1626:
           break;
         }
@@ -16142,10 +16538,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1626;
-          bitField1_ |= 0x10000000; // fall through
+          bitField1_ |= 0x10000000;
+        // fall through
         case 1626:
           break;
         }
@@ -16161,10 +16559,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1626;
-          bitField1_ |= 0x10000000; // fall through
+          bitField1_ |= 0x10000000;
+        // fall through
         case 1626:
           break;
         }
@@ -16211,10 +16611,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1649;
-          bitField1_ |= 0x20000000; // fall through
+          bitField1_ |= 0x20000000;
+        // fall through
         case 1649:
           break;
         }
@@ -16250,10 +16652,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1649;
-          bitField1_ |= 0x20000000; // fall through
+          bitField1_ |= 0x20000000;
+        // fall through
         case 1649:
           break;
         }
@@ -16319,10 +16723,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1649;
-          bitField1_ |= 0x20000000; // fall through
+          bitField1_ |= 0x20000000;
+        // fall through
         case 1649:
           break;
         }
@@ -16338,10 +16744,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1649;
-          bitField1_ |= 0x20000000; // fall through
+          bitField1_ |= 0x20000000;
+        // fall through
         case 1649:
           break;
         }
@@ -16388,10 +16796,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1697;
-          bitField1_ |= 0x40000000; // fall through
+          bitField1_ |= 0x40000000;
+        // fall through
         case 1697:
           break;
         }
@@ -16427,10 +16837,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1697;
-          bitField1_ |= 0x40000000; // fall through
+          bitField1_ |= 0x40000000;
+        // fall through
         case 1697:
           break;
         }
@@ -16496,10 +16908,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1697;
-          bitField1_ |= 0x40000000; // fall through
+          bitField1_ |= 0x40000000;
+        // fall through
         case 1697:
           break;
         }
@@ -16515,10 +16929,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1697;
-          bitField1_ |= 0x40000000; // fall through
+          bitField1_ |= 0x40000000;
+        // fall through
         case 1697:
           break;
         }
@@ -16565,10 +16981,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1723;
-          bitField1_ |= 0x80000000; // fall through
+          bitField1_ |= 0x80000000;
+        // fall through
         case 1723:
           break;
         }
@@ -16604,10 +17022,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1723;
-          bitField1_ |= 0x80000000; // fall through
+          bitField1_ |= 0x80000000;
+        // fall through
         case 1723:
           break;
         }
@@ -16673,10 +17093,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1723;
-          bitField1_ |= 0x80000000; // fall through
+          bitField1_ |= 0x80000000;
+        // fall through
         case 1723:
           break;
         }
@@ -16692,10 +17114,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1723;
-          bitField1_ |= 0x80000000; // fall through
+          bitField1_ |= 0x80000000;
+        // fall through
         case 1723:
           break;
         }
@@ -16742,10 +17166,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1766;
-          bitField2_ |= 0x00000001; // fall through
+          bitField2_ |= 0x00000001;
+        // fall through
         case 1766:
           break;
         }
@@ -16781,10 +17207,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1766;
-          bitField2_ |= 0x00000001; // fall through
+          bitField2_ |= 0x00000001;
+        // fall through
         case 1766:
           break;
         }
@@ -16850,10 +17278,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1766;
-          bitField2_ |= 0x00000001; // fall through
+          bitField2_ |= 0x00000001;
+        // fall through
         case 1766:
           break;
         }
@@ -16869,10 +17299,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1766;
-          bitField2_ |= 0x00000001; // fall through
+          bitField2_ |= 0x00000001;
+        // fall through
         case 1766:
           break;
         }
@@ -16919,10 +17351,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1794;
-          bitField2_ |= 0x00000002; // fall through
+          bitField2_ |= 0x00000002;
+        // fall through
         case 1794:
           break;
         }
@@ -16958,10 +17392,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1794;
-          bitField2_ |= 0x00000002; // fall through
+          bitField2_ |= 0x00000002;
+        // fall through
         case 1794:
           break;
         }
@@ -17027,10 +17463,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1794;
-          bitField2_ |= 0x00000002; // fall through
+          bitField2_ |= 0x00000002;
+        // fall through
         case 1794:
           break;
         }
@@ -17046,10 +17484,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1794;
-          bitField2_ |= 0x00000002; // fall through
+          bitField2_ |= 0x00000002;
+        // fall through
         case 1794:
           break;
         }
@@ -17096,10 +17536,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1857;
-          bitField2_ |= 0x00000004; // fall through
+          bitField2_ |= 0x00000004;
+        // fall through
         case 1857:
           break;
         }
@@ -17135,10 +17577,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1857;
-          bitField2_ |= 0x00000004; // fall through
+          bitField2_ |= 0x00000004;
+        // fall through
         case 1857:
           break;
         }
@@ -17204,10 +17648,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1857;
-          bitField2_ |= 0x00000004; // fall through
+          bitField2_ |= 0x00000004;
+        // fall through
         case 1857:
           break;
         }
@@ -17223,10 +17669,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1857;
-          bitField2_ |= 0x00000004; // fall through
+          bitField2_ |= 0x00000004;
+        // fall through
         case 1857:
           break;
         }
@@ -17273,10 +17721,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1866;
-          bitField2_ |= 0x00000008; // fall through
+          bitField2_ |= 0x00000008;
+        // fall through
         case 1866:
           break;
         }
@@ -17312,10 +17762,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1866;
-          bitField2_ |= 0x00000008; // fall through
+          bitField2_ |= 0x00000008;
+        // fall through
         case 1866:
           break;
         }
@@ -17381,10 +17833,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1866;
-          bitField2_ |= 0x00000008; // fall through
+          bitField2_ |= 0x00000008;
+        // fall through
         case 1866:
           break;
         }
@@ -17400,10 +17854,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1866;
-          bitField2_ |= 0x00000008; // fall through
+          bitField2_ |= 0x00000008;
+        // fall through
         case 1866:
           break;
         }
@@ -17450,10 +17906,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1879;
-          bitField2_ |= 0x00000010; // fall through
+          bitField2_ |= 0x00000010;
+        // fall through
         case 1879:
           break;
         }
@@ -17489,10 +17947,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1879;
-          bitField2_ |= 0x00000010; // fall through
+          bitField2_ |= 0x00000010;
+        // fall through
         case 1879:
           break;
         }
@@ -17558,10 +18018,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1879;
-          bitField2_ |= 0x00000010; // fall through
+          bitField2_ |= 0x00000010;
+        // fall through
         case 1879:
           break;
         }
@@ -17577,10 +18039,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1879;
-          bitField2_ |= 0x00000010; // fall through
+          bitField2_ |= 0x00000010;
+        // fall through
         case 1879:
           break;
         }
@@ -17627,10 +18091,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1957;
-          bitField2_ |= 0x00000020; // fall through
+          bitField2_ |= 0x00000020;
+        // fall through
         case 1957:
           break;
         }
@@ -17666,10 +18132,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1957;
-          bitField2_ |= 0x00000020; // fall through
+          bitField2_ |= 0x00000020;
+        // fall through
         case 1957:
           break;
         }
@@ -17735,10 +18203,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1957;
-          bitField2_ |= 0x00000020; // fall through
+          bitField2_ |= 0x00000020;
+        // fall through
         case 1957:
           break;
         }
@@ -17754,10 +18224,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1957;
-          bitField2_ |= 0x00000020; // fall through
+          bitField2_ |= 0x00000020;
+        // fall through
         case 1957:
           break;
         }
@@ -17804,10 +18276,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1973;
-          bitField2_ |= 0x00000040; // fall through
+          bitField2_ |= 0x00000040;
+        // fall through
         case 1973:
           break;
         }
@@ -17843,10 +18317,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1973;
-          bitField2_ |= 0x00000040; // fall through
+          bitField2_ |= 0x00000040;
+        // fall through
         case 1973:
           break;
         }
@@ -17912,10 +18388,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1973;
-          bitField2_ |= 0x00000040; // fall through
+          bitField2_ |= 0x00000040;
+        // fall through
         case 1973:
           break;
         }
@@ -17931,10 +18409,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1973;
-          bitField2_ |= 0x00000040; // fall through
+          bitField2_ |= 0x00000040;
+        // fall through
         case 1973:
           break;
         }
@@ -17981,10 +18461,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2005;
-          bitField2_ |= 0x00000080; // fall through
+          bitField2_ |= 0x00000080;
+        // fall through
         case 2005:
           break;
         }
@@ -18020,10 +18502,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2005;
-          bitField2_ |= 0x00000080; // fall through
+          bitField2_ |= 0x00000080;
+        // fall through
         case 2005:
           break;
         }
@@ -18089,10 +18573,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2005;
-          bitField2_ |= 0x00000080; // fall through
+          bitField2_ |= 0x00000080;
+        // fall through
         case 2005:
           break;
         }
@@ -18108,10 +18594,12 @@ public final class SceneGalleryInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2005;
-          bitField2_ |= 0x00000080; // fall through
+          bitField2_ |= 0x00000080;
+        // fall through
         case 2005:
           break;
         }

@@ -815,10 +815,12 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
         }
         switch (briefCase_) {
         default:
-          clearBriefHasBits(); // fall through
+          clearBriefHasBits();
+        // fall through
         case 0:
           briefCase_ = 15;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 15:
           break;
         }
@@ -854,10 +856,12 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
         }
         switch (briefCase_) {
         default:
-          clearBriefHasBits(); // fall through
+          clearBriefHasBits();
+        // fall through
         case 0:
           briefCase_ = 15;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 15:
           break;
         }
@@ -923,10 +927,12 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
         }
         switch (briefCase_) {
         default:
-          clearBriefHasBits(); // fall through
+          clearBriefHasBits();
+        // fall through
         case 0:
           briefCase_ = 15;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 15:
           break;
         }
@@ -942,10 +948,12 @@ public final class GetUgcBriefInfoRspOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (briefCase_) {
         default:
-          clearBriefHasBits(); // fall through
+          clearBriefHasBits();
+        // fall through
         case 0:
           briefCase_ = 15;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 15:
           break;
         }

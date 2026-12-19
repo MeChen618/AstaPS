@@ -1252,10 +1252,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 11:
           break;
         }
@@ -1282,10 +1284,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         detail_ = input.readUInt32();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 11:
           break;
         }
@@ -1317,10 +1321,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 12:
           break;
         }
@@ -1347,10 +1353,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         detail_ = input.readUInt32();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 12:
           break;
         }
@@ -1397,10 +1405,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 13:
           break;
         }
@@ -1436,10 +1446,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 13:
           break;
         }
@@ -1505,10 +1517,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 13:
           break;
         }
@@ -1524,10 +1538,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 13:
           break;
         }
@@ -1574,10 +1590,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 14:
           break;
         }
@@ -1613,10 +1631,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 14:
           break;
         }
@@ -1682,10 +1702,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 14:
           break;
         }
@@ -1701,10 +1723,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 14:
           break;
         }
@@ -1751,10 +1775,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 15:
           break;
         }
@@ -1790,10 +1816,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 15:
           break;
         }
@@ -1859,10 +1887,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 15:
           break;
         }
@@ -1878,10 +1908,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 15:
           break;
         }
@@ -1928,10 +1960,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 16;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 16:
           break;
         }
@@ -1967,10 +2001,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 16;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 16:
           break;
         }
@@ -2036,10 +2072,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 16;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 16:
           break;
         }
@@ -2055,10 +2093,12 @@ public final class BeyondComponentEditOperationOuterClass extends com.google.pro
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 16;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 16:
           break;
         }

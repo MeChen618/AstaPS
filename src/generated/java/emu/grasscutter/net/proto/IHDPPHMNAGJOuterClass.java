@@ -791,10 +791,12 @@ public final class IHDPPHMNAGJOuterClass extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 919;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 919:
           break;
         }
@@ -830,10 +832,12 @@ public final class IHDPPHMNAGJOuterClass extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 919;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 919:
           break;
         }
@@ -899,10 +903,12 @@ public final class IHDPPHMNAGJOuterClass extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 919;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 919:
           break;
         }
@@ -918,10 +924,12 @@ public final class IHDPPHMNAGJOuterClass extends com.google.protobuf.GeneratedFi
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 919;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 919:
           break;
         }
@@ -968,10 +976,12 @@ public final class IHDPPHMNAGJOuterClass extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2027;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 2027:
           break;
         }
@@ -1007,10 +1017,12 @@ public final class IHDPPHMNAGJOuterClass extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2027;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 2027:
           break;
         }
@@ -1076,10 +1088,12 @@ public final class IHDPPHMNAGJOuterClass extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2027;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 2027:
           break;
         }
@@ -1095,10 +1109,12 @@ public final class IHDPPHMNAGJOuterClass extends com.google.protobuf.GeneratedFi
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2027;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 2027:
           break;
         }

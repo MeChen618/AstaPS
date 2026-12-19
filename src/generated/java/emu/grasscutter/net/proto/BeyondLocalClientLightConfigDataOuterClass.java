@@ -1400,10 +1400,12 @@ public final class BeyondLocalClientLightConfigDataOuterClass extends com.google
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 51;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 51:
           break;
         }
@@ -1439,10 +1441,12 @@ public final class BeyondLocalClientLightConfigDataOuterClass extends com.google
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 51;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 51:
           break;
         }
@@ -1508,10 +1512,12 @@ public final class BeyondLocalClientLightConfigDataOuterClass extends com.google
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 51;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 51:
           break;
         }
@@ -1527,10 +1533,12 @@ public final class BeyondLocalClientLightConfigDataOuterClass extends com.google
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 51;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 51:
           break;
         }
@@ -1577,10 +1585,12 @@ public final class BeyondLocalClientLightConfigDataOuterClass extends com.google
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 52;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 52:
           break;
         }
@@ -1616,10 +1626,12 @@ public final class BeyondLocalClientLightConfigDataOuterClass extends com.google
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 52;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 52:
           break;
         }
@@ -1685,10 +1697,12 @@ public final class BeyondLocalClientLightConfigDataOuterClass extends com.google
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 52;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 52:
           break;
         }
@@ -1704,10 +1718,12 @@ public final class BeyondLocalClientLightConfigDataOuterClass extends com.google
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 52;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 52:
           break;
         }

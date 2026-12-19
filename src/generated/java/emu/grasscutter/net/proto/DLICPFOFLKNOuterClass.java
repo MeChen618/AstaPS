@@ -529,10 +529,12 @@ public final class DLICPFOFLKNOuterClass extends com.google.protobuf.GeneratedFi
           case RAW_STR: {
             switch (detailCase_) {
             default:
-              clearDetailHasBits(); // fall through
+              clearDetailHasBits();
+            // fall through
             case 0:
               detailCase_ = 1;
-              bitField0_ |= 0x00000001; // fall through
+              bitField0_ |= 0x00000001;
+            // fall through
             case 1:
               break;
             }
@@ -677,10 +679,12 @@ public final class DLICPFOFLKNOuterClass extends com.google.protobuf.GeneratedFi
         java.util.Objects.requireNonNull(value);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 1:
           break;
         }
@@ -712,10 +716,12 @@ public final class DLICPFOFLKNOuterClass extends com.google.protobuf.GeneratedFi
         checkByteStringIsUtf8(value);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 1:
           break;
         }
@@ -728,10 +734,12 @@ public final class DLICPFOFLKNOuterClass extends com.google.protobuf.GeneratedFi
           throws java.io.IOException {
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 1:
           break;
         }
@@ -779,10 +787,12 @@ public final class DLICPFOFLKNOuterClass extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 2:
           break;
         }
@@ -818,10 +828,12 @@ public final class DLICPFOFLKNOuterClass extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 2:
           break;
         }
@@ -887,10 +899,12 @@ public final class DLICPFOFLKNOuterClass extends com.google.protobuf.GeneratedFi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 2:
           break;
         }
@@ -906,10 +920,12 @@ public final class DLICPFOFLKNOuterClass extends com.google.protobuf.GeneratedFi
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 2:
           break;
         }

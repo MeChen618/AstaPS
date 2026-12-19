@@ -845,10 +845,12 @@ public final class DungeonCandidateTeamAvatarOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 146;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 146:
           break;
         }
@@ -884,10 +886,12 @@ public final class DungeonCandidateTeamAvatarOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 146;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 146:
           break;
         }
@@ -953,10 +957,12 @@ public final class DungeonCandidateTeamAvatarOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 146;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 146:
           break;
         }
@@ -972,10 +978,12 @@ public final class DungeonCandidateTeamAvatarOuterClass extends com.google.proto
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 146;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 146:
           break;
         }

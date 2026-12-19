@@ -1326,10 +1326,12 @@ public final class BeyondClientLightConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 51;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 51:
           break;
         }
@@ -1365,10 +1367,12 @@ public final class BeyondClientLightConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 51;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 51:
           break;
         }
@@ -1434,10 +1438,12 @@ public final class BeyondClientLightConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 51;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 51:
           break;
         }
@@ -1453,10 +1459,12 @@ public final class BeyondClientLightConfigOuterClass extends com.google.protobuf
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 51;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 51:
           break;
         }
@@ -1503,10 +1511,12 @@ public final class BeyondClientLightConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 52;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 52:
           break;
         }
@@ -1542,10 +1552,12 @@ public final class BeyondClientLightConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 52;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 52:
           break;
         }
@@ -1611,10 +1623,12 @@ public final class BeyondClientLightConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 52;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 52:
           break;
         }
@@ -1630,10 +1644,12 @@ public final class BeyondClientLightConfigOuterClass extends com.google.protobuf
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 52;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 52:
           break;
         }

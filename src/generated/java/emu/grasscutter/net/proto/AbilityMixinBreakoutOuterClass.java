@@ -1089,10 +1089,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 1:
           break;
         }
@@ -1128,10 +1130,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 1:
           break;
         }
@@ -1197,10 +1201,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 1:
           break;
         }
@@ -1216,10 +1222,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 1:
           break;
         }
@@ -1266,10 +1274,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 6:
           break;
         }
@@ -1305,10 +1315,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 6:
           break;
         }
@@ -1374,10 +1386,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 6:
           break;
         }
@@ -1393,10 +1407,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 6:
           break;
         }
@@ -1443,10 +1459,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 8;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 8:
           break;
         }
@@ -1482,10 +1500,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 8;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 8:
           break;
         }
@@ -1551,10 +1571,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 8;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 8:
           break;
         }
@@ -1570,10 +1592,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 8;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 8:
           break;
         }
@@ -1620,10 +1644,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 11:
           break;
         }
@@ -1659,10 +1685,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 11:
           break;
         }
@@ -1728,10 +1756,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 11:
           break;
         }
@@ -1747,10 +1777,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 11:
           break;
         }
@@ -1797,10 +1829,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 13:
           break;
         }
@@ -1836,10 +1870,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 13:
           break;
         }
@@ -1905,10 +1941,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 13:
           break;
         }
@@ -1924,10 +1962,12 @@ public final class AbilityMixinBreakoutOuterClass extends com.google.protobuf.Ge
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 13:
           break;
         }

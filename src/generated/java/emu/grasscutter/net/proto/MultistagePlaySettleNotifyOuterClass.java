@@ -887,10 +887,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1077;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 1077:
           break;
         }
@@ -926,10 +928,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1077;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 1077:
           break;
         }
@@ -995,10 +999,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1077;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 1077:
           break;
         }
@@ -1014,10 +1020,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1077;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 1077:
           break;
         }
@@ -1064,10 +1072,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1124;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 1124:
           break;
         }
@@ -1103,10 +1113,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1124;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 1124:
           break;
         }
@@ -1172,10 +1184,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1124;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 1124:
           break;
         }
@@ -1191,10 +1205,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1124;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 1124:
           break;
         }
@@ -1241,10 +1257,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1653;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 1653:
           break;
         }
@@ -1280,10 +1298,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1653;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 1653:
           break;
         }
@@ -1349,10 +1369,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1653;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 1653:
           break;
         }
@@ -1368,10 +1390,12 @@ public final class MultistagePlaySettleNotifyOuterClass extends com.google.proto
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1653;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 1653:
           break;
         }

@@ -1580,10 +1580,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
 
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fall through
+          clearEntityHasBits();
+        // fall through
         case 0:
           entityCase_ = 1;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 1:
           break;
         }
@@ -1610,10 +1612,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
         entity_ = input.readUInt32();
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fall through
+          clearEntityHasBits();
+        // fall through
         case 0:
           entityCase_ = 1;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 1:
           break;
         }
@@ -1645,10 +1649,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
 
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fall through
+          clearEntityHasBits();
+        // fall through
         case 0:
           entityCase_ = 2;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 2:
           break;
         }
@@ -1675,10 +1681,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
         entity_ = input.readUInt32();
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fall through
+          clearEntityHasBits();
+        // fall through
         case 0:
           entityCase_ = 2;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 2:
           break;
         }
@@ -1710,10 +1718,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
 
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fall through
+          clearEntityHasBits();
+        // fall through
         case 0:
           entityCase_ = 3;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 3:
           break;
         }
@@ -1740,10 +1750,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
         entity_ = input.readUInt32();
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fall through
+          clearEntityHasBits();
+        // fall through
         case 0:
           entityCase_ = 3;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 3:
           break;
         }
@@ -1775,10 +1787,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
 
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fall through
+          clearEntityHasBits();
+        // fall through
         case 0:
           entityCase_ = 4;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 4:
           break;
         }
@@ -1805,10 +1819,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
         entity_ = input.readUInt32();
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fall through
+          clearEntityHasBits();
+        // fall through
         case 0:
           entityCase_ = 4;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 4:
           break;
         }
@@ -1855,10 +1871,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (entityCreateInfoCase_) {
         default:
-          clearEntityCreateInfoHasBits(); // fall through
+          clearEntityCreateInfoHasBits();
+        // fall through
         case 0:
           entityCreateInfoCase_ = 13;
-          bitField0_ |= 0x00000400; // fall through
+          bitField0_ |= 0x00000400;
+        // fall through
         case 13:
           break;
         }
@@ -1894,10 +1912,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (entityCreateInfoCase_) {
         default:
-          clearEntityCreateInfoHasBits(); // fall through
+          clearEntityCreateInfoHasBits();
+        // fall through
         case 0:
           entityCreateInfoCase_ = 13;
-          bitField0_ |= 0x00000400; // fall through
+          bitField0_ |= 0x00000400;
+        // fall through
         case 13:
           break;
         }
@@ -1963,10 +1983,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (entityCreateInfoCase_) {
         default:
-          clearEntityCreateInfoHasBits(); // fall through
+          clearEntityCreateInfoHasBits();
+        // fall through
         case 0:
           entityCreateInfoCase_ = 13;
-          bitField0_ |= 0x00000400; // fall through
+          bitField0_ |= 0x00000400;
+        // fall through
         case 13:
           break;
         }
@@ -1982,10 +2004,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (entityCreateInfoCase_) {
         default:
-          clearEntityCreateInfoHasBits(); // fall through
+          clearEntityCreateInfoHasBits();
+        // fall through
         case 0:
           entityCreateInfoCase_ = 13;
-          bitField0_ |= 0x00000400; // fall through
+          bitField0_ |= 0x00000400;
+        // fall through
         case 13:
           break;
         }

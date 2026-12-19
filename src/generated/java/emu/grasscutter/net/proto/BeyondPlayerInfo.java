@@ -838,10 +838,12 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 11:
           break;
         }
@@ -877,10 +879,12 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 11:
           break;
         }
@@ -946,10 +950,12 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 11:
           break;
         }
@@ -965,10 +971,12 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 11:
           break;
         }

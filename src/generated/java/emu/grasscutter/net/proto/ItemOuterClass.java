@@ -1147,10 +1147,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 5:
           break;
         }
@@ -1186,10 +1188,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 5:
           break;
         }
@@ -1255,10 +1259,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 5:
           break;
         }
@@ -1274,10 +1280,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 5:
           break;
         }
@@ -1324,10 +1332,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 6:
           break;
         }
@@ -1363,10 +1373,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 6:
           break;
         }
@@ -1432,10 +1444,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 6:
           break;
         }
@@ -1451,10 +1465,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 6:
           break;
         }
@@ -1501,10 +1517,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 7;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 7:
           break;
         }
@@ -1540,10 +1558,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 7;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 7:
           break;
         }
@@ -1609,10 +1629,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 7;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 7:
           break;
         }
@@ -1628,10 +1650,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 7;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 7:
           break;
         }
@@ -1678,10 +1702,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 8;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 8:
           break;
         }
@@ -1717,10 +1743,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 8;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 8:
           break;
         }
@@ -1786,10 +1814,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 8;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 8:
           break;
         }
@@ -1805,10 +1835,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 8;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 8:
           break;
         }
@@ -1855,10 +1887,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 9:
           break;
         }
@@ -1894,10 +1928,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 9:
           break;
         }
@@ -1963,10 +1999,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 9:
           break;
         }
@@ -1982,10 +2020,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 9:
           break;
         }
@@ -2032,10 +2072,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 10:
           break;
         }
@@ -2071,10 +2113,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 10:
           break;
         }
@@ -2140,10 +2184,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 10:
           break;
         }
@@ -2159,10 +2205,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 10:
           break;
         }

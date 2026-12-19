@@ -1008,10 +1008,12 @@ public final class UgcGadget extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 6:
           break;
         }
@@ -1047,10 +1049,12 @@ public final class UgcGadget extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 6:
           break;
         }
@@ -1116,10 +1120,12 @@ public final class UgcGadget extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 6:
           break;
         }
@@ -1135,10 +1141,12 @@ public final class UgcGadget extends com.google.protobuf.GeneratedFile {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 6:
           break;
         }
@@ -1185,10 +1193,12 @@ public final class UgcGadget extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 14:
           break;
         }
@@ -1224,10 +1234,12 @@ public final class UgcGadget extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 14:
           break;
         }
@@ -1293,10 +1305,12 @@ public final class UgcGadget extends com.google.protobuf.GeneratedFile {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 14:
           break;
         }
@@ -1312,10 +1326,12 @@ public final class UgcGadget extends com.google.protobuf.GeneratedFile {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 14:
           break;
         }

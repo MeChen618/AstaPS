@@ -1036,10 +1036,12 @@ public final class ActivityClientPlayStartRsp extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 185;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 185:
           break;
         }
@@ -1075,10 +1077,12 @@ public final class ActivityClientPlayStartRsp extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 185;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 185:
           break;
         }
@@ -1144,10 +1148,12 @@ public final class ActivityClientPlayStartRsp extends com.google.protobuf.Genera
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 185;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 185:
           break;
         }
@@ -1163,10 +1169,12 @@ public final class ActivityClientPlayStartRsp extends com.google.protobuf.Genera
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 185;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 185:
           break;
         }

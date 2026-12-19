@@ -644,10 +644,12 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
         }
         switch (rewardTagCase_) {
         default:
-          clearRewardTagHasBits(); // fall through
+          clearRewardTagHasBits();
+        // fall through
         case 0:
           rewardTagCase_ = 10;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 10:
           break;
         }
@@ -683,10 +685,12 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
         }
         switch (rewardTagCase_) {
         default:
-          clearRewardTagHasBits(); // fall through
+          clearRewardTagHasBits();
+        // fall through
         case 0:
           rewardTagCase_ = 10;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 10:
           break;
         }
@@ -752,10 +756,12 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
         }
         switch (rewardTagCase_) {
         default:
-          clearRewardTagHasBits(); // fall through
+          clearRewardTagHasBits();
+        // fall through
         case 0:
           rewardTagCase_ = 10;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 10:
           break;
         }
@@ -771,10 +777,12 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
             extensionRegistry);
         switch (rewardTagCase_) {
         default:
-          clearRewardTagHasBits(); // fall through
+          clearRewardTagHasBits();
+        // fall through
         case 0:
           rewardTagCase_ = 10;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 10:
           break;
         }
@@ -821,10 +829,12 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
         }
         switch (rewardTagCase_) {
         default:
-          clearRewardTagHasBits(); // fall through
+          clearRewardTagHasBits();
+        // fall through
         case 0:
           rewardTagCase_ = 15;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 15:
           break;
         }
@@ -860,10 +870,12 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
         }
         switch (rewardTagCase_) {
         default:
-          clearRewardTagHasBits(); // fall through
+          clearRewardTagHasBits();
+        // fall through
         case 0:
           rewardTagCase_ = 15;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 15:
           break;
         }
@@ -929,10 +941,12 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
         }
         switch (rewardTagCase_) {
         default:
-          clearRewardTagHasBits(); // fall through
+          clearRewardTagHasBits();
+        // fall through
         case 0:
           rewardTagCase_ = 15;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 15:
           break;
         }
@@ -948,10 +962,12 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
             extensionRegistry);
         switch (rewardTagCase_) {
         default:
-          clearRewardTagHasBits(); // fall through
+          clearRewardTagHasBits();
+        // fall through
         case 0:
           rewardTagCase_ = 15;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 15:
           break;
         }

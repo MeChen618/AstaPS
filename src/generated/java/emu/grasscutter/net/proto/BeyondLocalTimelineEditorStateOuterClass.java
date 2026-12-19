@@ -1001,10 +1001,12 @@ public final class BeyondLocalTimelineEditorStateOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 11:
           break;
         }
@@ -1040,10 +1042,12 @@ public final class BeyondLocalTimelineEditorStateOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 11:
           break;
         }
@@ -1109,10 +1113,12 @@ public final class BeyondLocalTimelineEditorStateOuterClass extends com.google.p
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 11:
           break;
         }
@@ -1128,10 +1134,12 @@ public final class BeyondLocalTimelineEditorStateOuterClass extends com.google.p
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 11:
           break;
         }

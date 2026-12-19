@@ -823,10 +823,12 @@ public final class InstructionPinTagConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 100;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 100:
           break;
         }
@@ -862,10 +864,12 @@ public final class InstructionPinTagConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 100;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 100:
           break;
         }
@@ -931,10 +935,12 @@ public final class InstructionPinTagConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 100;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 100:
           break;
         }
@@ -950,10 +956,12 @@ public final class InstructionPinTagConfigOuterClass extends com.google.protobuf
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 100;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 100:
           break;
         }
@@ -1000,10 +1008,12 @@ public final class InstructionPinTagConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 101;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 101:
           break;
         }
@@ -1039,10 +1049,12 @@ public final class InstructionPinTagConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 101;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 101:
           break;
         }
@@ -1108,10 +1120,12 @@ public final class InstructionPinTagConfigOuterClass extends com.google.protobuf
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 101;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 101:
           break;
         }
@@ -1127,10 +1141,12 @@ public final class InstructionPinTagConfigOuterClass extends com.google.protobuf
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 101;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 101:
           break;
         }

@@ -3843,10 +3843,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 117;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 117:
           break;
         }
@@ -3882,10 +3884,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 117;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 117:
           break;
         }
@@ -3951,10 +3955,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 117;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 117:
           break;
         }
@@ -3970,10 +3976,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 117;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 117:
           break;
         }
@@ -4020,10 +4028,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 130;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 130:
           break;
         }
@@ -4059,10 +4069,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 130;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 130:
           break;
         }
@@ -4128,10 +4140,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 130;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 130:
           break;
         }
@@ -4147,10 +4161,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 130;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 130:
           break;
         }
@@ -4197,10 +4213,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 213;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 213:
           break;
         }
@@ -4236,10 +4254,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 213;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 213:
           break;
         }
@@ -4305,10 +4325,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 213;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 213:
           break;
         }
@@ -4324,10 +4346,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 213;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 213:
           break;
         }
@@ -4374,10 +4398,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 312;
-          bitField0_ |= 0x00000400; // fall through
+          bitField0_ |= 0x00000400;
+        // fall through
         case 312:
           break;
         }
@@ -4413,10 +4439,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 312;
-          bitField0_ |= 0x00000400; // fall through
+          bitField0_ |= 0x00000400;
+        // fall through
         case 312:
           break;
         }
@@ -4482,10 +4510,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 312;
-          bitField0_ |= 0x00000400; // fall through
+          bitField0_ |= 0x00000400;
+        // fall through
         case 312:
           break;
         }
@@ -4501,10 +4531,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 312;
-          bitField0_ |= 0x00000400; // fall through
+          bitField0_ |= 0x00000400;
+        // fall through
         case 312:
           break;
         }
@@ -4551,10 +4583,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 426;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 426:
           break;
         }
@@ -4590,10 +4624,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 426;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 426:
           break;
         }
@@ -4659,10 +4695,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 426;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 426:
           break;
         }
@@ -4678,10 +4716,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 426;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 426:
           break;
         }
@@ -4728,10 +4768,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 448;
-          bitField0_ |= 0x00001000; // fall through
+          bitField0_ |= 0x00001000;
+        // fall through
         case 448:
           break;
         }
@@ -4767,10 +4809,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 448;
-          bitField0_ |= 0x00001000; // fall through
+          bitField0_ |= 0x00001000;
+        // fall through
         case 448:
           break;
         }
@@ -4836,10 +4880,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 448;
-          bitField0_ |= 0x00001000; // fall through
+          bitField0_ |= 0x00001000;
+        // fall through
         case 448:
           break;
         }
@@ -4855,10 +4901,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 448;
-          bitField0_ |= 0x00001000; // fall through
+          bitField0_ |= 0x00001000;
+        // fall through
         case 448:
           break;
         }
@@ -4905,10 +4953,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 476;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 476:
           break;
         }
@@ -4944,10 +4994,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 476;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 476:
           break;
         }
@@ -5013,10 +5065,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 476;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 476:
           break;
         }
@@ -5032,10 +5086,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 476;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 476:
           break;
         }
@@ -5082,10 +5138,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 493;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 493:
           break;
         }
@@ -5121,10 +5179,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 493;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 493:
           break;
         }
@@ -5190,10 +5250,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 493;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 493:
           break;
         }
@@ -5209,10 +5271,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 493;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 493:
           break;
         }
@@ -5259,10 +5323,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 501;
-          bitField0_ |= 0x00008000; // fall through
+          bitField0_ |= 0x00008000;
+        // fall through
         case 501:
           break;
         }
@@ -5298,10 +5364,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 501;
-          bitField0_ |= 0x00008000; // fall through
+          bitField0_ |= 0x00008000;
+        // fall through
         case 501:
           break;
         }
@@ -5367,10 +5435,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 501;
-          bitField0_ |= 0x00008000; // fall through
+          bitField0_ |= 0x00008000;
+        // fall through
         case 501:
           break;
         }
@@ -5386,10 +5456,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 501;
-          bitField0_ |= 0x00008000; // fall through
+          bitField0_ |= 0x00008000;
+        // fall through
         case 501:
           break;
         }
@@ -5436,10 +5508,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 552;
-          bitField0_ |= 0x00010000; // fall through
+          bitField0_ |= 0x00010000;
+        // fall through
         case 552:
           break;
         }
@@ -5475,10 +5549,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 552;
-          bitField0_ |= 0x00010000; // fall through
+          bitField0_ |= 0x00010000;
+        // fall through
         case 552:
           break;
         }
@@ -5544,10 +5620,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 552;
-          bitField0_ |= 0x00010000; // fall through
+          bitField0_ |= 0x00010000;
+        // fall through
         case 552:
           break;
         }
@@ -5563,10 +5641,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 552;
-          bitField0_ |= 0x00010000; // fall through
+          bitField0_ |= 0x00010000;
+        // fall through
         case 552:
           break;
         }
@@ -5613,10 +5693,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 669;
-          bitField0_ |= 0x00020000; // fall through
+          bitField0_ |= 0x00020000;
+        // fall through
         case 669:
           break;
         }
@@ -5652,10 +5734,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 669;
-          bitField0_ |= 0x00020000; // fall through
+          bitField0_ |= 0x00020000;
+        // fall through
         case 669:
           break;
         }
@@ -5721,10 +5805,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 669;
-          bitField0_ |= 0x00020000; // fall through
+          bitField0_ |= 0x00020000;
+        // fall through
         case 669:
           break;
         }
@@ -5740,10 +5826,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 669;
-          bitField0_ |= 0x00020000; // fall through
+          bitField0_ |= 0x00020000;
+        // fall through
         case 669:
           break;
         }
@@ -5790,10 +5878,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 752;
-          bitField0_ |= 0x00040000; // fall through
+          bitField0_ |= 0x00040000;
+        // fall through
         case 752:
           break;
         }
@@ -5829,10 +5919,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 752;
-          bitField0_ |= 0x00040000; // fall through
+          bitField0_ |= 0x00040000;
+        // fall through
         case 752:
           break;
         }
@@ -5898,10 +5990,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 752;
-          bitField0_ |= 0x00040000; // fall through
+          bitField0_ |= 0x00040000;
+        // fall through
         case 752:
           break;
         }
@@ -5917,10 +6011,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 752;
-          bitField0_ |= 0x00040000; // fall through
+          bitField0_ |= 0x00040000;
+        // fall through
         case 752:
           break;
         }
@@ -5967,10 +6063,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 806;
-          bitField0_ |= 0x00080000; // fall through
+          bitField0_ |= 0x00080000;
+        // fall through
         case 806:
           break;
         }
@@ -6006,10 +6104,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 806;
-          bitField0_ |= 0x00080000; // fall through
+          bitField0_ |= 0x00080000;
+        // fall through
         case 806:
           break;
         }
@@ -6075,10 +6175,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 806;
-          bitField0_ |= 0x00080000; // fall through
+          bitField0_ |= 0x00080000;
+        // fall through
         case 806:
           break;
         }
@@ -6094,10 +6196,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 806;
-          bitField0_ |= 0x00080000; // fall through
+          bitField0_ |= 0x00080000;
+        // fall through
         case 806:
           break;
         }
@@ -6144,10 +6248,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 807;
-          bitField0_ |= 0x00100000; // fall through
+          bitField0_ |= 0x00100000;
+        // fall through
         case 807:
           break;
         }
@@ -6183,10 +6289,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 807;
-          bitField0_ |= 0x00100000; // fall through
+          bitField0_ |= 0x00100000;
+        // fall through
         case 807:
           break;
         }
@@ -6252,10 +6360,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 807;
-          bitField0_ |= 0x00100000; // fall through
+          bitField0_ |= 0x00100000;
+        // fall through
         case 807:
           break;
         }
@@ -6271,10 +6381,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 807;
-          bitField0_ |= 0x00100000; // fall through
+          bitField0_ |= 0x00100000;
+        // fall through
         case 807:
           break;
         }
@@ -6321,10 +6433,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 902;
-          bitField0_ |= 0x00200000; // fall through
+          bitField0_ |= 0x00200000;
+        // fall through
         case 902:
           break;
         }
@@ -6360,10 +6474,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 902;
-          bitField0_ |= 0x00200000; // fall through
+          bitField0_ |= 0x00200000;
+        // fall through
         case 902:
           break;
         }
@@ -6429,10 +6545,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 902;
-          bitField0_ |= 0x00200000; // fall through
+          bitField0_ |= 0x00200000;
+        // fall through
         case 902:
           break;
         }
@@ -6448,10 +6566,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 902;
-          bitField0_ |= 0x00200000; // fall through
+          bitField0_ |= 0x00200000;
+        // fall through
         case 902:
           break;
         }
@@ -6498,10 +6618,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 912;
-          bitField0_ |= 0x00400000; // fall through
+          bitField0_ |= 0x00400000;
+        // fall through
         case 912:
           break;
         }
@@ -6537,10 +6659,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 912;
-          bitField0_ |= 0x00400000; // fall through
+          bitField0_ |= 0x00400000;
+        // fall through
         case 912:
           break;
         }
@@ -6606,10 +6730,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 912;
-          bitField0_ |= 0x00400000; // fall through
+          bitField0_ |= 0x00400000;
+        // fall through
         case 912:
           break;
         }
@@ -6625,10 +6751,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 912;
-          bitField0_ |= 0x00400000; // fall through
+          bitField0_ |= 0x00400000;
+        // fall through
         case 912:
           break;
         }
@@ -6675,10 +6803,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 948;
-          bitField0_ |= 0x00800000; // fall through
+          bitField0_ |= 0x00800000;
+        // fall through
         case 948:
           break;
         }
@@ -6714,10 +6844,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 948;
-          bitField0_ |= 0x00800000; // fall through
+          bitField0_ |= 0x00800000;
+        // fall through
         case 948:
           break;
         }
@@ -6783,10 +6915,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 948;
-          bitField0_ |= 0x00800000; // fall through
+          bitField0_ |= 0x00800000;
+        // fall through
         case 948:
           break;
         }
@@ -6802,10 +6936,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 948;
-          bitField0_ |= 0x00800000; // fall through
+          bitField0_ |= 0x00800000;
+        // fall through
         case 948:
           break;
         }
@@ -6852,10 +6988,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 964;
-          bitField0_ |= 0x01000000; // fall through
+          bitField0_ |= 0x01000000;
+        // fall through
         case 964:
           break;
         }
@@ -6891,10 +7029,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 964;
-          bitField0_ |= 0x01000000; // fall through
+          bitField0_ |= 0x01000000;
+        // fall through
         case 964:
           break;
         }
@@ -6960,10 +7100,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 964;
-          bitField0_ |= 0x01000000; // fall through
+          bitField0_ |= 0x01000000;
+        // fall through
         case 964:
           break;
         }
@@ -6979,10 +7121,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 964;
-          bitField0_ |= 0x01000000; // fall through
+          bitField0_ |= 0x01000000;
+        // fall through
         case 964:
           break;
         }
@@ -7029,10 +7173,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1010;
-          bitField0_ |= 0x02000000; // fall through
+          bitField0_ |= 0x02000000;
+        // fall through
         case 1010:
           break;
         }
@@ -7068,10 +7214,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1010;
-          bitField0_ |= 0x02000000; // fall through
+          bitField0_ |= 0x02000000;
+        // fall through
         case 1010:
           break;
         }
@@ -7137,10 +7285,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1010;
-          bitField0_ |= 0x02000000; // fall through
+          bitField0_ |= 0x02000000;
+        // fall through
         case 1010:
           break;
         }
@@ -7156,10 +7306,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1010;
-          bitField0_ |= 0x02000000; // fall through
+          bitField0_ |= 0x02000000;
+        // fall through
         case 1010:
           break;
         }
@@ -7206,10 +7358,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1099;
-          bitField0_ |= 0x04000000; // fall through
+          bitField0_ |= 0x04000000;
+        // fall through
         case 1099:
           break;
         }
@@ -7245,10 +7399,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1099;
-          bitField0_ |= 0x04000000; // fall through
+          bitField0_ |= 0x04000000;
+        // fall through
         case 1099:
           break;
         }
@@ -7314,10 +7470,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1099;
-          bitField0_ |= 0x04000000; // fall through
+          bitField0_ |= 0x04000000;
+        // fall through
         case 1099:
           break;
         }
@@ -7333,10 +7491,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1099;
-          bitField0_ |= 0x04000000; // fall through
+          bitField0_ |= 0x04000000;
+        // fall through
         case 1099:
           break;
         }
@@ -7383,10 +7543,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1152;
-          bitField0_ |= 0x08000000; // fall through
+          bitField0_ |= 0x08000000;
+        // fall through
         case 1152:
           break;
         }
@@ -7422,10 +7584,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1152;
-          bitField0_ |= 0x08000000; // fall through
+          bitField0_ |= 0x08000000;
+        // fall through
         case 1152:
           break;
         }
@@ -7491,10 +7655,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1152;
-          bitField0_ |= 0x08000000; // fall through
+          bitField0_ |= 0x08000000;
+        // fall through
         case 1152:
           break;
         }
@@ -7510,10 +7676,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1152;
-          bitField0_ |= 0x08000000; // fall through
+          bitField0_ |= 0x08000000;
+        // fall through
         case 1152:
           break;
         }
@@ -7560,10 +7728,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1159;
-          bitField0_ |= 0x10000000; // fall through
+          bitField0_ |= 0x10000000;
+        // fall through
         case 1159:
           break;
         }
@@ -7599,10 +7769,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1159;
-          bitField0_ |= 0x10000000; // fall through
+          bitField0_ |= 0x10000000;
+        // fall through
         case 1159:
           break;
         }
@@ -7668,10 +7840,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1159;
-          bitField0_ |= 0x10000000; // fall through
+          bitField0_ |= 0x10000000;
+        // fall through
         case 1159:
           break;
         }
@@ -7687,10 +7861,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1159;
-          bitField0_ |= 0x10000000; // fall through
+          bitField0_ |= 0x10000000;
+        // fall through
         case 1159:
           break;
         }
@@ -7737,10 +7913,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1222;
-          bitField0_ |= 0x20000000; // fall through
+          bitField0_ |= 0x20000000;
+        // fall through
         case 1222:
           break;
         }
@@ -7776,10 +7954,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1222;
-          bitField0_ |= 0x20000000; // fall through
+          bitField0_ |= 0x20000000;
+        // fall through
         case 1222:
           break;
         }
@@ -7845,10 +8025,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1222;
-          bitField0_ |= 0x20000000; // fall through
+          bitField0_ |= 0x20000000;
+        // fall through
         case 1222:
           break;
         }
@@ -7864,10 +8046,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1222;
-          bitField0_ |= 0x20000000; // fall through
+          bitField0_ |= 0x20000000;
+        // fall through
         case 1222:
           break;
         }
@@ -7914,10 +8098,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1275;
-          bitField0_ |= 0x40000000; // fall through
+          bitField0_ |= 0x40000000;
+        // fall through
         case 1275:
           break;
         }
@@ -7953,10 +8139,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1275;
-          bitField0_ |= 0x40000000; // fall through
+          bitField0_ |= 0x40000000;
+        // fall through
         case 1275:
           break;
         }
@@ -8022,10 +8210,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1275;
-          bitField0_ |= 0x40000000; // fall through
+          bitField0_ |= 0x40000000;
+        // fall through
         case 1275:
           break;
         }
@@ -8041,10 +8231,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1275;
-          bitField0_ |= 0x40000000; // fall through
+          bitField0_ |= 0x40000000;
+        // fall through
         case 1275:
           break;
         }
@@ -8091,10 +8283,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1299;
-          bitField0_ |= 0x80000000; // fall through
+          bitField0_ |= 0x80000000;
+        // fall through
         case 1299:
           break;
         }
@@ -8130,10 +8324,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1299;
-          bitField0_ |= 0x80000000; // fall through
+          bitField0_ |= 0x80000000;
+        // fall through
         case 1299:
           break;
         }
@@ -8199,10 +8395,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1299;
-          bitField0_ |= 0x80000000; // fall through
+          bitField0_ |= 0x80000000;
+        // fall through
         case 1299:
           break;
         }
@@ -8218,10 +8416,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1299;
-          bitField0_ |= 0x80000000; // fall through
+          bitField0_ |= 0x80000000;
+        // fall through
         case 1299:
           break;
         }
@@ -8268,10 +8468,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1416;
-          bitField1_ |= 0x00000001; // fall through
+          bitField1_ |= 0x00000001;
+        // fall through
         case 1416:
           break;
         }
@@ -8307,10 +8509,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1416;
-          bitField1_ |= 0x00000001; // fall through
+          bitField1_ |= 0x00000001;
+        // fall through
         case 1416:
           break;
         }
@@ -8376,10 +8580,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1416;
-          bitField1_ |= 0x00000001; // fall through
+          bitField1_ |= 0x00000001;
+        // fall through
         case 1416:
           break;
         }
@@ -8395,10 +8601,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1416;
-          bitField1_ |= 0x00000001; // fall through
+          bitField1_ |= 0x00000001;
+        // fall through
         case 1416:
           break;
         }
@@ -8445,10 +8653,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1496;
-          bitField1_ |= 0x00000002; // fall through
+          bitField1_ |= 0x00000002;
+        // fall through
         case 1496:
           break;
         }
@@ -8484,10 +8694,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1496;
-          bitField1_ |= 0x00000002; // fall through
+          bitField1_ |= 0x00000002;
+        // fall through
         case 1496:
           break;
         }
@@ -8553,10 +8765,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1496;
-          bitField1_ |= 0x00000002; // fall through
+          bitField1_ |= 0x00000002;
+        // fall through
         case 1496:
           break;
         }
@@ -8572,10 +8786,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1496;
-          bitField1_ |= 0x00000002; // fall through
+          bitField1_ |= 0x00000002;
+        // fall through
         case 1496:
           break;
         }
@@ -8622,10 +8838,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1523;
-          bitField1_ |= 0x00000004; // fall through
+          bitField1_ |= 0x00000004;
+        // fall through
         case 1523:
           break;
         }
@@ -8661,10 +8879,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1523;
-          bitField1_ |= 0x00000004; // fall through
+          bitField1_ |= 0x00000004;
+        // fall through
         case 1523:
           break;
         }
@@ -8730,10 +8950,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1523;
-          bitField1_ |= 0x00000004; // fall through
+          bitField1_ |= 0x00000004;
+        // fall through
         case 1523:
           break;
         }
@@ -8749,10 +8971,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1523;
-          bitField1_ |= 0x00000004; // fall through
+          bitField1_ |= 0x00000004;
+        // fall through
         case 1523:
           break;
         }
@@ -8799,10 +9023,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1779;
-          bitField1_ |= 0x00000008; // fall through
+          bitField1_ |= 0x00000008;
+        // fall through
         case 1779:
           break;
         }
@@ -8838,10 +9064,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1779;
-          bitField1_ |= 0x00000008; // fall through
+          bitField1_ |= 0x00000008;
+        // fall through
         case 1779:
           break;
         }
@@ -8907,10 +9135,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1779;
-          bitField1_ |= 0x00000008; // fall through
+          bitField1_ |= 0x00000008;
+        // fall through
         case 1779:
           break;
         }
@@ -8926,10 +9156,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1779;
-          bitField1_ |= 0x00000008; // fall through
+          bitField1_ |= 0x00000008;
+        // fall through
         case 1779:
           break;
         }
@@ -8976,10 +9208,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1940;
-          bitField1_ |= 0x00000010; // fall through
+          bitField1_ |= 0x00000010;
+        // fall through
         case 1940:
           break;
         }
@@ -9015,10 +9249,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1940;
-          bitField1_ |= 0x00000010; // fall through
+          bitField1_ |= 0x00000010;
+        // fall through
         case 1940:
           break;
         }
@@ -9084,10 +9320,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1940;
-          bitField1_ |= 0x00000010; // fall through
+          bitField1_ |= 0x00000010;
+        // fall through
         case 1940:
           break;
         }
@@ -9103,10 +9341,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1940;
-          bitField1_ |= 0x00000010; // fall through
+          bitField1_ |= 0x00000010;
+        // fall through
         case 1940:
           break;
         }
@@ -9153,10 +9393,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2023;
-          bitField1_ |= 0x00000020; // fall through
+          bitField1_ |= 0x00000020;
+        // fall through
         case 2023:
           break;
         }
@@ -9192,10 +9434,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2023;
-          bitField1_ |= 0x00000020; // fall through
+          bitField1_ |= 0x00000020;
+        // fall through
         case 2023:
           break;
         }
@@ -9261,10 +9505,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2023;
-          bitField1_ |= 0x00000020; // fall through
+          bitField1_ |= 0x00000020;
+        // fall through
         case 2023:
           break;
         }
@@ -9280,10 +9526,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2023;
-          bitField1_ |= 0x00000020; // fall through
+          bitField1_ |= 0x00000020;
+        // fall through
         case 2023:
           break;
         }
@@ -9330,10 +9578,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2047;
-          bitField1_ |= 0x00000040; // fall through
+          bitField1_ |= 0x00000040;
+        // fall through
         case 2047:
           break;
         }
@@ -9369,10 +9619,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2047;
-          bitField1_ |= 0x00000040; // fall through
+          bitField1_ |= 0x00000040;
+        // fall through
         case 2047:
           break;
         }
@@ -9438,10 +9690,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2047;
-          bitField1_ |= 0x00000040; // fall through
+          bitField1_ |= 0x00000040;
+        // fall through
         case 2047:
           break;
         }
@@ -9457,10 +9711,12 @@ public final class MultistagePlayInfoOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2047;
-          bitField1_ |= 0x00000040; // fall through
+          bitField1_ |= 0x00000040;
+        // fall through
         case 2047:
           break;
         }

@@ -1080,10 +1080,12 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
         }
         switch (extraCase_) {
         default:
-          clearExtraHasBits(); // fall through
+          clearExtraHasBits();
+        // fall through
         case 0:
           extraCase_ = 6;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 6:
           break;
         }
@@ -1119,10 +1121,12 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
         }
         switch (extraCase_) {
         default:
-          clearExtraHasBits(); // fall through
+          clearExtraHasBits();
+        // fall through
         case 0:
           extraCase_ = 6;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 6:
           break;
         }
@@ -1188,10 +1192,12 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
         }
         switch (extraCase_) {
         default:
-          clearExtraHasBits(); // fall through
+          clearExtraHasBits();
+        // fall through
         case 0:
           extraCase_ = 6;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 6:
           break;
         }
@@ -1207,10 +1213,12 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
             extensionRegistry);
         switch (extraCase_) {
         default:
-          clearExtraHasBits(); // fall through
+          clearExtraHasBits();
+        // fall through
         case 0:
           extraCase_ = 6;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 6:
           break;
         }
@@ -1257,10 +1265,12 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
         }
         switch (extraCase_) {
         default:
-          clearExtraHasBits(); // fall through
+          clearExtraHasBits();
+        // fall through
         case 0:
           extraCase_ = 7;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 7:
           break;
         }
@@ -1296,10 +1306,12 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
         }
         switch (extraCase_) {
         default:
-          clearExtraHasBits(); // fall through
+          clearExtraHasBits();
+        // fall through
         case 0:
           extraCase_ = 7;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 7:
           break;
         }
@@ -1365,10 +1377,12 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
         }
         switch (extraCase_) {
         default:
-          clearExtraHasBits(); // fall through
+          clearExtraHasBits();
+        // fall through
         case 0:
           extraCase_ = 7;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 7:
           break;
         }
@@ -1384,10 +1398,12 @@ public final class HomeMarkPointFurnitureDataOuterClass extends com.google.proto
             extensionRegistry);
         switch (extraCase_) {
         default:
-          clearExtraHasBits(); // fall through
+          clearExtraHasBits();
+        // fall through
         case 0:
           extraCase_ = 7;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 7:
           break;
         }

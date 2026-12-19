@@ -18996,10 +18996,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x40000000; // fall through
+          bitField0_ |= 0x40000000;
+        // fall through
         case 2:
           break;
         }
@@ -19035,10 +19037,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x40000000; // fall through
+          bitField0_ |= 0x40000000;
+        // fall through
         case 2:
           break;
         }
@@ -19104,10 +19108,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x40000000; // fall through
+          bitField0_ |= 0x40000000;
+        // fall through
         case 2:
           break;
         }
@@ -19123,10 +19129,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2;
-          bitField0_ |= 0x40000000; // fall through
+          bitField0_ |= 0x40000000;
+        // fall through
         case 2:
           break;
         }
@@ -19173,10 +19181,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 8;
-          bitField0_ |= 0x80000000; // fall through
+          bitField0_ |= 0x80000000;
+        // fall through
         case 8:
           break;
         }
@@ -19212,10 +19222,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 8;
-          bitField0_ |= 0x80000000; // fall through
+          bitField0_ |= 0x80000000;
+        // fall through
         case 8:
           break;
         }
@@ -19281,10 +19293,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 8;
-          bitField0_ |= 0x80000000; // fall through
+          bitField0_ |= 0x80000000;
+        // fall through
         case 8:
           break;
         }
@@ -19300,10 +19314,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 8;
-          bitField0_ |= 0x80000000; // fall through
+          bitField0_ |= 0x80000000;
+        // fall through
         case 8:
           break;
         }
@@ -19350,10 +19366,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField1_ |= 0x00000001; // fall through
+          bitField1_ |= 0x00000001;
+        // fall through
         case 10:
           break;
         }
@@ -19389,10 +19407,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField1_ |= 0x00000001; // fall through
+          bitField1_ |= 0x00000001;
+        // fall through
         case 10:
           break;
         }
@@ -19458,10 +19478,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField1_ |= 0x00000001; // fall through
+          bitField1_ |= 0x00000001;
+        // fall through
         case 10:
           break;
         }
@@ -19477,10 +19499,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField1_ |= 0x00000001; // fall through
+          bitField1_ |= 0x00000001;
+        // fall through
         case 10:
           break;
         }
@@ -19527,10 +19551,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField1_ |= 0x00000002; // fall through
+          bitField1_ |= 0x00000002;
+        // fall through
         case 14:
           break;
         }
@@ -19566,10 +19592,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField1_ |= 0x00000002; // fall through
+          bitField1_ |= 0x00000002;
+        // fall through
         case 14:
           break;
         }
@@ -19635,10 +19663,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField1_ |= 0x00000002; // fall through
+          bitField1_ |= 0x00000002;
+        // fall through
         case 14:
           break;
         }
@@ -19654,10 +19684,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField1_ |= 0x00000002; // fall through
+          bitField1_ |= 0x00000002;
+        // fall through
         case 14:
           break;
         }
@@ -19704,10 +19736,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 20;
-          bitField1_ |= 0x00000004; // fall through
+          bitField1_ |= 0x00000004;
+        // fall through
         case 20:
           break;
         }
@@ -19743,10 +19777,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 20;
-          bitField1_ |= 0x00000004; // fall through
+          bitField1_ |= 0x00000004;
+        // fall through
         case 20:
           break;
         }
@@ -19812,10 +19848,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 20;
-          bitField1_ |= 0x00000004; // fall through
+          bitField1_ |= 0x00000004;
+        // fall through
         case 20:
           break;
         }
@@ -19831,10 +19869,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 20;
-          bitField1_ |= 0x00000004; // fall through
+          bitField1_ |= 0x00000004;
+        // fall through
         case 20:
           break;
         }
@@ -19881,10 +19921,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 22;
-          bitField1_ |= 0x00000008; // fall through
+          bitField1_ |= 0x00000008;
+        // fall through
         case 22:
           break;
         }
@@ -19920,10 +19962,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 22;
-          bitField1_ |= 0x00000008; // fall through
+          bitField1_ |= 0x00000008;
+        // fall through
         case 22:
           break;
         }
@@ -19989,10 +20033,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 22;
-          bitField1_ |= 0x00000008; // fall through
+          bitField1_ |= 0x00000008;
+        // fall through
         case 22:
           break;
         }
@@ -20008,10 +20054,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 22;
-          bitField1_ |= 0x00000008; // fall through
+          bitField1_ |= 0x00000008;
+        // fall through
         case 22:
           break;
         }
@@ -20058,10 +20106,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 24;
-          bitField1_ |= 0x00000010; // fall through
+          bitField1_ |= 0x00000010;
+        // fall through
         case 24:
           break;
         }
@@ -20097,10 +20147,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 24;
-          bitField1_ |= 0x00000010; // fall through
+          bitField1_ |= 0x00000010;
+        // fall through
         case 24:
           break;
         }
@@ -20166,10 +20218,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 24;
-          bitField1_ |= 0x00000010; // fall through
+          bitField1_ |= 0x00000010;
+        // fall through
         case 24:
           break;
         }
@@ -20185,10 +20239,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 24;
-          bitField1_ |= 0x00000010; // fall through
+          bitField1_ |= 0x00000010;
+        // fall through
         case 24:
           break;
         }
@@ -20235,10 +20291,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 26;
-          bitField1_ |= 0x00000020; // fall through
+          bitField1_ |= 0x00000020;
+        // fall through
         case 26:
           break;
         }
@@ -20274,10 +20332,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 26;
-          bitField1_ |= 0x00000020; // fall through
+          bitField1_ |= 0x00000020;
+        // fall through
         case 26:
           break;
         }
@@ -20343,10 +20403,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 26;
-          bitField1_ |= 0x00000020; // fall through
+          bitField1_ |= 0x00000020;
+        // fall through
         case 26:
           break;
         }
@@ -20362,10 +20424,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 26;
-          bitField1_ |= 0x00000020; // fall through
+          bitField1_ |= 0x00000020;
+        // fall through
         case 26:
           break;
         }
@@ -20412,10 +20476,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 33;
-          bitField1_ |= 0x00000040; // fall through
+          bitField1_ |= 0x00000040;
+        // fall through
         case 33:
           break;
         }
@@ -20451,10 +20517,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 33;
-          bitField1_ |= 0x00000040; // fall through
+          bitField1_ |= 0x00000040;
+        // fall through
         case 33:
           break;
         }
@@ -20520,10 +20588,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 33;
-          bitField1_ |= 0x00000040; // fall through
+          bitField1_ |= 0x00000040;
+        // fall through
         case 33:
           break;
         }
@@ -20539,10 +20609,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 33;
-          bitField1_ |= 0x00000040; // fall through
+          bitField1_ |= 0x00000040;
+        // fall through
         case 33:
           break;
         }
@@ -20589,10 +20661,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 46;
-          bitField1_ |= 0x00000080; // fall through
+          bitField1_ |= 0x00000080;
+        // fall through
         case 46:
           break;
         }
@@ -20628,10 +20702,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 46;
-          bitField1_ |= 0x00000080; // fall through
+          bitField1_ |= 0x00000080;
+        // fall through
         case 46:
           break;
         }
@@ -20697,10 +20773,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 46;
-          bitField1_ |= 0x00000080; // fall through
+          bitField1_ |= 0x00000080;
+        // fall through
         case 46:
           break;
         }
@@ -20716,10 +20794,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 46;
-          bitField1_ |= 0x00000080; // fall through
+          bitField1_ |= 0x00000080;
+        // fall through
         case 46:
           break;
         }
@@ -20766,10 +20846,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 69;
-          bitField1_ |= 0x00000100; // fall through
+          bitField1_ |= 0x00000100;
+        // fall through
         case 69:
           break;
         }
@@ -20805,10 +20887,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 69;
-          bitField1_ |= 0x00000100; // fall through
+          bitField1_ |= 0x00000100;
+        // fall through
         case 69:
           break;
         }
@@ -20874,10 +20958,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 69;
-          bitField1_ |= 0x00000100; // fall through
+          bitField1_ |= 0x00000100;
+        // fall through
         case 69:
           break;
         }
@@ -20893,10 +20979,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 69;
-          bitField1_ |= 0x00000100; // fall through
+          bitField1_ |= 0x00000100;
+        // fall through
         case 69:
           break;
         }
@@ -20943,10 +21031,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 72;
-          bitField1_ |= 0x00000200; // fall through
+          bitField1_ |= 0x00000200;
+        // fall through
         case 72:
           break;
         }
@@ -20982,10 +21072,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 72;
-          bitField1_ |= 0x00000200; // fall through
+          bitField1_ |= 0x00000200;
+        // fall through
         case 72:
           break;
         }
@@ -21051,10 +21143,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 72;
-          bitField1_ |= 0x00000200; // fall through
+          bitField1_ |= 0x00000200;
+        // fall through
         case 72:
           break;
         }
@@ -21070,10 +21164,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 72;
-          bitField1_ |= 0x00000200; // fall through
+          bitField1_ |= 0x00000200;
+        // fall through
         case 72:
           break;
         }
@@ -21120,10 +21216,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 78;
-          bitField1_ |= 0x00000400; // fall through
+          bitField1_ |= 0x00000400;
+        // fall through
         case 78:
           break;
         }
@@ -21159,10 +21257,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 78;
-          bitField1_ |= 0x00000400; // fall through
+          bitField1_ |= 0x00000400;
+        // fall through
         case 78:
           break;
         }
@@ -21228,10 +21328,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 78;
-          bitField1_ |= 0x00000400; // fall through
+          bitField1_ |= 0x00000400;
+        // fall through
         case 78:
           break;
         }
@@ -21247,10 +21349,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 78;
-          bitField1_ |= 0x00000400; // fall through
+          bitField1_ |= 0x00000400;
+        // fall through
         case 78:
           break;
         }
@@ -21297,10 +21401,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 91;
-          bitField1_ |= 0x00000800; // fall through
+          bitField1_ |= 0x00000800;
+        // fall through
         case 91:
           break;
         }
@@ -21336,10 +21442,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 91;
-          bitField1_ |= 0x00000800; // fall through
+          bitField1_ |= 0x00000800;
+        // fall through
         case 91:
           break;
         }
@@ -21405,10 +21513,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 91;
-          bitField1_ |= 0x00000800; // fall through
+          bitField1_ |= 0x00000800;
+        // fall through
         case 91:
           break;
         }
@@ -21424,10 +21534,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 91;
-          bitField1_ |= 0x00000800; // fall through
+          bitField1_ |= 0x00000800;
+        // fall through
         case 91:
           break;
         }
@@ -21474,10 +21586,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 93;
-          bitField1_ |= 0x00001000; // fall through
+          bitField1_ |= 0x00001000;
+        // fall through
         case 93:
           break;
         }
@@ -21513,10 +21627,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 93;
-          bitField1_ |= 0x00001000; // fall through
+          bitField1_ |= 0x00001000;
+        // fall through
         case 93:
           break;
         }
@@ -21582,10 +21698,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 93;
-          bitField1_ |= 0x00001000; // fall through
+          bitField1_ |= 0x00001000;
+        // fall through
         case 93:
           break;
         }
@@ -21601,10 +21719,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 93;
-          bitField1_ |= 0x00001000; // fall through
+          bitField1_ |= 0x00001000;
+        // fall through
         case 93:
           break;
         }
@@ -21651,10 +21771,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 100;
-          bitField1_ |= 0x00002000; // fall through
+          bitField1_ |= 0x00002000;
+        // fall through
         case 100:
           break;
         }
@@ -21690,10 +21812,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 100;
-          bitField1_ |= 0x00002000; // fall through
+          bitField1_ |= 0x00002000;
+        // fall through
         case 100:
           break;
         }
@@ -21759,10 +21883,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 100;
-          bitField1_ |= 0x00002000; // fall through
+          bitField1_ |= 0x00002000;
+        // fall through
         case 100:
           break;
         }
@@ -21778,10 +21904,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 100;
-          bitField1_ |= 0x00002000; // fall through
+          bitField1_ |= 0x00002000;
+        // fall through
         case 100:
           break;
         }
@@ -21828,10 +21956,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 108;
-          bitField1_ |= 0x00004000; // fall through
+          bitField1_ |= 0x00004000;
+        // fall through
         case 108:
           break;
         }
@@ -21867,10 +21997,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 108;
-          bitField1_ |= 0x00004000; // fall through
+          bitField1_ |= 0x00004000;
+        // fall through
         case 108:
           break;
         }
@@ -21936,10 +22068,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 108;
-          bitField1_ |= 0x00004000; // fall through
+          bitField1_ |= 0x00004000;
+        // fall through
         case 108:
           break;
         }
@@ -21955,10 +22089,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 108;
-          bitField1_ |= 0x00004000; // fall through
+          bitField1_ |= 0x00004000;
+        // fall through
         case 108:
           break;
         }
@@ -22005,10 +22141,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 115;
-          bitField1_ |= 0x00008000; // fall through
+          bitField1_ |= 0x00008000;
+        // fall through
         case 115:
           break;
         }
@@ -22044,10 +22182,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 115;
-          bitField1_ |= 0x00008000; // fall through
+          bitField1_ |= 0x00008000;
+        // fall through
         case 115:
           break;
         }
@@ -22113,10 +22253,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 115;
-          bitField1_ |= 0x00008000; // fall through
+          bitField1_ |= 0x00008000;
+        // fall through
         case 115:
           break;
         }
@@ -22132,10 +22274,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 115;
-          bitField1_ |= 0x00008000; // fall through
+          bitField1_ |= 0x00008000;
+        // fall through
         case 115:
           break;
         }
@@ -22182,10 +22326,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 117;
-          bitField1_ |= 0x00010000; // fall through
+          bitField1_ |= 0x00010000;
+        // fall through
         case 117:
           break;
         }
@@ -22221,10 +22367,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 117;
-          bitField1_ |= 0x00010000; // fall through
+          bitField1_ |= 0x00010000;
+        // fall through
         case 117:
           break;
         }
@@ -22290,10 +22438,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 117;
-          bitField1_ |= 0x00010000; // fall through
+          bitField1_ |= 0x00010000;
+        // fall through
         case 117:
           break;
         }
@@ -22309,10 +22459,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 117;
-          bitField1_ |= 0x00010000; // fall through
+          bitField1_ |= 0x00010000;
+        // fall through
         case 117:
           break;
         }
@@ -22359,10 +22511,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 119;
-          bitField1_ |= 0x00020000; // fall through
+          bitField1_ |= 0x00020000;
+        // fall through
         case 119:
           break;
         }
@@ -22398,10 +22552,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 119;
-          bitField1_ |= 0x00020000; // fall through
+          bitField1_ |= 0x00020000;
+        // fall through
         case 119:
           break;
         }
@@ -22467,10 +22623,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 119;
-          bitField1_ |= 0x00020000; // fall through
+          bitField1_ |= 0x00020000;
+        // fall through
         case 119:
           break;
         }
@@ -22486,10 +22644,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 119;
-          bitField1_ |= 0x00020000; // fall through
+          bitField1_ |= 0x00020000;
+        // fall through
         case 119:
           break;
         }
@@ -22536,10 +22696,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 120;
-          bitField1_ |= 0x00040000; // fall through
+          bitField1_ |= 0x00040000;
+        // fall through
         case 120:
           break;
         }
@@ -22575,10 +22737,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 120;
-          bitField1_ |= 0x00040000; // fall through
+          bitField1_ |= 0x00040000;
+        // fall through
         case 120:
           break;
         }
@@ -22644,10 +22808,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 120;
-          bitField1_ |= 0x00040000; // fall through
+          bitField1_ |= 0x00040000;
+        // fall through
         case 120:
           break;
         }
@@ -22663,10 +22829,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 120;
-          bitField1_ |= 0x00040000; // fall through
+          bitField1_ |= 0x00040000;
+        // fall through
         case 120:
           break;
         }
@@ -22713,10 +22881,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 125;
-          bitField1_ |= 0x00080000; // fall through
+          bitField1_ |= 0x00080000;
+        // fall through
         case 125:
           break;
         }
@@ -22752,10 +22922,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 125;
-          bitField1_ |= 0x00080000; // fall through
+          bitField1_ |= 0x00080000;
+        // fall through
         case 125:
           break;
         }
@@ -22821,10 +22993,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 125;
-          bitField1_ |= 0x00080000; // fall through
+          bitField1_ |= 0x00080000;
+        // fall through
         case 125:
           break;
         }
@@ -22840,10 +23014,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 125;
-          bitField1_ |= 0x00080000; // fall through
+          bitField1_ |= 0x00080000;
+        // fall through
         case 125:
           break;
         }
@@ -22890,10 +23066,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 134;
-          bitField1_ |= 0x00100000; // fall through
+          bitField1_ |= 0x00100000;
+        // fall through
         case 134:
           break;
         }
@@ -22929,10 +23107,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 134;
-          bitField1_ |= 0x00100000; // fall through
+          bitField1_ |= 0x00100000;
+        // fall through
         case 134:
           break;
         }
@@ -22998,10 +23178,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 134;
-          bitField1_ |= 0x00100000; // fall through
+          bitField1_ |= 0x00100000;
+        // fall through
         case 134:
           break;
         }
@@ -23017,10 +23199,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 134;
-          bitField1_ |= 0x00100000; // fall through
+          bitField1_ |= 0x00100000;
+        // fall through
         case 134:
           break;
         }
@@ -23067,10 +23251,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 143;
-          bitField1_ |= 0x00200000; // fall through
+          bitField1_ |= 0x00200000;
+        // fall through
         case 143:
           break;
         }
@@ -23106,10 +23292,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 143;
-          bitField1_ |= 0x00200000; // fall through
+          bitField1_ |= 0x00200000;
+        // fall through
         case 143:
           break;
         }
@@ -23175,10 +23363,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 143;
-          bitField1_ |= 0x00200000; // fall through
+          bitField1_ |= 0x00200000;
+        // fall through
         case 143:
           break;
         }
@@ -23194,10 +23384,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 143;
-          bitField1_ |= 0x00200000; // fall through
+          bitField1_ |= 0x00200000;
+        // fall through
         case 143:
           break;
         }
@@ -23244,10 +23436,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 154;
-          bitField1_ |= 0x00400000; // fall through
+          bitField1_ |= 0x00400000;
+        // fall through
         case 154:
           break;
         }
@@ -23283,10 +23477,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 154;
-          bitField1_ |= 0x00400000; // fall through
+          bitField1_ |= 0x00400000;
+        // fall through
         case 154:
           break;
         }
@@ -23352,10 +23548,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 154;
-          bitField1_ |= 0x00400000; // fall through
+          bitField1_ |= 0x00400000;
+        // fall through
         case 154:
           break;
         }
@@ -23371,10 +23569,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 154;
-          bitField1_ |= 0x00400000; // fall through
+          bitField1_ |= 0x00400000;
+        // fall through
         case 154:
           break;
         }
@@ -23421,10 +23621,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 158;
-          bitField1_ |= 0x00800000; // fall through
+          bitField1_ |= 0x00800000;
+        // fall through
         case 158:
           break;
         }
@@ -23460,10 +23662,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 158;
-          bitField1_ |= 0x00800000; // fall through
+          bitField1_ |= 0x00800000;
+        // fall through
         case 158:
           break;
         }
@@ -23529,10 +23733,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 158;
-          bitField1_ |= 0x00800000; // fall through
+          bitField1_ |= 0x00800000;
+        // fall through
         case 158:
           break;
         }
@@ -23548,10 +23754,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 158;
-          bitField1_ |= 0x00800000; // fall through
+          bitField1_ |= 0x00800000;
+        // fall through
         case 158:
           break;
         }
@@ -23598,10 +23806,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 166;
-          bitField1_ |= 0x01000000; // fall through
+          bitField1_ |= 0x01000000;
+        // fall through
         case 166:
           break;
         }
@@ -23637,10 +23847,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 166;
-          bitField1_ |= 0x01000000; // fall through
+          bitField1_ |= 0x01000000;
+        // fall through
         case 166:
           break;
         }
@@ -23706,10 +23918,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 166;
-          bitField1_ |= 0x01000000; // fall through
+          bitField1_ |= 0x01000000;
+        // fall through
         case 166:
           break;
         }
@@ -23725,10 +23939,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 166;
-          bitField1_ |= 0x01000000; // fall through
+          bitField1_ |= 0x01000000;
+        // fall through
         case 166:
           break;
         }
@@ -23775,10 +23991,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 170;
-          bitField1_ |= 0x02000000; // fall through
+          bitField1_ |= 0x02000000;
+        // fall through
         case 170:
           break;
         }
@@ -23814,10 +24032,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 170;
-          bitField1_ |= 0x02000000; // fall through
+          bitField1_ |= 0x02000000;
+        // fall through
         case 170:
           break;
         }
@@ -23883,10 +24103,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 170;
-          bitField1_ |= 0x02000000; // fall through
+          bitField1_ |= 0x02000000;
+        // fall through
         case 170:
           break;
         }
@@ -23902,10 +24124,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 170;
-          bitField1_ |= 0x02000000; // fall through
+          bitField1_ |= 0x02000000;
+        // fall through
         case 170:
           break;
         }
@@ -23952,10 +24176,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 191;
-          bitField1_ |= 0x04000000; // fall through
+          bitField1_ |= 0x04000000;
+        // fall through
         case 191:
           break;
         }
@@ -23991,10 +24217,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 191;
-          bitField1_ |= 0x04000000; // fall through
+          bitField1_ |= 0x04000000;
+        // fall through
         case 191:
           break;
         }
@@ -24060,10 +24288,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 191;
-          bitField1_ |= 0x04000000; // fall through
+          bitField1_ |= 0x04000000;
+        // fall through
         case 191:
           break;
         }
@@ -24079,10 +24309,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 191;
-          bitField1_ |= 0x04000000; // fall through
+          bitField1_ |= 0x04000000;
+        // fall through
         case 191:
           break;
         }
@@ -24129,10 +24361,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 206;
-          bitField1_ |= 0x08000000; // fall through
+          bitField1_ |= 0x08000000;
+        // fall through
         case 206:
           break;
         }
@@ -24168,10 +24402,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 206;
-          bitField1_ |= 0x08000000; // fall through
+          bitField1_ |= 0x08000000;
+        // fall through
         case 206:
           break;
         }
@@ -24237,10 +24473,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 206;
-          bitField1_ |= 0x08000000; // fall through
+          bitField1_ |= 0x08000000;
+        // fall through
         case 206:
           break;
         }
@@ -24256,10 +24494,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 206;
-          bitField1_ |= 0x08000000; // fall through
+          bitField1_ |= 0x08000000;
+        // fall through
         case 206:
           break;
         }
@@ -24306,10 +24546,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 218;
-          bitField1_ |= 0x10000000; // fall through
+          bitField1_ |= 0x10000000;
+        // fall through
         case 218:
           break;
         }
@@ -24345,10 +24587,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 218;
-          bitField1_ |= 0x10000000; // fall through
+          bitField1_ |= 0x10000000;
+        // fall through
         case 218:
           break;
         }
@@ -24414,10 +24658,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 218;
-          bitField1_ |= 0x10000000; // fall through
+          bitField1_ |= 0x10000000;
+        // fall through
         case 218:
           break;
         }
@@ -24433,10 +24679,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 218;
-          bitField1_ |= 0x10000000; // fall through
+          bitField1_ |= 0x10000000;
+        // fall through
         case 218:
           break;
         }
@@ -24483,10 +24731,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 236;
-          bitField1_ |= 0x20000000; // fall through
+          bitField1_ |= 0x20000000;
+        // fall through
         case 236:
           break;
         }
@@ -24522,10 +24772,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 236;
-          bitField1_ |= 0x20000000; // fall through
+          bitField1_ |= 0x20000000;
+        // fall through
         case 236:
           break;
         }
@@ -24591,10 +24843,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 236;
-          bitField1_ |= 0x20000000; // fall through
+          bitField1_ |= 0x20000000;
+        // fall through
         case 236:
           break;
         }
@@ -24610,10 +24864,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 236;
-          bitField1_ |= 0x20000000; // fall through
+          bitField1_ |= 0x20000000;
+        // fall through
         case 236:
           break;
         }
@@ -24660,10 +24916,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 246;
-          bitField1_ |= 0x40000000; // fall through
+          bitField1_ |= 0x40000000;
+        // fall through
         case 246:
           break;
         }
@@ -24699,10 +24957,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 246;
-          bitField1_ |= 0x40000000; // fall through
+          bitField1_ |= 0x40000000;
+        // fall through
         case 246:
           break;
         }
@@ -24768,10 +25028,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 246;
-          bitField1_ |= 0x40000000; // fall through
+          bitField1_ |= 0x40000000;
+        // fall through
         case 246:
           break;
         }
@@ -24787,10 +25049,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 246;
-          bitField1_ |= 0x40000000; // fall through
+          bitField1_ |= 0x40000000;
+        // fall through
         case 246:
           break;
         }
@@ -24837,10 +25101,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 273;
-          bitField1_ |= 0x80000000; // fall through
+          bitField1_ |= 0x80000000;
+        // fall through
         case 273:
           break;
         }
@@ -24876,10 +25142,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 273;
-          bitField1_ |= 0x80000000; // fall through
+          bitField1_ |= 0x80000000;
+        // fall through
         case 273:
           break;
         }
@@ -24945,10 +25213,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 273;
-          bitField1_ |= 0x80000000; // fall through
+          bitField1_ |= 0x80000000;
+        // fall through
         case 273:
           break;
         }
@@ -24964,10 +25234,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 273;
-          bitField1_ |= 0x80000000; // fall through
+          bitField1_ |= 0x80000000;
+        // fall through
         case 273:
           break;
         }
@@ -25014,10 +25286,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 276;
-          bitField2_ |= 0x00000001; // fall through
+          bitField2_ |= 0x00000001;
+        // fall through
         case 276:
           break;
         }
@@ -25053,10 +25327,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 276;
-          bitField2_ |= 0x00000001; // fall through
+          bitField2_ |= 0x00000001;
+        // fall through
         case 276:
           break;
         }
@@ -25122,10 +25398,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 276;
-          bitField2_ |= 0x00000001; // fall through
+          bitField2_ |= 0x00000001;
+        // fall through
         case 276:
           break;
         }
@@ -25141,10 +25419,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 276;
-          bitField2_ |= 0x00000001; // fall through
+          bitField2_ |= 0x00000001;
+        // fall through
         case 276:
           break;
         }
@@ -25191,10 +25471,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 285;
-          bitField2_ |= 0x00000002; // fall through
+          bitField2_ |= 0x00000002;
+        // fall through
         case 285:
           break;
         }
@@ -25230,10 +25512,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 285;
-          bitField2_ |= 0x00000002; // fall through
+          bitField2_ |= 0x00000002;
+        // fall through
         case 285:
           break;
         }
@@ -25299,10 +25583,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 285;
-          bitField2_ |= 0x00000002; // fall through
+          bitField2_ |= 0x00000002;
+        // fall through
         case 285:
           break;
         }
@@ -25318,10 +25604,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 285;
-          bitField2_ |= 0x00000002; // fall through
+          bitField2_ |= 0x00000002;
+        // fall through
         case 285:
           break;
         }
@@ -25368,10 +25656,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 320;
-          bitField2_ |= 0x00000004; // fall through
+          bitField2_ |= 0x00000004;
+        // fall through
         case 320:
           break;
         }
@@ -25407,10 +25697,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 320;
-          bitField2_ |= 0x00000004; // fall through
+          bitField2_ |= 0x00000004;
+        // fall through
         case 320:
           break;
         }
@@ -25476,10 +25768,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 320;
-          bitField2_ |= 0x00000004; // fall through
+          bitField2_ |= 0x00000004;
+        // fall through
         case 320:
           break;
         }
@@ -25495,10 +25789,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 320;
-          bitField2_ |= 0x00000004; // fall through
+          bitField2_ |= 0x00000004;
+        // fall through
         case 320:
           break;
         }
@@ -25545,10 +25841,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 335;
-          bitField2_ |= 0x00000008; // fall through
+          bitField2_ |= 0x00000008;
+        // fall through
         case 335:
           break;
         }
@@ -25584,10 +25882,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 335;
-          bitField2_ |= 0x00000008; // fall through
+          bitField2_ |= 0x00000008;
+        // fall through
         case 335:
           break;
         }
@@ -25653,10 +25953,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 335;
-          bitField2_ |= 0x00000008; // fall through
+          bitField2_ |= 0x00000008;
+        // fall through
         case 335:
           break;
         }
@@ -25672,10 +25974,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 335;
-          bitField2_ |= 0x00000008; // fall through
+          bitField2_ |= 0x00000008;
+        // fall through
         case 335:
           break;
         }
@@ -25722,10 +26026,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 337;
-          bitField2_ |= 0x00000010; // fall through
+          bitField2_ |= 0x00000010;
+        // fall through
         case 337:
           break;
         }
@@ -25761,10 +26067,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 337;
-          bitField2_ |= 0x00000010; // fall through
+          bitField2_ |= 0x00000010;
+        // fall through
         case 337:
           break;
         }
@@ -25830,10 +26138,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 337;
-          bitField2_ |= 0x00000010; // fall through
+          bitField2_ |= 0x00000010;
+        // fall through
         case 337:
           break;
         }
@@ -25849,10 +26159,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 337;
-          bitField2_ |= 0x00000010; // fall through
+          bitField2_ |= 0x00000010;
+        // fall through
         case 337:
           break;
         }
@@ -25899,10 +26211,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 368;
-          bitField2_ |= 0x00000020; // fall through
+          bitField2_ |= 0x00000020;
+        // fall through
         case 368:
           break;
         }
@@ -25938,10 +26252,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 368;
-          bitField2_ |= 0x00000020; // fall through
+          bitField2_ |= 0x00000020;
+        // fall through
         case 368:
           break;
         }
@@ -26007,10 +26323,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 368;
-          bitField2_ |= 0x00000020; // fall through
+          bitField2_ |= 0x00000020;
+        // fall through
         case 368:
           break;
         }
@@ -26026,10 +26344,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 368;
-          bitField2_ |= 0x00000020; // fall through
+          bitField2_ |= 0x00000020;
+        // fall through
         case 368:
           break;
         }
@@ -26076,10 +26396,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 376;
-          bitField2_ |= 0x00000040; // fall through
+          bitField2_ |= 0x00000040;
+        // fall through
         case 376:
           break;
         }
@@ -26115,10 +26437,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 376;
-          bitField2_ |= 0x00000040; // fall through
+          bitField2_ |= 0x00000040;
+        // fall through
         case 376:
           break;
         }
@@ -26184,10 +26508,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 376;
-          bitField2_ |= 0x00000040; // fall through
+          bitField2_ |= 0x00000040;
+        // fall through
         case 376:
           break;
         }
@@ -26203,10 +26529,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 376;
-          bitField2_ |= 0x00000040; // fall through
+          bitField2_ |= 0x00000040;
+        // fall through
         case 376:
           break;
         }
@@ -26253,10 +26581,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 392;
-          bitField2_ |= 0x00000080; // fall through
+          bitField2_ |= 0x00000080;
+        // fall through
         case 392:
           break;
         }
@@ -26292,10 +26622,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 392;
-          bitField2_ |= 0x00000080; // fall through
+          bitField2_ |= 0x00000080;
+        // fall through
         case 392:
           break;
         }
@@ -26361,10 +26693,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 392;
-          bitField2_ |= 0x00000080; // fall through
+          bitField2_ |= 0x00000080;
+        // fall through
         case 392:
           break;
         }
@@ -26380,10 +26714,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 392;
-          bitField2_ |= 0x00000080; // fall through
+          bitField2_ |= 0x00000080;
+        // fall through
         case 392:
           break;
         }
@@ -26430,10 +26766,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 396;
-          bitField2_ |= 0x00000100; // fall through
+          bitField2_ |= 0x00000100;
+        // fall through
         case 396:
           break;
         }
@@ -26469,10 +26807,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 396;
-          bitField2_ |= 0x00000100; // fall through
+          bitField2_ |= 0x00000100;
+        // fall through
         case 396:
           break;
         }
@@ -26538,10 +26878,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 396;
-          bitField2_ |= 0x00000100; // fall through
+          bitField2_ |= 0x00000100;
+        // fall through
         case 396:
           break;
         }
@@ -26557,10 +26899,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 396;
-          bitField2_ |= 0x00000100; // fall through
+          bitField2_ |= 0x00000100;
+        // fall through
         case 396:
           break;
         }
@@ -26607,10 +26951,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 437;
-          bitField2_ |= 0x00000200; // fall through
+          bitField2_ |= 0x00000200;
+        // fall through
         case 437:
           break;
         }
@@ -26646,10 +26992,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 437;
-          bitField2_ |= 0x00000200; // fall through
+          bitField2_ |= 0x00000200;
+        // fall through
         case 437:
           break;
         }
@@ -26715,10 +27063,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 437;
-          bitField2_ |= 0x00000200; // fall through
+          bitField2_ |= 0x00000200;
+        // fall through
         case 437:
           break;
         }
@@ -26734,10 +27084,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 437;
-          bitField2_ |= 0x00000200; // fall through
+          bitField2_ |= 0x00000200;
+        // fall through
         case 437:
           break;
         }
@@ -26784,10 +27136,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 453;
-          bitField2_ |= 0x00000400; // fall through
+          bitField2_ |= 0x00000400;
+        // fall through
         case 453:
           break;
         }
@@ -26823,10 +27177,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 453;
-          bitField2_ |= 0x00000400; // fall through
+          bitField2_ |= 0x00000400;
+        // fall through
         case 453:
           break;
         }
@@ -26892,10 +27248,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 453;
-          bitField2_ |= 0x00000400; // fall through
+          bitField2_ |= 0x00000400;
+        // fall through
         case 453:
           break;
         }
@@ -26911,10 +27269,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 453;
-          bitField2_ |= 0x00000400; // fall through
+          bitField2_ |= 0x00000400;
+        // fall through
         case 453:
           break;
         }
@@ -26961,10 +27321,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 457;
-          bitField2_ |= 0x00000800; // fall through
+          bitField2_ |= 0x00000800;
+        // fall through
         case 457:
           break;
         }
@@ -27000,10 +27362,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 457;
-          bitField2_ |= 0x00000800; // fall through
+          bitField2_ |= 0x00000800;
+        // fall through
         case 457:
           break;
         }
@@ -27069,10 +27433,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 457;
-          bitField2_ |= 0x00000800; // fall through
+          bitField2_ |= 0x00000800;
+        // fall through
         case 457:
           break;
         }
@@ -27088,10 +27454,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 457;
-          bitField2_ |= 0x00000800; // fall through
+          bitField2_ |= 0x00000800;
+        // fall through
         case 457:
           break;
         }
@@ -27138,10 +27506,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 475;
-          bitField2_ |= 0x00001000; // fall through
+          bitField2_ |= 0x00001000;
+        // fall through
         case 475:
           break;
         }
@@ -27177,10 +27547,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 475;
-          bitField2_ |= 0x00001000; // fall through
+          bitField2_ |= 0x00001000;
+        // fall through
         case 475:
           break;
         }
@@ -27246,10 +27618,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 475;
-          bitField2_ |= 0x00001000; // fall through
+          bitField2_ |= 0x00001000;
+        // fall through
         case 475:
           break;
         }
@@ -27265,10 +27639,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 475;
-          bitField2_ |= 0x00001000; // fall through
+          bitField2_ |= 0x00001000;
+        // fall through
         case 475:
           break;
         }
@@ -27315,10 +27691,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 493;
-          bitField2_ |= 0x00002000; // fall through
+          bitField2_ |= 0x00002000;
+        // fall through
         case 493:
           break;
         }
@@ -27354,10 +27732,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 493;
-          bitField2_ |= 0x00002000; // fall through
+          bitField2_ |= 0x00002000;
+        // fall through
         case 493:
           break;
         }
@@ -27423,10 +27803,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 493;
-          bitField2_ |= 0x00002000; // fall through
+          bitField2_ |= 0x00002000;
+        // fall through
         case 493:
           break;
         }
@@ -27442,10 +27824,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 493;
-          bitField2_ |= 0x00002000; // fall through
+          bitField2_ |= 0x00002000;
+        // fall through
         case 493:
           break;
         }
@@ -27492,10 +27876,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 497;
-          bitField2_ |= 0x00004000; // fall through
+          bitField2_ |= 0x00004000;
+        // fall through
         case 497:
           break;
         }
@@ -27531,10 +27917,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 497;
-          bitField2_ |= 0x00004000; // fall through
+          bitField2_ |= 0x00004000;
+        // fall through
         case 497:
           break;
         }
@@ -27600,10 +27988,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 497;
-          bitField2_ |= 0x00004000; // fall through
+          bitField2_ |= 0x00004000;
+        // fall through
         case 497:
           break;
         }
@@ -27619,10 +28009,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 497;
-          bitField2_ |= 0x00004000; // fall through
+          bitField2_ |= 0x00004000;
+        // fall through
         case 497:
           break;
         }
@@ -27669,10 +28061,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 509;
-          bitField2_ |= 0x00008000; // fall through
+          bitField2_ |= 0x00008000;
+        // fall through
         case 509:
           break;
         }
@@ -27708,10 +28102,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 509;
-          bitField2_ |= 0x00008000; // fall through
+          bitField2_ |= 0x00008000;
+        // fall through
         case 509:
           break;
         }
@@ -27777,10 +28173,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 509;
-          bitField2_ |= 0x00008000; // fall through
+          bitField2_ |= 0x00008000;
+        // fall through
         case 509:
           break;
         }
@@ -27796,10 +28194,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 509;
-          bitField2_ |= 0x00008000; // fall through
+          bitField2_ |= 0x00008000;
+        // fall through
         case 509:
           break;
         }
@@ -27846,10 +28246,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 533;
-          bitField2_ |= 0x00010000; // fall through
+          bitField2_ |= 0x00010000;
+        // fall through
         case 533:
           break;
         }
@@ -27885,10 +28287,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 533;
-          bitField2_ |= 0x00010000; // fall through
+          bitField2_ |= 0x00010000;
+        // fall through
         case 533:
           break;
         }
@@ -27954,10 +28358,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 533;
-          bitField2_ |= 0x00010000; // fall through
+          bitField2_ |= 0x00010000;
+        // fall through
         case 533:
           break;
         }
@@ -27973,10 +28379,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 533;
-          bitField2_ |= 0x00010000; // fall through
+          bitField2_ |= 0x00010000;
+        // fall through
         case 533:
           break;
         }
@@ -28023,10 +28431,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 558;
-          bitField2_ |= 0x00020000; // fall through
+          bitField2_ |= 0x00020000;
+        // fall through
         case 558:
           break;
         }
@@ -28062,10 +28472,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 558;
-          bitField2_ |= 0x00020000; // fall through
+          bitField2_ |= 0x00020000;
+        // fall through
         case 558:
           break;
         }
@@ -28131,10 +28543,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 558;
-          bitField2_ |= 0x00020000; // fall through
+          bitField2_ |= 0x00020000;
+        // fall through
         case 558:
           break;
         }
@@ -28150,10 +28564,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 558;
-          bitField2_ |= 0x00020000; // fall through
+          bitField2_ |= 0x00020000;
+        // fall through
         case 558:
           break;
         }
@@ -28200,10 +28616,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 574;
-          bitField2_ |= 0x00040000; // fall through
+          bitField2_ |= 0x00040000;
+        // fall through
         case 574:
           break;
         }
@@ -28239,10 +28657,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 574;
-          bitField2_ |= 0x00040000; // fall through
+          bitField2_ |= 0x00040000;
+        // fall through
         case 574:
           break;
         }
@@ -28308,10 +28728,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 574;
-          bitField2_ |= 0x00040000; // fall through
+          bitField2_ |= 0x00040000;
+        // fall through
         case 574:
           break;
         }
@@ -28327,10 +28749,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 574;
-          bitField2_ |= 0x00040000; // fall through
+          bitField2_ |= 0x00040000;
+        // fall through
         case 574:
           break;
         }
@@ -28377,10 +28801,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 586;
-          bitField2_ |= 0x00080000; // fall through
+          bitField2_ |= 0x00080000;
+        // fall through
         case 586:
           break;
         }
@@ -28416,10 +28842,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 586;
-          bitField2_ |= 0x00080000; // fall through
+          bitField2_ |= 0x00080000;
+        // fall through
         case 586:
           break;
         }
@@ -28485,10 +28913,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 586;
-          bitField2_ |= 0x00080000; // fall through
+          bitField2_ |= 0x00080000;
+        // fall through
         case 586:
           break;
         }
@@ -28504,10 +28934,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 586;
-          bitField2_ |= 0x00080000; // fall through
+          bitField2_ |= 0x00080000;
+        // fall through
         case 586:
           break;
         }
@@ -28554,10 +28986,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 598;
-          bitField2_ |= 0x00100000; // fall through
+          bitField2_ |= 0x00100000;
+        // fall through
         case 598:
           break;
         }
@@ -28593,10 +29027,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 598;
-          bitField2_ |= 0x00100000; // fall through
+          bitField2_ |= 0x00100000;
+        // fall through
         case 598:
           break;
         }
@@ -28662,10 +29098,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 598;
-          bitField2_ |= 0x00100000; // fall through
+          bitField2_ |= 0x00100000;
+        // fall through
         case 598:
           break;
         }
@@ -28681,10 +29119,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 598;
-          bitField2_ |= 0x00100000; // fall through
+          bitField2_ |= 0x00100000;
+        // fall through
         case 598:
           break;
         }
@@ -28731,10 +29171,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 607;
-          bitField2_ |= 0x00200000; // fall through
+          bitField2_ |= 0x00200000;
+        // fall through
         case 607:
           break;
         }
@@ -28770,10 +29212,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 607;
-          bitField2_ |= 0x00200000; // fall through
+          bitField2_ |= 0x00200000;
+        // fall through
         case 607:
           break;
         }
@@ -28839,10 +29283,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 607;
-          bitField2_ |= 0x00200000; // fall through
+          bitField2_ |= 0x00200000;
+        // fall through
         case 607:
           break;
         }
@@ -28858,10 +29304,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 607;
-          bitField2_ |= 0x00200000; // fall through
+          bitField2_ |= 0x00200000;
+        // fall through
         case 607:
           break;
         }
@@ -28908,10 +29356,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 631;
-          bitField2_ |= 0x00400000; // fall through
+          bitField2_ |= 0x00400000;
+        // fall through
         case 631:
           break;
         }
@@ -28947,10 +29397,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 631;
-          bitField2_ |= 0x00400000; // fall through
+          bitField2_ |= 0x00400000;
+        // fall through
         case 631:
           break;
         }
@@ -29016,10 +29468,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 631;
-          bitField2_ |= 0x00400000; // fall through
+          bitField2_ |= 0x00400000;
+        // fall through
         case 631:
           break;
         }
@@ -29035,10 +29489,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 631;
-          bitField2_ |= 0x00400000; // fall through
+          bitField2_ |= 0x00400000;
+        // fall through
         case 631:
           break;
         }
@@ -29085,10 +29541,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 642;
-          bitField2_ |= 0x00800000; // fall through
+          bitField2_ |= 0x00800000;
+        // fall through
         case 642:
           break;
         }
@@ -29124,10 +29582,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 642;
-          bitField2_ |= 0x00800000; // fall through
+          bitField2_ |= 0x00800000;
+        // fall through
         case 642:
           break;
         }
@@ -29193,10 +29653,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 642;
-          bitField2_ |= 0x00800000; // fall through
+          bitField2_ |= 0x00800000;
+        // fall through
         case 642:
           break;
         }
@@ -29212,10 +29674,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 642;
-          bitField2_ |= 0x00800000; // fall through
+          bitField2_ |= 0x00800000;
+        // fall through
         case 642:
           break;
         }
@@ -29262,10 +29726,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 655;
-          bitField2_ |= 0x01000000; // fall through
+          bitField2_ |= 0x01000000;
+        // fall through
         case 655:
           break;
         }
@@ -29301,10 +29767,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 655;
-          bitField2_ |= 0x01000000; // fall through
+          bitField2_ |= 0x01000000;
+        // fall through
         case 655:
           break;
         }
@@ -29370,10 +29838,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 655;
-          bitField2_ |= 0x01000000; // fall through
+          bitField2_ |= 0x01000000;
+        // fall through
         case 655:
           break;
         }
@@ -29389,10 +29859,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 655;
-          bitField2_ |= 0x01000000; // fall through
+          bitField2_ |= 0x01000000;
+        // fall through
         case 655:
           break;
         }
@@ -29439,10 +29911,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 685;
-          bitField2_ |= 0x02000000; // fall through
+          bitField2_ |= 0x02000000;
+        // fall through
         case 685:
           break;
         }
@@ -29478,10 +29952,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 685;
-          bitField2_ |= 0x02000000; // fall through
+          bitField2_ |= 0x02000000;
+        // fall through
         case 685:
           break;
         }
@@ -29547,10 +30023,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 685;
-          bitField2_ |= 0x02000000; // fall through
+          bitField2_ |= 0x02000000;
+        // fall through
         case 685:
           break;
         }
@@ -29566,10 +30044,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 685;
-          bitField2_ |= 0x02000000; // fall through
+          bitField2_ |= 0x02000000;
+        // fall through
         case 685:
           break;
         }
@@ -29616,10 +30096,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 691;
-          bitField2_ |= 0x04000000; // fall through
+          bitField2_ |= 0x04000000;
+        // fall through
         case 691:
           break;
         }
@@ -29655,10 +30137,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 691;
-          bitField2_ |= 0x04000000; // fall through
+          bitField2_ |= 0x04000000;
+        // fall through
         case 691:
           break;
         }
@@ -29724,10 +30208,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 691;
-          bitField2_ |= 0x04000000; // fall through
+          bitField2_ |= 0x04000000;
+        // fall through
         case 691:
           break;
         }
@@ -29743,10 +30229,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 691;
-          bitField2_ |= 0x04000000; // fall through
+          bitField2_ |= 0x04000000;
+        // fall through
         case 691:
           break;
         }
@@ -29793,10 +30281,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 697;
-          bitField2_ |= 0x08000000; // fall through
+          bitField2_ |= 0x08000000;
+        // fall through
         case 697:
           break;
         }
@@ -29832,10 +30322,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 697;
-          bitField2_ |= 0x08000000; // fall through
+          bitField2_ |= 0x08000000;
+        // fall through
         case 697:
           break;
         }
@@ -29901,10 +30393,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 697;
-          bitField2_ |= 0x08000000; // fall through
+          bitField2_ |= 0x08000000;
+        // fall through
         case 697:
           break;
         }
@@ -29920,10 +30414,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 697;
-          bitField2_ |= 0x08000000; // fall through
+          bitField2_ |= 0x08000000;
+        // fall through
         case 697:
           break;
         }
@@ -29970,10 +30466,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 699;
-          bitField2_ |= 0x10000000; // fall through
+          bitField2_ |= 0x10000000;
+        // fall through
         case 699:
           break;
         }
@@ -30009,10 +30507,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 699;
-          bitField2_ |= 0x10000000; // fall through
+          bitField2_ |= 0x10000000;
+        // fall through
         case 699:
           break;
         }
@@ -30078,10 +30578,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 699;
-          bitField2_ |= 0x10000000; // fall through
+          bitField2_ |= 0x10000000;
+        // fall through
         case 699:
           break;
         }
@@ -30097,10 +30599,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 699;
-          bitField2_ |= 0x10000000; // fall through
+          bitField2_ |= 0x10000000;
+        // fall through
         case 699:
           break;
         }
@@ -30147,10 +30651,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 702;
-          bitField2_ |= 0x20000000; // fall through
+          bitField2_ |= 0x20000000;
+        // fall through
         case 702:
           break;
         }
@@ -30186,10 +30692,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 702;
-          bitField2_ |= 0x20000000; // fall through
+          bitField2_ |= 0x20000000;
+        // fall through
         case 702:
           break;
         }
@@ -30255,10 +30763,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 702;
-          bitField2_ |= 0x20000000; // fall through
+          bitField2_ |= 0x20000000;
+        // fall through
         case 702:
           break;
         }
@@ -30274,10 +30784,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 702;
-          bitField2_ |= 0x20000000; // fall through
+          bitField2_ |= 0x20000000;
+        // fall through
         case 702:
           break;
         }
@@ -30324,10 +30836,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 707;
-          bitField2_ |= 0x40000000; // fall through
+          bitField2_ |= 0x40000000;
+        // fall through
         case 707:
           break;
         }
@@ -30363,10 +30877,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 707;
-          bitField2_ |= 0x40000000; // fall through
+          bitField2_ |= 0x40000000;
+        // fall through
         case 707:
           break;
         }
@@ -30432,10 +30948,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 707;
-          bitField2_ |= 0x40000000; // fall through
+          bitField2_ |= 0x40000000;
+        // fall through
         case 707:
           break;
         }
@@ -30451,10 +30969,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 707;
-          bitField2_ |= 0x40000000; // fall through
+          bitField2_ |= 0x40000000;
+        // fall through
         case 707:
           break;
         }
@@ -30501,10 +31021,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 726;
-          bitField2_ |= 0x80000000; // fall through
+          bitField2_ |= 0x80000000;
+        // fall through
         case 726:
           break;
         }
@@ -30540,10 +31062,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 726;
-          bitField2_ |= 0x80000000; // fall through
+          bitField2_ |= 0x80000000;
+        // fall through
         case 726:
           break;
         }
@@ -30609,10 +31133,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 726;
-          bitField2_ |= 0x80000000; // fall through
+          bitField2_ |= 0x80000000;
+        // fall through
         case 726:
           break;
         }
@@ -30628,10 +31154,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 726;
-          bitField2_ |= 0x80000000; // fall through
+          bitField2_ |= 0x80000000;
+        // fall through
         case 726:
           break;
         }
@@ -30678,10 +31206,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 730;
-          bitField3_ |= 0x00000001; // fall through
+          bitField3_ |= 0x00000001;
+        // fall through
         case 730:
           break;
         }
@@ -30717,10 +31247,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 730;
-          bitField3_ |= 0x00000001; // fall through
+          bitField3_ |= 0x00000001;
+        // fall through
         case 730:
           break;
         }
@@ -30786,10 +31318,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 730;
-          bitField3_ |= 0x00000001; // fall through
+          bitField3_ |= 0x00000001;
+        // fall through
         case 730:
           break;
         }
@@ -30805,10 +31339,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 730;
-          bitField3_ |= 0x00000001; // fall through
+          bitField3_ |= 0x00000001;
+        // fall through
         case 730:
           break;
         }
@@ -30855,10 +31391,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 740;
-          bitField3_ |= 0x00000002; // fall through
+          bitField3_ |= 0x00000002;
+        // fall through
         case 740:
           break;
         }
@@ -30894,10 +31432,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 740;
-          bitField3_ |= 0x00000002; // fall through
+          bitField3_ |= 0x00000002;
+        // fall through
         case 740:
           break;
         }
@@ -30963,10 +31503,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 740;
-          bitField3_ |= 0x00000002; // fall through
+          bitField3_ |= 0x00000002;
+        // fall through
         case 740:
           break;
         }
@@ -30982,10 +31524,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 740;
-          bitField3_ |= 0x00000002; // fall through
+          bitField3_ |= 0x00000002;
+        // fall through
         case 740:
           break;
         }
@@ -31032,10 +31576,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 762;
-          bitField3_ |= 0x00000004; // fall through
+          bitField3_ |= 0x00000004;
+        // fall through
         case 762:
           break;
         }
@@ -31071,10 +31617,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 762;
-          bitField3_ |= 0x00000004; // fall through
+          bitField3_ |= 0x00000004;
+        // fall through
         case 762:
           break;
         }
@@ -31140,10 +31688,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 762;
-          bitField3_ |= 0x00000004; // fall through
+          bitField3_ |= 0x00000004;
+        // fall through
         case 762:
           break;
         }
@@ -31159,10 +31709,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 762;
-          bitField3_ |= 0x00000004; // fall through
+          bitField3_ |= 0x00000004;
+        // fall through
         case 762:
           break;
         }
@@ -31209,10 +31761,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 763;
-          bitField3_ |= 0x00000008; // fall through
+          bitField3_ |= 0x00000008;
+        // fall through
         case 763:
           break;
         }
@@ -31248,10 +31802,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 763;
-          bitField3_ |= 0x00000008; // fall through
+          bitField3_ |= 0x00000008;
+        // fall through
         case 763:
           break;
         }
@@ -31317,10 +31873,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 763;
-          bitField3_ |= 0x00000008; // fall through
+          bitField3_ |= 0x00000008;
+        // fall through
         case 763:
           break;
         }
@@ -31336,10 +31894,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 763;
-          bitField3_ |= 0x00000008; // fall through
+          bitField3_ |= 0x00000008;
+        // fall through
         case 763:
           break;
         }
@@ -31386,10 +31946,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 774;
-          bitField3_ |= 0x00000010; // fall through
+          bitField3_ |= 0x00000010;
+        // fall through
         case 774:
           break;
         }
@@ -31425,10 +31987,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 774;
-          bitField3_ |= 0x00000010; // fall through
+          bitField3_ |= 0x00000010;
+        // fall through
         case 774:
           break;
         }
@@ -31494,10 +32058,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 774;
-          bitField3_ |= 0x00000010; // fall through
+          bitField3_ |= 0x00000010;
+        // fall through
         case 774:
           break;
         }
@@ -31513,10 +32079,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 774;
-          bitField3_ |= 0x00000010; // fall through
+          bitField3_ |= 0x00000010;
+        // fall through
         case 774:
           break;
         }
@@ -31563,10 +32131,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 828;
-          bitField3_ |= 0x00000020; // fall through
+          bitField3_ |= 0x00000020;
+        // fall through
         case 828:
           break;
         }
@@ -31602,10 +32172,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 828;
-          bitField3_ |= 0x00000020; // fall through
+          bitField3_ |= 0x00000020;
+        // fall through
         case 828:
           break;
         }
@@ -31671,10 +32243,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 828;
-          bitField3_ |= 0x00000020; // fall through
+          bitField3_ |= 0x00000020;
+        // fall through
         case 828:
           break;
         }
@@ -31690,10 +32264,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 828;
-          bitField3_ |= 0x00000020; // fall through
+          bitField3_ |= 0x00000020;
+        // fall through
         case 828:
           break;
         }
@@ -31740,10 +32316,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 841;
-          bitField3_ |= 0x00000040; // fall through
+          bitField3_ |= 0x00000040;
+        // fall through
         case 841:
           break;
         }
@@ -31779,10 +32357,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 841;
-          bitField3_ |= 0x00000040; // fall through
+          bitField3_ |= 0x00000040;
+        // fall through
         case 841:
           break;
         }
@@ -31848,10 +32428,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 841;
-          bitField3_ |= 0x00000040; // fall through
+          bitField3_ |= 0x00000040;
+        // fall through
         case 841:
           break;
         }
@@ -31867,10 +32449,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 841;
-          bitField3_ |= 0x00000040; // fall through
+          bitField3_ |= 0x00000040;
+        // fall through
         case 841:
           break;
         }
@@ -31917,10 +32501,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 848;
-          bitField3_ |= 0x00000080; // fall through
+          bitField3_ |= 0x00000080;
+        // fall through
         case 848:
           break;
         }
@@ -31956,10 +32542,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 848;
-          bitField3_ |= 0x00000080; // fall through
+          bitField3_ |= 0x00000080;
+        // fall through
         case 848:
           break;
         }
@@ -32025,10 +32613,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 848;
-          bitField3_ |= 0x00000080; // fall through
+          bitField3_ |= 0x00000080;
+        // fall through
         case 848:
           break;
         }
@@ -32044,10 +32634,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 848;
-          bitField3_ |= 0x00000080; // fall through
+          bitField3_ |= 0x00000080;
+        // fall through
         case 848:
           break;
         }
@@ -32094,10 +32686,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 874;
-          bitField3_ |= 0x00000100; // fall through
+          bitField3_ |= 0x00000100;
+        // fall through
         case 874:
           break;
         }
@@ -32133,10 +32727,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 874;
-          bitField3_ |= 0x00000100; // fall through
+          bitField3_ |= 0x00000100;
+        // fall through
         case 874:
           break;
         }
@@ -32202,10 +32798,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 874;
-          bitField3_ |= 0x00000100; // fall through
+          bitField3_ |= 0x00000100;
+        // fall through
         case 874:
           break;
         }
@@ -32221,10 +32819,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 874;
-          bitField3_ |= 0x00000100; // fall through
+          bitField3_ |= 0x00000100;
+        // fall through
         case 874:
           break;
         }
@@ -32271,10 +32871,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 880;
-          bitField3_ |= 0x00000200; // fall through
+          bitField3_ |= 0x00000200;
+        // fall through
         case 880:
           break;
         }
@@ -32310,10 +32912,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 880;
-          bitField3_ |= 0x00000200; // fall through
+          bitField3_ |= 0x00000200;
+        // fall through
         case 880:
           break;
         }
@@ -32379,10 +32983,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 880;
-          bitField3_ |= 0x00000200; // fall through
+          bitField3_ |= 0x00000200;
+        // fall through
         case 880:
           break;
         }
@@ -32398,10 +33004,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 880;
-          bitField3_ |= 0x00000200; // fall through
+          bitField3_ |= 0x00000200;
+        // fall through
         case 880:
           break;
         }
@@ -32448,10 +33056,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 902;
-          bitField3_ |= 0x00000400; // fall through
+          bitField3_ |= 0x00000400;
+        // fall through
         case 902:
           break;
         }
@@ -32487,10 +33097,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 902;
-          bitField3_ |= 0x00000400; // fall through
+          bitField3_ |= 0x00000400;
+        // fall through
         case 902:
           break;
         }
@@ -32556,10 +33168,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 902;
-          bitField3_ |= 0x00000400; // fall through
+          bitField3_ |= 0x00000400;
+        // fall through
         case 902:
           break;
         }
@@ -32575,10 +33189,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 902;
-          bitField3_ |= 0x00000400; // fall through
+          bitField3_ |= 0x00000400;
+        // fall through
         case 902:
           break;
         }
@@ -32625,10 +33241,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 905;
-          bitField3_ |= 0x00000800; // fall through
+          bitField3_ |= 0x00000800;
+        // fall through
         case 905:
           break;
         }
@@ -32664,10 +33282,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 905;
-          bitField3_ |= 0x00000800; // fall through
+          bitField3_ |= 0x00000800;
+        // fall through
         case 905:
           break;
         }
@@ -32733,10 +33353,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 905;
-          bitField3_ |= 0x00000800; // fall through
+          bitField3_ |= 0x00000800;
+        // fall through
         case 905:
           break;
         }
@@ -32752,10 +33374,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 905;
-          bitField3_ |= 0x00000800; // fall through
+          bitField3_ |= 0x00000800;
+        // fall through
         case 905:
           break;
         }
@@ -32802,10 +33426,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 906;
-          bitField3_ |= 0x00001000; // fall through
+          bitField3_ |= 0x00001000;
+        // fall through
         case 906:
           break;
         }
@@ -32841,10 +33467,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 906;
-          bitField3_ |= 0x00001000; // fall through
+          bitField3_ |= 0x00001000;
+        // fall through
         case 906:
           break;
         }
@@ -32910,10 +33538,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 906;
-          bitField3_ |= 0x00001000; // fall through
+          bitField3_ |= 0x00001000;
+        // fall through
         case 906:
           break;
         }
@@ -32929,10 +33559,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 906;
-          bitField3_ |= 0x00001000; // fall through
+          bitField3_ |= 0x00001000;
+        // fall through
         case 906:
           break;
         }
@@ -32979,10 +33611,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 914;
-          bitField3_ |= 0x00002000; // fall through
+          bitField3_ |= 0x00002000;
+        // fall through
         case 914:
           break;
         }
@@ -33018,10 +33652,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 914;
-          bitField3_ |= 0x00002000; // fall through
+          bitField3_ |= 0x00002000;
+        // fall through
         case 914:
           break;
         }
@@ -33087,10 +33723,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 914;
-          bitField3_ |= 0x00002000; // fall through
+          bitField3_ |= 0x00002000;
+        // fall through
         case 914:
           break;
         }
@@ -33106,10 +33744,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 914;
-          bitField3_ |= 0x00002000; // fall through
+          bitField3_ |= 0x00002000;
+        // fall through
         case 914:
           break;
         }
@@ -33156,10 +33796,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 916;
-          bitField3_ |= 0x00004000; // fall through
+          bitField3_ |= 0x00004000;
+        // fall through
         case 916:
           break;
         }
@@ -33195,10 +33837,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 916;
-          bitField3_ |= 0x00004000; // fall through
+          bitField3_ |= 0x00004000;
+        // fall through
         case 916:
           break;
         }
@@ -33264,10 +33908,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 916;
-          bitField3_ |= 0x00004000; // fall through
+          bitField3_ |= 0x00004000;
+        // fall through
         case 916:
           break;
         }
@@ -33283,10 +33929,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 916;
-          bitField3_ |= 0x00004000; // fall through
+          bitField3_ |= 0x00004000;
+        // fall through
         case 916:
           break;
         }
@@ -33333,10 +33981,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 920;
-          bitField3_ |= 0x00008000; // fall through
+          bitField3_ |= 0x00008000;
+        // fall through
         case 920:
           break;
         }
@@ -33372,10 +34022,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 920;
-          bitField3_ |= 0x00008000; // fall through
+          bitField3_ |= 0x00008000;
+        // fall through
         case 920:
           break;
         }
@@ -33441,10 +34093,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 920;
-          bitField3_ |= 0x00008000; // fall through
+          bitField3_ |= 0x00008000;
+        // fall through
         case 920:
           break;
         }
@@ -33460,10 +34114,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 920;
-          bitField3_ |= 0x00008000; // fall through
+          bitField3_ |= 0x00008000;
+        // fall through
         case 920:
           break;
         }
@@ -33510,10 +34166,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 930;
-          bitField3_ |= 0x00010000; // fall through
+          bitField3_ |= 0x00010000;
+        // fall through
         case 930:
           break;
         }
@@ -33549,10 +34207,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 930;
-          bitField3_ |= 0x00010000; // fall through
+          bitField3_ |= 0x00010000;
+        // fall through
         case 930:
           break;
         }
@@ -33618,10 +34278,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 930;
-          bitField3_ |= 0x00010000; // fall through
+          bitField3_ |= 0x00010000;
+        // fall through
         case 930:
           break;
         }
@@ -33637,10 +34299,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 930;
-          bitField3_ |= 0x00010000; // fall through
+          bitField3_ |= 0x00010000;
+        // fall through
         case 930:
           break;
         }
@@ -33687,10 +34351,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 935;
-          bitField3_ |= 0x00020000; // fall through
+          bitField3_ |= 0x00020000;
+        // fall through
         case 935:
           break;
         }
@@ -33726,10 +34392,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 935;
-          bitField3_ |= 0x00020000; // fall through
+          bitField3_ |= 0x00020000;
+        // fall through
         case 935:
           break;
         }
@@ -33795,10 +34463,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 935;
-          bitField3_ |= 0x00020000; // fall through
+          bitField3_ |= 0x00020000;
+        // fall through
         case 935:
           break;
         }
@@ -33814,10 +34484,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 935;
-          bitField3_ |= 0x00020000; // fall through
+          bitField3_ |= 0x00020000;
+        // fall through
         case 935:
           break;
         }
@@ -33864,10 +34536,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 936;
-          bitField3_ |= 0x00040000; // fall through
+          bitField3_ |= 0x00040000;
+        // fall through
         case 936:
           break;
         }
@@ -33903,10 +34577,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 936;
-          bitField3_ |= 0x00040000; // fall through
+          bitField3_ |= 0x00040000;
+        // fall through
         case 936:
           break;
         }
@@ -33972,10 +34648,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 936;
-          bitField3_ |= 0x00040000; // fall through
+          bitField3_ |= 0x00040000;
+        // fall through
         case 936:
           break;
         }
@@ -33991,10 +34669,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 936;
-          bitField3_ |= 0x00040000; // fall through
+          bitField3_ |= 0x00040000;
+        // fall through
         case 936:
           break;
         }
@@ -34041,10 +34721,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 939;
-          bitField3_ |= 0x00080000; // fall through
+          bitField3_ |= 0x00080000;
+        // fall through
         case 939:
           break;
         }
@@ -34080,10 +34762,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 939;
-          bitField3_ |= 0x00080000; // fall through
+          bitField3_ |= 0x00080000;
+        // fall through
         case 939:
           break;
         }
@@ -34149,10 +34833,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 939;
-          bitField3_ |= 0x00080000; // fall through
+          bitField3_ |= 0x00080000;
+        // fall through
         case 939:
           break;
         }
@@ -34168,10 +34854,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 939;
-          bitField3_ |= 0x00080000; // fall through
+          bitField3_ |= 0x00080000;
+        // fall through
         case 939:
           break;
         }
@@ -34218,10 +34906,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 963;
-          bitField3_ |= 0x00100000; // fall through
+          bitField3_ |= 0x00100000;
+        // fall through
         case 963:
           break;
         }
@@ -34257,10 +34947,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 963;
-          bitField3_ |= 0x00100000; // fall through
+          bitField3_ |= 0x00100000;
+        // fall through
         case 963:
           break;
         }
@@ -34326,10 +35018,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 963;
-          bitField3_ |= 0x00100000; // fall through
+          bitField3_ |= 0x00100000;
+        // fall through
         case 963:
           break;
         }
@@ -34345,10 +35039,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 963;
-          bitField3_ |= 0x00100000; // fall through
+          bitField3_ |= 0x00100000;
+        // fall through
         case 963:
           break;
         }
@@ -34395,10 +35091,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 978;
-          bitField3_ |= 0x00200000; // fall through
+          bitField3_ |= 0x00200000;
+        // fall through
         case 978:
           break;
         }
@@ -34434,10 +35132,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 978;
-          bitField3_ |= 0x00200000; // fall through
+          bitField3_ |= 0x00200000;
+        // fall through
         case 978:
           break;
         }
@@ -34503,10 +35203,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 978;
-          bitField3_ |= 0x00200000; // fall through
+          bitField3_ |= 0x00200000;
+        // fall through
         case 978:
           break;
         }
@@ -34522,10 +35224,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 978;
-          bitField3_ |= 0x00200000; // fall through
+          bitField3_ |= 0x00200000;
+        // fall through
         case 978:
           break;
         }
@@ -34572,10 +35276,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 991;
-          bitField3_ |= 0x00400000; // fall through
+          bitField3_ |= 0x00400000;
+        // fall through
         case 991:
           break;
         }
@@ -34611,10 +35317,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 991;
-          bitField3_ |= 0x00400000; // fall through
+          bitField3_ |= 0x00400000;
+        // fall through
         case 991:
           break;
         }
@@ -34680,10 +35388,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 991;
-          bitField3_ |= 0x00400000; // fall through
+          bitField3_ |= 0x00400000;
+        // fall through
         case 991:
           break;
         }
@@ -34699,10 +35409,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 991;
-          bitField3_ |= 0x00400000; // fall through
+          bitField3_ |= 0x00400000;
+        // fall through
         case 991:
           break;
         }
@@ -34749,10 +35461,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 993;
-          bitField3_ |= 0x00800000; // fall through
+          bitField3_ |= 0x00800000;
+        // fall through
         case 993:
           break;
         }
@@ -34788,10 +35502,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 993;
-          bitField3_ |= 0x00800000; // fall through
+          bitField3_ |= 0x00800000;
+        // fall through
         case 993:
           break;
         }
@@ -34857,10 +35573,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 993;
-          bitField3_ |= 0x00800000; // fall through
+          bitField3_ |= 0x00800000;
+        // fall through
         case 993:
           break;
         }
@@ -34876,10 +35594,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 993;
-          bitField3_ |= 0x00800000; // fall through
+          bitField3_ |= 0x00800000;
+        // fall through
         case 993:
           break;
         }
@@ -34926,10 +35646,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 994;
-          bitField3_ |= 0x01000000; // fall through
+          bitField3_ |= 0x01000000;
+        // fall through
         case 994:
           break;
         }
@@ -34965,10 +35687,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 994;
-          bitField3_ |= 0x01000000; // fall through
+          bitField3_ |= 0x01000000;
+        // fall through
         case 994:
           break;
         }
@@ -35034,10 +35758,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 994;
-          bitField3_ |= 0x01000000; // fall through
+          bitField3_ |= 0x01000000;
+        // fall through
         case 994:
           break;
         }
@@ -35053,10 +35779,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 994;
-          bitField3_ |= 0x01000000; // fall through
+          bitField3_ |= 0x01000000;
+        // fall through
         case 994:
           break;
         }
@@ -35103,10 +35831,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1027;
-          bitField3_ |= 0x02000000; // fall through
+          bitField3_ |= 0x02000000;
+        // fall through
         case 1027:
           break;
         }
@@ -35142,10 +35872,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1027;
-          bitField3_ |= 0x02000000; // fall through
+          bitField3_ |= 0x02000000;
+        // fall through
         case 1027:
           break;
         }
@@ -35211,10 +35943,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1027;
-          bitField3_ |= 0x02000000; // fall through
+          bitField3_ |= 0x02000000;
+        // fall through
         case 1027:
           break;
         }
@@ -35230,10 +35964,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1027;
-          bitField3_ |= 0x02000000; // fall through
+          bitField3_ |= 0x02000000;
+        // fall through
         case 1027:
           break;
         }
@@ -35280,10 +36016,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1030;
-          bitField3_ |= 0x04000000; // fall through
+          bitField3_ |= 0x04000000;
+        // fall through
         case 1030:
           break;
         }
@@ -35319,10 +36057,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1030;
-          bitField3_ |= 0x04000000; // fall through
+          bitField3_ |= 0x04000000;
+        // fall through
         case 1030:
           break;
         }
@@ -35388,10 +36128,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1030;
-          bitField3_ |= 0x04000000; // fall through
+          bitField3_ |= 0x04000000;
+        // fall through
         case 1030:
           break;
         }
@@ -35407,10 +36149,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1030;
-          bitField3_ |= 0x04000000; // fall through
+          bitField3_ |= 0x04000000;
+        // fall through
         case 1030:
           break;
         }
@@ -35457,10 +36201,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1033;
-          bitField3_ |= 0x08000000; // fall through
+          bitField3_ |= 0x08000000;
+        // fall through
         case 1033:
           break;
         }
@@ -35496,10 +36242,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1033;
-          bitField3_ |= 0x08000000; // fall through
+          bitField3_ |= 0x08000000;
+        // fall through
         case 1033:
           break;
         }
@@ -35565,10 +36313,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1033;
-          bitField3_ |= 0x08000000; // fall through
+          bitField3_ |= 0x08000000;
+        // fall through
         case 1033:
           break;
         }
@@ -35584,10 +36334,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1033;
-          bitField3_ |= 0x08000000; // fall through
+          bitField3_ |= 0x08000000;
+        // fall through
         case 1033:
           break;
         }
@@ -35634,10 +36386,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1043;
-          bitField3_ |= 0x10000000; // fall through
+          bitField3_ |= 0x10000000;
+        // fall through
         case 1043:
           break;
         }
@@ -35673,10 +36427,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1043;
-          bitField3_ |= 0x10000000; // fall through
+          bitField3_ |= 0x10000000;
+        // fall through
         case 1043:
           break;
         }
@@ -35742,10 +36498,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1043;
-          bitField3_ |= 0x10000000; // fall through
+          bitField3_ |= 0x10000000;
+        // fall through
         case 1043:
           break;
         }
@@ -35761,10 +36519,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1043;
-          bitField3_ |= 0x10000000; // fall through
+          bitField3_ |= 0x10000000;
+        // fall through
         case 1043:
           break;
         }
@@ -35811,10 +36571,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1096;
-          bitField3_ |= 0x20000000; // fall through
+          bitField3_ |= 0x20000000;
+        // fall through
         case 1096:
           break;
         }
@@ -35850,10 +36612,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1096;
-          bitField3_ |= 0x20000000; // fall through
+          bitField3_ |= 0x20000000;
+        // fall through
         case 1096:
           break;
         }
@@ -35919,10 +36683,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1096;
-          bitField3_ |= 0x20000000; // fall through
+          bitField3_ |= 0x20000000;
+        // fall through
         case 1096:
           break;
         }
@@ -35938,10 +36704,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1096;
-          bitField3_ |= 0x20000000; // fall through
+          bitField3_ |= 0x20000000;
+        // fall through
         case 1096:
           break;
         }
@@ -35988,10 +36756,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1111;
-          bitField3_ |= 0x40000000; // fall through
+          bitField3_ |= 0x40000000;
+        // fall through
         case 1111:
           break;
         }
@@ -36027,10 +36797,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1111;
-          bitField3_ |= 0x40000000; // fall through
+          bitField3_ |= 0x40000000;
+        // fall through
         case 1111:
           break;
         }
@@ -36096,10 +36868,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1111;
-          bitField3_ |= 0x40000000; // fall through
+          bitField3_ |= 0x40000000;
+        // fall through
         case 1111:
           break;
         }
@@ -36115,10 +36889,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1111;
-          bitField3_ |= 0x40000000; // fall through
+          bitField3_ |= 0x40000000;
+        // fall through
         case 1111:
           break;
         }
@@ -36165,10 +36941,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1141;
-          bitField3_ |= 0x80000000; // fall through
+          bitField3_ |= 0x80000000;
+        // fall through
         case 1141:
           break;
         }
@@ -36204,10 +36982,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1141;
-          bitField3_ |= 0x80000000; // fall through
+          bitField3_ |= 0x80000000;
+        // fall through
         case 1141:
           break;
         }
@@ -36273,10 +37053,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1141;
-          bitField3_ |= 0x80000000; // fall through
+          bitField3_ |= 0x80000000;
+        // fall through
         case 1141:
           break;
         }
@@ -36292,10 +37074,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1141;
-          bitField3_ |= 0x80000000; // fall through
+          bitField3_ |= 0x80000000;
+        // fall through
         case 1141:
           break;
         }
@@ -36342,10 +37126,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1146;
-          bitField4_ |= 0x00000001; // fall through
+          bitField4_ |= 0x00000001;
+        // fall through
         case 1146:
           break;
         }
@@ -36381,10 +37167,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1146;
-          bitField4_ |= 0x00000001; // fall through
+          bitField4_ |= 0x00000001;
+        // fall through
         case 1146:
           break;
         }
@@ -36450,10 +37238,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1146;
-          bitField4_ |= 0x00000001; // fall through
+          bitField4_ |= 0x00000001;
+        // fall through
         case 1146:
           break;
         }
@@ -36469,10 +37259,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1146;
-          bitField4_ |= 0x00000001; // fall through
+          bitField4_ |= 0x00000001;
+        // fall through
         case 1146:
           break;
         }
@@ -36519,10 +37311,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1182;
-          bitField4_ |= 0x00000002; // fall through
+          bitField4_ |= 0x00000002;
+        // fall through
         case 1182:
           break;
         }
@@ -36558,10 +37352,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1182;
-          bitField4_ |= 0x00000002; // fall through
+          bitField4_ |= 0x00000002;
+        // fall through
         case 1182:
           break;
         }
@@ -36627,10 +37423,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1182;
-          bitField4_ |= 0x00000002; // fall through
+          bitField4_ |= 0x00000002;
+        // fall through
         case 1182:
           break;
         }
@@ -36646,10 +37444,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1182;
-          bitField4_ |= 0x00000002; // fall through
+          bitField4_ |= 0x00000002;
+        // fall through
         case 1182:
           break;
         }
@@ -36696,10 +37496,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1187;
-          bitField4_ |= 0x00000004; // fall through
+          bitField4_ |= 0x00000004;
+        // fall through
         case 1187:
           break;
         }
@@ -36735,10 +37537,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1187;
-          bitField4_ |= 0x00000004; // fall through
+          bitField4_ |= 0x00000004;
+        // fall through
         case 1187:
           break;
         }
@@ -36804,10 +37608,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1187;
-          bitField4_ |= 0x00000004; // fall through
+          bitField4_ |= 0x00000004;
+        // fall through
         case 1187:
           break;
         }
@@ -36823,10 +37629,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1187;
-          bitField4_ |= 0x00000004; // fall through
+          bitField4_ |= 0x00000004;
+        // fall through
         case 1187:
           break;
         }
@@ -36873,10 +37681,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1205;
-          bitField4_ |= 0x00000008; // fall through
+          bitField4_ |= 0x00000008;
+        // fall through
         case 1205:
           break;
         }
@@ -36912,10 +37722,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1205;
-          bitField4_ |= 0x00000008; // fall through
+          bitField4_ |= 0x00000008;
+        // fall through
         case 1205:
           break;
         }
@@ -36981,10 +37793,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1205;
-          bitField4_ |= 0x00000008; // fall through
+          bitField4_ |= 0x00000008;
+        // fall through
         case 1205:
           break;
         }
@@ -37000,10 +37814,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1205;
-          bitField4_ |= 0x00000008; // fall through
+          bitField4_ |= 0x00000008;
+        // fall through
         case 1205:
           break;
         }
@@ -37050,10 +37866,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1229;
-          bitField4_ |= 0x00000010; // fall through
+          bitField4_ |= 0x00000010;
+        // fall through
         case 1229:
           break;
         }
@@ -37089,10 +37907,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1229;
-          bitField4_ |= 0x00000010; // fall through
+          bitField4_ |= 0x00000010;
+        // fall through
         case 1229:
           break;
         }
@@ -37158,10 +37978,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1229;
-          bitField4_ |= 0x00000010; // fall through
+          bitField4_ |= 0x00000010;
+        // fall through
         case 1229:
           break;
         }
@@ -37177,10 +37999,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1229;
-          bitField4_ |= 0x00000010; // fall through
+          bitField4_ |= 0x00000010;
+        // fall through
         case 1229:
           break;
         }
@@ -37227,10 +38051,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1243;
-          bitField4_ |= 0x00000020; // fall through
+          bitField4_ |= 0x00000020;
+        // fall through
         case 1243:
           break;
         }
@@ -37266,10 +38092,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1243;
-          bitField4_ |= 0x00000020; // fall through
+          bitField4_ |= 0x00000020;
+        // fall through
         case 1243:
           break;
         }
@@ -37335,10 +38163,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1243;
-          bitField4_ |= 0x00000020; // fall through
+          bitField4_ |= 0x00000020;
+        // fall through
         case 1243:
           break;
         }
@@ -37354,10 +38184,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1243;
-          bitField4_ |= 0x00000020; // fall through
+          bitField4_ |= 0x00000020;
+        // fall through
         case 1243:
           break;
         }
@@ -37404,10 +38236,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1256;
-          bitField4_ |= 0x00000040; // fall through
+          bitField4_ |= 0x00000040;
+        // fall through
         case 1256:
           break;
         }
@@ -37443,10 +38277,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1256;
-          bitField4_ |= 0x00000040; // fall through
+          bitField4_ |= 0x00000040;
+        // fall through
         case 1256:
           break;
         }
@@ -37512,10 +38348,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1256;
-          bitField4_ |= 0x00000040; // fall through
+          bitField4_ |= 0x00000040;
+        // fall through
         case 1256:
           break;
         }
@@ -37531,10 +38369,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1256;
-          bitField4_ |= 0x00000040; // fall through
+          bitField4_ |= 0x00000040;
+        // fall through
         case 1256:
           break;
         }
@@ -37581,10 +38421,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1275;
-          bitField4_ |= 0x00000080; // fall through
+          bitField4_ |= 0x00000080;
+        // fall through
         case 1275:
           break;
         }
@@ -37620,10 +38462,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1275;
-          bitField4_ |= 0x00000080; // fall through
+          bitField4_ |= 0x00000080;
+        // fall through
         case 1275:
           break;
         }
@@ -37689,10 +38533,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1275;
-          bitField4_ |= 0x00000080; // fall through
+          bitField4_ |= 0x00000080;
+        // fall through
         case 1275:
           break;
         }
@@ -37708,10 +38554,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1275;
-          bitField4_ |= 0x00000080; // fall through
+          bitField4_ |= 0x00000080;
+        // fall through
         case 1275:
           break;
         }
@@ -37758,10 +38606,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1293;
-          bitField4_ |= 0x00000100; // fall through
+          bitField4_ |= 0x00000100;
+        // fall through
         case 1293:
           break;
         }
@@ -37797,10 +38647,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1293;
-          bitField4_ |= 0x00000100; // fall through
+          bitField4_ |= 0x00000100;
+        // fall through
         case 1293:
           break;
         }
@@ -37866,10 +38718,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1293;
-          bitField4_ |= 0x00000100; // fall through
+          bitField4_ |= 0x00000100;
+        // fall through
         case 1293:
           break;
         }
@@ -37885,10 +38739,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1293;
-          bitField4_ |= 0x00000100; // fall through
+          bitField4_ |= 0x00000100;
+        // fall through
         case 1293:
           break;
         }
@@ -37935,10 +38791,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1317;
-          bitField4_ |= 0x00000200; // fall through
+          bitField4_ |= 0x00000200;
+        // fall through
         case 1317:
           break;
         }
@@ -37974,10 +38832,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1317;
-          bitField4_ |= 0x00000200; // fall through
+          bitField4_ |= 0x00000200;
+        // fall through
         case 1317:
           break;
         }
@@ -38043,10 +38903,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1317;
-          bitField4_ |= 0x00000200; // fall through
+          bitField4_ |= 0x00000200;
+        // fall through
         case 1317:
           break;
         }
@@ -38062,10 +38924,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1317;
-          bitField4_ |= 0x00000200; // fall through
+          bitField4_ |= 0x00000200;
+        // fall through
         case 1317:
           break;
         }
@@ -38112,10 +38976,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1332;
-          bitField4_ |= 0x00000400; // fall through
+          bitField4_ |= 0x00000400;
+        // fall through
         case 1332:
           break;
         }
@@ -38151,10 +39017,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1332;
-          bitField4_ |= 0x00000400; // fall through
+          bitField4_ |= 0x00000400;
+        // fall through
         case 1332:
           break;
         }
@@ -38220,10 +39088,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1332;
-          bitField4_ |= 0x00000400; // fall through
+          bitField4_ |= 0x00000400;
+        // fall through
         case 1332:
           break;
         }
@@ -38239,10 +39109,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1332;
-          bitField4_ |= 0x00000400; // fall through
+          bitField4_ |= 0x00000400;
+        // fall through
         case 1332:
           break;
         }
@@ -38289,10 +39161,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1339;
-          bitField4_ |= 0x00000800; // fall through
+          bitField4_ |= 0x00000800;
+        // fall through
         case 1339:
           break;
         }
@@ -38328,10 +39202,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1339;
-          bitField4_ |= 0x00000800; // fall through
+          bitField4_ |= 0x00000800;
+        // fall through
         case 1339:
           break;
         }
@@ -38397,10 +39273,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1339;
-          bitField4_ |= 0x00000800; // fall through
+          bitField4_ |= 0x00000800;
+        // fall through
         case 1339:
           break;
         }
@@ -38416,10 +39294,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1339;
-          bitField4_ |= 0x00000800; // fall through
+          bitField4_ |= 0x00000800;
+        // fall through
         case 1339:
           break;
         }
@@ -38466,10 +39346,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1345;
-          bitField4_ |= 0x00001000; // fall through
+          bitField4_ |= 0x00001000;
+        // fall through
         case 1345:
           break;
         }
@@ -38505,10 +39387,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1345;
-          bitField4_ |= 0x00001000; // fall through
+          bitField4_ |= 0x00001000;
+        // fall through
         case 1345:
           break;
         }
@@ -38574,10 +39458,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1345;
-          bitField4_ |= 0x00001000; // fall through
+          bitField4_ |= 0x00001000;
+        // fall through
         case 1345:
           break;
         }
@@ -38593,10 +39479,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1345;
-          bitField4_ |= 0x00001000; // fall through
+          bitField4_ |= 0x00001000;
+        // fall through
         case 1345:
           break;
         }
@@ -38643,10 +39531,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1349;
-          bitField4_ |= 0x00002000; // fall through
+          bitField4_ |= 0x00002000;
+        // fall through
         case 1349:
           break;
         }
@@ -38682,10 +39572,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1349;
-          bitField4_ |= 0x00002000; // fall through
+          bitField4_ |= 0x00002000;
+        // fall through
         case 1349:
           break;
         }
@@ -38751,10 +39643,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1349;
-          bitField4_ |= 0x00002000; // fall through
+          bitField4_ |= 0x00002000;
+        // fall through
         case 1349:
           break;
         }
@@ -38770,10 +39664,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1349;
-          bitField4_ |= 0x00002000; // fall through
+          bitField4_ |= 0x00002000;
+        // fall through
         case 1349:
           break;
         }
@@ -38820,10 +39716,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1358;
-          bitField4_ |= 0x00004000; // fall through
+          bitField4_ |= 0x00004000;
+        // fall through
         case 1358:
           break;
         }
@@ -38859,10 +39757,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1358;
-          bitField4_ |= 0x00004000; // fall through
+          bitField4_ |= 0x00004000;
+        // fall through
         case 1358:
           break;
         }
@@ -38928,10 +39828,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1358;
-          bitField4_ |= 0x00004000; // fall through
+          bitField4_ |= 0x00004000;
+        // fall through
         case 1358:
           break;
         }
@@ -38947,10 +39849,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1358;
-          bitField4_ |= 0x00004000; // fall through
+          bitField4_ |= 0x00004000;
+        // fall through
         case 1358:
           break;
         }
@@ -38997,10 +39901,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1383;
-          bitField4_ |= 0x00008000; // fall through
+          bitField4_ |= 0x00008000;
+        // fall through
         case 1383:
           break;
         }
@@ -39036,10 +39942,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1383;
-          bitField4_ |= 0x00008000; // fall through
+          bitField4_ |= 0x00008000;
+        // fall through
         case 1383:
           break;
         }
@@ -39105,10 +40013,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1383;
-          bitField4_ |= 0x00008000; // fall through
+          bitField4_ |= 0x00008000;
+        // fall through
         case 1383:
           break;
         }
@@ -39124,10 +40034,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1383;
-          bitField4_ |= 0x00008000; // fall through
+          bitField4_ |= 0x00008000;
+        // fall through
         case 1383:
           break;
         }
@@ -39174,10 +40086,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1415;
-          bitField4_ |= 0x00010000; // fall through
+          bitField4_ |= 0x00010000;
+        // fall through
         case 1415:
           break;
         }
@@ -39213,10 +40127,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1415;
-          bitField4_ |= 0x00010000; // fall through
+          bitField4_ |= 0x00010000;
+        // fall through
         case 1415:
           break;
         }
@@ -39282,10 +40198,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1415;
-          bitField4_ |= 0x00010000; // fall through
+          bitField4_ |= 0x00010000;
+        // fall through
         case 1415:
           break;
         }
@@ -39301,10 +40219,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1415;
-          bitField4_ |= 0x00010000; // fall through
+          bitField4_ |= 0x00010000;
+        // fall through
         case 1415:
           break;
         }
@@ -39351,10 +40271,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1417;
-          bitField4_ |= 0x00020000; // fall through
+          bitField4_ |= 0x00020000;
+        // fall through
         case 1417:
           break;
         }
@@ -39390,10 +40312,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1417;
-          bitField4_ |= 0x00020000; // fall through
+          bitField4_ |= 0x00020000;
+        // fall through
         case 1417:
           break;
         }
@@ -39459,10 +40383,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1417;
-          bitField4_ |= 0x00020000; // fall through
+          bitField4_ |= 0x00020000;
+        // fall through
         case 1417:
           break;
         }
@@ -39478,10 +40404,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1417;
-          bitField4_ |= 0x00020000; // fall through
+          bitField4_ |= 0x00020000;
+        // fall through
         case 1417:
           break;
         }
@@ -39528,10 +40456,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1419;
-          bitField4_ |= 0x00040000; // fall through
+          bitField4_ |= 0x00040000;
+        // fall through
         case 1419:
           break;
         }
@@ -39567,10 +40497,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1419;
-          bitField4_ |= 0x00040000; // fall through
+          bitField4_ |= 0x00040000;
+        // fall through
         case 1419:
           break;
         }
@@ -39636,10 +40568,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1419;
-          bitField4_ |= 0x00040000; // fall through
+          bitField4_ |= 0x00040000;
+        // fall through
         case 1419:
           break;
         }
@@ -39655,10 +40589,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1419;
-          bitField4_ |= 0x00040000; // fall through
+          bitField4_ |= 0x00040000;
+        // fall through
         case 1419:
           break;
         }
@@ -39705,10 +40641,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1434;
-          bitField4_ |= 0x00080000; // fall through
+          bitField4_ |= 0x00080000;
+        // fall through
         case 1434:
           break;
         }
@@ -39744,10 +40682,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1434;
-          bitField4_ |= 0x00080000; // fall through
+          bitField4_ |= 0x00080000;
+        // fall through
         case 1434:
           break;
         }
@@ -39813,10 +40753,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1434;
-          bitField4_ |= 0x00080000; // fall through
+          bitField4_ |= 0x00080000;
+        // fall through
         case 1434:
           break;
         }
@@ -39832,10 +40774,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1434;
-          bitField4_ |= 0x00080000; // fall through
+          bitField4_ |= 0x00080000;
+        // fall through
         case 1434:
           break;
         }
@@ -39882,10 +40826,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1469;
-          bitField4_ |= 0x00100000; // fall through
+          bitField4_ |= 0x00100000;
+        // fall through
         case 1469:
           break;
         }
@@ -39921,10 +40867,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1469;
-          bitField4_ |= 0x00100000; // fall through
+          bitField4_ |= 0x00100000;
+        // fall through
         case 1469:
           break;
         }
@@ -39990,10 +40938,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1469;
-          bitField4_ |= 0x00100000; // fall through
+          bitField4_ |= 0x00100000;
+        // fall through
         case 1469:
           break;
         }
@@ -40009,10 +40959,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1469;
-          bitField4_ |= 0x00100000; // fall through
+          bitField4_ |= 0x00100000;
+        // fall through
         case 1469:
           break;
         }
@@ -40059,10 +41011,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1512;
-          bitField4_ |= 0x00200000; // fall through
+          bitField4_ |= 0x00200000;
+        // fall through
         case 1512:
           break;
         }
@@ -40098,10 +41052,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1512;
-          bitField4_ |= 0x00200000; // fall through
+          bitField4_ |= 0x00200000;
+        // fall through
         case 1512:
           break;
         }
@@ -40167,10 +41123,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1512;
-          bitField4_ |= 0x00200000; // fall through
+          bitField4_ |= 0x00200000;
+        // fall through
         case 1512:
           break;
         }
@@ -40186,10 +41144,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1512;
-          bitField4_ |= 0x00200000; // fall through
+          bitField4_ |= 0x00200000;
+        // fall through
         case 1512:
           break;
         }
@@ -40236,10 +41196,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1514;
-          bitField4_ |= 0x00400000; // fall through
+          bitField4_ |= 0x00400000;
+        // fall through
         case 1514:
           break;
         }
@@ -40275,10 +41237,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1514;
-          bitField4_ |= 0x00400000; // fall through
+          bitField4_ |= 0x00400000;
+        // fall through
         case 1514:
           break;
         }
@@ -40344,10 +41308,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1514;
-          bitField4_ |= 0x00400000; // fall through
+          bitField4_ |= 0x00400000;
+        // fall through
         case 1514:
           break;
         }
@@ -40363,10 +41329,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1514;
-          bitField4_ |= 0x00400000; // fall through
+          bitField4_ |= 0x00400000;
+        // fall through
         case 1514:
           break;
         }
@@ -40413,10 +41381,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1567;
-          bitField4_ |= 0x00800000; // fall through
+          bitField4_ |= 0x00800000;
+        // fall through
         case 1567:
           break;
         }
@@ -40452,10 +41422,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1567;
-          bitField4_ |= 0x00800000; // fall through
+          bitField4_ |= 0x00800000;
+        // fall through
         case 1567:
           break;
         }
@@ -40521,10 +41493,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1567;
-          bitField4_ |= 0x00800000; // fall through
+          bitField4_ |= 0x00800000;
+        // fall through
         case 1567:
           break;
         }
@@ -40540,10 +41514,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1567;
-          bitField4_ |= 0x00800000; // fall through
+          bitField4_ |= 0x00800000;
+        // fall through
         case 1567:
           break;
         }
@@ -40590,10 +41566,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1569;
-          bitField4_ |= 0x01000000; // fall through
+          bitField4_ |= 0x01000000;
+        // fall through
         case 1569:
           break;
         }
@@ -40629,10 +41607,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1569;
-          bitField4_ |= 0x01000000; // fall through
+          bitField4_ |= 0x01000000;
+        // fall through
         case 1569:
           break;
         }
@@ -40698,10 +41678,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1569;
-          bitField4_ |= 0x01000000; // fall through
+          bitField4_ |= 0x01000000;
+        // fall through
         case 1569:
           break;
         }
@@ -40717,10 +41699,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1569;
-          bitField4_ |= 0x01000000; // fall through
+          bitField4_ |= 0x01000000;
+        // fall through
         case 1569:
           break;
         }
@@ -40767,10 +41751,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1576;
-          bitField4_ |= 0x02000000; // fall through
+          bitField4_ |= 0x02000000;
+        // fall through
         case 1576:
           break;
         }
@@ -40806,10 +41792,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1576;
-          bitField4_ |= 0x02000000; // fall through
+          bitField4_ |= 0x02000000;
+        // fall through
         case 1576:
           break;
         }
@@ -40875,10 +41863,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1576;
-          bitField4_ |= 0x02000000; // fall through
+          bitField4_ |= 0x02000000;
+        // fall through
         case 1576:
           break;
         }
@@ -40894,10 +41884,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1576;
-          bitField4_ |= 0x02000000; // fall through
+          bitField4_ |= 0x02000000;
+        // fall through
         case 1576:
           break;
         }
@@ -40944,10 +41936,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1588;
-          bitField4_ |= 0x04000000; // fall through
+          bitField4_ |= 0x04000000;
+        // fall through
         case 1588:
           break;
         }
@@ -40983,10 +41977,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1588;
-          bitField4_ |= 0x04000000; // fall through
+          bitField4_ |= 0x04000000;
+        // fall through
         case 1588:
           break;
         }
@@ -41052,10 +42048,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1588;
-          bitField4_ |= 0x04000000; // fall through
+          bitField4_ |= 0x04000000;
+        // fall through
         case 1588:
           break;
         }
@@ -41071,10 +42069,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1588;
-          bitField4_ |= 0x04000000; // fall through
+          bitField4_ |= 0x04000000;
+        // fall through
         case 1588:
           break;
         }
@@ -41121,10 +42121,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1590;
-          bitField4_ |= 0x08000000; // fall through
+          bitField4_ |= 0x08000000;
+        // fall through
         case 1590:
           break;
         }
@@ -41160,10 +42162,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1590;
-          bitField4_ |= 0x08000000; // fall through
+          bitField4_ |= 0x08000000;
+        // fall through
         case 1590:
           break;
         }
@@ -41229,10 +42233,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1590;
-          bitField4_ |= 0x08000000; // fall through
+          bitField4_ |= 0x08000000;
+        // fall through
         case 1590:
           break;
         }
@@ -41248,10 +42254,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1590;
-          bitField4_ |= 0x08000000; // fall through
+          bitField4_ |= 0x08000000;
+        // fall through
         case 1590:
           break;
         }
@@ -41298,10 +42306,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1593;
-          bitField4_ |= 0x10000000; // fall through
+          bitField4_ |= 0x10000000;
+        // fall through
         case 1593:
           break;
         }
@@ -41337,10 +42347,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1593;
-          bitField4_ |= 0x10000000; // fall through
+          bitField4_ |= 0x10000000;
+        // fall through
         case 1593:
           break;
         }
@@ -41406,10 +42418,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1593;
-          bitField4_ |= 0x10000000; // fall through
+          bitField4_ |= 0x10000000;
+        // fall through
         case 1593:
           break;
         }
@@ -41425,10 +42439,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1593;
-          bitField4_ |= 0x10000000; // fall through
+          bitField4_ |= 0x10000000;
+        // fall through
         case 1593:
           break;
         }
@@ -41475,10 +42491,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1594;
-          bitField4_ |= 0x20000000; // fall through
+          bitField4_ |= 0x20000000;
+        // fall through
         case 1594:
           break;
         }
@@ -41514,10 +42532,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1594;
-          bitField4_ |= 0x20000000; // fall through
+          bitField4_ |= 0x20000000;
+        // fall through
         case 1594:
           break;
         }
@@ -41583,10 +42603,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1594;
-          bitField4_ |= 0x20000000; // fall through
+          bitField4_ |= 0x20000000;
+        // fall through
         case 1594:
           break;
         }
@@ -41602,10 +42624,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1594;
-          bitField4_ |= 0x20000000; // fall through
+          bitField4_ |= 0x20000000;
+        // fall through
         case 1594:
           break;
         }
@@ -41652,10 +42676,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1596;
-          bitField4_ |= 0x40000000; // fall through
+          bitField4_ |= 0x40000000;
+        // fall through
         case 1596:
           break;
         }
@@ -41691,10 +42717,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1596;
-          bitField4_ |= 0x40000000; // fall through
+          bitField4_ |= 0x40000000;
+        // fall through
         case 1596:
           break;
         }
@@ -41760,10 +42788,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1596;
-          bitField4_ |= 0x40000000; // fall through
+          bitField4_ |= 0x40000000;
+        // fall through
         case 1596:
           break;
         }
@@ -41779,10 +42809,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1596;
-          bitField4_ |= 0x40000000; // fall through
+          bitField4_ |= 0x40000000;
+        // fall through
         case 1596:
           break;
         }
@@ -41829,10 +42861,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1615;
-          bitField4_ |= 0x80000000; // fall through
+          bitField4_ |= 0x80000000;
+        // fall through
         case 1615:
           break;
         }
@@ -41868,10 +42902,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1615;
-          bitField4_ |= 0x80000000; // fall through
+          bitField4_ |= 0x80000000;
+        // fall through
         case 1615:
           break;
         }
@@ -41937,10 +42973,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1615;
-          bitField4_ |= 0x80000000; // fall through
+          bitField4_ |= 0x80000000;
+        // fall through
         case 1615:
           break;
         }
@@ -41956,10 +42994,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1615;
-          bitField4_ |= 0x80000000; // fall through
+          bitField4_ |= 0x80000000;
+        // fall through
         case 1615:
           break;
         }
@@ -42006,10 +43046,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1631;
-          bitField5_ |= 0x00000001; // fall through
+          bitField5_ |= 0x00000001;
+        // fall through
         case 1631:
           break;
         }
@@ -42045,10 +43087,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1631;
-          bitField5_ |= 0x00000001; // fall through
+          bitField5_ |= 0x00000001;
+        // fall through
         case 1631:
           break;
         }
@@ -42114,10 +43158,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1631;
-          bitField5_ |= 0x00000001; // fall through
+          bitField5_ |= 0x00000001;
+        // fall through
         case 1631:
           break;
         }
@@ -42133,10 +43179,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1631;
-          bitField5_ |= 0x00000001; // fall through
+          bitField5_ |= 0x00000001;
+        // fall through
         case 1631:
           break;
         }
@@ -42183,10 +43231,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1640;
-          bitField5_ |= 0x00000002; // fall through
+          bitField5_ |= 0x00000002;
+        // fall through
         case 1640:
           break;
         }
@@ -42222,10 +43272,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1640;
-          bitField5_ |= 0x00000002; // fall through
+          bitField5_ |= 0x00000002;
+        // fall through
         case 1640:
           break;
         }
@@ -42291,10 +43343,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1640;
-          bitField5_ |= 0x00000002; // fall through
+          bitField5_ |= 0x00000002;
+        // fall through
         case 1640:
           break;
         }
@@ -42310,10 +43364,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1640;
-          bitField5_ |= 0x00000002; // fall through
+          bitField5_ |= 0x00000002;
+        // fall through
         case 1640:
           break;
         }
@@ -42360,10 +43416,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1641;
-          bitField5_ |= 0x00000004; // fall through
+          bitField5_ |= 0x00000004;
+        // fall through
         case 1641:
           break;
         }
@@ -42399,10 +43457,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1641;
-          bitField5_ |= 0x00000004; // fall through
+          bitField5_ |= 0x00000004;
+        // fall through
         case 1641:
           break;
         }
@@ -42468,10 +43528,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1641;
-          bitField5_ |= 0x00000004; // fall through
+          bitField5_ |= 0x00000004;
+        // fall through
         case 1641:
           break;
         }
@@ -42487,10 +43549,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1641;
-          bitField5_ |= 0x00000004; // fall through
+          bitField5_ |= 0x00000004;
+        // fall through
         case 1641:
           break;
         }
@@ -42537,10 +43601,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1647;
-          bitField5_ |= 0x00000008; // fall through
+          bitField5_ |= 0x00000008;
+        // fall through
         case 1647:
           break;
         }
@@ -42576,10 +43642,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1647;
-          bitField5_ |= 0x00000008; // fall through
+          bitField5_ |= 0x00000008;
+        // fall through
         case 1647:
           break;
         }
@@ -42645,10 +43713,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1647;
-          bitField5_ |= 0x00000008; // fall through
+          bitField5_ |= 0x00000008;
+        // fall through
         case 1647:
           break;
         }
@@ -42664,10 +43734,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1647;
-          bitField5_ |= 0x00000008; // fall through
+          bitField5_ |= 0x00000008;
+        // fall through
         case 1647:
           break;
         }
@@ -42714,10 +43786,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1685;
-          bitField5_ |= 0x00000010; // fall through
+          bitField5_ |= 0x00000010;
+        // fall through
         case 1685:
           break;
         }
@@ -42753,10 +43827,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1685;
-          bitField5_ |= 0x00000010; // fall through
+          bitField5_ |= 0x00000010;
+        // fall through
         case 1685:
           break;
         }
@@ -42822,10 +43898,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1685;
-          bitField5_ |= 0x00000010; // fall through
+          bitField5_ |= 0x00000010;
+        // fall through
         case 1685:
           break;
         }
@@ -42841,10 +43919,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1685;
-          bitField5_ |= 0x00000010; // fall through
+          bitField5_ |= 0x00000010;
+        // fall through
         case 1685:
           break;
         }
@@ -42891,10 +43971,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1707;
-          bitField5_ |= 0x00000020; // fall through
+          bitField5_ |= 0x00000020;
+        // fall through
         case 1707:
           break;
         }
@@ -42930,10 +44012,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1707;
-          bitField5_ |= 0x00000020; // fall through
+          bitField5_ |= 0x00000020;
+        // fall through
         case 1707:
           break;
         }
@@ -42999,10 +44083,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1707;
-          bitField5_ |= 0x00000020; // fall through
+          bitField5_ |= 0x00000020;
+        // fall through
         case 1707:
           break;
         }
@@ -43018,10 +44104,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1707;
-          bitField5_ |= 0x00000020; // fall through
+          bitField5_ |= 0x00000020;
+        // fall through
         case 1707:
           break;
         }
@@ -43068,10 +44156,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1713;
-          bitField5_ |= 0x00000040; // fall through
+          bitField5_ |= 0x00000040;
+        // fall through
         case 1713:
           break;
         }
@@ -43107,10 +44197,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1713;
-          bitField5_ |= 0x00000040; // fall through
+          bitField5_ |= 0x00000040;
+        // fall through
         case 1713:
           break;
         }
@@ -43176,10 +44268,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1713;
-          bitField5_ |= 0x00000040; // fall through
+          bitField5_ |= 0x00000040;
+        // fall through
         case 1713:
           break;
         }
@@ -43195,10 +44289,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1713;
-          bitField5_ |= 0x00000040; // fall through
+          bitField5_ |= 0x00000040;
+        // fall through
         case 1713:
           break;
         }
@@ -43245,10 +44341,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1744;
-          bitField5_ |= 0x00000080; // fall through
+          bitField5_ |= 0x00000080;
+        // fall through
         case 1744:
           break;
         }
@@ -43284,10 +44382,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1744;
-          bitField5_ |= 0x00000080; // fall through
+          bitField5_ |= 0x00000080;
+        // fall through
         case 1744:
           break;
         }
@@ -43353,10 +44453,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1744;
-          bitField5_ |= 0x00000080; // fall through
+          bitField5_ |= 0x00000080;
+        // fall through
         case 1744:
           break;
         }
@@ -43372,10 +44474,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1744;
-          bitField5_ |= 0x00000080; // fall through
+          bitField5_ |= 0x00000080;
+        // fall through
         case 1744:
           break;
         }
@@ -43422,10 +44526,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1746;
-          bitField5_ |= 0x00000100; // fall through
+          bitField5_ |= 0x00000100;
+        // fall through
         case 1746:
           break;
         }
@@ -43461,10 +44567,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1746;
-          bitField5_ |= 0x00000100; // fall through
+          bitField5_ |= 0x00000100;
+        // fall through
         case 1746:
           break;
         }
@@ -43530,10 +44638,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1746;
-          bitField5_ |= 0x00000100; // fall through
+          bitField5_ |= 0x00000100;
+        // fall through
         case 1746:
           break;
         }
@@ -43549,10 +44659,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1746;
-          bitField5_ |= 0x00000100; // fall through
+          bitField5_ |= 0x00000100;
+        // fall through
         case 1746:
           break;
         }
@@ -43599,10 +44711,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1751;
-          bitField5_ |= 0x00000200; // fall through
+          bitField5_ |= 0x00000200;
+        // fall through
         case 1751:
           break;
         }
@@ -43638,10 +44752,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1751;
-          bitField5_ |= 0x00000200; // fall through
+          bitField5_ |= 0x00000200;
+        // fall through
         case 1751:
           break;
         }
@@ -43707,10 +44823,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1751;
-          bitField5_ |= 0x00000200; // fall through
+          bitField5_ |= 0x00000200;
+        // fall through
         case 1751:
           break;
         }
@@ -43726,10 +44844,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1751;
-          bitField5_ |= 0x00000200; // fall through
+          bitField5_ |= 0x00000200;
+        // fall through
         case 1751:
           break;
         }
@@ -43776,10 +44896,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1761;
-          bitField5_ |= 0x00000400; // fall through
+          bitField5_ |= 0x00000400;
+        // fall through
         case 1761:
           break;
         }
@@ -43815,10 +44937,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1761;
-          bitField5_ |= 0x00000400; // fall through
+          bitField5_ |= 0x00000400;
+        // fall through
         case 1761:
           break;
         }
@@ -43884,10 +45008,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1761;
-          bitField5_ |= 0x00000400; // fall through
+          bitField5_ |= 0x00000400;
+        // fall through
         case 1761:
           break;
         }
@@ -43903,10 +45029,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1761;
-          bitField5_ |= 0x00000400; // fall through
+          bitField5_ |= 0x00000400;
+        // fall through
         case 1761:
           break;
         }
@@ -43953,10 +45081,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1765;
-          bitField5_ |= 0x00000800; // fall through
+          bitField5_ |= 0x00000800;
+        // fall through
         case 1765:
           break;
         }
@@ -43992,10 +45122,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1765;
-          bitField5_ |= 0x00000800; // fall through
+          bitField5_ |= 0x00000800;
+        // fall through
         case 1765:
           break;
         }
@@ -44061,10 +45193,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1765;
-          bitField5_ |= 0x00000800; // fall through
+          bitField5_ |= 0x00000800;
+        // fall through
         case 1765:
           break;
         }
@@ -44080,10 +45214,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1765;
-          bitField5_ |= 0x00000800; // fall through
+          bitField5_ |= 0x00000800;
+        // fall through
         case 1765:
           break;
         }
@@ -44130,10 +45266,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1773;
-          bitField5_ |= 0x00001000; // fall through
+          bitField5_ |= 0x00001000;
+        // fall through
         case 1773:
           break;
         }
@@ -44169,10 +45307,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1773;
-          bitField5_ |= 0x00001000; // fall through
+          bitField5_ |= 0x00001000;
+        // fall through
         case 1773:
           break;
         }
@@ -44238,10 +45378,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1773;
-          bitField5_ |= 0x00001000; // fall through
+          bitField5_ |= 0x00001000;
+        // fall through
         case 1773:
           break;
         }
@@ -44257,10 +45399,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1773;
-          bitField5_ |= 0x00001000; // fall through
+          bitField5_ |= 0x00001000;
+        // fall through
         case 1773:
           break;
         }
@@ -44307,10 +45451,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1796;
-          bitField5_ |= 0x00002000; // fall through
+          bitField5_ |= 0x00002000;
+        // fall through
         case 1796:
           break;
         }
@@ -44346,10 +45492,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1796;
-          bitField5_ |= 0x00002000; // fall through
+          bitField5_ |= 0x00002000;
+        // fall through
         case 1796:
           break;
         }
@@ -44415,10 +45563,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1796;
-          bitField5_ |= 0x00002000; // fall through
+          bitField5_ |= 0x00002000;
+        // fall through
         case 1796:
           break;
         }
@@ -44434,10 +45584,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1796;
-          bitField5_ |= 0x00002000; // fall through
+          bitField5_ |= 0x00002000;
+        // fall through
         case 1796:
           break;
         }
@@ -44484,10 +45636,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1818;
-          bitField5_ |= 0x00004000; // fall through
+          bitField5_ |= 0x00004000;
+        // fall through
         case 1818:
           break;
         }
@@ -44523,10 +45677,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1818;
-          bitField5_ |= 0x00004000; // fall through
+          bitField5_ |= 0x00004000;
+        // fall through
         case 1818:
           break;
         }
@@ -44592,10 +45748,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1818;
-          bitField5_ |= 0x00004000; // fall through
+          bitField5_ |= 0x00004000;
+        // fall through
         case 1818:
           break;
         }
@@ -44611,10 +45769,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1818;
-          bitField5_ |= 0x00004000; // fall through
+          bitField5_ |= 0x00004000;
+        // fall through
         case 1818:
           break;
         }
@@ -44661,10 +45821,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1821;
-          bitField5_ |= 0x00008000; // fall through
+          bitField5_ |= 0x00008000;
+        // fall through
         case 1821:
           break;
         }
@@ -44700,10 +45862,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1821;
-          bitField5_ |= 0x00008000; // fall through
+          bitField5_ |= 0x00008000;
+        // fall through
         case 1821:
           break;
         }
@@ -44769,10 +45933,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1821;
-          bitField5_ |= 0x00008000; // fall through
+          bitField5_ |= 0x00008000;
+        // fall through
         case 1821:
           break;
         }
@@ -44788,10 +45954,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1821;
-          bitField5_ |= 0x00008000; // fall through
+          bitField5_ |= 0x00008000;
+        // fall through
         case 1821:
           break;
         }
@@ -44838,10 +46006,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1827;
-          bitField5_ |= 0x00010000; // fall through
+          bitField5_ |= 0x00010000;
+        // fall through
         case 1827:
           break;
         }
@@ -44877,10 +46047,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1827;
-          bitField5_ |= 0x00010000; // fall through
+          bitField5_ |= 0x00010000;
+        // fall through
         case 1827:
           break;
         }
@@ -44946,10 +46118,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1827;
-          bitField5_ |= 0x00010000; // fall through
+          bitField5_ |= 0x00010000;
+        // fall through
         case 1827:
           break;
         }
@@ -44965,10 +46139,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1827;
-          bitField5_ |= 0x00010000; // fall through
+          bitField5_ |= 0x00010000;
+        // fall through
         case 1827:
           break;
         }
@@ -45015,10 +46191,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1926;
-          bitField5_ |= 0x00020000; // fall through
+          bitField5_ |= 0x00020000;
+        // fall through
         case 1926:
           break;
         }
@@ -45054,10 +46232,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1926;
-          bitField5_ |= 0x00020000; // fall through
+          bitField5_ |= 0x00020000;
+        // fall through
         case 1926:
           break;
         }
@@ -45123,10 +46303,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1926;
-          bitField5_ |= 0x00020000; // fall through
+          bitField5_ |= 0x00020000;
+        // fall through
         case 1926:
           break;
         }
@@ -45142,10 +46324,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1926;
-          bitField5_ |= 0x00020000; // fall through
+          bitField5_ |= 0x00020000;
+        // fall through
         case 1926:
           break;
         }
@@ -45192,10 +46376,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1928;
-          bitField5_ |= 0x00040000; // fall through
+          bitField5_ |= 0x00040000;
+        // fall through
         case 1928:
           break;
         }
@@ -45231,10 +46417,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1928;
-          bitField5_ |= 0x00040000; // fall through
+          bitField5_ |= 0x00040000;
+        // fall through
         case 1928:
           break;
         }
@@ -45300,10 +46488,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1928;
-          bitField5_ |= 0x00040000; // fall through
+          bitField5_ |= 0x00040000;
+        // fall through
         case 1928:
           break;
         }
@@ -45319,10 +46509,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1928;
-          bitField5_ |= 0x00040000; // fall through
+          bitField5_ |= 0x00040000;
+        // fall through
         case 1928:
           break;
         }
@@ -45369,10 +46561,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1945;
-          bitField5_ |= 0x00080000; // fall through
+          bitField5_ |= 0x00080000;
+        // fall through
         case 1945:
           break;
         }
@@ -45408,10 +46602,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1945;
-          bitField5_ |= 0x00080000; // fall through
+          bitField5_ |= 0x00080000;
+        // fall through
         case 1945:
           break;
         }
@@ -45477,10 +46673,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1945;
-          bitField5_ |= 0x00080000; // fall through
+          bitField5_ |= 0x00080000;
+        // fall through
         case 1945:
           break;
         }
@@ -45496,10 +46694,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1945;
-          bitField5_ |= 0x00080000; // fall through
+          bitField5_ |= 0x00080000;
+        // fall through
         case 1945:
           break;
         }
@@ -45546,10 +46746,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1979;
-          bitField5_ |= 0x00100000; // fall through
+          bitField5_ |= 0x00100000;
+        // fall through
         case 1979:
           break;
         }
@@ -45585,10 +46787,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1979;
-          bitField5_ |= 0x00100000; // fall through
+          bitField5_ |= 0x00100000;
+        // fall through
         case 1979:
           break;
         }
@@ -45654,10 +46858,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1979;
-          bitField5_ |= 0x00100000; // fall through
+          bitField5_ |= 0x00100000;
+        // fall through
         case 1979:
           break;
         }
@@ -45673,10 +46879,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1979;
-          bitField5_ |= 0x00100000; // fall through
+          bitField5_ |= 0x00100000;
+        // fall through
         case 1979:
           break;
         }
@@ -45723,10 +46931,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1983;
-          bitField5_ |= 0x00200000; // fall through
+          bitField5_ |= 0x00200000;
+        // fall through
         case 1983:
           break;
         }
@@ -45762,10 +46972,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1983;
-          bitField5_ |= 0x00200000; // fall through
+          bitField5_ |= 0x00200000;
+        // fall through
         case 1983:
           break;
         }
@@ -45831,10 +47043,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1983;
-          bitField5_ |= 0x00200000; // fall through
+          bitField5_ |= 0x00200000;
+        // fall through
         case 1983:
           break;
         }
@@ -45850,10 +47064,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1983;
-          bitField5_ |= 0x00200000; // fall through
+          bitField5_ |= 0x00200000;
+        // fall through
         case 1983:
           break;
         }
@@ -45900,10 +47116,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1989;
-          bitField5_ |= 0x00400000; // fall through
+          bitField5_ |= 0x00400000;
+        // fall through
         case 1989:
           break;
         }
@@ -45939,10 +47157,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1989;
-          bitField5_ |= 0x00400000; // fall through
+          bitField5_ |= 0x00400000;
+        // fall through
         case 1989:
           break;
         }
@@ -46008,10 +47228,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1989;
-          bitField5_ |= 0x00400000; // fall through
+          bitField5_ |= 0x00400000;
+        // fall through
         case 1989:
           break;
         }
@@ -46027,10 +47249,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1989;
-          bitField5_ |= 0x00400000; // fall through
+          bitField5_ |= 0x00400000;
+        // fall through
         case 1989:
           break;
         }
@@ -46077,10 +47301,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1994;
-          bitField5_ |= 0x00800000; // fall through
+          bitField5_ |= 0x00800000;
+        // fall through
         case 1994:
           break;
         }
@@ -46116,10 +47342,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1994;
-          bitField5_ |= 0x00800000; // fall through
+          bitField5_ |= 0x00800000;
+        // fall through
         case 1994:
           break;
         }
@@ -46185,10 +47413,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1994;
-          bitField5_ |= 0x00800000; // fall through
+          bitField5_ |= 0x00800000;
+        // fall through
         case 1994:
           break;
         }
@@ -46204,10 +47434,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1994;
-          bitField5_ |= 0x00800000; // fall through
+          bitField5_ |= 0x00800000;
+        // fall through
         case 1994:
           break;
         }
@@ -46254,10 +47486,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1998;
-          bitField5_ |= 0x01000000; // fall through
+          bitField5_ |= 0x01000000;
+        // fall through
         case 1998:
           break;
         }
@@ -46293,10 +47527,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1998;
-          bitField5_ |= 0x01000000; // fall through
+          bitField5_ |= 0x01000000;
+        // fall through
         case 1998:
           break;
         }
@@ -46362,10 +47598,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1998;
-          bitField5_ |= 0x01000000; // fall through
+          bitField5_ |= 0x01000000;
+        // fall through
         case 1998:
           break;
         }
@@ -46381,10 +47619,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1998;
-          bitField5_ |= 0x01000000; // fall through
+          bitField5_ |= 0x01000000;
+        // fall through
         case 1998:
           break;
         }
@@ -46431,10 +47671,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2010;
-          bitField5_ |= 0x02000000; // fall through
+          bitField5_ |= 0x02000000;
+        // fall through
         case 2010:
           break;
         }
@@ -46470,10 +47712,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2010;
-          bitField5_ |= 0x02000000; // fall through
+          bitField5_ |= 0x02000000;
+        // fall through
         case 2010:
           break;
         }
@@ -46539,10 +47783,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2010;
-          bitField5_ |= 0x02000000; // fall through
+          bitField5_ |= 0x02000000;
+        // fall through
         case 2010:
           break;
         }
@@ -46558,10 +47804,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2010;
-          bitField5_ |= 0x02000000; // fall through
+          bitField5_ |= 0x02000000;
+        // fall through
         case 2010:
           break;
         }
@@ -46608,10 +47856,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2022;
-          bitField5_ |= 0x04000000; // fall through
+          bitField5_ |= 0x04000000;
+        // fall through
         case 2022:
           break;
         }
@@ -46647,10 +47897,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2022;
-          bitField5_ |= 0x04000000; // fall through
+          bitField5_ |= 0x04000000;
+        // fall through
         case 2022:
           break;
         }
@@ -46716,10 +47968,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2022;
-          bitField5_ |= 0x04000000; // fall through
+          bitField5_ |= 0x04000000;
+        // fall through
         case 2022:
           break;
         }
@@ -46735,10 +47989,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2022;
-          bitField5_ |= 0x04000000; // fall through
+          bitField5_ |= 0x04000000;
+        // fall through
         case 2022:
           break;
         }
@@ -46785,10 +48041,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2037;
-          bitField5_ |= 0x08000000; // fall through
+          bitField5_ |= 0x08000000;
+        // fall through
         case 2037:
           break;
         }
@@ -46824,10 +48082,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2037;
-          bitField5_ |= 0x08000000; // fall through
+          bitField5_ |= 0x08000000;
+        // fall through
         case 2037:
           break;
         }
@@ -46893,10 +48153,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2037;
-          bitField5_ |= 0x08000000; // fall through
+          bitField5_ |= 0x08000000;
+        // fall through
         case 2037:
           break;
         }
@@ -46912,10 +48174,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2037;
-          bitField5_ |= 0x08000000; // fall through
+          bitField5_ |= 0x08000000;
+        // fall through
         case 2037:
           break;
         }
@@ -46962,10 +48226,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2045;
-          bitField5_ |= 0x10000000; // fall through
+          bitField5_ |= 0x10000000;
+        // fall through
         case 2045:
           break;
         }
@@ -47001,10 +48267,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2045;
-          bitField5_ |= 0x10000000; // fall through
+          bitField5_ |= 0x10000000;
+        // fall through
         case 2045:
           break;
         }
@@ -47070,10 +48338,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2045;
-          bitField5_ |= 0x10000000; // fall through
+          bitField5_ |= 0x10000000;
+        // fall through
         case 2045:
           break;
         }
@@ -47089,10 +48359,12 @@ public final class ActivityInfoOuterClass extends com.google.protobuf.GeneratedF
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2045;
-          bitField5_ |= 0x10000000; // fall through
+          bitField5_ |= 0x10000000;
+        // fall through
         case 2045:
           break;
         }

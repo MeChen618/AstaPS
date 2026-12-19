@@ -903,10 +903,12 @@ public final class GetBeyondGiftFriendBriefRspOuterClass extends com.google.prot
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 328;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 328:
           break;
         }
@@ -942,10 +944,12 @@ public final class GetBeyondGiftFriendBriefRspOuterClass extends com.google.prot
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 328;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 328:
           break;
         }
@@ -1011,10 +1015,12 @@ public final class GetBeyondGiftFriendBriefRspOuterClass extends com.google.prot
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 328;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 328:
           break;
         }
@@ -1030,10 +1036,12 @@ public final class GetBeyondGiftFriendBriefRspOuterClass extends com.google.prot
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 328;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 328:
           break;
         }
@@ -1080,10 +1088,12 @@ public final class GetBeyondGiftFriendBriefRspOuterClass extends com.google.prot
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1073;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 1073:
           break;
         }
@@ -1119,10 +1129,12 @@ public final class GetBeyondGiftFriendBriefRspOuterClass extends com.google.prot
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1073;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 1073:
           break;
         }
@@ -1188,10 +1200,12 @@ public final class GetBeyondGiftFriendBriefRspOuterClass extends com.google.prot
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1073;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 1073:
           break;
         }
@@ -1207,10 +1221,12 @@ public final class GetBeyondGiftFriendBriefRspOuterClass extends com.google.prot
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1073;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 1073:
           break;
         }

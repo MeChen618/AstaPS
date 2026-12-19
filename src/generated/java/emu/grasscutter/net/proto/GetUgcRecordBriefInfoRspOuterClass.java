@@ -2110,10 +2110,12 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 3:
           break;
         }
@@ -2149,10 +2151,12 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 3:
           break;
         }
@@ -2218,10 +2222,12 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 3:
           break;
         }
@@ -2237,10 +2243,12 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 3;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 3:
           break;
         }
@@ -2287,10 +2295,12 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 10:
           break;
         }
@@ -2326,10 +2336,12 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 10:
           break;
         }
@@ -2395,10 +2407,12 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 10:
           break;
         }
@@ -2414,10 +2428,12 @@ public final class GetUgcRecordBriefInfoRspOuterClass extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 10:
           break;
         }

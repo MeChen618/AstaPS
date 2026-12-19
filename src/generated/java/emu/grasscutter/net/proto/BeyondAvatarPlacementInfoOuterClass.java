@@ -1219,10 +1219,12 @@ public final class BeyondAvatarPlacementInfoOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 6:
           break;
         }
@@ -1258,10 +1260,12 @@ public final class BeyondAvatarPlacementInfoOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 6:
           break;
         }
@@ -1327,10 +1331,12 @@ public final class BeyondAvatarPlacementInfoOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 6:
           break;
         }
@@ -1346,10 +1352,12 @@ public final class BeyondAvatarPlacementInfoOuterClass extends com.google.protob
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 6:
           break;
         }
@@ -1396,10 +1404,12 @@ public final class BeyondAvatarPlacementInfoOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 11:
           break;
         }
@@ -1435,10 +1445,12 @@ public final class BeyondAvatarPlacementInfoOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 11:
           break;
         }
@@ -1504,10 +1516,12 @@ public final class BeyondAvatarPlacementInfoOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 11:
           break;
         }
@@ -1523,10 +1537,12 @@ public final class BeyondAvatarPlacementInfoOuterClass extends com.google.protob
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 11:
           break;
         }

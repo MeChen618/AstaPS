@@ -1839,10 +1839,12 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
           }
           switch (detailCase_) {
           default:
-            clearDetailHasBits(); // fall through
+            clearDetailHasBits();
+          // fall through
           case 0:
             detailCase_ = 1437;
-            bitField0_ |= 0x00000002; // fall through
+            bitField0_ |= 0x00000002;
+          // fall through
           case 1437:
             break;
           }
@@ -1878,10 +1880,12 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
           }
           switch (detailCase_) {
           default:
-            clearDetailHasBits(); // fall through
+            clearDetailHasBits();
+          // fall through
           case 0:
             detailCase_ = 1437;
-            bitField0_ |= 0x00000002; // fall through
+            bitField0_ |= 0x00000002;
+          // fall through
           case 1437:
             break;
           }
@@ -1947,10 +1951,12 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
           }
           switch (detailCase_) {
           default:
-            clearDetailHasBits(); // fall through
+            clearDetailHasBits();
+          // fall through
           case 0:
             detailCase_ = 1437;
-            bitField0_ |= 0x00000002; // fall through
+            bitField0_ |= 0x00000002;
+          // fall through
           case 1437:
             break;
           }
@@ -1966,10 +1972,12 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
               extensionRegistry);
           switch (detailCase_) {
           default:
-            clearDetailHasBits(); // fall through
+            clearDetailHasBits();
+          // fall through
           case 0:
             detailCase_ = 1437;
-            bitField0_ |= 0x00000002; // fall through
+            bitField0_ |= 0x00000002;
+          // fall through
           case 1437:
             break;
           }
@@ -2016,10 +2024,12 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
           }
           switch (detailCase_) {
           default:
-            clearDetailHasBits(); // fall through
+            clearDetailHasBits();
+          // fall through
           case 0:
             detailCase_ = 2008;
-            bitField0_ |= 0x00000004; // fall through
+            bitField0_ |= 0x00000004;
+          // fall through
           case 2008:
             break;
           }
@@ -2055,10 +2065,12 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
           }
           switch (detailCase_) {
           default:
-            clearDetailHasBits(); // fall through
+            clearDetailHasBits();
+          // fall through
           case 0:
             detailCase_ = 2008;
-            bitField0_ |= 0x00000004; // fall through
+            bitField0_ |= 0x00000004;
+          // fall through
           case 2008:
             break;
           }
@@ -2124,10 +2136,12 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
           }
           switch (detailCase_) {
           default:
-            clearDetailHasBits(); // fall through
+            clearDetailHasBits();
+          // fall through
           case 0:
             detailCase_ = 2008;
-            bitField0_ |= 0x00000004; // fall through
+            bitField0_ |= 0x00000004;
+          // fall through
           case 2008:
             break;
           }
@@ -2143,10 +2157,12 @@ public final class LanV6LikeHintNotifyOuterClass extends com.google.protobuf.Gen
               extensionRegistry);
           switch (detailCase_) {
           default:
-            clearDetailHasBits(); // fall through
+            clearDetailHasBits();
+          // fall through
           case 0:
             detailCase_ = 2008;
-            bitField0_ |= 0x00000004; // fall through
+            bitField0_ |= 0x00000004;
+          // fall through
           case 2008:
             break;
           }

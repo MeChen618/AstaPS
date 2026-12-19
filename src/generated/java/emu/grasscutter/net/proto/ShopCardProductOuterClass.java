@@ -2351,10 +2351,12 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
         }
         switch (extraCardDataCase_) {
         default:
-          clearExtraCardDataHasBits(); // fall through
+          clearExtraCardDataHasBits();
+        // fall through
         case 0:
           extraCardDataCase_ = 101;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 101:
           break;
         }
@@ -2390,10 +2392,12 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
         }
         switch (extraCardDataCase_) {
         default:
-          clearExtraCardDataHasBits(); // fall through
+          clearExtraCardDataHasBits();
+        // fall through
         case 0:
           extraCardDataCase_ = 101;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 101:
           break;
         }
@@ -2459,10 +2463,12 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
         }
         switch (extraCardDataCase_) {
         default:
-          clearExtraCardDataHasBits(); // fall through
+          clearExtraCardDataHasBits();
+        // fall through
         case 0:
           extraCardDataCase_ = 101;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 101:
           break;
         }
@@ -2478,10 +2484,12 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
             extensionRegistry);
         switch (extraCardDataCase_) {
         default:
-          clearExtraCardDataHasBits(); // fall through
+          clearExtraCardDataHasBits();
+        // fall through
         case 0:
           extraCardDataCase_ = 101;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 101:
           break;
         }

@@ -1356,10 +1356,12 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1511;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 1511:
           break;
         }
@@ -1395,10 +1397,12 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1511;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 1511:
           break;
         }
@@ -1464,10 +1468,12 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1511;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 1511:
           break;
         }
@@ -1483,10 +1489,12 @@ public final class PlayerOfferingDataOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1511;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 1511:
           break;
         }

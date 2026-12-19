@@ -733,10 +733,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 34;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 34:
           break;
         }
@@ -772,10 +774,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 34;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 34:
           break;
         }
@@ -841,10 +845,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 34;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 34:
           break;
         }
@@ -860,10 +866,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 34;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 34:
           break;
         }
@@ -910,10 +918,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 340;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 340:
           break;
         }
@@ -949,10 +959,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 340;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 340:
           break;
         }
@@ -1018,10 +1030,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 340;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 340:
           break;
         }
@@ -1037,10 +1051,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 340;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 340:
           break;
         }
@@ -1087,10 +1103,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1572;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 1572:
           break;
         }
@@ -1126,10 +1144,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1572;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 1572:
           break;
         }
@@ -1195,10 +1215,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1572;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 1572:
           break;
         }
@@ -1214,10 +1236,12 @@ public final class BeyondLevelEditOperationOuterClass extends com.google.protobu
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1572;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 1572:
           break;
         }

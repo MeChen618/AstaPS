@@ -499,10 +499,12 @@ public final class AbilityStringOuterClass extends com.google.protobuf.Generated
           case STR: {
             switch (typeCase_) {
             default:
-              clearTypeHasBits(); // fall through
+              clearTypeHasBits();
+            // fall through
             case 0:
               typeCase_ = 1;
-              bitField0_ |= 0x00000001; // fall through
+              bitField0_ |= 0x00000001;
+            // fall through
             case 1:
               break;
             }
@@ -647,10 +649,12 @@ public final class AbilityStringOuterClass extends com.google.protobuf.Generated
         java.util.Objects.requireNonNull(value);
         switch (typeCase_) {
         default:
-          clearTypeHasBits(); // fall through
+          clearTypeHasBits();
+        // fall through
         case 0:
           typeCase_ = 1;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 1:
           break;
         }
@@ -682,10 +686,12 @@ public final class AbilityStringOuterClass extends com.google.protobuf.Generated
         checkByteStringIsUtf8(value);
         switch (typeCase_) {
         default:
-          clearTypeHasBits(); // fall through
+          clearTypeHasBits();
+        // fall through
         case 0:
           typeCase_ = 1;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 1:
           break;
         }
@@ -698,10 +704,12 @@ public final class AbilityStringOuterClass extends com.google.protobuf.Generated
           throws java.io.IOException {
         switch (typeCase_) {
         default:
-          clearTypeHasBits(); // fall through
+          clearTypeHasBits();
+        // fall through
         case 0:
           typeCase_ = 1;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 1:
           break;
         }
@@ -734,10 +742,12 @@ public final class AbilityStringOuterClass extends com.google.protobuf.Generated
 
         switch (typeCase_) {
         default:
-          clearTypeHasBits(); // fall through
+          clearTypeHasBits();
+        // fall through
         case 0:
           typeCase_ = 2;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 2:
           break;
         }
@@ -764,10 +774,12 @@ public final class AbilityStringOuterClass extends com.google.protobuf.Generated
         type_ = input.readUInt32();
         switch (typeCase_) {
         default:
-          clearTypeHasBits(); // fall through
+          clearTypeHasBits();
+        // fall through
         case 0:
           typeCase_ = 2;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 2:
           break;
         }

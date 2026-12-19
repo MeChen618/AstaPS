@@ -555,10 +555,12 @@ public final class DungeonTeamBuilderDetailInfoOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 3398;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 3398:
           break;
         }
@@ -594,10 +596,12 @@ public final class DungeonTeamBuilderDetailInfoOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 3398;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 3398:
           break;
         }
@@ -663,10 +667,12 @@ public final class DungeonTeamBuilderDetailInfoOuterClass extends com.google.pro
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 3398;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 3398:
           break;
         }
@@ -682,10 +688,12 @@ public final class DungeonTeamBuilderDetailInfoOuterClass extends com.google.pro
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 3398;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 3398:
           break;
         }

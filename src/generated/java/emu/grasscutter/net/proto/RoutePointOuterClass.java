@@ -917,10 +917,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
           }
           switch (detailCase_) {
           default:
-            clearDetailHasBits(); // fall through
+            clearDetailHasBits();
+          // fall through
           case 0:
             detailCase_ = 100;
-            bitField0_ |= 0x00000004; // fall through
+            bitField0_ |= 0x00000004;
+          // fall through
           case 100:
             break;
           }
@@ -956,10 +958,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
           }
           switch (detailCase_) {
           default:
-            clearDetailHasBits(); // fall through
+            clearDetailHasBits();
+          // fall through
           case 0:
             detailCase_ = 100;
-            bitField0_ |= 0x00000004; // fall through
+            bitField0_ |= 0x00000004;
+          // fall through
           case 100:
             break;
           }
@@ -1025,10 +1029,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
           }
           switch (detailCase_) {
           default:
-            clearDetailHasBits(); // fall through
+            clearDetailHasBits();
+          // fall through
           case 0:
             detailCase_ = 100;
-            bitField0_ |= 0x00000004; // fall through
+            bitField0_ |= 0x00000004;
+          // fall through
           case 100:
             break;
           }
@@ -1044,10 +1050,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
               extensionRegistry);
           switch (detailCase_) {
           default:
-            clearDetailHasBits(); // fall through
+            clearDetailHasBits();
+          // fall through
           case 0:
             detailCase_ = 100;
-            bitField0_ |= 0x00000004; // fall through
+            bitField0_ |= 0x00000004;
+          // fall through
           case 100:
             break;
           }
@@ -2939,10 +2947,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
 
         switch (moveParamsCase_) {
         default:
-          clearMoveParamsHasBits(); // fall through
+          clearMoveParamsHasBits();
+        // fall through
         case 0:
           moveParamsCase_ = 11;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 11:
           break;
         }
@@ -2969,10 +2979,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         moveParams_ = input.readFloat();
         switch (moveParamsCase_) {
         default:
-          clearMoveParamsHasBits(); // fall through
+          clearMoveParamsHasBits();
+        // fall through
         case 0:
           moveParamsCase_ = 11;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 11:
           break;
         }
@@ -3004,10 +3016,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
 
         switch (moveParamsCase_) {
         default:
-          clearMoveParamsHasBits(); // fall through
+          clearMoveParamsHasBits();
+        // fall through
         case 0:
           moveParamsCase_ = 12;
-          bitField0_ |= 0x00001000; // fall through
+          bitField0_ |= 0x00001000;
+        // fall through
         case 12:
           break;
         }
@@ -3034,10 +3048,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         moveParams_ = input.readFloat();
         switch (moveParamsCase_) {
         default:
-          clearMoveParamsHasBits(); // fall through
+          clearMoveParamsHasBits();
+        // fall through
         case 0:
           moveParamsCase_ = 12;
-          bitField0_ |= 0x00001000; // fall through
+          bitField0_ |= 0x00001000;
+        // fall through
         case 12:
           break;
         }
@@ -3084,10 +3100,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         }
         switch (rotateParamsCase_) {
         default:
-          clearRotateParamsHasBits(); // fall through
+          clearRotateParamsHasBits();
+        // fall through
         case 0:
           rotateParamsCase_ = 21;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 21:
           break;
         }
@@ -3123,10 +3141,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         }
         switch (rotateParamsCase_) {
         default:
-          clearRotateParamsHasBits(); // fall through
+          clearRotateParamsHasBits();
+        // fall through
         case 0:
           rotateParamsCase_ = 21;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 21:
           break;
         }
@@ -3192,10 +3212,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         }
         switch (rotateParamsCase_) {
         default:
-          clearRotateParamsHasBits(); // fall through
+          clearRotateParamsHasBits();
+        // fall through
         case 0:
           rotateParamsCase_ = 21;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 21:
           break;
         }
@@ -3211,10 +3233,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
             extensionRegistry);
         switch (rotateParamsCase_) {
         default:
-          clearRotateParamsHasBits(); // fall through
+          clearRotateParamsHasBits();
+        // fall through
         case 0:
           rotateParamsCase_ = 21;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 21:
           break;
         }
@@ -3261,10 +3285,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         }
         switch (rotateParamsCase_) {
         default:
-          clearRotateParamsHasBits(); // fall through
+          clearRotateParamsHasBits();
+        // fall through
         case 0:
           rotateParamsCase_ = 22;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 22:
           break;
         }
@@ -3300,10 +3326,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         }
         switch (rotateParamsCase_) {
         default:
-          clearRotateParamsHasBits(); // fall through
+          clearRotateParamsHasBits();
+        // fall through
         case 0:
           rotateParamsCase_ = 22;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 22:
           break;
         }
@@ -3369,10 +3397,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         }
         switch (rotateParamsCase_) {
         default:
-          clearRotateParamsHasBits(); // fall through
+          clearRotateParamsHasBits();
+        // fall through
         case 0:
           rotateParamsCase_ = 22;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 22:
           break;
         }
@@ -3388,10 +3418,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
             extensionRegistry);
         switch (rotateParamsCase_) {
         default:
-          clearRotateParamsHasBits(); // fall through
+          clearRotateParamsHasBits();
+        // fall through
         case 0:
           rotateParamsCase_ = 22;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 22:
           break;
         }
@@ -3438,10 +3470,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         }
         switch (rotateParamsCase_) {
         default:
-          clearRotateParamsHasBits(); // fall through
+          clearRotateParamsHasBits();
+        // fall through
         case 0:
           rotateParamsCase_ = 23;
-          bitField0_ |= 0x00008000; // fall through
+          bitField0_ |= 0x00008000;
+        // fall through
         case 23:
           break;
         }
@@ -3477,10 +3511,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         }
         switch (rotateParamsCase_) {
         default:
-          clearRotateParamsHasBits(); // fall through
+          clearRotateParamsHasBits();
+        // fall through
         case 0:
           rotateParamsCase_ = 23;
-          bitField0_ |= 0x00008000; // fall through
+          bitField0_ |= 0x00008000;
+        // fall through
         case 23:
           break;
         }
@@ -3546,10 +3582,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         }
         switch (rotateParamsCase_) {
         default:
-          clearRotateParamsHasBits(); // fall through
+          clearRotateParamsHasBits();
+        // fall through
         case 0:
           rotateParamsCase_ = 23;
-          bitField0_ |= 0x00008000; // fall through
+          bitField0_ |= 0x00008000;
+        // fall through
         case 23:
           break;
         }
@@ -3565,10 +3603,12 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
             extensionRegistry);
         switch (rotateParamsCase_) {
         default:
-          clearRotateParamsHasBits(); // fall through
+          clearRotateParamsHasBits();
+        // fall through
         case 0:
           rotateParamsCase_ = 23;
-          bitField0_ |= 0x00008000; // fall through
+          bitField0_ |= 0x00008000;
+        // fall through
         case 23:
           break;
         }

@@ -628,10 +628,12 @@ public final class GroupCompOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 11:
           break;
         }
@@ -667,10 +669,12 @@ public final class GroupCompOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 11:
           break;
         }
@@ -736,10 +740,12 @@ public final class GroupCompOuterClass extends com.google.protobuf.GeneratedFile
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 11:
           break;
         }
@@ -755,10 +761,12 @@ public final class GroupCompOuterClass extends com.google.protobuf.GeneratedFile
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 11:
           break;
         }

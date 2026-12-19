@@ -1736,10 +1736,12 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
           case TEXT: {
             switch (contentCase_) {
             default:
-              clearContentHasBits(); // fall through
+              clearContentHasBits();
+            // fall through
             case 0:
               contentCase_ = 4;
-              bitField0_ |= 0x00000002; // fall through
+              bitField0_ |= 0x00000002;
+            // fall through
             case 4:
               break;
             }
@@ -1937,10 +1939,12 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         java.util.Objects.requireNonNull(value);
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 4;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 4:
           break;
         }
@@ -1972,10 +1976,12 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         checkByteStringIsUtf8(value);
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 4;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 4:
           break;
         }
@@ -1988,10 +1994,12 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
           throws java.io.IOException {
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 4;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 4:
           break;
         }
@@ -2039,10 +2047,12 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 5;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 5:
           break;
         }
@@ -2078,10 +2088,12 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 5;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 5:
           break;
         }
@@ -2147,10 +2159,12 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 5;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 5:
           break;
         }
@@ -2166,10 +2180,12 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
             extensionRegistry);
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 5;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 5:
           break;
         }
@@ -2201,10 +2217,12 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
 
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 13;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 13:
           break;
         }
@@ -2231,10 +2249,12 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         content_ = input.readUInt32();
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 13;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 13:
           break;
         }
@@ -2281,10 +2301,12 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 14;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 14:
           break;
         }
@@ -2320,10 +2342,12 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 14;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 14:
           break;
         }
@@ -2389,10 +2413,12 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 14;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 14:
           break;
         }
@@ -2408,10 +2434,12 @@ public final class PrivateChatReqOuterClass extends com.google.protobuf.Generate
             extensionRegistry);
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 14;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 14:
           break;
         }

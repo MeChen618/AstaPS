@@ -1100,10 +1100,12 @@ public final class SceneGalleryVintageHuntingSettleNotifyOuterClass extends com.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 10:
           break;
         }
@@ -1139,10 +1141,12 @@ public final class SceneGalleryVintageHuntingSettleNotifyOuterClass extends com.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 10:
           break;
         }
@@ -1208,10 +1212,12 @@ public final class SceneGalleryVintageHuntingSettleNotifyOuterClass extends com.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 10:
           break;
         }
@@ -1227,10 +1233,12 @@ public final class SceneGalleryVintageHuntingSettleNotifyOuterClass extends com.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 10:
           break;
         }
@@ -1277,10 +1285,12 @@ public final class SceneGalleryVintageHuntingSettleNotifyOuterClass extends com.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 11:
           break;
         }
@@ -1316,10 +1326,12 @@ public final class SceneGalleryVintageHuntingSettleNotifyOuterClass extends com.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 11:
           break;
         }
@@ -1385,10 +1397,12 @@ public final class SceneGalleryVintageHuntingSettleNotifyOuterClass extends com.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 11:
           break;
         }
@@ -1404,10 +1418,12 @@ public final class SceneGalleryVintageHuntingSettleNotifyOuterClass extends com.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 11:
           break;
         }
@@ -1454,10 +1470,12 @@ public final class SceneGalleryVintageHuntingSettleNotifyOuterClass extends com.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 12:
           break;
         }
@@ -1493,10 +1511,12 @@ public final class SceneGalleryVintageHuntingSettleNotifyOuterClass extends com.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 12:
           break;
         }
@@ -1562,10 +1582,12 @@ public final class SceneGalleryVintageHuntingSettleNotifyOuterClass extends com.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 12:
           break;
         }
@@ -1581,10 +1603,12 @@ public final class SceneGalleryVintageHuntingSettleNotifyOuterClass extends com.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 12:
           break;
         }

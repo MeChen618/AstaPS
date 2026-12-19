@@ -1976,10 +1976,12 @@ public final class UgcRecordBriefInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 10:
           break;
         }
@@ -2015,10 +2017,12 @@ public final class UgcRecordBriefInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 10:
           break;
         }
@@ -2084,10 +2088,12 @@ public final class UgcRecordBriefInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 10:
           break;
         }
@@ -2103,10 +2109,12 @@ public final class UgcRecordBriefInfo extends com.google.protobuf.GeneratedFile 
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 10;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 10:
           break;
         }
@@ -2153,10 +2161,12 @@ public final class UgcRecordBriefInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 15:
           break;
         }
@@ -2192,10 +2202,12 @@ public final class UgcRecordBriefInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 15:
           break;
         }
@@ -2261,10 +2273,12 @@ public final class UgcRecordBriefInfo extends com.google.protobuf.GeneratedFile 
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 15:
           break;
         }
@@ -2280,10 +2294,12 @@ public final class UgcRecordBriefInfo extends com.google.protobuf.GeneratedFile 
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 15:
           break;
         }

@@ -728,10 +728,12 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
 
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fall through
+          clearParamHasBits();
+        // fall through
         case 0:
           paramCase_ = 6;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 6:
           break;
         }
@@ -758,10 +760,12 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
         param_ = input.readUInt32();
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fall through
+          clearParamHasBits();
+        // fall through
         case 0:
           paramCase_ = 6;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 6:
           break;
         }
@@ -793,10 +797,12 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
 
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fall through
+          clearParamHasBits();
+        // fall through
         case 0:
           paramCase_ = 11;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 11:
           break;
         }
@@ -823,10 +829,12 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
         param_ = input.readUInt32();
         switch (paramCase_) {
         default:
-          clearParamHasBits(); // fall through
+          clearParamHasBits();
+        // fall through
         case 0:
           paramCase_ = 11;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 11:
           break;
         }

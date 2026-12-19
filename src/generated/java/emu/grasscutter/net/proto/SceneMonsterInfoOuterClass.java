@@ -2882,10 +2882,12 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 50;
-          bitField0_ |= 0x00200000; // fall through
+          bitField0_ |= 0x00200000;
+        // fall through
         case 50:
           break;
         }
@@ -2921,10 +2923,12 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 50;
-          bitField0_ |= 0x00200000; // fall through
+          bitField0_ |= 0x00200000;
+        // fall through
         case 50:
           break;
         }
@@ -2990,10 +2994,12 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 50;
-          bitField0_ |= 0x00200000; // fall through
+          bitField0_ |= 0x00200000;
+        // fall through
         case 50:
           break;
         }
@@ -3009,10 +3015,12 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 50;
-          bitField0_ |= 0x00200000; // fall through
+          bitField0_ |= 0x00200000;
+        // fall through
         case 50:
           break;
         }
@@ -3059,10 +3067,12 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 51;
-          bitField0_ |= 0x00400000; // fall through
+          bitField0_ |= 0x00400000;
+        // fall through
         case 51:
           break;
         }
@@ -3098,10 +3108,12 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 51;
-          bitField0_ |= 0x00400000; // fall through
+          bitField0_ |= 0x00400000;
+        // fall through
         case 51:
           break;
         }
@@ -3167,10 +3179,12 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
         }
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 51;
-          bitField0_ |= 0x00400000; // fall through
+          bitField0_ |= 0x00400000;
+        // fall through
         case 51:
           break;
         }
@@ -3186,10 +3200,12 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
             extensionRegistry);
         switch (contentCase_) {
         default:
-          clearContentHasBits(); // fall through
+          clearContentHasBits();
+        // fall through
         case 0:
           contentCase_ = 51;
-          bitField0_ |= 0x00400000; // fall through
+          bitField0_ |= 0x00400000;
+        // fall through
         case 51:
           break;
         }

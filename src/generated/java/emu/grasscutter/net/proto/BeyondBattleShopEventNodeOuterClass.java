@@ -1463,10 +1463,12 @@ public final class BeyondBattleShopEventNodeOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 274;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 274:
           break;
         }
@@ -1502,10 +1504,12 @@ public final class BeyondBattleShopEventNodeOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 274;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 274:
           break;
         }
@@ -1571,10 +1575,12 @@ public final class BeyondBattleShopEventNodeOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 274;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 274:
           break;
         }
@@ -1590,10 +1596,12 @@ public final class BeyondBattleShopEventNodeOuterClass extends com.google.protob
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 274;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 274:
           break;
         }
@@ -1640,10 +1648,12 @@ public final class BeyondBattleShopEventNodeOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1300;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 1300:
           break;
         }
@@ -1679,10 +1689,12 @@ public final class BeyondBattleShopEventNodeOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1300;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 1300:
           break;
         }
@@ -1748,10 +1760,12 @@ public final class BeyondBattleShopEventNodeOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1300;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 1300:
           break;
         }
@@ -1767,10 +1781,12 @@ public final class BeyondBattleShopEventNodeOuterClass extends com.google.protob
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1300;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 1300:
           break;
         }
@@ -1817,10 +1833,12 @@ public final class BeyondBattleShopEventNodeOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1788;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 1788:
           break;
         }
@@ -1856,10 +1874,12 @@ public final class BeyondBattleShopEventNodeOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1788;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 1788:
           break;
         }
@@ -1925,10 +1945,12 @@ public final class BeyondBattleShopEventNodeOuterClass extends com.google.protob
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1788;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 1788:
           break;
         }
@@ -1944,10 +1966,12 @@ public final class BeyondBattleShopEventNodeOuterClass extends com.google.protob
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1788;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 1788:
           break;
         }

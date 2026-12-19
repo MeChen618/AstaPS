@@ -1694,10 +1694,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 11:
           break;
         }
@@ -1733,10 +1735,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 11:
           break;
         }
@@ -1802,10 +1806,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 11:
           break;
         }
@@ -1821,10 +1827,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 11:
           break;
         }
@@ -1871,10 +1879,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 12:
           break;
         }
@@ -1910,10 +1920,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 12:
           break;
         }
@@ -1979,10 +1991,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 12:
           break;
         }
@@ -1998,10 +2012,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 12:
           break;
         }
@@ -2048,10 +2064,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000400; // fall through
+          bitField0_ |= 0x00000400;
+        // fall through
         case 13:
           break;
         }
@@ -2087,10 +2105,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000400; // fall through
+          bitField0_ |= 0x00000400;
+        // fall through
         case 13:
           break;
         }
@@ -2156,10 +2176,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000400; // fall through
+          bitField0_ |= 0x00000400;
+        // fall through
         case 13:
           break;
         }
@@ -2175,10 +2197,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000400; // fall through
+          bitField0_ |= 0x00000400;
+        // fall through
         case 13:
           break;
         }
@@ -2225,10 +2249,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 14:
           break;
         }
@@ -2264,10 +2290,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 14:
           break;
         }
@@ -2333,10 +2361,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 14:
           break;
         }
@@ -2352,10 +2382,12 @@ public final class BeyondMoverRuntimeInfoOuterClass extends com.google.protobuf.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 14:
           break;
         }

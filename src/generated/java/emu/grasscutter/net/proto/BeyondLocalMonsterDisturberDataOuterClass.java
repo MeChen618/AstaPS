@@ -1851,10 +1851,12 @@ public final class BeyondLocalMonsterDisturberDataOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 11:
           break;
         }
@@ -1890,10 +1892,12 @@ public final class BeyondLocalMonsterDisturberDataOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 11:
           break;
         }
@@ -1959,10 +1963,12 @@ public final class BeyondLocalMonsterDisturberDataOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 11:
           break;
         }
@@ -1978,10 +1984,12 @@ public final class BeyondLocalMonsterDisturberDataOuterClass extends com.google.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 11:
           break;
         }
@@ -2028,10 +2036,12 @@ public final class BeyondLocalMonsterDisturberDataOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 12:
           break;
         }
@@ -2067,10 +2077,12 @@ public final class BeyondLocalMonsterDisturberDataOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 12:
           break;
         }
@@ -2136,10 +2148,12 @@ public final class BeyondLocalMonsterDisturberDataOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 12:
           break;
         }
@@ -2155,10 +2169,12 @@ public final class BeyondLocalMonsterDisturberDataOuterClass extends com.google.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 12:
           break;
         }
@@ -2205,10 +2221,12 @@ public final class BeyondLocalMonsterDisturberDataOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 13:
           break;
         }
@@ -2244,10 +2262,12 @@ public final class BeyondLocalMonsterDisturberDataOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 13:
           break;
         }
@@ -2313,10 +2333,12 @@ public final class BeyondLocalMonsterDisturberDataOuterClass extends com.google.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 13:
           break;
         }
@@ -2332,10 +2354,12 @@ public final class BeyondLocalMonsterDisturberDataOuterClass extends com.google.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 13:
           break;
         }

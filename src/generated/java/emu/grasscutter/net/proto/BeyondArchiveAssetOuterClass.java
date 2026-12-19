@@ -10972,10 +10972,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 11:
           break;
         }
@@ -11011,10 +11013,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 11:
           break;
         }
@@ -11080,10 +11084,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 11:
           break;
         }
@@ -11099,10 +11105,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 11:
           break;
         }
@@ -11149,10 +11157,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 12:
           break;
         }
@@ -11188,10 +11198,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 12:
           break;
         }
@@ -11257,10 +11269,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 12:
           break;
         }
@@ -11276,10 +11290,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 12:
           break;
         }
@@ -11326,10 +11342,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 13:
           break;
         }
@@ -11365,10 +11383,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 13:
           break;
         }
@@ -11434,10 +11454,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 13:
           break;
         }
@@ -11453,10 +11475,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 13:
           break;
         }
@@ -11503,10 +11527,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 14:
           break;
         }
@@ -11542,10 +11568,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 14:
           break;
         }
@@ -11611,10 +11639,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 14:
           break;
         }
@@ -11630,10 +11660,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 14:
           break;
         }
@@ -11680,10 +11712,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 15:
           break;
         }
@@ -11719,10 +11753,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 15:
           break;
         }
@@ -11788,10 +11824,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 15:
           break;
         }
@@ -11807,10 +11845,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 15;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 15:
           break;
         }
@@ -11857,10 +11897,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 16;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 16:
           break;
         }
@@ -11896,10 +11938,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 16;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 16:
           break;
         }
@@ -11965,10 +12009,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 16;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 16:
           break;
         }
@@ -11984,10 +12030,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 16;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 16:
           break;
         }
@@ -12034,10 +12082,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 17;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 17:
           break;
         }
@@ -12073,10 +12123,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 17;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 17:
           break;
         }
@@ -12142,10 +12194,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 17;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 17:
           break;
         }
@@ -12161,10 +12215,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 17;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 17:
           break;
         }
@@ -12211,10 +12267,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 18;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 18:
           break;
         }
@@ -12250,10 +12308,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 18;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 18:
           break;
         }
@@ -12319,10 +12379,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 18;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 18:
           break;
         }
@@ -12338,10 +12400,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 18;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 18:
           break;
         }
@@ -12388,10 +12452,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 19;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 19:
           break;
         }
@@ -12427,10 +12493,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 19;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 19:
           break;
         }
@@ -12496,10 +12564,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 19;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 19:
           break;
         }
@@ -12515,10 +12585,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 19;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 19:
           break;
         }
@@ -12565,10 +12637,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 20;
-          bitField0_ |= 0x00000400; // fall through
+          bitField0_ |= 0x00000400;
+        // fall through
         case 20:
           break;
         }
@@ -12604,10 +12678,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 20;
-          bitField0_ |= 0x00000400; // fall through
+          bitField0_ |= 0x00000400;
+        // fall through
         case 20:
           break;
         }
@@ -12673,10 +12749,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 20;
-          bitField0_ |= 0x00000400; // fall through
+          bitField0_ |= 0x00000400;
+        // fall through
         case 20:
           break;
         }
@@ -12692,10 +12770,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 20;
-          bitField0_ |= 0x00000400; // fall through
+          bitField0_ |= 0x00000400;
+        // fall through
         case 20:
           break;
         }
@@ -12742,10 +12822,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 21;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 21:
           break;
         }
@@ -12781,10 +12863,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 21;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 21:
           break;
         }
@@ -12850,10 +12934,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 21;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 21:
           break;
         }
@@ -12869,10 +12955,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 21;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 21:
           break;
         }
@@ -12919,10 +13007,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 22;
-          bitField0_ |= 0x00001000; // fall through
+          bitField0_ |= 0x00001000;
+        // fall through
         case 22:
           break;
         }
@@ -12958,10 +13048,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 22;
-          bitField0_ |= 0x00001000; // fall through
+          bitField0_ |= 0x00001000;
+        // fall through
         case 22:
           break;
         }
@@ -13027,10 +13119,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 22;
-          bitField0_ |= 0x00001000; // fall through
+          bitField0_ |= 0x00001000;
+        // fall through
         case 22:
           break;
         }
@@ -13046,10 +13140,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 22;
-          bitField0_ |= 0x00001000; // fall through
+          bitField0_ |= 0x00001000;
+        // fall through
         case 22:
           break;
         }
@@ -13096,10 +13192,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 23;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 23:
           break;
         }
@@ -13135,10 +13233,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 23;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 23:
           break;
         }
@@ -13204,10 +13304,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 23;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 23:
           break;
         }
@@ -13223,10 +13325,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 23;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 23:
           break;
         }
@@ -13273,10 +13377,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 24;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 24:
           break;
         }
@@ -13312,10 +13418,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 24;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 24:
           break;
         }
@@ -13381,10 +13489,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 24;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 24:
           break;
         }
@@ -13400,10 +13510,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 24;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 24:
           break;
         }
@@ -13450,10 +13562,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 25;
-          bitField0_ |= 0x00008000; // fall through
+          bitField0_ |= 0x00008000;
+        // fall through
         case 25:
           break;
         }
@@ -13489,10 +13603,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 25;
-          bitField0_ |= 0x00008000; // fall through
+          bitField0_ |= 0x00008000;
+        // fall through
         case 25:
           break;
         }
@@ -13558,10 +13674,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 25;
-          bitField0_ |= 0x00008000; // fall through
+          bitField0_ |= 0x00008000;
+        // fall through
         case 25:
           break;
         }
@@ -13577,10 +13695,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 25;
-          bitField0_ |= 0x00008000; // fall through
+          bitField0_ |= 0x00008000;
+        // fall through
         case 25:
           break;
         }
@@ -13627,10 +13747,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 26;
-          bitField0_ |= 0x00010000; // fall through
+          bitField0_ |= 0x00010000;
+        // fall through
         case 26:
           break;
         }
@@ -13666,10 +13788,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 26;
-          bitField0_ |= 0x00010000; // fall through
+          bitField0_ |= 0x00010000;
+        // fall through
         case 26:
           break;
         }
@@ -13735,10 +13859,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 26;
-          bitField0_ |= 0x00010000; // fall through
+          bitField0_ |= 0x00010000;
+        // fall through
         case 26:
           break;
         }
@@ -13754,10 +13880,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 26;
-          bitField0_ |= 0x00010000; // fall through
+          bitField0_ |= 0x00010000;
+        // fall through
         case 26:
           break;
         }
@@ -13804,10 +13932,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 27;
-          bitField0_ |= 0x00020000; // fall through
+          bitField0_ |= 0x00020000;
+        // fall through
         case 27:
           break;
         }
@@ -13843,10 +13973,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 27;
-          bitField0_ |= 0x00020000; // fall through
+          bitField0_ |= 0x00020000;
+        // fall through
         case 27:
           break;
         }
@@ -13912,10 +14044,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 27;
-          bitField0_ |= 0x00020000; // fall through
+          bitField0_ |= 0x00020000;
+        // fall through
         case 27:
           break;
         }
@@ -13931,10 +14065,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 27;
-          bitField0_ |= 0x00020000; // fall through
+          bitField0_ |= 0x00020000;
+        // fall through
         case 27:
           break;
         }
@@ -13981,10 +14117,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 28;
-          bitField0_ |= 0x00040000; // fall through
+          bitField0_ |= 0x00040000;
+        // fall through
         case 28:
           break;
         }
@@ -14020,10 +14158,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 28;
-          bitField0_ |= 0x00040000; // fall through
+          bitField0_ |= 0x00040000;
+        // fall through
         case 28:
           break;
         }
@@ -14089,10 +14229,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 28;
-          bitField0_ |= 0x00040000; // fall through
+          bitField0_ |= 0x00040000;
+        // fall through
         case 28:
           break;
         }
@@ -14108,10 +14250,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 28;
-          bitField0_ |= 0x00040000; // fall through
+          bitField0_ |= 0x00040000;
+        // fall through
         case 28:
           break;
         }
@@ -14158,10 +14302,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 29;
-          bitField0_ |= 0x00080000; // fall through
+          bitField0_ |= 0x00080000;
+        // fall through
         case 29:
           break;
         }
@@ -14197,10 +14343,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 29;
-          bitField0_ |= 0x00080000; // fall through
+          bitField0_ |= 0x00080000;
+        // fall through
         case 29:
           break;
         }
@@ -14266,10 +14414,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 29;
-          bitField0_ |= 0x00080000; // fall through
+          bitField0_ |= 0x00080000;
+        // fall through
         case 29:
           break;
         }
@@ -14285,10 +14435,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 29;
-          bitField0_ |= 0x00080000; // fall through
+          bitField0_ |= 0x00080000;
+        // fall through
         case 29:
           break;
         }
@@ -14335,10 +14487,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 30;
-          bitField0_ |= 0x00100000; // fall through
+          bitField0_ |= 0x00100000;
+        // fall through
         case 30:
           break;
         }
@@ -14374,10 +14528,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 30;
-          bitField0_ |= 0x00100000; // fall through
+          bitField0_ |= 0x00100000;
+        // fall through
         case 30:
           break;
         }
@@ -14443,10 +14599,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 30;
-          bitField0_ |= 0x00100000; // fall through
+          bitField0_ |= 0x00100000;
+        // fall through
         case 30:
           break;
         }
@@ -14462,10 +14620,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 30;
-          bitField0_ |= 0x00100000; // fall through
+          bitField0_ |= 0x00100000;
+        // fall through
         case 30:
           break;
         }
@@ -14512,10 +14672,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 31;
-          bitField0_ |= 0x00200000; // fall through
+          bitField0_ |= 0x00200000;
+        // fall through
         case 31:
           break;
         }
@@ -14551,10 +14713,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 31;
-          bitField0_ |= 0x00200000; // fall through
+          bitField0_ |= 0x00200000;
+        // fall through
         case 31:
           break;
         }
@@ -14620,10 +14784,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 31;
-          bitField0_ |= 0x00200000; // fall through
+          bitField0_ |= 0x00200000;
+        // fall through
         case 31:
           break;
         }
@@ -14639,10 +14805,12 @@ public final class BeyondArchiveAssetOuterClass extends com.google.protobuf.Gene
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 31;
-          bitField0_ |= 0x00200000; // fall through
+          bitField0_ |= 0x00200000;
+        // fall through
         case 31:
           break;
         }

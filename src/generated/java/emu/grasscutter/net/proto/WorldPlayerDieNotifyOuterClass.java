@@ -1123,10 +1123,12 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
 
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fall through
+          clearEntityHasBits();
+        // fall through
         case 0:
           entityCase_ = 10;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 10:
           break;
         }
@@ -1153,10 +1155,12 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
         entity_ = input.readUInt32();
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fall through
+          clearEntityHasBits();
+        // fall through
         case 0:
           entityCase_ = 10;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 10:
           break;
         }
@@ -1188,10 +1192,12 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
 
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fall through
+          clearEntityHasBits();
+        // fall through
         case 0:
           entityCase_ = 12;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 12:
           break;
         }
@@ -1218,10 +1224,12 @@ public final class WorldPlayerDieNotifyOuterClass extends com.google.protobuf.Ge
         entity_ = input.readUInt32();
         switch (entityCase_) {
         default:
-          clearEntityHasBits(); // fall through
+          clearEntityHasBits();
+        // fall through
         case 0:
           entityCase_ = 12;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 12:
           break;
         }

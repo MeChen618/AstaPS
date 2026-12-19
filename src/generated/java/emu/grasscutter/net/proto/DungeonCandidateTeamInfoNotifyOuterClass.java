@@ -1768,10 +1768,12 @@ emu.grasscutter.net.proto.DungeonCandidateTeamPlayerStateOuterClass.DungeonCandi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1556;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 1556:
           break;
         }
@@ -1807,10 +1809,12 @@ emu.grasscutter.net.proto.DungeonCandidateTeamPlayerStateOuterClass.DungeonCandi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1556;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 1556:
           break;
         }
@@ -1876,10 +1880,12 @@ emu.grasscutter.net.proto.DungeonCandidateTeamPlayerStateOuterClass.DungeonCandi
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1556;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 1556:
           break;
         }
@@ -1895,10 +1901,12 @@ emu.grasscutter.net.proto.DungeonCandidateTeamPlayerStateOuterClass.DungeonCandi
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1556;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 1556:
           break;
         }

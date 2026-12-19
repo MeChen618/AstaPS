@@ -152,7 +152,9 @@ public final class ProtocolJavaGenerator {
                                 .replace(
                                         "emptyStringList()",
                                         "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyStringList()")
-                                .replace("// fallthrough", "// fall through")
+                                .replaceAll(
+                                        "(?m)^([ \\t]*)(.+;)[ \\t]*// fall ?through[ \\t]*\\R([ \\t]*)(case\\b)",
+                                        "$1$2\n$3// fall through\n$3$4")
                                 .replaceAll(
                                         "(?<![A-Za-z0-9_$.])emptyList\\(",
                                         "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(")

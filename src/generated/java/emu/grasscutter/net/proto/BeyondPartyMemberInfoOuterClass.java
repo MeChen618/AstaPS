@@ -1740,10 +1740,12 @@ public final class BeyondPartyMemberInfoOuterClass extends com.google.protobuf.G
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 11:
           break;
         }
@@ -1779,10 +1781,12 @@ public final class BeyondPartyMemberInfoOuterClass extends com.google.protobuf.G
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 11:
           break;
         }
@@ -1848,10 +1852,12 @@ public final class BeyondPartyMemberInfoOuterClass extends com.google.protobuf.G
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 11:
           break;
         }
@@ -1867,10 +1873,12 @@ public final class BeyondPartyMemberInfoOuterClass extends com.google.protobuf.G
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 11:
           break;
         }
@@ -1917,10 +1925,12 @@ public final class BeyondPartyMemberInfoOuterClass extends com.google.protobuf.G
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 12:
           break;
         }
@@ -1956,10 +1966,12 @@ public final class BeyondPartyMemberInfoOuterClass extends com.google.protobuf.G
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 12:
           break;
         }
@@ -2025,10 +2037,12 @@ public final class BeyondPartyMemberInfoOuterClass extends com.google.protobuf.G
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 12:
           break;
         }
@@ -2044,10 +2058,12 @@ public final class BeyondPartyMemberInfoOuterClass extends com.google.protobuf.G
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000200; // fall through
+          bitField0_ |= 0x00000200;
+        // fall through
         case 12:
           break;
         }

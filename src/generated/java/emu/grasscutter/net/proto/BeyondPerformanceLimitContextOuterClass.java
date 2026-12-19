@@ -970,10 +970,12 @@ public final class BeyondPerformanceLimitContextOuterClass extends com.google.pr
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 11:
           break;
         }
@@ -1009,10 +1011,12 @@ public final class BeyondPerformanceLimitContextOuterClass extends com.google.pr
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 11:
           break;
         }
@@ -1078,10 +1082,12 @@ public final class BeyondPerformanceLimitContextOuterClass extends com.google.pr
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 11:
           break;
         }
@@ -1097,10 +1103,12 @@ public final class BeyondPerformanceLimitContextOuterClass extends com.google.pr
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 11;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 11:
           break;
         }
@@ -1147,10 +1155,12 @@ public final class BeyondPerformanceLimitContextOuterClass extends com.google.pr
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 12:
           break;
         }
@@ -1186,10 +1196,12 @@ public final class BeyondPerformanceLimitContextOuterClass extends com.google.pr
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 12:
           break;
         }
@@ -1255,10 +1267,12 @@ public final class BeyondPerformanceLimitContextOuterClass extends com.google.pr
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 12:
           break;
         }
@@ -1274,10 +1288,12 @@ public final class BeyondPerformanceLimitContextOuterClass extends com.google.pr
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 12;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 12:
           break;
         }

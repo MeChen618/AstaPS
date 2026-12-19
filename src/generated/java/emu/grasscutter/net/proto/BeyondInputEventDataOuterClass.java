@@ -1115,10 +1115,12 @@ public final class BeyondInputEventDataOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 655;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 655:
           break;
         }
@@ -1154,10 +1156,12 @@ public final class BeyondInputEventDataOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 655;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 655:
           break;
         }
@@ -1223,10 +1227,12 @@ public final class BeyondInputEventDataOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 655;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 655:
           break;
         }
@@ -1242,10 +1248,12 @@ public final class BeyondInputEventDataOuterClass extends com.google.protobuf.Ge
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 655;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 655:
           break;
         }
@@ -1292,10 +1300,12 @@ public final class BeyondInputEventDataOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1235;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 1235:
           break;
         }
@@ -1331,10 +1341,12 @@ public final class BeyondInputEventDataOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1235;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 1235:
           break;
         }
@@ -1400,10 +1412,12 @@ public final class BeyondInputEventDataOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1235;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 1235:
           break;
         }
@@ -1419,10 +1433,12 @@ public final class BeyondInputEventDataOuterClass extends com.google.protobuf.Ge
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1235;
-          bitField0_ |= 0x00000020; // fall through
+          bitField0_ |= 0x00000020;
+        // fall through
         case 1235:
           break;
         }
@@ -1469,10 +1485,12 @@ public final class BeyondInputEventDataOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1450;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 1450:
           break;
         }
@@ -1508,10 +1526,12 @@ public final class BeyondInputEventDataOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1450;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 1450:
           break;
         }
@@ -1577,10 +1597,12 @@ public final class BeyondInputEventDataOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1450;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 1450:
           break;
         }
@@ -1596,10 +1618,12 @@ public final class BeyondInputEventDataOuterClass extends com.google.protobuf.Ge
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1450;
-          bitField0_ |= 0x00000040; // fall through
+          bitField0_ |= 0x00000040;
+        // fall through
         case 1450:
           break;
         }
@@ -1646,10 +1670,12 @@ public final class BeyondInputEventDataOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1830;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 1830:
           break;
         }
@@ -1685,10 +1711,12 @@ public final class BeyondInputEventDataOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1830;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 1830:
           break;
         }
@@ -1754,10 +1782,12 @@ public final class BeyondInputEventDataOuterClass extends com.google.protobuf.Ge
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1830;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 1830:
           break;
         }
@@ -1773,10 +1803,12 @@ public final class BeyondInputEventDataOuterClass extends com.google.protobuf.Ge
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1830;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 1830:
           break;
         }

@@ -706,10 +706,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
           case ONLINE_ID: {
             switch (detailCase_) {
             default:
-              clearDetailHasBits(); // fall through
+              clearDetailHasBits();
+            // fall through
             case 0:
               detailCase_ = 6;
-              bitField0_ |= 0x00000002; // fall through
+              bitField0_ |= 0x00000002;
+            // fall through
             case 6:
               break;
             }
@@ -720,10 +722,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
           case XBOX_USER_ID: {
             switch (detailCase_) {
             default:
-              clearDetailHasBits(); // fall through
+              clearDetailHasBits();
+            // fall through
             case 0:
               detailCase_ = 9;
-              bitField0_ |= 0x00000004; // fall through
+              bitField0_ |= 0x00000004;
+            // fall through
             case 9:
               break;
             }
@@ -734,10 +738,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
           case PSN_ID: {
             switch (detailCase_) {
             default:
-              clearDetailHasBits(); // fall through
+              clearDetailHasBits();
+            // fall through
             case 0:
               detailCase_ = 13;
-              bitField0_ |= 0x00000008; // fall through
+              bitField0_ |= 0x00000008;
+            // fall through
             case 13:
               break;
             }
@@ -927,10 +933,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
         java.util.Objects.requireNonNull(value);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 6:
           break;
         }
@@ -962,10 +970,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
         checkByteStringIsUtf8(value);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 6:
           break;
         }
@@ -978,10 +988,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
           throws java.io.IOException {
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 6;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 6:
           break;
         }
@@ -1047,10 +1059,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
         java.util.Objects.requireNonNull(value);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 9:
           break;
         }
@@ -1082,10 +1096,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
         checkByteStringIsUtf8(value);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 9:
           break;
         }
@@ -1098,10 +1114,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
           throws java.io.IOException {
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 9;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 9:
           break;
         }
@@ -1167,10 +1185,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
         java.util.Objects.requireNonNull(value);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 13:
           break;
         }
@@ -1202,10 +1222,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
         checkByteStringIsUtf8(value);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 13:
           break;
         }
@@ -1218,10 +1240,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
           throws java.io.IOException {
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 13;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 13:
           break;
         }
@@ -1254,10 +1278,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 14:
           break;
         }
@@ -1284,10 +1310,12 @@ public final class GetOnlinePlayerInfoReqOuterClass extends com.google.protobuf.
         detail_ = input.readUInt32();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 14:
           break;
         }

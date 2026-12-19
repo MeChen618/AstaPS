@@ -1454,10 +1454,12 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 4:
           break;
         }
@@ -1493,10 +1495,12 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 4:
           break;
         }
@@ -1562,10 +1566,12 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 4:
           break;
         }
@@ -1581,10 +1587,12 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 4;
-          bitField0_ |= 0x00000080; // fall through
+          bitField0_ |= 0x00000080;
+        // fall through
         case 4:
           break;
         }
@@ -1631,10 +1639,12 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 5:
           break;
         }
@@ -1670,10 +1680,12 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 5:
           break;
         }
@@ -1739,10 +1751,12 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 5:
           break;
         }
@@ -1758,10 +1772,12 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 5;
-          bitField0_ |= 0x00000100; // fall through
+          bitField0_ |= 0x00000100;
+        // fall through
         case 5:
           break;
         }

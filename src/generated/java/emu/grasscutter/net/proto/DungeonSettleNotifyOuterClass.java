@@ -10498,10 +10498,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 22;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 22:
           break;
         }
@@ -10537,10 +10539,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 22;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 22:
           break;
         }
@@ -10606,10 +10610,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 22;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 22:
           break;
         }
@@ -10625,10 +10631,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 22;
-          bitField0_ |= 0x00000800; // fall through
+          bitField0_ |= 0x00000800;
+        // fall through
         case 22:
           break;
         }
@@ -10675,10 +10683,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 33;
-          bitField0_ |= 0x00001000; // fall through
+          bitField0_ |= 0x00001000;
+        // fall through
         case 33:
           break;
         }
@@ -10714,10 +10724,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 33;
-          bitField0_ |= 0x00001000; // fall through
+          bitField0_ |= 0x00001000;
+        // fall through
         case 33:
           break;
         }
@@ -10783,10 +10795,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 33;
-          bitField0_ |= 0x00001000; // fall through
+          bitField0_ |= 0x00001000;
+        // fall through
         case 33:
           break;
         }
@@ -10802,10 +10816,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 33;
-          bitField0_ |= 0x00001000; // fall through
+          bitField0_ |= 0x00001000;
+        // fall through
         case 33:
           break;
         }
@@ -10852,10 +10868,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 133;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 133:
           break;
         }
@@ -10891,10 +10909,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 133;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 133:
           break;
         }
@@ -10960,10 +10980,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 133;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 133:
           break;
         }
@@ -10979,10 +11001,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 133;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 133:
           break;
         }
@@ -11029,10 +11053,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 155;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 155:
           break;
         }
@@ -11068,10 +11094,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 155;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 155:
           break;
         }
@@ -11137,10 +11165,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 155;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 155:
           break;
         }
@@ -11156,10 +11186,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 155;
-          bitField0_ |= 0x00004000; // fall through
+          bitField0_ |= 0x00004000;
+        // fall through
         case 155:
           break;
         }
@@ -11206,10 +11238,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 167;
-          bitField0_ |= 0x00008000; // fall through
+          bitField0_ |= 0x00008000;
+        // fall through
         case 167:
           break;
         }
@@ -11245,10 +11279,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 167;
-          bitField0_ |= 0x00008000; // fall through
+          bitField0_ |= 0x00008000;
+        // fall through
         case 167:
           break;
         }
@@ -11314,10 +11350,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 167;
-          bitField0_ |= 0x00008000; // fall through
+          bitField0_ |= 0x00008000;
+        // fall through
         case 167:
           break;
         }
@@ -11333,10 +11371,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 167;
-          bitField0_ |= 0x00008000; // fall through
+          bitField0_ |= 0x00008000;
+        // fall through
         case 167:
           break;
         }
@@ -11383,10 +11423,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 225;
-          bitField0_ |= 0x00010000; // fall through
+          bitField0_ |= 0x00010000;
+        // fall through
         case 225:
           break;
         }
@@ -11422,10 +11464,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 225;
-          bitField0_ |= 0x00010000; // fall through
+          bitField0_ |= 0x00010000;
+        // fall through
         case 225:
           break;
         }
@@ -11491,10 +11535,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 225;
-          bitField0_ |= 0x00010000; // fall through
+          bitField0_ |= 0x00010000;
+        // fall through
         case 225:
           break;
         }
@@ -11510,10 +11556,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 225;
-          bitField0_ |= 0x00010000; // fall through
+          bitField0_ |= 0x00010000;
+        // fall through
         case 225:
           break;
         }
@@ -11560,10 +11608,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 227;
-          bitField0_ |= 0x00020000; // fall through
+          bitField0_ |= 0x00020000;
+        // fall through
         case 227:
           break;
         }
@@ -11599,10 +11649,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 227;
-          bitField0_ |= 0x00020000; // fall through
+          bitField0_ |= 0x00020000;
+        // fall through
         case 227:
           break;
         }
@@ -11668,10 +11720,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 227;
-          bitField0_ |= 0x00020000; // fall through
+          bitField0_ |= 0x00020000;
+        // fall through
         case 227:
           break;
         }
@@ -11687,10 +11741,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 227;
-          bitField0_ |= 0x00020000; // fall through
+          bitField0_ |= 0x00020000;
+        // fall through
         case 227:
           break;
         }
@@ -11737,10 +11793,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 234;
-          bitField0_ |= 0x00040000; // fall through
+          bitField0_ |= 0x00040000;
+        // fall through
         case 234:
           break;
         }
@@ -11776,10 +11834,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 234;
-          bitField0_ |= 0x00040000; // fall through
+          bitField0_ |= 0x00040000;
+        // fall through
         case 234:
           break;
         }
@@ -11845,10 +11905,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 234;
-          bitField0_ |= 0x00040000; // fall through
+          bitField0_ |= 0x00040000;
+        // fall through
         case 234:
           break;
         }
@@ -11864,10 +11926,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 234;
-          bitField0_ |= 0x00040000; // fall through
+          bitField0_ |= 0x00040000;
+        // fall through
         case 234:
           break;
         }
@@ -11914,10 +11978,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 286;
-          bitField0_ |= 0x00080000; // fall through
+          bitField0_ |= 0x00080000;
+        // fall through
         case 286:
           break;
         }
@@ -11953,10 +12019,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 286;
-          bitField0_ |= 0x00080000; // fall through
+          bitField0_ |= 0x00080000;
+        // fall through
         case 286:
           break;
         }
@@ -12022,10 +12090,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 286;
-          bitField0_ |= 0x00080000; // fall through
+          bitField0_ |= 0x00080000;
+        // fall through
         case 286:
           break;
         }
@@ -12041,10 +12111,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 286;
-          bitField0_ |= 0x00080000; // fall through
+          bitField0_ |= 0x00080000;
+        // fall through
         case 286:
           break;
         }
@@ -12091,10 +12163,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 292;
-          bitField0_ |= 0x00100000; // fall through
+          bitField0_ |= 0x00100000;
+        // fall through
         case 292:
           break;
         }
@@ -12130,10 +12204,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 292;
-          bitField0_ |= 0x00100000; // fall through
+          bitField0_ |= 0x00100000;
+        // fall through
         case 292:
           break;
         }
@@ -12199,10 +12275,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 292;
-          bitField0_ |= 0x00100000; // fall through
+          bitField0_ |= 0x00100000;
+        // fall through
         case 292:
           break;
         }
@@ -12218,10 +12296,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 292;
-          bitField0_ |= 0x00100000; // fall through
+          bitField0_ |= 0x00100000;
+        // fall through
         case 292:
           break;
         }
@@ -12268,10 +12348,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 308;
-          bitField0_ |= 0x00200000; // fall through
+          bitField0_ |= 0x00200000;
+        // fall through
         case 308:
           break;
         }
@@ -12307,10 +12389,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 308;
-          bitField0_ |= 0x00200000; // fall through
+          bitField0_ |= 0x00200000;
+        // fall through
         case 308:
           break;
         }
@@ -12376,10 +12460,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 308;
-          bitField0_ |= 0x00200000; // fall through
+          bitField0_ |= 0x00200000;
+        // fall through
         case 308:
           break;
         }
@@ -12395,10 +12481,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 308;
-          bitField0_ |= 0x00200000; // fall through
+          bitField0_ |= 0x00200000;
+        // fall through
         case 308:
           break;
         }
@@ -12445,10 +12533,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 396;
-          bitField0_ |= 0x00400000; // fall through
+          bitField0_ |= 0x00400000;
+        // fall through
         case 396:
           break;
         }
@@ -12484,10 +12574,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 396;
-          bitField0_ |= 0x00400000; // fall through
+          bitField0_ |= 0x00400000;
+        // fall through
         case 396:
           break;
         }
@@ -12553,10 +12645,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 396;
-          bitField0_ |= 0x00400000; // fall through
+          bitField0_ |= 0x00400000;
+        // fall through
         case 396:
           break;
         }
@@ -12572,10 +12666,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 396;
-          bitField0_ |= 0x00400000; // fall through
+          bitField0_ |= 0x00400000;
+        // fall through
         case 396:
           break;
         }
@@ -12622,10 +12718,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 421;
-          bitField0_ |= 0x00800000; // fall through
+          bitField0_ |= 0x00800000;
+        // fall through
         case 421:
           break;
         }
@@ -12661,10 +12759,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 421;
-          bitField0_ |= 0x00800000; // fall through
+          bitField0_ |= 0x00800000;
+        // fall through
         case 421:
           break;
         }
@@ -12730,10 +12830,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 421;
-          bitField0_ |= 0x00800000; // fall through
+          bitField0_ |= 0x00800000;
+        // fall through
         case 421:
           break;
         }
@@ -12749,10 +12851,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 421;
-          bitField0_ |= 0x00800000; // fall through
+          bitField0_ |= 0x00800000;
+        // fall through
         case 421:
           break;
         }
@@ -12799,10 +12903,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 443;
-          bitField0_ |= 0x01000000; // fall through
+          bitField0_ |= 0x01000000;
+        // fall through
         case 443:
           break;
         }
@@ -12838,10 +12944,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 443;
-          bitField0_ |= 0x01000000; // fall through
+          bitField0_ |= 0x01000000;
+        // fall through
         case 443:
           break;
         }
@@ -12907,10 +13015,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 443;
-          bitField0_ |= 0x01000000; // fall through
+          bitField0_ |= 0x01000000;
+        // fall through
         case 443:
           break;
         }
@@ -12926,10 +13036,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 443;
-          bitField0_ |= 0x01000000; // fall through
+          bitField0_ |= 0x01000000;
+        // fall through
         case 443:
           break;
         }
@@ -12976,10 +13088,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 486;
-          bitField0_ |= 0x02000000; // fall through
+          bitField0_ |= 0x02000000;
+        // fall through
         case 486:
           break;
         }
@@ -13015,10 +13129,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 486;
-          bitField0_ |= 0x02000000; // fall through
+          bitField0_ |= 0x02000000;
+        // fall through
         case 486:
           break;
         }
@@ -13084,10 +13200,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 486;
-          bitField0_ |= 0x02000000; // fall through
+          bitField0_ |= 0x02000000;
+        // fall through
         case 486:
           break;
         }
@@ -13103,10 +13221,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 486;
-          bitField0_ |= 0x02000000; // fall through
+          bitField0_ |= 0x02000000;
+        // fall through
         case 486:
           break;
         }
@@ -13153,10 +13273,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 513;
-          bitField0_ |= 0x04000000; // fall through
+          bitField0_ |= 0x04000000;
+        // fall through
         case 513:
           break;
         }
@@ -13192,10 +13314,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 513;
-          bitField0_ |= 0x04000000; // fall through
+          bitField0_ |= 0x04000000;
+        // fall through
         case 513:
           break;
         }
@@ -13261,10 +13385,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 513;
-          bitField0_ |= 0x04000000; // fall through
+          bitField0_ |= 0x04000000;
+        // fall through
         case 513:
           break;
         }
@@ -13280,10 +13406,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 513;
-          bitField0_ |= 0x04000000; // fall through
+          bitField0_ |= 0x04000000;
+        // fall through
         case 513:
           break;
         }
@@ -13330,10 +13458,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 522;
-          bitField0_ |= 0x08000000; // fall through
+          bitField0_ |= 0x08000000;
+        // fall through
         case 522:
           break;
         }
@@ -13369,10 +13499,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 522;
-          bitField0_ |= 0x08000000; // fall through
+          bitField0_ |= 0x08000000;
+        // fall through
         case 522:
           break;
         }
@@ -13438,10 +13570,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 522;
-          bitField0_ |= 0x08000000; // fall through
+          bitField0_ |= 0x08000000;
+        // fall through
         case 522:
           break;
         }
@@ -13457,10 +13591,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 522;
-          bitField0_ |= 0x08000000; // fall through
+          bitField0_ |= 0x08000000;
+        // fall through
         case 522:
           break;
         }
@@ -13507,10 +13643,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 574;
-          bitField0_ |= 0x10000000; // fall through
+          bitField0_ |= 0x10000000;
+        // fall through
         case 574:
           break;
         }
@@ -13546,10 +13684,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 574;
-          bitField0_ |= 0x10000000; // fall through
+          bitField0_ |= 0x10000000;
+        // fall through
         case 574:
           break;
         }
@@ -13615,10 +13755,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 574;
-          bitField0_ |= 0x10000000; // fall through
+          bitField0_ |= 0x10000000;
+        // fall through
         case 574:
           break;
         }
@@ -13634,10 +13776,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 574;
-          bitField0_ |= 0x10000000; // fall through
+          bitField0_ |= 0x10000000;
+        // fall through
         case 574:
           break;
         }
@@ -13684,10 +13828,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 593;
-          bitField0_ |= 0x20000000; // fall through
+          bitField0_ |= 0x20000000;
+        // fall through
         case 593:
           break;
         }
@@ -13723,10 +13869,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 593;
-          bitField0_ |= 0x20000000; // fall through
+          bitField0_ |= 0x20000000;
+        // fall through
         case 593:
           break;
         }
@@ -13792,10 +13940,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 593;
-          bitField0_ |= 0x20000000; // fall through
+          bitField0_ |= 0x20000000;
+        // fall through
         case 593:
           break;
         }
@@ -13811,10 +13961,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 593;
-          bitField0_ |= 0x20000000; // fall through
+          bitField0_ |= 0x20000000;
+        // fall through
         case 593:
           break;
         }
@@ -13861,10 +14013,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 608;
-          bitField0_ |= 0x40000000; // fall through
+          bitField0_ |= 0x40000000;
+        // fall through
         case 608:
           break;
         }
@@ -13900,10 +14054,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 608;
-          bitField0_ |= 0x40000000; // fall through
+          bitField0_ |= 0x40000000;
+        // fall through
         case 608:
           break;
         }
@@ -13969,10 +14125,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 608;
-          bitField0_ |= 0x40000000; // fall through
+          bitField0_ |= 0x40000000;
+        // fall through
         case 608:
           break;
         }
@@ -13988,10 +14146,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 608;
-          bitField0_ |= 0x40000000; // fall through
+          bitField0_ |= 0x40000000;
+        // fall through
         case 608:
           break;
         }
@@ -14038,10 +14198,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 615;
-          bitField0_ |= 0x80000000; // fall through
+          bitField0_ |= 0x80000000;
+        // fall through
         case 615:
           break;
         }
@@ -14077,10 +14239,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 615;
-          bitField0_ |= 0x80000000; // fall through
+          bitField0_ |= 0x80000000;
+        // fall through
         case 615:
           break;
         }
@@ -14146,10 +14310,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 615;
-          bitField0_ |= 0x80000000; // fall through
+          bitField0_ |= 0x80000000;
+        // fall through
         case 615:
           break;
         }
@@ -14165,10 +14331,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 615;
-          bitField0_ |= 0x80000000; // fall through
+          bitField0_ |= 0x80000000;
+        // fall through
         case 615:
           break;
         }
@@ -14215,10 +14383,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 618;
-          bitField1_ |= 0x00000001; // fall through
+          bitField1_ |= 0x00000001;
+        // fall through
         case 618:
           break;
         }
@@ -14254,10 +14424,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 618;
-          bitField1_ |= 0x00000001; // fall through
+          bitField1_ |= 0x00000001;
+        // fall through
         case 618:
           break;
         }
@@ -14323,10 +14495,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 618;
-          bitField1_ |= 0x00000001; // fall through
+          bitField1_ |= 0x00000001;
+        // fall through
         case 618:
           break;
         }
@@ -14342,10 +14516,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 618;
-          bitField1_ |= 0x00000001; // fall through
+          bitField1_ |= 0x00000001;
+        // fall through
         case 618:
           break;
         }
@@ -14392,10 +14568,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 662;
-          bitField1_ |= 0x00000002; // fall through
+          bitField1_ |= 0x00000002;
+        // fall through
         case 662:
           break;
         }
@@ -14431,10 +14609,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 662;
-          bitField1_ |= 0x00000002; // fall through
+          bitField1_ |= 0x00000002;
+        // fall through
         case 662:
           break;
         }
@@ -14500,10 +14680,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 662;
-          bitField1_ |= 0x00000002; // fall through
+          bitField1_ |= 0x00000002;
+        // fall through
         case 662:
           break;
         }
@@ -14519,10 +14701,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 662;
-          bitField1_ |= 0x00000002; // fall through
+          bitField1_ |= 0x00000002;
+        // fall through
         case 662:
           break;
         }
@@ -14569,10 +14753,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 685;
-          bitField1_ |= 0x00000004; // fall through
+          bitField1_ |= 0x00000004;
+        // fall through
         case 685:
           break;
         }
@@ -14608,10 +14794,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 685;
-          bitField1_ |= 0x00000004; // fall through
+          bitField1_ |= 0x00000004;
+        // fall through
         case 685:
           break;
         }
@@ -14677,10 +14865,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 685;
-          bitField1_ |= 0x00000004; // fall through
+          bitField1_ |= 0x00000004;
+        // fall through
         case 685:
           break;
         }
@@ -14696,10 +14886,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 685;
-          bitField1_ |= 0x00000004; // fall through
+          bitField1_ |= 0x00000004;
+        // fall through
         case 685:
           break;
         }
@@ -14746,10 +14938,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 690;
-          bitField1_ |= 0x00000008; // fall through
+          bitField1_ |= 0x00000008;
+        // fall through
         case 690:
           break;
         }
@@ -14785,10 +14979,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 690;
-          bitField1_ |= 0x00000008; // fall through
+          bitField1_ |= 0x00000008;
+        // fall through
         case 690:
           break;
         }
@@ -14854,10 +15050,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 690;
-          bitField1_ |= 0x00000008; // fall through
+          bitField1_ |= 0x00000008;
+        // fall through
         case 690:
           break;
         }
@@ -14873,10 +15071,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 690;
-          bitField1_ |= 0x00000008; // fall through
+          bitField1_ |= 0x00000008;
+        // fall through
         case 690:
           break;
         }
@@ -14923,10 +15123,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 710;
-          bitField1_ |= 0x00000010; // fall through
+          bitField1_ |= 0x00000010;
+        // fall through
         case 710:
           break;
         }
@@ -14962,10 +15164,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 710;
-          bitField1_ |= 0x00000010; // fall through
+          bitField1_ |= 0x00000010;
+        // fall through
         case 710:
           break;
         }
@@ -15031,10 +15235,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 710;
-          bitField1_ |= 0x00000010; // fall through
+          bitField1_ |= 0x00000010;
+        // fall through
         case 710:
           break;
         }
@@ -15050,10 +15256,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 710;
-          bitField1_ |= 0x00000010; // fall through
+          bitField1_ |= 0x00000010;
+        // fall through
         case 710:
           break;
         }
@@ -15100,10 +15308,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 719;
-          bitField1_ |= 0x00000020; // fall through
+          bitField1_ |= 0x00000020;
+        // fall through
         case 719:
           break;
         }
@@ -15139,10 +15349,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 719;
-          bitField1_ |= 0x00000020; // fall through
+          bitField1_ |= 0x00000020;
+        // fall through
         case 719:
           break;
         }
@@ -15208,10 +15420,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 719;
-          bitField1_ |= 0x00000020; // fall through
+          bitField1_ |= 0x00000020;
+        // fall through
         case 719:
           break;
         }
@@ -15227,10 +15441,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 719;
-          bitField1_ |= 0x00000020; // fall through
+          bitField1_ |= 0x00000020;
+        // fall through
         case 719:
           break;
         }
@@ -15277,10 +15493,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 731;
-          bitField1_ |= 0x00000040; // fall through
+          bitField1_ |= 0x00000040;
+        // fall through
         case 731:
           break;
         }
@@ -15316,10 +15534,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 731;
-          bitField1_ |= 0x00000040; // fall through
+          bitField1_ |= 0x00000040;
+        // fall through
         case 731:
           break;
         }
@@ -15385,10 +15605,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 731;
-          bitField1_ |= 0x00000040; // fall through
+          bitField1_ |= 0x00000040;
+        // fall through
         case 731:
           break;
         }
@@ -15404,10 +15626,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 731;
-          bitField1_ |= 0x00000040; // fall through
+          bitField1_ |= 0x00000040;
+        // fall through
         case 731:
           break;
         }
@@ -15454,10 +15678,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 751;
-          bitField1_ |= 0x00000080; // fall through
+          bitField1_ |= 0x00000080;
+        // fall through
         case 751:
           break;
         }
@@ -15493,10 +15719,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 751;
-          bitField1_ |= 0x00000080; // fall through
+          bitField1_ |= 0x00000080;
+        // fall through
         case 751:
           break;
         }
@@ -15562,10 +15790,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 751;
-          bitField1_ |= 0x00000080; // fall through
+          bitField1_ |= 0x00000080;
+        // fall through
         case 751:
           break;
         }
@@ -15581,10 +15811,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 751;
-          bitField1_ |= 0x00000080; // fall through
+          bitField1_ |= 0x00000080;
+        // fall through
         case 751:
           break;
         }
@@ -15631,10 +15863,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 770;
-          bitField1_ |= 0x00000100; // fall through
+          bitField1_ |= 0x00000100;
+        // fall through
         case 770:
           break;
         }
@@ -15670,10 +15904,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 770;
-          bitField1_ |= 0x00000100; // fall through
+          bitField1_ |= 0x00000100;
+        // fall through
         case 770:
           break;
         }
@@ -15739,10 +15975,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 770;
-          bitField1_ |= 0x00000100; // fall through
+          bitField1_ |= 0x00000100;
+        // fall through
         case 770:
           break;
         }
@@ -15758,10 +15996,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 770;
-          bitField1_ |= 0x00000100; // fall through
+          bitField1_ |= 0x00000100;
+        // fall through
         case 770:
           break;
         }
@@ -15808,10 +16048,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 857;
-          bitField1_ |= 0x00000200; // fall through
+          bitField1_ |= 0x00000200;
+        // fall through
         case 857:
           break;
         }
@@ -15847,10 +16089,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 857;
-          bitField1_ |= 0x00000200; // fall through
+          bitField1_ |= 0x00000200;
+        // fall through
         case 857:
           break;
         }
@@ -15916,10 +16160,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 857;
-          bitField1_ |= 0x00000200; // fall through
+          bitField1_ |= 0x00000200;
+        // fall through
         case 857:
           break;
         }
@@ -15935,10 +16181,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 857;
-          bitField1_ |= 0x00000200; // fall through
+          bitField1_ |= 0x00000200;
+        // fall through
         case 857:
           break;
         }
@@ -15985,10 +16233,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 858;
-          bitField1_ |= 0x00000400; // fall through
+          bitField1_ |= 0x00000400;
+        // fall through
         case 858:
           break;
         }
@@ -16024,10 +16274,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 858;
-          bitField1_ |= 0x00000400; // fall through
+          bitField1_ |= 0x00000400;
+        // fall through
         case 858:
           break;
         }
@@ -16093,10 +16345,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 858;
-          bitField1_ |= 0x00000400; // fall through
+          bitField1_ |= 0x00000400;
+        // fall through
         case 858:
           break;
         }
@@ -16112,10 +16366,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 858;
-          bitField1_ |= 0x00000400; // fall through
+          bitField1_ |= 0x00000400;
+        // fall through
         case 858:
           break;
         }
@@ -16162,10 +16418,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 868;
-          bitField1_ |= 0x00000800; // fall through
+          bitField1_ |= 0x00000800;
+        // fall through
         case 868:
           break;
         }
@@ -16201,10 +16459,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 868;
-          bitField1_ |= 0x00000800; // fall through
+          bitField1_ |= 0x00000800;
+        // fall through
         case 868:
           break;
         }
@@ -16270,10 +16530,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 868;
-          bitField1_ |= 0x00000800; // fall through
+          bitField1_ |= 0x00000800;
+        // fall through
         case 868:
           break;
         }
@@ -16289,10 +16551,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 868;
-          bitField1_ |= 0x00000800; // fall through
+          bitField1_ |= 0x00000800;
+        // fall through
         case 868:
           break;
         }
@@ -16339,10 +16603,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 889;
-          bitField1_ |= 0x00001000; // fall through
+          bitField1_ |= 0x00001000;
+        // fall through
         case 889:
           break;
         }
@@ -16378,10 +16644,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 889;
-          bitField1_ |= 0x00001000; // fall through
+          bitField1_ |= 0x00001000;
+        // fall through
         case 889:
           break;
         }
@@ -16447,10 +16715,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 889;
-          bitField1_ |= 0x00001000; // fall through
+          bitField1_ |= 0x00001000;
+        // fall through
         case 889:
           break;
         }
@@ -16466,10 +16736,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 889;
-          bitField1_ |= 0x00001000; // fall through
+          bitField1_ |= 0x00001000;
+        // fall through
         case 889:
           break;
         }
@@ -16516,10 +16788,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 891;
-          bitField1_ |= 0x00002000; // fall through
+          bitField1_ |= 0x00002000;
+        // fall through
         case 891:
           break;
         }
@@ -16555,10 +16829,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 891;
-          bitField1_ |= 0x00002000; // fall through
+          bitField1_ |= 0x00002000;
+        // fall through
         case 891:
           break;
         }
@@ -16624,10 +16900,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 891;
-          bitField1_ |= 0x00002000; // fall through
+          bitField1_ |= 0x00002000;
+        // fall through
         case 891:
           break;
         }
@@ -16643,10 +16921,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 891;
-          bitField1_ |= 0x00002000; // fall through
+          bitField1_ |= 0x00002000;
+        // fall through
         case 891:
           break;
         }
@@ -16693,10 +16973,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 920;
-          bitField1_ |= 0x00004000; // fall through
+          bitField1_ |= 0x00004000;
+        // fall through
         case 920:
           break;
         }
@@ -16732,10 +17014,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 920;
-          bitField1_ |= 0x00004000; // fall through
+          bitField1_ |= 0x00004000;
+        // fall through
         case 920:
           break;
         }
@@ -16801,10 +17085,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 920;
-          bitField1_ |= 0x00004000; // fall through
+          bitField1_ |= 0x00004000;
+        // fall through
         case 920:
           break;
         }
@@ -16820,10 +17106,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 920;
-          bitField1_ |= 0x00004000; // fall through
+          bitField1_ |= 0x00004000;
+        // fall through
         case 920:
           break;
         }
@@ -16870,10 +17158,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 931;
-          bitField1_ |= 0x00008000; // fall through
+          bitField1_ |= 0x00008000;
+        // fall through
         case 931:
           break;
         }
@@ -16909,10 +17199,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 931;
-          bitField1_ |= 0x00008000; // fall through
+          bitField1_ |= 0x00008000;
+        // fall through
         case 931:
           break;
         }
@@ -16978,10 +17270,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 931;
-          bitField1_ |= 0x00008000; // fall through
+          bitField1_ |= 0x00008000;
+        // fall through
         case 931:
           break;
         }
@@ -16997,10 +17291,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 931;
-          bitField1_ |= 0x00008000; // fall through
+          bitField1_ |= 0x00008000;
+        // fall through
         case 931:
           break;
         }
@@ -17047,10 +17343,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 933;
-          bitField1_ |= 0x00010000; // fall through
+          bitField1_ |= 0x00010000;
+        // fall through
         case 933:
           break;
         }
@@ -17086,10 +17384,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 933;
-          bitField1_ |= 0x00010000; // fall through
+          bitField1_ |= 0x00010000;
+        // fall through
         case 933:
           break;
         }
@@ -17155,10 +17455,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 933;
-          bitField1_ |= 0x00010000; // fall through
+          bitField1_ |= 0x00010000;
+        // fall through
         case 933:
           break;
         }
@@ -17174,10 +17476,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 933;
-          bitField1_ |= 0x00010000; // fall through
+          bitField1_ |= 0x00010000;
+        // fall through
         case 933:
           break;
         }
@@ -17224,10 +17528,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 936;
-          bitField1_ |= 0x00020000; // fall through
+          bitField1_ |= 0x00020000;
+        // fall through
         case 936:
           break;
         }
@@ -17263,10 +17569,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 936;
-          bitField1_ |= 0x00020000; // fall through
+          bitField1_ |= 0x00020000;
+        // fall through
         case 936:
           break;
         }
@@ -17332,10 +17640,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 936;
-          bitField1_ |= 0x00020000; // fall through
+          bitField1_ |= 0x00020000;
+        // fall through
         case 936:
           break;
         }
@@ -17351,10 +17661,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 936;
-          bitField1_ |= 0x00020000; // fall through
+          bitField1_ |= 0x00020000;
+        // fall through
         case 936:
           break;
         }
@@ -17401,10 +17713,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 958;
-          bitField1_ |= 0x00040000; // fall through
+          bitField1_ |= 0x00040000;
+        // fall through
         case 958:
           break;
         }
@@ -17440,10 +17754,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 958;
-          bitField1_ |= 0x00040000; // fall through
+          bitField1_ |= 0x00040000;
+        // fall through
         case 958:
           break;
         }
@@ -17509,10 +17825,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 958;
-          bitField1_ |= 0x00040000; // fall through
+          bitField1_ |= 0x00040000;
+        // fall through
         case 958:
           break;
         }
@@ -17528,10 +17846,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 958;
-          bitField1_ |= 0x00040000; // fall through
+          bitField1_ |= 0x00040000;
+        // fall through
         case 958:
           break;
         }
@@ -17578,10 +17898,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 960;
-          bitField1_ |= 0x00080000; // fall through
+          bitField1_ |= 0x00080000;
+        // fall through
         case 960:
           break;
         }
@@ -17617,10 +17939,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 960;
-          bitField1_ |= 0x00080000; // fall through
+          bitField1_ |= 0x00080000;
+        // fall through
         case 960:
           break;
         }
@@ -17686,10 +18010,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 960;
-          bitField1_ |= 0x00080000; // fall through
+          bitField1_ |= 0x00080000;
+        // fall through
         case 960:
           break;
         }
@@ -17705,10 +18031,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 960;
-          bitField1_ |= 0x00080000; // fall through
+          bitField1_ |= 0x00080000;
+        // fall through
         case 960:
           break;
         }
@@ -17755,10 +18083,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1004;
-          bitField1_ |= 0x00100000; // fall through
+          bitField1_ |= 0x00100000;
+        // fall through
         case 1004:
           break;
         }
@@ -17794,10 +18124,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1004;
-          bitField1_ |= 0x00100000; // fall through
+          bitField1_ |= 0x00100000;
+        // fall through
         case 1004:
           break;
         }
@@ -17863,10 +18195,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1004;
-          bitField1_ |= 0x00100000; // fall through
+          bitField1_ |= 0x00100000;
+        // fall through
         case 1004:
           break;
         }
@@ -17882,10 +18216,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1004;
-          bitField1_ |= 0x00100000; // fall through
+          bitField1_ |= 0x00100000;
+        // fall through
         case 1004:
           break;
         }
@@ -17932,10 +18268,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1009;
-          bitField1_ |= 0x00200000; // fall through
+          bitField1_ |= 0x00200000;
+        // fall through
         case 1009:
           break;
         }
@@ -17971,10 +18309,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1009;
-          bitField1_ |= 0x00200000; // fall through
+          bitField1_ |= 0x00200000;
+        // fall through
         case 1009:
           break;
         }
@@ -18040,10 +18380,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1009;
-          bitField1_ |= 0x00200000; // fall through
+          bitField1_ |= 0x00200000;
+        // fall through
         case 1009:
           break;
         }
@@ -18059,10 +18401,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1009;
-          bitField1_ |= 0x00200000; // fall through
+          bitField1_ |= 0x00200000;
+        // fall through
         case 1009:
           break;
         }
@@ -18109,10 +18453,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1016;
-          bitField1_ |= 0x00400000; // fall through
+          bitField1_ |= 0x00400000;
+        // fall through
         case 1016:
           break;
         }
@@ -18148,10 +18494,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1016;
-          bitField1_ |= 0x00400000; // fall through
+          bitField1_ |= 0x00400000;
+        // fall through
         case 1016:
           break;
         }
@@ -18217,10 +18565,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1016;
-          bitField1_ |= 0x00400000; // fall through
+          bitField1_ |= 0x00400000;
+        // fall through
         case 1016:
           break;
         }
@@ -18236,10 +18586,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1016;
-          bitField1_ |= 0x00400000; // fall through
+          bitField1_ |= 0x00400000;
+        // fall through
         case 1016:
           break;
         }
@@ -18286,10 +18638,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1022;
-          bitField1_ |= 0x00800000; // fall through
+          bitField1_ |= 0x00800000;
+        // fall through
         case 1022:
           break;
         }
@@ -18325,10 +18679,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1022;
-          bitField1_ |= 0x00800000; // fall through
+          bitField1_ |= 0x00800000;
+        // fall through
         case 1022:
           break;
         }
@@ -18394,10 +18750,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1022;
-          bitField1_ |= 0x00800000; // fall through
+          bitField1_ |= 0x00800000;
+        // fall through
         case 1022:
           break;
         }
@@ -18413,10 +18771,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1022;
-          bitField1_ |= 0x00800000; // fall through
+          bitField1_ |= 0x00800000;
+        // fall through
         case 1022:
           break;
         }
@@ -18463,10 +18823,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1024;
-          bitField1_ |= 0x01000000; // fall through
+          bitField1_ |= 0x01000000;
+        // fall through
         case 1024:
           break;
         }
@@ -18502,10 +18864,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1024;
-          bitField1_ |= 0x01000000; // fall through
+          bitField1_ |= 0x01000000;
+        // fall through
         case 1024:
           break;
         }
@@ -18571,10 +18935,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1024;
-          bitField1_ |= 0x01000000; // fall through
+          bitField1_ |= 0x01000000;
+        // fall through
         case 1024:
           break;
         }
@@ -18590,10 +18956,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1024;
-          bitField1_ |= 0x01000000; // fall through
+          bitField1_ |= 0x01000000;
+        // fall through
         case 1024:
           break;
         }
@@ -18640,10 +19008,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1098;
-          bitField1_ |= 0x02000000; // fall through
+          bitField1_ |= 0x02000000;
+        // fall through
         case 1098:
           break;
         }
@@ -18679,10 +19049,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1098;
-          bitField1_ |= 0x02000000; // fall through
+          bitField1_ |= 0x02000000;
+        // fall through
         case 1098:
           break;
         }
@@ -18748,10 +19120,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1098;
-          bitField1_ |= 0x02000000; // fall through
+          bitField1_ |= 0x02000000;
+        // fall through
         case 1098:
           break;
         }
@@ -18767,10 +19141,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1098;
-          bitField1_ |= 0x02000000; // fall through
+          bitField1_ |= 0x02000000;
+        // fall through
         case 1098:
           break;
         }
@@ -18817,10 +19193,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1119;
-          bitField1_ |= 0x04000000; // fall through
+          bitField1_ |= 0x04000000;
+        // fall through
         case 1119:
           break;
         }
@@ -18856,10 +19234,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1119;
-          bitField1_ |= 0x04000000; // fall through
+          bitField1_ |= 0x04000000;
+        // fall through
         case 1119:
           break;
         }
@@ -18925,10 +19305,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1119;
-          bitField1_ |= 0x04000000; // fall through
+          bitField1_ |= 0x04000000;
+        // fall through
         case 1119:
           break;
         }
@@ -18944,10 +19326,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1119;
-          bitField1_ |= 0x04000000; // fall through
+          bitField1_ |= 0x04000000;
+        // fall through
         case 1119:
           break;
         }
@@ -18994,10 +19378,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1123;
-          bitField1_ |= 0x08000000; // fall through
+          bitField1_ |= 0x08000000;
+        // fall through
         case 1123:
           break;
         }
@@ -19033,10 +19419,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1123;
-          bitField1_ |= 0x08000000; // fall through
+          bitField1_ |= 0x08000000;
+        // fall through
         case 1123:
           break;
         }
@@ -19102,10 +19490,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1123;
-          bitField1_ |= 0x08000000; // fall through
+          bitField1_ |= 0x08000000;
+        // fall through
         case 1123:
           break;
         }
@@ -19121,10 +19511,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1123;
-          bitField1_ |= 0x08000000; // fall through
+          bitField1_ |= 0x08000000;
+        // fall through
         case 1123:
           break;
         }
@@ -19171,10 +19563,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1130;
-          bitField1_ |= 0x10000000; // fall through
+          bitField1_ |= 0x10000000;
+        // fall through
         case 1130:
           break;
         }
@@ -19210,10 +19604,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1130;
-          bitField1_ |= 0x10000000; // fall through
+          bitField1_ |= 0x10000000;
+        // fall through
         case 1130:
           break;
         }
@@ -19279,10 +19675,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1130;
-          bitField1_ |= 0x10000000; // fall through
+          bitField1_ |= 0x10000000;
+        // fall through
         case 1130:
           break;
         }
@@ -19298,10 +19696,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1130;
-          bitField1_ |= 0x10000000; // fall through
+          bitField1_ |= 0x10000000;
+        // fall through
         case 1130:
           break;
         }
@@ -19348,10 +19748,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1138;
-          bitField1_ |= 0x20000000; // fall through
+          bitField1_ |= 0x20000000;
+        // fall through
         case 1138:
           break;
         }
@@ -19387,10 +19789,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1138;
-          bitField1_ |= 0x20000000; // fall through
+          bitField1_ |= 0x20000000;
+        // fall through
         case 1138:
           break;
         }
@@ -19456,10 +19860,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1138;
-          bitField1_ |= 0x20000000; // fall through
+          bitField1_ |= 0x20000000;
+        // fall through
         case 1138:
           break;
         }
@@ -19475,10 +19881,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1138;
-          bitField1_ |= 0x20000000; // fall through
+          bitField1_ |= 0x20000000;
+        // fall through
         case 1138:
           break;
         }
@@ -19525,10 +19933,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1150;
-          bitField1_ |= 0x40000000; // fall through
+          bitField1_ |= 0x40000000;
+        // fall through
         case 1150:
           break;
         }
@@ -19564,10 +19974,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1150;
-          bitField1_ |= 0x40000000; // fall through
+          bitField1_ |= 0x40000000;
+        // fall through
         case 1150:
           break;
         }
@@ -19633,10 +20045,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1150;
-          bitField1_ |= 0x40000000; // fall through
+          bitField1_ |= 0x40000000;
+        // fall through
         case 1150:
           break;
         }
@@ -19652,10 +20066,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1150;
-          bitField1_ |= 0x40000000; // fall through
+          bitField1_ |= 0x40000000;
+        // fall through
         case 1150:
           break;
         }
@@ -19702,10 +20118,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1156;
-          bitField1_ |= 0x80000000; // fall through
+          bitField1_ |= 0x80000000;
+        // fall through
         case 1156:
           break;
         }
@@ -19741,10 +20159,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1156;
-          bitField1_ |= 0x80000000; // fall through
+          bitField1_ |= 0x80000000;
+        // fall through
         case 1156:
           break;
         }
@@ -19810,10 +20230,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1156;
-          bitField1_ |= 0x80000000; // fall through
+          bitField1_ |= 0x80000000;
+        // fall through
         case 1156:
           break;
         }
@@ -19829,10 +20251,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1156;
-          bitField1_ |= 0x80000000; // fall through
+          bitField1_ |= 0x80000000;
+        // fall through
         case 1156:
           break;
         }
@@ -19879,10 +20303,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1202;
-          bitField2_ |= 0x00000001; // fall through
+          bitField2_ |= 0x00000001;
+        // fall through
         case 1202:
           break;
         }
@@ -19918,10 +20344,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1202;
-          bitField2_ |= 0x00000001; // fall through
+          bitField2_ |= 0x00000001;
+        // fall through
         case 1202:
           break;
         }
@@ -19987,10 +20415,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1202;
-          bitField2_ |= 0x00000001; // fall through
+          bitField2_ |= 0x00000001;
+        // fall through
         case 1202:
           break;
         }
@@ -20006,10 +20436,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1202;
-          bitField2_ |= 0x00000001; // fall through
+          bitField2_ |= 0x00000001;
+        // fall through
         case 1202:
           break;
         }
@@ -20056,10 +20488,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1211;
-          bitField2_ |= 0x00000002; // fall through
+          bitField2_ |= 0x00000002;
+        // fall through
         case 1211:
           break;
         }
@@ -20095,10 +20529,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1211;
-          bitField2_ |= 0x00000002; // fall through
+          bitField2_ |= 0x00000002;
+        // fall through
         case 1211:
           break;
         }
@@ -20164,10 +20600,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1211;
-          bitField2_ |= 0x00000002; // fall through
+          bitField2_ |= 0x00000002;
+        // fall through
         case 1211:
           break;
         }
@@ -20183,10 +20621,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1211;
-          bitField2_ |= 0x00000002; // fall through
+          bitField2_ |= 0x00000002;
+        // fall through
         case 1211:
           break;
         }
@@ -20233,10 +20673,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1221;
-          bitField2_ |= 0x00000004; // fall through
+          bitField2_ |= 0x00000004;
+        // fall through
         case 1221:
           break;
         }
@@ -20272,10 +20714,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1221;
-          bitField2_ |= 0x00000004; // fall through
+          bitField2_ |= 0x00000004;
+        // fall through
         case 1221:
           break;
         }
@@ -20341,10 +20785,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1221;
-          bitField2_ |= 0x00000004; // fall through
+          bitField2_ |= 0x00000004;
+        // fall through
         case 1221:
           break;
         }
@@ -20360,10 +20806,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1221;
-          bitField2_ |= 0x00000004; // fall through
+          bitField2_ |= 0x00000004;
+        // fall through
         case 1221:
           break;
         }
@@ -20410,10 +20858,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1245;
-          bitField2_ |= 0x00000008; // fall through
+          bitField2_ |= 0x00000008;
+        // fall through
         case 1245:
           break;
         }
@@ -20449,10 +20899,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1245;
-          bitField2_ |= 0x00000008; // fall through
+          bitField2_ |= 0x00000008;
+        // fall through
         case 1245:
           break;
         }
@@ -20518,10 +20970,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1245;
-          bitField2_ |= 0x00000008; // fall through
+          bitField2_ |= 0x00000008;
+        // fall through
         case 1245:
           break;
         }
@@ -20537,10 +20991,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1245;
-          bitField2_ |= 0x00000008; // fall through
+          bitField2_ |= 0x00000008;
+        // fall through
         case 1245:
           break;
         }
@@ -20587,10 +21043,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1262;
-          bitField2_ |= 0x00000010; // fall through
+          bitField2_ |= 0x00000010;
+        // fall through
         case 1262:
           break;
         }
@@ -20626,10 +21084,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1262;
-          bitField2_ |= 0x00000010; // fall through
+          bitField2_ |= 0x00000010;
+        // fall through
         case 1262:
           break;
         }
@@ -20695,10 +21155,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1262;
-          bitField2_ |= 0x00000010; // fall through
+          bitField2_ |= 0x00000010;
+        // fall through
         case 1262:
           break;
         }
@@ -20714,10 +21176,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1262;
-          bitField2_ |= 0x00000010; // fall through
+          bitField2_ |= 0x00000010;
+        // fall through
         case 1262:
           break;
         }
@@ -20764,10 +21228,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1289;
-          bitField2_ |= 0x00000020; // fall through
+          bitField2_ |= 0x00000020;
+        // fall through
         case 1289:
           break;
         }
@@ -20803,10 +21269,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1289;
-          bitField2_ |= 0x00000020; // fall through
+          bitField2_ |= 0x00000020;
+        // fall through
         case 1289:
           break;
         }
@@ -20872,10 +21340,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1289;
-          bitField2_ |= 0x00000020; // fall through
+          bitField2_ |= 0x00000020;
+        // fall through
         case 1289:
           break;
         }
@@ -20891,10 +21361,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1289;
-          bitField2_ |= 0x00000020; // fall through
+          bitField2_ |= 0x00000020;
+        // fall through
         case 1289:
           break;
         }
@@ -20941,10 +21413,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1302;
-          bitField2_ |= 0x00000040; // fall through
+          bitField2_ |= 0x00000040;
+        // fall through
         case 1302:
           break;
         }
@@ -20980,10 +21454,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1302;
-          bitField2_ |= 0x00000040; // fall through
+          bitField2_ |= 0x00000040;
+        // fall through
         case 1302:
           break;
         }
@@ -21049,10 +21525,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1302;
-          bitField2_ |= 0x00000040; // fall through
+          bitField2_ |= 0x00000040;
+        // fall through
         case 1302:
           break;
         }
@@ -21068,10 +21546,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1302;
-          bitField2_ |= 0x00000040; // fall through
+          bitField2_ |= 0x00000040;
+        // fall through
         case 1302:
           break;
         }
@@ -21118,10 +21598,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1328;
-          bitField2_ |= 0x00000080; // fall through
+          bitField2_ |= 0x00000080;
+        // fall through
         case 1328:
           break;
         }
@@ -21157,10 +21639,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1328;
-          bitField2_ |= 0x00000080; // fall through
+          bitField2_ |= 0x00000080;
+        // fall through
         case 1328:
           break;
         }
@@ -21226,10 +21710,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1328;
-          bitField2_ |= 0x00000080; // fall through
+          bitField2_ |= 0x00000080;
+        // fall through
         case 1328:
           break;
         }
@@ -21245,10 +21731,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1328;
-          bitField2_ |= 0x00000080; // fall through
+          bitField2_ |= 0x00000080;
+        // fall through
         case 1328:
           break;
         }
@@ -21295,10 +21783,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1369;
-          bitField2_ |= 0x00000100; // fall through
+          bitField2_ |= 0x00000100;
+        // fall through
         case 1369:
           break;
         }
@@ -21334,10 +21824,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1369;
-          bitField2_ |= 0x00000100; // fall through
+          bitField2_ |= 0x00000100;
+        // fall through
         case 1369:
           break;
         }
@@ -21403,10 +21895,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1369;
-          bitField2_ |= 0x00000100; // fall through
+          bitField2_ |= 0x00000100;
+        // fall through
         case 1369:
           break;
         }
@@ -21422,10 +21916,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1369;
-          bitField2_ |= 0x00000100; // fall through
+          bitField2_ |= 0x00000100;
+        // fall through
         case 1369:
           break;
         }
@@ -21472,10 +21968,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1396;
-          bitField2_ |= 0x00000200; // fall through
+          bitField2_ |= 0x00000200;
+        // fall through
         case 1396:
           break;
         }
@@ -21511,10 +22009,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1396;
-          bitField2_ |= 0x00000200; // fall through
+          bitField2_ |= 0x00000200;
+        // fall through
         case 1396:
           break;
         }
@@ -21580,10 +22080,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1396;
-          bitField2_ |= 0x00000200; // fall through
+          bitField2_ |= 0x00000200;
+        // fall through
         case 1396:
           break;
         }
@@ -21599,10 +22101,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1396;
-          bitField2_ |= 0x00000200; // fall through
+          bitField2_ |= 0x00000200;
+        // fall through
         case 1396:
           break;
         }
@@ -21649,10 +22153,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1415;
-          bitField2_ |= 0x00000400; // fall through
+          bitField2_ |= 0x00000400;
+        // fall through
         case 1415:
           break;
         }
@@ -21688,10 +22194,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1415;
-          bitField2_ |= 0x00000400; // fall through
+          bitField2_ |= 0x00000400;
+        // fall through
         case 1415:
           break;
         }
@@ -21757,10 +22265,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1415;
-          bitField2_ |= 0x00000400; // fall through
+          bitField2_ |= 0x00000400;
+        // fall through
         case 1415:
           break;
         }
@@ -21776,10 +22286,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1415;
-          bitField2_ |= 0x00000400; // fall through
+          bitField2_ |= 0x00000400;
+        // fall through
         case 1415:
           break;
         }
@@ -21826,10 +22338,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1426;
-          bitField2_ |= 0x00000800; // fall through
+          bitField2_ |= 0x00000800;
+        // fall through
         case 1426:
           break;
         }
@@ -21865,10 +22379,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1426;
-          bitField2_ |= 0x00000800; // fall through
+          bitField2_ |= 0x00000800;
+        // fall through
         case 1426:
           break;
         }
@@ -21934,10 +22450,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1426;
-          bitField2_ |= 0x00000800; // fall through
+          bitField2_ |= 0x00000800;
+        // fall through
         case 1426:
           break;
         }
@@ -21953,10 +22471,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1426;
-          bitField2_ |= 0x00000800; // fall through
+          bitField2_ |= 0x00000800;
+        // fall through
         case 1426:
           break;
         }
@@ -22003,10 +22523,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1442;
-          bitField2_ |= 0x00001000; // fall through
+          bitField2_ |= 0x00001000;
+        // fall through
         case 1442:
           break;
         }
@@ -22042,10 +22564,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1442;
-          bitField2_ |= 0x00001000; // fall through
+          bitField2_ |= 0x00001000;
+        // fall through
         case 1442:
           break;
         }
@@ -22111,10 +22635,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1442;
-          bitField2_ |= 0x00001000; // fall through
+          bitField2_ |= 0x00001000;
+        // fall through
         case 1442:
           break;
         }
@@ -22130,10 +22656,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1442;
-          bitField2_ |= 0x00001000; // fall through
+          bitField2_ |= 0x00001000;
+        // fall through
         case 1442:
           break;
         }
@@ -22180,10 +22708,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1443;
-          bitField2_ |= 0x00002000; // fall through
+          bitField2_ |= 0x00002000;
+        // fall through
         case 1443:
           break;
         }
@@ -22219,10 +22749,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1443;
-          bitField2_ |= 0x00002000; // fall through
+          bitField2_ |= 0x00002000;
+        // fall through
         case 1443:
           break;
         }
@@ -22288,10 +22820,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1443;
-          bitField2_ |= 0x00002000; // fall through
+          bitField2_ |= 0x00002000;
+        // fall through
         case 1443:
           break;
         }
@@ -22307,10 +22841,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1443;
-          bitField2_ |= 0x00002000; // fall through
+          bitField2_ |= 0x00002000;
+        // fall through
         case 1443:
           break;
         }
@@ -22357,10 +22893,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1460;
-          bitField2_ |= 0x00004000; // fall through
+          bitField2_ |= 0x00004000;
+        // fall through
         case 1460:
           break;
         }
@@ -22396,10 +22934,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1460;
-          bitField2_ |= 0x00004000; // fall through
+          bitField2_ |= 0x00004000;
+        // fall through
         case 1460:
           break;
         }
@@ -22465,10 +23005,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1460;
-          bitField2_ |= 0x00004000; // fall through
+          bitField2_ |= 0x00004000;
+        // fall through
         case 1460:
           break;
         }
@@ -22484,10 +23026,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1460;
-          bitField2_ |= 0x00004000; // fall through
+          bitField2_ |= 0x00004000;
+        // fall through
         case 1460:
           break;
         }
@@ -22534,10 +23078,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1487;
-          bitField2_ |= 0x00008000; // fall through
+          bitField2_ |= 0x00008000;
+        // fall through
         case 1487:
           break;
         }
@@ -22573,10 +23119,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1487;
-          bitField2_ |= 0x00008000; // fall through
+          bitField2_ |= 0x00008000;
+        // fall through
         case 1487:
           break;
         }
@@ -22642,10 +23190,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1487;
-          bitField2_ |= 0x00008000; // fall through
+          bitField2_ |= 0x00008000;
+        // fall through
         case 1487:
           break;
         }
@@ -22661,10 +23211,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1487;
-          bitField2_ |= 0x00008000; // fall through
+          bitField2_ |= 0x00008000;
+        // fall through
         case 1487:
           break;
         }
@@ -22711,10 +23263,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1491;
-          bitField2_ |= 0x00010000; // fall through
+          bitField2_ |= 0x00010000;
+        // fall through
         case 1491:
           break;
         }
@@ -22750,10 +23304,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1491;
-          bitField2_ |= 0x00010000; // fall through
+          bitField2_ |= 0x00010000;
+        // fall through
         case 1491:
           break;
         }
@@ -22819,10 +23375,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1491;
-          bitField2_ |= 0x00010000; // fall through
+          bitField2_ |= 0x00010000;
+        // fall through
         case 1491:
           break;
         }
@@ -22838,10 +23396,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1491;
-          bitField2_ |= 0x00010000; // fall through
+          bitField2_ |= 0x00010000;
+        // fall through
         case 1491:
           break;
         }
@@ -22888,10 +23448,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1493;
-          bitField2_ |= 0x00020000; // fall through
+          bitField2_ |= 0x00020000;
+        // fall through
         case 1493:
           break;
         }
@@ -22927,10 +23489,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1493;
-          bitField2_ |= 0x00020000; // fall through
+          bitField2_ |= 0x00020000;
+        // fall through
         case 1493:
           break;
         }
@@ -22996,10 +23560,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1493;
-          bitField2_ |= 0x00020000; // fall through
+          bitField2_ |= 0x00020000;
+        // fall through
         case 1493:
           break;
         }
@@ -23015,10 +23581,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1493;
-          bitField2_ |= 0x00020000; // fall through
+          bitField2_ |= 0x00020000;
+        // fall through
         case 1493:
           break;
         }
@@ -23065,10 +23633,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1497;
-          bitField2_ |= 0x00040000; // fall through
+          bitField2_ |= 0x00040000;
+        // fall through
         case 1497:
           break;
         }
@@ -23104,10 +23674,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1497;
-          bitField2_ |= 0x00040000; // fall through
+          bitField2_ |= 0x00040000;
+        // fall through
         case 1497:
           break;
         }
@@ -23173,10 +23745,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1497;
-          bitField2_ |= 0x00040000; // fall through
+          bitField2_ |= 0x00040000;
+        // fall through
         case 1497:
           break;
         }
@@ -23192,10 +23766,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1497;
-          bitField2_ |= 0x00040000; // fall through
+          bitField2_ |= 0x00040000;
+        // fall through
         case 1497:
           break;
         }
@@ -23242,10 +23818,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1524;
-          bitField2_ |= 0x00080000; // fall through
+          bitField2_ |= 0x00080000;
+        // fall through
         case 1524:
           break;
         }
@@ -23281,10 +23859,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1524;
-          bitField2_ |= 0x00080000; // fall through
+          bitField2_ |= 0x00080000;
+        // fall through
         case 1524:
           break;
         }
@@ -23350,10 +23930,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1524;
-          bitField2_ |= 0x00080000; // fall through
+          bitField2_ |= 0x00080000;
+        // fall through
         case 1524:
           break;
         }
@@ -23369,10 +23951,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1524;
-          bitField2_ |= 0x00080000; // fall through
+          bitField2_ |= 0x00080000;
+        // fall through
         case 1524:
           break;
         }
@@ -23419,10 +24003,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1540;
-          bitField2_ |= 0x00100000; // fall through
+          bitField2_ |= 0x00100000;
+        // fall through
         case 1540:
           break;
         }
@@ -23458,10 +24044,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1540;
-          bitField2_ |= 0x00100000; // fall through
+          bitField2_ |= 0x00100000;
+        // fall through
         case 1540:
           break;
         }
@@ -23527,10 +24115,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1540;
-          bitField2_ |= 0x00100000; // fall through
+          bitField2_ |= 0x00100000;
+        // fall through
         case 1540:
           break;
         }
@@ -23546,10 +24136,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1540;
-          bitField2_ |= 0x00100000; // fall through
+          bitField2_ |= 0x00100000;
+        // fall through
         case 1540:
           break;
         }
@@ -23596,10 +24188,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1561;
-          bitField2_ |= 0x00200000; // fall through
+          bitField2_ |= 0x00200000;
+        // fall through
         case 1561:
           break;
         }
@@ -23635,10 +24229,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1561;
-          bitField2_ |= 0x00200000; // fall through
+          bitField2_ |= 0x00200000;
+        // fall through
         case 1561:
           break;
         }
@@ -23704,10 +24300,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1561;
-          bitField2_ |= 0x00200000; // fall through
+          bitField2_ |= 0x00200000;
+        // fall through
         case 1561:
           break;
         }
@@ -23723,10 +24321,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1561;
-          bitField2_ |= 0x00200000; // fall through
+          bitField2_ |= 0x00200000;
+        // fall through
         case 1561:
           break;
         }
@@ -23773,10 +24373,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1569;
-          bitField2_ |= 0x00400000; // fall through
+          bitField2_ |= 0x00400000;
+        // fall through
         case 1569:
           break;
         }
@@ -23812,10 +24414,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1569;
-          bitField2_ |= 0x00400000; // fall through
+          bitField2_ |= 0x00400000;
+        // fall through
         case 1569:
           break;
         }
@@ -23881,10 +24485,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1569;
-          bitField2_ |= 0x00400000; // fall through
+          bitField2_ |= 0x00400000;
+        // fall through
         case 1569:
           break;
         }
@@ -23900,10 +24506,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1569;
-          bitField2_ |= 0x00400000; // fall through
+          bitField2_ |= 0x00400000;
+        // fall through
         case 1569:
           break;
         }
@@ -23950,10 +24558,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1613;
-          bitField2_ |= 0x00800000; // fall through
+          bitField2_ |= 0x00800000;
+        // fall through
         case 1613:
           break;
         }
@@ -23989,10 +24599,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1613;
-          bitField2_ |= 0x00800000; // fall through
+          bitField2_ |= 0x00800000;
+        // fall through
         case 1613:
           break;
         }
@@ -24058,10 +24670,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1613;
-          bitField2_ |= 0x00800000; // fall through
+          bitField2_ |= 0x00800000;
+        // fall through
         case 1613:
           break;
         }
@@ -24077,10 +24691,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1613;
-          bitField2_ |= 0x00800000; // fall through
+          bitField2_ |= 0x00800000;
+        // fall through
         case 1613:
           break;
         }
@@ -24127,10 +24743,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1624;
-          bitField2_ |= 0x01000000; // fall through
+          bitField2_ |= 0x01000000;
+        // fall through
         case 1624:
           break;
         }
@@ -24166,10 +24784,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1624;
-          bitField2_ |= 0x01000000; // fall through
+          bitField2_ |= 0x01000000;
+        // fall through
         case 1624:
           break;
         }
@@ -24235,10 +24855,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1624;
-          bitField2_ |= 0x01000000; // fall through
+          bitField2_ |= 0x01000000;
+        // fall through
         case 1624:
           break;
         }
@@ -24254,10 +24876,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1624;
-          bitField2_ |= 0x01000000; // fall through
+          bitField2_ |= 0x01000000;
+        // fall through
         case 1624:
           break;
         }
@@ -24304,10 +24928,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1631;
-          bitField2_ |= 0x02000000; // fall through
+          bitField2_ |= 0x02000000;
+        // fall through
         case 1631:
           break;
         }
@@ -24343,10 +24969,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1631;
-          bitField2_ |= 0x02000000; // fall through
+          bitField2_ |= 0x02000000;
+        // fall through
         case 1631:
           break;
         }
@@ -24412,10 +25040,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1631;
-          bitField2_ |= 0x02000000; // fall through
+          bitField2_ |= 0x02000000;
+        // fall through
         case 1631:
           break;
         }
@@ -24431,10 +25061,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1631;
-          bitField2_ |= 0x02000000; // fall through
+          bitField2_ |= 0x02000000;
+        // fall through
         case 1631:
           break;
         }
@@ -24481,10 +25113,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1683;
-          bitField2_ |= 0x04000000; // fall through
+          bitField2_ |= 0x04000000;
+        // fall through
         case 1683:
           break;
         }
@@ -24520,10 +25154,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1683;
-          bitField2_ |= 0x04000000; // fall through
+          bitField2_ |= 0x04000000;
+        // fall through
         case 1683:
           break;
         }
@@ -24589,10 +25225,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1683;
-          bitField2_ |= 0x04000000; // fall through
+          bitField2_ |= 0x04000000;
+        // fall through
         case 1683:
           break;
         }
@@ -24608,10 +25246,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1683;
-          bitField2_ |= 0x04000000; // fall through
+          bitField2_ |= 0x04000000;
+        // fall through
         case 1683:
           break;
         }
@@ -24658,10 +25298,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1703;
-          bitField2_ |= 0x08000000; // fall through
+          bitField2_ |= 0x08000000;
+        // fall through
         case 1703:
           break;
         }
@@ -24697,10 +25339,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1703;
-          bitField2_ |= 0x08000000; // fall through
+          bitField2_ |= 0x08000000;
+        // fall through
         case 1703:
           break;
         }
@@ -24766,10 +25410,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1703;
-          bitField2_ |= 0x08000000; // fall through
+          bitField2_ |= 0x08000000;
+        // fall through
         case 1703:
           break;
         }
@@ -24785,10 +25431,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1703;
-          bitField2_ |= 0x08000000; // fall through
+          bitField2_ |= 0x08000000;
+        // fall through
         case 1703:
           break;
         }
@@ -24835,10 +25483,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1805;
-          bitField2_ |= 0x10000000; // fall through
+          bitField2_ |= 0x10000000;
+        // fall through
         case 1805:
           break;
         }
@@ -24874,10 +25524,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1805;
-          bitField2_ |= 0x10000000; // fall through
+          bitField2_ |= 0x10000000;
+        // fall through
         case 1805:
           break;
         }
@@ -24943,10 +25595,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1805;
-          bitField2_ |= 0x10000000; // fall through
+          bitField2_ |= 0x10000000;
+        // fall through
         case 1805:
           break;
         }
@@ -24962,10 +25616,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1805;
-          bitField2_ |= 0x10000000; // fall through
+          bitField2_ |= 0x10000000;
+        // fall through
         case 1805:
           break;
         }
@@ -25012,10 +25668,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1825;
-          bitField2_ |= 0x20000000; // fall through
+          bitField2_ |= 0x20000000;
+        // fall through
         case 1825:
           break;
         }
@@ -25051,10 +25709,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1825;
-          bitField2_ |= 0x20000000; // fall through
+          bitField2_ |= 0x20000000;
+        // fall through
         case 1825:
           break;
         }
@@ -25120,10 +25780,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1825;
-          bitField2_ |= 0x20000000; // fall through
+          bitField2_ |= 0x20000000;
+        // fall through
         case 1825:
           break;
         }
@@ -25139,10 +25801,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1825;
-          bitField2_ |= 0x20000000; // fall through
+          bitField2_ |= 0x20000000;
+        // fall through
         case 1825:
           break;
         }
@@ -25189,10 +25853,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1844;
-          bitField2_ |= 0x40000000; // fall through
+          bitField2_ |= 0x40000000;
+        // fall through
         case 1844:
           break;
         }
@@ -25228,10 +25894,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1844;
-          bitField2_ |= 0x40000000; // fall through
+          bitField2_ |= 0x40000000;
+        // fall through
         case 1844:
           break;
         }
@@ -25297,10 +25965,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1844;
-          bitField2_ |= 0x40000000; // fall through
+          bitField2_ |= 0x40000000;
+        // fall through
         case 1844:
           break;
         }
@@ -25316,10 +25986,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1844;
-          bitField2_ |= 0x40000000; // fall through
+          bitField2_ |= 0x40000000;
+        // fall through
         case 1844:
           break;
         }
@@ -25366,10 +26038,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1890;
-          bitField2_ |= 0x80000000; // fall through
+          bitField2_ |= 0x80000000;
+        // fall through
         case 1890:
           break;
         }
@@ -25405,10 +26079,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1890;
-          bitField2_ |= 0x80000000; // fall through
+          bitField2_ |= 0x80000000;
+        // fall through
         case 1890:
           break;
         }
@@ -25474,10 +26150,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1890;
-          bitField2_ |= 0x80000000; // fall through
+          bitField2_ |= 0x80000000;
+        // fall through
         case 1890:
           break;
         }
@@ -25493,10 +26171,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1890;
-          bitField2_ |= 0x80000000; // fall through
+          bitField2_ |= 0x80000000;
+        // fall through
         case 1890:
           break;
         }
@@ -25543,10 +26223,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1925;
-          bitField3_ |= 0x00000001; // fall through
+          bitField3_ |= 0x00000001;
+        // fall through
         case 1925:
           break;
         }
@@ -25582,10 +26264,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1925;
-          bitField3_ |= 0x00000001; // fall through
+          bitField3_ |= 0x00000001;
+        // fall through
         case 1925:
           break;
         }
@@ -25651,10 +26335,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1925;
-          bitField3_ |= 0x00000001; // fall through
+          bitField3_ |= 0x00000001;
+        // fall through
         case 1925:
           break;
         }
@@ -25670,10 +26356,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1925;
-          bitField3_ |= 0x00000001; // fall through
+          bitField3_ |= 0x00000001;
+        // fall through
         case 1925:
           break;
         }
@@ -25720,10 +26408,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1931;
-          bitField3_ |= 0x00000002; // fall through
+          bitField3_ |= 0x00000002;
+        // fall through
         case 1931:
           break;
         }
@@ -25759,10 +26449,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1931;
-          bitField3_ |= 0x00000002; // fall through
+          bitField3_ |= 0x00000002;
+        // fall through
         case 1931:
           break;
         }
@@ -25828,10 +26520,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1931;
-          bitField3_ |= 0x00000002; // fall through
+          bitField3_ |= 0x00000002;
+        // fall through
         case 1931:
           break;
         }
@@ -25847,10 +26541,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1931;
-          bitField3_ |= 0x00000002; // fall through
+          bitField3_ |= 0x00000002;
+        // fall through
         case 1931:
           break;
         }
@@ -25897,10 +26593,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1946;
-          bitField3_ |= 0x00000004; // fall through
+          bitField3_ |= 0x00000004;
+        // fall through
         case 1946:
           break;
         }
@@ -25936,10 +26634,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1946;
-          bitField3_ |= 0x00000004; // fall through
+          bitField3_ |= 0x00000004;
+        // fall through
         case 1946:
           break;
         }
@@ -26005,10 +26705,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1946;
-          bitField3_ |= 0x00000004; // fall through
+          bitField3_ |= 0x00000004;
+        // fall through
         case 1946:
           break;
         }
@@ -26024,10 +26726,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1946;
-          bitField3_ |= 0x00000004; // fall through
+          bitField3_ |= 0x00000004;
+        // fall through
         case 1946:
           break;
         }
@@ -26074,10 +26778,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1948;
-          bitField3_ |= 0x00000008; // fall through
+          bitField3_ |= 0x00000008;
+        // fall through
         case 1948:
           break;
         }
@@ -26113,10 +26819,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1948;
-          bitField3_ |= 0x00000008; // fall through
+          bitField3_ |= 0x00000008;
+        // fall through
         case 1948:
           break;
         }
@@ -26182,10 +26890,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1948;
-          bitField3_ |= 0x00000008; // fall through
+          bitField3_ |= 0x00000008;
+        // fall through
         case 1948:
           break;
         }
@@ -26201,10 +26911,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1948;
-          bitField3_ |= 0x00000008; // fall through
+          bitField3_ |= 0x00000008;
+        // fall through
         case 1948:
           break;
         }
@@ -26251,10 +26963,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1965;
-          bitField3_ |= 0x00000010; // fall through
+          bitField3_ |= 0x00000010;
+        // fall through
         case 1965:
           break;
         }
@@ -26290,10 +27004,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1965;
-          bitField3_ |= 0x00000010; // fall through
+          bitField3_ |= 0x00000010;
+        // fall through
         case 1965:
           break;
         }
@@ -26359,10 +27075,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1965;
-          bitField3_ |= 0x00000010; // fall through
+          bitField3_ |= 0x00000010;
+        // fall through
         case 1965:
           break;
         }
@@ -26378,10 +27096,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 1965;
-          bitField3_ |= 0x00000010; // fall through
+          bitField3_ |= 0x00000010;
+        // fall through
         case 1965:
           break;
         }
@@ -26428,10 +27148,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2005;
-          bitField3_ |= 0x00000020; // fall through
+          bitField3_ |= 0x00000020;
+        // fall through
         case 2005:
           break;
         }
@@ -26467,10 +27189,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2005;
-          bitField3_ |= 0x00000020; // fall through
+          bitField3_ |= 0x00000020;
+        // fall through
         case 2005:
           break;
         }
@@ -26536,10 +27260,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2005;
-          bitField3_ |= 0x00000020; // fall through
+          bitField3_ |= 0x00000020;
+        // fall through
         case 2005:
           break;
         }
@@ -26555,10 +27281,12 @@ emu.grasscutter.net.proto.ParamListOuterClass.ParamList defaultValue) {
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 2005;
-          bitField3_ |= 0x00000020; // fall through
+          bitField3_ |= 0x00000020;
+        // fall through
         case 2005:
           break;
         }

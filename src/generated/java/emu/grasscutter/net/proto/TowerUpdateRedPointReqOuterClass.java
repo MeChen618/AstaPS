@@ -523,10 +523,12 @@ public final class TowerUpdateRedPointReqOuterClass extends com.google.protobuf.
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 290;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 290:
           break;
         }
@@ -553,10 +555,12 @@ public final class TowerUpdateRedPointReqOuterClass extends com.google.protobuf.
         detail_ = input.readUInt32();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 290;
-          bitField0_ |= 0x00000001; // fall through
+          bitField0_ |= 0x00000001;
+        // fall through
         case 290:
           break;
         }

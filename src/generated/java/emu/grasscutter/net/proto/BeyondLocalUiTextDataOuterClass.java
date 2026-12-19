@@ -1650,10 +1650,12 @@ public final class BeyondLocalUiTextDataOuterClass extends com.google.protobuf.G
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 62;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 62:
           break;
         }
@@ -1689,10 +1691,12 @@ public final class BeyondLocalUiTextDataOuterClass extends com.google.protobuf.G
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 62;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 62:
           break;
         }
@@ -1758,10 +1762,12 @@ public final class BeyondLocalUiTextDataOuterClass extends com.google.protobuf.G
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 62;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 62:
           break;
         }
@@ -1777,10 +1783,12 @@ public final class BeyondLocalUiTextDataOuterClass extends com.google.protobuf.G
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 62;
-          bitField0_ |= 0x00002000; // fall through
+          bitField0_ |= 0x00002000;
+        // fall through
         case 62:
           break;
         }

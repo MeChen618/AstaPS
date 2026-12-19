@@ -855,10 +855,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
         }
         switch (challengeDetailCase_) {
         default:
-          clearChallengeDetailHasBits(); // fall through
+          clearChallengeDetailHasBits();
+        // fall through
         case 0:
           challengeDetailCase_ = 10;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 10:
           break;
         }
@@ -894,10 +896,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
         }
         switch (challengeDetailCase_) {
         default:
-          clearChallengeDetailHasBits(); // fall through
+          clearChallengeDetailHasBits();
+        // fall through
         case 0:
           challengeDetailCase_ = 10;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 10:
           break;
         }
@@ -963,10 +967,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
         }
         switch (challengeDetailCase_) {
         default:
-          clearChallengeDetailHasBits(); // fall through
+          clearChallengeDetailHasBits();
+        // fall through
         case 0:
           challengeDetailCase_ = 10;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 10:
           break;
         }
@@ -982,10 +988,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
             extensionRegistry);
         switch (challengeDetailCase_) {
         default:
-          clearChallengeDetailHasBits(); // fall through
+          clearChallengeDetailHasBits();
+        // fall through
         case 0:
           challengeDetailCase_ = 10;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 10:
           break;
         }
@@ -1032,10 +1040,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
         }
         switch (challengeDetailCase_) {
         default:
-          clearChallengeDetailHasBits(); // fall through
+          clearChallengeDetailHasBits();
+        // fall through
         case 0:
           challengeDetailCase_ = 11;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 11:
           break;
         }
@@ -1071,10 +1081,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
         }
         switch (challengeDetailCase_) {
         default:
-          clearChallengeDetailHasBits(); // fall through
+          clearChallengeDetailHasBits();
+        // fall through
         case 0:
           challengeDetailCase_ = 11;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 11:
           break;
         }
@@ -1140,10 +1152,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
         }
         switch (challengeDetailCase_) {
         default:
-          clearChallengeDetailHasBits(); // fall through
+          clearChallengeDetailHasBits();
+        // fall through
         case 0:
           challengeDetailCase_ = 11;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 11:
           break;
         }
@@ -1159,10 +1173,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
             extensionRegistry);
         switch (challengeDetailCase_) {
         default:
-          clearChallengeDetailHasBits(); // fall through
+          clearChallengeDetailHasBits();
+        // fall through
         case 0:
           challengeDetailCase_ = 11;
-          bitField0_ |= 0x00000008; // fall through
+          bitField0_ |= 0x00000008;
+        // fall through
         case 11:
           break;
         }
@@ -1194,10 +1210,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
 
         switch (challengeDetailCase_) {
         default:
-          clearChallengeDetailHasBits(); // fall through
+          clearChallengeDetailHasBits();
+        // fall through
         case 0:
           challengeDetailCase_ = 12;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 12:
           break;
         }
@@ -1224,10 +1242,12 @@ public final class SalvageChallengeInfoOuterClass extends com.google.protobuf.Ge
         challengeDetail_ = input.readUInt32();
         switch (challengeDetailCase_) {
         default:
-          clearChallengeDetailHasBits(); // fall through
+          clearChallengeDetailHasBits();
+        // fall through
         case 0:
           challengeDetailCase_ = 12;
-          bitField0_ |= 0x00000010; // fall through
+          bitField0_ |= 0x00000010;
+        // fall through
         case 12:
           break;
         }

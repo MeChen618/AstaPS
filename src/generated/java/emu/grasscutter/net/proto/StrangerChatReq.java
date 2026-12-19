@@ -547,10 +547,12 @@ public final class StrangerChatReq extends com.google.protobuf.GeneratedFile {
           case TEXT: {
             switch (detailCase_) {
             default:
-              clearDetailHasBits(); // fall through
+              clearDetailHasBits();
+            // fall through
             case 0:
               detailCase_ = 14;
-              bitField0_ |= 0x00000004; // fall through
+              bitField0_ |= 0x00000004;
+            // fall through
             case 14:
               break;
             }
@@ -695,10 +697,12 @@ public final class StrangerChatReq extends com.google.protobuf.GeneratedFile {
 
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 8;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 8:
           break;
         }
@@ -725,10 +729,12 @@ public final class StrangerChatReq extends com.google.protobuf.GeneratedFile {
         detail_ = input.readUInt32();
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 8;
-          bitField0_ |= 0x00000002; // fall through
+          bitField0_ |= 0x00000002;
+        // fall through
         case 8:
           break;
         }
@@ -793,10 +799,12 @@ public final class StrangerChatReq extends com.google.protobuf.GeneratedFile {
         java.util.Objects.requireNonNull(value);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 14:
           break;
         }
@@ -828,10 +836,12 @@ public final class StrangerChatReq extends com.google.protobuf.GeneratedFile {
         checkByteStringIsUtf8(value);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 14:
           break;
         }
@@ -844,10 +854,12 @@ public final class StrangerChatReq extends com.google.protobuf.GeneratedFile {
           throws java.io.IOException {
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 14;
-          bitField0_ |= 0x00000004; // fall through
+          bitField0_ |= 0x00000004;
+        // fall through
         case 14:
           break;
         }

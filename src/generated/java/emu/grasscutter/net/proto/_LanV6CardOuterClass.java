@@ -1848,10 +1848,12 @@ public final class _LanV6CardOuterClass extends com.google.protobuf.GeneratedFil
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 7040;
-          bitField0_ |= 0x00000400; // fall through
+          bitField0_ |= 0x00000400;
+        // fall through
         case 7040:
           break;
         }
@@ -1887,10 +1889,12 @@ public final class _LanV6CardOuterClass extends com.google.protobuf.GeneratedFil
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 7040;
-          bitField0_ |= 0x00000400; // fall through
+          bitField0_ |= 0x00000400;
+        // fall through
         case 7040:
           break;
         }
@@ -1956,10 +1960,12 @@ public final class _LanV6CardOuterClass extends com.google.protobuf.GeneratedFil
         }
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 7040;
-          bitField0_ |= 0x00000400; // fall through
+          bitField0_ |= 0x00000400;
+        // fall through
         case 7040:
           break;
         }
@@ -1975,10 +1981,12 @@ public final class _LanV6CardOuterClass extends com.google.protobuf.GeneratedFil
             extensionRegistry);
         switch (detailCase_) {
         default:
-          clearDetailHasBits(); // fall through
+          clearDetailHasBits();
+        // fall through
         case 0:
           detailCase_ = 7040;
-          bitField0_ |= 0x00000400; // fall through
+          bitField0_ |= 0x00000400;
+        // fall through
         case 7040:
           break;
         }
