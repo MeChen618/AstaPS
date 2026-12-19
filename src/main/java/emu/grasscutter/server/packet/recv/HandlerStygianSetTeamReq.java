@@ -23,7 +23,10 @@ public final class HandlerStygianSetTeamReq extends PacketHandler {
             session.send(StygianProtocol.setTeamRsp(retcode));
         } catch (IOException invalid) {
             Grasscutter.getLogger()
-                    .warn("Invalid Stygian set-team request uid={}: {}", p.getUid(), invalid.getMessage());
+                    .warn(
+                            "Invalid Stygian set-team request uid={}: {}",
+                            p.getUid(),
+                            invalid.getMessage());
             session.send(StygianProtocol.setTeamRsp(14276));
         }
     }

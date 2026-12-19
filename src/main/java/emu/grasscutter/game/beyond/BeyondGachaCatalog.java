@@ -1,9 +1,9 @@
 package emu.grasscutter.game.beyond;
 
 import emu.grasscutter.Grasscutter;
-import emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry;
 import emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState;
 import emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp;
+import emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import java.io.IOException;
 import java.util.ArrayList;

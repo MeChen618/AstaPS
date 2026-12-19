@@ -121,9 +121,9 @@ public class Achievements {
     }
 
     /**
-     * Apply one progress value per watcher group and persist the whole event in one round. Single-ID
-     * updates keep their immediate save; a client event that fans out over several groups only needs
-     * the history of that event written once.
+     * Apply one progress value per watcher group and persist the whole event in one round.
+     * Single-ID updates keep their immediate save; a client event that fans out over several groups
+     * only needs the history of that event written once.
      */
     synchronized void progressBatch(Map<Integer, Integer> targets) {
         if (targets == null || targets.isEmpty()) return;

@@ -27,12 +27,16 @@ final class ScenePointResources {
             Map<Integer, List<Integer>> perScene,
             List<Integer> allPointIds) {
         try (var stream = ScenePointResources.class.getResourceAsStream("7.2-scene-points.json")) {
-            if (stream == null) throw new IllegalStateException("Missing 7.2 scene-point supplement");
-            var scenes = JsonParser.parseReader(new InputStreamReader(stream, StandardCharsets.UTF_8))
-                    .getAsJsonObject().getAsJsonObject("scenes");
+            if (stream == null)
+                throw new IllegalStateException("Missing 7.2 scene-point supplement");
+            var scenes =
+                    JsonParser.parseReader(new InputStreamReader(stream, StandardCharsets.UTF_8))
+                            .getAsJsonObject()
+                            .getAsJsonObject("scenes");
             for (var scene : scenes.entrySet()) {
                 int sceneId = Integer.parseInt(scene.getKey());
-                var config = JsonUtils.decode(scene.getValue(), ResourceLoader.ScenePointConfig.class);
+                var config =
+                        JsonUtils.decode(scene.getValue(), ResourceLoader.ScenePointConfig.class);
                 for (var point : config.points.entrySet()) {
                     int pointId = point.getKey();
                     int key = (sceneId << 16) + pointId;

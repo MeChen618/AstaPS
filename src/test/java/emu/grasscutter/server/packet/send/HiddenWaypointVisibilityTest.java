@@ -125,15 +125,17 @@ final class HiddenWaypointVisibilityTest {
         point(3, 2034, "SceneTransPoint", "OnUnlocked");
         var player = new Player();
         player.getUnlockedScenePoints(3).add(2034);
-        var notify = ScenePointUnlockNotify.parseFrom(
-                new PacketScenePointUnlockNotify(player, 3, 2034).getData());
+        var notify =
+                ScenePointUnlockNotify.parseFrom(
+                        new PacketScenePointUnlockNotify(player, 3, 2034).getData());
         assertEquals(3, notify.getSceneId());
         assertEquals(List.of(2034), notify.getPointListList());
         assertEquals(List.of(2034), notify.getUnhidePointListList());
 
         player.getScenePointVisibility(3).put(2034, false);
-        var hidden = ScenePointUnlockNotify.parseFrom(
-                new PacketScenePointUnlockNotify(player, 3, List.of(2034)).getData());
+        var hidden =
+                ScenePointUnlockNotify.parseFrom(
+                        new PacketScenePointUnlockNotify(player, 3, List.of(2034)).getData());
         assertTrue(hidden.getUnhidePointListList().isEmpty());
         assertEquals(Map.of(2034, false), player.getScenePointVisibility(3));
     }
@@ -150,12 +152,19 @@ final class HiddenWaypointVisibilityTest {
         if (!previousScenes.containsKey(scene)) {
             previousScenes.put(scene, GameData.getScenePointsPerScene().get(scene));
         }
-        var data = new Gson().fromJson(
-                "{id:" + id + ",$type:'" + type + "'"
-                        + (visibility == null
-                                ? ",isModelHidden:true"
-                                : ",mapVisibility:'" + visibility + "'")
-                        + "}", PointData.class);
+        var data =
+                new Gson()
+                        .fromJson(
+                                "{id:"
+                                        + id
+                                        + ",$type:'"
+                                        + type
+                                        + "'"
+                                        + (visibility == null
+                                                ? ",isModelHidden:true"
+                                                : ",mapVisibility:'" + visibility + "'")
+                                        + "}",
+                                PointData.class);
         GameData.getScenePointEntryMap().put(key, new ScenePointEntry(scene, data));
         GameData.getScenePointsPerScene().put(scene, List.of(id));
     }

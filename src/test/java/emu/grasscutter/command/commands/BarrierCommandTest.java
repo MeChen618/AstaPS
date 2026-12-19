@@ -61,8 +61,9 @@ public final class BarrierCommandTest {
         var originalCache = cache.get(null);
         try {
             GameData.getWorldAreaDataMap().clear();
-            var area = new com.google.gson.Gson().fromJson(
-                    "{sceneID:6,areaID1:300}", WorldAreaData.class);
+            var area =
+                    new com.google.gson.Gson()
+                            .fromJson("{sceneID:6,areaID1:300}", WorldAreaData.class);
             GameData.getWorldAreaDataMap().put(area.getId(), area);
             cache.set(null, null);
             var player = new Player();
@@ -72,7 +73,9 @@ public final class BarrierCommandTest {
             var scene = SceneDataNotify.parseFrom(packets.get(1).getData());
             assertEquals(6, scene.getSceneId());
             assertTrue(scene.hasLimitedRegionInfo());
-            assertEquals(java.util.List.of(300), scene.getLimitedRegionInfo().getLimitedRegionListList());
+            assertEquals(
+                    java.util.List.of(300),
+                    scene.getLimitedRegionInfo().getLimitedRegionListList());
             assertTrue(player.getUnlockedScenePoints(6).isEmpty());
             assertTrue(player.getUnlockedSceneAreas(6).isEmpty());
             assertTrue(player.getOpenStates().isEmpty());

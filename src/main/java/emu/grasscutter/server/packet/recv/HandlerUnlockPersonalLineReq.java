@@ -3,9 +3,9 @@ package emu.grasscutter.server.packet.recv;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.net.packet.*;
-import emu.grasscutter.net.proto.UnlockPersonalLineRspOuterClass.UnlockPersonalLineRsp;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.net.proto.UnlockPersonalLineReqOuterClass.UnlockPersonalLineReq;
+import emu.grasscutter.net.proto.UnlockPersonalLineRspOuterClass.UnlockPersonalLineRsp;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.PacketUnlockPersonalLineRsp;
 
@@ -34,8 +34,7 @@ public class HandlerUnlockPersonalLineReq extends PacketHandler {
 
         if (!locked) {
             var rsp =
-                    UnlockPersonalLineRsp
-                            .newBuilder()
+                    UnlockPersonalLineRsp.newBuilder()
                             .setPersonalLineId(id)
                             .setRetcode(data != null ? 0 : Retcode.RET_FAIL.getNumber())
                             .build();

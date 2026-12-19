@@ -116,6 +116,7 @@ allprojects { currentProject ->
         sourceSets.main.runtimeClasspath += protocolSources.output
         sourceSets.test.compileClasspath += protocolSources.output
         sourceSets.test.runtimeClasspath += protocolSources.output
+        protocolSources.compileClasspath += protocolTools.output
 
         currentProject.tasks.named(protocolSources.compileJavaTaskName, JavaCompile) {
             // Only matters when both run in one build: compile what generation just wrote.
@@ -130,6 +131,7 @@ allprojects { currentProject ->
         // Keep generated classes and sources in the same public artifacts as before.
         currentProject.tasks.named('jar') {
             from(protocolSources.output)
+            from(protocolTools.output)
         }
         currentProject.tasks.named('sourcesJar') {
             from(protocolSources.allSource)

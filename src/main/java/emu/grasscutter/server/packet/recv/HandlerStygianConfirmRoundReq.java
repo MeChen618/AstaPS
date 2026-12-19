@@ -30,7 +30,10 @@ public final class HandlerStygianConfirmRoundReq extends PacketHandler {
                             result);
         } catch (IOException invalid) {
             Grasscutter.getLogger()
-                    .warn("Invalid Stygian round request uid={}: {}", p.getUid(), invalid.getMessage());
+                    .warn(
+                            "Invalid Stygian round request uid={}: {}",
+                            p.getUid(),
+                            invalid.getMessage());
             session.send(StygianProtocol.setRoundTeamRsp(14276));
         }
     }

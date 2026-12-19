@@ -33,7 +33,8 @@ final class Protocol73SupplementTest {
     @Test
     void requestsUseTheCurrentHandlersAndTags() throws Exception {
         assertHandler(8516, HandlerCheckUgcUpdateReq.class);
-        assertEquals(UgcType.UgcType_MUSIC_GAME,
+        assertEquals(
+                UgcType.UgcType_MUSIC_GAME,
                 CheckUgcUpdateReq.parseFrom(new byte[] {0x20, 1}).getUgcType());
         assertHandler(6520, HandlerDeleteFriendReq.class);
         assertEquals(42, DeleteFriendReq.parseFrom(new byte[] {0x38, 42}).getTargetUid());
@@ -62,22 +63,25 @@ final class Protocol73SupplementTest {
         var trace = AvatarTraceEffectChangeNotify.newBuilder().setEntityInfo(entity).build();
         assertArrayEquals(new byte[] {0x32, 0}, trace.toByteArray());
         assertEquals(22935, PacketOpcodes.SceneEntityUpdateNotify);
-        var update = SceneEntityUpdateNotify.newBuilder()
-                .addEntityList(entity)
-                .setAppearType(VisionType.VisionType_VISION_MEET)
-                .setParam(42)
-                .build();
+        var update =
+                SceneEntityUpdateNotify.newBuilder()
+                        .addEntityList(entity)
+                        .setAppearType(VisionType.VisionType_VISION_MEET)
+                        .setParam(42)
+                        .build();
         assertArrayEquals(new byte[] {0x1a, 0, 0x38, 1, 0x70, 42}, update.toByteArray());
     }
 
     @Test
     void ammunitionUsesTheCurrentListAndEntryTags() {
         assertEquals(7080, PacketOpcodes.TpsAmmunitionChangeNotify);
-        var change = TpsAmmunitionChangeNotify.newBuilder()
-                .addAmmunitionList(TpsAmmunitionChangeNotifyEntry.newBuilder()
-                        .setChangeCount(12)
-                        .setAmmunitionConfigId(42))
-                .build();
+        var change =
+                TpsAmmunitionChangeNotify.newBuilder()
+                        .addAmmunitionList(
+                                TpsAmmunitionChangeNotifyEntry.newBuilder()
+                                        .setChangeCount(12)
+                                        .setAmmunitionConfigId(42))
+                        .build();
         assertArrayEquals(new byte[] {0x4a, 4, 0x20, 12, 0x50, 42}, change.toByteArray());
     }
 }

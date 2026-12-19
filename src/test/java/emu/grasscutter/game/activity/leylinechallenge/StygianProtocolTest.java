@@ -5,17 +5,17 @@ import static org.junit.jupiter.api.Assertions.*;
 import com.google.protobuf.CodedInputStream;
 import com.google.protobuf.CodedOutputStream;
 import emu.grasscutter.net.packet.PacketOpcodes;
-import emu.grasscutter.net.proto.LeyLineChallengeEnterReqOuterClass.LeyLineChallengeEnterReq;
-import emu.grasscutter.net.proto.LeyLineChallengeSetTeamReqOuterClass.LeyLineChallengeSetTeamReq;
-import emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord;
 import emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass;
-import emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo;
 import emu.grasscutter.net.proto.LeyLineChallengeDetailInfo._LeyLineChallengeDetailInfo;
+import emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo;
+import emu.grasscutter.net.proto.LeyLineChallengeEnterReqOuterClass.LeyLineChallengeEnterReq;
+import emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord;
+import emu.grasscutter.net.proto.LeyLineChallengeSetTeamReqOuterClass.LeyLineChallengeSetTeamReq;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.util.ArrayList;
-import java.util.List;
 import java.util.HashMap;
+import java.util.List;
 import java.util.Map;
 import org.junit.jupiter.api.Test;
 
@@ -140,22 +140,28 @@ class StygianProtocolTest {
         out.flush();
         var set = LeyLineChallengeSetTeamReq.parseFrom(bytes.toByteArray());
         assertEquals(3, set.getDifficulty());
-        assertEquals(List.of(List.of(10000071)), StygianProtocol.parseTeamList(set.getTeamListList()));
+        assertEquals(
+                List.of(List.of(10000071)), StygianProtocol.parseTeamList(set.getTeamListList()));
         assertThrows(
                 IOException.class,
-                () -> StygianProtocol.parseTeamList(java.util.Collections.nCopies(4, set.getTeamList(0))));
+                () ->
+                        StygianProtocol.parseTeamList(
+                                java.util.Collections.nCopies(4, set.getTeamList(0))));
     }
 
     @Test
     void matchResponsesUse73WireTags() throws IOException {
-        assertEquals(Map.of(9, 1, 12, 20003, 15, 1101),
+        assertEquals(
+                Map.of(9, 1, 12, 20003, 15, 1101),
                 fields(StygianProtocol.startMatch(1, 20003, 1101).getData()));
-        assertEquals(Map.of(2, 1, 3, 1563, 7, 1),
+        assertEquals(
+                Map.of(2, 1, 3, 1563, 7, 1),
                 fields(StygianProtocol.confirmMatch(1, true, false, 1563).getData()));
-        assertEquals(Map.of(5, 1, 9, 1, 15, 1563),
+        assertEquals(
+                Map.of(5, 1, 9, 1, 15, 1563),
                 fields(StygianProtocol.confirmMatch(1, true, true, 1563).getData()));
-        assertEquals(Map.of(7, 1, 11, 123, 15, 1),
-                fields(StygianProtocol.matchStop(123, 1).getData()));
+        assertEquals(
+                Map.of(7, 1, 11, 123, 15, 1), fields(StygianProtocol.matchStop(123, 1).getData()));
         assertEquals(Map.of(3, 14276), fields(StygianProtocol.enterRsp(14276).getData()));
         assertEquals(Map.of(7, 14276), fields(StygianProtocol.setTeamRsp(14276).getData()));
         assertEquals(Map.of(3, 14276), fields(StygianProtocol.setRoundTeamRsp(14276).getData()));
@@ -234,8 +240,10 @@ class StygianProtocolTest {
         // Pin the 7.3 activity detail fields independently of their getter names.
         var detail =
                 _LeyLineChallengeDetailInfo.newBuilder()
-                        .setMPDLBANDCPD(LeyLineChallengeScheduleRecord.newBuilder().setScheduleId(5269013))
-                        .addDifficultyInfoList(LeyLineChallengeDifficultyInfo.newBuilder().setDifficulty(3))
+                        .setMPDLBANDCPD(
+                                LeyLineChallengeScheduleRecord.newBuilder().setScheduleId(5269013))
+                        .addDifficultyInfoList(
+                                LeyLineChallengeDifficultyInfo.newBuilder().setDifficulty(3))
                         .setEndTime(1797991199L)
                         .setIsActive(true)
                         .setData(

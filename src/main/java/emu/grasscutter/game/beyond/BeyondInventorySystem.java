@@ -4,13 +4,13 @@ import emu.grasscutter.data.GameData;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ActionReason;
+import emu.grasscutter.net.proto.BeyondCostumeInfoNotifyOuterClass.BeyondCostumeInfoNotify;
+import emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo;
 import emu.grasscutter.net.proto.BeyondOwnedDrawingInfoOuterClass.BeyondOwnedDrawingInfo;
+import emu.grasscutter.net.proto.BeyondOwnedEmojiInfoOuterClass.BeyondOwnedEmojiInfo;
 import emu.grasscutter.net.proto.BeyondOwnedPoseInfoOuterClass.BeyondOwnedPoseInfo;
 import emu.grasscutter.net.proto.BeyondOwnedSuitInfoOuterClass.BeyondOwnedSuitInfo;
-import emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo;
 import emu.grasscutter.net.proto.BeyondOwnedTransferEffectInfoOuterClass.BeyondOwnedTransferEffectInfo;
-import emu.grasscutter.net.proto.BeyondOwnedEmojiInfoOuterClass.BeyondOwnedEmojiInfo;
-import emu.grasscutter.net.proto.BeyondCostumeInfoNotifyOuterClass.BeyondCostumeInfoNotify;
 import emu.grasscutter.server.packet.send.PacketBeyondHallTemplatesNotify;
 import emu.grasscutter.server.packet.send.PacketBeyondHallUnlockNotify;
 import emu.grasscutter.server.packet.send.PacketBeyondInventoryDataNotify;
@@ -38,7 +38,10 @@ public final class BeyondInventorySystem {
                 if (item.useOnGain() && applyUnlock(state, item, now)) continue;
                 int previous = state.getMaterials().getOrDefault(item.id(), 0);
                 int addition =
-                        (int) Math.min(amount, Math.max(0L, (long) item.inventoryStackLimit() - previous));
+                        (int)
+                                Math.min(
+                                        amount,
+                                        Math.max(0L, (long) item.inventoryStackLimit() - previous));
                 if (addition > 0) state.getMaterials().put(item.id(), previous + addition);
                 stored += addition;
                 rejected += (long) amount - addition;
@@ -169,33 +172,31 @@ public final class BeyondInventorySystem {
             sorted(state.getSuits())
                     .forEach((id, time) ->
                             data.addSuitList(
-                                    BeyondOwnedSuitInfo
-                                            .newBuilder()
+                                    BeyondOwnedSuitInfo.newBuilder()
                                             .setSuitId(id)
                                             .setObtainTime(time)));
             sorted(state.getDrawings())
                     .forEach((id, time) ->
                             data.addDrawingList(
-                                    BeyondOwnedDrawingInfo
-                                            .newBuilder()
+                                    BeyondOwnedDrawingInfo.newBuilder()
                                             .setDrawingId(id)
                                             .setObtainTime(time)));
             sorted(state.getPoses())
                     .forEach((id, time) ->
                             data.addPoseList(
-                                    BeyondOwnedPoseInfo.newBuilder().setPoseId(id).setObtainTime(time)));
+                                    BeyondOwnedPoseInfo.newBuilder()
+                                            .setPoseId(id)
+                                            .setObtainTime(time)));
             sorted(state.getEmojis())
                     .forEach((id, time) ->
                             data.addEmojiList(
-                                    BeyondOwnedEmojiInfo
-                                            .newBuilder()
+                                    BeyondOwnedEmojiInfo.newBuilder()
                                             .setEmojiId(id)
                                             .setObtainTime(time)));
             sorted(state.getTransferEffects())
                     .forEach((id, time) ->
                             data.addTransferEffectList(
-                                    BeyondOwnedTransferEffectInfo
-                                            .newBuilder()
+                                    BeyondOwnedTransferEffectInfo.newBuilder()
                                             .setTransferEffectId(id)
                                             .setObtainTime(time)));
             return data.build();

@@ -74,7 +74,9 @@ final class HomeArrangementPersistenceTest {
             restored.getBlockItems().get(1).setDeployFurnitureList(List.of());
             assertEquals(
                     0,
-                    restored.toProto().getBlockArrangementInfoList(0).getDeployFurnitureListCount());
+                    restored.toProto()
+                            .getBlockArrangementInfoList(0)
+                            .getDeployFurnitureListCount());
         }
     }
 

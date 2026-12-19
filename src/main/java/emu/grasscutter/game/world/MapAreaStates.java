@@ -93,11 +93,16 @@ public final class MapAreaStates {
                         var data = row.getAsJsonObject();
                         var id = data.get("id");
                         if (id == null) continue;
-                        out.add(new Area(
-                                id.getAsInt(),
-                                data.has("sceneID") ? data.get("sceneID").getAsInt() : 0,
-                                data.has("scenePointID") ? data.get("scenePointID").getAsInt() : 0,
-                                data.has("mapAreaState") ? data.get("mapAreaState").getAsString() : ""));
+                        out.add(
+                                new Area(
+                                        id.getAsInt(),
+                                        data.has("sceneID") ? data.get("sceneID").getAsInt() : 0,
+                                        data.has("scenePointID")
+                                                ? data.get("scenePointID").getAsInt()
+                                                : 0,
+                                        data.has("mapAreaState")
+                                                ? data.get("mapAreaState").getAsString()
+                                                : ""));
                     }
                 }
             }

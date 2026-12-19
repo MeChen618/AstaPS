@@ -41,17 +41,18 @@ final class Protocol73NotificationTest {
     void socialHandlersUseDistinctReplyIdsAndRetcodeFields() throws Exception {
         var player = new TestPlayers.TestPlayer(TestPlayers.server(), 991288);
         var sent = new ArrayList<BasePacket>();
-        var session = new GameSession(null) {
-            @Override
-            public Player getPlayer() {
-                return player;
-            }
+        var session =
+                new GameSession(null) {
+                    @Override
+                    public Player getPlayer() {
+                        return player;
+                    }
 
-            @Override
-            public void send(BasePacket packet) {
-                sent.add(packet);
-            }
-        };
+                    @Override
+                    public void send(BasePacket packet) {
+                        sent.add(packet);
+                    }
+                };
         new HandlerGetPlayerBlacklistReq().handle(session, new byte[0], new byte[0]);
         // SetChatEmojiCollectionReq field 15 contains packed emoji IDs in field 1.
         new HandlerSetChatEmojiCollectionReq().handle(session, new byte[0], hex("7a050a0304ac02"));
@@ -60,7 +61,8 @@ final class Protocol73NotificationTest {
         var blacklist = sent.getFirst();
         assertEquals(21305, blacklist.getOpcode());
         assertTrue(blacklist.shouldBuildHeader());
-        assertEquals(GetPlayerBlacklistRsp.getDefaultInstance(),
+        assertEquals(
+                GetPlayerBlacklistRsp.getDefaultInstance(),
                 GetPlayerBlacklistRsp.parseFrom(blacklist.getData()));
         var emoji = sent.getLast();
         assertEquals(26655, emoji.getOpcode());

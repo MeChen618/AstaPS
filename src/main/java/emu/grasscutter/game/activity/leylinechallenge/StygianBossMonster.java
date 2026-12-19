@@ -101,8 +101,6 @@ public final class StygianBossMonster extends EntityMonster {
     }
 
     public static SceneEntityInfo withBossBar(SceneEntityInfo info) {
-        return info.toBuilder()
-                .setMonster(info.getMonster().toBuilder().setIsElite(true))
-                .build();
+        return info.toBuilder().setMonster(info.getMonster().toBuilder().setIsElite(true)).build();
     }
 }

@@ -23,7 +23,10 @@ public final class HandlerStygianStartBattleReq extends PacketHandler {
             session.send(StygianProtocol.startRsp(retcode));
         } catch (IOException invalid) {
             Grasscutter.getLogger()
-                    .warn("Invalid Stygian start request uid={}: {}", p.getUid(), invalid.getMessage());
+                    .warn(
+                            "Invalid Stygian start request uid={}: {}",
+                            p.getUid(),
+                            invalid.getMessage());
             session.send(StygianProtocol.startRsp(14276));
         }
     }

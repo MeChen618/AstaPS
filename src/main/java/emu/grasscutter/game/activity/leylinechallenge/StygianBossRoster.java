@@ -1,6 +1,9 @@
 package emu.grasscutter.game.activity.leylinechallenge;
 
-/** Resolves Stygian Onslaught boss monster IDs and levels from Server/LeyLineChallenge.json or icon fallback. */
+/**
+ * Resolves Stygian Onslaught boss monster IDs and levels from Server/LeyLineChallenge.json or icon
+ * fallback.
+ */
 public final class StygianBossRoster {
     // 7.1 schedule 5269012 fallback (difficulties 1..3 share tier 0; 4->1, 5->2, 6->3).
     private static final int[][] SCHEDULE_12_MONSTERS = {
@@ -20,7 +23,10 @@ public final class StygianBossRoster {
 
     private StygianBossRoster() {}
 
-    /** Primary 7.2 resolution: use verified Server/LeyLineChallenge.json entry by levelConfigId when available. */
+    /**
+     * Primary 7.2 resolution: use verified Server/LeyLineChallenge.json entry by levelConfigId when
+     * available.
+     */
     public static int monsterForConfig(int difficulty, int levelConfigId, String icon) {
         if (difficulty < 1 || difficulty > 6) {
             throw new IllegalArgumentException("Invalid difficulty: " + difficulty);

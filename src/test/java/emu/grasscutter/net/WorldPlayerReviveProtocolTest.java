@@ -77,8 +77,7 @@ final class WorldPlayerReviveProtocolTest {
                         .orElseThrow();
         var notify = PlayerEnterSceneNotify.parseFrom(enterScene.getData());
         assertEquals((3 - 49379) ^ 11523, notify.getSceneId());
-        assertEquals(
-                (EnterReason.Revival.getValue() ^ 43962) + 40350, notify.getEnterReason());
+        assertEquals((EnterReason.Revival.getValue() ^ 43962) + 40350, notify.getEnterReason());
         assertTrue(player.sent.stream().anyMatch(PacketEnterScenePeerNotify.class::isInstance));
         assertEquals(1, sessionPackets.size());
         assertInstanceOf(PacketWorldPlayerReviveRsp.class, sessionPackets.getFirst());

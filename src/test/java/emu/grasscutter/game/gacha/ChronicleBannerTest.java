@@ -21,18 +21,20 @@ class ChronicleBannerTest {
         try (var input = getClass().getResourceAsStream("/defaults/data/Banners.json")) {
             assertNotNull(input);
             var reader = new InputStreamReader(input, StandardCharsets.UTF_8);
-            banner = Arrays.stream(new Gson().fromJson(reader, GachaBanner[].class))
-                    .filter(b -> b.getScheduleId() == 6666)
-                    .findFirst()
-                    .orElseThrow();
+            banner =
+                    Arrays.stream(new Gson().fromJson(reader, GachaBanner[].class))
+                            .filter(b -> b.getScheduleId() == 6666)
+                            .findFirst()
+                            .orElseThrow();
         }
         banner.onLoad();
-        var player = new Player() {
-            @Override
-            public Account getAccount() {
-                return new Account();
-            }
-        };
+        var player =
+                new Player() {
+                    @Override
+                    public Account getAccount() {
+                        return new Account();
+                    }
+                };
         var progress = player.getGachaInfo().getBannerInfo(banner);
         // The wish protocol carries MaterialExcel card IDs, not the granted avatar IDs.
         for (int card : new int[] {4147, 4149}) {
