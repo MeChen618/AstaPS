@@ -7,6 +7,7 @@ import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
+import java.util.regex.Pattern;
 import java.util.stream.Stream;
 
 /**
@@ -14,7 +15,7 @@ import java.util.stream.Stream;
  *
  * <p>Usage: {@code ProtocolJavaGenerator <protoc> <proto-dir> <java-out>}. Every {@code .proto} in
  * the proto directory is compiled with protoc, in batches so the command line stays short on
- * Windows, into a fresh copy of the output directory.
+ * Windows, replacing only the generated protocol package while preserving support sources.
  */
 public final class ProtocolJavaGenerator {
     private static final int FILES_PER_PROTOC_INVOCATION = 256;
@@ -48,8 +49,10 @@ public final class ProtocolJavaGenerator {
             throw new IllegalStateException("no .proto files in " + protoDir);
         }
 
-        deleteDirectory(javaOut);
+        var protoJavaOut = javaOut.resolve("emu/grasscutter/net/proto");
+        deleteDirectory(protoJavaOut);
         Files.createDirectories(javaOut);
+        Files.createDirectories(protoJavaOut);
         for (int offset = 0; offset < protoFiles.size(); offset += FILES_PER_PROTOC_INVOCATION) {
             var command = new ArrayList<String>();
             command.add(protoc.toString());
@@ -67,10 +70,10 @@ public final class ProtocolJavaGenerator {
             }
         }
 
-        prepareSerializableGeneratedFields(javaOut);
+        prepareSerializableGeneratedFields(protoJavaOut);
 
         long javaFiles;
-        try (Stream<Path> files = Files.walk(javaOut)) {
+        try (Stream<Path> files = Files.walk(protoJavaOut)) {
             javaFiles = files.filter(path -> path.toString().endsWith(".java")).count();
         }
         if (javaFiles != protoFiles.size()) {
@@ -98,39 +101,36 @@ public final class ProtocolJavaGenerator {
             for (var javaFile : files.filter(path -> path.toString().endsWith(".java")).toList()) {
                 var source = Files.readString(javaFile, StandardCharsets.UTF_8);
                 var updated =
-                        source.replace(
-                                        "@SuppressWarnings(\"serial\")",
+                        source.replaceAll(
+                                        "(?m)^([ \\t]*)@SuppressWarnings\\(\"serial\"\\)\\R(?=[ \\t]*private com\\.google\\.protobuf\\.Internal\\.(?:ProtobufList|IntList|LongList|FloatList|DoubleList|BooleanList|StringList)\\b)",
                                         "")
                                 .replace(
                                         "com.google.protobuf.Internal.ProtobufList<",
                                         "emu.grasscutter.tools.protocol.SerializableProtobufList<")
-                                .replace(
-                                        "com.google.protobuf.Internal.IntList",
-                                        "emu.grasscutter.tools.protocol.SerializableProtobufList<java.lang.Integer>")
-                                .replace(
-                                        "com.google.protobuf.Internal.LongList",
-                                        "emu.grasscutter.tools.protocol.SerializableProtobufList<java.lang.Long>")
-                                .replace(
-                                        "com.google.protobuf.Internal.FloatList",
-                                        "emu.grasscutter.tools.protocol.SerializableProtobufList<java.lang.Float>")
-                                .replace(
-                                        "com.google.protobuf.Internal.DoubleList",
-                                        "emu.grasscutter.tools.protocol.SerializableProtobufList<java.lang.Double>")
-                                .replace(
-                                        "com.google.protobuf.Internal.BooleanList",
-                                        "emu.grasscutter.tools.protocol.SerializableProtobufList<java.lang.Boolean>")
-                                .replace(
-                                        "com.google.protobuf.Internal.StringList",
+                                .replaceAll(
+                                        Pattern.quote("com.google.protobuf.Internal.IntList")
+                                                + "(?![A-Za-z0-9_$])",
+                                        "emu.grasscutter.tools.protocol.SerializableIntList")
+                                .replaceAll(
+                                        Pattern.quote("com.google.protobuf.Internal.LongList")
+                                                + "(?![A-Za-z0-9_$])",
+                                        "emu.grasscutter.tools.protocol.SerializableLongList")
+                                .replaceAll(
+                                        Pattern.quote("com.google.protobuf.Internal.FloatList")
+                                                + "(?![A-Za-z0-9_$])",
+                                        "emu.grasscutter.tools.protocol.SerializableFloatList")
+                                .replaceAll(
+                                        Pattern.quote("com.google.protobuf.Internal.DoubleList")
+                                                + "(?![A-Za-z0-9_$])",
+                                        "emu.grasscutter.tools.protocol.SerializableDoubleList")
+                                .replaceAll(
+                                        Pattern.quote("com.google.protobuf.Internal.BooleanList")
+                                                + "(?![A-Za-z0-9_$])",
+                                        "emu.grasscutter.tools.protocol.SerializableBooleanList")
+                                .replaceAll(
+                                        Pattern.quote("com.google.protobuf.Internal.StringList")
+                                                + "(?![A-Za-z0-9_$])",
                                         "emu.grasscutter.tools.protocol.SerializableProtobufList<java.lang.String>")
-                                .replace(
-                                        "com.google.protobuf.MapField<",
-                                        "emu.grasscutter.tools.protocol.SerializableMapField<")
-                                .replace(
-                                        "com.google.protobuf.MapField.emptyMapField(",
-                                        "emu.grasscutter.tools.protocol.SerializableMapField.emptyMapField(")
-                                .replace(
-                                        "com.google.protobuf.MapField.newMapField(",
-                                        "emu.grasscutter.tools.protocol.SerializableMapField.newMapField(")
                                 .replace(
                                         "com.google.protobuf.Internal.ProtobufList.concatenate(",
                                         "emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(")
@@ -152,11 +152,11 @@ public final class ProtocolJavaGenerator {
                                 .replace(
                                         "emptyStringList()",
                                         "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyStringList()")
-                                .replace(
-                                        "emptyList(",
+                                .replaceAll(
+                                        "(?<![A-Za-z0-9_$])emptyList\\(",
                                         "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(")
-                                .replace(
-                                        "makeMutableCopy(",
+                                .replaceAll(
+                                        "(?<![A-Za-z0-9_$])makeMutableCopy\\(",
                                         "emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(");
                 if (!updated.equals(source)) {
                     Files.writeString(javaFile, updated, StandardCharsets.UTF_8);

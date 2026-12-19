@@ -6,44 +6,46 @@ import java.util.AbstractList;
 import java.util.ArrayList;
 import java.util.Collection;
 
-public final class SerializableProtobufList<E extends Serializable>
+/** Serializable protobuf repeated-field storage that preserves copy-on-write behavior. */
+public class SerializableProtobufList<E extends Serializable>
         extends AbstractList<E> implements Internal.ProtobufList<E>, Serializable {
     private static final long serialVersionUID = 1L;
 
-    private ArrayList<E> delegate;
+    private final ArrayList<E> delegate;
     private boolean modifiable;
 
-    private SerializableProtobufList(ArrayList<E> delegate, boolean modifiable) {
+    protected SerializableProtobufList(ArrayList<E> delegate, boolean modifiable) {
         this.delegate = delegate;
         this.modifiable = modifiable;
     }
 
-    public static <E extends Serializable> SerializableProtobufList<E> emptyList(Class<E> elementType) {
-        return new SerializableProtobufList<>(new ArrayList<>(), true);
+    public static <E extends Serializable> SerializableProtobufList<E> emptyList(
+            Class<E> elementType) {
+        return new SerializableProtobufList<>(new ArrayList<>(), false);
     }
 
-    public static SerializableProtobufList<Integer> emptyIntList() {
-        return new SerializableProtobufList<>(new ArrayList<>(), true);
+    public static SerializableIntList emptyIntList() {
+        return new SerializableIntList(new ArrayList<>(), false);
     }
 
-    public static SerializableProtobufList<Long> emptyLongList() {
-        return new SerializableProtobufList<>(new ArrayList<>(), true);
+    public static SerializableLongList emptyLongList() {
+        return new SerializableLongList(new ArrayList<>(), false);
     }
 
-    public static SerializableProtobufList<Float> emptyFloatList() {
-        return new SerializableProtobufList<>(new ArrayList<>(), true);
+    public static SerializableFloatList emptyFloatList() {
+        return new SerializableFloatList(new ArrayList<>(), false);
     }
 
-    public static SerializableProtobufList<Double> emptyDoubleList() {
-        return new SerializableProtobufList<>(new ArrayList<>(), true);
+    public static SerializableDoubleList emptyDoubleList() {
+        return new SerializableDoubleList(new ArrayList<>(), false);
     }
 
-    public static SerializableProtobufList<Boolean> emptyBooleanList() {
-        return new SerializableProtobufList<>(new ArrayList<>(), true);
+    public static SerializableBooleanList emptyBooleanList() {
+        return new SerializableBooleanList(new ArrayList<>(), false);
     }
 
     public static SerializableProtobufList<String> emptyStringList() {
-        return new SerializableProtobufList<>(new ArrayList<>(), true);
+        return new SerializableProtobufList<>(new ArrayList<>(), false);
     }
 
     public static <E extends Serializable> SerializableProtobufList<E> from(
@@ -131,66 +133,6 @@ public final class SerializableProtobufList<E extends Serializable>
         delegate.clear();
     }
 
-    public int getInt(int index) {
-        return (Integer) delegate.get(index);
-    }
-
-    public void setInt(int index, int value) {
-        set(index, (E) Integer.valueOf(value));
-    }
-
-    public void addInt(int value) {
-        add((E) Integer.valueOf(value));
-    }
-
-    public long getLong(int index) {
-        return (Long) delegate.get(index);
-    }
-
-    public void setLong(int index, long value) {
-        set(index, (E) Long.valueOf(value));
-    }
-
-    public void addLong(long value) {
-        add((E) Long.valueOf(value));
-    }
-
-    public float getFloat(int index) {
-        return (Float) delegate.get(index);
-    }
-
-    public void setFloat(int index, float value) {
-        set(index, (E) Float.valueOf(value));
-    }
-
-    public void addFloat(float value) {
-        add((E) Float.valueOf(value));
-    }
-
-    public double getDouble(int index) {
-        return (Double) delegate.get(index);
-    }
-
-    public void setDouble(int index, double value) {
-        set(index, (E) Double.valueOf(value));
-    }
-
-    public void addDouble(double value) {
-        add((E) Double.valueOf(value));
-    }
-
-    public boolean getBoolean(int index) {
-        return (Boolean) delegate.get(index);
-    }
-
-    public void setBoolean(int index, boolean value) {
-        set(index, (E) Boolean.valueOf(value));
-    }
-
-    public void addBoolean(boolean value) {
-        add((E) Boolean.valueOf(value));
-    }
-
     @Override
     public void makeImmutable() {
         modifiable = false;
@@ -206,6 +148,37 @@ public final class SerializableProtobufList<E extends Serializable>
         var copy = new ArrayList<E>(Math.max(capacity, 0));
         copy.addAll(delegate);
         return new SerializableProtobufList<>(copy, true);
+    }
+
+    public static SerializableIntList makeMutableCopy(Internal.IntList source, int capacity) {
+        var copy = new ArrayList<Integer>(Math.max(capacity, source.size()));
+        copy.addAll(source);
+        return new SerializableIntList(copy, true);
+    }
+
+    public static SerializableLongList makeMutableCopy(Internal.LongList source, int capacity) {
+        var copy = new ArrayList<Long>(Math.max(capacity, source.size()));
+        copy.addAll(source);
+        return new SerializableLongList(copy, true);
+    }
+
+    public static SerializableFloatList makeMutableCopy(Internal.FloatList source, int capacity) {
+        var copy = new ArrayList<Float>(Math.max(capacity, source.size()));
+        copy.addAll(source);
+        return new SerializableFloatList(copy, true);
+    }
+
+    public static SerializableDoubleList makeMutableCopy(Internal.DoubleList source, int capacity) {
+        var copy = new ArrayList<Double>(Math.max(capacity, source.size()));
+        copy.addAll(source);
+        return new SerializableDoubleList(copy, true);
+    }
+
+    public static SerializableBooleanList makeMutableCopy(
+            Internal.BooleanList source, int capacity) {
+        var copy = new ArrayList<Boolean>(Math.max(capacity, source.size()));
+        copy.addAll(source);
+        return new SerializableBooleanList(copy, true);
     }
 
     private void ensureModifiable() {
