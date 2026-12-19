@@ -139,12 +139,16 @@ public class PlayerProgress {
         }
     }
 
+    public synchronized boolean hasCompletedDungeon(int dungeonId) {
+        return completedDungeons != null && completedDungeons.contains(dungeonId);
+    }
+
     /**
      * Marks a dungeon as completed. Triggers the quest event.
      *
      * @param dungeonId The dungeon which was completed.
      */
-    public void markDungeonAsComplete(int dungeonId) {
+    public synchronized void markDungeonAsComplete(int dungeonId) {
         if (this.getCompletedDungeons().contains(dungeonId)) return;
 
         // Mark the dungeon as completed.
