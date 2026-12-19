@@ -17,7 +17,8 @@ public final class HandlerPlayerStartMatchReq extends PacketHandler {
         var req = PlayerStartMatchReq.parseFrom(payload);
         int matchType = req.getMatchTypeValue();
         int dungeon = req.getDungeonId();
-        if (req.getMatchType() != MatchType.MatchType_DUNGEON || dungeon < 20003 || dungeon > 20005) return;
+        if (req.getMatchType() != MatchType.MatchType_DUNGEON || dungeon < 20003 || dungeon > 20005)
+            return;
         StygianMatchmaking.of(p.getServer())
                 .start(p, matchType, dungeon, req.getMpPlayId(), req.getMatchId());
     }

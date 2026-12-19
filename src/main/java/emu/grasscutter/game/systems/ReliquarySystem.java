@@ -8,10 +8,9 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.*;
 import emu.grasscutter.game.systems.ReliquaryState.*;
 import emu.grasscutter.net.packet.*;
-import emu.grasscutter.net.proto.SaveAvatarReliquaryFilterRspOuterClass.SaveAvatarReliquaryFilterRsp;
-import emu.grasscutter.net.proto.GetAvatarReliquaryFilterRspOuterClass.GetAvatarReliquaryFilterRsp;
 import emu.grasscutter.net.proto.DeleteReliquaryWearCustomDataReqOuterClass.DeleteReliquaryWearCustomDataReq;
-import emu.grasscutter.net.proto.ReliquaryFilterSettingsOuterClass.ReliquaryFilterSettings;
+import emu.grasscutter.net.proto.GetAvatarReliquaryFilterReqOuterClass.GetAvatarReliquaryFilterReq;
+import emu.grasscutter.net.proto.GetAvatarReliquaryFilterRspOuterClass.GetAvatarReliquaryFilterRsp;
 import emu.grasscutter.net.proto.GetGameplayRecommendationReqOuterClass.GetGameplayRecommendationReq;
 import emu.grasscutter.net.proto.GetGameplayRecommendationRspOuterClass.GetGameplayRecommendationRsp;
 import emu.grasscutter.net.proto.GetReliquaryDustReqOuterClass.GetReliquaryDustReq;
@@ -22,6 +21,8 @@ import emu.grasscutter.net.proto.GetReliquaryLockGeneralOptionReqOuterClass.GetR
 import emu.grasscutter.net.proto.GetReliquaryLockGeneralOptionRspOuterClass.GetReliquaryLockGeneralOptionRsp;
 import emu.grasscutter.net.proto.GetReliquaryOfferingRspOuterClass.GetReliquaryOfferingRsp;
 import emu.grasscutter.net.proto.GetReliquaryPurchaseRspOuterClass.GetReliquaryPurchaseRsp;
+import emu.grasscutter.net.proto.GetReliquaryRecommendationReqOuterClass.GetReliquaryRecommendationReq;
+import emu.grasscutter.net.proto.GetReliquaryRecommendationRspOuterClass.GetReliquaryRecommendationRsp;
 import emu.grasscutter.net.proto.GetReliquarySetSchemeReqOuterClass.GetReliquarySetSchemeReq;
 import emu.grasscutter.net.proto.GetReliquarySetSchemeRspOuterClass.GetReliquarySetSchemeRsp;
 import emu.grasscutter.net.proto.GetReliquaryTransferReqOuterClass.GetReliquaryTransferReq;
@@ -29,16 +30,15 @@ import emu.grasscutter.net.proto.GetReliquaryTransferRspOuterClass.GetReliquaryT
 import emu.grasscutter.net.proto.GetReliquaryWearCustomDataReqOuterClass.GetReliquaryWearCustomDataReq;
 import emu.grasscutter.net.proto.GetReliquaryWearCustomDataRspOuterClass.GetReliquaryWearCustomDataRsp;
 import emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam;
-import emu.grasscutter.net.proto.GetReliquaryRecommendationRspOuterClass.GetReliquaryRecommendationRsp;
-import emu.grasscutter.net.proto.SaveAvatarReliquaryFilterReqOuterClass.SaveAvatarReliquaryFilterReq;
-import emu.grasscutter.net.proto.GetAvatarReliquaryFilterReqOuterClass.GetAvatarReliquaryFilterReq;
-import emu.grasscutter.net.proto.GetReliquaryRecommendationReqOuterClass.GetReliquaryRecommendationReq;
+import emu.grasscutter.net.proto.ReliquaryFilterSettingsOuterClass.ReliquaryFilterSettings;
 import emu.grasscutter.net.proto.ReliquaryFilterStateNotifyOuterClass.ReliquaryFilterStateNotify;
 import emu.grasscutter.net.proto.ReliquaryFilterStateSaveNotifyOuterClass.ReliquaryFilterStateSaveNotify;
 import emu.grasscutter.net.proto.ReliquaryReforgeDataNotifyOuterClass.ReliquaryReforgeDataNotify;
 import emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord;
 import emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
+import emu.grasscutter.net.proto.SaveAvatarReliquaryFilterReqOuterClass.SaveAvatarReliquaryFilterReq;
+import emu.grasscutter.net.proto.SaveAvatarReliquaryFilterRspOuterClass.SaveAvatarReliquaryFilterRsp;
 import emu.grasscutter.net.proto.SaveReliquarySetSchemeReqOuterClass.SaveReliquarySetSchemeReq;
 import emu.grasscutter.net.proto.SaveReliquarySetSchemeRspOuterClass.SaveReliquarySetSchemeRsp;
 import emu.grasscutter.net.proto.SaveReliquaryWearCustomDataReqOuterClass.SaveReliquaryWearCustomDataReq;
@@ -143,9 +143,12 @@ public final class ReliquarySystem {
                         deleteWear(DeleteReliquaryWearCustomDataReq.parseFrom(data));
                 case PacketOpcodes.ReliquaryFilterStateSaveNotify ->
                         filter(ReliquaryFilterStateSaveNotify.parseFrom(data));
-                case PacketOpcodes.GetAvatarReliquaryFilterReq -> avatarFilters(GetAvatarReliquaryFilterReq.parseFrom(data));
-                case PacketOpcodes.GetReliquaryRecommendationReq -> recommendation(GetReliquaryRecommendationReq.parseFrom(data));
-                case PacketOpcodes.SaveAvatarReliquaryFilterReq -> saveAvatarFilter(SaveAvatarReliquaryFilterReq.parseFrom(data));
+                case PacketOpcodes.GetAvatarReliquaryFilterReq ->
+                        avatarFilters(GetAvatarReliquaryFilterReq.parseFrom(data));
+                case PacketOpcodes.GetReliquaryRecommendationReq ->
+                        recommendation(GetReliquaryRecommendationReq.parseFrom(data));
+                case PacketOpcodes.SaveAvatarReliquaryFilterReq ->
+                        saveAvatarFilter(SaveAvatarReliquaryFilterReq.parseFrom(data));
                 case PacketOpcodes.GetGameplayRecommendationReq ->
                         gameplay(GetGameplayRecommendationReq.parseFrom(data));
                 default -> throw new IllegalArgumentException("未注册的圣遗物协议");
@@ -183,9 +186,12 @@ public final class ReliquarySystem {
                             GetReliquaryWearCustomDataRsp.newBuilder();
                     case PacketOpcodes.SaveReliquaryWearCustomDataReq ->
                             SaveReliquaryWearCustomDataRsp.newBuilder();
-                    case PacketOpcodes.GetAvatarReliquaryFilterReq -> GetAvatarReliquaryFilterRsp.newBuilder();
-                    case PacketOpcodes.GetReliquaryRecommendationReq -> GetReliquaryRecommendationRsp.newBuilder();
-                    case PacketOpcodes.SaveAvatarReliquaryFilterReq -> SaveAvatarReliquaryFilterRsp.newBuilder();
+                    case PacketOpcodes.GetAvatarReliquaryFilterReq ->
+                            GetAvatarReliquaryFilterRsp.newBuilder();
+                    case PacketOpcodes.GetReliquaryRecommendationReq ->
+                            GetReliquaryRecommendationRsp.newBuilder();
+                    case PacketOpcodes.SaveAvatarReliquaryFilterReq ->
+                            SaveAvatarReliquaryFilterRsp.newBuilder();
                     case PacketOpcodes.GetGameplayRecommendationReq ->
                             GetGameplayRecommendationRsp.newBuilder();
                     default -> null;
@@ -222,9 +228,12 @@ public final class ReliquarySystem {
                             PacketOpcodes.GetReliquaryWearCustomDataRsp;
                     case PacketOpcodes.SaveReliquaryWearCustomDataReq ->
                             PacketOpcodes.SaveReliquaryWearCustomDataRsp;
-                    case PacketOpcodes.GetAvatarReliquaryFilterReq -> PacketOpcodes.GetAvatarReliquaryFilterRsp;
-                    case PacketOpcodes.GetReliquaryRecommendationReq -> PacketOpcodes.GetReliquaryRecommendationRsp;
-                    case PacketOpcodes.SaveAvatarReliquaryFilterReq -> PacketOpcodes.SaveAvatarReliquaryFilterRsp;
+                    case PacketOpcodes.GetAvatarReliquaryFilterReq ->
+                            PacketOpcodes.GetAvatarReliquaryFilterRsp;
+                    case PacketOpcodes.GetReliquaryRecommendationReq ->
+                            PacketOpcodes.GetReliquaryRecommendationRsp;
+                    case PacketOpcodes.SaveAvatarReliquaryFilterReq ->
+                            PacketOpcodes.SaveAvatarReliquaryFilterRsp;
                     case PacketOpcodes.GetGameplayRecommendationReq ->
                             PacketOpcodes.GetGameplayRecommendationRsp;
                     default -> 0;
@@ -704,8 +713,7 @@ public final class ReliquarySystem {
     private void recommendation(GetReliquaryRecommendationReq req) {
         send(
                 PacketOpcodes.GetReliquaryRecommendationRsp,
-                GetReliquaryRecommendationRsp
-                        .newBuilder()
+                GetReliquaryRecommendationRsp.newBuilder()
                         .setAvatarId(req.getAvatarId())
                         .setElementType(req.getElementType())
                         .build());
@@ -754,7 +762,9 @@ public final class ReliquarySystem {
             state().avatarFilters.remove(copy.avatarId);
         else state().avatarFilters.put(copy.avatarId, copy);
         save();
-        send(PacketOpcodes.SaveAvatarReliquaryFilterRsp, SaveAvatarReliquaryFilterRsp.getDefaultInstance());
+        send(
+                PacketOpcodes.SaveAvatarReliquaryFilterRsp,
+                SaveAvatarReliquaryFilterRsp.getDefaultInstance());
     }
 
     private void gameplay(GetGameplayRecommendationReq req) {

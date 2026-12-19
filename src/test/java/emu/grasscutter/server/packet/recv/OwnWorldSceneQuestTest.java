@@ -44,7 +44,8 @@ final class OwnWorldSceneQuestTest {
         var header = PacketHead.newBuilder().setClientSequenceId(73).build().toByteArray();
         // Each field 10 contains a parameter on 8 and a content type on 14.
         handler.handle(session, header, HexFormat.of().parseHex("5204402970025204402a7006"));
-        assertEquals(List.of(QUEST_CONTENT_COMPLETE_TALK, QUEST_CONTENT_TRIGGER_FIRE),
+        assertEquals(
+                List.of(QUEST_CONTENT_COMPLETE_TALK, QUEST_CONTENT_TRIGGER_FIRE),
                 player.events.types());
         assertEquals(List.of(41, 42), player.events.firstParams());
         assertEquals(1, sent.size());

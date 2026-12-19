@@ -77,9 +77,7 @@ public class HandlerTakePlayerLevelRewardReq extends PacketHandler {
         }
     }
 
-    /**
-     * Validate the complete request before entering the reward boundary.
-     */
+    /** Validate the complete request before entering the reward boundary. */
     private static int readLevel(byte[] payload) throws IOException {
         if (payload == null || payload.length == 0) return 0;
         CodedInputStream input = CodedInputStream.newInstance(payload);

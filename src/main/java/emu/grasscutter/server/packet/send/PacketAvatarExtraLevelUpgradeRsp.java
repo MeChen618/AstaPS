@@ -1,7 +1,7 @@
 package emu.grasscutter.server.packet.send;
 
-import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.packet.BasePacket;
+import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.AvatarPromotionLevelRspOuterClass.AvatarPromotionLevelRsp;
 
 public class PacketAvatarExtraLevelUpgradeRsp extends BasePacket {

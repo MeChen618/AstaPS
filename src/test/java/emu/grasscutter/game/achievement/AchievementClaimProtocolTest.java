@@ -52,8 +52,7 @@ final class AchievementClaimProtocolTest {
     @Test
     void generatedRequestUsesNativeField5() throws Exception {
         assertEquals(
-                5,
-                TakeAchievementRewardReq.getDescriptor().findFieldByName("id_list").getNumber());
+                5, TakeAchievementRewardReq.getDescriptor().findFieldByName("id_list").getNumber());
         var nativeFixture = HexFormat.of().parseHex("2a03f98005");
         assertEquals(
                 List.of(82041), TakeAchievementRewardReq.parseFrom(nativeFixture).getIdListList());
@@ -153,9 +152,11 @@ final class AchievementClaimProtocolTest {
         assertEquals(0, decoded.getIdListCount());
         assertEquals(0, decoded.getItemListCount());
         assertEquals(
-                14, TakeAchievementRewardRsp.getDescriptor().findFieldByName("retcode").getNumber());
+                14,
+                TakeAchievementRewardRsp.getDescriptor().findFieldByName("retcode").getNumber());
         assertEquals(
-                12, TakeAchievementRewardRsp.getDescriptor().findFieldByName("id_list").getNumber());
+                12,
+                TakeAchievementRewardRsp.getDescriptor().findFieldByName("id_list").getNumber());
         assertEquals(
                 3,
                 TakeAchievementRewardRsp.getDescriptor().findFieldByName("item_list").getNumber());

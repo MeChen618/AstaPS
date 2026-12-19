@@ -73,7 +73,9 @@ public final class StygianRounds {
         return true;
     }
 
-    /** Aborts the active battle and returns to PREPARE on the same round (for Terminate / Retry). */
+    /**
+     * Aborts the active battle and returns to PREPARE on the same round (for Terminate / Retry).
+     */
     public synchronized boolean abortBattle() {
         if (phase != Phase.BATTLE) return false;
         boss = 0;

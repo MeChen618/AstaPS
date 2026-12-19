@@ -3,11 +3,11 @@ package emu.grasscutter.net;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import emu.grasscutter.net.packet.PacketOpcodes;
-import emu.grasscutter.net.proto.BeyondLocalRoleStatusSlotDataOuterClass.BeyondLocalRoleStatusSlotData;
 import emu.grasscutter.net.proto.AbilityMetaUpdateTpsWeaponAmmunitionOuterClass.AbilityMetaUpdateTpsWeaponAmmunition;
 import emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo;
 import emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo;
 import emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo;
+import emu.grasscutter.net.proto.BeyondLocalRoleStatusSlotDataOuterClass.BeyondLocalRoleStatusSlotData;
 import emu.grasscutter.net.proto.BirthdayOuterClass.Birthday;
 import emu.grasscutter.net.proto.GetActivityInfoReqOuterClass.GetActivityInfoReq;
 import emu.grasscutter.net.proto.SceneAvatarInfoOuterClass.SceneAvatarInfo;
@@ -63,19 +63,13 @@ public final class ProtocolGenerationTest {
                         .findFieldByName("ammunition_type")
                         .getNumber());
 
+        assertEquals(37, AvatarInfo.getDescriptor().findFieldByName("weapon_list").getNumber());
         assertEquals(
-                37, AvatarInfo.getDescriptor().findFieldByName("weapon_list").getNumber());
+                31, SceneAvatarInfo.getDescriptor().findFieldByName("weapon_list").getNumber());
         assertEquals(
-                31,
-                SceneAvatarInfo.getDescriptor().findFieldByName("weapon_list").getNumber());
+                1758, SceneTeamAvatar.getDescriptor().findFieldByName("weapon_list").getNumber());
         assertEquals(
-                1758,
-                SceneTeamAvatar.getDescriptor().findFieldByName("weapon_list").getNumber());
-        assertEquals(
-                9,
-                AvatarEnterSceneInfo.getDescriptor()
-                        .findFieldByName("weapon_list")
-                        .getNumber());
+                9, AvatarEnterSceneInfo.getDescriptor().findFieldByName("weapon_list").getNumber());
         assertEquals(
                 12, SceneWeaponInfo.getDescriptor().findFieldByName("ammunition_list").getNumber());
         assertEquals(
@@ -90,7 +84,6 @@ public final class ProtocolGenerationTest {
         var request = GetActivityInfoReq.parseFrom(HexFormat.of().parseHex("420489278b27"));
         assertEquals(List.of(5001, 5003), request.getActivityIdListList());
 
-        assertEquals(
-                4, ActivityInfo.getDescriptor().findFieldByName("meet_cond_list").getNumber());
+        assertEquals(4, ActivityInfo.getDescriptor().findFieldByName("meet_cond_list").getNumber());
     }
 }

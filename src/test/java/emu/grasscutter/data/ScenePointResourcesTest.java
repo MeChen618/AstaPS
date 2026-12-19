@@ -45,7 +45,8 @@ final class ScenePointResourcesTest {
 
     @Test
     void resourcePackDefinitionAndOtherScenesArePreserved() {
-        var point = new Gson().fromJson("{id:2391,$type:'SceneTransPoint',areaId:99}", PointData.class);
+        var point =
+                new Gson().fromJson("{id:2391,$type:'SceneTransPoint',areaId:99}", PointData.class);
         var existing = new ScenePointEntry(3, point);
         var entries = new HashMap<Integer, ScenePointEntry>();
         entries.put(POINT_KEY, existing);

@@ -14,8 +14,11 @@ public final class PacketBeyondPlayerDetailRsp extends BasePacket {
 
     public PacketBeyondPlayerDetailRsp(Player player, int clientSequence) {
         super(PacketOpcodes._GetBeyondPlayerDetailRsp, clientSequence);
-        setData(_GetBeyondPlayerDetailRsp.newBuilder()
-                .addBeyondPlayerDetailList(_BeyondPlayerDetail.newBuilder()
-                        .setBeyondPlayerSocialInfo(BeyondPlayerProfiles.social(player))));
+        setData(
+                _GetBeyondPlayerDetailRsp.newBuilder()
+                        .addBeyondPlayerDetailList(
+                                _BeyondPlayerDetail.newBuilder()
+                                        .setBeyondPlayerSocialInfo(
+                                                BeyondPlayerProfiles.social(player))));
     }
 }

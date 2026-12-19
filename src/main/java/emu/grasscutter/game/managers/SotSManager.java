@@ -159,9 +159,7 @@ public class SotSManager extends BasePlayerManager {
                 || "TransPoint".equals(type);
     }
 
-    /**
-     * Also detect a nearby statue when loading inside its region without crossing the boundary.
-     */
+    /** Also detect a nearby statue when loading inside its region without crossing the boundary. */
     public void refreshNearbyStatueInteractions() {
         this.updateStatueProximity();
         if (player.getScene() != null && nearbyStatuePointId > 0) {

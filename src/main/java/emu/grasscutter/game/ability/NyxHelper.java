@@ -294,9 +294,10 @@ public final class NyxHelper {
             return;
         }
         float current = getNyx(gameEntity);
-        float special = gameEntity instanceof EntityAvatar avatar
-                ? avatar.getFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY)
-                : 0f;
+        float special =
+                gameEntity instanceof EntityAvatar avatar
+                        ? avatar.getFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY)
+                        : 0f;
         float base = Math.max(current, special);
         float delta;
         try {
@@ -314,8 +315,13 @@ public final class NyxHelper {
             setNyxForInvoke(player, gameEntity, target);
         }
         Grasscutter.getLogger()
-                .debug("ChangeNyxValue entity={} old={} special={} delta={} target={}",
-                        abilityInvokeEntry.getEntityId(), current, special, delta, target);
+                .debug(
+                        "ChangeNyxValue entity={} old={} special={} delta={} target={}",
+                        abilityInvokeEntry.getEntityId(),
+                        current,
+                        special,
+                        delta,
+                        target);
     }
 
     // Both values are signed deltas. An explicitly encoded effective delta of zero must
@@ -330,7 +336,8 @@ public final class NyxHelper {
                     && field == AbilityMetaChangeNyxValue.EFFECTIVE_DELTA_FIELD_NUMBER) {
                 delta = input.readFloat();
                 effective = true;
-            } else if (!effective && WireFormat.getTagWireType(tag) == WireFormat.WIRETYPE_FIXED32
+            } else if (!effective
+                    && WireFormat.getTagWireType(tag) == WireFormat.WIRETYPE_FIXED32
                     && field == AbilityMetaChangeNyxValue.CPABFKIPBGM_FIELD_NUMBER) {
                 delta = input.readFloat();
             } else if (!input.skipField(tag)) {

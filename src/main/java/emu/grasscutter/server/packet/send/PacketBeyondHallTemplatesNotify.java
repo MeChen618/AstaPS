@@ -18,7 +18,8 @@ public final class PacketBeyondHallTemplatesNotify extends BasePacket {
                 .filter(hall -> GameData.getSceneDataMap().containsKey(hall.getMainSceneId()))
                 .sorted(Comparator.comparingInt(BeyondHallData::getId))
                 .forEach(hall ->
-                        data.addSlotList(BeyondHallTemplateName.newBuilder().setSlotId(hall.getId())));
+                        data.addSlotList(
+                                BeyondHallTemplateName.newBuilder().setSlotId(hall.getId())));
         setData(data);
     }
 }

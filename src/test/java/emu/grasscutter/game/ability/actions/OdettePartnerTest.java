@@ -4,7 +4,6 @@ import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.gson.JsonParser;
 import com.google.protobuf.ByteString;
-
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.data.binout.AbilityData;
 import emu.grasscutter.data.binout.AbilityModifier.AbilityModifierAction;
@@ -21,17 +20,14 @@ import emu.grasscutter.net.proto.EvtAnimatorParameterInfoOuterClass.EvtAnimatorP
 import emu.grasscutter.net.proto.EvtCreateGadgetNotifyOuterClass.EvtCreateGadgetNotify;
 import emu.grasscutter.utils.JsonUtils;
 import emu.grasscutter.utils.Utils;
-
-import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Test;
-import org.junit.jupiter.api.extension.ExtendWith;
-
-import sun.misc.Unsafe;
-
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.extension.ExtendWith;
+import sun.misc.Unsafe;
 
 /** Exercise the actual action handlers with a small synthetic set of branches. */
 @ExtendWith(ServerResourceFixture.class)

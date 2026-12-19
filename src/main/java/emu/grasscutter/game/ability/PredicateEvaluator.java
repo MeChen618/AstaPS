@@ -85,8 +85,10 @@ public final class PredicateEvaluator {
         // The movement controller stores Odette's alternating strike flag locally. The
         // active avatar can change between ticks and must not reset this summon's sequence.
         if ("_ABILITY_Odette_Partner_AutoAttack_Toggle".equals(pred.get("key"))
-                && ability != null && ability.getData() != null
-                && "Avatar_Odette_ElementalArt_Partner_MoveAsist".equals(ability.getData().abilityName)) {
+                && ability != null
+                && ability.getData() != null
+                && "Avatar_Odette_ElementalArt_Partner_MoveAsist"
+                        .equals(ability.getData().abilityName)) {
             return ability.getOwner();
         }
         Object t = pred.get("target");
