@@ -101,7 +101,7 @@ public class GameQuest {
             }
         }
 
-        this.getOwner().sendPacket(new PacketQuestListUpdateNotify(this));
+        this.notifyQuestListUpdate();
 
         if (ChapterData.getBeginQuestChapterMap().containsKey(subQuestId)) {
             this.getOwner()
@@ -243,29 +243,63 @@ public class GameQuest {
         }
     }
 
+    public boolean isRetiredWithParent() {
+        return state != null && state.getValue() == QuestState.QUEST_STATE_UNFINISHED.getValue()
+                && mainQuest != null && mainQuest.isFinished();
+    }
+
     public void finish() {
-        // Call PlayerCompleteQuestEvent.
-        var event = new PlayerCompleteQuestEvent(this.getOwner(), this);
-        if (!event.call()) return;
+        finish(null, null);
+    }
 
-        // Check if the quest has been finished.
+    /** Run skip effects only for the invocation that actually wins the completion guards. */
+    public boolean finishForSkip(Runnable preflight, Runnable acceptedEffects) {
+        return finish(Objects.requireNonNull(preflight), Objects.requireNonNull(acceptedEffects));
+    }
+
+    // A progress event raised by this skip cannot complete/pay the same child twice.
+    private transient boolean finishing;
+
+    private boolean finish(Runnable preflight, Runnable acceptedEffects) {
         synchronized (this) {
-            if (this.state == QuestState.QUEST_STATE_FINISHED) {
-                Grasscutter.getLogger()
-                        .debug("Quest {} was already finished.", this.getSubQuestId());
-                return;
-            }
-
-            if (!this.getMainQuest().prepareRewardIndexActions(this.questData.getFinishExec()))
-                return;
-
-            this.state = QuestState.QUEST_STATE_FINISHED;
+            if (finishing || state == QuestState.QUEST_STATE_FINISHED
+                    || (acceptedEffects != null && !maySkip())) return false;
+            finishing = true;
         }
+        try {
+            if (!allowCompletion()) return false;
+            if (preflight != null) preflight.run();
+            if (acceptedEffects != null && !maySkip()) return false;
+            if (acceptedEffects != null && !getMainQuest().canPrepareRewardIndexActions(questData.getFinishExec())) return false;
+            // Publish completion only after required server-side actions actually succeeded.
+            if (acceptedEffects != null) acceptedEffects.run();
+            synchronized (this) {
+                if (acceptedEffects != null && !maySkip()) return false;
+                if (!getMainQuest().prepareRewardIndexActions(questData.getFinishExec())) return false;
+                state = QuestState.QUEST_STATE_FINISHED;
+            }
+            completeAcceptedQuest();
+            return true;
+        } finally {
+            synchronized (this) { finishing = false; }
+        }
+    }
+
+    private boolean maySkip() {
+        return state != null && state.getValue() == QuestState.QUEST_STATE_UNFINISHED.getValue()
+                && mainQuest != null && !mainQuest.isFinished();
+    }
+
+    boolean allowCompletion() {
+        return new PlayerCompleteQuestEvent(this.getOwner(), this).call();
+    }
+
+    private void completeAcceptedQuest() {
         this.finishTime = Utils.getCurrentSeconds();
         AmberFlightExamSupport.stopWithQuest(this);
         RazorWolfQuestSupport.onQuestFinished(this);
 
-        this.getOwner().sendPacket(new PacketQuestListUpdateNotify(this));
+        this.notifyQuestListUpdate();
 
         if (this.getQuestData().isFinishParent()) {
             // This quest finishes the questline - the main quest will also save the quest to db, so
@@ -342,7 +376,7 @@ public class GameQuest {
         this.finishTime = Utils.getCurrentSeconds();
         AmberFlightExamSupport.stopWithQuest(this);
 
-        this.getOwner().sendPacket(new PacketQuestListUpdateNotify(this));
+        this.notifyQuestListUpdate();
 
         // Some subQuests have conditions that subQuests fail (even from different MainQuests)
         this.triggerStateEvents();
@@ -391,6 +425,16 @@ public class GameQuest {
                     return new IntIntImmutablePair(params[0], params[1]);
                 })
                 .toList();
+    }
+
+    private void notifyQuestListUpdate() {
+        var owner = this.getOwner();
+        var questManager = owner.getQuestManager();
+        if (questManager != null) {
+            questManager.sendQuestUpdate(this);
+        } else {
+            owner.sendPacket(new PacketQuestListUpdateNotify(this));
+        }
     }
 
     public void save() {
