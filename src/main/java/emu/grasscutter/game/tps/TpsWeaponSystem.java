@@ -19,8 +19,8 @@ import emu.grasscutter.net.proto.AbilityMetaUpdateTpsWeaponAmmunitionOuterClass.
 import emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo;
-import emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyOuterClass.TpsAmmunitionChangeNotify;
 import emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry;
+import emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyOuterClass.TpsAmmunitionChangeNotify;
 import emu.grasscutter.net.proto.TpsAmmunitionChangeOuterClass.TpsAmmunitionChange;
 import emu.grasscutter.net.proto.TpsAmmunitionUpdateTypeOuterClass.TpsAmmunitionUpdateType;
 import emu.grasscutter.net.proto.TpsWeapon._TpsWeapon;
@@ -455,9 +455,7 @@ public final class TpsWeaponSystem {
                         .setUpdateType(TpsAmmunitionUpdateType.TpsAmmunitionUpdateType_SUPPLY);
         pools.forEach((id, count) ->
                 meta.addAmmunitionList(
-                        TpsAmmunitionChange.newBuilder()
-                                .setItemId(id)
-                                .setChangeCount(count)));
+                        TpsAmmunitionChange.newBuilder().setItemId(id).setChangeCount(count)));
 
         int sent = 0;
         int managerHash = Utils.abilityHash("Avatar_TPS_Ammo_Manager");
@@ -508,8 +506,7 @@ public final class TpsWeaponSystem {
                         Utils.bytesToHex(invoke.getAbilityData().toByteArray()),
                         update.toString().replace('\n', ' '));
         for (var change : update.getAmmunitionListList()) {
-            int reserve =
-                    changeReserve(player, change.getItemId(), change.getChangeCount());
+            int reserve = changeReserve(player, change.getItemId(), change.getChangeCount());
             Grasscutter.getLogger()
                     .debug(
                             "TPS ammunition {} {} {} -> {}",

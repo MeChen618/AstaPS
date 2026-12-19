@@ -10,7 +10,9 @@ import emu.grasscutter.net.proto.ResinCostTypeOuterClass.ResinCostType;
 import java.util.HexFormat;
 import org.junit.jupiter.api.Test;
 
-/** Verified 7.3 GadgetInteractReq field 1 normal-resin claim multiplier and blossom opcodes (#174). */
+/**
+ * Verified 7.3 GadgetInteractReq field 1 normal-resin claim multiplier and blossom opcodes (#174).
+ */
 final class BlossomClaimProtocolTest {
     @Test
     void fieldOneSelectsSingleOrDoubleNormalResinClaimsForBlossomsAndDomains() throws Exception {
@@ -21,8 +23,10 @@ final class BlossomClaimProtocolTest {
         assertEquals(2, BlossomManager.normalClaimCount(req));
         assertEquals(
                 new BlossomManager.ClaimCost(2, 106, 40),
-                BlossomManager.claimCost(req.getResinCostType(), 0, BlossomManager.normalClaimCount(req)));
-        assertEquals(DomainStatueClaimHelper.ClaimMode.NORMAL_2X, DomainStatueClaimHelper.resolve(req));
+                BlossomManager.claimCost(
+                        req.getResinCostType(), 0, BlossomManager.normalClaimCount(req)));
+        assertEquals(
+                DomainStatueClaimHelper.ClaimMode.NORMAL_2X, DomainStatueClaimHelper.resolve(req));
     }
 
     @Test

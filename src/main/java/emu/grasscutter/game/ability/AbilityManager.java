@@ -22,10 +22,10 @@ import emu.grasscutter.net.proto.AbilityInvokeArgumentOuterClass.AbilityInvokeAr
 import emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHead;
 import emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry;
 import emu.grasscutter.net.proto.AbilityMetaAddAbilityOuterClass.AbilityMetaAddAbility;
+import emu.grasscutter.net.proto.AbilityMetaAddSpecialEnergyValueOuterClass;
 import emu.grasscutter.net.proto.AbilityMetaModifierChangeOuterClass.AbilityMetaModifierChange;
 import emu.grasscutter.net.proto.AbilityMetaReInitOverrideMapOuterClass.AbilityMetaReInitOverrideMap;
 import emu.grasscutter.net.proto.AbilityMetaSetKilledStateOuterClass.AbilityMetaSetKilledState;
-import emu.grasscutter.net.proto.AbilityMetaAddSpecialEnergyValueOuterClass;
 import emu.grasscutter.net.proto.AbilityMetaUpdateMoonOvergrowValueOuterClass.AbilityMetaUpdateMoonOvergrowValue;
 import emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry;
 import emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString;
@@ -658,9 +658,10 @@ public final class AbilityManager extends BasePlayerManager {
     private void handleAddSpecialEnergy(AbilityInvokeEntry invoke)
             throws InvalidProtocolBufferException {
         var head = invoke.getHead();
-        AbilityMetaAddSpecialEnergyValueOuterClass.AbilityMetaAddSpecialEnergyValue abilityMetaSpecialEnergy =
-                AbilityMetaAddSpecialEnergyValueOuterClass.AbilityMetaAddSpecialEnergyValue.parseFrom(
-                        invoke.getAbilityData());
+        AbilityMetaAddSpecialEnergyValueOuterClass.AbilityMetaAddSpecialEnergyValue
+                abilityMetaSpecialEnergy =
+                        AbilityMetaAddSpecialEnergyValueOuterClass.AbilityMetaAddSpecialEnergyValue
+                                .parseFrom(invoke.getAbilityData());
         var entity = this.player.getScene().getEntityById(invoke.getEntityId());
         if (entity == null) {
             Grasscutter.getLogger().trace("Entity not found: {}", invoke.getEntityId());

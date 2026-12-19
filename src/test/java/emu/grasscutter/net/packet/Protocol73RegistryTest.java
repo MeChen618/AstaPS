@@ -51,8 +51,10 @@ final class Protocol73RegistryTest {
             assertTrue(ids.add(id), name + " duplicated CmdId " + id);
             assertEquals(name, PacketOpcodesUtils.getOpcodeName(id));
             assertEquals(id, PacketOpcodesUtils.getOpcode(name), name);
-            assertTrue(MessageLite.class.isAssignableFrom(
-                    PacketOpcodesUtils.loadProtocolClass(name, true)), name);
+            assertTrue(
+                    MessageLite.class.isAssignableFrom(
+                            PacketOpcodesUtils.loadProtocolClass(name, true)),
+                    name);
             bound.put(name, id);
         }
         assertEquals(expected, bound);
@@ -64,7 +66,8 @@ final class Protocol73RegistryTest {
         for (var type : Grasscutter.reflector.getSubTypesOf(PacketHandler.class)) {
             var route = type.getAnnotation(Opcodes.class);
             if (route == null || route.disabled() || route.value() <= 0) continue;
-            assertNotEquals("UNKNOWN", PacketOpcodesUtils.getOpcodeName(route.value()), type.getName());
+            assertNotEquals(
+                    "UNKNOWN", PacketOpcodesUtils.getOpcodeName(route.value()), type.getName());
             assertNull(handlers.put(route.value(), type), type.getName());
         }
         assertTrue(handlers.containsKey(PacketOpcodes.PlayerLoginReq));

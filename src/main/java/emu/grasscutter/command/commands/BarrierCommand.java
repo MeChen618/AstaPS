@@ -74,9 +74,7 @@ public final class BarrierCommand implements CommandHandler {
             }
             boolean enabled = state == State.ON;
             barrierPackets(targetPlayer, enabled).forEach(targetPlayer::sendPacket);
-            CommandOutput.sendMessage(
-                    sender,
-                    enabled ? "Restored barrier" : "Removed barrier");
+            CommandOutput.sendMessage(sender, enabled ? "Restored barrier" : "Removed barrier");
         }
     }
 }

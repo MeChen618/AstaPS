@@ -21,8 +21,13 @@ final class NyxDeltaTest {
         assertEquals(0f, read("75000000423d00000000"));
         assertEquals(0f, read("3d000000007500000042"));
         assertEquals(32f, read("7500000042"));
-        assertEquals(2.5f, NyxHelper.readNyxDelta(
-                AbilityMetaChangeNyxValue.newBuilder().setEffectiveDelta(2.5f).build().toByteString()));
+        assertEquals(
+                2.5f,
+                NyxHelper.readNyxDelta(
+                        AbilityMetaChangeNyxValue.newBuilder()
+                                .setEffectiveDelta(2.5f)
+                                .build()
+                                .toByteString()));
     }
 
     @Test

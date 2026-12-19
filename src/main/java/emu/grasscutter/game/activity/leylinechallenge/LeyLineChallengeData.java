@@ -36,8 +36,7 @@ public final class LeyLineChallengeData {
 
     public record Difficulty(int id, int dungeonId, int requiredCompletion) {}
 
-    public record ArenaDungeon(
-            int id, int dungeonId, int prepareGalleryId, int battleGalleryId) {}
+    public record ArenaDungeon(int id, int dungeonId, int prepareGalleryId, int battleGalleryId) {}
 
     public record BossConfig(
             int levelConfigId,
@@ -270,8 +269,7 @@ public final class LeyLineChallengeData {
                 int id = row.get("scheduleId").getAsInt();
                 long begin = parseTime(row.get("scheduleStartTime").getAsString());
                 long end = parseTime(row.get("scheduleEndTime").getAsString());
-                int reward =
-                        row.has("rewardWatcherId") ? row.get("rewardWatcherId").getAsInt() : 0;
+                int reward = row.has("rewardWatcherId") ? row.get("rewardWatcherId").getAsInt() : 0;
                 result.add(new Schedule(id, begin, end, ints(row, "levelIdList"), reward));
             } catch (RuntimeException ignored) {
             }
@@ -296,7 +294,8 @@ public final class LeyLineChallengeData {
 
     /** Level id for a 1-based difficulty inside the schedule. */
     public static int levelIdForDifficulty(Schedule schedule, int difficulty) {
-        if (schedule == null || difficulty <= 0 || difficulty > schedule.levelIds().size()) return 0;
+        if (schedule == null || difficulty <= 0 || difficulty > schedule.levelIds().size())
+            return 0;
         return schedule.levelIds().get(difficulty - 1);
     }
 

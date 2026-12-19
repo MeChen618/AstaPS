@@ -2,8 +2,8 @@ package emu.grasscutter.game.beyond;
 
 import com.google.gson.JsonParser;
 import emu.grasscutter.Grasscutter;
-import emu.grasscutter.net.proto.BeyondHandbookTaskOuterClass.BeyondHandbookTask;
 import emu.grasscutter.net.proto.BeyondHandbookDataNotifyOuterClass.BeyondHandbookDataNotify;
+import emu.grasscutter.net.proto.BeyondHandbookTaskOuterClass.BeyondHandbookTask;
 import emu.grasscutter.net.proto.BeyondHandbookWatcherInfo._BeyondHandbookWatcherInfo;
 import emu.grasscutter.utils.FileUtils;
 import java.io.IOException;
@@ -44,7 +44,8 @@ public final class BeyondHandbook {
                                 throw new IllegalStateException(
                                         "Missing Beyond handbook watcher " + watcherId);
                             task.addWatcherInfoList(
-                                    _BeyondHandbookWatcherInfo.newBuilder().setWatcherId(watcherId));
+                                    _BeyondHandbookWatcherInfo.newBuilder()
+                                            .setWatcherId(watcherId));
                         }
                         tasks.put(id, task.build());
                     }

@@ -26,7 +26,8 @@ import org.junit.jupiter.api.parallel.ResourceLock;
 @ResourceLock("GameData")
 final class QuestLoginTriggerResilienceTest {
     @Test
-    void startingPrologueTriggerQuestWithMissingGroupScriptStillNotifiesAndSaves() throws Exception {
+    void startingPrologueTriggerQuestWithMissingGroupScriptStillNotifiesAndSaves()
+            throws Exception {
         emu.grasscutter.scripts.ScriptLoader.init();
         int triggerId = 991053;
         var previousTrigger = GameData.getTriggerExcelConfigDataMap().get(triggerId);
@@ -72,10 +73,7 @@ final class QuestLoginTriggerResilienceTest {
             GameData.getMainQuestDataMap().put(351, mainData);
 
             var player = new RecordingPlayer();
-            var world =
-                    new TestWorldWithScene(
-                            player,
-                            3);
+            var world = new TestWorldWithScene(player, 3);
             player.setWorld(world);
             var parent = new RecordingMainQuest(player, 351);
             var subQuest = new GameQuest(parent, questData);

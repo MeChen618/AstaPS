@@ -7,6 +7,7 @@ import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
+import java.util.regex.Pattern;
 import java.util.stream.Stream;
 
 /**
@@ -14,10 +15,27 @@ import java.util.stream.Stream;
  *
  * <p>Usage: {@code ProtocolJavaGenerator <protoc> <proto-dir> <java-out>}. Every {@code .proto} in
  * the proto directory is compiled with protoc, in batches so the command line stays short on
- * Windows, into a fresh copy of the output directory.
+ * Windows, replacing only the generated protocol package while preserving support sources.
  */
 public final class ProtocolJavaGenerator {
     private static final int FILES_PER_PROTOC_INVOCATION = 256;
+    private static final String FALLTHROUGH_COMMENT =
+            "(?:[ \\t]*// fall ?through|\\R[ \\t]*// fall through)";
+    private static final Pattern ONEOF_FALLTHROUGH_SWITCH =
+            Pattern.compile(
+                    "(?m)^([ \\t]*)switch \\(([A-Za-z_$][A-Za-z0-9_$]*)\\) \\{\\R"
+                            + "[ \\t]*default:\\R"
+                            + "[ \\t]*([A-Za-z_$][A-Za-z0-9_$]*\\(\\);)"
+                            + FALLTHROUGH_COMMENT
+                            + "\\R"
+                            + "[ \\t]*case 0:\\R"
+                            + "[ \\t]*\\2 = (\\d+);\\R"
+                            + "[ \\t]*(bitField\\d+_ \\|= [^;]+;)"
+                            + FALLTHROUGH_COMMENT
+                            + "\\R"
+                            + "[ \\t]*case \\4:\\R"
+                            + "[ \\t]*break;\\R"
+                            + "[ \\t]*\\}");
 
     private ProtocolJavaGenerator() {}
 
@@ -48,8 +66,10 @@ public final class ProtocolJavaGenerator {
             throw new IllegalStateException("no .proto files in " + protoDir);
         }
 
-        deleteDirectory(javaOut);
+        var protoJavaOut = javaOut.resolve("emu/grasscutter/net/proto");
+        deleteDirectory(protoJavaOut);
         Files.createDirectories(javaOut);
+        Files.createDirectories(protoJavaOut);
         for (int offset = 0; offset < protoFiles.size(); offset += FILES_PER_PROTOC_INVOCATION) {
             var command = new ArrayList<String>();
             command.add(protoc.toString());
@@ -67,8 +87,10 @@ public final class ProtocolJavaGenerator {
             }
         }
 
+        prepareSerializableGeneratedFields(protoJavaOut);
+
         long javaFiles;
-        try (Stream<Path> files = Files.walk(javaOut)) {
+        try (Stream<Path> files = Files.walk(protoJavaOut)) {
             javaFiles = files.filter(path -> path.toString().endsWith(".java")).count();
         }
         if (javaFiles != protoFiles.size()) {
@@ -89,5 +111,91 @@ public final class ProtocolJavaGenerator {
                 Files.delete(path);
             }
         }
+    }
+
+    private static void prepareSerializableGeneratedFields(Path javaOut) throws IOException {
+        try (Stream<Path> files = Files.walk(javaOut)) {
+            for (var javaFile : files.filter(path -> path.toString().endsWith(".java")).toList()) {
+                var original = Files.readString(javaFile, StandardCharsets.UTF_8);
+                var source = rewriteOneofFallthroughSwitches(original);
+                var updated =
+                        source.replaceAll(
+                                        "(?m)^([ \\t]*)@SuppressWarnings\\(\"serial\"\\)\\R(?=[ \\t]*private com\\.google\\.protobuf\\.Internal\\.(?:ProtobufList|IntList|LongList|FloatList|DoubleList|BooleanList|StringList)\\b)",
+                                        "")
+                                .replace(
+                                        "com.google.protobuf.Internal.ProtobufList<",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList<")
+                                .replaceAll(
+                                        Pattern.quote("com.google.protobuf.Internal.IntList")
+                                                + "(?![A-Za-z0-9_$])",
+                                        "emu.grasscutter.tools.protocol.SerializableIntList")
+                                .replaceAll(
+                                        Pattern.quote("com.google.protobuf.Internal.LongList")
+                                                + "(?![A-Za-z0-9_$])",
+                                        "emu.grasscutter.tools.protocol.SerializableLongList")
+                                .replaceAll(
+                                        Pattern.quote("com.google.protobuf.Internal.FloatList")
+                                                + "(?![A-Za-z0-9_$])",
+                                        "emu.grasscutter.tools.protocol.SerializableFloatList")
+                                .replaceAll(
+                                        Pattern.quote("com.google.protobuf.Internal.DoubleList")
+                                                + "(?![A-Za-z0-9_$])",
+                                        "emu.grasscutter.tools.protocol.SerializableDoubleList")
+                                .replaceAll(
+                                        Pattern.quote("com.google.protobuf.Internal.BooleanList")
+                                                + "(?![A-Za-z0-9_$])",
+                                        "emu.grasscutter.tools.protocol.SerializableBooleanList")
+                                .replaceAll(
+                                        Pattern.quote("com.google.protobuf.Internal.StringList")
+                                                + "(?![A-Za-z0-9_$])",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList<java.lang.String>")
+                                .replace(
+                                        "com.google.protobuf.Internal.ProtobufList.concatenate(",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.concatenate(")
+                                .replace(
+                                        "emptyIntList()",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyIntList()")
+                                .replace(
+                                        "emptyLongList()",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyLongList()")
+                                .replace(
+                                        "emptyFloatList()",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyFloatList()")
+                                .replace(
+                                        "emptyDoubleList()",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyDoubleList()")
+                                .replace(
+                                        "emptyBooleanList()",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyBooleanList()")
+                                .replace(
+                                        "emptyStringList()",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyStringList()")
+                                .replaceAll(
+                                        "(?<![A-Za-z0-9_$.])emptyList\\(",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.emptyList(")
+                                .replaceAll(
+                                        "(?<![A-Za-z0-9_$.])makeMutableCopy\\(",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.makeMutableCopy(")
+                                .replaceAll(
+                                        "(?<![A-Za-z0-9_$])([A-Za-z_$][A-Za-z0-9_$]*)\\.buildProtobufList\\(\\)",
+                                        "emu.grasscutter.tools.protocol.SerializableProtobufList.from($1.buildProtobufList())");
+                if (!updated.equals(original)) {
+                    Files.writeString(javaFile, updated, StandardCharsets.UTF_8);
+                }
+            }
+        }
+    }
+
+    private static String rewriteOneofFallthroughSwitches(String source) {
+        return ONEOF_FALLTHROUGH_SWITCH
+                .matcher(source)
+                .replaceAll(
+                        "$1if ($2 != $4) {\n"
+                                + "$1  if ($2 != 0) {\n"
+                                + "$1    $3\n"
+                                + "$1  }\n"
+                                + "$1  $2 = $4;\n"
+                                + "$1  $5\n"
+                                + "$1}");
     }
 }

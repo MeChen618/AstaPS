@@ -5,11 +5,11 @@ import emu.grasscutter.game.activity.GameActivity;
 import emu.grasscutter.game.activity.PlayerActivityData;
 import emu.grasscutter.game.props.ActivityType;
 import emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo;
-import emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord;
-import emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass;
-import emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo;
 import emu.grasscutter.net.proto.LeyLineChallengeAvatarSnapshotsOuterClass.LeyLineChallengeAvatarSnapshots;
+import emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass;
 import emu.grasscutter.net.proto.LeyLineChallengeDetailInfo._LeyLineChallengeDetailInfo;
+import emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo;
+import emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord;
 
 @GameActivity(ActivityType.NEW_ACTIVITY_LEY_LINE_CHALLENGE)
 public class LeyLineChallengeActivityHandler extends ActivityHandler {
@@ -29,7 +29,8 @@ public class LeyLineChallengeActivityHandler extends ActivityHandler {
                         .setIsShowRecord(active)
                         .setActivityScheduleId(scheduleId);
         if (schedule != null) {
-            state.setAvatarSnapshots(LeyLineChallengeAvatarSnapshots.newBuilder().setScheduleId(scheduleId));
+            state.setAvatarSnapshots(
+                    LeyLineChallengeAvatarSnapshots.newBuilder().setScheduleId(scheduleId));
         }
         return state.build();
     }
@@ -53,7 +54,8 @@ public class LeyLineChallengeActivityHandler extends ActivityHandler {
 
         if (active) {
             for (int difficulty = 1; difficulty <= schedule.levelIds().size(); difficulty++) {
-                detail.addDifficultyInfoList(LeyLineChallengeDifficultyInfo.newBuilder().setDifficulty(difficulty));
+                detail.addDifficultyInfoList(
+                        LeyLineChallengeDifficultyInfo.newBuilder().setDifficulty(difficulty));
             }
             detail.setMPDLBANDCPD(
                     LeyLineChallengeScheduleRecord.newBuilder()

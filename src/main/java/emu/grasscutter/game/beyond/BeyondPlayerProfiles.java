@@ -4,10 +4,10 @@ import emu.grasscutter.data.GameData;
 import emu.grasscutter.game.player.BeyondProfilePictureTable;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.ProfilePictureHelper;
-import emu.grasscutter.net.proto.BeyondPlayerOnlineStateOuterClass.BeyondPlayerOnlineState;
-import emu.grasscutter.net.proto.BeyondPlayerWorldTypeOuterClass.BeyondPlayerWorldType;
 import emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo;
+import emu.grasscutter.net.proto.BeyondPlayerOnlineStateOuterClass.BeyondPlayerOnlineState;
 import emu.grasscutter.net.proto.BeyondPlayerSocialInfo._BeyondPlayerSocialInfo;
+import emu.grasscutter.net.proto.BeyondPlayerWorldTypeOuterClass.BeyondPlayerWorldType;
 import emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture;
 import emu.grasscutter.server.game.GameSession;
 

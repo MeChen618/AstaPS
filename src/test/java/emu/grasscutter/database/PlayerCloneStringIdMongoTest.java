@@ -47,9 +47,7 @@ class PlayerCloneStringIdMongoTest {
                 var brokenHome =
                         datastore
                                 .find(StringIdHome.class)
-                                .filter(
-                                        dev.morphia.query.filters.Filters.eq(
-                                                "ownerUid", 900100L))
+                                .filter(dev.morphia.query.filters.Filters.eq("ownerUid", 900100L))
                                 .first();
                 assertNotNull(brokenHome);
                 assertThrows(MongoWriteException.class, () -> datastore.save(brokenHome));
@@ -59,9 +57,7 @@ class PlayerCloneStringIdMongoTest {
                 var home =
                         datastore
                                 .find(StringIdHome.class)
-                                .filter(
-                                        dev.morphia.query.filters.Filters.eq(
-                                                "ownerUid", 900101L))
+                                .filter(dev.morphia.query.filters.Filters.eq("ownerUid", 900101L))
                                 .first();
                 assertNotNull(home);
                 assertEquals(target.get("_id"), home.id);

@@ -126,13 +126,12 @@ public final class FileUtils {
             try (Stream<Path> children = Files.list(resourcesPath)) {
                 var fallback =
                         children.filter(Files::isDirectory)
-                                .filter(
-                                        dir -> {
-                                            Path name = dir.getFileName();
-                                            return name != null
-                                                    && name.toString().equalsIgnoreCase(stripped)
-                                                    && Files.isDirectory(dir.resolve("Scene"));
-                                        })
+                                .filter(dir -> {
+                                    Path name = dir.getFileName();
+                                    return name != null
+                                            && name.toString().equalsIgnoreCase(stripped)
+                                            && Files.isDirectory(dir.resolve("Scene"));
+                                })
                                 .findFirst();
                 if (fallback.isPresent()) {
                     Grasscutter.getLogger()

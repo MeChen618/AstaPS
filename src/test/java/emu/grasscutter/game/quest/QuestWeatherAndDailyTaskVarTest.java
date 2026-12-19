@@ -3,8 +3,8 @@ package emu.grasscutter.game.quest;
 import static org.junit.jupiter.api.Assertions.*;
 
 import emu.grasscutter.data.GameData;
-import emu.grasscutter.data.excels.world.WeatherData;
 import emu.grasscutter.data.excels.quest.QuestData;
+import emu.grasscutter.data.excels.world.WeatherData;
 import emu.grasscutter.game.dailytask.DailyTaskManager;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ClimateType;
@@ -20,7 +20,9 @@ import java.lang.reflect.Field;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Test;
 
-/** Regression tests for QUEST_EXEC_MODIFY_WEATHER_AREA and daily-task var execs/conditions (#253). */
+/**
+ * Regression tests for QUEST_EXEC_MODIFY_WEATHER_AREA and daily-task var execs/conditions (#253).
+ */
 final class QuestWeatherAndDailyTaskVarTest {
     private static final int AREA_A = 997043;
     private static final int AREA_B = 997044;

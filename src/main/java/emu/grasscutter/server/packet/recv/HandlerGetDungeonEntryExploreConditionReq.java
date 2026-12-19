@@ -57,8 +57,6 @@ public class HandlerGetDungeonEntryExploreConditionReq extends PacketHandler {
         }
         session.send(
                 new PacketDungeonEntryToBeExploreNotify(
-                        req.getPointId(),
-                        req.getSceneId(),
-                        req.getDungeonEntryConfigId()));
+                        req.getPointId(), req.getSceneId(), req.getDungeonEntryConfigId()));
     }
 }

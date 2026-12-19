@@ -9,8 +9,8 @@ import emu.grasscutter.net.proto.LeyLineChallengePlayerOuterClass.LeyLineChallen
 import emu.grasscutter.net.proto.LeyLineChallengeRecordOuterClass.LeyLineChallengeRecord;
 import emu.grasscutter.net.proto.LeyLineChallengeRecordTeamOuterClass.LeyLineChallengeRecordTeam;
 import emu.grasscutter.net.proto.LeyLineChallengeSettleNotifyOuterClass.LeyLineChallengeSettleNotify;
-import emu.grasscutter.net.proto.LeyLineChallengeStageOuterClass.LeyLineChallengeStage;
 import emu.grasscutter.net.proto.LeyLineChallengeStageNotifyOuterClass.LeyLineChallengeStageNotify;
+import emu.grasscutter.net.proto.LeyLineChallengeStageOuterClass.LeyLineChallengeStage;
 import emu.grasscutter.net.proto.SceneGalleryInfoOuterClass.SceneGalleryInfo;
 import emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo;
 import java.util.List;
@@ -52,9 +52,10 @@ public final class StygianNativeState {
         var state =
                 LeyLineChallengeStageNotify.newBuilder()
                         .setStageBeginTime(stageBeginMillis)
-                        .setStage(battle
-                                ? LeyLineChallengeStage.LeyLineChallengeStage_BATTLE
-                                : LeyLineChallengeStage.LeyLineChallengeStage_PREPARE)
+                        .setStage(
+                                battle
+                                        ? LeyLineChallengeStage.LeyLineChallengeStage_BATTLE
+                                        : LeyLineChallengeStage.LeyLineChallengeStage_PREPARE)
                         .setDifficulty(difficulty)
                         .setOwnerUid(owner)
                         .setCurRoundNum(round);
@@ -92,8 +93,9 @@ public final class StygianNativeState {
             for (int avatarId : avatarIds) {
                 result.addAvatarRecordList(
                         LeyLineChallengeAvatarRecord.newBuilder()
-                                .setSource(LeyLineChallengeAvatarRecordSource
-                                        .LeyLineChallengeAvatarRecordSource_MAX_DIFFICULTY)
+                                .setSource(
+                                        LeyLineChallengeAvatarRecordSource
+                                                .LeyLineChallengeAvatarRecordSource_MAX_DIFFICULTY)
                                 .setAvatarId(avatarId));
             }
         }

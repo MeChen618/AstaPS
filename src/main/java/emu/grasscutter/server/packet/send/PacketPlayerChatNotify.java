@@ -3,8 +3,8 @@ package emu.grasscutter.server.packet.send;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo;
-import emu.grasscutter.net.proto.PlayerChatNotifyOuterClass.PlayerChatNotify;
 import emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint;
+import emu.grasscutter.net.proto.PlayerChatNotifyOuterClass.PlayerChatNotify;
 
 public class PacketPlayerChatNotify extends BasePacket {
 
@@ -40,8 +40,7 @@ public class PacketPlayerChatNotify extends BasePacket {
         this.setData(proto);
     }
 
-    public PacketPlayerChatNotify(
-            Player sender, int channelId, SystemHint systemHint) {
+    public PacketPlayerChatNotify(Player sender, int channelId, SystemHint systemHint) {
         super(PacketOpcodes.PlayerChatNotify);
 
         ChatInfo info =

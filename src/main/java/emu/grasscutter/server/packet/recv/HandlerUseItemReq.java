@@ -37,7 +37,8 @@ public class HandlerUseItemReq extends PacketHandler {
         int option = req.getOptionIdx();
         if (req.getOptionIdxListCount() > 0 && item != null && item.getItemData() != null) {
             var actions = item.getItemData().getItemUseActions();
-            if (actions != null && actions.stream().anyMatch(ItemUseSelectItems.class::isInstance)) {
+            if (actions != null
+                    && actions.stream().anyMatch(ItemUseSelectItems.class::isInstance)) {
                 // The inventory applies one choice to the entire stack. Never silently pick
                 // the first entry of a multi-choice request or override a conflicting index.
                 int listed = req.getOptionIdxList(0);

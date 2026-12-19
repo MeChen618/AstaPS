@@ -229,7 +229,9 @@ public final class TpsCommand implements CommandHandler {
                 case "notify" ->
                         CommandOutput.sendMessage(
                                 sender,
-                                "Sent " + PacketOpcodes.TpsAmmunitionChangeNotify + " with "
+                                "Sent "
+                                        + PacketOpcodes.TpsAmmunitionChangeNotify
+                                        + " with "
                                         + TpsWeaponSystem.sendAmmunitionNotify(target)
                                         + " entries.");
                 case "supply" ->

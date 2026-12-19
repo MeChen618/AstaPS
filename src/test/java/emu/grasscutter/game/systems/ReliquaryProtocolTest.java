@@ -26,9 +26,12 @@ import org.junit.jupiter.api.Test;
 final class ReliquaryProtocolTest {
     @Test
     void definedRelicsKeepTheirPurchasedAndGuaranteedStatsSeparateFromTheBagStar() {
-        var item = new GameItem(
-                new Gson().fromJson(
-                        "{\"id\":75513,\"itemType\":\"ITEM_RELIQUARY\"}", ItemData.class));
+        var item =
+                new GameItem(
+                        new Gson()
+                                .fromJson(
+                                        "{\"id\":75513,\"itemType\":\"ITEM_RELIQUARY\"}",
+                                        ItemData.class));
         item.getAppendPropIdList().addAll(List.of(101, 102));
         item.setRelicStarred(true);
         assertTrue(item.toReliquaryProto().getIsRelicStarred());
