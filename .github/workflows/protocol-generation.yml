@@ -61,7 +61,9 @@ jobs:
           --build-cache
           -PskipHandbook=1
           -PjarFilename=grasscutter
-          -Dorg.gradle.jvmargs=-Xmx4g
+          -PcompilerHeap=12g
+          --max-workers=2
+          -Dorg.gradle.jvmargs=-Xmx2g
 
       - name: Check checked-in protocol Java is up to date
         shell: bash
@@ -70,10 +72,15 @@ jobs:
           git diff --stat --exit-code -- src/generated/java
           echo "$(find src/generated/java -name '*.java' | wc -l | tr -d '[:space:]') protocol Java files match src/main/proto."
 
+      - name: Report jar size
+        shell: bash
+        run: ls -lh grasscutter.jar
+
       - name: Upload jar
         if: success()
         uses: actions/upload-artifact@v7
         with:
           name: protocol-grasscutter-${{ matrix.os }}
           path: grasscutter.jar
+          compression-level: 9
           retention-days: 14
