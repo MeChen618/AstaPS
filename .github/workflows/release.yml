@@ -45,7 +45,9 @@ jobs:
             -o src/main/resources/html/handbook.html
 
       - name: Build jar
-        run: ./gradlew jar -PskipHandbook=1 -PjarFilename=grasscutter -Dorg.gradle.jvmargs=-Xmx4g
+        run: |
+          ./gradlew jar -PskipHandbook=1 -PjarFilename=grasscutter -PcompilerHeap=12g --max-workers=2 -Dorg.gradle.jvmargs=-Xmx2g
+          ls -lh grasscutter.jar
 
       - name: Publish release
         uses: softprops/action-gh-release@v2
