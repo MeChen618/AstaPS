@@ -5,6 +5,7 @@ import java.io.Serializable;
 import java.util.AbstractList;
 import java.util.ArrayList;
 import java.util.Collection;
+import java.util.Objects;
 
 /** Serializable protobuf repeated-field storage that preserves copy-on-write behavior. */
 public class SerializableProtobufList<E extends Serializable>
@@ -88,7 +89,7 @@ public class SerializableProtobufList<E extends Serializable>
                 true);
         copy.addAll(first);
         for (var element : second) {
-            copy.add(element);
+            copy.add(Objects.requireNonNull(element));
         }
         return copy;
     }
