@@ -12,21 +12,21 @@ import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.game.world.WorldAreaIndex;
 import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry;
-import emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload;
 import emu.grasscutter.net.proto.IceCreatureAllGadgetInfoNotifyOuterClass.IceCreatureAllGadgetInfoNotify;
 import emu.grasscutter.net.proto.IceCreatureBuildReqOuterClass.IceCreatureBuildReq;
 import emu.grasscutter.net.proto.IceCreatureBuildRspOuterClass.IceCreatureBuildRsp;
 import emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureDataNotify;
-import emu.grasscutter.net.proto.IceCreatureTypeGadgetOuterClass.IceCreatureTypeGadget;
-import emu.grasscutter.net.proto.IceCreatureGadgetDisappearNotifyOuterClass.IceCreatureGadgetDisappearNotify;
 import emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail;
+import emu.grasscutter.net.proto.IceCreatureGadgetDisappearNotifyOuterClass.IceCreatureGadgetDisappearNotify;
 import emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo;
-import emu.grasscutter.net.proto.IceCreatureLimitTypeOuterClass.IceCreatureLimitType;
 import emu.grasscutter.net.proto.IceCreatureGadgetRemoveReqOuterClass.IceCreatureGadgetRemoveReq;
 import emu.grasscutter.net.proto.IceCreatureGadgetRemoveRspOuterClass.IceCreatureGadgetRemoveRsp;
 import emu.grasscutter.net.proto.IceCreatureLikeReqOuterClass.IceCreatureLikeReq;
 import emu.grasscutter.net.proto.IceCreatureLikeRspOuterClass.IceCreatureLikeRsp;
+import emu.grasscutter.net.proto.IceCreatureLimitTypeOuterClass.IceCreatureLimitType;
+import emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload;
 import emu.grasscutter.net.proto.IceCreatureSetTypeGadgetReqOuterClass.IceCreatureSetTypeGadgetReq;
+import emu.grasscutter.net.proto.IceCreatureTypeGadgetOuterClass.IceCreatureTypeGadget;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType;
 import emu.grasscutter.server.packet.send.PacketIceCreature;
@@ -409,7 +409,8 @@ public final class IceCreatureSystem {
         var detail = IceCreatureGadgetDetail.newBuilder();
         if (record.getBuildDetail() != null) {
             try {
-                detail.setBuildDetail(IceCreaturePlacementPayload.parseFrom(record.getBuildDetail()));
+                detail.setBuildDetail(
+                        IceCreaturePlacementPayload.parseFrom(record.getBuildDetail()));
             } catch (InvalidProtocolBufferException e) {
                 log("skipped an unreadable build detail on guid {}", record.getGuid());
             }

@@ -1,7 +1,6 @@
 package emu.grasscutter.game.ability.actions;
 
 import com.google.protobuf.ByteString;
-
 import emu.grasscutter.data.binout.AbilityModifier.AbilityModifierAction;
 import emu.grasscutter.game.ability.Ability;
 import emu.grasscutter.game.ability.AbilityTargetSelector;
@@ -9,7 +8,6 @@ import emu.grasscutter.game.ability.PredicateEvaluator;
 import emu.grasscutter.game.entity.EntityClientGadget;
 import emu.grasscutter.game.entity.EntityMonster;
 import emu.grasscutter.game.entity.GameEntity;
-
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;

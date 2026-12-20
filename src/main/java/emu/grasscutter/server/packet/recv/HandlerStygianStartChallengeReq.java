@@ -25,7 +25,10 @@ public final class HandlerStygianStartChallengeReq extends PacketHandler {
             teams = StygianProtocol.parseTeamList(req.getTeamListList());
         } catch (IOException invalid) {
             Grasscutter.getLogger()
-                    .warn("Invalid Stygian enter teams uid={}: {}", p.getUid(), invalid.getMessage());
+                    .warn(
+                            "Invalid Stygian enter teams uid={}: {}",
+                            p.getUid(),
+                            invalid.getMessage());
             session.send(StygianProtocol.enterRsp(14276));
             return;
         }

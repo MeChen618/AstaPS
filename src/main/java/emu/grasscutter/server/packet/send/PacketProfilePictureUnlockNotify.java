@@ -9,9 +9,12 @@ import emu.grasscutter.net.proto.ProfilePictureUnlockNotifyOuterClass.ProfilePic
 public final class PacketProfilePictureUnlockNotify extends BasePacket {
     public PacketProfilePictureUnlockNotify(Player player) {
         super(PacketOpcodes.ProfilePictureUnlockNotify);
-        setData(ProfilePictureUnlockNotify.newBuilder()
-                .addAllSpecialProfilePictureList(BeyondProfilePictureTable.all().stream()
-                        .map(entry -> entry.id).toList())
-                .addAllUnlockedProfileFrameList(BeyondProfilePictureTable.allFrameIds()));
+        setData(
+                ProfilePictureUnlockNotify.newBuilder()
+                        .addAllSpecialProfilePictureList(
+                                BeyondProfilePictureTable.all().stream()
+                                        .map(entry -> entry.id)
+                                        .toList())
+                        .addAllUnlockedProfileFrameList(BeyondProfilePictureTable.allFrameIds()));
     }
 }

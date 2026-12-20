@@ -19,7 +19,8 @@ public final class LeyLineChallengeSettleListener implements DungeonSettleListen
     public void onDungeonSettle(DungeonManager dungeonManager, DungeonEndReason endReason) {
         if (endReason != DungeonEndReason.COMPLETED || difficulty <= 0) return;
         int seconds =
-                dungeonManager.getScene().getSceneTimeSeconds() - dungeonManager.getStartSceneTime();
+                dungeonManager.getScene().getSceneTimeSeconds()
+                        - dungeonManager.getStartSceneTime();
         int score = seconds <= 180 ? 180 : 0;
         for (var player : dungeonManager.getScene().getPlayers()) {
             player.getActivityManager()

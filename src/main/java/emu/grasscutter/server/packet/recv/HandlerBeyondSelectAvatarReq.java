@@ -28,8 +28,7 @@ public final class HandlerBeyondSelectAvatarReq extends PacketHandler {
         }
         var packet = new BasePacket(PacketOpcodes.BeyondChangeHallAvatarRsp, sequence);
         packet.setData(
-                BeyondChangeHallAvatarRsp
-                        .newBuilder()
+                BeyondChangeHallAvatarRsp.newBuilder()
                         .setRetcode(result.getNumber())
                         .setAvatarGuid(session.getPlayer().getBeyondAvatarGuid()));
         session.send(packet);

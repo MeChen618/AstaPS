@@ -25,15 +25,15 @@ final class BeyondHandbookTest {
         assertTrue(
                 state.getTaskListList().stream()
                         .allMatch(t ->
-                                t.getStatus() == BeyondHandbookTaskStatus.BeyondHandbookTaskStatus_UNFINISHED
+                                t.getStatus()
+                                                == BeyondHandbookTaskStatus
+                                                        .BeyondHandbookTaskStatus_UNFINISHED
                                         && t.getWatcherInfoListCount() > 0
                                         && t.getWatcherInfoListList().stream()
                                                 .allMatch(w -> w.getCurProgress() == 0)));
         assertEquals(
                 17,
-                state.getTaskListList().stream()
-                        .mapToInt(t -> t.getWatcherInfoListCount())
-                        .sum());
+                state.getTaskListList().stream().mapToInt(t -> t.getWatcherInfoListCount()).sum());
         assertEquals(0, state.getDJHAKIOBGMN());
         assertFalse(state.getOMBGIAGJANB());
         assertFalse(state.getDAFFOEIKLIN());

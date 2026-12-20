@@ -84,11 +84,14 @@ public final class UnlockAllCommand implements CommandHandler {
             int currentScene = targetPlayer.getSceneId();
             targetPlayer.sendPacket(
                     new PacketScenePointUnlockNotify(
-                            targetPlayer, currentScene, targetPlayer.getUnlockedScenePoints(currentScene)));
+                            targetPlayer,
+                            currentScene,
+                            targetPlayer.getUnlockedScenePoints(currentScene)));
             targetPlayer.sendPacket(
                     new PacketSceneAreaUnlockNotify(
                             currentScene, targetPlayer.getUnlockedSceneAreas(currentScene)));
-            targetPlayer.sendPacket(new PacketMapAreaChangeNotify(MapAreaStates.forPlayer(targetPlayer)));
+            targetPlayer.sendPacket(
+                    new PacketMapAreaChangeNotify(MapAreaStates.forPlayer(targetPlayer)));
 
             GameData.getAvatarFlycloakDataMap()
                     .keySet()
@@ -208,13 +211,16 @@ public final class UnlockAllCommand implements CommandHandler {
             for (int sceneId : GameData.getScenePointsPerScene().keySet()) {
                 targetPlayer.sendPacket(
                         new PacketScenePointUnlockNotify(
-                                targetPlayer, sceneId, targetPlayer.getUnlockedScenePoints(sceneId)));
+                                targetPlayer,
+                                sceneId,
+                                targetPlayer.getUnlockedScenePoints(sceneId)));
                 targetPlayer.sendPacket(
                         new PacketSceneAreaUnlockNotify(
                                 sceneId, targetPlayer.getUnlockedSceneAreas(sceneId)));
             }
             targetPlayer.save();
-            targetPlayer.sendPacket(new PacketMapAreaChangeNotify(MapAreaStates.forPlayer(targetPlayer)));
+            targetPlayer.sendPacket(
+                    new PacketMapAreaChangeNotify(MapAreaStates.forPlayer(targetPlayer)));
             CommandOutput.sendMessage(
                     sender,
                     "Unlocked "

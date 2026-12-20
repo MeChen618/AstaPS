@@ -18,10 +18,12 @@ public class HandlerAvatarExtraLevelUpgradeReq extends PacketHandler {
         var player = session.getPlayer();
         long guid = AvatarGuidCodec.resolve(player, request.getAvatarGuid());
         var avatar = player.getAvatars().getAvatarByGuid(guid);
-        if (!AvatarExtraLevelHelper.tryUpgrade(player, avatar, PacketOpcodes.AvatarPromotionLevelReq)) {
+        if (!AvatarExtraLevelHelper.tryUpgrade(
+                player, avatar, PacketOpcodes.AvatarPromotionLevelReq)) {
             int level = avatar == null ? 0 : avatar.getLevel();
-            session.send(new PacketAvatarExtraLevelUpgradeRsp(
-                    guid, level, level, Retcode.RET_FAIL.getNumber()));
+            session.send(
+                    new PacketAvatarExtraLevelUpgradeRsp(
+                            guid, level, level, Retcode.RET_FAIL.getNumber()));
         }
     }
 }

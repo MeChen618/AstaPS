@@ -192,11 +192,17 @@ final class ParentQuestRewardTest {
 
     @Test
     void cancelledOrRejectedSkipCannotRunItsClockOrTalkEffects() {
-        var veto = new GameQuest(parent, child().getQuestData()) {
-            @Override boolean allowCompletion() { return false; }
-        };
+        var veto =
+                new GameQuest(parent, child().getQuestData()) {
+                    @Override
+                    boolean allowCompletion() {
+                        return false;
+                    }
+                };
         veto.setState(QuestState.QUEST_STATE_UNFINISHED);
-        assertFalse(veto.finishForSkip(() -> fail("veto reached preflight"), () -> fail("veto ran effects")));
+        assertFalse(
+                veto.finishForSkip(
+                        () -> fail("veto reached preflight"), () -> fail("veto ran effects")));
         assertEquals(QuestState.QUEST_STATE_UNFINISHED, veto.getState());
         configure("[]", selector("bad"), "[]", true);
         assertFalse(child().finishForSkip(() -> {}, () -> fail("invalid reward ran effects")));
@@ -208,10 +214,16 @@ final class ParentQuestRewardTest {
     @Test
     void failedRequiredSkipEffectDoesNotCommitRewardSelectorOrQuest() {
         configure("[]", selector("1"), "[]", true);
-        assertThrows(IllegalStateException.class, () -> child().finishForSkip(() -> {}, () -> {
-            assertEquals(0, parent.getRewardIndex());
-            throw new IllegalStateException("required action was refused");
-        }));
+        assertThrows(
+                IllegalStateException.class,
+                () ->
+                        child().finishForSkip(
+                                        () -> {},
+                                        () -> {
+                                            assertEquals(0, parent.getRewardIndex());
+                                            throw new IllegalStateException(
+                                                    "required action was refused");
+                                        }));
         assertEquals(0, parent.getRewardIndex());
         assertFalse(parent.isFinished());
         assertEquals(QuestState.QUEST_STATE_UNFINISHED, child().getState());
@@ -221,8 +233,12 @@ final class ParentQuestRewardTest {
     @Test
     void normalParentCompletionRetiresSiblingsWithoutInventingCompletions() throws Exception {
         configure("[]", selector("1"), "[]", true);
-        var other = new GameQuest(parent, gson.fromJson(
-                "{subId:35312,mainId:20039,finishCond:[],failCond:[]}", QuestData.class));
+        var other =
+                new GameQuest(
+                        parent,
+                        gson.fromJson(
+                                "{subId:35312,mainId:20039,finishCond:[],failCond:[]}",
+                                QuestData.class));
         other.setState(QuestState.QUEST_STATE_UNFINISHED);
         parent.getChildQuests().put(35312, other);
         attachSceneAndActivities();
@@ -231,11 +247,22 @@ final class ParentQuestRewardTest {
         assertEquals(QuestState.QUEST_STATE_UNFINISHED, other.getState());
         assertEquals(0, other.getFinishTime());
         assertFalse(other.finishForSkip(() -> {}, () -> fail("retired sibling ran effects")));
-        assertTrue(player.sent.stream().anyMatch(p -> p instanceof emu.grasscutter.server.packet.send.PacketDelQuestNotify));
-        assertFalse(parent.toProto(true).getChildQuestListList().stream().anyMatch(q -> q.getQuestId() == 35312));
+        assertTrue(
+                player.sent.stream()
+                        .anyMatch(p ->
+                                p
+                                        instanceof
+                                        emu.grasscutter.server.packet.send.PacketDelQuestNotify));
+        assertFalse(
+                parent.toProto(true).getChildQuestListList().stream()
+                        .anyMatch(q -> q.getQuestId() == 35312));
         var wire = new emu.grasscutter.server.packet.send.PacketQuestListNotify(player);
-        assertFalse(emu.grasscutter.net.proto.QuestListNotifyOuterClass.QuestListNotify.parseFrom(wire.getData())
-                .getQuestListList().stream().anyMatch(q -> q.getQuestId() == 35312));
+        assertFalse(
+                emu.grasscutter.net.proto.QuestListNotifyOuterClass.QuestListNotify.parseFrom(
+                                wire.getData())
+                        .getQuestListList()
+                        .stream()
+                        .anyMatch(q -> q.getQuestId() == 35312));
         assertEquals(Map.of(ITEM, 2), player.inventory.grants);
     }
 

@@ -37,7 +37,8 @@ public final class ProtoFieldNumberOverrides {
                                 sourceName,
                                 name -> {
                                     try {
-                                        Class<?> outerClass = PacketOpcodesUtils.loadProtocolClass(name, false);
+                                        Class<?> outerClass =
+                                                PacketOpcodesUtils.loadProtocolClass(name, false);
                                         var loadedDescriptor =
                                                 (Descriptors.FileDescriptor)
                                                         outerClass
@@ -46,7 +47,8 @@ public final class ProtoFieldNumberOverrides {
                                         return Optional.of(loadedDescriptor);
                                     } catch (ReflectiveOperationException exception) {
                                         return Optional.ofNullable(
-                                                ProtocolDescriptorArchive.findFile(name + ".proto"));
+                                                ProtocolDescriptorArchive.findFile(
+                                                        name + ".proto"));
                                     }
                                 })
                         .orElse(null);

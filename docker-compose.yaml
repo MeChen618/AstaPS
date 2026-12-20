@@ -34,7 +34,7 @@ services:
       args:
         GRADLE_IMAGE: ${GRADLE_IMAGE:-gradle:9.8.1-jdk21}
         NODE_IMAGE: ${NODE_IMAGE:-node:22-bookworm-slim}
-        JRE_IMAGE: ${JRE_IMAGE:-eclipse-temurin:21-jre}
+        JRE_IMAGE: ${JRE_IMAGE:-azul/zulu-openjdk:21-jre}
     depends_on:
       mongodb-run:
         condition: service_healthy
@@ -60,7 +60,7 @@ services:
       args:
         GRADLE_IMAGE: ${GRADLE_IMAGE:-gradle:9.8.1-jdk21}
         NODE_IMAGE: ${NODE_IMAGE:-node:22-bookworm-slim}
-        JRE_IMAGE: ${JRE_IMAGE:-eclipse-temurin:21-jre}
+        JRE_IMAGE: ${JRE_IMAGE:-azul/zulu-openjdk:21-jre}
     depends_on:
       mongodb-dev:
         condition: service_healthy

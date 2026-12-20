@@ -83,18 +83,22 @@ final class GiveAllCatalogTest {
 
     @Test
     void lowRarityArtifactsRespectTheirNativeMaximumLevel() {
-        var data = new Gson().fromJson(
-                "{id:20001,itemType:'ITEM_RELIQUARY',maxLevel:5}", ItemData.class);
+        var data =
+                new Gson()
+                        .fromJson(
+                                "{id:20001,itemType:'ITEM_RELIQUARY',maxLevel:5}", ItemData.class);
         GameData.getItemDataMap().put(20001, data);
         assertEquals(5, plan(new Player(), 1, 100, true, Set.of()).getFirst().getLevel());
     }
 
     @Test
     void avatarCardsDoNotReapplyCharactersAlreadyHandledByGiveAllAvatars() {
-        var data = new Gson().fromJson(
-                "{id:1002,itemType:'ITEM_MATERIAL',materialType:'MATERIAL_AVATAR',"
-                        + "useOnGain:true,itemUse:[{useOp:'ITEM_USE_GAIN_AVATAR',useParam:['10000002']}]}",
-                ItemData.class);
+        var data =
+                new Gson()
+                        .fromJson(
+                                "{id:1002,itemType:'ITEM_MATERIAL',materialType:'MATERIAL_AVATAR',"
+                                        + "useOnGain:true,itemUse:[{useOp:'ITEM_USE_GAIN_AVATAR',useParam:['10000002']}]}",
+                                ItemData.class);
         data.onLoad();
         GameData.getItemDataMap().put(1002, data);
         var player = new Player();
@@ -102,15 +106,23 @@ final class GiveAllCatalogTest {
         assertTrue(plan(player, 9999, 100, false, Set.of()).isEmpty());
     }
 
-    private List<GameItem> plan(Player player, int amount, int level, boolean levelGiven, Set<Integer> separate) {
+    private List<GameItem> plan(
+            Player player, int amount, int level, boolean levelGiven, Set<Integer> separate) {
         return GiveCommand.allInventoryItems(player, amount, level, levelGiven, 1, separate);
     }
 
     private ItemData item(int id, String type, boolean directUse) {
-        var data = new Gson().fromJson(
-                "{id:" + id + ",itemType:'" + type
-                        + "',materialType:'MATERIAL_NONE',stackLimit:9999,useOnGain:" + directUse + "}",
-                ItemData.class);
+        var data =
+                new Gson()
+                        .fromJson(
+                                "{id:"
+                                        + id
+                                        + ",itemType:'"
+                                        + type
+                                        + "',materialType:'MATERIAL_NONE',stackLimit:9999,useOnGain:"
+                                        + directUse
+                                        + "}",
+                                ItemData.class);
         GameData.getItemDataMap().put(id, data);
         return data;
     }

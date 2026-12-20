@@ -72,7 +72,8 @@ final class BeyondHallInitializationTest {
         var hall = data.getLayout().getPlacement();
         assertEquals(List.of(1099), hall.getPlayerUidListList());
         assertEquals(
-                _BeyondHallAuthMode._BeyondHallAuthMode_HALL_AUTH_MODE_FREEDOM, hall.getAccess().getAuthMode());
+                _BeyondHallAuthMode._BeyondHallAuthMode_HALL_AUTH_MODE_FREEDOM,
+                hall.getAccess().getAuthMode());
         assertEquals(0, hall.getTemplateId());
         var wire = CodedInputStream.newInstance(packet.getData());
         assertEquals(10, wire.readTag()); // The current hall is field 1 of the native notification.

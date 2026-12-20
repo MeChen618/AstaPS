@@ -61,11 +61,9 @@ final class BeyondPlayerServicesTest {
     }
 
     @Test
-    void beyondPortraitUseRequestPersistsItsOwnSelectionAndSendsNativeReply()
-            throws Exception {
+    void beyondPortraitUseRequestPersistsItsOwnSelectionAndSendsNativeReply() throws Exception {
         assertEquals(
-                1687,
-                HandlerSetBeyondProfilePictureReq.class.getAnnotation(Opcodes.class).value());
+                1687, HandlerSetBeyondProfilePictureReq.class.getAnnotation(Opcodes.class).value());
         // Captured editor Use action: field 3 = 900001.
         new HandlerSetBeyondProfilePictureReq()
                 .handle(session, header, HexFormat.of().parseHex("10a1f736"));

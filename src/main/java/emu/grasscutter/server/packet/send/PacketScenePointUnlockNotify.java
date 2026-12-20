@@ -50,8 +50,7 @@ public class PacketScenePointUnlockNotify extends BasePacket {
     public PacketScenePointUnlockNotify(Player player, int sceneId, Iterable<Integer> pointIds) {
         super(PacketOpcodes.ScenePointUnlockNotify);
 
-        ScenePointUnlockNotify.Builder p =
-                ScenePointUnlockNotify.newBuilder().setSceneId(sceneId);
+        ScenePointUnlockNotify.Builder p = ScenePointUnlockNotify.newBuilder().setSceneId(sceneId);
         for (int pointId : pointIds) {
             p.addPointList(pointId);
             if (player != null

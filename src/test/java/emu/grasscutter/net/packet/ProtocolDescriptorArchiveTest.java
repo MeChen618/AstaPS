@@ -25,18 +25,20 @@ final class ProtocolDescriptorArchiveTest {
     @Test
     void removedGeneratedClassesRemainAvailableToDescriptorQueriesAndPacketLogging()
             throws Exception {
-        assertThrows(ClassNotFoundException.class,
+        assertThrows(
+                ClassNotFoundException.class,
                 () -> PacketOpcodesUtils.loadProtocolClass("AbyssWarAccountRsp", true));
-        var descriptor =
-                ProtoFieldNumberOverrides.findMessageDescriptor("AbyssWarAccountRsp");
+        var descriptor = ProtoFieldNumberOverrides.findMessageDescriptor("AbyssWarAccountRsp");
         assertNotNull(descriptor);
         assertEquals(10, descriptor.findFieldByName("retcode").getNumber());
-        assertSame(descriptor,
+        assertSame(
+                descriptor,
                 ProtoFieldNumberOverrides.findMessageDescriptor(
                         "AbyssWarAccountRsp.proto:AbyssWarAccountRsp"));
         assertNotNull(descriptor.findFieldByNumber(1).getMessageType());
-        var text = DecodedPacketLogger.formatPayload(
-                PacketOpcodes.AbyssWarAccountRsp, HexFormat.of().parseHex("502a"), null);
+        var text =
+                DecodedPacketLogger.formatPayload(
+                        PacketOpcodes.AbyssWarAccountRsp, HexFormat.of().parseHex("502a"), null);
         assertTrue(text.contains("retcode: 42"), text);
     }
 }

@@ -47,17 +47,24 @@ final class QingyunGroupRefreshTest {
         var createSelf = new ScriptArgs(groupId, EventType.EVENT_GADGET_CREATE, 567001);
         assertTrue(ScriptLib.isSelfCreationRefresh(instance, 1, createSelf));
 
-        // Switching to a different suite, refreshing from another group, or a non-member gadget stays allowed.
+        // Switching to a different suite, refreshing from another group, or a non-member gadget
+        // stays allowed.
         assertFalse(ScriptLib.isSelfCreationRefresh(instance, 2, createSelf));
         assertFalse(ScriptLib.isSelfCreationRefresh(instance, 0, createSelf));
         assertFalse(
                 ScriptLib.isSelfCreationRefresh(
-                        instance, 1, new ScriptArgs(groupId + 1, EventType.EVENT_GADGET_CREATE, 567001)));
+                        instance,
+                        1,
+                        new ScriptArgs(groupId + 1, EventType.EVENT_GADGET_CREATE, 567001)));
         assertFalse(
                 ScriptLib.isSelfCreationRefresh(
-                        instance, 1, new ScriptArgs(groupId, EventType.EVENT_GADGET_CREATE, 567004)));
+                        instance,
+                        1,
+                        new ScriptArgs(groupId, EventType.EVENT_GADGET_CREATE, 567004)));
         assertFalse(
                 ScriptLib.isSelfCreationRefresh(
-                        instance, 1, new ScriptArgs(groupId, EventType.EVENT_GROUP_REFRESH, 567001)));
+                        instance,
+                        1,
+                        new ScriptArgs(groupId, EventType.EVENT_GROUP_REFRESH, 567001)));
     }
 }
