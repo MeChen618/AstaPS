@@ -51,6 +51,7 @@ final class Protocol73RegistryTest {
             assertTrue(ids.add(id), name + " duplicated CmdId " + id);
             assertEquals(name, PacketOpcodesUtils.getOpcodeName(id));
             assertEquals(id, PacketOpcodesUtils.getOpcode(name), name);
+            assertNotNull(ProtoFieldNumberOverrides.findMessageDescriptor(name), name);
             // Keep the complete CmdId/name registry for diagnostics, including packets
             // the server does not implement. Only retained schemas have generated classes.
             if (!expected.containsKey(name)) continue;
